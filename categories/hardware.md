@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [合成器固件移植还是仿真：tracelistener称Gemini纠正Claude的说法](../cases/unnamed-synth-firmware-claude-port-versus-emulation-report.md) — tracelistener说Claude自称准确移植合成器固件，Gemini却指出实际选择仿真；型号、代码与行为对照缺失，不认定任一模型的判断已证实。 **[其他 AI 逆向 · 待验证]**
+- [停电时太阳能不供电：读者建议Claude研究控制器固件的idea](../cases/solar-outage-claude-controller-firmware-recovery-idea.md) — Rev. J. Money回复屋顶太阳能停电抱怨，建议Claude Code接控制器修固件；未实施，也未证明停供由可修的软件缺陷造成。 **[其他 AI 逆向 · 待验证]**
+- [Snapmaker U1接Claude：作者称用Moonraker上传G-code、开印与取画面](../cases/snapmaker-u1-claude-moonraker-print-camera-interoperability.md) — 用户报告原厂Klipper/Moonraker在局域网开放，Claude可上传G-code、启动打印并取相机帧；是现有接口互通，不是AI逆向闭源固件的证明。 **[其他 AI 逆向 · 待验证]**
 - [ReFS到Linux：读者转述Claude辅助逆向的只读文件系统驱动](../cases/refs-linux-claude-readonly-driver-secondary-report.md) — Mathias Klassen称新Linux ReFS驱动的开发者披露Claude帮助逆向，并指出只读、尚无BitLocker；未取得实现或运行记录。 **[其他 AI 逆向 · 待验证]**
 - [扫描件该从哪里切：Rusty报告Ada先识别特征并规划截面](../cases/rusty-ada-scanned-part-cross-section-planning.md) — Rusty称AI工程助手Ada识别扫描零件特征，选择有信息量的截面位置；尚在等待截面推论，没有尺寸、CAD或成品验证。 **[其他 AI 逆向 · 进行中]**
 - [约80天重建十万美元软硬件产品：朋友使用Claude的未具名转述](../cases/claude-unnamed-100k-hardware-software-eighty-day-report.md) — 土耳其语帖子称朋友借Claude重建含硬件与软件的十万美元产品，约80天、每天约10小时后全功能运行；目标、产物与验证均未公开。 **[其他 AI 逆向 · 待验证]**
@@ -149,7 +152,7 @@
 - [Bugatti Jacqueline水壶接Home Assistant：Inna提出蓝牙研究，也质疑必要性](../cases/inna-bugatti-jacqueline-ble-home-assistant-idea.md) — Inna Babicka在AI家居自动化讨论中想到研究自有水壶蓝牙，经ESP32或自定义集成接Home Assistant，但已有定时器让她质疑用途；尚未实施。 **[未确认使用 REA · 待验证]**
 - [假Kingston NV3的身份检查：Claude先误判，再查控制器与固件的转述](../cases/fake-kingston-nv3-ssd-claude-controller-identity-report.md) — Vaibhav Sisinty转述Reddit用户：Claude Code多次误判硬件坏，经人质疑后查Windows设备身份，发现Realtek控制器与固件不符，标4TB盘据称约256GB。 **[其他 AI 逆向 · 待验证]**
 - [ClaudeWatch腕上审批：darkzodchi报告Apple Watch与Mac Agent桥接](../cases/claudewatch-fable-apple-watch-agent-bridge-report.md) — ClaudeWatch通过Bonjour、Node桥和Claude Code hooks做腕上终端、审批和语音；新转述补SSE与暂停等待决定，不证明表上推理或watchOS逆向，配对安全未审。 **[未确认使用 REA · 待验证]**
-- [usb-rea：为依赖专用App的USB设备制作驱动的工具报道](../cases/usb-rea-vendor-app-usb-driver-tool-report.md) — 新介绍补充usb-rea从Windows厂商App操作抓取并标注USB流量，推导字段、CRC并输出协议报告和Linux驱动；仍无设备测试、仓库核验或明确AI分工。 **[未确认使用 REA · 相关项目]**
+- [usb-rea：为依赖专用App的USB设备制作驱动的工具报道](../cases/usb-rea-vendor-app-usb-driver-tool-report.md) — 新说明将usb-rea的确定性包差分与AI/MCP编排分开，列协议、Python驱动和dissector输出；具名设备验证只是转述，加密握手仍需研究厂商App。 **[未确认使用 REA · 相关项目]**
 - [改装Meta眼镜重新导出照片：Marouane用Codex接入Sol与Darija语音](../cases/marouane-meta-glasses-codex-export-darija-report.md) — Marouane称拒绝更新使改装Meta眼镜面临停用，借Codex恢复照片／视频导出，加入GPT-6.1 Sol与摩洛哥Darija语音；代码与设备未核，关闭录像灯的改装不作推广。 **[其他 AI 逆向 · 待验证]**
 - [Seestar S50望远镜：Rafael称Opus 4.8在40分钟后给出固件与功能发现](../cases/rafael-seestar-s50-opus-firmware-analysis-report.md) — Rafael Silva称让Claude Opus 4.8研究Seestar S50，40分钟后得到root shell、固件转储与55项App没公开的功能；没有日志、功能列表或独立设备验证。 **[其他 AI 逆向 · 待验证]**
 - [Forescout检查十套TCP/IP栈：Claude漏洞报告仍需人工复核，也会漏报](../cases/forescout-claude-ten-tcpip-stacks-vulnerability-study-report.md) — Andrej Drats转述Forescout用Claude检查十套网络栈：362项原始发现经人工核为99个bug、66个新发现；82个已知bug只找回33个。停产AP固件还报告七项问题，未读原研究或复现。 **[其他 AI 逆向 · 待验证]**
@@ -585,7 +588,7 @@
 - [Samsung电视语音遥控：Codez称Opus研究局域网API后接入Grok Bot](../cases/codez-samsung-opus-grokbot-netflix-remote.md) — Codez称Opus 5.5研究Samsung电视控制接口，制作打开Netflix、移动和选择三工具插件，由Grok Bot处理语音；未给型号或兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [楼宇门铃实时画面：Mattia用REA与Ghidra研究固件，以树莓派替代室内屏](../cases/mattia-doorbell-rea-ghidra-rust-live-view.md) — Mattia Righetti报告从门口机ARM固件恢复UDP/XML通话机制，以树莓派接收视频，再由Rust服务与FFmpeg向浏览器提供实时画面；品牌、源码和测试日志未取得。 **[REA · 待验证]**
 - [Ride Relay：OpenCode与DeepSeek把Google Maps转向提示送到Pulsar NS200仪表](../cases/ride-relay-pulsar-ns200-google-maps.md) — Manovikram K称研究Bajaj应用后做出Android桥接，从Google Maps通知提取方向与距离并转为蓝牙包，报告实车可用，不需root或改官方APK。 **[其他 AI 逆向 · 待验证]**
-- [ScanRuler：CNC Kitchen用AI与MCP从GoPro夹具扫描重建几何](../cases/scanruler-gopro-clamp-ai-mcp.md) — Stefan以AI／MCP从GoPro夹具扫描恢复几何；Firworks另报告用CNC Kitchen的本地扫描工具重定向扫描，未称自己已用AI重建CAD，尺寸精度与实现仍未核验。 **[其他 AI 逆向 · 进行中]**
+- [ScanRuler：CNC Kitchen用AI与MCP从GoPro夹具扫描重建几何](../cases/scanruler-gopro-clamp-ai-mcp.md) — Stefan的GoPro夹具扫描重建项目新增James的Gemini Neon／光滑STEP反馈；多模型试验仍待分享，不是夹具独立复现或制造公差验证。 **[其他 AI 逆向 · 进行中]**
 - [ns2jb：Codex辅助Switch 2研究，作者更正“一句话全自动越狱”](../cases/ns2jb-codex-switch2-human-directed-research.md) — Sammy Hajhamid报告Codex协助Switch 2研究，明确两周大量人工投入与自动目标失败；11月11日二手报道又称23.5.0封堵逃逸，未实机核验。 **[其他 AI 逆向 · 进行中]**
 - [工程机麦克风链路：Carlos Gong称Codex调固件驱动后一小时内可录音](../cases/codex-engineering-unit-microphone-path-repair.md) — Carlos Gong称Codex在工程机上修复麦克风收音链路，自己提供多次录音反馈；低底噪为主观报告，新增优化算法只是猜测。 **[其他 AI 逆向 · 待验证]**
 - [Noir M1：REA与Opus研究Windows应用，在Mac增加手势的自述](../cases/noir-m1-rea-opus-mac-gestures.md) — ARES称用REA与Opus 5.5研究Noir M1仅有Windows版的配套应用，在Mac增加手势并报告可用；硬件类型、协议与兼容范围未核。 **[REA · 待验证]**

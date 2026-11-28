@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Claude Code系统提示词与原始API：用harness对照检验行为限制的idea](../cases/claude-code-harness-system-prompt-decompilation-comparison-idea.md) — 作者建议反编译Claude Code分析系统提示词，并请harris_p10对比官方harness与自定义原始API；未给样本、实验或结论。 **[其他 AI 逆向 · 待验证]**
+- [Kit邮件工作流：作者称Claude研究2500美元服务后优化序列与分群](../cases/kit-email-claude-service-workflow-reconstruction-report.md) — 作者说Claude通过逆向一项未具名邮件服务优化Kit序列、标签和分群；随后清理不活跃账号，预计省90美元/月，未给验收或实际账单。 **[其他 AI 逆向 · 待验证]**
+- [MQL5交易程序：leg简述REA反编译EA的使用经历](../cases/tonnylegacy18-rea-mql5-ea-decompilation-report.md) — leg称用REA研究多个EA并反编译其所称MQL5 .exe；无程序名、恢复代码或验证，不把他对随机模拟不可逆向的观点当工具能力定论。 **[REA · 待验证]**
 - [MiniMax内部反编译器实验：Rust核心库回插原宿主](../cases/minimax-internal-decompiler-rust-core-replacement-report.md) — MiniMax原文报告内部模型重建未具名反编译器核心，检查CLI／API、独立UI及共享库回插；200万行是实验代码，不是成熟商业产品。 **[其他 AI 逆向 · 分析测试]**
 - [未具名反机器人系统：Milky报告前沿AI辅助红队逆向](../cases/milky-custom-antibot-frontier-model-reversing-report.md) — Milky称刚逆向另一套行业定制antibot系统，并强调红队专家与前沿模型配合；未公开目标、方法或成功判据。 **[其他 AI 逆向 · 待验证]**
 - [web-deck：把The Last Boring Slide拆成离线WebGL2演示技能](../cases/web-deck-last-boring-slide-agent-skill-reconstruction.md) — 那纸ol把参考演示的架构整理为Agent技能；项目自报1027.3KB单HTML与七关键帧检查，真实宿主自动发现及跨系统安装仍未测。 **[其他 AI 逆向 · 相关项目]**
