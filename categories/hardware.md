@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Polyend Medusa 5.0.x：303称Codex／Astra推进自定义固件与音序器改进](../cases/303-polyend-medusa-codex-astra-firmware-project.md) — 303称Codex配Astra使Medusa固件运行，计划本周完成；同串列时钟分频、序列末加载、包络与LFO改进，尚无固件或测试记录。 **[其他 AI 逆向 · 进行中]**
+- [android2linux：Agent汇集旧手机Linux适配方法，保留充电与相机限制](../cases/android2linux-agent-skill-phone-hardware-adaptation.md) — Claude Code skill组织手机代号、安全检查和硬件排错；项目文档报告Redmi Note 9 Pro Max两种Linux可运行，但没有完整充电驱动，主相机并非可用。 **[其他 AI 逆向 · 相关项目]**
+- [几十KB替代云台App：Jarvis Claude转述Gemini Neon逆向的Reddit经历](../cases/duolinto-gemini-neon-dj-gimbal-small-apk-secondary-report.md) — 转述称Reddit用户嫌DJ云台App臃肿，用Gemini4 Neon逆向出几十KB APK；没有原作者、型号、仓库或功能测试，DJ不擅自改成DJI。 **[其他 AI 逆向 · 待验证]**
 - [牙科口扫修玩具：Codex处理断件模型，P1S打印后装回](../cases/shining-intraoral-scan-codex-toy-part-p1s-repair.md) — 作者把断成两截的玩具塑料件拼好，用先临口扫取得模型，交Codex处理后用拓竹P1S打印，自报装回可用；无尺寸、模型或耐久测试。 **[其他 AI 逆向 · 待验证]**
 - [换芯版小米AX3000T：作者称与Agent适配刷入OpenWrt](../cases/xiaomi-ax3000t-revised-chip-agent-openwrt-report.md) — 为Switch和电视联网，作者称现成教程不适用于换芯版AX3000T，后来与Agent一起刷成OpenWrt；未说明芯片、固件版本、模型或具体逆向过程。 **[其他 AI 逆向 · 待验证]**
 - [Dell BIOS更新器只有EXE：让Claude提取固件、用USB更新的idea](../cases/claude-bios-exe-payload-extraction-usb-update-idea.md) — Ubuntu用户因Dell BIOS问题不能安装Antigravity，回复者建议Claude从EXE提取固件后在BIOS中经USB更新；仅有“试试”的回应，没有提取或刷写结果。 **[其他 AI 逆向 · 待验证]**

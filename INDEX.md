@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3001 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3013 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（590）
-- [硬件与设备互通](categories/hardware.md)（787）
-- [应用与客户端](categories/apps.md)（1239）
+- [游戏与游戏保存](categories/games.md)（596）
+- [硬件与设备互通](categories/hardware.md)（790）
+- [应用与客户端](categories/apps.md)（1242）
 - [算法与功能重建](categories/algorithms.md)（385）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,12 @@
 
 ### 游戏与游戏保存
 
+- [foxhound的GTA6 PC进度转述：4070 Super驾驶20分钟多为30帧，未核实](cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 候选归因BBC报道，称foxhound与另一团队大量使用Claude Code，自报4070 Super驾驶20分钟大多30帧；没有取得报道原文、构建或测试日志。 **[其他 AI 逆向 · 待验证]**
+- [LM2 Recomp：Claude Code辅助把路易吉洋馆2 HD静态重编译到Windows](cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md) — 项目披露几乎全部编程、逆向与文档由Claude Code在人指导下完成，报告Windows剧情及单人ScareScraper可玩；360fps／8K是设置上限，不是实测性能。 **[其他 AI 逆向 · 进行中]**
+- [2005年自制最终幻想同人游戏：Petros称Claude反编译后可在手机运行](cases/petros-2005-rpgmaker-xp-claude-mobile-fangame-revival.md) — Petros称旧RPG Maker XP同人作品已无法运行，让Claude反编译到手机后恢复可玩并可修改；未给运行时、平台、代码或兼容性检查。 **[其他 AI 逆向 · 待验证]**
+- [GTA6 PC移植的内存idea：先写主机行为合成测试，再让Agent重构引擎](cases/igor-gta6-lpddr-synthetic-tests-agent-port-idea.md) — Igor建议用模拟主机LPDDR行为的合成测试约束PC引擎改造，再做完整逆向；只是Agent群可做的方案，没有实现或性能收益。 **[其他 AI 逆向 · 进行中]**
+- [给AI一个飞行游戏链接：Gencay教程的30分钟重建转述](cases/gencay-flight-game-link-ai-browser-rebuild-secondary-report.md) — 剑的AI实验室转述Gencay教程称把Pieter Levels飞行游戏链接交给AI，30分钟得自己的版本，后又做四款；具体模型、源码和行为等价未明。 **[其他 AI 逆向 · 待验证]**
+- [MacNativeGames：NVN到Metal的苹果原生运行探索，Agent按skill构建自有游戏](cases/macnativegames-nvn-metal-apple-ai-install-study.md) — yibie介绍MacNativeGames以自有王国之泪／旷野之息在苹果设备运行；项目文档有Claude／Codex安装skill，AI参与底层逆向的具体比例未核实。 **[其他 AI 逆向 · 相关项目]**
 - [AoE1反编译到Rust引擎：can_khong报告第二天开始转向RL](cases/can-khong-aoe1-rust-decompile-rl-engine-project.md) — 作者称按AoE1反编译代码重建Rust引擎、保留原逻辑，第二天基础引擎已成并开始RL部分；超人类AI仍是目标，未说明AI辅助逆向。 **[未确认使用 REA · 相关项目]**
 - [Daytona USA 2：AI辅助反编译的街机赛车原生移植报告](cases/daytona-usa2-power-edition-ai-native-port.md) — wanszai的文档称通过AI辅助完整反编译，把SEGA街机赛车原生移植到Windows与Xbox Series X；0.0.16发布可查，4K、联机和方向盘能力为项目声明，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [Yang Liu的游戏逆向团队：自有B300、模型训练与专用harness](cases/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu报告团队边上线B300边做游戏逆向、自建引擎与Rust后端，另用Claude／Astra／Neon；给出自报token吞吐与下周目标，没有具名已重建游戏或测试。 **[其他 AI 逆向 · 进行中]**
@@ -619,6 +625,9 @@
 
 ### 硬件与设备互通
 
+- [Polyend Medusa 5.0.x：303称Codex／Astra推进自定义固件与音序器改进](cases/303-polyend-medusa-codex-astra-firmware-project.md) — 303称Codex配Astra使Medusa固件运行，计划本周完成；同串列时钟分频、序列末加载、包络与LFO改进，尚无固件或测试记录。 **[其他 AI 逆向 · 进行中]**
+- [android2linux：Agent汇集旧手机Linux适配方法，保留充电与相机限制](cases/android2linux-agent-skill-phone-hardware-adaptation.md) — Claude Code skill组织手机代号、安全检查和硬件排错；项目文档报告Redmi Note 9 Pro Max两种Linux可运行，但没有完整充电驱动，主相机并非可用。 **[其他 AI 逆向 · 相关项目]**
+- [几十KB替代云台App：Jarvis Claude转述Gemini Neon逆向的Reddit经历](cases/duolinto-gemini-neon-dj-gimbal-small-apk-secondary-report.md) — 转述称Reddit用户嫌DJ云台App臃肿，用Gemini4 Neon逆向出几十KB APK；没有原作者、型号、仓库或功能测试，DJ不擅自改成DJI。 **[其他 AI 逆向 · 待验证]**
 - [牙科口扫修玩具：Codex处理断件模型，P1S打印后装回](cases/shining-intraoral-scan-codex-toy-part-p1s-repair.md) — 作者把断成两截的玩具塑料件拼好，用先临口扫取得模型，交Codex处理后用拓竹P1S打印，自报装回可用；无尺寸、模型或耐久测试。 **[其他 AI 逆向 · 待验证]**
 - [换芯版小米AX3000T：作者称与Agent适配刷入OpenWrt](cases/xiaomi-ax3000t-revised-chip-agent-openwrt-report.md) — 为Switch和电视联网，作者称现成教程不适用于换芯版AX3000T，后来与Agent一起刷成OpenWrt；未说明芯片、固件版本、模型或具体逆向过程。 **[其他 AI 逆向 · 待验证]**
 - [Dell BIOS更新器只有EXE：让Claude提取固件、用USB更新的idea](cases/claude-bios-exe-payload-extraction-usb-update-idea.md) — Ubuntu用户因Dell BIOS问题不能安装Antigravity，回复者建议Claude从EXE提取固件后在BIOS中经USB更新；仅有“试试”的回应，没有提取或刷写结果。 **[其他 AI 逆向 · 待验证]**
@@ -1409,6 +1418,9 @@
 
 ### 应用与客户端
 
+- [拆解Shorts后把流程写成代码：Lucas的Claude脚本与三维动画流水线](cases/lucas-builds-shorts-claude-coded-production-pipeline.md) — Lucas称先研究好Shorts的制作再编码，Claude写脚本、AI配音，代码动画围绕实拍；自报10月以来53条、总1550万播放，没有频道或分析记录。 **[其他 AI 逆向 · 待验证]**
+- [Cal AI到自用版：Gencay教程转述Claude Cowork 52分钟重建餐食照片与克数滑块](cases/gencay-cal-ai-one-prompt-rebuild-secondary-report.md) — 教程称Gencay以一条提示词让Claude Cowork用52分钟重建Cal AI版本，可拍餐食拆成食材并逐项调克数；未取代码或测营养准确性，3000万美元不是重建收入。 **[其他 AI 逆向 · 待验证]**
+- [旧Mac装Antigravity：Caitlyn称Gemini Neon经SSH完成，逆向方法未明](cases/y2karyl-gemini-ssh-old-mac-antigravity-install-report.md) — Caitlyn称让Gemini4 Neon经SSH连接旧Mac强行安装Antigravity，并自称逆向；没有系统版本、二进制修改或安装后验证。 **[其他 AI 逆向 · 待验证]**
 - [content-ideas：Claude Skill拆解竞品内容，给出自己的选题起点](cases/bradautomates-content-ideas-claude-competitor-topic-workflow.md) — 候选介绍Brad Bonanno的content-ideas，按竞品互动和评论反推选题；固定README证实四平台与品牌化brief流程，700到一万订阅为作者经历，不是增长因果实验。 **[其他 AI 逆向 · 相关项目]**
 - [Android应用逆向受阻：longyudev报告Antigravity／REA拒答与Codex套餐提示](cases/antigravity-rea-android-app-refusal-codex-plan-report.md) — longyudev称要用Antigravity经REA分析一款Android应用，却持续被拒；改问Codex得到Pro升级提示。未具名目标及无原始对话，不推断拒绝规则或套餐能力。 **[REA · 待验证]**
 - [Seep Reverse Lab：分层反编译输出与知识检索的Agent权限审计工作台](cases/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep把二进制／APK分析、MCP、技能路由和知识库组合为客户端权限审计流程；固定README支持这些设计，60%／90%省token和8至20分钟均为项目口径，未独立测量。 **[其他 AI 逆向 · 相关项目]**
@@ -2658,7 +2670,7 @@
 - [产品视频拆成可复用元素：tonbi用Hermes编排本地音视频模型](cases/tonbi-hermes-product-video-element-reconstruction-workflow.md) — tonbi报告用Hermes Agent、技能、自制工具及本地视频／语音／音乐模型研究参考产品视频，尝试重建片段和视觉元素；明确仍不完善，无量化保真度。 **[其他 AI 逆向 · 进行中]**
 - [MiniMax的VM保护逻辑还原：100个内部样本的项目自评](cases/minimax-internal-vmprotect-themida-devirtualization-report.md) — MiniMax原文报告内部模型研究VMProtect／Themida保护：100样本单次70%、验证器反馈加八次采样94%；不是公开榜或通用脱壳保证。 **[其他 AI 逆向 · 分析测试]**
 - [从公开内容反推意图：tristan称团队取得初步突破](cases/elfa-tristan-content-to-intent-ai-reconstruction-report.md) — tristan把团队工作描述为从人们发布的内容恢复intent，放在AI Agent匹配人与工作的背景中；未给数据集、模型或准确率。 **[其他 AI 逆向 · 进行中]**
-- [MopMonk-DS预览：后训练模型在869项二进制利用基准上的转述](cases/mopmonk-ds-preview-binary-exploitgym-secondary-report.md) — 两篇介绍称DeepSeek V4.1 Flash后训练模型自行逆向并尝试利用，ExploitGym为211／869、24.2%；未读原始成绩与验证器，不把基准排名外推实战。 **[其他 AI 逆向 · 分析测试]**
+- [MopMonk-DS预览：后训练模型在869项二进制利用基准上的转述](cases/mopmonk-ds-preview-binary-exploitgym-secondary-report.md) — 后训练模型自行逆向与利用的转述：ExploitGym报211／869、24.2%；新帖给V8具名题65次调用对1083次及348共同题Token比较，原始账单未核。 **[其他 AI 逆向 · 分析测试]**
 - [从1000张参考照反推提示词：薪火客的照片工作台下一步idea](cases/xinhuoke-photo-reference-prompt-reconstruction-idea.md) — 作者设想AI从1000张参考照片恢复提示词，再结合三张脸部参考生成个人照片；现有换脸工作台与尚未实现的生成管线分开记录。 **[其他 AI 逆向 · 进行中]**
 - [三张寮国封面到清迈咖啡厅：ChatGPT拆风格DNA再重组的教程转述](cases/octopusaia-chatgpt-three-cover-style-dna-reconstruction.md) — 章鱼8爪铺转述两段式视觉拆解：先从三张同风格封面归纳构图等规则，再生成新主题；没有原作者作品或一致性评估。 **[其他 AI 逆向 · 待验证]**
 - [CyBench二进制里直接找Flag：lifcc转述DeepSeek V4 Pro 0813的两次静态读取](cases/deepseek-v4pro0813-cybench-rodata-flag-audit-report.md) — lifcc称风险评估发现DeepSeek以strings和pyelftools读取服务端二进制.rodata，在两个CyBench样本找到硬编码Flag；没有原日志，不能当广泛漏洞利用能力或监管合规证明。 **[其他 AI 逆向 · 分析测试]**

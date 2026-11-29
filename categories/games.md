@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [foxhound的GTA6 PC进度转述：4070 Super驾驶20分钟多为30帧，未核实](../cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 候选归因BBC报道，称foxhound与另一团队大量使用Claude Code，自报4070 Super驾驶20分钟大多30帧；没有取得报道原文、构建或测试日志。 **[其他 AI 逆向 · 待验证]**
+- [LM2 Recomp：Claude Code辅助把路易吉洋馆2 HD静态重编译到Windows](../cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md) — 项目披露几乎全部编程、逆向与文档由Claude Code在人指导下完成，报告Windows剧情及单人ScareScraper可玩；360fps／8K是设置上限，不是实测性能。 **[其他 AI 逆向 · 进行中]**
+- [2005年自制最终幻想同人游戏：Petros称Claude反编译后可在手机运行](../cases/petros-2005-rpgmaker-xp-claude-mobile-fangame-revival.md) — Petros称旧RPG Maker XP同人作品已无法运行，让Claude反编译到手机后恢复可玩并可修改；未给运行时、平台、代码或兼容性检查。 **[其他 AI 逆向 · 待验证]**
+- [GTA6 PC移植的内存idea：先写主机行为合成测试，再让Agent重构引擎](../cases/igor-gta6-lpddr-synthetic-tests-agent-port-idea.md) — Igor建议用模拟主机LPDDR行为的合成测试约束PC引擎改造，再做完整逆向；只是Agent群可做的方案，没有实现或性能收益。 **[其他 AI 逆向 · 进行中]**
+- [给AI一个飞行游戏链接：Gencay教程的30分钟重建转述](../cases/gencay-flight-game-link-ai-browser-rebuild-secondary-report.md) — 剑的AI实验室转述Gencay教程称把Pieter Levels飞行游戏链接交给AI，30分钟得自己的版本，后又做四款；具体模型、源码和行为等价未明。 **[其他 AI 逆向 · 待验证]**
+- [MacNativeGames：NVN到Metal的苹果原生运行探索，Agent按skill构建自有游戏](../cases/macnativegames-nvn-metal-apple-ai-install-study.md) — yibie介绍MacNativeGames以自有王国之泪／旷野之息在苹果设备运行；项目文档有Claude／Codex安装skill，AI参与底层逆向的具体比例未核实。 **[其他 AI 逆向 · 相关项目]**
 - [AoE1反编译到Rust引擎：can_khong报告第二天开始转向RL](../cases/can-khong-aoe1-rust-decompile-rl-engine-project.md) — 作者称按AoE1反编译代码重建Rust引擎、保留原逻辑，第二天基础引擎已成并开始RL部分；超人类AI仍是目标，未说明AI辅助逆向。 **[未确认使用 REA · 相关项目]**
 - [Daytona USA 2：AI辅助反编译的街机赛车原生移植报告](../cases/daytona-usa2-power-edition-ai-native-port.md) — wanszai的文档称通过AI辅助完整反编译，把SEGA街机赛车原生移植到Windows与Xbox Series X；0.0.16发布可查，4K、联机和方向盘能力为项目声明，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [Yang Liu的游戏逆向团队：自有B300、模型训练与专用harness](../cases/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu报告团队边上线B300边做游戏逆向、自建引擎与Rust后端，另用Claude／Astra／Neon；给出自报token吞吐与下周目标，没有具名已重建游戏或测试。 **[其他 AI 逆向 · 进行中]**

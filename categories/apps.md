@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [拆解Shorts后把流程写成代码：Lucas的Claude脚本与三维动画流水线](../cases/lucas-builds-shorts-claude-coded-production-pipeline.md) — Lucas称先研究好Shorts的制作再编码，Claude写脚本、AI配音，代码动画围绕实拍；自报10月以来53条、总1550万播放，没有频道或分析记录。 **[其他 AI 逆向 · 待验证]**
+- [Cal AI到自用版：Gencay教程转述Claude Cowork 52分钟重建餐食照片与克数滑块](../cases/gencay-cal-ai-one-prompt-rebuild-secondary-report.md) — 教程称Gencay以一条提示词让Claude Cowork用52分钟重建Cal AI版本，可拍餐食拆成食材并逐项调克数；未取代码或测营养准确性，3000万美元不是重建收入。 **[其他 AI 逆向 · 待验证]**
+- [旧Mac装Antigravity：Caitlyn称Gemini Neon经SSH完成，逆向方法未明](../cases/y2karyl-gemini-ssh-old-mac-antigravity-install-report.md) — Caitlyn称让Gemini4 Neon经SSH连接旧Mac强行安装Antigravity，并自称逆向；没有系统版本、二进制修改或安装后验证。 **[其他 AI 逆向 · 待验证]**
 - [content-ideas：Claude Skill拆解竞品内容，给出自己的选题起点](../cases/bradautomates-content-ideas-claude-competitor-topic-workflow.md) — 候选介绍Brad Bonanno的content-ideas，按竞品互动和评论反推选题；固定README证实四平台与品牌化brief流程，700到一万订阅为作者经历，不是增长因果实验。 **[其他 AI 逆向 · 相关项目]**
 - [Android应用逆向受阻：longyudev报告Antigravity／REA拒答与Codex套餐提示](../cases/antigravity-rea-android-app-refusal-codex-plan-report.md) — longyudev称要用Antigravity经REA分析一款Android应用，却持续被拒；改问Codex得到Pro升级提示。未具名目标及无原始对话，不推断拒绝规则或套餐能力。 **[REA · 待验证]**
 - [Seep Reverse Lab：分层反编译输出与知识检索的Agent权限审计工作台](../cases/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep把二进制／APK分析、MCP、技能路由和知识库组合为客户端权限审计流程；固定README支持这些设计，60%／90%省token和8至20分钟均为项目口径，未独立测量。 **[其他 AI 逆向 · 相关项目]**

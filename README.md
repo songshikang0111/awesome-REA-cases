@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3001 cases & projects
+# 3013 cases & projects
 
-**Latest case update:** November 29, 2026, 15:55 · **Last maintained:** November 29, 2026, 20:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case update:** November 29, 2026, 19:49 · **Last maintained:** November 29, 2026, 20:36 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -29,7 +29,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 3. **[FreeCAD: build an interface instead of clicking](cases/en/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26` author update and pinned study — **DeepSeek/REA exposes FreeCAD through MCP**; five tasks, three runs per setup reportedly pass every check. The 55× speed/35× token demo excludes 30–85-minute server builds, not a universal CAD speedup. Methods read, tests not rerun. `Analysis test`
 4. **[Forza Motorsport 4: an Xbox racer on Windows and Mac](cases/en/i2kiselev-forza4-ai-static-recompilation.md)** · `2026-11-27` report; `2026-11-15` pinned docs — **AI-assisted static recompilation adds an Apple Silicon preview**, with contributor-reported M1 Max/M3 Free Play tests. Windows 5K at 102 fps is one PC's benchmark, not 5K at 240 fps or Mac performance. Own disc required; macOS 14 and some Mac features remain untested. Not built here. `In progress`
 5. **[Daytona USA 2: bring the arcade racer home](cases/en/daytona-usa2-power-edition-ai-native-port.md)** · `2026-11-29` introduction; `2026-11-28` release, Beijing dates — wanszai discloses **AI-assisted decompilation and a Windows/Xbox Series X native port**, with project-listed 4K, wheel support and LAN/online racing. Testing is private and project-reported; Xbox 360 is still planned. Own ROM required, not run here. `Unverified here`
-6. **[Capcom vs. SNK 2: matching code, then porting the game](cases/en/cvs2-naomi-dc-claude-decompilation-native-ports.md)** · `2026-11-26` report and pinned docs — gibletto discloses **Claude-assisted reconstruction of three arcade/Dreamcast programs**, with reported byte matches and five-platform ports. Disc assets and many SDK modules are reused; matching originals does not verify port visuals or sound. Network features remain unavailable. Docs read, no builds rerun. `Unverified here`
+6. **[Luigi's Mansion 2 HD: a Windows rebuild from your own files](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29` report and pinned docs — The developer credits **Claude Code with almost all programming and reversing**, under human direction and review. Story and solo ScareScraper are project-reported playable; 360 fps and 8K are settings, not benchmarks. Multiplayer and non-Windows platforms remain untested or unavailable. Not built here. `Beta`
 7. **[Elecbrakes: audit a trailer's Bluetooth brakes](cases/en/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19` researcher account; `2026-11-20` CVE record — Forck and McCarthy credit **Claude with bytecode analysis and research tooling**, then report tests on their own hardware. EB2/VM1 fixes are documented; older ELBC 2000 had no fix at publication. Static firmware analysis did not demonstrate malicious flashing. Not reproduced here. `Unverified here`
 8. **[rust-anything: rebuild Prettier without guessing its output](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22` report and pinned docs — Agents write Rust against recorded behavior. Updated project docs report **17,224 byte-identical runs, 15,861 fully in Rust**; the rest fall back. The earlier M4 benchmark's roughly 19× CLI gain includes process startup, versus 4.2× warmed in-process. Recording runs real side effects; use isolated copies. Not rerun here. `Unverified here`
 9. **[Winamp Enhancer: hear an old favorite on a Mac](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29` author thread — Richard Dingwall reports **Codex combining Ghidra with sample-by-sample DLL probes**, then rebuilding an Apple Silicon Audio Unit and menu-bar app. Ableton listening is author-reported, not a published DSP-equivalence test. Code remains private because it reuses original assets; not built or heard here. `Unverified here`
@@ -51,9 +51,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **590** |
-| [Hardware & interoperability](categories/en/hardware.md) | **787** |
-| [Applications & clients](categories/en/apps.md) | **1239** |
+| [Games & preservation](categories/en/games.md) | **596** |
+| [Hardware & interoperability](categories/en/hardware.md) | **790** |
+| [Applications & clients](categories/en/apps.md) | **1242** |
 | [Algorithms & feature recovery](categories/en/algorithms.md) | **385** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
