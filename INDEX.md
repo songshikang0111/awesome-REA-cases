@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **2987 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **2994 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（585）
+- [游戏与游戏保存](categories/games.md)（589）
 - [硬件与设备互通](categories/hardware.md)（784）
-- [应用与客户端](categories/apps.md)（1235）
-- [算法与功能重建](categories/algorithms.md)（383）
+- [应用与客户端](categories/apps.md)（1237）
+- [算法与功能重建](categories/algorithms.md)（384）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,10 @@
 
 ### 游戏与游戏保存
 
+- [Daytona USA 2：AI辅助反编译的街机赛车原生移植报告](cases/daytona-usa2-power-edition-ai-native-port.md) — wanszai的文档称通过AI辅助完整反编译，把SEGA街机赛车原生移植到Windows与Xbox Series X；0.0.16发布可查，4K、联机和方向盘能力为项目声明，未独立运行。 **[其他 AI 逆向 · 待验证]**
+- [Yang Liu的游戏逆向团队：自有B300、模型训练与专用harness](cases/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu报告团队边上线B300边做游戏逆向、自建引擎与Rust后端，另用Claude／Astra／Neon；给出自报token吞吐与下周目标，没有具名已重建游戏或测试。 **[其他 AI 逆向 · 进行中]**
+- [ChupathingyCE到PSP：Sheepdog01报告Claude中途拒绝Halo移植](cases/chupathingyce-halo-psp-claude-refusal-report.md) — Sheepdog01称正在把dtoxmilenko基于Halo CE Xbox反编译的ChupathingyCE移植到PSP，Claude将任务认作重建Halo后拒绝继续；未给构建或可玩证据。 **[其他 AI 逆向 · 进行中]**
+- [MW2浏览器构建：praneel称Claude辅助项目快就绪了](cases/praneel-mw2-browser-claude-build-report.md) — praneel在讨论Claude逆向协作时说MW2浏览器构建快完成，分享推理强度切换经验；没有可访问构建、源码或浏览器测试，不归到其他作者的MW2成果。 **[其他 AI 逆向 · 进行中]**
 - [GameCube游戏结合灵性书籍：felt的Gemini／Codex反编译项目](cases/felt-gamecube-gemini-codex-spiritual-book-project.md) — felt说正在反编译一款GameCube游戏，将其与灵性书籍结合，用Gemini与Codex投入大量Token；没给游戏名、书名或可玩产物。 **[其他 AI 逆向 · 进行中]**
 - [咸鱼之王自用版：玩家提出用AI尝试逆向以摆脱氪金](cases/xianyuzhiwang-ai-reverse-engineering-personal-play-idea.md) — 玩家说曾充值100多元后弃玩，考虑在AI时代逆向咸鱼之王供自己慢慢玩；只是idea，未给模型、实现或运行成果。 **[其他 AI 逆向 · 待验证]**
 - [Word Play被AI重建：新闻摘要转述Mark Brown的经历](cases/word-play-mark-brown-ai-recreation-secondary-report.md) — 一则称引自BBC的摘要说GMTK的Mark Brown看到自己的Word Play被重建；没有重建者、代码、模型、版本或行为对照。 **[其他 AI 逆向 · 待验证]**
@@ -517,7 +521,7 @@
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
 - [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](cases/battlefield-frostbite-ai-open-idea.md) — 读者猜想有人可能正在用 AI 逆向 Battlefield 或 Frostbite，以做玩家想要的游戏；没有项目证据。 **[其他 AI 逆向 · 待验证]**
-- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — GTA6移植自称之后又有209GB、黑屏闪音频与一周可玩传闻；Sinajet建议交AI解密后承认未做、不懂逆向，其他评论指出x86-64不等于Windows兼容。仍无已核可玩PC版。 **[其他 AI 逆向 · 待验证]**
+- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — GTA6社区移植传闻新增Discord着色器处理观察，以及私人Linux／Blackwell的8K240FPS宣称；没有具名构建、原始日志或性能验证，不与此前黑屏、60fps传闻拼成连续进度。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**
@@ -1401,6 +1405,8 @@
 
 ### 应用与客户端
 
+- [Seep Reverse Lab：分层反编译输出与知识检索的Agent权限审计工作台](cases/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep把二进制／APK分析、MCP、技能路由和知识库组合为客户端权限审计流程；固定README支持这些设计，60%／90%省token和8至20分钟均为项目口径，未独立测量。 **[其他 AI 逆向 · 相关项目]**
+- [GhidraGPT：单函数LLM解释、名字类型回写与有限审计](cases/ghidragpt-single-function-llm-rewrite-audit-plugin.md) — Mohamed Benchikh的GhidraGPT把单函数伪C交给十类LLM端点，可解释、回写名字／类型／注释与提示安全问题；没有跨函数分析，Audit不是证明，XOR保存密钥不是加密。 **[其他 AI 逆向 · 相关项目]**
 - [Winamp Enhancer回到Mac：Codex用DLL探针重建DSP与菜单栏应用](cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall报告Codex用Ghidra与32位Windows音频探针研究Enhancer，重建JUCE Audio Unit和Apple Silicon菜单栏程序；有作者试用叙述，无公开代码或误差数据。 **[其他 AI 逆向 · 待验证]**
 - [旧DOS exe到Zig：Jeffrey Haskovec报告Gemini Neon推进双平台重建](cases/haskovec-gemini-dos-exe-zig-macos-windows-rebuild.md) — Haskovec说Gemini 4 Neon正在研究旧DOS exe并用Zig重建macOS／Windows程序，推进此前Opus未解决的任务；未给软件名、代码或运行对照。 **[其他 AI 逆向 · 进行中]**
 - [Claude Code系统提示词与原始API：用harness对照检验行为限制的idea](cases/claude-code-harness-system-prompt-decompilation-comparison-idea.md) — 作者建议反编译Claude Code分析系统提示词，并请harris_p10对比官方harness与自定义原始API；未给样本、实验或结论。 **[其他 AI 逆向 · 待验证]**
@@ -2639,6 +2645,7 @@
 
 ### 算法与功能重建
 
+- [星际视觉参考片：Gemini拆镜、Claude校验与Colab三维底片的idea](cases/interstellar-style-video-gemini-claude-colab-rebuild-idea.md) — Leaf Yeah!对一段联想到星际穿越的视频提出分镜反推、三维重建运镜与video-to-video重绘路线，明确说是猜测；没有实际重建或原片制作证据。 **[其他 AI 逆向 · 待验证]**
 - [Magi-2与Seedance 2：读者对视频模型逆向和低价使用的转述](cases/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — 读者称Magi-2是逆向Seedance 2的视频模型，期待较低积分成本，并把Claude联接其他应用训练模型作背景；无项目方来源或等价验证。 **[其他 AI 逆向 · 待验证]**
 - [Neuron Scientist：播客介绍Agent给Qwen 3.6神经元标注功能](cases/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — Cognitive Revolution介绍与Curt Tigges的访谈，称Neuron Scientist为Qwen 3.6神经元标注功能，讨论稀疏性与对齐代价；未取得方法、数量或实验复核。 **[其他 AI 逆向 · 待验证]**
 - [产品视频拆成可复用元素：tonbi用Hermes编排本地音视频模型](cases/tonbi-hermes-product-video-element-reconstruction-workflow.md) — tonbi报告用Hermes Agent、技能、自制工具及本地视频／语音／音乐模型研究参考产品视频，尝试重建片段和视觉元素；明确仍不完善，无量化保真度。 **[其他 AI 逆向 · 进行中]**

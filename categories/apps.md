@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Seep Reverse Lab：分层反编译输出与知识检索的Agent权限审计工作台](../cases/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep把二进制／APK分析、MCP、技能路由和知识库组合为客户端权限审计流程；固定README支持这些设计，60%／90%省token和8至20分钟均为项目口径，未独立测量。 **[其他 AI 逆向 · 相关项目]**
+- [GhidraGPT：单函数LLM解释、名字类型回写与有限审计](../cases/ghidragpt-single-function-llm-rewrite-audit-plugin.md) — Mohamed Benchikh的GhidraGPT把单函数伪C交给十类LLM端点，可解释、回写名字／类型／注释与提示安全问题；没有跨函数分析，Audit不是证明，XOR保存密钥不是加密。 **[其他 AI 逆向 · 相关项目]**
 - [Winamp Enhancer回到Mac：Codex用DLL探针重建DSP与菜单栏应用](../cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall报告Codex用Ghidra与32位Windows音频探针研究Enhancer，重建JUCE Audio Unit和Apple Silicon菜单栏程序；有作者试用叙述，无公开代码或误差数据。 **[其他 AI 逆向 · 待验证]**
 - [旧DOS exe到Zig：Jeffrey Haskovec报告Gemini Neon推进双平台重建](../cases/haskovec-gemini-dos-exe-zig-macos-windows-rebuild.md) — Haskovec说Gemini 4 Neon正在研究旧DOS exe并用Zig重建macOS／Windows程序，推进此前Opus未解决的任务；未给软件名、代码或运行对照。 **[其他 AI 逆向 · 进行中]**
 - [Claude Code系统提示词与原始API：用harness对照检验行为限制的idea](../cases/claude-code-harness-system-prompt-decompilation-comparison-idea.md) — 作者建议反编译Claude Code分析系统提示词，并请harris_p10对比官方harness与自定义原始API；未给样本、实验或结论。 **[其他 AI 逆向 · 待验证]**

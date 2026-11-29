@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Daytona USA 2：AI辅助反编译的街机赛车原生移植报告](../cases/daytona-usa2-power-edition-ai-native-port.md) — wanszai的文档称通过AI辅助完整反编译，把SEGA街机赛车原生移植到Windows与Xbox Series X；0.0.16发布可查，4K、联机和方向盘能力为项目声明，未独立运行。 **[其他 AI 逆向 · 待验证]**
+- [Yang Liu的游戏逆向团队：自有B300、模型训练与专用harness](../cases/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu报告团队边上线B300边做游戏逆向、自建引擎与Rust后端，另用Claude／Astra／Neon；给出自报token吞吐与下周目标，没有具名已重建游戏或测试。 **[其他 AI 逆向 · 进行中]**
+- [ChupathingyCE到PSP：Sheepdog01报告Claude中途拒绝Halo移植](../cases/chupathingyce-halo-psp-claude-refusal-report.md) — Sheepdog01称正在把dtoxmilenko基于Halo CE Xbox反编译的ChupathingyCE移植到PSP，Claude将任务认作重建Halo后拒绝继续；未给构建或可玩证据。 **[其他 AI 逆向 · 进行中]**
+- [MW2浏览器构建：praneel称Claude辅助项目快就绪了](../cases/praneel-mw2-browser-claude-build-report.md) — praneel在讨论Claude逆向协作时说MW2浏览器构建快完成，分享推理强度切换经验；没有可访问构建、源码或浏览器测试，不归到其他作者的MW2成果。 **[其他 AI 逆向 · 进行中]**
 - [GameCube游戏结合灵性书籍：felt的Gemini／Codex反编译项目](../cases/felt-gamecube-gemini-codex-spiritual-book-project.md) — felt说正在反编译一款GameCube游戏，将其与灵性书籍结合，用Gemini与Codex投入大量Token；没给游戏名、书名或可玩产物。 **[其他 AI 逆向 · 进行中]**
 - [咸鱼之王自用版：玩家提出用AI尝试逆向以摆脱氪金](../cases/xianyuzhiwang-ai-reverse-engineering-personal-play-idea.md) — 玩家说曾充值100多元后弃玩，考虑在AI时代逆向咸鱼之王供自己慢慢玩；只是idea，未给模型、实现或运行成果。 **[其他 AI 逆向 · 待验证]**
 - [Word Play被AI重建：新闻摘要转述Mark Brown的经历](../cases/word-play-mark-brown-ai-recreation-secondary-report.md) — 一则称引自BBC的摘要说GMTK的Mark Brown看到自己的Word Play被重建；没有重建者、代码、模型、版本或行为对照。 **[其他 AI 逆向 · 待验证]**
@@ -493,7 +497,7 @@
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](../cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](../cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
 - [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](../cases/battlefield-frostbite-ai-open-idea.md) — 读者猜想有人可能正在用 AI 逆向 Battlefield 或 Frostbite，以做玩家想要的游戏；没有项目证据。 **[其他 AI 逆向 · 待验证]**
-- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](../cases/gta6-ai-decompile-prediction.md) — GTA6移植自称之后又有209GB、黑屏闪音频与一周可玩传闻；Sinajet建议交AI解密后承认未做、不懂逆向，其他评论指出x86-64不等于Windows兼容。仍无已核可玩PC版。 **[其他 AI 逆向 · 待验证]**
+- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](../cases/gta6-ai-decompile-prediction.md) — GTA6社区移植传闻新增Discord着色器处理观察，以及私人Linux／Blackwell的8K240FPS宣称；没有具名构建、原始日志或性能验证，不与此前黑屏、60fps传闻拼成连续进度。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](../cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](../cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](../cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**

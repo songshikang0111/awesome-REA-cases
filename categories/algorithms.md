@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [星际视觉参考片：Gemini拆镜、Claude校验与Colab三维底片的idea](../cases/interstellar-style-video-gemini-claude-colab-rebuild-idea.md) — Leaf Yeah!对一段联想到星际穿越的视频提出分镜反推、三维重建运镜与video-to-video重绘路线，明确说是猜测；没有实际重建或原片制作证据。 **[其他 AI 逆向 · 待验证]**
 - [Magi-2与Seedance 2：读者对视频模型逆向和低价使用的转述](../cases/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — 读者称Magi-2是逆向Seedance 2的视频模型，期待较低积分成本，并把Claude联接其他应用训练模型作背景；无项目方来源或等价验证。 **[其他 AI 逆向 · 待验证]**
 - [Neuron Scientist：播客介绍Agent给Qwen 3.6神经元标注功能](../cases/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — Cognitive Revolution介绍与Curt Tigges的访谈，称Neuron Scientist为Qwen 3.6神经元标注功能，讨论稀疏性与对齐代价；未取得方法、数量或实验复核。 **[其他 AI 逆向 · 待验证]**
 - [产品视频拆成可复用元素：tonbi用Hermes编排本地音视频模型](../cases/tonbi-hermes-product-video-element-reconstruction-workflow.md) — tonbi报告用Hermes Agent、技能、自制工具及本地视频／语音／音乐模型研究参考产品视频，尝试重建片段和视觉元素；明确仍不完善，无量化保真度。 **[其他 AI 逆向 · 进行中]**
