@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [公司加密狗采购：peak称第一次用REA逆向省下60万，未有核验材料](../cases/peak-rea-company-dongle-procurement-savings-claim.md) — peak自述首次使用REA研究加密狗，为公司省60万采购费；未说明软硬件、方法、币种、采购计算或授权，不作为已验证节省。 **[REA · 待验证]**
 - [Mac侧滚轮免拆修复：xqql.ai称AI找到刷写孔并指导接线刷固件](../cases/xqql-ai-mac-side-wheel-firmware-repair.md) — 侧滚轮无法在Mac使用，作者称AI发现小孔可免拆刷固件，选购14元多工具并指导接线刷写；设备型号、模型与固件来源未给。 **[其他 AI 逆向 · 待验证]**
 - [Mighty MP3开始逆向：QingYue考虑使用REA，尚无成果报告](../cases/mighty-mp3-rea-reversing-start-idea.md) — QingYue称开始研究自己花800元买的Mighty MP3，考虑使用REA；没有说明具体功能目标、已用AI工具或成功结果。 **[未确认使用 REA · 进行中]**
 - [Polyend Medusa 5.0.x：303称Codex／Astra推进自定义固件与音序器改进](../cases/303-polyend-medusa-codex-astra-firmware-project.md) — 303称Codex配Astra使Medusa固件运行，计划本周完成；同串列时钟分频、序列末加载、包络与LFO改进，尚无固件或测试记录。 **[其他 AI 逆向 · 进行中]**

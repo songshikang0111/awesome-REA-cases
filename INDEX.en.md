@@ -10,15 +10,15 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3019 entries**, organized by use case, without a Top-N or popularity threshold.
+**3027 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (596)
-- [Hardware and interoperability](categories/en/hardware.md) (792)
-- [Applications and clients](categories/en/apps.md) (1246)
+- [Games and preservation](categories/en/games.md) (599)
+- [Hardware and interoperability](categories/en/hardware.md) (793)
+- [Applications and clients](categories/en/apps.md) (1250)
 - [Algorithms and feature recovery](categories/en/algorithms.md) (385)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
@@ -28,6 +28,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [WorldBox performance reconstruction: MelvinShwuaner plans AI-assisted decompilation and recompilation](cases/en/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — Returning to WorldBox modding, the author plans AI-assisted decompilation/recompilation to address low performance. Models, source, bottleneck analysis and speed comparisons are absent. **[Other AI-assisted work · In progress]**
+- [A cow-shooter addition to Monsters Can Cook: its author relays a friend's four-minute AI decompilation/modification](cases/en/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev says a friend used AI to decompile this week's release Monsters Can Cook and add a cow-shooter mini-game in four minutes. No modified build or recording is supplied; the author objects rather than grants permission. **[Other AI-assisted work · Needs verification]**
+- [Can an IL2CPP demo resist AI? PotatoePet proposes a limited-scope decompilation test](cases/en/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — In a discussion of indie-demo copying and mod support, PotatoePet proposes trying AI decompilation on an IL2CPP game later this year. No game, model or result is supplied. **[Other AI-assisted work · Needs verification]**
 - [A secondary foxhound GTA6 PC update: reportedly mostly 30 fps during 20 minutes on a 4070 Super](cases/en/foxhound-gta6-claude-pc-4070super-secondary-report.md) — A candidate attributed to BBC reporting says foxhound and another team used Claude Code extensively, with a reported 20-minute drive mostly at 30 fps on a 4070 Super. The article, build and logs were not obtained. **[Other AI-assisted work · Needs verification]**
 - [LM2 Recomp: Claude Code-assisted static recompilation of Luigi's Mansion 2 HD for Windows](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md) — The developer credits Claude Code under human direction with almost all programming, reversing and documentation, reporting playable Windows story and solo ScareScraper modes. 360 fps and 8K are settings, not measured performance. **[Other AI-assisted work · In progress]**
 - [A 2005 RPG Maker XP Final Fantasy fangame: Petros says Claude brought it to mobile](cases/en/petros-2005-rpgmaker-xp-claude-mobile-fangame-revival.md) — Petros says his old RPG Maker XP fangame would no longer run; Claude-assisted decompilation reportedly restored mobile play and editing. Runtime, platform, code and compatibility checks are absent. **[Other AI-assisted work · Needs verification]**
@@ -627,6 +630,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Company dongle procurement: peak claims a first REA attempt saved 600,000, without verification materials](cases/en/peak-rea-company-dongle-procurement-savings-claim.md) — peak reports using REA on a dongle and saving the company 600,000 in procurement costs. Hardware/software, method, currency, calculation and authorization are unspecified; savings are unverified. **[REA · Needs verification]**
 - [A Mac side-wheel repair without disassembly: xqql.ai reports AI finding a flashing hole and guiding wiring](cases/en/xqql-ai-mac-side-wheel-firmware-repair.md) — With a side wheel unusable on a Mac, the author says AI found a hole for flashing without disassembly, selected a tool costing just over RMB14 and guided wiring and flashing. Device, model and firmware provenance are unspecified. **[Other AI-assisted work · Needs verification]**
 - [Starting to reverse-engineer a Mighty MP3 player: QingYue considers REA, with no result yet](cases/en/mighty-mp3-rea-reversing-start-idea.md) — QingYue says they have begun investigating a Mighty MP3 player bought for RMB800 and might use REA. Specific feature goals, AI tools already used and successful results are not given. **[REA use unconfirmed · In progress]**
 - [Polyend Medusa 5.0.x: 303 reports Codex/Astra progress on custom firmware and sequencer changes](cases/en/303-polyend-medusa-codex-astra-firmware-project.md) — 303 says Codex with Astra has the Medusa firmware running and plans to finish this week. The thread lists clock divisions, end-of-sequence loading, envelope and LFO changes, without firmware or test records. **[Other AI-assisted work · In progress]**
@@ -1422,6 +1426,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [fast-decomp: Dimitri Fourny credits weeks of Claude work for a Rust decompiler with a bounded Ghidra comparison](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md) — A Claude-assisted x86-64 PE/ELF decompiler reports 6.4-second OpenTTD exports versus 27 minutes. Ghidra had an 8GB cap and one decompiler thread there; Godot never completed. Neither universal speed nor semantic correctness is established. **[Other AI-assisted work · Analysis test]**
+- [An Antigravity desktop plugin: Baxiom reports a self-written patch and continued Gemini reversing refusals](cases/en/baxiom-antigravity-desktop-patch-gemini-refusal-report.md) — Baxiom reports patching Antigravity desktop with a self-written plugin: Gemini reportedly cooperated mid-month but now often refuses reversing. Plugin code and successful audit bypass are not established. **[Other AI-assisted work · In progress]**
+- [Hormozi's marketing funnel in Notion: Junior reports a self-hosted AI and reverse-research workflow](cases/en/junior-hormozi-funnel-notion-ai-research-workflow.md) — Junior reports a server with reversing tools and local video models, plus Hormozi's entire funnel in Notion. The page, specific AI steps and a rebuilt conversion system are not supplied. **[Other AI-assisted work · Needs verification]**
+- [TDCC Inference App privacy-audit idea: the vendor invites REA analysis of its client](cases/en/tdcc-inference-app-rea-privacy-audit-invitation.md) — Responding to privacy questions about its local-inference client, TDCC suggests REA or similar frameworks. No data collection is a vendor promise, not an executed audit or traffic report. **[REA · Needs verification]**
 - [Blender previz to English prompts: Abhishek reports Claude reconstruction with unresolved game-like visuals](cases/en/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur reports Claude deriving English prompts for SD 2.5 pro from Blender previz. Directly supplying character and object references still looked like a game; no reproducible comparison is supplied. **[Other AI-assisted work · Needs verification]**
 - [MetaTrader 5 protocol research: sattar reports three stalled Claude days, then progress with DeepSeek in a day for about $4](cases/en/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar describes researching direct MT5 server access: three unsuccessful days with Claude 5.5, then good results after a day prompting DeepSeek V4. Successful login and interface coverage are not explicitly established. **[Other AI-assisted work · In progress]**
 - [BlackPhoenix: DarkFibre reports a modified DSH orchestrator with three-model decisions for scoped reversing agents](cases/en/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — An internal workbench modifies Deepseek harness's Swarm Orchestrator, uses three models for go/no-go decisions and a director for forensic and reversing tasks. Two weeks of use and instant sandboxing are author claims. **[Other AI-assisted work · Related project]**

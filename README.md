@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3019 cases & projects
+# 3027 cases & projects
 
-**Latest case update:** November 29, 2026, 23:02 · **Last maintained:** November 30, 2026, 00:05 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case update:** November 30, 2026, 03:30 · **Last maintained:** November 30, 2026, 04:09 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,18 +22,18 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display, revive an arcade racer—or scan and print a broken toy part. Byte matches, interface checks, listening and physical-fit reports answer different questions; dates below identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, reopen a display, revive an arcade racer—or build a decompiler for agents. Byte matches, interface checks, listening and export-speed reports answer different questions; dates below identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
-3. **[FreeCAD: build an interface instead of clicking](cases/en/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26` author update and pinned study — **DeepSeek/REA exposes FreeCAD through MCP**; five tasks, three runs per setup reportedly pass every check. The 55× speed/35× token demo excludes 30–85-minute server builds, not a universal CAD speedup. Methods read, tests not rerun. `Analysis test`
-4. **[Forza Motorsport 4: an Xbox racer on Windows and Mac](cases/en/i2kiselev-forza4-ai-static-recompilation.md)** · `2026-11-27` report; `2026-11-15` pinned docs — **AI-assisted static recompilation adds an Apple Silicon preview**, with contributor-reported M1 Max/M3 Free Play tests. Windows 5K at 102 fps is one PC's benchmark, not 5K at 240 fps or Mac performance. Own disc required; macOS 14 and some Mac features remain untested. Not built here. `In progress`
-5. **[Daytona USA 2: bring the arcade racer home](cases/en/daytona-usa2-power-edition-ai-native-port.md)** · `2026-11-29` introduction; `2026-11-28` release, Beijing dates — wanszai discloses **AI-assisted decompilation and a Windows/Xbox Series X native port**, with project-listed 4K, wheel support and LAN/online racing. Testing is private and project-reported; Xbox 360 is still planned. Own ROM required, not run here. `Unverified here`
-6. **[Luigi's Mansion 2 HD: a Windows rebuild from your own files](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29` report and pinned docs — The developer credits **Claude Code with almost all programming and reversing**, under human direction and review. Story and solo ScareScraper are project-reported playable; 360 fps and 8K are settings, not benchmarks. Multiplayer and non-Windows platforms remain untested or unavailable. Not built here. `Beta`
-7. **[Elecbrakes: audit a trailer's Bluetooth brakes](cases/en/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19` researcher account; `2026-11-20` CVE record — Forck and McCarthy credit **Claude with bytecode analysis and research tooling**, then report tests on their own hardware. EB2/VM1 fixes are documented; older ELBC 2000 had no fix at publication. Static firmware analysis did not demonstrate malicious flashing. Not reproduced here. `Unverified here`
-8. **[rust-anything: rebuild Prettier without guessing its output](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22` report and pinned docs — Agents write Rust against recorded behavior. Updated project docs report **17,224 byte-identical runs, 15,861 fully in Rust**; the rest fall back. The earlier M4 benchmark's roughly 19× CLI gain includes process startup, versus 4.2× warmed in-process. Recording runs real side effects; use isolated copies. Not rerun here. `Unverified here`
-9. **[Winamp Enhancer: hear an old favorite on a Mac](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29` author thread — Richard Dingwall reports **Codex combining Ghidra with sample-by-sample DLL probes**, then rebuilding an Apple Silicon Audio Unit and menu-bar app. Ableton listening is author-reported, not a published DSP-equivalence test. Code remains private because it reuses original assets; not built or heard here. `Unverified here`
-10. **[A dental scanner repairs a toy](cases/en/shining-intraoral-scan-codex-toy-part-p1s-repair.md)** · `2026-11-29` author report — With no drawing, a parent scans the reassembled plastic part, has **Codex process the model and a P1S print a replacement**. It reportedly works when fitted back; no files, dimensional checks or durability tests are supplied. Not printed here. `Unverified here`
+3. **[fast-decomp: build a decompiler for agents](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30` author report and pinned docs — Dimitri Fourny credits weeks of **Claude work on a Rust x86-64 decompiler**. Project tests report OpenTTD exports in **6.4 seconds versus 27 minutes**, but Ghidra ran with one decompiler thread and an 8GB cap; Godot never completed. Pseudocode is not recompilable source. Methods read, not rerun. `Analysis test`
+4. **[FreeCAD: build an interface instead of clicking](cases/en/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26` author update and pinned study — **DeepSeek/REA exposes FreeCAD through MCP**; five tasks, three runs per setup reportedly pass every check. The 55× speed/35× token demo excludes 30–85-minute server builds, not a universal CAD speedup. Methods read, tests not rerun. `Analysis test`
+5. **[Forza Motorsport 4: an Xbox racer on Windows and Mac](cases/en/i2kiselev-forza4-ai-static-recompilation.md)** · `2026-11-27` report; `2026-11-15` pinned docs — **AI-assisted static recompilation adds an Apple Silicon preview**, with contributor-reported M1 Max/M3 Free Play tests. Windows 5K at 102 fps is one PC's benchmark, not 5K at 240 fps or Mac performance. Own disc required; macOS 14 and some Mac features remain untested. Not built here. `In progress`
+6. **[Daytona USA 2: bring the arcade racer home](cases/en/daytona-usa2-power-edition-ai-native-port.md)** · `2026-11-29` introduction; `2026-11-28` release, Beijing dates — wanszai discloses **AI-assisted decompilation and a Windows/Xbox Series X native port**, with project-listed 4K, wheel support and LAN/online racing. Testing is private and project-reported; Xbox 360 is still planned. Own ROM required, not run here. `Unverified here`
+7. **[Luigi's Mansion 2 HD: a Windows rebuild from your own files](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29` report and pinned docs — The developer credits **Claude Code with almost all programming and reversing**, under human direction and review. Story and solo ScareScraper are project-reported playable; 360 fps and 8K are settings, not benchmarks. Multiplayer and non-Windows platforms remain untested or unavailable. Not built here. `Beta`
+8. **[Elecbrakes: audit a trailer's Bluetooth brakes](cases/en/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19` researcher account; `2026-11-20` CVE record — Forck and McCarthy credit **Claude with bytecode analysis and research tooling**, then report tests on their own hardware. EB2/VM1 fixes are documented; older ELBC 2000 had no fix at publication. Static firmware analysis did not demonstrate malicious flashing. Not reproduced here. `Unverified here`
+9. **[rust-anything: rebuild Prettier without guessing its output](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22` report and pinned docs — Agents write Rust against recorded behavior. Updated project docs report **17,224 byte-identical runs, 15,861 fully in Rust**; the rest fall back. The earlier M4 benchmark's roughly 19× CLI gain includes process startup, versus 4.2× warmed in-process. Recording runs real side effects; use isolated copies. Not rerun here. `Unverified here`
+10. **[Winamp Enhancer: hear an old favorite on a Mac](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29` author thread — Richard Dingwall reports **Codex combining Ghidra with sample-by-sample DLL probes**, then rebuilding an Apple Silicon Audio Unit and menu-bar app. Ableton listening is author-reported, not a published DSP-equivalence test. Code remains private because it reuses original assets; not built or heard here. `Unverified here`
 
 ## Classic cases
 
@@ -51,9 +51,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **596** |
-| [Hardware & interoperability](categories/en/hardware.md) | **792** |
-| [Applications & clients](categories/en/apps.md) | **1246** |
+| [Games & preservation](categories/en/games.md) | **599** |
+| [Hardware & interoperability](categories/en/hardware.md) | **793** |
+| [Applications & clients](categories/en/apps.md) | **1250** |
 | [Algorithms & feature recovery](categories/en/algorithms.md) | **385** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)

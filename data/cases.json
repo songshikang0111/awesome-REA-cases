@@ -1,5 +1,142 @@
 [
   {
+    "id":"fast-decomp-claude-rust-x86-64-decompiler-benchmark",
+    "title":"fast-decomp：Dimitri Fourny称Claude数周构建Rust反编译器，公开受限Ghidra对照",
+    "category":"apps", "rea":"other-ai", "status":"analysis-test",
+    "summary":"Claude辅助构建x86-64 PE／ELF反编译器，项目报告OpenTTD导出6.4秒对27分钟；Ghidra受8GB限制且该项单线程，Godot无完成结果，非普遍速度或语义保证。",
+    "description":"2026年11月30日01:28:53（北京时间），Dimitri Fourny（@DimitriFourny）说让Claude在VPS上工作数周，得到Rust实现的fast-decomp，称比Ghidra快200至500倍，OpenTTD约6秒对27分钟，133MB Godot编辑器28秒而Ghidra六个半小时没产出。目标是把大程序的函数变成可搜索、注释的类C伪代码，便于人或Agent研究，不是声称重建出可编译原源码或游戏移植。\n\n补查链接实体确认DimitriFourny/fast-decomp，静态阅读固定提交b64727aded1f6bcd60d866de425a349978522f7b（11月30日00:55:37北京时间）的README及基准方法、结果与限制。此为候选前已有项目文档，基准记录的Ghidra测试在11月24日，fast-decomp在11月25日重测，不是本窗口的新实验。项目为实验性x86-64 PE／ELF静态反编译器，支持CLI、常驻JSON会话和MCP；可保存名字、类型与注释，通过RTTI、虚表和程序字符串推测C++结构，推断标作likely，未理解的操作显示unknown。输出是伪代码而非可重编译源码；不支持其他架构反编译，x87、MMX和AVX-512等有明确缺口。MIT为文档声明，依赖及运行库资料另有条款；本次未单独审许可全文。\n\n基准比较同一批去符号文件：六核、11GB的Haswell代虚拟机，Ghidra 12.2的导入、自动分析与全函数反编译，对比fast-decomp export。文档列OpenTTD 14.1为6.4秒对1637秒，快方112712个函数有文本，Ghidra44851个有文本且6个超时；两边函数发现口径不等，不能将数量等同正确率。Ghidra运行受8GB cgroup限制，OpenTTD多线程超限后只以一个反编译线程完成；fast-decomp使用六线程及6GB上限。Godot一轮内存超限，另一轮分析6小时28分钟后内部错误，所以没有完成结果，不能由28秒对失败时长算通用倍数。README另列不写文件的bench结果：OpenTTD3.9秒、Godot22.6秒；不与导出时间混用。\n\n项目承认测试程序也是开发调参语料、小样本审读和另一个模型的盲评不是独立人工复现。基准曾在全部检查通过时发现错误语句，后续报告修复；README仍称MSVC C++样本中约十分之一文本有错误，多为调用参数。自报29个二进制862105函数的随机selfcheck无失败也不是形式证明。Ghidra在架构广度、GUI、调试、部分类型和文本可读性上仍有优势。这里只核对原帖、文档与方法，没有构建、安装、执行目标或重跑基准；分析测试状态不表示独立验证。",
+    "sources":[
+      {"label":"Dimitri Fourny报告Claude构建与速度比较，2026-11-30 01:28:53北京时间","url":"https://x.com/i/status/2127092446010151215"},
+      {"label":"固定项目README，提交于2026-11-30 00:55:37北京时间，补充静态材料","url":"https://github.com/DimitriFourny/fast-decomp/blob/b64727aded1f6bcd60d866de425a349978522f7b/README.md"},
+      {"label":"同提交基准文档：11月24／25日方法、失败与比较限制","url":"https://github.com/DimitriFourny/fast-decomp/blob/b64727aded1f6bcd60d866de425a349978522f7b/docs/BENCHMARK.md"}
+    ],
+    "snapshot_date":"2026-11-30",
+    "metadata":["2026-11-30候选封存：4赞、208浏览、0转发、0回复；数周是作者描述的运行跨度，不是人工工时，性能均为项目自测。"],
+    "en":{
+      "title":"fast-decomp: Dimitri Fourny credits weeks of Claude work for a Rust decompiler with a bounded Ghidra comparison",
+      "summary":"A Claude-assisted x86-64 PE/ELF decompiler reports 6.4-second OpenTTD exports versus 27 minutes. Ghidra had an 8GB cap and one decompiler thread there; Godot never completed. Neither universal speed nor semantic correctness is established.",
+      "description":"At 01:28:53 Beijing time on November 30, 2026, Dimitri Fourny (@DimitriFourny) says weeks of Claude work on a VPS produced fast-decomp in Rust. He claims 200–500 times Ghidra's speed, about six seconds versus 27 minutes on OpenTTD, and 28 seconds on the 133MB Godot editor where Ghidra produced nothing after six and a half hours. The goal is searchable, annotatable C-like function pseudocode for people or agents studying large programs, not recovered recompilable original source or a game port.\n\nLink entities identify DimitriFourny/fast-decomp. Supplementary static reading covered README and benchmark methods, results and caveats at b64727aded1f6bcd60d866de425a349978522f7b, committed at 00:55:37 Beijing time on November 30. These documents predate the candidate; their Ghidra tests were run November 24 and fast-decomp was remeasured November 25, not new experiments in this window. The experimental x86-64 PE/ELF static decompiler offers CLI, persistent JSON sessions and MCP. It stores names, types and comments, infers C++ structure from RTTI, vtables and program strings, marks guesses likely and prints unknown operations explicitly. Output is pseudocode, not recompilable source. Other architectures are not decompiled, with explicit x87, MMX and AVX-512 gaps. MIT is the documentation's license statement, with separate dependency/runtime-data terms; the license text was not separately audited here.\n\nThe benchmark compares the same stripped files on a six-core, 11GB Haswell-generation VM: Ghidra 12.2 import, auto-analysis and decompile-all versus fast-decomp export. OpenTTD 14.1 is documented at 6.4 versus 1,637 seconds, with text for 112,712 functions from fast-decomp and 44,851 from Ghidra plus six timeouts. Different function-discovery counts are not correctness scores. Ghidra ran in an 8GB cgroup; OpenTTD finished with only one decompiler thread after multithreaded runs exceeded the cap. fast-decomp used six threads and a 6GB cap. One Godot run exceeded memory; another ended in an internal error after six hours 28 minutes of analysis. There is no completed Ghidra result, so 28 seconds versus the failed duration is not a general speed ratio. README separately lists bench timings without file writing: 3.9 seconds for OpenTTD and 22.6 for Godot. These are not export timings.\n\nThe project acknowledges that the inputs were also development/tuning data; small-sample readings and another model's blind reviews are not independent human reproduction. The benchmark found wrong statements even while all checks passed and reports subsequent fixes. README still reports errors in about one in ten MSVC C++ sample texts, mostly call arguments. Reported random selfchecks without failures across 29 binaries and 862,105 functions are not formal proof. Ghidra remains ahead in architecture breadth, GUI, debugging and some typing/readability. This collection checked the post, documentation and method only; it did not build, install, execute targets or rerun benchmarks. Analysis-test status does not imply independent validation.",
+      "metadata":["Sealed candidate on November 30, 2026: 4 likes, 208 views, 0 reposts, 0 replies. Weeks describes the author's elapsed run span, not human work hours; performance is project-measured."],
+      "source_labels":["Dimitri Fourny on Claude development and speed comparisons, November 30, 2026 at 01:28:53 Beijing time","Pinned project README, committed November 30, 2026 at 00:55:37 Beijing time; supplementary static evidence","Benchmark at the same commit: November 24/25 methods, failures and comparison limits"]
+    }
+  },
+  {
+    "id":"baxiom-antigravity-desktop-patch-gemini-refusal-report",
+    "title":"Antigravity桌面插件：白极熊称自写patch后Gemini逆向仍频繁拒绝",
+    "category":"apps", "rea":"other-ai", "status":"in-progress",
+    "summary":"白极熊报告自写插件patch Antigravity desktop，称月中Gemini能做逆向、现在频繁拒绝，询问审计机制；没有插件代码或绕过成功证据。",
+    "description":"2026年11月30日00:22:00（北京时间），白极熊 | Baxiom（@BaxiomAi）报告Gemini最近不愿做逆向。他说自己写过插件patch反重力desktop，即Antigravity桌面端，月中基本能按要求工作，如今常以安全规定拒绝。背景是用户希望继续进行逆向任务，并认为审计消耗Token和时间。\n\n作者主要询问是否有安全的办法处理当前讨论的审计机制。没有给逆向任务的具体目标、插件名、代码、补丁位置、模型版本、拒绝提示全文或运行记录，不能推断是插件改变了审核、Google何时调整服务，更不能写成已绕过安全机制或节省了多少Token。也未明确说明Gemini是否编写了插件。\n\n补取确认署名与原文，作为Antigravity本地修改及Gemini逆向受阻的进行中报告收录；插件已存在和月中可用都是作者自述。未运行插件、修改客户端或测试绕过，不提供规避步骤，REA未提。",
+    "sources":[{"label":"白极熊的Antigravity插件与Gemini拒绝自述，2026-11-30 00:22:00北京时间","url":"https://x.com/i/status/2127075614247043135"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：1赞、288浏览、0转发、0回复；未给Token或时间测量。"],
+    "en":{
+      "title":"An Antigravity desktop plugin: Baxiom reports a self-written patch and continued Gemini reversing refusals",
+      "summary":"Baxiom reports patching Antigravity desktop with a self-written plugin: Gemini reportedly cooperated mid-month but now often refuses reversing. Plugin code and successful audit bypass are not established.",
+      "description":"At 00:22:00 Beijing time on November 30, 2026, 白极熊 | Baxiom (@BaxiomAi) reports Gemini becoming reluctant to perform reverse engineering. They say they wrote a plugin to patch Antigravity desktop, which largely followed requests mid-month but now often cites safety rules and refuses. The user wants to continue reversing tasks and regards auditing as a token/time cost.\n\nThe post mainly asks for a safe way to address the currently discussed auditing mechanism. It supplies no specific reversing target, plugin name, code, patch location, model version, full refusal text or logs. It does not establish that the plugin changed review behavior, when Google changed its service, a successful safety bypass or any measured token savings. It also does not explicitly say Gemini wrote the plugin.\n\nRetrieval confirmed attribution and wording. Included as an in-progress account of local Antigravity modification and Gemini reversing refusals; plugin existence and mid-month usability remain author reports. This collection ran no plugin, modified no client and tested no bypass, and supplies no evasion instructions. REA is unmentioned.",
+      "metadata":["Sealed candidate on November 30, 2026: 1 like, 288 views, 0 reposts, 0 replies; no token or time measurements."],
+      "source_labels":["Baxiom on an Antigravity plugin and Gemini refusals, November 30, 2026 at 00:22:00 Beijing time"]
+    }
+  },
+  {
+    "id":"peak-rea-company-dongle-procurement-savings-claim",
+    "title":"公司加密狗采购：peak称第一次用REA逆向省下60万，未有核验材料",
+    "category":"hardware", "rea":"REA", "status":"unverified",
+    "summary":"peak自述首次使用REA研究加密狗，为公司省60万采购费；未说明软硬件、方法、币种、采购计算或授权，不作为已验证节省。",
+    "description":"2026年11月30日01:02:54（北京时间），peak（@1nhkjltx）称第一次用REA做逆向就为公司省下60万加密狗采购费。加密狗通常是随软件授权使用的硬件设备；帖子没有说具体厂商、设备、软件或协议，不能推定采用模拟、补丁还是别的方法。\n\n作者主要讲述未经安排利用休息时间研究、申请奖金遭拒的经历。他明确将REA与采购场景联系，但没有公开实现、测试、报价、账单或节省计算，60万也未注明币种。不把自述升级为已证实破解、授权替代、合法使用或财务收益，不补写工时。\n\n补取确认署名和文字；未研究目标程序、执行代码或读取公司资料。以unverified保留有具体背景的使用报告，而非采购或绕授权建议。",
+    "sources":[{"label":"peak报告REA与加密狗采购节省，2026-11-30 01:02:54北京时间","url":"https://x.com/i/status/2127085907740389559"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：12赞、929浏览、2转发、10回复；60万为作者自述且未注明币种。"],
+    "en":{
+      "title":"Company dongle procurement: peak claims a first REA attempt saved 600,000, without verification materials",
+      "summary":"peak reports using REA on a dongle and saving the company 600,000 in procurement costs. Hardware/software, method, currency, calculation and authorization are unspecified; savings are unverified.",
+      "description":"At 01:02:54 Beijing time on November 30, 2026, peak (@1nhkjltx) says a first use of REA for reversing saved the company 600,000 in dongle purchases. Dongles are commonly hardware associated with software licensing. The post names no vendor, device, software or protocol, so emulation, patching or any other method is not inferred.\n\nThe author mainly describes researching during personal time without being assigned the task and being refused a requested bonus. REA is explicitly connected to procurement, but there is no implementation, test, quotation, bill or savings calculation, and no currency is specified for 600,000. The account is not upgraded to verified cracking, license replacement, lawful use or financial benefit, and work hours are not invented.\n\nRetrieval confirmed attribution and wording. This collection researched no target program, ran no code and accessed no company material. Included as an unverified use report with concrete background, not procurement or license-circumvention advice.",
+      "metadata":["Sealed candidate on November 30, 2026: 12 likes, 929 views, 2 reposts, 10 replies. The 600,000 is author-reported with no stated currency."],
+      "source_labels":["peak reports REA and dongle-procurement savings, November 30, 2026 at 01:02:54 Beijing time"]
+    }
+  },
+  {
+    "id":"junior-hormozi-funnel-notion-ai-research-workflow",
+    "title":"Hormozi营销漏斗到Notion：Junior的自建AI与逆向研究工作流自述",
+    "category":"apps", "rea":"other-ai", "status":"unverified",
+    "summary":"Junior称自建逆向工具与本地视频模型服务器，并把Hormozi整套漏斗放入Notion；未给页面、具体AI步骤或已重建转化系统的证据。",
+    "description":"2026年11月30日01:45:28（北京时间），Junior（@Bldinsilence）在营销工程项目讨论中说，程序化SEO是自己最早尝试vibe code的项目，并称以爱好者身份玩AI、却像前沿实验室那样运营。他描述自有服务器部署逆向工具和本地视频模型，举例说Hormozi的整套漏斗已经放在一个Notion页面。这里漏斗指吸引受众到转化的营销路径，不是二进制反编译。\n\n补读原串，父帖是11月28日的十二项营销工程建议，提问者追问他已经做了哪些项目；这里只用它解释11月30日候选的回答背景，不把整份清单当Junior已完成的工作。具体可保留的是其AI／逆向工具环境与Hormozi漏斗整理自述，不推断每个页面都由AI采集、恢复了全部自动化或已经带来流量、收入和转化提升。\n\n没有取得Notion页、原漏斗入口、提示词、模型名、工具清单、运行记录或重建对照。AI如何参与漏斗拆解没有明确步骤，按宽口径工作流报告保留unverified；与Mark Quadros的Hormozi内容生产体系案例并非同一作者或已证实同一项目。本合集未访问私人页面、运行工具或验证完整性，REA未提。",
+    "sources":[{"label":"Junior的AI服务器与Hormozi漏斗整理自述，2026-11-30 01:45:28北京时间","url":"https://x.com/i/status/2127096621892559056"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、8浏览、0转发、0回复；不以父帖互动量替代该使用报告。"],
+    "en":{
+      "title":"Hormozi's marketing funnel in Notion: Junior reports a self-hosted AI and reverse-research workflow",
+      "summary":"Junior reports a server with reversing tools and local video models, plus Hormozi's entire funnel in Notion. The page, specific AI steps and a rebuilt conversion system are not supplied.",
+      "description":"At 01:45:28 Beijing time on November 30, 2026, Junior (@Bldinsilence) replies in a marketing-engineering discussion that programmatic SEO was an early vibe-coding project. They describe playing with AI as a hobbyist while operating like a frontier lab, with their own server hosting reversing tools and local video models. Their concrete example is having Hormozi's entire funnel on a Notion page. A funnel here is the marketing path from attracting an audience to conversion, not binary decompilation.\n\nSupplementary thread reading shows a November 28 parent listing twelve marketing-engineering suggestions and a follow-up asking which projects Junior had built. This only explains the November 30 candidate's context; the full list is not treated as completed work. The preserved claim concerns their AI/reversing environment and a documented Hormozi funnel, not AI collection of every page, recovery of all automation or improved traffic, revenue or conversion.\n\nNo Notion page, original funnel entry point, prompts, model name, tool list, logs or reconstruction comparison was obtained. How AI participated in funnel analysis lacks explicit steps, so this is included as an unverified broad-scope workflow report. It is not the same author as Mark Quadros's Hormozi content-production case and no common project is established. This collection accessed no private page, ran no tools and verified no completeness; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 8 views, 0 reposts, 0 replies. Parent-post engagement is not substituted for this use report."],
+      "source_labels":["Junior reports an AI server and documenting Hormozi's funnel, November 30, 2026 at 01:45:28 Beijing time"]
+    }
+  },
+  {
+    "id":"tdcc-inference-app-rea-privacy-audit-invitation",
+    "title":"TDCC Inference App隐私审计idea：厂商邀请用REA分析客户端",
+    "category":"apps", "rea":"REA", "status":"unverified",
+    "summary":"回应本地推理客户端的隐私疑问，TDCC建议用REA等框架检查应用；不收集数据是厂商承诺，没有已执行审计或流量报告。",
+    "description":"2026年11月30日02:38:19（北京时间），The Decentralized Compute Company（@computecompany）回应用户对聊天隐私的疑问，建议尝试reverse engineer anything／类似框架分析其应用，并称不收集任何内容。具体目标是TDCC Inference App的客户端行为，问题是本地推理和不外传的声明能否由检查程序来验证；这里记录的是审计邀请idea，不是已经完成的隐私审计。\n\n补读原串：发布帖在11月29日20:48:54介绍本机推理应用，声称无账号、无API账单、离线私聊和单4090约250 tok/s；11月30日02:37:04回复称基于Strata、优化CUDA等内核，不发送提示或输出到服务器。上述都是厂商说明，仅作为候选建议的背景，不构成速度、离线性、无日志或隐私保证。未来共享闲置算力赚钱也只是计划，不是已实现功能或本条逆向结果。\n\n没有审计者、客户端版本、代码、网络捕获、工具调用或检查报告。补取确认发帖者和上下文，本合集未下载或运行客户端、测试网络或连接其服务。REA标注指明确建议的研究工具而不是已确认运行，状态unverified。",
+    "sources":[
+      {"label":"TDCC建议以REA分析应用，2026-11-30 02:38:19北京时间","url":"https://x.com/i/status/2127109922123059497"},
+      {"label":"补充上文：TDCC本地推理应用介绍，2026-11-29 20:48:54北京时间","url":"https://x.com/i/status/2127021987528585224"},
+      {"label":"补充上文：厂商关于Strata、内核与隐私的说明，2026-11-30 02:37:04北京时间","url":"https://x.com/i/status/2127109604916019287"}
+    ],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：4赞、16浏览、0转发、0回复；厂商声明未由合集核验。"],
+    "en":{
+      "title":"TDCC Inference App privacy-audit idea: the vendor invites REA analysis of its client",
+      "summary":"Responding to privacy questions about its local-inference client, TDCC suggests REA or similar frameworks. No data collection is a vendor promise, not an executed audit or traffic report.",
+      "description":"At 02:38:19 Beijing time on November 30, 2026, The Decentralized Compute Company (@computecompany) responds to chat-privacy questions by suggesting reverse engineer anything or similar frameworks to analyze its app, claiming it never collects anything. The concrete target is TDCC Inference App client behavior: can inspecting the program validate local-inference and no-exfiltration claims? This is an audit-invitation idea, not a completed privacy audit.\n\nSupplementary thread reading shows a launch post at 20:48:54 Beijing time on November 29 describing local inference with no account/API bill, offline private chat and about 250 tok/s on one 4090. A November 30 reply at 02:37:04 says it builds on Strata with optimized CUDA and other kernels and does not send prompts or outputs to servers. These are vendor statements explaining the candidate suggestion, not speed, offline-operation, no-log or privacy guarantees. Future earnings from sharing idle compute are also a plan, not an implemented feature or reversing result here.\n\nNo auditor, client version, code, network capture, tool call or inspection report is supplied. Retrieval confirmed attribution and context. This collection downloaded or ran no client, tested no network behavior and connected to no service. The REA label identifies the explicitly suggested tool, not confirmed execution. Status remains unverified.",
+      "metadata":["Sealed candidate on November 30, 2026: 4 likes, 16 views, 0 reposts, 0 replies. Vendor promises were not verified by this collection."],
+      "source_labels":["TDCC suggests REA analysis of its app, November 30, 2026 at 02:38:19 Beijing time","Supplementary parent: TDCC introduces its local-inference app, November 29, 2026 at 20:48:54 Beijing time","Supplementary parent: vendor statements on Strata, kernels and privacy, November 30, 2026 at 02:37:04 Beijing time"]
+    }
+  },
+  {
+    "id":"melvinshwuaner-worldbox-ai-decompile-performance-project",
+    "title":"WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译",
+    "category":"games", "rea":"other-ai", "status":"in-progress",
+    "summary":"作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。",
+    "description":"2026年11月30日02:44:24（北京时间），MelvinShwuaner（@MelvinShwuaner）说重新开始WorldBox mod开发。WorldBox是一款沙盒世界模拟游戏，作者不满低性能，计划借AI把游戏反编译，再重编译成高度优化版本；这为研究已有游戏行为和性能提供具体目标。\n\n原文使用将来时，说会投入项目；没有说明已经完成反编译或确定瓶颈，也没有引擎版本、AI模型、方法、源码、可编译构建、硬件、帧率或同场景测试。高度优化是目标，不是实测结果，不能写成已取得提速或完整保真重建。\n\n补取确认署名、文字和视频附件存在，未观看附件或运行游戏，附件本身不证明性能。保留in-progress，不将作者猜测开发者不喜欢自己当作厂商立场或授权，REA未提。",
+    "sources":[{"label":"MelvinShwuaner的WorldBox AI反编译与优化计划，2026-11-30 02:44:24北京时间","url":"https://x.com/i/status/2127111450212901093"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：2赞、34浏览、0转发、2回复；没有帧率测量。"],
+    "en":{
+      "title":"WorldBox performance reconstruction: MelvinShwuaner plans AI-assisted decompilation and recompilation",
+      "summary":"Returning to WorldBox modding, the author plans AI-assisted decompilation/recompilation to address low performance. Models, source, bottleneck analysis and speed comparisons are absent.",
+      "description":"At 02:44:24 Beijing time on November 30, 2026, MelvinShwuaner (@MelvinShwuaner) says they are returning to WorldBox modding. WorldBox is a sandbox world-simulation game. Dissatisfied with low performance, they plan to use AI to decompile and recompile it into a highly optimized version, providing a concrete existing-game behavior/performance research target.\n\nThe post uses future tense, saying the author will work on the project. It does not establish completed decompilation or an identified bottleneck, and supplies no engine version, AI model, method, source, compilable build, hardware, frame rate or matched-scene test. Highly optimized describes an objective, not a measurement; a speedup or fully faithful rebuild is not established.\n\nRetrieval confirmed attribution, wording and a video attachment. The attachment was not watched and the game was not run; its existence alone does not demonstrate performance. Retained as in-progress. The author's guess that developers dislike them is not treated as a vendor position or authorization. REA is unmentioned.",
+      "metadata":["Sealed candidate on November 30, 2026: 2 likes, 34 views, 0 reposts, 2 replies; no frame-rate measurement."],
+      "source_labels":["MelvinShwuaner's WorldBox AI-decompilation and optimization plan, November 30, 2026 at 02:44:24 Beijing time"]
+    }
+  },
+  {
+    "id":"monsters-can-cook-ai-decompile-cow-shooter-report",
+    "title":"Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改",
+    "category":"games", "rea":"other-ai", "status":"unverified",
+    "summary":"pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。",
+    "description":"2026年11月30日02:51:51（北京时间），pfrrr gamedev（@devpfrrr）说本周发布了自己的Monsters Can Cook，朋友一直建议在游戏开发中使用AI。其中一位朋友据称用AI反编译这款游戏，并在四分钟内加入cows shooter小游戏。目标是已存在的作者游戏，操作是反编译后添加不同玩法，不是重新创造原游戏创意或已证明完整源码恢复。\n\n这是游戏作者转述朋友的操作，没有朋友署名、模型、引擎、工具、改动源码、构建、录像或计时边界，四分钟仅为自述，不能推成完整开发工时、可普遍复现效率或等价重编译结果。\n\n作者借此询问创意、设计、规划、沟通、营销与反馈的价值，并表示自己也能改别人的游戏但不会这样做，希望他人也不要。这不是授权声明或鼓励复制。补取仅确认署名与文字，本合集未下载游戏、查看改版或执行代码，保留unverified，REA未提。",
+    "sources":[{"label":"pfrrr gamedev转述朋友AI修改Monsters Can Cook，2026-11-30 02:51:51北京时间","url":"https://x.com/i/status/2127113326094069810"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、13浏览、0转发、0回复；四分钟为原作者转述，未经计时核验。"],
+    "en":{
+      "title":"A cow-shooter addition to Monsters Can Cook: its author relays a friend's four-minute AI decompilation/modification",
+      "summary":"pfrrr gamedev says a friend used AI to decompile this week's release Monsters Can Cook and add a cow-shooter mini-game in four minutes. No modified build or recording is supplied; the author objects rather than grants permission.",
+      "description":"At 02:51:51 Beijing time on November 30, 2026, pfrrr gamedev (@devpfrrr) says they released Monsters Can Cook that week and friends keep recommending AI for game development. One friend reportedly used AI to decompile it and add a cows-shooter mini-game in four minutes. The target is an existing authored game and the operation is adding different gameplay after decompilation, not independently creating the original idea or demonstrating full original-source recovery.\n\nThis is the game author's account of a friend's work, without the friend's identity, model, engine, tools, modified source, build, recording or timing boundaries. Four minutes is a reported figure, not total development work, generally reproducible efficiency or verified equivalent recompilation.\n\nThe author uses the incident to ask about the value of ideas, design, planning, communication, marketing and feedback, saying they could modify others' games but choose not to and hope others refrain too. This is not permission or encouragement to copy. Retrieval confirmed attribution and text only. This collection downloaded no game, inspected no modified build and executed no code. Status remains unverified; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 13 views, 0 reposts, 0 replies. Four minutes is relayed by the original author, not independently timed."],
+      "source_labels":["pfrrr gamedev relays a friend's AI modification of Monsters Can Cook, November 30, 2026 at 02:51:51 Beijing time"]
+    }
+  },
+  {
+    "id":"potatoepet-il2cpp-demo-ai-decompilation-test-idea",
+    "title":"IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试",
+    "category":"games", "rea":"other-ai", "status":"unverified",
+    "summary":"讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。",
+    "description":"2026年11月30日03:30:14（北京时间），Altaïr ibn la'Potatoe Pet（@PotatoePet）说demo可以使用IL2CPP，但怀疑面对AI反编译它是否还有很大作用，尤其任务范围有限时；他可能在今年晚些时候找一款IL2CPP游戏试试。IL2CPP是Unity把中间语言转为C++再编译到原生代码的方式，常被开发者用来提高直接阅读代码的门槛，这里不代表已不可逆或已被AI自动攻破。\n\n补读作者串，11月29日Rosyaev列出保护demo的建议，包括版权登记、开发日志、临近发布才发demo、移除完整游戏专属资产及IL2CPP／混淆；候选前一回复担心IL2CPP会排斥mod作者。这里只用于解释这项idea要探索的防护与可修改性取舍，不把父帖全部建议当作候选自己的实施，也不把99% modder损失的说法当统计事实。\n\n未给游戏名、目标函数、模型、提示、工具、合法取得的构建、执行记录或验证指标；仍是具体研究方向而非完成反编译、恢复源码或证实保护无用。补取确认署名与全文，状态unverified，本合集未运行游戏或测试防护，REA未提。",
+    "sources":[{"label":"PotatoePet计划AI研究IL2CPP游戏，2026-11-30 03:30:14北京时间","url":"https://x.com/i/status/2127122984024601061"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、5浏览、0转发、0回复；未有实验数据。"],
+    "en":{
+      "title":"Can an IL2CPP demo resist AI? PotatoePet proposes a limited-scope decompilation test",
+      "summary":"In a discussion of indie-demo copying and mod support, PotatoePet proposes trying AI decompilation on an IL2CPP game later this year. No game, model or result is supplied.",
+      "description":"At 03:30:14 Beijing time on November 30, 2026, Altaïr ibn la'Potatoe Pet (@PotatoePet) says IL2CPP can be used for demos but questions its usefulness against AI decompilation, especially for a limited scope, and may try an IL2CPP game later this year. IL2CPP is Unity's route from intermediate language through C++ to native compilation, often used to make code less directly readable. This does not establish either irreversibility or an automated AI defeat of the protection.\n\nSupplementary thread reading shows Rosyaev's November 29 demo-protection suggestions: copyright registration, a devlog, releasing demos close to launch, removing full-game-only assets, and IL2CPP/obfuscation. A reply before the candidate worries IL2CPP excludes modders. This only explains the proposed investigation's protection/modifiability trade-off. The parent's entire checklist is not treated as the candidate author's implementation, and the claim of losing 99% of modders is not accepted as a statistic.\n\nNo game, function target, model, prompts, tools, lawfully obtained build, execution records or validation metrics are given. This is a concrete research direction, not completed decompilation, source recovery or proof protection is useless. Retrieval confirmed attribution and full text. Status remains unverified; this collection ran no game and tested no protection. REA is unmentioned.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 5 views, 0 reposts, 0 replies; no experimental data."],
+      "source_labels":["PotatoePet proposes AI research on an IL2CPP game, November 30, 2026 at 03:30:14 Beijing time"]
+    }
+  },
+  {
     "id": "claude-blender-previz-sd25-prompt-reconstruction",
     "title": "Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感",
     "category": "apps", "rea": "other-ai", "status": "unverified",

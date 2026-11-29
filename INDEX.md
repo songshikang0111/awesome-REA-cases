@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3019 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3027 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（596）
-- [硬件与设备互通](categories/hardware.md)（792）
-- [应用与客户端](categories/apps.md)（1246）
+- [游戏与游戏保存](categories/games.md)（599）
+- [硬件与设备互通](categories/hardware.md)（793）
+- [应用与客户端](categories/apps.md)（1250）
 - [算法与功能重建](categories/algorithms.md)（385）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
+- [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
+- [IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试](cases/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — 讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。 **[其他 AI 逆向 · 待验证]**
 - [foxhound的GTA6 PC进度转述：4070 Super驾驶20分钟多为30帧，未核实](cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 候选归因BBC报道，称foxhound与另一团队大量使用Claude Code，自报4070 Super驾驶20分钟大多30帧；没有取得报道原文、构建或测试日志。 **[其他 AI 逆向 · 待验证]**
 - [LM2 Recomp：Claude Code辅助把路易吉洋馆2 HD静态重编译到Windows](cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md) — 项目披露几乎全部编程、逆向与文档由Claude Code在人指导下完成，报告Windows剧情及单人ScareScraper可玩；360fps／8K是设置上限，不是实测性能。 **[其他 AI 逆向 · 进行中]**
 - [2005年自制最终幻想同人游戏：Petros称Claude反编译后可在手机运行](cases/petros-2005-rpgmaker-xp-claude-mobile-fangame-revival.md) — Petros称旧RPG Maker XP同人作品已无法运行，让Claude反编译到手机后恢复可玩并可修改；未给运行时、平台、代码或兼容性检查。 **[其他 AI 逆向 · 待验证]**
@@ -625,6 +628,7 @@
 
 ### 硬件与设备互通
 
+- [公司加密狗采购：peak称第一次用REA逆向省下60万，未有核验材料](cases/peak-rea-company-dongle-procurement-savings-claim.md) — peak自述首次使用REA研究加密狗，为公司省60万采购费；未说明软硬件、方法、币种、采购计算或授权，不作为已验证节省。 **[REA · 待验证]**
 - [Mac侧滚轮免拆修复：xqql.ai称AI找到刷写孔并指导接线刷固件](cases/xqql-ai-mac-side-wheel-firmware-repair.md) — 侧滚轮无法在Mac使用，作者称AI发现小孔可免拆刷固件，选购14元多工具并指导接线刷写；设备型号、模型与固件来源未给。 **[其他 AI 逆向 · 待验证]**
 - [Mighty MP3开始逆向：QingYue考虑使用REA，尚无成果报告](cases/mighty-mp3-rea-reversing-start-idea.md) — QingYue称开始研究自己花800元买的Mighty MP3，考虑使用REA；没有说明具体功能目标、已用AI工具或成功结果。 **[未确认使用 REA · 进行中]**
 - [Polyend Medusa 5.0.x：303称Codex／Astra推进自定义固件与音序器改进](cases/303-polyend-medusa-codex-astra-firmware-project.md) — 303称Codex配Astra使Medusa固件运行，计划本周完成；同串列时钟分频、序列末加载、包络与LFO改进，尚无固件或测试记录。 **[其他 AI 逆向 · 进行中]**
@@ -1420,6 +1424,10 @@
 
 ### 应用与客户端
 
+- [fast-decomp：Dimitri Fourny称Claude数周构建Rust反编译器，公开受限Ghidra对照](cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md) — Claude辅助构建x86-64 PE／ELF反编译器，项目报告OpenTTD导出6.4秒对27分钟；Ghidra受8GB限制且该项单线程，Godot无完成结果，非普遍速度或语义保证。 **[其他 AI 逆向 · 分析测试]**
+- [Antigravity桌面插件：白极熊称自写patch后Gemini逆向仍频繁拒绝](cases/baxiom-antigravity-desktop-patch-gemini-refusal-report.md) — 白极熊报告自写插件patch Antigravity desktop，称月中Gemini能做逆向、现在频繁拒绝，询问审计机制；没有插件代码或绕过成功证据。 **[其他 AI 逆向 · 进行中]**
+- [Hormozi营销漏斗到Notion：Junior的自建AI与逆向研究工作流自述](cases/junior-hormozi-funnel-notion-ai-research-workflow.md) — Junior称自建逆向工具与本地视频模型服务器，并把Hormozi整套漏斗放入Notion；未给页面、具体AI步骤或已重建转化系统的证据。 **[其他 AI 逆向 · 待验证]**
+- [TDCC Inference App隐私审计idea：厂商邀请用REA分析客户端](cases/tdcc-inference-app-rea-privacy-audit-invitation.md) — 回应本地推理客户端的隐私疑问，TDCC建议用REA等框架检查应用；不收集数据是厂商承诺，没有已执行审计或流量报告。 **[REA · 待验证]**
 - [Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感](cases/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur报告Claude从Blender预演反推SD 2.5 pro英文提示词；直接加入角色和物件参考仍像游戏，未给可复核对照。 **[其他 AI 逆向 · 待验证]**
 - [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。 **[其他 AI 逆向 · 进行中]**
 - [BlackPhoenix：DarkFibre称改DSH编排器，以三模型决策约束逆向Agent](cases/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — 内部工作台改Deepseek harness的Swarm Orchestrator，三模型做go/no-go，主管模型分派取证与逆向任务；两周运行与越界即沙箱为作者宣称。 **[其他 AI 逆向 · 相关项目]**

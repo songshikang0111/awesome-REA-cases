@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [fast-decomp：Dimitri Fourny称Claude数周构建Rust反编译器，公开受限Ghidra对照](../cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md) — Claude辅助构建x86-64 PE／ELF反编译器，项目报告OpenTTD导出6.4秒对27分钟；Ghidra受8GB限制且该项单线程，Godot无完成结果，非普遍速度或语义保证。 **[其他 AI 逆向 · 分析测试]**
+- [Antigravity桌面插件：白极熊称自写patch后Gemini逆向仍频繁拒绝](../cases/baxiom-antigravity-desktop-patch-gemini-refusal-report.md) — 白极熊报告自写插件patch Antigravity desktop，称月中Gemini能做逆向、现在频繁拒绝，询问审计机制；没有插件代码或绕过成功证据。 **[其他 AI 逆向 · 进行中]**
+- [Hormozi营销漏斗到Notion：Junior的自建AI与逆向研究工作流自述](../cases/junior-hormozi-funnel-notion-ai-research-workflow.md) — Junior称自建逆向工具与本地视频模型服务器，并把Hormozi整套漏斗放入Notion；未给页面、具体AI步骤或已重建转化系统的证据。 **[其他 AI 逆向 · 待验证]**
+- [TDCC Inference App隐私审计idea：厂商邀请用REA分析客户端](../cases/tdcc-inference-app-rea-privacy-audit-invitation.md) — 回应本地推理客户端的隐私疑问，TDCC建议用REA等框架检查应用；不收集数据是厂商承诺，没有已执行审计或流量报告。 **[REA · 待验证]**
 - [Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感](../cases/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur报告Claude从Blender预演反推SD 2.5 pro英文提示词；直接加入角色和物件参考仍像游戏，未给可复核对照。 **[其他 AI 逆向 · 待验证]**
 - [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](../cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。 **[其他 AI 逆向 · 进行中]**
 - [BlackPhoenix：DarkFibre称改DSH编排器，以三模型决策约束逆向Agent](../cases/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — 内部工作台改Deepseek harness的Swarm Orchestrator，三模型做go/no-go，主管模型分派取证与逆向任务；两周运行与越界即沙箱为作者宣称。 **[其他 AI 逆向 · 相关项目]**
