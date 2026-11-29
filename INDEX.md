@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3013 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3019 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（596）
-- [硬件与设备互通](categories/hardware.md)（790）
-- [应用与客户端](categories/apps.md)（1242）
+- [硬件与设备互通](categories/hardware.md)（792）
+- [应用与客户端](categories/apps.md)（1246）
 - [算法与功能重建](categories/algorithms.md)（385）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -625,6 +625,8 @@
 
 ### 硬件与设备互通
 
+- [Mac侧滚轮免拆修复：xqql.ai称AI找到刷写孔并指导接线刷固件](cases/xqql-ai-mac-side-wheel-firmware-repair.md) — 侧滚轮无法在Mac使用，作者称AI发现小孔可免拆刷固件，选购14元多工具并指导接线刷写；设备型号、模型与固件来源未给。 **[其他 AI 逆向 · 待验证]**
+- [Mighty MP3开始逆向：QingYue考虑使用REA，尚无成果报告](cases/mighty-mp3-rea-reversing-start-idea.md) — QingYue称开始研究自己花800元买的Mighty MP3，考虑使用REA；没有说明具体功能目标、已用AI工具或成功结果。 **[未确认使用 REA · 进行中]**
 - [Polyend Medusa 5.0.x：303称Codex／Astra推进自定义固件与音序器改进](cases/303-polyend-medusa-codex-astra-firmware-project.md) — 303称Codex配Astra使Medusa固件运行，计划本周完成；同串列时钟分频、序列末加载、包络与LFO改进，尚无固件或测试记录。 **[其他 AI 逆向 · 进行中]**
 - [android2linux：Agent汇集旧手机Linux适配方法，保留充电与相机限制](cases/android2linux-agent-skill-phone-hardware-adaptation.md) — Claude Code skill组织手机代号、安全检查和硬件排错；项目文档报告Redmi Note 9 Pro Max两种Linux可运行，但没有完整充电驱动，主相机并非可用。 **[其他 AI 逆向 · 相关项目]**
 - [几十KB替代云台App：Jarvis Claude转述Gemini Neon逆向的Reddit经历](cases/duolinto-gemini-neon-dj-gimbal-small-apk-secondary-report.md) — 转述称Reddit用户嫌DJ云台App臃肿，用Gemini4 Neon逆向出几十KB APK；没有原作者、型号、仓库或功能测试，DJ不擅自改成DJI。 **[其他 AI 逆向 · 待验证]**
@@ -1418,6 +1420,10 @@
 
 ### 应用与客户端
 
+- [Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感](cases/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur报告Claude从Blender预演反推SD 2.5 pro英文提示词；直接加入角色和物件参考仍像游戏，未给可复核对照。 **[其他 AI 逆向 · 待验证]**
+- [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。 **[其他 AI 逆向 · 进行中]**
+- [BlackPhoenix：DarkFibre称改DSH编排器，以三模型决策约束逆向Agent](cases/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — 内部工作台改Deepseek harness的Swarm Orchestrator，三模型做go/no-go，主管模型分派取证与逆向任务；两周运行与越界即沙箱为作者宣称。 **[其他 AI 逆向 · 相关项目]**
+- [atorch电源监控App：MX称Codex自行找到Ghidra，修复样本多时卡死](cases/xmms-atorch-codex-ghidra-monitoring-app-fix.md) — MX让Codex修atorch监控应用，称界面杂乱和样本增多冻结得到解决；允许任意工具后，Agent找到本机Ghidra并使用，未公开修改与测试。 **[其他 AI 逆向 · 待验证]**
 - [拆解Shorts后把流程写成代码：Lucas的Claude脚本与三维动画流水线](cases/lucas-builds-shorts-claude-coded-production-pipeline.md) — Lucas称先研究好Shorts的制作再编码，Claude写脚本、AI配音，代码动画围绕实拍；自报10月以来53条、总1550万播放，没有频道或分析记录。 **[其他 AI 逆向 · 待验证]**
 - [Cal AI到自用版：Gencay教程转述Claude Cowork 52分钟重建餐食照片与克数滑块](cases/gencay-cal-ai-one-prompt-rebuild-secondary-report.md) — 教程称Gencay以一条提示词让Claude Cowork用52分钟重建Cal AI版本，可拍餐食拆成食材并逐项调克数；未取代码或测营养准确性，3000万美元不是重建收入。 **[其他 AI 逆向 · 待验证]**
 - [旧Mac装Antigravity：Caitlyn称Gemini Neon经SSH完成，逆向方法未明](cases/y2karyl-gemini-ssh-old-mac-antigravity-install-report.md) — Caitlyn称让Gemini4 Neon经SSH连接旧Mac强行安装Antigravity，并自称逆向；没有系统版本、二进制修改或安装后验证。 **[其他 AI 逆向 · 待验证]**

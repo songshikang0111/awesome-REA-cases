@@ -1,5 +1,101 @@
 [
   {
+    "id": "claude-blender-previz-sd25-prompt-reconstruction",
+    "title": "Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "Abhishek Mathur报告Claude从Blender预演反推SD 2.5 pro英文提示词；直接加入角色和物件参考仍像游戏，未给可复核对照。",
+    "description": "2026年11月29日20:38:28（北京时间），Abhishek Mathur（@amathur2k）说Blender previz几乎没用：他一度发现Claude正在逆向理解预演，再为帖子所称的SD 2.5 pro构造英文提示词。Previz是用来预先表达镜头和场景的粗略三维预演；此处研究的是如何从视觉参考恢复可供生成模型使用的描述，不是反编译Blender或恢复原工程代码。\n\n作者说如果直接把预演与角色表、物件表一起当参考，结果看起来像电子游戏。帖子没有明确说明经Claude改写后画风是否变好，因此不能写成已解决预演到电影质感的迁移，也不将SD 2.5 pro擅自展开为某个已确认的模型厂商或版本。\n\n补取原帖确认署名与文字。未取得预演文件、完整提示词、输入输出对照、生成参数或评测；保留作者的失败体验与提示词反推工作流，状态为unverified。本合集未制作视频或运行模型，REA未提。",
+    "sources": [{"label":"Abhishek Mathur报告Claude反推预演与画风限制，2026-11-29 20:38:28北京时间","url":"https://x.com/i/status/2127019362200772871"}],
+    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：0赞、25浏览、0转发、0回复；不是视频生成效果评分。"],
+    "en": {
+      "title":"Blender previz to English prompts: Abhishek reports Claude reconstruction with unresolved game-like visuals",
+      "summary":"Abhishek Mathur reports Claude deriving English prompts for SD 2.5 pro from Blender previz. Directly supplying character and object references still looked like a game; no reproducible comparison is supplied.",
+      "description":"At 20:38:28 Beijing time on November 29, 2026, Abhishek Mathur (@amathur2k) calls Blender previz virtually useless: at one point he found Claude reverse-engineering the previz and constructing an English prompt for what the post calls SD 2.5 pro. Previz is a rough 3D visualization of shots and scenes. The target here is reconstructing a description from visual references for a generative model, not decompiling Blender or recovering project code.\n\nHe says directly providing the previz together with character and object sheets produces something that looks like a video game. The post does not establish whether Claude's rewritten prompt improved the style. This is not reported as solving the transition from previz to cinematic visuals, and SD 2.5 pro is not expanded into an assumed vendor or confirmed model version.\n\nRetrieval confirmed attribution and wording. No previz files, full prompt, input/output comparison, generation parameters or evaluation were obtained. Included as an unverified prompt-reconstruction workflow with the author's unsuccessful experience preserved. This collection made no video and ran no model; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 29, 2026: 0 likes, 25 views, 0 reposts, 0 replies; not a video-quality score."],
+      "source_labels":["Abhishek Mathur on Claude's previz reconstruction and style limits, November 29, 2026 at 20:38:28 Beijing time"]
+    }
+  },
+  {
+    "id":"deepseek-v4-metatrader5-protocol-reversing-report",
+    "title":"MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展",
+    "category":"apps", "rea":"other-ai", "status":"in-progress",
+    "summary":"sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。",
+    "description":"2026年11月29日20:45:25（北京时间），./sattar（@i0x46）报告逆向MetaTrader 5的模型切换体验。MT5是金融交易终端；帖子具体提到想直接登录MT5服务器，而不是只在终端里调用交易功能。作者称与Claude 5.5工作三天没有进展，连直接登录也没做到。\n\n随后改用DeepSeek V4，作者说一天提示后得到good results，花费约4美元。这个模糊结果没有给出成功登录、会话建立、行情获取、下单或完整协议实现的判据，不能替作者补成登录已通，更不是受控模型性能比较、总人工工时或普遍成本保证。\n\n补取原帖确认署名和全文。未取得代码、网络记录、服务器环境、账号类型或测试日志；状态保留in-progress，未连接交易服务器或执行交易，REA未提。与此前Rapture转述为获取交易信号研究MetaTrader的案例目标不同：此处具名研究者自述直接连接MT5服务器，没有证据证明同一项目，故不合并。",
+    "sources":[{"label":"sattar报告MT5研究、模型切换与约4美元成本，2026-11-29 20:45:25北京时间","url":"https://x.com/i/status/2127021110319628740"}],
+    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：0赞、22浏览、0转发、0回复；成本与天数均为作者自述。"],
+    "en":{
+      "title":"MetaTrader 5 protocol research: sattar reports three stalled Claude days, then progress with DeepSeek in a day for about $4",
+      "summary":"sattar describes researching direct MT5 server access: three unsuccessful days with Claude 5.5, then good results after a day prompting DeepSeek V4. Successful login and interface coverage are not explicitly established.",
+      "description":"At 20:45:25 Beijing time on November 29, 2026, ./sattar (@i0x46) reports switching models while reverse-engineering MetaTrader 5. MT5 is a financial-trading terminal. The post specifically mentions directly logging into MT5 servers, rather than merely using trading functions inside the terminal. The author says three days with Claude 5.5 got nowhere, not even direct login.\n\nAfter switching to DeepSeek V4, the author reports good results from one day of prompting, costing approximately $4. That vague outcome supplies no acceptance criteria for login, session establishment, quotes, orders or full protocol implementation. It is not rewritten as successful login, a controlled model comparison, total human work hours or a general cost guarantee.\n\nRetrieval confirmed attribution and the full post. No code, network traces, server environment, account type or test logs were obtained. Retained as in-progress. This collection connected to no trading server and placed no trades; REA is unmentioned. The earlier case relayed by Rapture concerned researching MetaTrader for trading signals. This named author's direct-server-access work has a different stated goal and no established project relationship, so the records are not merged.",
+      "metadata":["Sealed candidate on November 29, 2026: 0 likes, 22 views, 0 reposts, 0 replies. Costs and days are author-reported."],
+      "source_labels":["sattar on MT5 research, switching models and approximately $4 cost, November 29, 2026 at 20:45:25 Beijing time"]
+    }
+  },
+  {
+    "id":"blackphoenix-dsh-swarm-scoped-reversing-workbench",
+    "title":"BlackPhoenix：DarkFibre称改DSH编排器，以三模型决策约束逆向Agent",
+    "category":"apps", "rea":"other-ai", "status":"related-project",
+    "summary":"内部工作台改Deepseek harness的Swarm Orchestrator，三模型做go/no-go，主管模型分派取证与逆向任务；两周运行与越界即沙箱为作者宣称。",
+    "description":"2026年11月29日20:59:09（北京时间），DarkFibre（@Darkfibr3）介绍团队内部的BlackPhoenix。他说取用开源DSH（Deepseek harness），修改Swarm Orchestrator，并整合其Super-Agent／Parallel Orchestration原型。目标是让安全研究的Agent群遵守授权范围，包含取证、策略与Reverse Engineering任务；它是研究工作台，不是已展示某一二进制被恢复的案例。\n\n作者描述三个分别运行不同模型的决策面板，对群Agent快速作go/no-go决定；大主管模型监督活动，另有大型专家Agent。内部低延迟HTTP路由用于约束范围，作者称Agent一越界就立即送入沙箱，但没有给规则、网络隔离机制、威胁模型或越界测试，因此不能认证其能可靠阻止未授权操作。\n\n作者说内部运行两周，优于Artex、cyberstrike等简单harness；这只是主观比较，未提供统一基准、模型名单、目标软件、源码或日志。补取原帖确认署名，按related-project收录具体编排方案，不将安全宣言升级成已核验能力。本合集未部署或运行工作台，REA未提。",
+    "sources":[{"label":"DarkFibre介绍BlackPhoenix内部编排与两周运行，2026-11-29 20:59:09北京时间","url":"https://x.com/i/status/2127024568120348890"}],
+    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：1赞、23浏览、0转发、1回复；不是工作台基准。"],
+    "en":{
+      "title":"BlackPhoenix: DarkFibre reports a modified DSH orchestrator with three-model decisions for scoped reversing agents",
+      "summary":"An internal workbench modifies Deepseek harness's Swarm Orchestrator, uses three models for go/no-go decisions and a director for forensic and reversing tasks. Two weeks of use and instant sandboxing are author claims.",
+      "description":"At 20:59:09 Beijing time on November 29, 2026, DarkFibre (@Darkfibr3) introduces the team's internal BlackPhoenix. They say it modifies the open-source DSH (Deepseek harness) Swarm Orchestrator and integrates its Super-Agent/Parallel Orchestration prototype. The goal is keeping security-research swarms within authorized scope, including forensics, strategy and Reverse Engineering tasks. This is a research workbench, not a demonstration of recovering a particular binary.\n\nThe author describes a three-panel decision system, each panel running a different model, making rapid go/no-go decisions about swarm agents. A large director model supervises campaigns with other large expert agents. Internal low-latency HTTP routing enforces scope, allegedly sandboxing an agent immediately upon a violation. No rules, network-isolation mechanism, threat model or scope-violation tests are supplied, so reliable prevention of unauthorized actions is not established.\n\nThe author reports two weeks of internal operation and superiority to simple harnesses such as Artex and cyberstrike. This is a subjective comparison without a common benchmark, model list, target software, source or logs. Retrieval confirmed attribution. Included as a related-project with a specific orchestration design, not verified safety capabilities. This collection neither deployed nor ran the workbench; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 29, 2026: 1 like, 23 views, 0 reposts, 1 reply; not a workbench benchmark."],
+      "source_labels":["DarkFibre introduces BlackPhoenix orchestration and two weeks of internal use, November 29, 2026 at 20:59:09 Beijing time"]
+    }
+  },
+  {
+    "id":"xmms-atorch-codex-ghidra-monitoring-app-fix",
+    "title":"atorch电源监控App：MX称Codex自行找到Ghidra，修复样本多时卡死",
+    "category":"apps", "rea":"other-ai", "status":"unverified",
+    "summary":"MX让Codex修atorch监控应用，称界面杂乱和样本增多冻结得到解决；允许任意工具后，Agent找到本机Ghidra并使用，未公开修改与测试。",
+    "description":"2026年11月29日21:08:13（北京时间），MX（@xmms）说前一天语音聊天谈及atorch电源监控应用的问题，便让Codex处理。他希望修正应用杂乱及样本多时冻结的体验，报告这些问题得到解决；这是研究和修改已有监控应用的实际自述，不是单纯编写全新仪表板。\n\n作者说允许使用任何工具后，Codex在用户主目录发现Ghidra并自行开始使用。这为AI辅助二进制分析提供具体工具归因，但没有说明分析了哪些文件、函数或协议，也没有说明修复采取补丁还是重写、样本阈值、采样率与内存使用。不能由使用Ghidra推断已恢复全部固件或电源设备协议。\n\n补取原帖确认MX署名和正文。帖附照片，但本次未据照片验证功能；没有取得源码、差异、可执行文件、性能记录或复现步骤。应用型号和版本也未给出，界面与卡死改善都按作者报告保留unverified。本合集未下载或运行目标程序、连接设备或重复采样，REA未提。",
+    "sources":[{"label":"MX报告Codex使用Ghidra及atorch应用修复，2026-11-29 21:08:13北京时间","url":"https://x.com/i/status/2127026847263469843"}],
+    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：0赞、71浏览、0转发、0回复；未提供性能对照。"],
+    "en":{
+      "title":"atorch power-monitoring app: MX reports Codex finding Ghidra and fixing freezes with larger sample sets",
+      "summary":"MX asked Codex to fix atorch's monitoring app and reports improvements to clutter and freezing as samples accumulate. With unrestricted tool choice, the agent found local Ghidra; changes and tests are unpublished.",
+      "description":"At 21:08:13 Beijing time on November 29, 2026, MX (@xmms) says problems with atorch's power-monitoring app came up in voice chat the previous day, prompting them to ask Codex for fixes. They wanted to address clutter and freezing as sample counts grew and report that these issues were resolved. This is an account of investigating and modifying an existing monitoring app, not simply writing a new dashboard.\n\nThe author says that after being allowed to use any tools, Codex found Ghidra in the user's home directory and started using it independently. This supplies a specific tool attribution for AI-assisted binary analysis, but not the files, functions or protocols examined. Whether the fix was a patch or rewrite, the sample threshold, sampling rate and memory usage are unspecified. Use of Ghidra does not establish complete recovery of firmware or a power device's protocol.\n\nRetrieval confirmed MX's attribution and wording. A photo is attached, but was not used here to verify functionality. No source, diff, executable, performance records or reproduction steps were obtained. App model and version are also unspecified; interface and freezing improvements remain unverified author reports. This collection downloaded or ran no target program, connected no device and repeated no sampling; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 29, 2026: 0 likes, 71 views, 0 reposts, 0 replies. No performance comparison is supplied."],
+      "source_labels":["MX on Codex using Ghidra and fixing the atorch app, November 29, 2026 at 21:08:13 Beijing time"]
+    }
+  },
+  {
+    "id":"xqql-ai-mac-side-wheel-firmware-repair",
+    "title":"Mac侧滚轮免拆修复：xqql.ai称AI找到刷写孔并指导接线刷固件",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"侧滚轮无法在Mac使用，作者称AI发现小孔可免拆刷固件，选购14元多工具并指导接线刷写；设备型号、模型与固件来源未给。",
+    "description":"2026年11月29日21:13:01（北京时间），xqql.ai（@xqql388BC）报告设备左侧滚轮在Mac不能使用，原以为需要拆机，让AI研究后发现一个小孔可用于不拆机刷固件。作者还让AI在淘宝把刷写工具加入购物车，花14元多，收到后由AI指导接线与刷固件，称全部搞定。\n\n目标是已有输入设备的Mac互通修复，具体贡献是识别可接入的刷写位置并协助实际操作。正文没有设备型号、AI模型、引脚定义、固件来源或新旧版本，不能断言AI反编译或编写了新固件、恢复了专有协议，也不能把14元多当完整设备成本。\n\n补取原帖核署名与文字，照片附件并未提供本次可核验的功能测试。没有取得刷写日志、固件差异或滚轮输入记录；最终可用为作者自述，保留unverified。本合集未购物、接线、刷写或操作硬件，REA未提。",
+    "sources":[{"label":"xqql.ai报告AI研究免拆刷写与Mac滚轮修复，2026-11-29 21:13:01北京时间","url":"https://x.com/i/status/2127028054115704842"}],
+    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：0赞、11浏览、0转发、0回复；14元多仅为刷写工具自报价格。"],
+    "en":{
+      "title":"A Mac side-wheel repair without disassembly: xqql.ai reports AI finding a flashing hole and guiding wiring",
+      "summary":"With a side wheel unusable on a Mac, the author says AI found a hole for flashing without disassembly, selected a tool costing just over RMB14 and guided wiring and flashing. Device, model and firmware provenance are unspecified.",
+      "description":"At 21:13:01 Beijing time on November 29, 2026, xqql.ai (@xqql388BC) reports that a device's left-side wheel did not work on a Mac. Expecting disassembly, they asked AI to investigate and learned of a small hole permitting firmware flashing without opening it. They also had AI add flashing equipment to a Taobao cart for just over RMB14; after delivery, AI guided wiring and firmware flashing. The author says it was all sorted out.\n\nThe goal is Mac interoperability for an existing input device. The specific contribution is finding an accessible flashing location and assisting the operation. No device model, AI model, pin definitions, firmware source or old/new versions are given. It does not establish AI decompiling or writing new firmware, recovering a proprietary protocol, or a total device cost of RMB14.\n\nRetrieval confirmed attribution and wording. Photo attachments did not supply a function test verified in this review. No flashing logs, firmware diffs or wheel-input traces were obtained. Usability remains an unverified author report. This collection bought nothing, wired or flashed no hardware and operated no device; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 29, 2026: 0 likes, 11 views, 0 reposts, 0 replies. Just over RMB14 is the author-reported price of the flashing tool only."],
+      "source_labels":["xqql.ai on AI-assisted research into flashing without disassembly and the Mac wheel repair, November 29, 2026 at 21:13:01 Beijing time"]
+    }
+  },
+  {
+    "id":"mighty-mp3-rea-reversing-start-idea",
+    "title":"Mighty MP3开始逆向：QingYue考虑使用REA，尚无成果报告",
+    "category":"hardware", "rea":"unknown", "status":"in-progress",
+    "summary":"QingYue称开始研究自己花800元买的Mighty MP3，考虑使用REA；没有说明具体功能目标、已用AI工具或成功结果。",
+    "description":"2026年11月29日23:02:29（北京时间），QingYue（@YuLin807）说终于开始对Mighty进行逆向，背景是自己一时冲动花800元买了这个MP3播放器。他写或许应该用REA，构成针对具体自有设备的AI辅助研究idea，而不是已确认部署REA的报告。\n\n作者没有说要恢复播放、同步、认证、蓝牙或哪种功能；不能替他补成去云化客户端、固件解锁或离线音乐下载。开始尝试是进度自述，不表示已经读出固件、识别协议或得到可用替代品。\n\n补取原帖确认署名与全文，附两张照片但本次未用来推定技术结果。没有代码、固件、工具日志或验证记录，按in-progress保留，rea为unknown，因为REA仍是考虑中的工具。本合集未下载目标文件、连接设备或执行逆向工具。",
+    "sources":[{"label":"QingYue开始研究Mighty并考虑REA，2026-11-29 23:02:29北京时间","url":"https://x.com/i/status/2127055602501427323"}],
+    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：0赞、176浏览、0转发、1回复；800元是作者所述购买价格。"],
+    "en":{
+      "title":"Starting to reverse-engineer a Mighty MP3 player: QingYue considers REA, with no result yet",
+      "summary":"QingYue says they have begun investigating a Mighty MP3 player bought for RMB800 and might use REA. Specific feature goals, AI tools already used and successful results are not given.",
+      "description":"At 23:02:29 Beijing time on November 29, 2026, QingYue (@YuLin807) says they are finally starting to reverse-engineer Mighty, an MP3 player they impulsively bought for RMB800. The suggestion that they might use REA makes this an AI-assisted research idea for a specific owned device, not confirmation that REA has been deployed.\n\nThe author does not identify playback, synchronization, authentication, Bluetooth or any other function as the target. No cloud-free client, firmware unlocking or offline music downloading is invented. Starting an attempt is a progress claim, not evidence of firmware extraction, protocol identification or a usable replacement.\n\nRetrieval confirmed attribution and the full wording. Two photos are attached, but were not used to infer technical results here. No code, firmware, tool logs or validation records were obtained. Retained as in-progress, with rea set to unknown because REA remains a prospective tool. This collection downloaded no target files, connected no device and ran no reversing tools.",
+      "metadata":["Sealed candidate on November 29, 2026: 0 likes, 176 views, 0 reposts, 1 reply. RMB800 is the author's stated purchase price."],
+      "source_labels":["QingYue starts investigating Mighty and considers REA, November 29, 2026 at 23:02:29 Beijing time"]
+    }
+  },
+  {
     "id":"foxhound-gta6-claude-pc-4070super-secondary-report",
     "title":"foxhound的GTA6 PC进度转述：4070 Super驾驶20分钟多为30帧，未核实",
     "category":"games", "rea":"other-ai", "status":"unverified",

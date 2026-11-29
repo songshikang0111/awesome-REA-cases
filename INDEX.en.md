@@ -10,15 +10,15 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3013 entries**, organized by use case, without a Top-N or popularity threshold.
+**3019 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (596)
-- [Hardware and interoperability](categories/en/hardware.md) (790)
-- [Applications and clients](categories/en/apps.md) (1242)
+- [Hardware and interoperability](categories/en/hardware.md) (792)
+- [Applications and clients](categories/en/apps.md) (1246)
 - [Algorithms and feature recovery](categories/en/algorithms.md) (385)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
@@ -627,6 +627,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [A Mac side-wheel repair without disassembly: xqql.ai reports AI finding a flashing hole and guiding wiring](cases/en/xqql-ai-mac-side-wheel-firmware-repair.md) — With a side wheel unusable on a Mac, the author says AI found a hole for flashing without disassembly, selected a tool costing just over RMB14 and guided wiring and flashing. Device, model and firmware provenance are unspecified. **[Other AI-assisted work · Needs verification]**
+- [Starting to reverse-engineer a Mighty MP3 player: QingYue considers REA, with no result yet](cases/en/mighty-mp3-rea-reversing-start-idea.md) — QingYue says they have begun investigating a Mighty MP3 player bought for RMB800 and might use REA. Specific feature goals, AI tools already used and successful results are not given. **[REA use unconfirmed · In progress]**
 - [Polyend Medusa 5.0.x: 303 reports Codex/Astra progress on custom firmware and sequencer changes](cases/en/303-polyend-medusa-codex-astra-firmware-project.md) — 303 says Codex with Astra has the Medusa firmware running and plans to finish this week. The thread lists clock divisions, end-of-sequence loading, envelope and LFO changes, without firmware or test records. **[Other AI-assisted work · In progress]**
 - [android2linux: an agent skill organizes phone Linux adaptation, with charging and camera limits](cases/en/android2linux-agent-skill-phone-hardware-adaptation.md) — A Claude Code skill organizes device codenames, safety checks and hardware debugging. Docs report two Linux systems on Redmi Note 9 Pro Max, but no complete charging driver or working main camera. **[Other AI-assisted work · Related project]**
 - [A tiny replacement gimbal APK: Jarvis Claude relays a Reddit account of Gemini Neon reversing](cases/en/duolinto-gemini-neon-dj-gimbal-small-apk-secondary-report.md) — A secondary post says a Reddit user disliked a bulky DJ gimbal app and used Gemini 4 Neon to make an APK of tens of KB. Author, device, repository and tests are absent; DJ is not silently changed to DJI. **[Other AI-assisted work · Needs verification]**
@@ -1420,6 +1422,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Blender previz to English prompts: Abhishek reports Claude reconstruction with unresolved game-like visuals](cases/en/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur reports Claude deriving English prompts for SD 2.5 pro from Blender previz. Directly supplying character and object references still looked like a game; no reproducible comparison is supplied. **[Other AI-assisted work · Needs verification]**
+- [MetaTrader 5 protocol research: sattar reports three stalled Claude days, then progress with DeepSeek in a day for about $4](cases/en/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar describes researching direct MT5 server access: three unsuccessful days with Claude 5.5, then good results after a day prompting DeepSeek V4. Successful login and interface coverage are not explicitly established. **[Other AI-assisted work · In progress]**
+- [BlackPhoenix: DarkFibre reports a modified DSH orchestrator with three-model decisions for scoped reversing agents](cases/en/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — An internal workbench modifies Deepseek harness's Swarm Orchestrator, uses three models for go/no-go decisions and a director for forensic and reversing tasks. Two weeks of use and instant sandboxing are author claims. **[Other AI-assisted work · Related project]**
+- [atorch power-monitoring app: MX reports Codex finding Ghidra and fixing freezes with larger sample sets](cases/en/xmms-atorch-codex-ghidra-monitoring-app-fix.md) — MX asked Codex to fix atorch's monitoring app and reports improvements to clutter and freezing as samples accumulate. With unrestricted tool choice, the agent found local Ghidra; changes and tests are unpublished. **[Other AI-assisted work · Needs verification]**
 - [Study Shorts, then code the pipeline: Lucas's Claude scripts and 3D animation workflow](cases/en/lucas-builds-shorts-claude-coded-production-pipeline.md) — Lucas says he studied how good Shorts are made and coded the steps: Claude scripts, AI narration and coded animation around real footage. He reports 53 posts and 15.5 million views since October, without channel or analysis records. **[Other AI-assisted work · Needs verification]**
 - [Cal AI to a personal version: a tutorial reports Claude Cowork's 52-minute meal-photo and grams-slider rebuild](cases/en/gencay-cal-ai-one-prompt-rebuild-secondary-report.md) — The tutorial says one prompt had Claude Cowork rebuild a Cal AI version in 52 minutes, splitting a meal photo into ingredients with individual grams sliders. Code and nutritional accuracy were not checked; $30 million is not rebuild revenue. **[Other AI-assisted work · Needs verification]**
 - [Antigravity on an old Mac: Caitlyn reports Gemini Neon over SSH, with reversing method unclear](cases/en/y2karyl-gemini-ssh-old-mac-antigravity-install-report.md) — Caitlyn says Gemini 4 Neon connected over SSH to force an Antigravity install on an old Mac, calling it reversing. OS version, binary changes and post-install checks are absent. **[Other AI-assisted work · Needs verification]**
