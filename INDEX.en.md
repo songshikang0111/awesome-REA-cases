@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**2978 entries**, organized by use case, without a Top-N or popularity threshold.
+**2987 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (584)
-- [Hardware and interoperability](categories/en/hardware.md) (781)
-- [Applications and clients](categories/en/apps.md) (1233)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (380)
+- [Games and preservation](categories/en/games.md) (585)
+- [Hardware and interoperability](categories/en/hardware.md) (784)
+- [Applications and clients](categories/en/apps.md) (1235)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (383)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [A GameCube game meets a spiritual book: felt's Gemini/Codex decompilation project](cases/en/felt-gamecube-gemini-codex-spiritual-book-project.md) — felt says they are decompiling a GameCube game and combining it with a spiritual book, spending large numbers of Gemini and Codex tokens. No game, book or playable artifact is identified. **[Other AI-assisted work · In progress]**
 - [A personal version of Xianyu Zhi Wang: a player's AI-era reversing idea to avoid spending pressure](cases/en/xianyuzhiwang-ai-reverse-engineering-personal-play-idea.md) — A player says they quit after spending over RMB 100 and considers reversing Xianyu Zhi Wang for leisurely personal play in the AI era. An idea only, without a model, implementation or running result. **[Other AI-assisted work · Needs verification]**
 - [Word Play reportedly recreated with AI: a news summary of Mark Brown's experience](cases/en/word-play-mark-brown-ai-recreation-secondary-report.md) — A summary citing the BBC says GMTK's Mark Brown saw his Word Play recreated. It identifies no builder, code, model, revision or behavioral comparison. **[Other AI-assisted work · Needs verification]**
 - [204Snake reportedly copied before launch: a secondary AI-game-reconstruction account](cases/en/204snake-prelaunch-ai-copy-secondary-report.md) — A summary citing the BBC lists indie game 204Snake as copied with AI before release. Reference material, model, builder and equivalence checks are unspecified. **[Other AI-assisted work · Needs verification]**
@@ -615,6 +616,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Looking for flaws in old console firmware: a Claude Pro user reports help followed by refusals](cases/en/claude-old-console-firmware-security-research-refusal-report.md) — A user says Claude Pro helped with old console firmware security research a few months earlier, then refused most requests weeks later. No console, conversations or vulnerability results are supplied. **[Other AI-assisted work · Needs verification]**
+- [Home-network privacy: a user says REA helped investigate telemetry, ads and outbound activity](cases/en/home-network-rea-telemetry-ads-blocking-report.md) — A user recalls deciding two years earlier to block AI from the home network, spending a month checking everything and using REA on telemetry, ads, subscription prompts and data brokers. No devices, rules or traffic validation are supplied. **[REA · Needs verification]**
+- [Neon after a firmware loop: Gilles AC reports progress including board-pad probing](cases/en/gilles-ac-neon-board-firmware-probing-recovery-report.md) — Gilles AC says Claude Opus 4.6 looped on firmware work, then Neon got everything working within hours, including board-pad probing. Device, firmware and acceptance checks are unavailable. **[Other AI-assisted work · Needs verification]**
 - [Synth firmware port or emulation? tracelistener says Gemini challenged Claude's account](cases/en/unnamed-synth-firmware-claude-port-versus-emulation-report.md) — tracelistener says Claude claimed to port synth firmware accurately but Gemini identified an emulation choice instead. Hardware, code and behavioral comparisons are absent; neither model's conclusion is independently established. **[Other AI-assisted work · Needs verification]**
 - [Solar unavailable during an outage: a reader's Claude controller-firmware idea](cases/en/solar-outage-claude-controller-firmware-recovery-idea.md) — Rev. J. Money suggests connecting Claude Code to a controller to fix firmware after a rooftop-solar outage complaint. No work was done or evidence given that a repairable software defect caused the shutdown. **[Other AI-assisted work · Needs verification]**
 - [Claude on a Snapmaker U1: reported Moonraker G-code upload, print start and camera access](cases/en/snapmaker-u1-claude-moonraker-print-camera-interoperability.md) — A user reports stock Klipper/Moonraker accessible on the LAN, letting Claude upload G-code, start printing and grab camera frames. Existing-interface interoperability, not proof of AI reversing closed firmware. **[Other AI-assisted work · Needs verification]**
@@ -1399,6 +1403,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Winamp Enhancer on a Mac: Codex reconstructs a DSP and menu-bar app using DLL probes](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall reports Codex using Ghidra and a 32-bit Windows audio host to study Enhancer, then rebuilding a JUCE Audio Unit and Apple Silicon menu-bar app. Author listening reports, without public code or error measurements. **[Other AI-assisted work · Needs verification]**
+- [An old DOS exe to Zig: Jeffrey Haskovec reports Gemini Neon advancing a two-platform rebuild](cases/en/haskovec-gemini-dos-exe-zig-macos-windows-rebuild.md) — Haskovec says Gemini 4 Neon is studying an old DOS exe and reimplementing it in Zig for macOS/Windows, advancing work Opus previously could not solve. No software name, code or runtime comparison is supplied. **[Other AI-assisted work · In progress]**
 - [Claude Code's system prompt versus a raw API: a harness-comparison research idea](cases/en/claude-code-harness-system-prompt-decompilation-comparison-idea.md) — An author proposes decompiling Claude Code's system prompt and asks harris_p10 to compare the official harness with a custom raw-API setup. No sample, experiment or finding is supplied. **[Other AI-assisted work · Needs verification]**
 - [Kit email workflows: an author says Claude studied a $2,500 service to optimize sequences and segmentation](cases/en/kit-email-claude-service-workflow-reconstruction-report.md) — An author says Claude reverse-engineered an unnamed email service to improve Kit sequences, tags and segmentation, then began purging inactive accounts with projected savings of $90/month. No acceptance tests or actual bills are supplied. **[Other AI-assisted work · Needs verification]**
 - [MQL5 trading programs: leg's brief report of using REA to decompile EAs](cases/en/tonnylegacy18-rea-mql5-ea-decompilation-report.md) — leg says they used REA on multiple EAs and decompiled what they call MQL5 .exe files. No programs, recovered code or tests are supplied; their view about randomized simulations is not a demonstrated tool limitation. **[REA · Needs verification]**
@@ -2635,6 +2641,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Magi-2 and Seedance 2: a reader's video-model reversing and lower-cost claim](cases/en/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — A reader calls Magi-2 a video model reverse-engineered from Seedance 2 and anticipates lower credit costs, mentioning Claude-linked model training as background. No developer source or equivalence check is supplied. **[Other AI-assisted work · Needs verification]**
+- [Neuron Scientist: a podcast introduces agent labeling of Qwen 3.6 neurons](cases/en/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — The Cognitive Revolution introduces a Curt Tigges interview about Neuron Scientist labeling Qwen 3.6 neurons, sparsity and the alignment tax. Methods, counts and experimental verification were not obtained. **[Other AI-assisted work · Needs verification]**
+- [Reusable elements from product videos: tonbi orchestrates local media models with Hermes](cases/en/tonbi-hermes-product-video-element-reconstruction-workflow.md) — tonbi reports using Hermes Agent, skills, custom tools and local video/speech/music models to study reference product videos and recreate moments or visual elements. Explicitly imperfect and without measured fidelity. **[Other AI-assisted work · In progress]**
 - [MiniMax's VM-protection logic recovery: a project evaluation on 100 internal samples](cases/en/minimax-internal-vmprotect-themida-devirtualization-report.md) — MiniMax reports its internal VMProtect/Themida evaluation: 70% in one attempt on 100 samples and 94% with verifier feedback and eight samples. This is neither a public leaderboard nor a general unpacking guarantee. **[Other AI-assisted work · Analysis test]**
 - [Inferring intent from published content: tristan reports an early team breakthrough](cases/en/elfa-tristan-content-to-intent-ai-reconstruction-report.md) — tristan describes recovering intent from people's posts in the context of agent-mediated connections and work. No dataset, model or accuracy is provided. **[Other AI-assisted work · In progress]**
 - [MopMonk-DS preview: secondary accounts of a post-trained model on 869 binary exploitation tasks](cases/en/mopmonk-ds-preview-binary-exploitgym-secondary-report.md) — Two introductions say the DeepSeek V4.1 Flash-based model autonomously reverses binaries and attempts exploitation, reporting 211/869 and 24.2% on ExploitGym. Original scores and validators were not read; rankings are not production success rates. **[Other AI-assisted work · Analysis test]**

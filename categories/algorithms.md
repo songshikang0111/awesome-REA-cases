@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Magi-2与Seedance 2：读者对视频模型逆向和低价使用的转述](../cases/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — 读者称Magi-2是逆向Seedance 2的视频模型，期待较低积分成本，并把Claude联接其他应用训练模型作背景；无项目方来源或等价验证。 **[其他 AI 逆向 · 待验证]**
+- [Neuron Scientist：播客介绍Agent给Qwen 3.6神经元标注功能](../cases/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — Cognitive Revolution介绍与Curt Tigges的访谈，称Neuron Scientist为Qwen 3.6神经元标注功能，讨论稀疏性与对齐代价；未取得方法、数量或实验复核。 **[其他 AI 逆向 · 待验证]**
+- [产品视频拆成可复用元素：tonbi用Hermes编排本地音视频模型](../cases/tonbi-hermes-product-video-element-reconstruction-workflow.md) — tonbi报告用Hermes Agent、技能、自制工具及本地视频／语音／音乐模型研究参考产品视频，尝试重建片段和视觉元素；明确仍不完善，无量化保真度。 **[其他 AI 逆向 · 进行中]**
 - [MiniMax的VM保护逻辑还原：100个内部样本的项目自评](../cases/minimax-internal-vmprotect-themida-devirtualization-report.md) — MiniMax原文报告内部模型研究VMProtect／Themida保护：100样本单次70%、验证器反馈加八次采样94%；不是公开榜或通用脱壳保证。 **[其他 AI 逆向 · 分析测试]**
 - [从公开内容反推意图：tristan称团队取得初步突破](../cases/elfa-tristan-content-to-intent-ai-reconstruction-report.md) — tristan把团队工作描述为从人们发布的内容恢复intent，放在AI Agent匹配人与工作的背景中；未给数据集、模型或准确率。 **[其他 AI 逆向 · 进行中]**
 - [MopMonk-DS预览：后训练模型在869项二进制利用基准上的转述](../cases/mopmonk-ds-preview-binary-exploitgym-secondary-report.md) — 两篇介绍称DeepSeek V4.1 Flash后训练模型自行逆向并尝试利用，ExploitGym为211／869、24.2%；未读原始成绩与验证器，不把基准排名外推实战。 **[其他 AI 逆向 · 分析测试]**

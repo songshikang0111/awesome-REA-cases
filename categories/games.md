@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [GameCube游戏结合灵性书籍：felt的Gemini／Codex反编译项目](../cases/felt-gamecube-gemini-codex-spiritual-book-project.md) — felt说正在反编译一款GameCube游戏，将其与灵性书籍结合，用Gemini与Codex投入大量Token；没给游戏名、书名或可玩产物。 **[其他 AI 逆向 · 进行中]**
 - [咸鱼之王自用版：玩家提出用AI尝试逆向以摆脱氪金](../cases/xianyuzhiwang-ai-reverse-engineering-personal-play-idea.md) — 玩家说曾充值100多元后弃玩，考虑在AI时代逆向咸鱼之王供自己慢慢玩；只是idea，未给模型、实现或运行成果。 **[其他 AI 逆向 · 待验证]**
 - [Word Play被AI重建：新闻摘要转述Mark Brown的经历](../cases/word-play-mark-brown-ai-recreation-secondary-report.md) — 一则称引自BBC的摘要说GMTK的Mark Brown看到自己的Word Play被重建；没有重建者、代码、模型、版本或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [204Snake未发售就被复制：AI游戏重建的新闻转述](../cases/204snake-prelaunch-ai-copy-secondary-report.md) — 一则称引自BBC的摘要把204Snake列为发售前遭AI复制的独立游戏；未说明输入材料、模型、复制者或等价检查。 **[其他 AI 逆向 · 待验证]**

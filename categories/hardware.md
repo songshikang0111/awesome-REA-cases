@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [旧游戏机固件找漏洞：Claude Pro用户报告从协助到拒绝](../cases/claude-old-console-firmware-security-research-refusal-report.md) — 用户说几个月前Claude Pro愿意协助寻找旧游戏机固件安全漏洞，数周后开始拒绝多数请求；没有主机型号、会话或漏洞结果。 **[其他 AI 逆向 · 待验证]**
+- [家中网络去遥测：用户称用REA排查广告、订阅与外联](../cases/home-network-rea-telemetry-ads-blocking-report.md) — 用户回忆两年前决定阻止家中AI网络连接，花一个月检查并用REA处理遥测、广告、订阅提示与数据经纪；没有设备、规则或流量验证。 **[REA · 待验证]**
+- [固件任务卡循环后换Neon：Gilles AC报告电路板焊盘探测进展](../cases/gilles-ac-neon-board-firmware-probing-recovery-report.md) — Gilles AC说固件工作中Claude Opus4.6陷入循环，Neon随后数小时让一切工作，包括电路板焊盘探测；设备、固件及验收未公开。 **[其他 AI 逆向 · 待验证]**
 - [合成器固件移植还是仿真：tracelistener称Gemini纠正Claude的说法](../cases/unnamed-synth-firmware-claude-port-versus-emulation-report.md) — tracelistener说Claude自称准确移植合成器固件，Gemini却指出实际选择仿真；型号、代码与行为对照缺失，不认定任一模型的判断已证实。 **[其他 AI 逆向 · 待验证]**
 - [停电时太阳能不供电：读者建议Claude研究控制器固件的idea](../cases/solar-outage-claude-controller-firmware-recovery-idea.md) — Rev. J. Money回复屋顶太阳能停电抱怨，建议Claude Code接控制器修固件；未实施，也未证明停供由可修的软件缺陷造成。 **[其他 AI 逆向 · 待验证]**
 - [Snapmaker U1接Claude：作者称用Moonraker上传G-code、开印与取画面](../cases/snapmaker-u1-claude-moonraker-print-camera-interoperability.md) — 用户报告原厂Klipper/Moonraker在局域网开放，Claude可上传G-code、启动打印并取相机帧；是现有接口互通，不是AI逆向闭源固件的证明。 **[其他 AI 逆向 · 待验证]**

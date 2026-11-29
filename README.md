@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 2978 cases & projects
+# 2987 cases & projects
 
-**Latest case update:** November 29, 2026, 04:09 · **Last maintained:** November 29, 2026, 04:09 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case update:** November 29, 2026, 08:08 · **Last maintained:** November 29, 2026, 08:08 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, replace a decompiler's core or rebuild a racing simulation against recorded behavior. Concrete artifacts and inspectable methods matter more than claims of full automation. Byte matches, interface checks and trace comparisons answer different questions; dates below identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, reopen a display or bring a favorite audio effect to a new platform. Concrete methods matter more than claims of full automation. Byte matches, interface checks, driving traces and listening reports answer different questions; dates below identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[Elecbrakes: audit a trailer's Bluetooth brakes](cases/en/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19` researcher account; `2026-11-20` CVE record — Forck and McCarthy credit **Claude with bytecode analysis and research tooling**, then report tests on their own hardware. EB2/VM1 fixes are documented; older ELBC 2000 had no fix at publication. Static firmware analysis did not demonstrate malicious flashing. Not reproduced here. `Unverified here`
 8. **[rust-anything: rebuild Prettier without guessing its output](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22` report and pinned docs — Agents write Rust against recorded behavior. Updated project docs report **17,224 byte-identical runs, 15,861 fully in Rust**; the rest fall back. The earlier M4 benchmark's roughly 19× CLI gain includes process startup, versus 4.2× warmed in-process. Recording runs real side effects; use isolated copies. Not rerun here. `Unverified here`
 9. **[DRIG: rebuild GRID's racing behavior](cases/en/drig-grid-rust-bevy-ai-behavior-reimplementation.md)** · `2026-11-28` introduction; `2026-11-27` pinned docs — PipeKnight credits **AI agents and Claude with a Rust/Bevy engine**, compared against original driving, AI and audio traces and individual routines. Racing is project-reported; crashes, physics and visual differences remain. Headless checks do not verify full races; Linux testing is WSLg-only. Own game required, not built here. `In progress`
-10. **[nvdriver: take control of a V100 driver](cases/en/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-11-28` author report and pinned docs — Eric Hartford credits **REA for a Rust reconstruction of NVIDIA 580.178.04**. The project reports eight-V100 comparisons; a four-card PyTorch/NCCL record was read, not rerun. Other architectures remain offline-checked, not hardware-proven. Vendor-motive claims are the author's interpretation. `In progress`
+10. **[Winamp Enhancer: hear an old favorite on a Mac](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29` author thread — Richard Dingwall reports **Codex combining Ghidra with sample-by-sample DLL probes**, then rebuilding an Apple Silicon Audio Unit and menu-bar app. Ableton listening is author-reported, not a published DSP-equivalence test. Code remains private because it reuses original assets; not built or heard here. `Unverified here`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **584** |
-| [Hardware & interoperability](categories/en/hardware.md) | **781** |
-| [Applications & clients](categories/en/apps.md) | **1233** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **380** |
+| [Games & preservation](categories/en/games.md) | **585** |
+| [Hardware & interoperability](categories/en/hardware.md) | **784** |
+| [Applications & clients](categories/en/apps.md) | **1235** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **383** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

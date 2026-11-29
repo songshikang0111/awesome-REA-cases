@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Winamp Enhancer回到Mac：Codex用DLL探针重建DSP与菜单栏应用](../cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall报告Codex用Ghidra与32位Windows音频探针研究Enhancer，重建JUCE Audio Unit和Apple Silicon菜单栏程序；有作者试用叙述，无公开代码或误差数据。 **[其他 AI 逆向 · 待验证]**
+- [旧DOS exe到Zig：Jeffrey Haskovec报告Gemini Neon推进双平台重建](../cases/haskovec-gemini-dos-exe-zig-macos-windows-rebuild.md) — Haskovec说Gemini 4 Neon正在研究旧DOS exe并用Zig重建macOS／Windows程序，推进此前Opus未解决的任务；未给软件名、代码或运行对照。 **[其他 AI 逆向 · 进行中]**
 - [Claude Code系统提示词与原始API：用harness对照检验行为限制的idea](../cases/claude-code-harness-system-prompt-decompilation-comparison-idea.md) — 作者建议反编译Claude Code分析系统提示词，并请harris_p10对比官方harness与自定义原始API；未给样本、实验或结论。 **[其他 AI 逆向 · 待验证]**
 - [Kit邮件工作流：作者称Claude研究2500美元服务后优化序列与分群](../cases/kit-email-claude-service-workflow-reconstruction-report.md) — 作者说Claude通过逆向一项未具名邮件服务优化Kit序列、标签和分群；随后清理不活跃账号，预计省90美元/月，未给验收或实际账单。 **[其他 AI 逆向 · 待验证]**
 - [MQL5交易程序：leg简述REA反编译EA的使用经历](../cases/tonnylegacy18-rea-mql5-ea-decompilation-report.md) — leg称用REA研究多个EA并反编译其所称MQL5 .exe；无程序名、恢复代码或验证，不把他对随机模拟不可逆向的观点当工具能力定论。 **[REA · 待验证]**

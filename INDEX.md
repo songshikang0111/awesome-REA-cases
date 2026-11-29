@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **2978 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **2987 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（584）
-- [硬件与设备互通](categories/hardware.md)（781）
-- [应用与客户端](categories/apps.md)（1233）
-- [算法与功能重建](categories/algorithms.md)（380）
+- [游戏与游戏保存](categories/games.md)（585）
+- [硬件与设备互通](categories/hardware.md)（784）
+- [应用与客户端](categories/apps.md)（1235）
+- [算法与功能重建](categories/algorithms.md)（383）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [GameCube游戏结合灵性书籍：felt的Gemini／Codex反编译项目](cases/felt-gamecube-gemini-codex-spiritual-book-project.md) — felt说正在反编译一款GameCube游戏，将其与灵性书籍结合，用Gemini与Codex投入大量Token；没给游戏名、书名或可玩产物。 **[其他 AI 逆向 · 进行中]**
 - [咸鱼之王自用版：玩家提出用AI尝试逆向以摆脱氪金](cases/xianyuzhiwang-ai-reverse-engineering-personal-play-idea.md) — 玩家说曾充值100多元后弃玩，考虑在AI时代逆向咸鱼之王供自己慢慢玩；只是idea，未给模型、实现或运行成果。 **[其他 AI 逆向 · 待验证]**
 - [Word Play被AI重建：新闻摘要转述Mark Brown的经历](cases/word-play-mark-brown-ai-recreation-secondary-report.md) — 一则称引自BBC的摘要说GMTK的Mark Brown看到自己的Word Play被重建；没有重建者、代码、模型、版本或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [204Snake未发售就被复制：AI游戏重建的新闻转述](cases/204snake-prelaunch-ai-copy-secondary-report.md) — 一则称引自BBC的摘要把204Snake列为发售前遭AI复制的独立游戏；未说明输入材料、模型、复制者或等价检查。 **[其他 AI 逆向 · 待验证]**
@@ -613,6 +614,9 @@
 
 ### 硬件与设备互通
 
+- [旧游戏机固件找漏洞：Claude Pro用户报告从协助到拒绝](cases/claude-old-console-firmware-security-research-refusal-report.md) — 用户说几个月前Claude Pro愿意协助寻找旧游戏机固件安全漏洞，数周后开始拒绝多数请求；没有主机型号、会话或漏洞结果。 **[其他 AI 逆向 · 待验证]**
+- [家中网络去遥测：用户称用REA排查广告、订阅与外联](cases/home-network-rea-telemetry-ads-blocking-report.md) — 用户回忆两年前决定阻止家中AI网络连接，花一个月检查并用REA处理遥测、广告、订阅提示与数据经纪；没有设备、规则或流量验证。 **[REA · 待验证]**
+- [固件任务卡循环后换Neon：Gilles AC报告电路板焊盘探测进展](cases/gilles-ac-neon-board-firmware-probing-recovery-report.md) — Gilles AC说固件工作中Claude Opus4.6陷入循环，Neon随后数小时让一切工作，包括电路板焊盘探测；设备、固件及验收未公开。 **[其他 AI 逆向 · 待验证]**
 - [合成器固件移植还是仿真：tracelistener称Gemini纠正Claude的说法](cases/unnamed-synth-firmware-claude-port-versus-emulation-report.md) — tracelistener说Claude自称准确移植合成器固件，Gemini却指出实际选择仿真；型号、代码与行为对照缺失，不认定任一模型的判断已证实。 **[其他 AI 逆向 · 待验证]**
 - [停电时太阳能不供电：读者建议Claude研究控制器固件的idea](cases/solar-outage-claude-controller-firmware-recovery-idea.md) — Rev. J. Money回复屋顶太阳能停电抱怨，建议Claude Code接控制器修固件；未实施，也未证明停供由可修的软件缺陷造成。 **[其他 AI 逆向 · 待验证]**
 - [Snapmaker U1接Claude：作者称用Moonraker上传G-code、开印与取画面](cases/snapmaker-u1-claude-moonraker-print-camera-interoperability.md) — 用户报告原厂Klipper/Moonraker在局域网开放，Claude可上传G-code、启动打印并取相机帧；是现有接口互通，不是AI逆向闭源固件的证明。 **[其他 AI 逆向 · 待验证]**
@@ -1397,6 +1401,8 @@
 
 ### 应用与客户端
 
+- [Winamp Enhancer回到Mac：Codex用DLL探针重建DSP与菜单栏应用](cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall报告Codex用Ghidra与32位Windows音频探针研究Enhancer，重建JUCE Audio Unit和Apple Silicon菜单栏程序；有作者试用叙述，无公开代码或误差数据。 **[其他 AI 逆向 · 待验证]**
+- [旧DOS exe到Zig：Jeffrey Haskovec报告Gemini Neon推进双平台重建](cases/haskovec-gemini-dos-exe-zig-macos-windows-rebuild.md) — Haskovec说Gemini 4 Neon正在研究旧DOS exe并用Zig重建macOS／Windows程序，推进此前Opus未解决的任务；未给软件名、代码或运行对照。 **[其他 AI 逆向 · 进行中]**
 - [Claude Code系统提示词与原始API：用harness对照检验行为限制的idea](cases/claude-code-harness-system-prompt-decompilation-comparison-idea.md) — 作者建议反编译Claude Code分析系统提示词，并请harris_p10对比官方harness与自定义原始API；未给样本、实验或结论。 **[其他 AI 逆向 · 待验证]**
 - [Kit邮件工作流：作者称Claude研究2500美元服务后优化序列与分群](cases/kit-email-claude-service-workflow-reconstruction-report.md) — 作者说Claude通过逆向一项未具名邮件服务优化Kit序列、标签和分群；随后清理不活跃账号，预计省90美元/月，未给验收或实际账单。 **[其他 AI 逆向 · 待验证]**
 - [MQL5交易程序：leg简述REA反编译EA的使用经历](cases/tonnylegacy18-rea-mql5-ea-decompilation-report.md) — leg称用REA研究多个EA并反编译其所称MQL5 .exe；无程序名、恢复代码或验证，不把他对随机模拟不可逆向的观点当工具能力定论。 **[REA · 待验证]**
@@ -2633,6 +2639,9 @@
 
 ### 算法与功能重建
 
+- [Magi-2与Seedance 2：读者对视频模型逆向和低价使用的转述](cases/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — 读者称Magi-2是逆向Seedance 2的视频模型，期待较低积分成本，并把Claude联接其他应用训练模型作背景；无项目方来源或等价验证。 **[其他 AI 逆向 · 待验证]**
+- [Neuron Scientist：播客介绍Agent给Qwen 3.6神经元标注功能](cases/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — Cognitive Revolution介绍与Curt Tigges的访谈，称Neuron Scientist为Qwen 3.6神经元标注功能，讨论稀疏性与对齐代价；未取得方法、数量或实验复核。 **[其他 AI 逆向 · 待验证]**
+- [产品视频拆成可复用元素：tonbi用Hermes编排本地音视频模型](cases/tonbi-hermes-product-video-element-reconstruction-workflow.md) — tonbi报告用Hermes Agent、技能、自制工具及本地视频／语音／音乐模型研究参考产品视频，尝试重建片段和视觉元素；明确仍不完善，无量化保真度。 **[其他 AI 逆向 · 进行中]**
 - [MiniMax的VM保护逻辑还原：100个内部样本的项目自评](cases/minimax-internal-vmprotect-themida-devirtualization-report.md) — MiniMax原文报告内部模型研究VMProtect／Themida保护：100样本单次70%、验证器反馈加八次采样94%；不是公开榜或通用脱壳保证。 **[其他 AI 逆向 · 分析测试]**
 - [从公开内容反推意图：tristan称团队取得初步突破](cases/elfa-tristan-content-to-intent-ai-reconstruction-report.md) — tristan把团队工作描述为从人们发布的内容恢复intent，放在AI Agent匹配人与工作的背景中；未给数据集、模型或准确率。 **[其他 AI 逆向 · 进行中]**
 - [MopMonk-DS预览：后训练模型在869项二进制利用基准上的转述](cases/mopmonk-ds-preview-binary-exploitgym-secondary-report.md) — 两篇介绍称DeepSeek V4.1 Flash后训练模型自行逆向并尝试利用，ExploitGym为211／869、24.2%；未读原始成绩与验证器，不把基准排名外推实战。 **[其他 AI 逆向 · 分析测试]**
