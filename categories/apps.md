@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [content-ideas：Claude Skill拆解竞品内容，给出自己的选题起点](../cases/bradautomates-content-ideas-claude-competitor-topic-workflow.md) — 候选介绍Brad Bonanno的content-ideas，按竞品互动和评论反推选题；固定README证实四平台与品牌化brief流程，700到一万订阅为作者经历，不是增长因果实验。 **[其他 AI 逆向 · 相关项目]**
+- [Android应用逆向受阻：longyudev报告Antigravity／REA拒答与Codex套餐提示](../cases/antigravity-rea-android-app-refusal-codex-plan-report.md) — longyudev称要用Antigravity经REA分析一款Android应用，却持续被拒；改问Codex得到Pro升级提示。未具名目标及无原始对话，不推断拒绝规则或套餐能力。 **[REA · 待验证]**
 - [Seep Reverse Lab：分层反编译输出与知识检索的Agent权限审计工作台](../cases/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep把二进制／APK分析、MCP、技能路由和知识库组合为客户端权限审计流程；固定README支持这些设计，60%／90%省token和8至20分钟均为项目口径，未独立测量。 **[其他 AI 逆向 · 相关项目]**
 - [GhidraGPT：单函数LLM解释、名字类型回写与有限审计](../cases/ghidragpt-single-function-llm-rewrite-audit-plugin.md) — Mohamed Benchikh的GhidraGPT把单函数伪C交给十类LLM端点，可解释、回写名字／类型／注释与提示安全问题；没有跨函数分析，Audit不是证明，XOR保存密钥不是加密。 **[其他 AI 逆向 · 相关项目]**
 - [Winamp Enhancer回到Mac：Codex用DLL探针重建DSP与菜单栏应用](../cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall报告Codex用Ghidra与32位Windows音频探针研究Enhancer，重建JUCE Audio Unit和Apple Silicon菜单栏程序；有作者试用叙述，无公开代码或误差数据。 **[其他 AI 逆向 · 待验证]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **2994 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3001 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（589）
-- [硬件与设备互通](categories/hardware.md)（784）
-- [应用与客户端](categories/apps.md)（1237）
-- [算法与功能重建](categories/algorithms.md)（384）
+- [游戏与游戏保存](categories/games.md)（590）
+- [硬件与设备互通](categories/hardware.md)（787）
+- [应用与客户端](categories/apps.md)（1239）
+- [算法与功能重建](categories/algorithms.md)（385）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [AoE1反编译到Rust引擎：can_khong报告第二天开始转向RL](cases/can-khong-aoe1-rust-decompile-rl-engine-project.md) — 作者称按AoE1反编译代码重建Rust引擎、保留原逻辑，第二天基础引擎已成并开始RL部分；超人类AI仍是目标，未说明AI辅助逆向。 **[未确认使用 REA · 相关项目]**
 - [Daytona USA 2：AI辅助反编译的街机赛车原生移植报告](cases/daytona-usa2-power-edition-ai-native-port.md) — wanszai的文档称通过AI辅助完整反编译，把SEGA街机赛车原生移植到Windows与Xbox Series X；0.0.16发布可查，4K、联机和方向盘能力为项目声明，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [Yang Liu的游戏逆向团队：自有B300、模型训练与专用harness](cases/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu报告团队边上线B300边做游戏逆向、自建引擎与Rust后端，另用Claude／Astra／Neon；给出自报token吞吐与下周目标，没有具名已重建游戏或测试。 **[其他 AI 逆向 · 进行中]**
 - [ChupathingyCE到PSP：Sheepdog01报告Claude中途拒绝Halo移植](cases/chupathingyce-halo-psp-claude-refusal-report.md) — Sheepdog01称正在把dtoxmilenko基于Halo CE Xbox反编译的ChupathingyCE移植到PSP，Claude将任务认作重建Halo后拒绝继续；未给构建或可玩证据。 **[其他 AI 逆向 · 进行中]**
@@ -618,6 +619,9 @@
 
 ### 硬件与设备互通
 
+- [牙科口扫修玩具：Codex处理断件模型，P1S打印后装回](cases/shining-intraoral-scan-codex-toy-part-p1s-repair.md) — 作者把断成两截的玩具塑料件拼好，用先临口扫取得模型，交Codex处理后用拓竹P1S打印，自报装回可用；无尺寸、模型或耐久测试。 **[其他 AI 逆向 · 待验证]**
+- [换芯版小米AX3000T：作者称与Agent适配刷入OpenWrt](cases/xiaomi-ax3000t-revised-chip-agent-openwrt-report.md) — 为Switch和电视联网，作者称现成教程不适用于换芯版AX3000T，后来与Agent一起刷成OpenWrt；未说明芯片、固件版本、模型或具体逆向过程。 **[其他 AI 逆向 · 待验证]**
+- [Dell BIOS更新器只有EXE：让Claude提取固件、用USB更新的idea](cases/claude-bios-exe-payload-extraction-usb-update-idea.md) — Ubuntu用户因Dell BIOS问题不能安装Antigravity，回复者建议Claude从EXE提取固件后在BIOS中经USB更新；仅有“试试”的回应，没有提取或刷写结果。 **[其他 AI 逆向 · 待验证]**
 - [旧游戏机固件找漏洞：Claude Pro用户报告从协助到拒绝](cases/claude-old-console-firmware-security-research-refusal-report.md) — 用户说几个月前Claude Pro愿意协助寻找旧游戏机固件安全漏洞，数周后开始拒绝多数请求；没有主机型号、会话或漏洞结果。 **[其他 AI 逆向 · 待验证]**
 - [家中网络去遥测：用户称用REA排查广告、订阅与外联](cases/home-network-rea-telemetry-ads-blocking-report.md) — 用户回忆两年前决定阻止家中AI网络连接，花一个月检查并用REA处理遥测、广告、订阅提示与数据经纪；没有设备、规则或流量验证。 **[REA · 待验证]**
 - [固件任务卡循环后换Neon：Gilles AC报告电路板焊盘探测进展](cases/gilles-ac-neon-board-firmware-probing-recovery-report.md) — Gilles AC说固件工作中Claude Opus4.6陷入循环，Neon随后数小时让一切工作，包括电路板焊盘探测；设备、固件及验收未公开。 **[其他 AI 逆向 · 待验证]**
@@ -1405,6 +1409,8 @@
 
 ### 应用与客户端
 
+- [content-ideas：Claude Skill拆解竞品内容，给出自己的选题起点](cases/bradautomates-content-ideas-claude-competitor-topic-workflow.md) — 候选介绍Brad Bonanno的content-ideas，按竞品互动和评论反推选题；固定README证实四平台与品牌化brief流程，700到一万订阅为作者经历，不是增长因果实验。 **[其他 AI 逆向 · 相关项目]**
+- [Android应用逆向受阻：longyudev报告Antigravity／REA拒答与Codex套餐提示](cases/antigravity-rea-android-app-refusal-codex-plan-report.md) — longyudev称要用Antigravity经REA分析一款Android应用，却持续被拒；改问Codex得到Pro升级提示。未具名目标及无原始对话，不推断拒绝规则或套餐能力。 **[REA · 待验证]**
 - [Seep Reverse Lab：分层反编译输出与知识检索的Agent权限审计工作台](cases/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep把二进制／APK分析、MCP、技能路由和知识库组合为客户端权限审计流程；固定README支持这些设计，60%／90%省token和8至20分钟均为项目口径，未独立测量。 **[其他 AI 逆向 · 相关项目]**
 - [GhidraGPT：单函数LLM解释、名字类型回写与有限审计](cases/ghidragpt-single-function-llm-rewrite-audit-plugin.md) — Mohamed Benchikh的GhidraGPT把单函数伪C交给十类LLM端点，可解释、回写名字／类型／注释与提示安全问题；没有跨函数分析，Audit不是证明，XOR保存密钥不是加密。 **[其他 AI 逆向 · 相关项目]**
 - [Winamp Enhancer回到Mac：Codex用DLL探针重建DSP与菜单栏应用](cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall报告Codex用Ghidra与32位Windows音频探针研究Enhancer，重建JUCE Audio Unit和Apple Silicon菜单栏程序；有作者试用叙述，无公开代码或误差数据。 **[其他 AI 逆向 · 待验证]**
@@ -2645,6 +2651,7 @@
 
 ### 算法与功能重建
 
+- [3D Model Anything：LiDAR与照片作证据，Agent重建可编辑Three.js房间](cases/wesbos-3d-model-anything-lidar-agent-threejs-reconstruction.md) — 候选介绍Wes Bos的室内重建项目：iPhone采几何和照片，Agent对照同视角渲染迭代Three.js；固定README明确不是一键完美转换，原始扫描未公开。 **[其他 AI 逆向 · 待验证]**
 - [星际视觉参考片：Gemini拆镜、Claude校验与Colab三维底片的idea](cases/interstellar-style-video-gemini-claude-colab-rebuild-idea.md) — Leaf Yeah!对一段联想到星际穿越的视频提出分镜反推、三维重建运镜与video-to-video重绘路线，明确说是猜测；没有实际重建或原片制作证据。 **[其他 AI 逆向 · 待验证]**
 - [Magi-2与Seedance 2：读者对视频模型逆向和低价使用的转述](cases/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — 读者称Magi-2是逆向Seedance 2的视频模型，期待较低积分成本，并把Claude联接其他应用训练模型作背景；无项目方来源或等价验证。 **[其他 AI 逆向 · 待验证]**
 - [Neuron Scientist：播客介绍Agent给Qwen 3.6神经元标注功能](cases/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — Cognitive Revolution介绍与Curt Tigges的访谈，称Neuron Scientist为Qwen 3.6神经元标注功能，讨论稀疏性与对齐代价；未取得方法、数量或实验复核。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [牙科口扫修玩具：Codex处理断件模型，P1S打印后装回](../cases/shining-intraoral-scan-codex-toy-part-p1s-repair.md) — 作者把断成两截的玩具塑料件拼好，用先临口扫取得模型，交Codex处理后用拓竹P1S打印，自报装回可用；无尺寸、模型或耐久测试。 **[其他 AI 逆向 · 待验证]**
+- [换芯版小米AX3000T：作者称与Agent适配刷入OpenWrt](../cases/xiaomi-ax3000t-revised-chip-agent-openwrt-report.md) — 为Switch和电视联网，作者称现成教程不适用于换芯版AX3000T，后来与Agent一起刷成OpenWrt；未说明芯片、固件版本、模型或具体逆向过程。 **[其他 AI 逆向 · 待验证]**
+- [Dell BIOS更新器只有EXE：让Claude提取固件、用USB更新的idea](../cases/claude-bios-exe-payload-extraction-usb-update-idea.md) — Ubuntu用户因Dell BIOS问题不能安装Antigravity，回复者建议Claude从EXE提取固件后在BIOS中经USB更新；仅有“试试”的回应，没有提取或刷写结果。 **[其他 AI 逆向 · 待验证]**
 - [旧游戏机固件找漏洞：Claude Pro用户报告从协助到拒绝](../cases/claude-old-console-firmware-security-research-refusal-report.md) — 用户说几个月前Claude Pro愿意协助寻找旧游戏机固件安全漏洞，数周后开始拒绝多数请求；没有主机型号、会话或漏洞结果。 **[其他 AI 逆向 · 待验证]**
 - [家中网络去遥测：用户称用REA排查广告、订阅与外联](../cases/home-network-rea-telemetry-ads-blocking-report.md) — 用户回忆两年前决定阻止家中AI网络连接，花一个月检查并用REA处理遥测、广告、订阅提示与数据经纪；没有设备、规则或流量验证。 **[REA · 待验证]**
 - [固件任务卡循环后换Neon：Gilles AC报告电路板焊盘探测进展](../cases/gilles-ac-neon-board-firmware-probing-recovery-report.md) — Gilles AC说固件工作中Claude Opus4.6陷入循环，Neon随后数小时让一切工作，包括电路板焊盘探测；设备、固件及验收未公开。 **[其他 AI 逆向 · 待验证]**

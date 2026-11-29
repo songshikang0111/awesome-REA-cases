@@ -1,5 +1,128 @@
 [
   {
+    "id": "shining-intraoral-scan-codex-toy-part-p1s-repair",
+    "title": "牙科口扫修玩具：Codex处理断件模型，P1S打印后装回",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "作者把断成两截的玩具塑料件拼好，用先临口扫取得模型，交Codex处理后用拓竹P1S打印，自报装回可用；无尺寸、模型或耐久测试。",
+    "description": "2026年11月29日15:55:01（北京时间），@hMQ1fmAuq576498报告给儿子修玩具的物理逆向建模经历。目标是一个断成两截的小塑料件；没有图纸，作者也不知道具体尺寸，但原件尚在，因此尝试从实物取得三维模型再打印替代件。\n\n作者称先拼合两截，用平时扫描牙齿的先临口扫扫描，画面中连两个小柱子都能看清；随后让Codex处理模型，交给拓竹P1S打印，最后装回玩具，报告“还真能用”。AI的已述角色仅为处理扫描模型，不能补写成自动修复网格、重建参数化CAD、尺寸优化或从照片独立推断几何。原文未给口扫具体型号、玩具名称、塑料材料、打印参数或加工时间。\n\n补取原帖确认账号与文字，没有取得扫描数据、处理脚本、打印文件、装配公差或耐久测试。装回可用是作者的单次报告，不证明尺寸完全一致、承载性能或长期可靠性；两个小柱子可见也不是计量精度结果。本合集未扫描、处理模型或打印，保留unverified；REA未提。",
+    "sources": [{"label": "作者口扫、Codex、P1S及装回可用的自述，2026-11-29 15:55:01北京时间", "url": "https://x.com/i/status/2126948028464689564"}],
+    "snapshot_date": "2026-11-29",
+    "metadata": ["候选封存0赞、18浏览、0转发、0回复；低传播快照不影响具体实践的收录。", "未提供尺寸误差、模型文件或耐久数据，不能把一次装配成功等同于工程认证。"],
+    "en": {
+      "title": "A dental scanner repairs a toy: Codex processes the model, then a P1S prints the part",
+      "summary": "The author says they reassembled a broken plastic toy part, scanned it with a SHINING intraoral scanner, had Codex process the model and printed a working replacement on a Bambu Lab P1S. Dimensions, files and durability tests are absent.",
+      "description": "At 15:55:01 Beijing time on November 29, 2026, @hMQ1fmAuq576498 reports a physical reverse-modeling repair for their son's toy. The target is a small plastic part broken in two. With no drawing or known dimensions, but the original pieces still available, the author tried capturing its geometry and printing a replacement.\n\nThey say they put the pieces together and scanned them with a SHINING intraoral scanner normally used for teeth. Even two small posts were reportedly visible on screen. They then had Codex process the model and printed it on a Bambu Lab P1S, reporting that it worked when installed back in the toy. The stated AI role is only processing the scanned model: automatic mesh repair, parametric CAD recovery, dimensional optimization or inferring geometry independently from photographs are not established. The scanner model, toy, plastic material, print settings and working time are unspecified.\n\nRetrieval confirmed the account and wording. No scan data, processing script, print file, fit tolerances or durability tests were obtained. Working after reinstallation is one author-reported outcome, not proof of exact dimensional equivalence, load capacity or long-term reliability. Visibility of the two posts is not a metrology result. This collection did not scan, process or print anything. Status is unverified; REA is unmentioned.",
+      "metadata": ["Sealed candidate: 0 likes, 18 views, 0 reposts, 0 replies. Low engagement does not disqualify a concrete practice report.", "No dimensional errors, model files or durability data are supplied; one successful fit is not engineering certification."],
+      "source_labels": ["Author account of intraoral scanning, Codex, P1S printing and successful reinstallation, November 29, 2026 at 15:55:01 Beijing time"]
+    }
+  },
+  {
+    "id": "xiaomi-ax3000t-revised-chip-agent-openwrt-report",
+    "title": "换芯版小米AX3000T：作者称与Agent适配刷入OpenWrt",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "为Switch和电视联网，作者称现成教程不适用于换芯版AX3000T，后来与Agent一起刷成OpenWrt；未说明芯片、固件版本、模型或具体逆向过程。",
+    "description": "2026年11月29日15:54:38（北京时间），@ScultJ55613说家里的Switch经常连不上网，电视看YouTube也要逐台配置代理，于是想用一台独立路由器统一处理。买到的小米AX3000T是作者所称的换芯版，现成教程无法直接使用。\n\n作者报告后来与Agent一起把这台路由器刷成OpenWrt。这是具名设备的AI协作适配与固件互通自述，不等于已经确认从零逆向芯片、恢复引导程序、编写新驱动或获得上游支持。没有给硬件修订号、替换芯片名、OpenWrt镜像和版本、Agent名称、修改清单或串口日志，也未明确报告刷机后Switch和电视的逐项联网验收。\n\n补取原帖确认账号与正文；正文附短链接，但未取得其目标内容，不能补写过程。仅按可见报告收录，刷入成功是作者自述，缺少可复核产物及恢复方案。本合集未下载镜像、连接路由器或刷机，保持unverified；REA未提。",
+    "sources": [{"label": "换芯AX3000T与Agent刷OpenWrt自述，2026-11-29 15:54:38北京时间", "url": "https://x.com/i/status/2126947932750377358"}],
+    "snapshot_date": "2026-11-29", "metadata": ["候选封存2赞、333浏览、0转发、2回复。", "独立路由器是作者的使用目标，不代表已证明所有终端或网络服务可用。"],
+    "en": {
+      "title": "A revised-chip Xiaomi AX3000T: an author reports flashing OpenWrt with an agent",
+      "summary": "The author says standard tutorials did not fit a revised-chip AX3000T and that an agent helped flash OpenWrt for household Switch/TV connectivity. Chip, firmware, model and reversing details are unspecified.",
+      "description": "At 15:54:38 Beijing time on November 29, 2026, @ScultJ55613 says their Switch often failed to connect and watching YouTube on the TV required configuring a proxy on each device. They wanted a separate router to handle connectivity centrally. Their Xiaomi AX3000T was what they call a revised-chip version, so existing tutorials did not directly apply.\n\nThey report subsequently flashing it with OpenWrt together with an agent. This is an AI-collaborative adaptation and firmware-interoperability account for a named device, not established evidence of reversing a chip from scratch, recovering a bootloader, writing a new driver or obtaining upstream support. The hardware revision, replacement chip, OpenWrt image/version, agent, changes and serial logs are absent. The post also does not explicitly report itemized post-flash acceptance tests for the Switch and TV.\n\nRetrieval confirmed the account and visible text. The post includes a shortened link whose destination content was not obtained, so no process is reconstructed from it. Inclusion relies only on the visible report; successful flashing is self-reported without reproducible artifacts or a recovery procedure. This collection did not download an image, connect to the router or flash it. Status remains unverified; REA is unmentioned.",
+      "metadata": ["Sealed candidate: 2 likes, 333 views, 0 reposts, 2 replies.", "A separate router is the author's intended use, not proof that every endpoint or network service works."],
+      "source_labels": ["Account of a revised-chip AX3000T flashed with OpenWrt alongside an agent, November 29, 2026 at 15:54:38 Beijing time"]
+    }
+  },
+  {
+    "id": "can-khong-aoe1-rust-decompile-rl-engine-project",
+    "title": "AoE1反编译到Rust引擎：can_khong报告第二天开始转向RL",
+    "category": "games", "rea": "unknown", "status": "related-project",
+    "summary": "作者称按AoE1反编译代码重建Rust引擎、保留原逻辑，第二天基础引擎已成并开始RL部分；超人类AI仍是目标，未说明AI辅助逆向。",
+    "description": "2026年11月29日15:50:25（北京时间），越南语账号@can_khong91686称正在用Rust从反编译代码重建《帝国时代》第一代（AoE1，当地常称Đế Chế），意图保留原有游戏逻辑并改善运行流畅度。帖子说这是第2天，基础引擎已完成，开始进入强化学习（RL）部分。\n\n项目的具体用途是训练达到超人类水平的AI，让玩家对战，或观看AI互相对战。这里的AI明确是引擎的未来使用者／训练对象；原帖没有说反编译或Rust重写由AI完成，不把@Grok标签当成AI编程归因。因其把逆向恢复的游戏引擎作为AI训练环境，作为进行中的相关项目保留，而不是已完成的AI辅助反编译成功案例。\n\n补取作者串确认账号及原文。Grok回复提到determinism test和GAME_LOGIC_MAP，但作者可见正文没有这些信息，且未核读所附短链目标；不能把机器人回应当作代码、测试或独立验证。没有取得源仓库、目标版本、状态空间、奖励设计、原版对照、帧率或训练成绩；“基础引擎完成”“流畅”均为作者自述，“超人类”是目标。本合集未运行游戏或训练模型，REA与逆向阶段AI角色均未确认。",
+    "sources": [{"label": "作者第2天Rust引擎与RL目标自述，2026-11-29 15:50:25北京时间", "url": "https://x.com/i/status/2126946869918249073"}],
+    "snapshot_date": "2026-11-29", "metadata": ["候选封存0赞、17浏览、0转发、1回复。", "related-project表示AI训练环境与逆向项目相接，不证明AI帮助了反编译；无超人类对战结果。"],
+    "en": {
+      "title": "AoE1 decompiled code to a Rust engine: can_khong reports moving toward RL on day two",
+      "summary": "The author says an AoE1 Rust rebuild preserves decompiled logic, with the basic engine done on day two and RL work beginning. Superhuman AI is a goal; AI assistance in reversing is not established.",
+      "description": "At 15:50:25 Beijing time on November 29, 2026, Vietnamese account @can_khong91686 says they are rebuilding the first Age of Empires, locally called Đế Chế, in Rust from decompiled code. They intend to preserve original game logic while improving smoothness. The post calls this day two, with the basic engine finished and reinforcement-learning work beginning.\n\nThe intended use is to train superhuman AI opponents for players or AI-versus-AI viewing. AI is explicitly a future user/training target of the engine here. The post does not say AI performed decompilation or the Rust rewrite; tagging Grok is not programming attribution. The project is retained as an ongoing related project connecting a reverse-recovered game engine to an AI-training environment, not a completed AI-assisted decompilation success.\n\nRetrieval of the author's thread confirmed attribution and wording. Grok's reply mentions a determinism test and GAME_LOGIC_MAP, but those details are absent from the author's visible text and the shortened-link destination was not read. A bot response is not code, a test artifact or independent validation. No repository, target version, observation/action space, reward design, original-game comparisons, frame rate or training results were obtained. A finished basic engine and smoothness are author claims; superhuman performance is an aspiration. This collection ran no game or training. REA and any AI role in the reversing phase remain unconfirmed.",
+      "metadata": ["Sealed candidate: 0 likes, 17 views, 0 reposts, 1 reply.", "Related-project identifies an AI-training use for a reversing project, not evidence that AI assisted decompilation. No superhuman match results are available."],
+      "source_labels": ["Author's day-two Rust-engine account and RL objective, November 29, 2026 at 15:50:25 Beijing time"]
+    }
+  },
+  {
+    "id": "bradautomates-content-ideas-claude-competitor-topic-workflow",
+    "title": "content-ideas：Claude Skill拆解竞品内容，给出自己的选题起点",
+    "category": "apps", "rea": "other-ai", "status": "related-project",
+    "summary": "候选介绍Brad Bonanno的content-ideas，按竞品互动和评论反推选题；固定README证实四平台与品牌化brief流程，700到一万订阅为作者经历，不是增长因果实验。",
+    "description": "2026年11月29日15:08:13（北京时间）的候选介绍bradautomates/content-ideas：让Claude Skill抓取X、Instagram、TikTok等同赛道账号的高互动内容，拆出可复用选题。它把分析现有作品与受众反应变成创作研究流程，不是二进制逆向或逐字复制内容。候选转述作者用工具在3个月把YouTube订阅从700提高到1万。\n\n补查公开仓库，阅读固定提交17b7e527438e63d00669cefa9e9f7bf606c1cf5c的README，提交日期2026年5月30日00:59:14 UTC，早于本窗口，只作补充来源。作者Brad Bonanno在README自述从700到超过10000订阅的同段经历。文档描述Claude Code及其他Skill宿主，使用ScrapeCreators API采集X、Instagram、TikTok和YouTube，对比账号基线的高表现内容，分析钩子、形式和评论，再根据自身品牌与历史内容给出最多10条选题起点，生成可反馈的HTML简报。\n\nREADME强调只做研究聚合和idea，不代写完整脚本，不替代创作判断。X接口取热门而非全部最新帖子，且没有X评论或转录接口；评论及转录能力不能概括到四平台全部内容。外部采集API需要密钥，不能称作无依赖、无限免费抓取。没有对照实验、频道后台或增长归因审计，不把700到一万写成可保证或由Skill单独导致的结果。\n\n作为AI辅助拆解内容策略的相关项目收录；本合集只读候选和固定README，未运行采集、安装Skill或访问账户，未测效果。REA未提，候选也不是项目首次发布证明。",
+    "sources": [
+      {"label": "content-ideas竞品选题流程的介绍，2026-11-29 15:08:13北京时间", "url": "https://x.com/i/status/2126936251333046405"},
+      {"label": "补充作者固定README：用途、增长自述与平台限制，提交2026-05-30 00:59:14 UTC", "url": "https://github.com/bradautomates/content-ideas/blob/17b7e527438e63d00669cefa9e9f7bf606c1cf5c/README.md"}
+    ],
+    "snapshot_date": "2026-11-29", "metadata": ["候选封存4赞、203浏览、0转发、9回复。", "订阅增长是作者3个月使用经历，不是独立验证的策略收益或因果估计。"],
+    "en": {
+      "title": "content-ideas: a Claude skill studies competitors and briefs your own starting-point ideas",
+      "summary": "The candidate introduces Brad Bonanno's content-ideas competitor-analysis skill. A pinned README documents four-platform, brand-specific briefs; growth from 700 to over 10,000 subscribers is an author account, not a causal growth experiment.",
+      "description": "A candidate at 15:08:13 Beijing time on November 29, 2026 introduces bradautomates/content-ideas: a Claude skill collecting high-engagement posts from niche competitors on X, Instagram, TikTok and other platforms to derive reusable topic ideas. It turns analysis of existing work and audience reactions into a creative-research workflow, rather than binary reversing or verbatim copying. The candidate relays an account of growing a YouTube channel from 700 to 10,000 subscribers in three months.\n\nSupplementary public-repository reading covers README commit 17b7e527438e63d00669cefa9e9f7bf606c1cf5c, dated May 30, 2026 at 00:59:14 UTC, before this window and supporting evidence only. Author Brad Bonanno recounts growth from 700 to over 10,000 subscribers there. The documentation describes Claude Code and other skill hosts, the ScrapeCreators API for X, Instagram, TikTok and YouTube, identifying overperformers against account baselines, analyzing hooks, formats and comments, then proposing up to ten starting-point ideas based on the user's brand and prior work. It produces an HTML brief with feedback.\n\nThe README deliberately limits the tool to aggregation and ideas: it does not write finished scripts or replace creative judgment. X returns popular posts, not every recent post, and has no comment or transcript endpoints; those capabilities must not be extended to all four platforms. The external scraping API requires a key, so this is not dependency-free, unlimited free collection. No controlled experiment, channel analytics or growth-attribution audit was obtained. The 700-to-10,000 account is neither a guaranteed result nor evidence that the skill alone caused growth.\n\nIncluded as a related project for AI-assisted analysis of content strategy. This collection read only the candidate and pinned README, ran no scraping, installed no skill, accessed no account and tested no outcomes. REA is unmentioned; the candidate does not establish a first release date.",
+      "metadata": ["Sealed candidate: 4 likes, 203 views, 0 reposts, 9 replies.", "Subscriber growth is the author's three-month usage account, not independently verified strategy returns or a causal estimate."],
+      "source_labels": ["Introduction to the content-ideas competitor/topic workflow, November 29, 2026 at 15:08:13 Beijing time", "Supplementary pinned author README: scope, growth account and platform limitations, committed May 30, 2026 at 00:59:14 UTC"]
+    }
+  },
+  {
+    "id": "claude-bios-exe-payload-extraction-usb-update-idea",
+    "title": "Dell BIOS更新器只有EXE：让Claude提取固件、用USB更新的idea",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "Ubuntu用户因Dell BIOS问题不能安装Antigravity，回复者建议Claude从EXE提取固件后在BIOS中经USB更新；仅有“试试”的回应，没有提取或刷写结果。",
+    "description": "2026年11月29日14:07:23（北京时间），@harshalftw回复@pratikstemkar，建议让Claude从EXE中提取BIOS固件，放到U盘，直接在BIOS里更新，不经操作系统安装。目标是复用厂商更新器中的固件载荷，使Linux用户不必直接运行Windows EXE；这是封装提取与固件更新互通的具体idea，不是已完成的反编译。\n\n补取同串上文：11月29日，@pratikstemkar说Ubuntu因BIOS中的bug无法安装Antigravity，Dell提供更新，但安装文件是EXE，询问Linux如何使用。建议后，求助者回复“let me try that”，没有报告提取出什么、是否刷入或问题是否消失。上文只用于说明候选的背景，不把补取帖子当新候选。\n\n没有Dell机型、BIOS版本、载荷格式、提取命令、校验结果或厂商支持说明。不能据建议断定EXE内有可直接刷写的完整镜像，更不确认改动固件安全或适用这台机器。本合集未取得更新器、执行文件、提取或刷写；Claude尚为建议工具，REA未提，保持unverified的idea。",
+    "sources": [
+      {"label": "harshalftw建议Claude提取EXE载荷并从BIOS更新，2026-11-29 14:07:23北京时间", "url": "https://x.com/i/status/2126920943360770202"},
+      {"label": "补充父帖：Ubuntu用户说明Dell的EXE更新器困境，2026-11-29", "url": "https://x.com/i/status/2126905902288732619"},
+      {"label": "补充同串求助者仅表示准备尝试，2026-11-29", "url": "https://x.com/i/status/2126922254294691854"}
+    ],
+    "snapshot_date": "2026-11-29", "metadata": ["候选封存0赞、13浏览、0转发、1回复。", "建议及准备尝试不是已成功提取、固件合法性验证或刷写安全保证。"],
+    "en": {
+      "title": "A Dell BIOS update available only as an EXE: a Claude extraction and USB-update idea",
+      "summary": "An Ubuntu user cannot install Antigravity because of a Dell BIOS issue. A reply proposes Claude extracting firmware from the EXE for a BIOS-level USB update. The user only says they will try; no extraction or flashing outcome is reported.",
+      "description": "At 14:07:23 Beijing time on November 29, 2026, @harshalftw replies to @pratikstemkar with a suggestion: ask Claude to extract BIOS firmware from an EXE, place it on a USB drive and update directly through the BIOS rather than the operating system. The objective is to reuse the vendor updater's firmware payload without running a Windows EXE on Linux. This is a concrete packaging-extraction and firmware-interoperability idea, not completed decompilation.\n\nSupplementary thread retrieval supplies the context. On November 29, @pratikstemkar says a BIOS bug prevents installing Antigravity on Ubuntu. Dell has an update, but its installer is an EXE; the user asks how Linux can use it. After the suggestion, they reply 'let me try that', without reporting an extracted payload, flashing or resolution. The parent and follow-up explain the candidate, not additional candidates.\n\nNo Dell model, BIOS version, payload format, extraction command, verification result or vendor support statement is supplied. The suggestion does not establish that the EXE contains a complete directly flashable image, nor that firmware modification is safe or applicable to this machine. This collection obtained no updater, executed no file and performed no extraction or flashing. Claude is a proposed tool; REA is unmentioned. Status remains an unverified idea.",
+      "metadata": ["Sealed candidate: 0 likes, 13 views, 0 reposts, 1 reply.", "A suggestion and intention to try are not successful extraction, firmware-validity verification or a flashing-safety guarantee."],
+      "source_labels": ["harshalftw suggests Claude extracting the EXE payload and updating through BIOS, November 29, 2026 at 14:07:23 Beijing time", "Supplementary parent: an Ubuntu user explains Dell's EXE-updater problem, November 29, 2026", "Supplementary requester reply only expresses an intention to try, November 29, 2026"]
+    }
+  },
+  {
+    "id": "antigravity-rea-android-app-refusal-codex-plan-report",
+    "title": "Android应用逆向受阻：longyudev报告Antigravity／REA拒答与Codex套餐提示",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "longyudev称要用Antigravity经REA分析一款Android应用，却持续被拒；改问Codex得到Pro升级提示。未具名目标及无原始对话，不推断拒绝规则或套餐能力。",
+    "description": "2026年11月29日14:04:38（北京时间），longyudev（@longyudev）报告需要逆向一个Android应用，尝试让Antigravity通过REA分析。作者说只要提到逆向就拒绝，后续对话也一直拒绝；随后改让Codex分析，却得到升级更高级Pro的提示，并将其理解为Plus能力不足。\n\n这是具备任务类型、工具链和受阻结果的失败尝试，未公开应用名称、研究目的、样本、提示词、拒绝原文、模型版本或账户页面。不能从一个用户的回忆认定Antigravity普遍禁止逆向，也不能认定Plus技术上做不了或Pro购买后必然放行；升级提示的确切原因未验证。REA是作者明确拟使用的工具，不代表它已经完成反编译或实际被成功调用。\n\n补取原帖确认署名及正文；未取得会话记录、可复现步骤或后续分析成果。本合集未操作这些服务或目标应用，以unverified保留作者报告，不把失败删成无关，也不补写破解方法、成果或工时。",
+    "sources": [{"label": "longyudev报告REA分析Android应用时的拒答和升级提示，2026-11-29 14:04:38北京时间", "url": "https://x.com/i/status/2126920248368812167"}],
+    "snapshot_date": "2026-11-29", "metadata": ["候选封存0赞、56浏览、0转发、0回复。", "目标应用未具名，拒答及升级提示是用户自述，不证明平台通用政策或付费套餐的技术边界。"],
+    "en": {
+      "title": "Android reversing blocked: longyudev reports Antigravity/REA refusals and a Codex plan prompt",
+      "summary": "longyudev says an attempt to analyze an Android app through Antigravity and REA met repeated refusals; Codex then suggested upgrading to Pro. The app and original dialogue are absent, so neither policy nor plan capability is inferred.",
+      "description": "At 14:04:38 Beijing time on November 29, 2026, longyudev (@longyudev) reports needing to reverse an Android application and asking Antigravity to analyze it through REA. The author says mentioning reversing triggered refusal and subsequent dialogue continued to be refused. They then asked Codex and received a prompt to upgrade to a higher Pro plan, which they interpreted as Plus being insufficient.\n\nThis is a failed attempt with a target type, toolchain and reported blockage. The application, research purpose, sample, prompts, refusal text, model versions and account screen are absent. One user's recollection does not establish a general Antigravity prohibition, that Plus is technically incapable, or that buying Pro would allow the task. The upgrade prompt's exact cause is unverified. REA is explicitly the intended tool, not proof that it successfully ran or completed decompilation.\n\nRetrieval confirmed attribution and text. No conversation logs, reproducible steps or subsequent analysis results were obtained. This collection operated neither the services nor the target app. It retains the author report as unverified rather than discarding failure as irrelevant, and invents no bypass, outcome or working time.",
+      "metadata": ["Sealed candidate: 0 likes, 56 views, 0 reposts, 0 replies.", "The app is unnamed. Refusals and the upgrade prompt are user reports, not proof of platform-wide policy or paid-plan technical limits."],
+      "source_labels": ["longyudev reports refusals and an upgrade prompt while requesting REA analysis of an Android app, November 29, 2026 at 14:04:38 Beijing time"]
+    }
+  },
+  {
+    "id": "wesbos-3d-model-anything-lidar-agent-threejs-reconstruction",
+    "title": "3D Model Anything：LiDAR与照片作证据，Agent重建可编辑Three.js房间",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "候选介绍Wes Bos的室内重建项目：iPhone采几何和照片，Agent对照同视角渲染迭代Three.js；固定README明确不是一键完美转换，原始扫描未公开。",
+    "description": "2026年11月29日13:50:36（北京时间），@0xzouzou的开源项目清单介绍3D Model Anything：带LiDAR的iPhone扫描房间后，让Agent用Three.js重建可浏览、可继续编辑的场景，对照原照片改形状和材质。目标不是只显示扫描网格，而是从实物测量和影像恢复可编辑的室内模型。候选没有给出自己扫描或精度测试，约2K星也只是其转述快照。\n\n补查公开同名项目wesbos/3d-model-anything，阅读固定提交31b2dc9da3fb541e501f2f0936e55b32afb70ee8的README，提交2026年10月22日13:10:20 UTC，早于本窗口。它是补充项目来源，未直接确认候选短链映射。文档包含iPhone采集应用、Three.js查看器、scan-to-threejs Skill和Wes的办公室示例；应用提供几何和照片，Skill指导Agent测量、建模，并按匹配相机视角比较渲染与照片。\n\nREADME明确这是迭代重建工作流，不是一键把扫描完美变成模型；目前针对房间与室内。扫描要求带LiDAR的iPhone或iPad，非LiDAR设备可导入查看。源码可读不代表App Store已发布；Skill仍需要同仓库查看器／运行时配合。公开办公室示例带部分纹理，但原始扫描和照片集合不分发，因此示例的Scan与Overlay关闭；用户自己的参考资产才可用这些模式。代码与Skill为MIT，办公室图片纹理另有资产条款。\n\n未取得尺寸误差、照片对齐指标或独立重建结果。候选的视觉效果评价及文档工作流不是本合集验收，也不保证任意物体或房间可自动复原。本合集只读文档，没有安装依赖、采集空间或运行Agent，保持unverified；REA未提。清单中的CleanYourTV已有记录，无新实验，不重复收录。",
+    "sources": [
+      {"label": "0xzouzou介绍LiDAR到Three.js场景重建，2026-11-29 13:50:36北京时间", "url": "https://x.com/i/status/2126916718354161952"},
+      {"label": "补充同名作者固定README：迭代流程与扫描／发布边界，提交2026-10-22 13:10:20 UTC", "url": "https://github.com/wesbos/3d-model-anything/blob/31b2dc9da3fb541e501f2f0936e55b32afb70ee8/README.md"}
+    ],
+    "snapshot_date": "2026-11-29", "metadata": ["候选封存2赞、285浏览、0转发、4回复；约2K星是候选对该项目的粗略说法，未独立计数。", "原扫描未分发，不能据公开办公室示例独立复跑完整采集到重建流程。"],
+    "en": {
+      "title": "3D Model Anything: LiDAR and photos guide an agent's editable Three.js room reconstruction",
+      "summary": "The candidate introduces Wes Bos's interior-reconstruction workflow: capture geometry/photos on an iPhone, then compare matched-camera renders while iterating Three.js. The pinned README rejects one-click perfection and does not distribute original scans.",
+      "description": "At 13:50:36 Beijing time on November 29, 2026, @0xzouzou's project roundup introduces 3D Model Anything: scan a room with a LiDAR-equipped iPhone, have an agent rebuild a browsable, editable Three.js scene, then correct shapes and materials against photographs. The objective is not merely displaying a scan mesh but recovering an editable interior from physical measurements and images. The candidate supplies no personal scan or accuracy test; roughly 2K stars is its relayed snapshot.\n\nSupplementary public-project lookup found wesbos/3d-model-anything. The README was read at commit 31b2dc9da3fb541e501f2f0936e55b32afb70ee8, dated October 22, 2026 at 13:10:20 UTC, before this window. It is supporting project evidence; the candidate's shortened-link mapping was not directly confirmed. Documentation includes an iPhone capture app, Three.js viewer, scan-to-threejs skill and Wes's office example. The app records geometry and photographs, while the skill guides an agent through measurement, modeling and matched-camera render/photo comparisons.\n\nThe README explicitly describes an iterative reconstruction workflow, not a one-click perfect conversion, currently focused on rooms and interiors. Scanning requires a LiDAR-equipped iPhone or iPad; non-LiDAR devices can import and review scans. Source availability does not establish an App Store release. The skill still needs the repository's companion viewer/runtime. The distributed office example includes selected textures but no original scans or photo collection, so Scan and Overlay are disabled there; those modes require users' own reference assets. Code and skill are MIT licensed, with separate terms for office images/textures.\n\nNo dimensional errors, photo-alignment metrics or independent reconstruction outcomes were obtained. The candidate's visual praise and documented workflow are not acceptance tests by this collection or a guarantee of automatically recovering arbitrary objects or rooms. Only documentation was read; no dependencies were installed, space captured or agent run. Status remains unverified; REA is unmentioned. CleanYourTV, also in the roundup, already has a record and no new experiment, so is not duplicated.",
+      "metadata": ["Sealed candidate: 2 likes, 285 views, 0 reposts, 4 replies. Roughly 2K stars is the candidate's approximate project claim, not an independent count.", "Original scans are not distributed, so the public office demo alone does not permit independent repetition of the entire capture-to-reconstruction workflow."],
+      "source_labels": ["0xzouzou introduces LiDAR-to-Three.js scene reconstruction, November 29, 2026 at 13:50:36 Beijing time", "Supplementary pinned same-name project README: iteration and capture/distribution limits, committed October 22, 2026 at 13:10:20 UTC"]
+    }
+  },
+  {
     "id": "daytona-usa2-power-edition-ai-native-port",
     "title": "Daytona USA 2：AI辅助反编译的街机赛车原生移植报告",
     "category": "games", "rea": "other-ai", "status": "unverified",

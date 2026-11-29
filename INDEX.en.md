@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**2994 entries**, organized by use case, without a Top-N or popularity threshold.
+**3001 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (589)
-- [Hardware and interoperability](categories/en/hardware.md) (784)
-- [Applications and clients](categories/en/apps.md) (1237)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (384)
+- [Games and preservation](categories/en/games.md) (590)
+- [Hardware and interoperability](categories/en/hardware.md) (787)
+- [Applications and clients](categories/en/apps.md) (1239)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (385)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [AoE1 decompiled code to a Rust engine: can_khong reports moving toward RL on day two](cases/en/can-khong-aoe1-rust-decompile-rl-engine-project.md) — The author says an AoE1 Rust rebuild preserves decompiled logic, with the basic engine done on day two and RL work beginning. Superhuman AI is a goal; AI assistance in reversing is not established. **[REA use unconfirmed · Related project]**
 - [Daytona USA 2: an AI-assisted decompilation and native arcade-racer port report](cases/en/daytona-usa2-power-edition-ai-native-port.md) — wanszai's documentation describes AI-assisted full decompilation and a native Windows/Xbox Series X port of SEGA's racer. The 0.0.16 release is documented; 4K, multiplayer and wheel support are project claims, not independently exercised here. **[Other AI-assisted work · Needs verification]**
 - [Yang Liu's game-reversing team: owned B300s, model training and a custom harness](cases/en/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu reports game reversing, an in-house engine and a Rust backend while bringing B300s online, alongside Claude/Astra/Neon use. Token throughput and next-week targets are self-reported, without a named reconstructed game or tests. **[Other AI-assisted work · In progress]**
 - [ChupathingyCE to PSP: Sheepdog01 reports Claude refusing a Halo port mid-project](cases/en/chupathingyce-halo-psp-claude-refusal-report.md) — Sheepdog01 says work is underway to port dtoxmilenko's ChupathingyCE, based on the Halo CE Xbox decompilation, to PSP. Claude reportedly refused after classifying it as Halo recreation; no build or playability evidence is supplied. **[Other AI-assisted work · In progress]**
@@ -620,6 +621,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [A dental scanner repairs a toy: Codex processes the model, then a P1S prints the part](cases/en/shining-intraoral-scan-codex-toy-part-p1s-repair.md) — The author says they reassembled a broken plastic toy part, scanned it with a SHINING intraoral scanner, had Codex process the model and printed a working replacement on a Bambu Lab P1S. Dimensions, files and durability tests are absent. **[Other AI-assisted work · Needs verification]**
+- [A revised-chip Xiaomi AX3000T: an author reports flashing OpenWrt with an agent](cases/en/xiaomi-ax3000t-revised-chip-agent-openwrt-report.md) — The author says standard tutorials did not fit a revised-chip AX3000T and that an agent helped flash OpenWrt for household Switch/TV connectivity. Chip, firmware, model and reversing details are unspecified. **[Other AI-assisted work · Needs verification]**
+- [A Dell BIOS update available only as an EXE: a Claude extraction and USB-update idea](cases/en/claude-bios-exe-payload-extraction-usb-update-idea.md) — An Ubuntu user cannot install Antigravity because of a Dell BIOS issue. A reply proposes Claude extracting firmware from the EXE for a BIOS-level USB update. The user only says they will try; no extraction or flashing outcome is reported. **[Other AI-assisted work · Needs verification]**
 - [Looking for flaws in old console firmware: a Claude Pro user reports help followed by refusals](cases/en/claude-old-console-firmware-security-research-refusal-report.md) — A user says Claude Pro helped with old console firmware security research a few months earlier, then refused most requests weeks later. No console, conversations or vulnerability results are supplied. **[Other AI-assisted work · Needs verification]**
 - [Home-network privacy: a user says REA helped investigate telemetry, ads and outbound activity](cases/en/home-network-rea-telemetry-ads-blocking-report.md) — A user recalls deciding two years earlier to block AI from the home network, spending a month checking everything and using REA on telemetry, ads, subscription prompts and data brokers. No devices, rules or traffic validation are supplied. **[REA · Needs verification]**
 - [Neon after a firmware loop: Gilles AC reports progress including board-pad probing](cases/en/gilles-ac-neon-board-firmware-probing-recovery-report.md) — Gilles AC says Claude Opus 4.6 looped on firmware work, then Neon got everything working within hours, including board-pad probing. Device, firmware and acceptance checks are unavailable. **[Other AI-assisted work · Needs verification]**
@@ -1407,6 +1411,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [content-ideas: a Claude skill studies competitors and briefs your own starting-point ideas](cases/en/bradautomates-content-ideas-claude-competitor-topic-workflow.md) — The candidate introduces Brad Bonanno's content-ideas competitor-analysis skill. A pinned README documents four-platform, brand-specific briefs; growth from 700 to over 10,000 subscribers is an author account, not a causal growth experiment. **[Other AI-assisted work · Related project]**
+- [Android reversing blocked: longyudev reports Antigravity/REA refusals and a Codex plan prompt](cases/en/antigravity-rea-android-app-refusal-codex-plan-report.md) — longyudev says an attempt to analyze an Android app through Antigravity and REA met repeated refusals; Codex then suggested upgrading to Pro. The app and original dialogue are absent, so neither policy nor plan capability is inferred. **[REA · Needs verification]**
 - [Seep Reverse Lab: an agent workbench for client privilege audits with tiered decompilation and knowledge retrieval](cases/en/seep-reverse-lab-ai-client-privilege-audit-workbench.md) — Seep combines binary/APK analysis, MCP, skill routing and a knowledge base for client-side privilege audits. Pinned documentation supports the design; 60%/90% token savings and 8–20 minutes remain project claims, not independent measurements. **[Other AI-assisted work · Related project]**
 - [GhidraGPT: single-function LLM explanations, name/type rewriting and bounded audits](cases/en/ghidragpt-single-function-llm-rewrite-audit-plugin.md) — Mohamed Benchikh's GhidraGPT sends one function's pseudocode to ten provider types for explanation, name/type/comment writeback and security leads. No interprocedural analysis; Audit is not proof and XOR key storage is not encryption. **[Other AI-assisted work · Related project]**
 - [Winamp Enhancer on a Mac: Codex reconstructs a DSP and menu-bar app using DLL probes](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md) — Richard Dingwall reports Codex using Ghidra and a 32-bit Windows audio host to study Enhancer, then rebuilding a JUCE Audio Unit and Apple Silicon menu-bar app. Author listening reports, without public code or error measurements. **[Other AI-assisted work · Needs verification]**
@@ -2647,6 +2653,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [3D Model Anything: LiDAR and photos guide an agent's editable Three.js room reconstruction](cases/en/wesbos-3d-model-anything-lidar-agent-threejs-reconstruction.md) — The candidate introduces Wes Bos's interior-reconstruction workflow: capture geometry/photos on an iPhone, then compare matched-camera renders while iterating Three.js. The pinned README rejects one-click perfection and does not distribute original scans. **[Other AI-assisted work · Needs verification]**
 - [An Interstellar-like reference clip: an idea for Gemini shot analysis, Claude review and Colab 3D plates](cases/en/interstellar-style-video-gemini-claude-colab-rebuild-idea.md) — Leaf Yeah! proposes shot/prompt inference, 3D camera reconstruction and video-to-video repainting for a clip reminiscent of Interstellar, explicitly calling it speculation. No reconstruction or original-production evidence is supplied. **[Other AI-assisted work · Needs verification]**
 - [Magi-2 and Seedance 2: a reader's video-model reversing and lower-cost claim](cases/en/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — A reader calls Magi-2 a video model reverse-engineered from Seedance 2 and anticipates lower credit costs, mentioning Claude-linked model training as background. No developer source or equivalence check is supplied. **[Other AI-assisted work · Needs verification]**
 - [Neuron Scientist: a podcast introduces agent labeling of Qwen 3.6 neurons](cases/en/neuron-scientist-qwen36-agent-neuron-labeling-report.md) — The Cognitive Revolution introduces a Curt Tigges interview about Neuron Scientist labeling Qwen 3.6 neurons, sparsity and the alignment tax. Methods, counts and experimental verification were not obtained. **[Other AI-assisted work · Needs verification]**

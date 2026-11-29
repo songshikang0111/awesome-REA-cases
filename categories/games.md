@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [AoE1反编译到Rust引擎：can_khong报告第二天开始转向RL](../cases/can-khong-aoe1-rust-decompile-rl-engine-project.md) — 作者称按AoE1反编译代码重建Rust引擎、保留原逻辑，第二天基础引擎已成并开始RL部分；超人类AI仍是目标，未说明AI辅助逆向。 **[未确认使用 REA · 相关项目]**
 - [Daytona USA 2：AI辅助反编译的街机赛车原生移植报告](../cases/daytona-usa2-power-edition-ai-native-port.md) — wanszai的文档称通过AI辅助完整反编译，把SEGA街机赛车原生移植到Windows与Xbox Series X；0.0.16发布可查，4K、联机和方向盘能力为项目声明，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [Yang Liu的游戏逆向团队：自有B300、模型训练与专用harness](../cases/yang-endgame-b300-ai-game-reversing-harness.md) — Yang Liu报告团队边上线B300边做游戏逆向、自建引擎与Rust后端，另用Claude／Astra／Neon；给出自报token吞吐与下周目标，没有具名已重建游戏或测试。 **[其他 AI 逆向 · 进行中]**
 - [ChupathingyCE到PSP：Sheepdog01报告Claude中途拒绝Halo移植](../cases/chupathingyce-halo-psp-claude-refusal-report.md) — Sheepdog01称正在把dtoxmilenko基于Halo CE Xbox反编译的ChupathingyCE移植到PSP，Claude将任务认作重建Halo后拒绝继续；未给构建或可玩证据。 **[其他 AI 逆向 · 进行中]**

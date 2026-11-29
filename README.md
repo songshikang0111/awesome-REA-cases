@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 2994 cases & projects
+# 3001 cases & projects
 
-**Latest case update:** November 29, 2026, 12:10 · **Last maintained:** November 29, 2026, 20:02 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case update:** November 29, 2026, 15:55 · **Last maintained:** November 29, 2026, 20:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display or bring an arcade racer and a favorite audio effect to new hardware. Byte matches, interface checks, driving traces and listening reports answer different questions; dates below identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, reopen a display, revive an arcade racer—or scan and print a broken toy part. Byte matches, interface checks, listening and physical-fit reports answer different questions; dates below identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
@@ -32,8 +32,8 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[Capcom vs. SNK 2: matching code, then porting the game](cases/en/cvs2-naomi-dc-claude-decompilation-native-ports.md)** · `2026-11-26` report and pinned docs — gibletto discloses **Claude-assisted reconstruction of three arcade/Dreamcast programs**, with reported byte matches and five-platform ports. Disc assets and many SDK modules are reused; matching originals does not verify port visuals or sound. Network features remain unavailable. Docs read, no builds rerun. `Unverified here`
 7. **[Elecbrakes: audit a trailer's Bluetooth brakes](cases/en/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19` researcher account; `2026-11-20` CVE record — Forck and McCarthy credit **Claude with bytecode analysis and research tooling**, then report tests on their own hardware. EB2/VM1 fixes are documented; older ELBC 2000 had no fix at publication. Static firmware analysis did not demonstrate malicious flashing. Not reproduced here. `Unverified here`
 8. **[rust-anything: rebuild Prettier without guessing its output](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22` report and pinned docs — Agents write Rust against recorded behavior. Updated project docs report **17,224 byte-identical runs, 15,861 fully in Rust**; the rest fall back. The earlier M4 benchmark's roughly 19× CLI gain includes process startup, versus 4.2× warmed in-process. Recording runs real side effects; use isolated copies. Not rerun here. `Unverified here`
-9. **[DRIG: rebuild GRID's racing behavior](cases/en/drig-grid-rust-bevy-ai-behavior-reimplementation.md)** · `2026-11-28` introduction; `2026-11-27` pinned docs — PipeKnight credits **AI agents and Claude with a Rust/Bevy engine**, compared against original driving, AI and audio traces and individual routines. Racing is project-reported; crashes, physics and visual differences remain. Headless checks do not verify full races; Linux testing is WSLg-only. Own game required, not built here. `In progress`
-10. **[Winamp Enhancer: hear an old favorite on a Mac](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29` author thread — Richard Dingwall reports **Codex combining Ghidra with sample-by-sample DLL probes**, then rebuilding an Apple Silicon Audio Unit and menu-bar app. Ableton listening is author-reported, not a published DSP-equivalence test. Code remains private because it reuses original assets; not built or heard here. `Unverified here`
+9. **[Winamp Enhancer: hear an old favorite on a Mac](cases/en/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29` author thread — Richard Dingwall reports **Codex combining Ghidra with sample-by-sample DLL probes**, then rebuilding an Apple Silicon Audio Unit and menu-bar app. Ableton listening is author-reported, not a published DSP-equivalence test. Code remains private because it reuses original assets; not built or heard here. `Unverified here`
+10. **[A dental scanner repairs a toy](cases/en/shining-intraoral-scan-codex-toy-part-p1s-repair.md)** · `2026-11-29` author report — With no drawing, a parent scans the reassembled plastic part, has **Codex process the model and a P1S print a replacement**. It reportedly works when fitted back; no files, dimensional checks or durability tests are supplied. Not printed here. `Unverified here`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **589** |
-| [Hardware & interoperability](categories/en/hardware.md) | **784** |
-| [Applications & clients](categories/en/apps.md) | **1237** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **384** |
+| [Games & preservation](categories/en/games.md) | **590** |
+| [Hardware & interoperability](categories/en/hardware.md) | **787** |
+| [Applications & clients](categories/en/apps.md) | **1239** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **385** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 
