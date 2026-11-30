@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [自建创作者追踪看板：Luc的ScrapeCreators、Claude与Paper订阅替代idea](../cases/creator-tracking-scrapecreators-claude-paper-dashboard-idea.md) — Luc建议用ScrapeCreators供数、Claude与Paper设计看板、定时拉取数据来替代创作者追踪订阅；没有报告已完成看板或实际调用REA。 **[REA · 待验证]**
+- [Hyperliquid节点互通idea：Cain建议用llms.txt公布协议，减少重复逆向](../cases/hyperliquid-node-llms-txt-protocol-spec-idea.md) — Cain O'Sullivan称知道至少三项Hyperliquid节点逆向，建议官方保留闭源但公布node/llms.txt完整协议，供AI时代独立节点和工具开发；没有报告自己实现节点。 **[其他 AI 逆向 · 待验证]**
 - [QuickBooks替代idea：Kollossol认为REA可加速，但不信任一周AI产物管公司财务](../cases/quickbooks-rea-standalone-accounting-rebuild-caution-idea.md) — Kollossol将QuickBooks单机部分视作表格、公式与数据库的重建目标，认为外部集成更难，REA可加速；没有实际重建，也明确提醒财务信任风险。 **[REA · 待验证]**
 - [Windows 10去遥测idea：Snapolino回应Claude构建的fast-decomp，建议完整反编译](../cases/snapolino-fast-decomp-windows10-telemetry-removal-idea.md) — Snapolino在fast-decomp作者帖下建议完整反编译Windows10并移除AI与回传功能；这不是已经执行的操作，也不证明该反编译器能重建整个操作系统。 **[其他 AI 逆向 · 待验证]**
 - [WisprLow：jvalaj取消Wispr Pro后，用本地Parakeet 0.6b做听写替代品](../cases/wisprlow-local-parakeet-dictation-rebuild-report.md) — jvalaj称自建WisprLow替代Wispr Flow，使用本地NVIDIA Parakeet 0.6b，认为不逊原版且免费；Claude只出现在逆向潮流背景中，未明确说明实际开发工具。 **[未确认使用 REA · 待验证]**
@@ -51,7 +53,7 @@
 - [误删n8n节点后：Paul Olusola用Agentday快照重建分支规则](../cases/agentday-n8n-switch-node-memory-reconstruction.md) — Paul Olusola称从Agentday系统记忆快照在AI聊天中恢复28节点流程里误删的Switch及路由，报告20秒；无前后JSON或流程测试。 **[其他 AI 逆向 · 待验证]**
 - [码良研究Claude Code：跨栈修改后让Gemini与GPT交叉审查](../cases/cxjwin-claude-code-reverse-multimodel-review.md) — 码良称研究最新版Claude Code并修改代码，再用Gemini两轮、GPT一轮审查发现问题；没有公开实现或完成验证。 **[其他 AI 逆向 · 进行中]**
 - [信息流跑了一小时：Aron厚玉的AI逆向尝试尚未出结果](../cases/aronhouyu-ai-feed-reconstruction-in-progress.md) — Aron厚玉称让AI逆向一条信息流，运行一小时后仍在等待，也承认自己不清楚具体细节；没有结果或平台归属。 **[其他 AI 逆向 · 进行中]**
-- [小红书封面到分层PSD与模板插件：福克斯的GPT重建及后续计划](../cases/gpt-xiaohongshu-cover-layered-psd-reconstruction.md) — 福克斯先称GPT两条提示词反推封面PSD，现正做内置人物模板插件，计划把爆款封面变为模板；十分钟十几款为自报，没有PSD、插件或视觉对照。 **[其他 AI 逆向 · 进行中]**
+- [小红书封面到分层PSD与模板插件：福克斯的GPT重建及后续计划](../cases/gpt-xiaohongshu-cover-layered-psd-reconstruction.md) — 福克斯先称GPT反推封面PSD，现做人物模板插件；新帖让AI从对话整理多平台PSD模板工作流，未取得流程图内容、PSD或插件验证。 **[其他 AI 逆向 · 进行中]**
 - [熊猫烧香到肥鱼烧香桌宠：一则AI逆向重制的二手介绍](../cases/panda-incense-ai-fatfish-desktop-pet-secondary-report.md) — @ppmmzzcn转帖标题称用AI研究熊猫烧香并做肥鱼烧香桌宠；未给原作者、分析过程或安全验证，不证明恢复病毒逻辑。 **[其他 AI 逆向 · 待验证]**
 - [BDCraft：用Claude与REA研究Blu-Disc Studio的开源替代idea](../cases/bdcraft-blu-disc-studio-claude-rea-alternative-idea.md) — @caybymails提议用Claude／REA做Blu-Disc Studio的开源替代BDCraft；新帖改写目标为MX或UHD，仍无实现。 **[REA · 待验证]**
 - [CleanMyMac研究被拒：@L1muff0追问REA或Craft Anything是否必要](../cases/l1muff0-cleanmymac-claude-proprietary-code-refusal.md) — @L1muff0称尝试同类CleanMyMac研究时，Claude以专有代码为由拒绝，因而询问别人用了什么skill；未确认使用REA。 **[其他 AI 逆向 · 待验证]**

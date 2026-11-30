@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3043 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3047 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（600）
 - [硬件与设备互通](categories/hardware.md)（796）
-- [应用与客户端](categories/apps.md)（1258）
-- [算法与功能重建](categories/algorithms.md)（389）
+- [应用与客户端](categories/apps.md)（1260）
+- [算法与功能重建](categories/algorithms.md)（391）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -656,7 +656,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford因V100不能使用NVIDIA开放驱动而研究驱动；nvdriver文档报告Rust重建580.178.04与V100测试，其他架构仍主要离线验证。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；新固定文档报告升高HBM2时钟后的STREAM提升26.8%，不是同频普遍提速，非Volta仍待真机测试。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**
@@ -1428,6 +1428,8 @@
 
 ### 应用与客户端
 
+- [自建创作者追踪看板：Luc的ScrapeCreators、Claude与Paper订阅替代idea](cases/creator-tracking-scrapecreators-claude-paper-dashboard-idea.md) — Luc建议用ScrapeCreators供数、Claude与Paper设计看板、定时拉取数据来替代创作者追踪订阅；没有报告已完成看板或实际调用REA。 **[REA · 待验证]**
+- [Hyperliquid节点互通idea：Cain建议用llms.txt公布协议，减少重复逆向](cases/hyperliquid-node-llms-txt-protocol-spec-idea.md) — Cain O'Sullivan称知道至少三项Hyperliquid节点逆向，建议官方保留闭源但公布node/llms.txt完整协议，供AI时代独立节点和工具开发；没有报告自己实现节点。 **[其他 AI 逆向 · 待验证]**
 - [QuickBooks替代idea：Kollossol认为REA可加速，但不信任一周AI产物管公司财务](cases/quickbooks-rea-standalone-accounting-rebuild-caution-idea.md) — Kollossol将QuickBooks单机部分视作表格、公式与数据库的重建目标，认为外部集成更难，REA可加速；没有实际重建，也明确提醒财务信任风险。 **[REA · 待验证]**
 - [Windows 10去遥测idea：Snapolino回应Claude构建的fast-decomp，建议完整反编译](cases/snapolino-fast-decomp-windows10-telemetry-removal-idea.md) — Snapolino在fast-decomp作者帖下建议完整反编译Windows10并移除AI与回传功能；这不是已经执行的操作，也不证明该反编译器能重建整个操作系统。 **[其他 AI 逆向 · 待验证]**
 - [WisprLow：jvalaj取消Wispr Pro后，用本地Parakeet 0.6b做听写替代品](cases/wisprlow-local-parakeet-dictation-rebuild-report.md) — jvalaj称自建WisprLow替代Wispr Flow，使用本地NVIDIA Parakeet 0.6b，认为不逊原版且免费；Claude只出现在逆向潮流背景中，未明确说明实际开发工具。 **[未确认使用 REA · 待验证]**
@@ -1477,7 +1479,7 @@
 - [误删n8n节点后：Paul Olusola用Agentday快照重建分支规则](cases/agentday-n8n-switch-node-memory-reconstruction.md) — Paul Olusola称从Agentday系统记忆快照在AI聊天中恢复28节点流程里误删的Switch及路由，报告20秒；无前后JSON或流程测试。 **[其他 AI 逆向 · 待验证]**
 - [码良研究Claude Code：跨栈修改后让Gemini与GPT交叉审查](cases/cxjwin-claude-code-reverse-multimodel-review.md) — 码良称研究最新版Claude Code并修改代码，再用Gemini两轮、GPT一轮审查发现问题；没有公开实现或完成验证。 **[其他 AI 逆向 · 进行中]**
 - [信息流跑了一小时：Aron厚玉的AI逆向尝试尚未出结果](cases/aronhouyu-ai-feed-reconstruction-in-progress.md) — Aron厚玉称让AI逆向一条信息流，运行一小时后仍在等待，也承认自己不清楚具体细节；没有结果或平台归属。 **[其他 AI 逆向 · 进行中]**
-- [小红书封面到分层PSD与模板插件：福克斯的GPT重建及后续计划](cases/gpt-xiaohongshu-cover-layered-psd-reconstruction.md) — 福克斯先称GPT两条提示词反推封面PSD，现正做内置人物模板插件，计划把爆款封面变为模板；十分钟十几款为自报，没有PSD、插件或视觉对照。 **[其他 AI 逆向 · 进行中]**
+- [小红书封面到分层PSD与模板插件：福克斯的GPT重建及后续计划](cases/gpt-xiaohongshu-cover-layered-psd-reconstruction.md) — 福克斯先称GPT反推封面PSD，现做人物模板插件；新帖让AI从对话整理多平台PSD模板工作流，未取得流程图内容、PSD或插件验证。 **[其他 AI 逆向 · 进行中]**
 - [熊猫烧香到肥鱼烧香桌宠：一则AI逆向重制的二手介绍](cases/panda-incense-ai-fatfish-desktop-pet-secondary-report.md) — @ppmmzzcn转帖标题称用AI研究熊猫烧香并做肥鱼烧香桌宠；未给原作者、分析过程或安全验证，不证明恢复病毒逻辑。 **[其他 AI 逆向 · 待验证]**
 - [BDCraft：用Claude与REA研究Blu-Disc Studio的开源替代idea](cases/bdcraft-blu-disc-studio-claude-rea-alternative-idea.md) — @caybymails提议用Claude／REA做Blu-Disc Studio的开源替代BDCraft；新帖改写目标为MX或UHD，仍无实现。 **[REA · 待验证]**
 - [CleanMyMac研究被拒：@L1muff0追问REA或Craft Anything是否必要](cases/l1muff0-cleanmymac-claude-proprietary-code-refusal.md) — @L1muff0称尝试同类CleanMyMac研究时，Claude以专有代码为由拒绝，因而询问别人用了什么skill；未确认使用REA。 **[其他 AI 逆向 · 待验证]**
@@ -2689,6 +2691,8 @@
 
 ### 算法与功能重建
 
+- [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
+- [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
 - [无源码交易EA：EA Forex LAB设计多Agent假说、回测与差异循环重建管线](cases/expert-advisor-multi-agent-behavior-backtest-reconstruction-idea.md) — EA Forex LAB正在设计从Expert Advisor交易行为反推算法的AI管线：多Agent提出独立假说、实现、回测并按差异迭代；仍在架构阶段，没有策略、重建精度或盈利结果。 **[其他 AI 逆向 · 进行中]**
 - [从GTA6传播到音频工具演示：Ivana提出AI读评论、设计婚礼誓词盲测的idea](cases/gta6-launch-ai-audio-cleaner-creator-demo-idea.md) — Ivana建议AI分析10个竞争音频工具视频的字幕与评论，找未回答的测试需求，再设计10秒婚礼誓词盲测及导出跟踪；不是已实现转化数据。 **[其他 AI 逆向 · 待验证]**

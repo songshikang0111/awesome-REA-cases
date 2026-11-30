@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](../cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
+- [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](../cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](../cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
 - [无源码交易EA：EA Forex LAB设计多Agent假说、回测与差异循环重建管线](../cases/expert-advisor-multi-agent-behavior-backtest-reconstruction-idea.md) — EA Forex LAB正在设计从Expert Advisor交易行为反推算法的AI管线：多Agent提出独立假说、实现、回测并按差异迭代；仍在架构阶段，没有策略、重建精度或盈利结果。 **[其他 AI 逆向 · 进行中]**
 - [从GTA6传播到音频工具演示：Ivana提出AI读评论、设计婚礼誓词盲测的idea](../cases/gta6-launch-ai-audio-cleaner-creator-demo-idea.md) — Ivana建议AI分析10个竞争音频工具视频的字幕与评论，找未回答的测试需求，再设计10秒婚礼誓词盲测及导出跟踪；不是已实现转化数据。 **[其他 AI 逆向 · 待验证]**

@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3043 cases & projects
+# 3047 cases & projects
 
-**Latest case update:** November 30, 2026, 11:33 · **Last maintained:** November 30, 2026, 12:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case update:** November 30, 2026, 15:05 · **Last maintained:** November 30, 2026, 16:07 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display, revive an arcade racer—or change how an old RPG plays. Each pick has a concrete target and inspectable methods or an attributed research account. Dates identify sources or author updates, not collection dates; different tests do not establish universal equivalence.
+**10 worth reading**: recover a compiler, reopen a display, revive an arcade racer—or optimize a GPU binary without source. Each pick has a concrete target and inspectable methods or an attributed research account. Dates identify sources or author updates, not collection dates; different tests do not establish universal equivalence.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[OpenFF3 Enhanced: change how Final Fantasy III plays](cases/en/openff3-enhanced-claude-final-fantasy3-native-port.md)** · `2026-11-30` v1.0.0 release and pinned docs — ausnick2001 credits **Claude for much coding and debugging on top of Zerratar's OpenFF decompilation**. Individual-turn battles, adjustable UI and Steam-save importing are project features; v1.0.0 adds health bars and weakness cues. Own game required; GOG is untested, Linux experimental and save conversion may mismatch fields. Not run here. `Unverified here`
 8. **[Luigi's Mansion 2 HD: a Windows rebuild from your own files](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29` report and pinned docs — The developer credits **Claude Code with almost all programming and reversing**, under human direction and review. Story and solo ScareScraper are project-reported playable; 360 fps and 8K are settings, not benchmarks. Multiplayer and non-Windows platforms remain untested or unavailable. Not built here. `Beta`
 9. **[Elecbrakes: audit a trailer's Bluetooth brakes](cases/en/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19` researcher account; `2026-11-20` CVE record — Forck and McCarthy credit **Claude with bytecode analysis and research tooling**, then report tests on their own hardware. EB2/VM1 fixes are documented; older ELBC 2000 had no fix at publication. Static firmware analysis did not demonstrate malicious flashing. Not reproduced here. `Unverified here`
-10. **[rust-anything: rebuild Prettier without guessing its output](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22` report and pinned docs — Agents write Rust against recorded behavior. Updated project docs report **17,224 byte-identical runs, 15,861 fully in Rust**; the rest fall back. The earlier M4 benchmark's roughly 19× CLI gain includes process startup, versus 4.2× warmed in-process. Recording runs real side effects; use isolated copies. Not rerun here. `Unverified here`
+10. **[AsmEvo: optimize a GPU binary without source](cases/en/asmevo-ai-gpu-binary-optimization-report.md)** · `2026-11-30` reports; `2026-08-21` paper v1 — **Claude edits recovered AMDGPU assembly**, checked against the original before timing. The paper reports **29/30 kernels improved, 1.35× geometric mean**; 3.88× is a maximum. Floating-point tolerances and tested launches limit equivalence; this is not CUDA porting. Methods read, not rerun. `Analysis test`
 
 ## Classic cases
 
@@ -53,8 +53,8 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **600** |
 | [Hardware & interoperability](categories/en/hardware.md) | **796** |
-| [Applications & clients](categories/en/apps.md) | **1258** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **389** |
+| [Applications & clients](categories/en/apps.md) | **1260** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **391** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 
