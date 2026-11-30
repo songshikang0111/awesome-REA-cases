@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](../cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
 - [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](../cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](../cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](../cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**

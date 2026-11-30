@@ -1,7 +1,7 @@
 # BLA versus REA: public decoy and resource-budget tests, not a guarantee against reversing
 
 Category: Applications and clients · REA
-Record date: 2026-11-17
+Record date: 2026-12-01
 Stage: Analysis test
 
 At 15:45:00 Beijing time on October 29, 2026, 0xMarioNawfal (@RoundtableSpace) introduces BLA (Blind LLM Agents), claiming decoys and resource-consuming structures in release artifacts make REA fail or exceed budgets while preserving user behavior. npm metadata maps bla-agents to qybaihe/bla. This defends one's own software, not reconstructing a third-party application.
@@ -14,6 +14,11 @@ A new November 10, 01:55:31 candidate cites i10x saying an Electron project samp
 
 This is not independent proof of cloud-LLM decoy pursuit, budget exhaustion or failed complete reversing. The old report's exact REA revision is unconfirmed. Only public text and metadata were read; no installation, target execution or reruns occurred here. Status remains analysis-test without a protection guarantee.
 
+At 00:38:28 Beijing time on December 1, 2026, Tom Hegel relays Gabe's BLA research: 210 matching files from 101 sources over about three weeks, mostly ordinary software, with some masquerading as SentinelOne. In his own thread at 03:09:14, Gabe (@Gabeincognito) explains building YARA rules around the format structures in fake Rust, Go, Electron and Dart metadata. Two samples looked like KREMLIN variants posing as SentinelOne Agent Core; default filenames and placeholder configurations suggested someone testing BLA. A match is not a malware verdict, and 101 sources are not 101 attackers.
+
+Gabe reports VerifiedIDA ignoring fake Rust/Go records and prompt bait in a suspected KREMLIN sample after being briefed on BLA, mapping the installer, anti-VM checks, Ethereum-based configuration and browser-extension installation routines. Acknowledging that briefing bias, he then ran each of BLA's two bundled benchmarks with and without hints. Briefed runs reportedly solved both in under five minutes. Unbriefed runs had answers in under seven but hit a deliberately tight budget before writing the report. He says the results do not support BLA's claimed 100–380-fold token use; this supplies neither a full token bill nor an all-sample success rate or completed unbriefed report. Only the public thread was read here: no samples, harness runs, YARA retests or proof of bypassing all BLA versions.
+
+December 1 sealed candidates: Tom, 7 likes, 764 views, 4 reposts, 3 replies; Gabe's main post, 2 likes, 144 views, 1 repost, 1 reply. The 210 files/101 sources are researcher observations, not an infection count; benchmark timings are author-reported, not rerun.
 Earlier candidate: 10 likes, 10,035 views, 1 repost; November 1: 1 like, 457 views, 0 reposts. Older snapshots retained.
 Bounded sample analyzer paths; token/cost multipliers are estimates, not independently rerun.
 The October 27 report does not validate 3.0.0. November 7 candidate: 2 likes, 663 views, 1 repost.
@@ -31,5 +36,9 @@ The three-tool introduction at 14:13:10 Beijing time on November 17 warns of a p
 - [New account: 607 B to 16.9 MiB and fake-credential review risks, November 10 at 01:55:31 Beijing time](https://x.com/i/status/2119851392353345740)
 - [New account: 17MB errors and screenshot-driven agent limits, November 10 at 03:15:20 Beijing time](https://x.com/i/status/2119871480838148149)
 - [Account of pre-3.2.1 verify accepting broken files and protection limits, November 17 at 14:13:10 Beijing time](https://x.com/i/status/2122573741725270445)
+- [Tom Hegel relays 210-file/101-source observations, December 1, 2026 at 00:38:28 Beijing time](https://x.com/i/status/2127442145137016853)
+- [Gabe's main VerifiedIDA/BLA research post and thread, December 1, 2026 at 03:09:14–03:09:17 Beijing time](https://x.com/i/status/2127480088354812103)
+- [Supplementary author thread: YARA hits and suspected KREMLIN samples, December 1, 2026 at 03:09:16 Beijing time](https://x.com/i/status/2127480095585829043)
+- [Supplementary author thread: briefed/unbriefed timings and report budget cap, December 1, 2026 at 03:09:17 Beijing time](https://x.com/i/status/2127480101222989967)
 
 [中文](../bla-counter-rea-budget-decoy-validation.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3073 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3082 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（609）
-- [硬件与设备互通](categories/hardware.md)（797）
-- [应用与客户端](categories/apps.md)（1269）
-- [算法与功能重建](categories/algorithms.md)（398）
+- [硬件与设备互通](categories/hardware.md)（800）
+- [应用与客户端](categories/apps.md)（1274）
+- [算法与功能重建](categories/algorithms.md)（399）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -638,6 +638,9 @@
 
 ### 硬件与设备互通
 
+- [EDK II的18年旧漏洞：MAIC转述内部Claude的固件研究与补丁](cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — MAIC转述内部Claude的EDK II旧漏洞研究；CVE登记、PXE攻击条件与10月15日修复合入已核到官方文本，但模型贡献、18年历史与厂商部署仍未独立确认。 **[其他 AI 逆向 · 待验证]**
+- [Pixel 6停更后的固件愿望：Eric Stokes想让Gemini反编译成一致C代码](cases/pixel6-gemini-firmware-byte-identical-c-idea.md) — 在GrapheneOS宣布Pixel 6／6 Pro官方固件停更后，Eric以给Gemini的愿望式提示提议反编译固件并逐半字节一致；没有实施或安全补丁成果。 **[其他 AI 逆向 · 待验证]**
+- [Shanling Q2 Pod：Travis称Claude主要编写改版固件，仓库有署名提交](cases/shanling-q2-pod-claude-firmware-rebuild-report.md) — Travis Cole转述Claude帮助改善Shanling Q2播放器固件；公开项目列界面、播放与互通功能，固定提交有Claude共同署名，但未核AI占比或真机效果。 **[其他 AI 逆向 · 进行中]**
 - [Pebble OS到M5Stack Paper Mono lite：Carlos Gong开始让Codex移植](cases/pebble-os-codex-m5stack-paper-mono-lite-port.md) — 作者称以6.2 Astra high fast开始让Codex移植Pebble OS到另一设备，尚无启动、驱动或行为对照结果。 **[其他 AI 逆向 · 进行中]**
 - [2017 Camaro ZL1转向机：Niklas正用Claude研究CAN助力启用消息](cases/camaro-zl1-2017-claude-can-power-steering-project.md) — Niklas称正在用Claude逆向2017 Camaro ZL1电动转向机的CAN消息，目标是启用助力；尚未报告成功、报文内容或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码](cases/gemini-haas-tl2-proprietary-thread-gcode-report.md) — Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。 **[其他 AI 逆向 · 待验证]**
@@ -1438,6 +1441,11 @@
 
 ### 应用与客户端
 
+- [evm-decompile：让Agent从EVM字节码重建可编译Solidity，保留metadata例外](cases/evm-decompile-agent-solidity-byte-matching-project.md) — aaronjmars发布合约源码恢复skill；文档要求编译差分与10000次以上调用对照，但metadata hash不一致、代理未测，不能把宣传的完全相同当原源码恢复。 **[其他 AI 逆向 · 进行中]**
+- [ChatGPT的流式解析：Bryan想研究客户端来改善自己的交互](cases/chatgpt-client-streaming-parser-reconstruction-idea.md) — Bryan称自制方案流式解析未解决、没有ChatGPT顺滑，提出研究其客户端；未报告AI参与实施或已恢复解析器。 **[未确认使用 REA · 待验证]**
+- [先由Agent生成skill再研究CRM：shreyvijayvargiya的进行中尝试](cases/treyvijay-agent-generated-skill-crm-reverse-project.md) — 作者称按输入需求动态生成提示或skill，正试着研究CRM；没有展开目标产品、代码或重建结果，不能当完整CRM替代。 **[其他 AI 逆向 · 进行中]**
+- [GEMINI.md配REA研究单一功能：Archive要求file:line证据与GUESSES列表](cases/archive-gemini-md-rea-feature-evidence-workflow.md) — Archive把Agent课程模式改写为Antigravity／Gemini逆向工作流：规划、阅读、验证分工，报告按代码证据与猜测分开；未给具体应用实测。 **[REA · 相关项目]**
+- [10美元截图工具没复建完：Mahmut报告REA花27美元仍需大量人工](cases/mahmut-rea-screenshot-utility-clone-failure.md) — Mahmut称用REA和Sol重做简单截图应用花27美元仍未完成，续述Claude抵触、Astra较顺；这是失败自述，不是Photoshop或Excel已被复制。 **[REA · 待验证]**
 - [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
 - [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
@@ -2016,7 +2024,7 @@
 - [Ayo的TikTok分析：读者归因REA／Claude，25+与31模型说法尚待核验](cases/ayo-tiktok-rea-claude-on-device-model-analysis-report.md) — 围绕Ayo的TikTok逆向视频，多帖转述端侧模型、传感器和未发私信指控；读者提到REA与Claude并追问证据。未读视频或JSON，不认定监控行为已证实。 **[未确认使用 REA · 待验证]**
 - [Premiere Pro工程格式：Kyle逆向规格，让AI不打开剪辑器也能编辑](cases/techsquidtv-premiere-project-file-ai-editing.md) — Kyle TechSquidTV称正在逆向Premiere Pro项目文件规格，目标让AI Agent直接编辑视频；尚无格式文档、代码或导入导出测试。 **[其他 AI 逆向 · 进行中]**
 - [anti-REA SDK想法：Levi X.想为独立开发者阻挡Agent复制应用](cases/levixhere-anti-rea-sdk-indie-founder-idea.md) — Levi X.从手机Agent与REA结合的复制风险提出防护SDK，尚未说明机制、平台或实验；不是Ju1y已有JS混淆器的更新。 **[REA · 待验证]**
-- [VerifiedIDA：给模型主导的IDA分析保存证据、修改回执与可恢复调查](cases/verifiedida-evidence-led-llm-reversing-harness.md) — SentinelLabs的IDA证据与持久化harness；新转述称强制检查20个ComRAT被调用函数找到旧遗漏，但8编辑扩张265节点暴露成本，机械验证仍不保证语义正确。 **[其他 AI 逆向 · 相关项目]**
+- [VerifiedIDA：给模型主导的IDA分析保存证据、修改回执与可恢复调查](cases/verifiedida-evidence-led-llm-reversing-harness.md) — SentinelLabs的IDA证据与持久化harness；Gabe报告识别BLA伪元数据并分析疑似KREMLIN样本，两基准无提示不到7分钟已有答案但报告前触预算上限，未独立复测。 **[其他 AI 逆向 · 相关项目]**
 - [Diyar波斯语键盘：M.A.H称反编译后用AI审视输入服务风险](cases/diyar-persian-keyboard-ai-decompilation-security-review.md) — 作者报告拆WiX／MSI与.NET9，称AI将Diyar识别为拼写和翻译助手而非木马，同时质疑键盘hook、TSF与密码处理；未核验代码或真实外传。 **[其他 AI 逆向 · 待验证]**
 - [Ivo的英语练习软件：称用REA研究收费产品后做自用版本](cases/ivo-rea-english-practice-app-rebuild-report.md) — Ivo以学英语不想付多份软件费为动机，称REA帮助制作功能相近的自用版本；未命名产品、提供源码或验证练习功能。 **[REA · 待验证]**
 - [巴西银行费用idea：Jason问能否用REA做免手续费App](cases/jason-brazil-bank-fee-free-rea-app-idea.md) — Jason因巴西银行收费高提出REA重建应用的疑问；没有银行、接口或实现，客户端替代不证明可免除服务端费用。 **[REA · 待验证]**
@@ -2204,7 +2212,7 @@
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
-- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](cases/bla-counter-rea-budget-decoy-validation.md) — BLA公开部分REA分析器预算错误；后续转述提醒3.2.1前verify会把坏文件判为通过，token成本仍为自报。保留体积、假凭据及截图路径限制，不保证保护或行为等价。 **[REA · 分析测试]**
+- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](cases/bla-counter-rea-budget-decoy-validation.md) — BLA的诱饵与预算测试不保证阻断逆向；Gabe新报告VerifiedIDA在两基准有提示不到5分钟、无提示不到7分钟已有答案，但后者报告前触顶；210文件观测不等于恶意软件数。 **[REA · 分析测试]**
 - [Rustify：用REA证据、产品规格与分片验证组织二进制到Rust重建](cases/rustify-rea-binary-to-rust-agent-skills.md) — Runchao Han介绍Rustify跨Agent重建工作流，又提出用REA执行轨迹验证保真度；规格、Rust实现与缺口台账公开，但完整产品等价与轨迹验证仍需目标实测。 **[REA · 进行中]**
 - [REA/IDA双Agent隔离：规划者只接规格，专员保留原始分析的提案](cases/annabel-rea-ida-dual-agent-isolation-proposal.md) — Annabel等提出分离规划者与REA/IDA专员；Cloud Whisperer另报告IDA片段受限和本地模型复杂推理不足。均未给受控对照，不能保证隔离或账号安全。 **[REA · 待验证]**
 - [Claude Code状态摘要：遥测成本研究与Bun定时器拦截的转述](cases/claude-code-agent-summary-telemetry-timer-research.md) — 爆裂队长NEXT转述Flamerix的agent_summary成本与非官方Bun钩子；公开issue支持一次四小时会话及bundle分析，不证明所有用户成本相同，也未说明研究是否由AI辅助。 **[未确认使用 REA · 相关项目]**
@@ -2710,6 +2718,7 @@
 
 ### 算法与功能重建
 
+- [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
 - [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**

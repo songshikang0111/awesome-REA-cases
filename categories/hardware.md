@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [EDK II的18年旧漏洞：MAIC转述内部Claude的固件研究与补丁](../cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — MAIC转述内部Claude的EDK II旧漏洞研究；CVE登记、PXE攻击条件与10月15日修复合入已核到官方文本，但模型贡献、18年历史与厂商部署仍未独立确认。 **[其他 AI 逆向 · 待验证]**
+- [Pixel 6停更后的固件愿望：Eric Stokes想让Gemini反编译成一致C代码](../cases/pixel6-gemini-firmware-byte-identical-c-idea.md) — 在GrapheneOS宣布Pixel 6／6 Pro官方固件停更后，Eric以给Gemini的愿望式提示提议反编译固件并逐半字节一致；没有实施或安全补丁成果。 **[其他 AI 逆向 · 待验证]**
+- [Shanling Q2 Pod：Travis称Claude主要编写改版固件，仓库有署名提交](../cases/shanling-q2-pod-claude-firmware-rebuild-report.md) — Travis Cole转述Claude帮助改善Shanling Q2播放器固件；公开项目列界面、播放与互通功能，固定提交有Claude共同署名，但未核AI占比或真机效果。 **[其他 AI 逆向 · 进行中]**
 - [Pebble OS到M5Stack Paper Mono lite：Carlos Gong开始让Codex移植](../cases/pebble-os-codex-m5stack-paper-mono-lite-port.md) — 作者称以6.2 Astra high fast开始让Codex移植Pebble OS到另一设备，尚无启动、驱动或行为对照结果。 **[其他 AI 逆向 · 进行中]**
 - [2017 Camaro ZL1转向机：Niklas正用Claude研究CAN助力启用消息](../cases/camaro-zl1-2017-claude-can-power-steering-project.md) — Niklas称正在用Claude逆向2017 Camaro ZL1电动转向机的CAN消息，目标是启用助力；尚未报告成功、报文内容或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码](../cases/gemini-haas-tl2-proprietary-thread-gcode-report.md) — Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。 **[其他 AI 逆向 · 待验证]**
