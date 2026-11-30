@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [重建Clay：flyingCedSeg称正用REA与Claude Artifact尝试](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 作者称正在重建Clay，并建议Cloudflare MCP和Worker解决后端；未给功能范围、实现或运行结果。 **[REA · 进行中]**
+- [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](../cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
+- [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](../cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
+- [从参考视频复建可交互3D：端哥试YouArt／Fable，评论补述交互逻辑提取](../cases/youart-fable-interactive-3d-reference-video-rebuild-report.md) — ZC回复端哥的YouArt案例，提界面控件、动作触发与参数调节；原作者报告Fable 5.2分析和复刻，但未取得作品或交互测试。 **[其他 AI 逆向 · 待验证]**
+- [桃花源记形式换滕王阁序：Raven称YouArt拆镜后生成97秒古风长卷](../cases/youart-taohuayuan-tengwanggexu-ancient-scroll-video-remake.md) — 评论称80积分半小时完成古风复刻；原作者报告从桃花源记参考片提开场、节奏、字幕配乐，再用七幅长卷做滕王阁序，未审成片。 **[其他 AI 逆向 · 待验证]**
+- [Integuru：从HAR请求依赖生成内部接口Python调用的Agent介绍](../cases/integuru-har-request-dependency-python-integration-report.md) — 七库API研究清单将Integuru定位为读浏览器HAR、建请求依赖图并生成Python的Agent；没有指定目标服务或运行验证。 **[其他 AI 逆向 · 相关项目]**
 - [自建创作者追踪看板：Luc的ScrapeCreators、Claude与Paper订阅替代idea](../cases/creator-tracking-scrapecreators-claude-paper-dashboard-idea.md) — Luc建议用ScrapeCreators供数、Claude与Paper设计看板、定时拉取数据来替代创作者追踪订阅；没有报告已完成看板或实际调用REA。 **[REA · 待验证]**
 - [Hyperliquid节点互通idea：Cain建议用llms.txt公布协议，减少重复逆向](../cases/hyperliquid-node-llms-txt-protocol-spec-idea.md) — Cain O'Sullivan称知道至少三项Hyperliquid节点逆向，建议官方保留闭源但公布node/llms.txt完整协议，供AI时代独立节点和工具开发；没有报告自己实现节点。 **[其他 AI 逆向 · 待验证]**
 - [QuickBooks替代idea：Kollossol认为REA可加速，但不信任一周AI产物管公司财务](../cases/quickbooks-rea-standalone-accounting-rebuild-caution-idea.md) — Kollossol将QuickBooks单机部分视作表格、公式与数据库的重建目标，认为外部集成更难，REA可加速；没有实际重建，也明确提醒财务信任风险。 **[REA · 待验证]**
@@ -613,7 +619,7 @@
 - [EngineerAnything：把网站观察整理为Agent可读Markdown与API的转述](../cases/engineeranything-rea-website-markdown-api-report.md) — Alpha_Ninja称EngineerAnything基于REA，扫描DOM、脚本、依赖、路由、网络与存储，输出单一Markdown；公开源码与API是帖文宣称，未取得对应文档或执行扫描。 **[REA · 相关项目]**
 - [iPhone主机侧AI防御idea：从MVT线索到REA辅助审计的推测方案](../cases/iphone-host-local-llm-forensics-hardening-idea.md) — 三条回复设想在外部Mac/Linux主机用本地LLM、MVT与REA做iPhone取证和闭环防御；没有可运行项目、设备测试或SEP访问证据，不是可用清除方案。 **[REA · 待验证]**
 - [Phison自有代码分析：转述新版Opus拒绝、旧版继续的受阻对照](../cases/phison-own-code-opus-refusal-secondary-report.md) — ZHU YAJUN转述Phison工程师研究自家代码遭Opus 5.5拒绝，切回4.8继续；没有工程师原帖、提示或二进制，不能证明具体政策因果或版本优劣。 **[其他 AI 逆向 · 待验证]**
-- [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](../cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO拆解逐镜制作方法；0xPing报七片六片判对，Destin另质疑新抖音片纯工具仅15–75%。两者输入与完整评估未读，不把制作来源判定当AI鉴伪证明或原Prompt恢复。 **[其他 AI 逆向 · 相关项目]**
+- [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](../cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO逐镜研究制作方法，新增Windows安装自述与五类样例计数；固定文档仍有转码下降。使用者测试、竞争方质疑与项目自评分开，不当鉴伪证明或原Prompt恢复。 **[其他 AI 逆向 · 相关项目]**
 - [chameleon：Oracle自称在做oracle7驱动的REA卫星模型](../cases/chameleon-oracle7-rea-satellite-report.md) — Oracle把chameleon列为自己的satellite models之一，并称其为oracle7版REA；没有架构、代码、目标测试或可用接口。 **[REA · 进行中]**
 - [搜狗输入法：用AI研究断网、禁更新与禁广告脚本的转述idea](../cases/sogou-input-ai-offline-adblock-script-idea.md) — 三项AI话题清单点名研究搜狗输入法并制作一键脚本，发布者自承未核实功能；没有脚本、版本或测试，不宣称隐私与离线能力已实现。 **[其他 AI 逆向 · 待验证]**
 - [上海AI算力中转刑案：转述AI脚本与签名滥用的法律风险](../cases/shanghai-ai-api-signature-abuse-court-report.md) — 帖文转述宗某某借AI研究未公开接口、批量账号与伪造签名转售算力，被判三年缓刑；未取得判决或原始技术记录，只作风险案例，不提供绕过方法。 **[其他 AI 逆向 · 待验证]**
@@ -1167,7 +1173,7 @@
 - [ReaCut：研究剪映本地行为，制作独立视频编辑器](../cases/reacut-jianying-open-editor.md) — 公开研究、独立项目格式和导出验证，明确不承诺商业剪映完整对等。 **[REA · 进行中]**
 - [REA + archify：把分析材料整理成可交互架构图](../cases/rea-archify-diagrams.md) — 作者报告将逆向结果交给架构图 Skill，生成独立 HTML 图示。 **[REA · 相关项目]**
 - [macOS 备忘录：REA三栏重建转述与Little Moments的同目标演示介绍](../cases/apple-notes-rea-swiftui-rebuild.md) — 较早转述称重建三栏SwiftUI笔记交互；Little Moments另介绍用REA制作类似Mac Notes应用的尝试，未给结果，不证明同一实现或同步兼容。 **[REA · 待验证]**
-- [Nuke / Houdini / Gurobi：让 AI 配合 Ghidra 研究替代品的 idea](../cases/industrial-tools-ai-ghidra-rebuild-idea.md) — 建议研究高价创作、求解和工业软件，制作低价替代；无实际分析结果。 **[其他 AI 逆向 · 进行中]**
+- [Nuke / Houdini / Gurobi：让 AI 配合 Ghidra 研究替代品的 idea](../cases/industrial-tools-ai-ghidra-rebuild-idea.md) — 建议AI／Ghidra研究高价创作与求解软件；新增Houdini有用子集、REA辅助发现工具的观点，仍无实施或物理等价测试。 **[其他 AI 逆向 · 进行中]**
 - [reverse-skill：给编程 Agent 的多目标逆向路线](../cases/reverse-skill-agent-workflows.md) — 公开仓库提供规则路由、授权范围、工具索引与离线流程；11月新帖另称44条规则、175条回归用例，不把新旧基准数量当成功目标数。 **[未确认使用 REA · 相关项目]**
 - [自己的预约漏斗：调查前端后重建共享日历](../cases/booking-funnel-rea-calendar.md) — 作者报告 Claude + REA 从公开前端识别预约规则与 API，做出个人日历。 **[REA · 待验证]**
 - [Lotus SmartSuite：用 AI 重建现代 Linux 版本的 idea](../cases/lotus-smartsuite-linux-revival-idea.md) — 希望将停更办公套件而非热门在售软件作为 AI 逆向保存目标。 **[其他 AI 逆向 · 进行中]**

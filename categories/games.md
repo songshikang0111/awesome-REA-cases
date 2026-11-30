@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [game_scarlett_master.exe：0xthe13准备让Gemini接IDA Pro MCP研究](../cases/game-scarlett-master-gemini-ida-mcp-experiment.md) — 作者列出Gemini、IDA Pro MCP、IDA Pro与具体exe进行尝试，没有分析结果；不从文件名推定是哪部游戏。 **[其他 AI 逆向 · 进行中]**
+- [melonDS到真DS：TaylorGreen用AI研究Download Station第二阶段握手](../cases/melonds-real-ds-download-station-ai-handshake-project.md) — 初始Download Play下载已能显示，实际传软件的后续握手仍未解；作者比较Claude护栏和DeepSeek推理困难，没有报告完整传输成功。 **[其他 AI 逆向 · 进行中]**
+- [把RDR2移植到NES？fungalmora给Claude的夸张反编译愿望](../cases/rdr2-claude-nes-decompile-port-joking-idea.md) — 在Claude贡献者与拒绝提示的玩笑串中，作者要求将整部Red Dead Redemption 2反编译到NES；仅具体idea，不是项目启动或可行性证明。 **[其他 AI 逆向 · 待验证]**
+- [PS2战神原生PC重编译：Claude署名提交与仍待全流程通关的项目](../cases/god-of-war-ps2-recomp-claude-contributor-project.md) — yibie发现God of War项目的AI提交归属；补读文档与Claude Opus 5.5署名，项目报告启动与船上战斗，完整通关仍未验证。 **[其他 AI 逆向 · 进行中]**
+- [Paper Mario匹配反编译：能核到Copilot提交，但不能把所有trailer都算AI](../cases/paper-mario-pmret-copilot-contributor-decompilation.md) — yibie转述Paper Mario项目AI参与；补读pmret找到一项Copilot共同署名的链接符号修改，其余trailer包括人类与Dependabot，不能照抄15处全是AI。 **[其他 AI 逆向 · 进行中]**
+- [OP-lite的GTA VI PC研究转述：18至19fps与可重复四分钟基准的主张](../cases/op-lite-gta6-ai-ghidra-optimization-secondary-report.md) — malexc_ai转述Oplite的OP-lite发布和GPU优化，并提建议Ghidra接AI Agent；未取得项目或测试，不能等同其他GTA6移植或确认实际AI调用。 **[未确认使用 REA · 待验证]**
 - [OpenFF3 Enhanced v1.0.0：Claude辅助在既有FF3反编译上改战斗、界面与存档](../cases/openff3-enhanced-claude-final-fantasy3-native-port.md) — ausnick2001的FF3 3D原生增强版基于Zerratar的OpenFF，文档明确Claude编写调试大量代码；v1.0.0增加血条与弱点提示等，GOG未测、Linux实验性，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](../cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
 - [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](../cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
