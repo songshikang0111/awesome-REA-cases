@@ -1,7 +1,7 @@
 # REA-VIDEO: shot-by-shot production research, user feedback and competitor-comparison limits
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-11-25
+Record date: 2026-11-30
 Stage: Related project
 
 A November 3, 2026 roundup at 09:19 Beijing time introduces REA-VIDEO breaking down visuals, styled text, editing and sound to recover visible production structure, not decompile software. A 20:32:06 account cites a product-swapped TikTok's eight shots batched into three generations; filmed camera positions, framing, motion, twelve lighting setups and grading; a 70-second promo at 83% code suitable for Remotion; and SRT/ASS, BPM and effect timing. None is footage analyzed here.
@@ -38,6 +38,9 @@ At 11:11:34 Beijing time on November 25, 2026, 0xPing (@pingfengjj) reports depl
 
 The 11:11:35 English reply repeats the same experiment and links a write-up; it is not a second test. Retrieval confirmed attribution and the Chinese text, but the write-up, seven inputs, reports, model name, tool revision and logs were not obtained, and no test was rerun here. Twelve thousand stars and 1.8 thousand forks are the author's contemporaneous claims, not measurements by this collection. The new user report remains separate from older project tests, music errors and competitor comparisons. Production origins are inferred, not recovered original prompts.
 
+At 11:22:02 Beijing time on November 30, 2026, Destin (API-Finder, @APIfinder_AI) comments that the tool suits production-method analysis but cannot prove AI generation. They characterize the 98–99% figures as results from small sets used to tune rules, and claim tools-only checks score 15–75% on new Douyin videos, improving when a vision model examines frames. Platform recompression also damages the evidence. Retrieval confirms attribution and wording, not the test set, revision, scoring method or report. Personal testing, overlap with the earlier held-out sets and the reported range remain unestablished; 15–75% is not a rerun by this collection and does not erase the older documentation's held-out-set accounting. Prompt and technique suggestions remain inference, not recovered original prompts. AI-origin labels are clues rather than proof of authenticity.
+
+Destin's sealed November 30, 2026 candidate: 1 like, 78 views, 0 reposts, 1 reply. The 15–75% range is the commenter's figure, not a rerun here.
 November 25, 2026 at 11:11:34 sealed candidate: 3 likes, 89 views, 0 reposts, 5 replies. English reply: 0 likes, 33 views, 0 reposts, 0 replies. Seven clips is a user report, not a rerun here.
 November 11 at 13:46:05 sealed candidate: 2 likes, 89 views, 0 reposts. Satisfaction and costs are author-reported; the video and bills were not checked.
 November 10 at 10:50:49 sealed candidate: 3 likes, 58 views, 0 reposts. Original footage and the analysis report were not read.
@@ -83,5 +86,6 @@ A three-tool account at 00:29:05 Beijing time on November 25, 2026 positions Jun
 - [New retelling: no new-video rendering or generated Remotion project, November 18, 2026 at 10:56:22 Beijing time](https://x.com/i/status/2122886603706417609)
 - [Archive proposes an REA-video/ffmpeg-skill/pixelfx pipeline, November 20, 2026 at 20:13:55 Beijing time](https://x.com/i/status/2123751694072738000)
 - [wluha reports eleven tools and four intro-remake iterations, November 23, 2026 at 00:30:11 Beijing time](https://x.com/i/status/2124540960382021816)
+- [Destin comments on REA-video detection figures, Douyin transcoding and vision models, November 30, 2026 at 11:22:02 Beijing time; no test report supplied](https://x.com/i/status/2127241716281565495)
 
 [中文](../rea-video-shot-breakdown-rebuild-report.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

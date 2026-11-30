@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [OpenFF3 Enhanced v1.0.0：Claude辅助在既有FF3反编译上改战斗、界面与存档](../cases/openff3-enhanced-claude-final-fantasy3-native-port.md) — ausnick2001的FF3 3D原生增强版基于Zerratar的OpenFF，文档明确Claude编写调试大量代码；v1.0.0增加血条与弱点提示等，GOG未测、Linux实验性，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](../cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
 - [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](../cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
 - [IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试](../cases/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — 讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。 **[其他 AI 逆向 · 待验证]**

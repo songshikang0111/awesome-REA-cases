@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](../cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
+- [无源码交易EA：EA Forex LAB设计多Agent假说、回测与差异循环重建管线](../cases/expert-advisor-multi-agent-behavior-backtest-reconstruction-idea.md) — EA Forex LAB正在设计从Expert Advisor交易行为反推算法的AI管线：多Agent提出独立假说、实现、回测并按差异迭代；仍在架构阶段，没有策略、重建精度或盈利结果。 **[其他 AI 逆向 · 进行中]**
 - [从GTA6传播到音频工具演示：Ivana提出AI读评论、设计婚礼誓词盲测的idea](../cases/gta6-launch-ai-audio-cleaner-creator-demo-idea.md) — Ivana建议AI分析10个竞争音频工具视频的字幕与评论，找未回答的测试需求，再设计10秒婚礼誓词盲测及导出跟踪；不是已实现转化数据。 **[其他 AI 逆向 · 待验证]**
 - [公开竞争者增长拆解：Mehdi称Grok Bot与Treg工作流花费0.06美元](../cases/mehdi-grokbot-treg-public-growth-teardown-report.md) — Mehdi建议研究真正增长的公司，自述使用Grok Bot与Treg rea-marketing，称公开资料成本0.06美元；目标公司和报告未取得。 **[其他 AI 逆向 · 待验证]**
 - [3D Model Anything：LiDAR与照片作证据，Agent重建可编辑Three.js房间](../cases/wesbos-3d-model-anything-lidar-agent-threejs-reconstruction.md) — 候选介绍Wes Bos的室内重建项目：iPhone采几何和照片，Agent对照同视角渲染迭代Three.js；固定README明确不是一键完美转换，原始扫描未公开。 **[其他 AI 逆向 · 待验证]**

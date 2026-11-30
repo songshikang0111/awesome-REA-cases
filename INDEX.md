@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3037 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3043 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（599）
-- [硬件与设备互通](categories/hardware.md)（795）
-- [应用与客户端](categories/apps.md)（1256）
-- [算法与功能重建](categories/algorithms.md)（387）
+- [游戏与游戏保存](categories/games.md)（600）
+- [硬件与设备互通](categories/hardware.md)（796）
+- [应用与客户端](categories/apps.md)（1258）
+- [算法与功能重建](categories/algorithms.md)（389）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [OpenFF3 Enhanced v1.0.0：Claude辅助在既有FF3反编译上改战斗、界面与存档](cases/openff3-enhanced-claude-final-fantasy3-native-port.md) — ausnick2001的FF3 3D原生增强版基于Zerratar的OpenFF，文档明确Claude编写调试大量代码；v1.0.0增加血条与弱点提示等，GOG未测、Linux实验性，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
 - [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
 - [IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试](cases/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — 讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。 **[其他 AI 逆向 · 待验证]**
@@ -628,6 +629,7 @@
 
 ### 硬件与设备互通
 
+- [2017 Camaro ZL1转向机：Niklas正用Claude研究CAN助力启用消息](cases/camaro-zl1-2017-claude-can-power-steering-project.md) — Niklas称正在用Claude逆向2017 Camaro ZL1电动转向机的CAN消息，目标是启用助力；尚未报告成功、报文内容或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码](cases/gemini-haas-tl2-proprietary-thread-gcode-report.md) — Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。 **[其他 AI 逆向 · 待验证]**
 - [Vizio电视隐私争议下的idea：BJ建议Claude重写固件与自选功能](cases/claude-tv-custom-firmware-feature-rebuild-idea.md) — BJ回应Vizio电视隐私与HDMI争议，建议Claude写自定义固件并指导连接刷写；没有型号、启动链研究或实际刷写证据。 **[其他 AI 逆向 · 待验证]**
 - [公司加密狗采购：peak称第一次用REA逆向省下60万，未有核验材料](cases/peak-rea-company-dongle-procurement-savings-claim.md) — peak自述首次使用REA研究加密狗，为公司省60万采购费；未说明软硬件、方法、币种、采购计算或授权，不作为已验证节省。 **[REA · 待验证]**
@@ -1426,6 +1428,8 @@
 
 ### 应用与客户端
 
+- [QuickBooks替代idea：Kollossol认为REA可加速，但不信任一周AI产物管公司财务](cases/quickbooks-rea-standalone-accounting-rebuild-caution-idea.md) — Kollossol将QuickBooks单机部分视作表格、公式与数据库的重建目标，认为外部集成更难，REA可加速；没有实际重建，也明确提醒财务信任风险。 **[REA · 待验证]**
+- [Windows 10去遥测idea：Snapolino回应Claude构建的fast-decomp，建议完整反编译](cases/snapolino-fast-decomp-windows10-telemetry-removal-idea.md) — Snapolino在fast-decomp作者帖下建议完整反编译Windows10并移除AI与回传功能；这不是已经执行的操作，也不证明该反编译器能重建整个操作系统。 **[其他 AI 逆向 · 待验证]**
 - [WisprLow：jvalaj取消Wispr Pro后，用本地Parakeet 0.6b做听写替代品](cases/wisprlow-local-parakeet-dictation-rebuild-report.md) — jvalaj称自建WisprLow替代Wispr Flow，使用本地NVIDIA Parakeet 0.6b，认为不逊原版且免费；Claude只出现在逆向潮流背景中，未明确说明实际开发工具。 **[未确认使用 REA · 待验证]**
 - [REA接harness2：Archive提出边研究闭源功能、边迭代Agent脚手架的idea](cases/rea-harness2-self-improving-app-feature-study-idea.md) — Archive建议REA在Codex中分析一个闭源功能，让harness2反复修改提示词、技能和子Agent；未给真实目标、评价指标或迭代成绩。 **[REA · 待验证]**
 - [Word能否反编译成AI原生版：Jon Wu在律所部署讨论中的idea](cases/word-decompile-ai-native-rebuild-question-idea.md) — Jon Wu回应律所合伙人离不开Word的讨论，问能否直接反编译并重建AI原生版本；未选模型、提出兼容方案或开始实施。 **[未确认使用 REA · 待验证]**
@@ -1473,7 +1477,7 @@
 - [误删n8n节点后：Paul Olusola用Agentday快照重建分支规则](cases/agentday-n8n-switch-node-memory-reconstruction.md) — Paul Olusola称从Agentday系统记忆快照在AI聊天中恢复28节点流程里误删的Switch及路由，报告20秒；无前后JSON或流程测试。 **[其他 AI 逆向 · 待验证]**
 - [码良研究Claude Code：跨栈修改后让Gemini与GPT交叉审查](cases/cxjwin-claude-code-reverse-multimodel-review.md) — 码良称研究最新版Claude Code并修改代码，再用Gemini两轮、GPT一轮审查发现问题；没有公开实现或完成验证。 **[其他 AI 逆向 · 进行中]**
 - [信息流跑了一小时：Aron厚玉的AI逆向尝试尚未出结果](cases/aronhouyu-ai-feed-reconstruction-in-progress.md) — Aron厚玉称让AI逆向一条信息流，运行一小时后仍在等待，也承认自己不清楚具体细节；没有结果或平台归属。 **[其他 AI 逆向 · 进行中]**
-- [小红书封面到分层PSD：@fksmrsk称GPT两条提示词完成反推](cases/gpt-xiaohongshu-cover-layered-psd-reconstruction.md) — @fksmrsk称GPT两条提示词还原小红书热门封面的字体与PSD分层，一次成型；未取得PSD、提示词或视觉对照。 **[其他 AI 逆向 · 待验证]**
+- [小红书封面到分层PSD与模板插件：福克斯的GPT重建及后续计划](cases/gpt-xiaohongshu-cover-layered-psd-reconstruction.md) — 福克斯先称GPT两条提示词反推封面PSD，现正做内置人物模板插件，计划把爆款封面变为模板；十分钟十几款为自报，没有PSD、插件或视觉对照。 **[其他 AI 逆向 · 进行中]**
 - [熊猫烧香到肥鱼烧香桌宠：一则AI逆向重制的二手介绍](cases/panda-incense-ai-fatfish-desktop-pet-secondary-report.md) — @ppmmzzcn转帖标题称用AI研究熊猫烧香并做肥鱼烧香桌宠；未给原作者、分析过程或安全验证，不证明恢复病毒逻辑。 **[其他 AI 逆向 · 待验证]**
 - [BDCraft：用Claude与REA研究Blu-Disc Studio的开源替代idea](cases/bdcraft-blu-disc-studio-claude-rea-alternative-idea.md) — @caybymails提议用Claude／REA做Blu-Disc Studio的开源替代BDCraft；新帖改写目标为MX或UHD，仍无实现。 **[REA · 待验证]**
 - [CleanMyMac研究被拒：@L1muff0追问REA或Craft Anything是否必要](cases/l1muff0-cleanmymac-claude-proprietary-code-refusal.md) — @L1muff0称尝试同类CleanMyMac研究时，Claude以专有代码为由拒绝，因而询问别人用了什么skill；未确认使用REA。 **[其他 AI 逆向 · 待验证]**
@@ -2033,7 +2037,7 @@
 - [EngineerAnything：把网站观察整理为Agent可读Markdown与API的转述](cases/engineeranything-rea-website-markdown-api-report.md) — Alpha_Ninja称EngineerAnything基于REA，扫描DOM、脚本、依赖、路由、网络与存储，输出单一Markdown；公开源码与API是帖文宣称，未取得对应文档或执行扫描。 **[REA · 相关项目]**
 - [iPhone主机侧AI防御idea：从MVT线索到REA辅助审计的推测方案](cases/iphone-host-local-llm-forensics-hardening-idea.md) — 三条回复设想在外部Mac/Linux主机用本地LLM、MVT与REA做iPhone取证和闭环防御；没有可运行项目、设备测试或SEP访问证据，不是可用清除方案。 **[REA · 待验证]**
 - [Phison自有代码分析：转述新版Opus拒绝、旧版继续的受阻对照](cases/phison-own-code-opus-refusal-secondary-report.md) — ZHU YAJUN转述Phison工程师研究自家代码遭Opus 5.5拒绝，切回4.8继续；没有工程师原帖、提示或二进制，不能证明具体政策因果或版本优劣。 **[其他 AI 逆向 · 待验证]**
-- [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO拆解逐镜制作方法；0xPing新报七片跑通六片判对、一段实拍加入视觉模型后翻转判定。报告与输入未读，不能外推检测准确率或恢复原Prompt。 **[其他 AI 逆向 · 相关项目]**
+- [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO拆解逐镜制作方法；0xPing报七片六片判对，Destin另质疑新抖音片纯工具仅15–75%。两者输入与完整评估未读，不把制作来源判定当AI鉴伪证明或原Prompt恢复。 **[其他 AI 逆向 · 相关项目]**
 - [chameleon：Oracle自称在做oracle7驱动的REA卫星模型](cases/chameleon-oracle7-rea-satellite-report.md) — Oracle把chameleon列为自己的satellite models之一，并称其为oracle7版REA；没有架构、代码、目标测试或可用接口。 **[REA · 进行中]**
 - [搜狗输入法：用AI研究断网、禁更新与禁广告脚本的转述idea](cases/sogou-input-ai-offline-adblock-script-idea.md) — 三项AI话题清单点名研究搜狗输入法并制作一键脚本，发布者自承未核实功能；没有脚本、版本或测试，不宣称隐私与离线能力已实现。 **[其他 AI 逆向 · 待验证]**
 - [上海AI算力中转刑案：转述AI脚本与签名滥用的法律风险](cases/shanghai-ai-api-signature-abuse-court-report.md) — 帖文转述宗某某借AI研究未公开接口、批量账号与伪造签名转售算力，被判三年缓刑；未取得判决或原始技术记录，只作风险案例，不提供绕过方法。 **[其他 AI 逆向 · 待验证]**
@@ -2113,7 +2117,7 @@
 - [Android手机安全审计：Forem提出Claude经ADB与jadx追查可疑App](cases/forem-android-adb-jadx-claude-audit-idea.md) — Forem给出先只读查包、权限、活动，再反编译可疑APK的提示；这是调查方案，不是已发现间谍软件或保证能取七天流量。 **[其他 AI 逆向 · 待验证]**
 - [GeForce Now：Angel请Codex定制他人逆向的客户端](cases/geforce-now-codex-client-tailoring-report.md) — Angel称闭源GeForce Now无法像Moonlight那样直接优化，因此找到第三方逆向版本再交Codex个性化；没有仓库或性能对照。 **[其他 AI 逆向 · 待验证]**
 - [HyperOS3 SystemHelper：MeT称GPT发现应用清单与SIM标识载荷](cases/hyperos3-systemhelper-gpt-app-telemetry-report.md) — MeT承认旧GPT分析未细查启用逻辑，区分SystemHelper与录屏组件；新增两版HTTP加密正文解读，仍无动态上报验证。 **[其他 AI 逆向 · 待验证]**
-- [HyperOS3系统安全组件：GPT反诈录屏与云检测分析的作者报告](cases/hyperos3-security-component-gpt-screen-audit.md) — MeT承认GPT旧分析未查启用逻辑；后续二手材料称反诈默认关闭、须授权。录屏能力、实际触发与SystemHelper仍须分开，未做动态验证。 **[其他 AI 逆向 · 待验证]**
+- [HyperOS3反诈组件：GPT研究后，Grok综合区分本地记录与条件式录屏](cases/hyperos3-security-component-gpt-screen-audit.md) — MeT承认GPT旧分析未查启用逻辑；零号用Grok读公开分析，区分本地72小时行为记录与须开启授权的3秒录屏。新综合无原报告清单或动态测试，不证明所有型号实际行为。 **[其他 AI 逆向 · 待验证]**
 - [iPhone Superwhisper：Joe Dubs想用REA减少听写切换](cases/superwhisper-iphone-rea-keyboard-integration-idea.md) — Joe Dubs觉得iPhone听写体验笨重，询问REA能否研究键盘整合，减少切换与橙色提示；没有实现，也未证明系统隐私限制可绕过。 **[REA · 待验证]**
 - [Worldling5.2：Codex按手册重建Linux版WordPerfect5.1体验](cases/worldling52-codex-wordperfect51-linux-rebuild.md) — Lynn Cole用Go与Bubbletea重做童年DOS文字处理器，让Codex读规格教程；文档流程已入，UI与打印驱动仍在做，100%格式兼容只是目标。 **[其他 AI 逆向 · 进行中]**
 - [DuoDesk：Opus改造TwinDesk开源共享引擎，而非已证实逆向TeamViewer](cases/duodesk-opus-open-engine-desktop-sharing-report.md) — Movez称11个Opus Agent改约370文件；Ahmed Reza质疑逆向说法，固定README确认DuoDesk为Inuka Asith的TwinDesk分支、沿用GPL。功能和安全仍未运行核验。 **[其他 AI 逆向 · 待验证]**
@@ -2685,6 +2689,8 @@
 
 ### 算法与功能重建
 
+- [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
+- [无源码交易EA：EA Forex LAB设计多Agent假说、回测与差异循环重建管线](cases/expert-advisor-multi-agent-behavior-backtest-reconstruction-idea.md) — EA Forex LAB正在设计从Expert Advisor交易行为反推算法的AI管线：多Agent提出独立假说、实现、回测并按差异迭代；仍在架构阶段，没有策略、重建精度或盈利结果。 **[其他 AI 逆向 · 进行中]**
 - [从GTA6传播到音频工具演示：Ivana提出AI读评论、设计婚礼誓词盲测的idea](cases/gta6-launch-ai-audio-cleaner-creator-demo-idea.md) — Ivana建议AI分析10个竞争音频工具视频的字幕与评论，找未回答的测试需求，再设计10秒婚礼誓词盲测及导出跟踪；不是已实现转化数据。 **[其他 AI 逆向 · 待验证]**
 - [公开竞争者增长拆解：Mehdi称Grok Bot与Treg工作流花费0.06美元](cases/mehdi-grokbot-treg-public-growth-teardown-report.md) — Mehdi建议研究真正增长的公司，自述使用Grok Bot与Treg rea-marketing，称公开资料成本0.06美元；目标公司和报告未取得。 **[其他 AI 逆向 · 待验证]**
 - [3D Model Anything：LiDAR与照片作证据，Agent重建可编辑Three.js房间](cases/wesbos-3d-model-anything-lidar-agent-threejs-reconstruction.md) — 候选介绍Wes Bos的室内重建项目：iPhone采几何和照片，Agent对照同视角渲染迭代Three.js；固定README明确不是一键完美转换，原始扫描未公开。 **[其他 AI 逆向 · 待验证]**

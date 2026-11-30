@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3037 个案例与项目
+# 3043 个案例与项目
 
-**最近案例更新：**2026 年 11 月 30 日 07:55 · **最近维护：**2026 年 11 月 30 日 08:11 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例更新：**2026 年 11 月 30 日 11:33 · **最近维护：**2026 年 11 月 30 日 12:14 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、重新开放显示屏、带回街机赛车，也为 Agent 打造反编译器。每项都有具体目标，以及可读的方法或有归属的研究经历；日期是来源或作者更新日期，不是收录日期，不同测试也不等于普遍等价。
+**10 个值得读的案例**：恢复编译器、重新开放显示屏、带回街机赛车，也改变老 RPG 的玩法。每项都有具体目标，以及可读的方法或有归属的研究经历；日期是来源或作者更新日期，不是收录日期，不同测试也不等于普遍等价。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[OpenGlass Go：重新开放裸眼3D屏](cases/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22`作者串与固定构建文档 — Megabits将**逆向和初期代码归功Kimi，Armbian固件收尾归功Gemini Neon**。公开文档列3D媒体播放、文件传输与STM32控制；真机测试为项目自报，内核bug仍待提交。本合集未构建或刷写。`进行中`
@@ -30,10 +30,10 @@
 4. **[FreeCAD：不点屏幕，先造接口](cases/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26`作者更新与固定研究文档 — **DeepSeek／REA把FreeCAD接成MCP**，五任务各设置三次，自报全部检查通过。演示的55倍速度／35倍少Token不含30至85分钟的服务构建，并非通用CAD提速。已读方法，未重跑。`分析测试`
 5. **[Forza Motorsport 4：Xbox赛车到Windows与Mac](cases/i2kiselev-forza4-ai-static-recompilation.md)** · `2026-11-27`介绍；`2026-11-15`固定文档 — **AI辅助静态重编译新增Apple Silicon预览**，贡献者报告M1 Max／M3的Free Play测试。Windows单机5K为102fps，不是5K240fps或Mac性能。须自备游戏盘；macOS14本身及部分Mac功能仍未测，本合集未构建。`进行中`
 6. **[Daytona USA 2：把街机赛车带回家](cases/daytona-usa2-power-edition-ai-native-port.md)** · `2026-11-29`介绍；`2026-11-28`发布（北京时间）— wanszai披露**AI辅助反编译与Windows／Xbox Series X原生移植**，项目列4K、方向盘与局域网／在线赛车。测试为项目方私人测试，Xbox 360仍在计划中；须自备ROM，本合集未运行。`未独立核验`
-7. **[路易吉洋馆2 HD：自有文件构建Windows版](cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29`介绍与固定文档 — 开发者披露**几乎全部编程与逆向由Claude Code完成**，人负责指导与审阅。剧情与单人ScareScraper可玩为项目报告；360fps与8K是设置，不是跑分。多人不可用，非Windows平台未测；本合集未构建。`Beta`
-8. **[Elecbrakes：研究拖车的蓝牙刹车](cases/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19`研究者原文；`2026-11-20`CVE登记 — Forck与McCarthy用**Claude读字节码、做研究工具**，再报告自有硬件测试。EB2／VM1修复有文档，旧ELBC 2000截至原文无修复；固件静态分析没有证明恶意刷写。本合集未复现。`未独立核验`
-9. **[rust-anything：重建Prettier，不猜输出](cases/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22`介绍与固定文档 — Agent按录制行为写Rust，新文档报告**17224次字节一致，15861次全在Rust**，其余回退。此前M4基准中CLI约19倍含进程启动优势，预热进程内为4.2倍。录制会真实执行副作用，须用隔离副本；本合集未重跑。`未独立核验`
-10. **[Winamp Enhancer：在Mac重听熟悉的老音效](cases/dingwall-enhancer-winamp-codex-apple-silicon-reconstruction.md)** · `2026-11-29`作者串 — Richard Dingwall报告**Codex结合Ghidra与逐样本DLL探针**，重建Apple Silicon Audio Unit和菜单栏应用。Ableton试听为作者自述，不是公开的DSP等价测试；代码因复用原资产暂不公开，本合集未构建或试听。`未独立核验`
+7. **[OpenFF3 Enhanced：改变最终幻想III的玩法](cases/openff3-enhanced-claude-final-fantasy3-native-port.md)** · `2026-11-30`v1.0.0发布与固定文档 — ausnick2001明确**在Zerratar的OpenFF反编译基础上，由Claude编写调试大量代码**。逐人回合、可调界面和Steam存档导入为项目功能，1.0.0新增血条与弱点提示。须自备游戏；GOG未测、Linux实验性，存档转换可能字段不符。本合集未运行。`未独立核验`
+8. **[路易吉洋馆2 HD：自有文件构建Windows版](cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29`介绍与固定文档 — 开发者披露**几乎全部编程与逆向由Claude Code完成**，人负责指导与审阅。剧情与单人ScareScraper可玩为项目报告；360fps与8K是设置，不是跑分。多人不可用，非Windows平台未测；本合集未构建。`Beta`
+9. **[Elecbrakes：研究拖车的蓝牙刹车](cases/elecbrakes-claude-android-brake-audit-report.md)** · `2026-11-19`研究者原文；`2026-11-20`CVE登记 — Forck与McCarthy用**Claude读字节码、做研究工具**，再报告自有硬件测试。EB2／VM1修复有文档，旧ELBC 2000截至原文无修复；固件静态分析没有证明恶意刷写。本合集未复现。`未独立核验`
+10. **[rust-anything：重建Prettier，不猜输出](cases/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-11-22`介绍与固定文档 — Agent按录制行为写Rust，新文档报告**17224次字节一致，15861次全在Rust**，其余回退。此前M4基准中CLI约19倍含进程启动优势，预热进程内为4.2倍。录制会真实执行副作用，须用隔离副本；本合集未重跑。`未独立核验`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **599** |
-| [硬件与设备互通](categories/hardware.md) | **795** |
-| [应用与客户端](categories/apps.md) | **1256** |
-| [算法与功能重建](categories/algorithms.md) | **387** |
+| [游戏与游戏保存](categories/games.md) | **600** |
+| [硬件与设备互通](categories/hardware.md) | **796** |
+| [应用与客户端](categories/apps.md) | **1258** |
+| [算法与功能重建](categories/algorithms.md) | **389** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

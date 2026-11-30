@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [2017 Camaro ZL1转向机：Niklas正用Claude研究CAN助力启用消息](../cases/camaro-zl1-2017-claude-can-power-steering-project.md) — Niklas称正在用Claude逆向2017 Camaro ZL1电动转向机的CAN消息，目标是启用助力；尚未报告成功、报文内容或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码](../cases/gemini-haas-tl2-proprietary-thread-gcode-report.md) — Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。 **[其他 AI 逆向 · 待验证]**
 - [Vizio电视隐私争议下的idea：BJ建议Claude重写固件与自选功能](../cases/claude-tv-custom-firmware-feature-rebuild-idea.md) — BJ回应Vizio电视隐私与HDMI争议，建议Claude写自定义固件并指导连接刷写；没有型号、启动链研究或实际刷写证据。 **[其他 AI 逆向 · 待验证]**
 - [公司加密狗采购：peak称第一次用REA逆向省下60万，未有核验材料](../cases/peak-rea-company-dongle-procurement-savings-claim.md) — peak自述首次使用REA研究加密狗，为公司省60万采购费；未说明软硬件、方法、币种、采购计算或授权，不作为已验证节省。 **[REA · 待验证]**
