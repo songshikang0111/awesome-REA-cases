@@ -14,10 +14,13 @@
 
 新文档明确默认把V100 HBM2从877.5升到1107MHz，并有动态P0 boost；这些不是同频纯软件优化对照。首页另称26.2%，与表格26.8%口径不同，保留各自指向，不擅自统一。表格也列CUDA Graph 50算子回放80.20微秒对原厂76.17微秒，不能宣传所有工作负载都更快。新矩阵虽扩到Rubin，Maxwell／Pascal及Turing至Rubin仍明确待真机，只报告Volta的八卡硬件验证；新文档自称安全、回滚和热保护，不构成本合集安全审计。
 
+11月30日21:14:10，Richie vs AI Agents（@RichieVsAI）指出项目clean-room自称与AGENTS.md要求的张力。本次补读同一固定提交ca94124的AGENTS.md，确实要求每位Agent及子Agent先完整反编译／反汇编原580.178.04函数及被调用者，恢复布局、位域、错误顺序与寄存器序列，然后忠实实现算法、做Unicorn和真机记录回放对照。文档自身仍称clean-room，但未在这些规则中建立读取原实现者与编写新实现者之间的人员或信息隔离。这里核实的是公开方法要求，不是每次执行都遵守的审计，也不直接裁定侵权或合法；clean-room标签不能代替法律或流程证明。AGENTS.md是早于本窗口的固定提交补充资料，候选是当晚的方法质疑。
+
 保留进行中状态，不宣称所有GPU可用、全部功能等价或生产安全；未安装驱动、加载内核模块、下载目标二进制或执行仓库代码。新数据是项目文档报告，不是本合集实测，也不覆盖此前四卡报告的独立核验限制。
 
 2026-11-28候选封存21赞、2403浏览、5转发、1回复；仓库验证数字为项目自报，不是本合集复现。
 2026-11-30候选封存16赞、1108浏览、4转发、0回复；升频后的性能不当作同频对照，其他架构待真机。
+11月30日21:14候选封存1赞、108浏览、0转发、2回复；AGENTS.md规则可读，不据此审定法律clean room或实际全部执行。
 
 ## 来源
 
@@ -26,5 +29,7 @@
 - [同提交的四卡PyTorch／NCCL项目报告，未独立重跑](https://github.com/QuixiAI/nvdriver/blob/6543601569a1af4a9da65b84ec458ba65635caeb/reports/final-7cd1-pytorch-nccl-4gpu-rust.json)
 - [nvdriver性能、时钟和架构范围的二手介绍，2026-11-30 14:35:44北京时间](https://x.com/i/status/2127290465120907666)
 - [补充固定README：性能表与待真机矩阵，提交2026-11-30 04:38:17北京时间，早于候选](https://github.com/QuixiAI/nvdriver/blob/ca94124c0ffd89b8a67ae90a6e7c1e80c4532305/README.md)
+- [RichieVsAI对clean-room方法的质疑，2026-11-30 21:14:10北京时间](https://x.com/i/status/2127390735398051942)
+- [补充固定AGENTS.md：逐函数反编译与忠实实现规则；同一2026-11-30 04:38:17提交，早于窗口](https://github.com/QuixiAI/nvdriver/blob/ca94124c0ffd89b8a67ae90a6e7c1e80c4532305/AGENTS.md)
 
 [English](en/quixiai-nvdriver-v100-rea-rust-driver-research.md) | [返回目录](../README.zh-CN.md)

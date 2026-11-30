@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](../cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
+- [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](../cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](../cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](../cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](../cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**

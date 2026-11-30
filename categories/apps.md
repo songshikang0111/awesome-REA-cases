@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](../cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
+- [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](../cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
+- [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](../cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
 - [重建Clay：flyingCedSeg称正用REA与Claude Artifact尝试](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 作者称正在重建Clay，并建议Cloudflare MCP和Worker解决后端；未给功能范围、实现或运行结果。 **[REA · 进行中]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](../cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](../cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
@@ -1191,7 +1194,7 @@
 - [PDF 二进制最小修改：AI 文档结构操作的 idea](../cases/pdf-binary-minimal-edit-ai-idea.md) — 帖子建议拆解PDF后最小修改文字，未给样本或结构保持测试。 **[其他 AI 逆向 · 待验证]**
 - [Supabase：用 REA 研究欧盟取向兼容版本的 idea](../cases/supabase-eu-rea-idea.md) — 回复建议研究Supabase并制作面向欧盟的版本，没有实现或GDPR验收。 **[REA · 待验证]**
 - [日用语音输入 App：看懂客户端后仍需重建五小时的报告](../cases/voice-input-client-cloud-ai-rebuild.md) — 作者自述AI研究安装包，发现识别润色留在云端，客户端只覆盖录音与粘贴链。 **[其他 AI 逆向 · 进行中]**
-- [BINNY：面向逆向研究的多模型 Agent harness 公测](../cases/binny-agentic-reverse-harness.md) — 补查公开BINNY文档确认多模型分析框架、Ghidra、预算检查点及AGPL声明；报告与Docker隔离效果未经运行验证。 **[其他 AI 逆向 · 相关项目]**
+- [BINNY：面向逆向研究的多模型 Agent harness 公测](../cases/binny-agentic-reverse-harness.md) — 多模型逆向框架新公布六专家与可保存任务管线，Parity在报告前复核；角色、Ghidra和Docker隔离均为项目报告，未运行验证。 **[其他 AI 逆向 · 相关项目]**
 - [Chrome 深色模式扩展：用 REA 研究以便改进](../cases/chrome-dark-mode-extension-rea.md) — 作者称已用 REA 逆向一款深色模式扩展，但没有给出名称或改进结果。 **[REA · 进行中]**
 - [建设投标解密器：Claude Code 辅助研究密码报错的转述](../cases/construction-bid-decryptor-claude-report.md) — 帖子称为十亿韩元投标研究失败的解密器，最终原因是 ^^ 被输为 ^6。 **[其他 AI 逆向 · 待验证]**
 - [Hermes REA 插件：MCP 与适配 Skill 的发布转述](../cases/hermes-rea-plugin-release.md) — 用户报告集成与Python分析缺口，新工程摘要补充版本pin兼容和工具审批边界。 **[REA · 相关项目]**

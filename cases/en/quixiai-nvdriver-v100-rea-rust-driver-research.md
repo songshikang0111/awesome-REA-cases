@@ -14,10 +14,13 @@ The November 30, 14:35:44 candidate describes performance, clocks and architectu
 
 The new docs explicitly raise default V100 HBM2 from 877.5 to 1,107MHz with dynamic P0 boost: these are not same-clock, software-only comparisons. The introduction separately says 26.2%, unlike the table's 26.8%; each is retained in its own context, not silently unified. CUDA Graph 50-operation replay is also listed at 80.20 microseconds versus stock 76.17, contradicting universal speedup claims. Although the matrix now extends through Rubin, Maxwell/Pascal and Turing through Rubin explicitly await physical testing; live eight-card verification concerns Volta. The docs' safety, rollback and thermal-protection claims are not a safety audit by this collection.
 
+At 21:14:10 on November 30, Richie vs AI Agents (@RichieVsAI) questions tension between the project's clean-room label and its AGENTS.md. Supplementary reading of AGENTS.md at the same pinned ca94124 commit confirms rules for every agent and subagent to fully decompile/disassemble original 580.178.04 functions and callees, recover layouts, bitfields, error ordering and register sequences, then implement the algorithm faithfully with Unicorn and recorded hardware replay comparisons. The document itself still calls the project clean-room, but these rules do not establish personnel or information separation between readers of the original implementation and writers of the replacement. This checks published method requirements, not compliance in every execution, and does not adjudicate infringement or legality. The clean-room label is not legal or process proof. AGENTS.md is pre-window supplementary material at a fixed commit; the candidate is that evening's methodological criticism.
+
 Status remains in progress, without claiming every GPU works, complete feature equivalence or production safety. No driver was installed, kernel module loaded, target binary downloaded or repository code executed here. New figures are project-documentation reports, not measurements here, and do not erase the earlier four-GPU report's independent-verification limits.
 
 November 28, 2026 sealed candidate: 21 likes, 2,403 views, 5 reposts, 1 reply. Repository validation figures are project reports, not reproductions by this collection.
 Sealed November 30, 2026 candidate: 16 likes, 1,108 views, 4 reposts, 0 replies. Higher-clock performance is not a same-clock comparison; other architectures await live testing.
+Sealed November 30, 21:14 candidate: 1 like, 108 views, 0 reposts, 2 replies. Published AGENTS.md rules do not establish legal clean-room status or compliance in every run.
 
 ## Sources
 
@@ -26,5 +29,7 @@ Sealed November 30, 2026 candidate: 16 likes, 1,108 views, 4 reposts, 0 replies.
 - [Four-GPU PyTorch/NCCL project report at the same commit, not independently rerun](https://github.com/QuixiAI/nvdriver/blob/6543601569a1af4a9da65b84ec458ba65635caeb/reports/final-7cd1-pytorch-nccl-4gpu-rust.json)
 - [Secondary account of nvdriver performance, clocks and architecture coverage, November 30, 2026 at 14:35:44 Beijing time](https://x.com/i/status/2127290465120907666)
 - [Supplementary pinned README: performance tables and pending-hardware matrix, committed November 30, 2026 at 04:38:17 Beijing time, before the candidate](https://github.com/QuixiAI/nvdriver/blob/ca94124c0ffd89b8a67ae90a6e7c1e80c4532305/README.md)
+- [RichieVsAI questions the clean-room method, November 30, 2026 at 21:14:10 Beijing time](https://x.com/i/status/2127390735398051942)
+- [Supplementary pinned AGENTS.md: function-by-function decompilation and faithful implementation; same November 30, 2026 at 04:38:17 commit, before the window](https://github.com/QuixiAI/nvdriver/blob/ca94124c0ffd89b8a67ae90a6e7c1e80c4532305/AGENTS.md)
 
 [中文](../quixiai-nvdriver-v100-rea-rust-driver-research.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

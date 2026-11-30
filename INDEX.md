@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3064 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3073 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（606）
-- [硬件与设备互通](categories/hardware.md)（796）
-- [应用与客户端](categories/apps.md)（1266）
-- [算法与功能重建](categories/algorithms.md)（396）
+- [游戏与游戏保存](categories/games.md)（609）
+- [硬件与设备互通](categories/hardware.md)（797）
+- [应用与客户端](categories/apps.md)（1269）
+- [算法与功能重建](categories/algorithms.md)（398）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [ps5-mvfg到PS5固件11.00：JayCee称尝试让Codex移植却遭拒](cases/ps5-mvfg-codex-firmware-1100-port-refusal.md) — 作者请求ps5-mvfg适配11.00并愿意测试，称尝试移植时Codex拒绝。父帖识别帧生成项目，不证明这个适配已经可用。 **[其他 AI 逆向 · 进行中]**
+- [旧浏览器游戏：ignas称当前正投入REA研究](cases/moonsteroid-rea-old-browser-game-project.md) — ignas把REA研究一款旧浏览器游戏列为当前AI投入之一；没有游戏名、代码、重建或运行结果，不将其写成已完成保存。 **[REA · 进行中]**
+- [K-on Houkago Live!!：DavithosLab用REA与opencode启动匹配反编译](cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者招募协作，称以REA工具接opencode推进K-on Houkago Live!!匹配反编译；没有匹配比例、构建或游戏运行验证。 **[REA · 进行中]**
 - [game_scarlett_master.exe：0xthe13准备让Gemini接IDA Pro MCP研究](cases/game-scarlett-master-gemini-ida-mcp-experiment.md) — 作者列出Gemini、IDA Pro MCP、IDA Pro与具体exe进行尝试，没有分析结果；不从文件名推定是哪部游戏。 **[其他 AI 逆向 · 进行中]**
 - [melonDS到真DS：TaylorGreen用AI研究Download Station第二阶段握手](cases/melonds-real-ds-download-station-ai-handshake-project.md) — 初始Download Play下载已能显示，实际传软件的后续握手仍未解；作者比较Claude护栏和DeepSeek推理困难，没有报告完整传输成功。 **[其他 AI 逆向 · 进行中]**
 - [把RDR2移植到NES？fungalmora给Claude的夸张反编译愿望](cases/rdr2-claude-nes-decompile-port-joking-idea.md) — 在Claude贡献者与拒绝提示的玩笑串中，作者要求将整部Red Dead Redemption 2反编译到NES；仅具体idea，不是项目启动或可行性证明。 **[其他 AI 逆向 · 待验证]**
@@ -635,6 +638,7 @@
 
 ### 硬件与设备互通
 
+- [Pebble OS到M5Stack Paper Mono lite：Carlos Gong开始让Codex移植](cases/pebble-os-codex-m5stack-paper-mono-lite-port.md) — 作者称以6.2 Astra high fast开始让Codex移植Pebble OS到另一设备，尚无启动、驱动或行为对照结果。 **[其他 AI 逆向 · 进行中]**
 - [2017 Camaro ZL1转向机：Niklas正用Claude研究CAN助力启用消息](cases/camaro-zl1-2017-claude-can-power-steering-project.md) — Niklas称正在用Claude逆向2017 Camaro ZL1电动转向机的CAN消息，目标是启用助力；尚未报告成功、报文内容或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码](cases/gemini-haas-tl2-proprietary-thread-gcode-report.md) — Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。 **[其他 AI 逆向 · 待验证]**
 - [Vizio电视隐私争议下的idea：BJ建议Claude重写固件与自选功能](cases/claude-tv-custom-firmware-feature-rebuild-idea.md) — BJ回应Vizio电视隐私与HDMI争议，建议Claude写自定义固件并指导连接刷写；没有型号、启动链研究或实际刷写证据。 **[其他 AI 逆向 · 待验证]**
@@ -662,7 +666,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；新固定文档报告升高HBM2时钟后的STREAM提升26.8%，不是同频普遍提速，非Volta仍待真机测试。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；STREAM提升26.8%来自升高HBM2时钟，非Volta待真机。补读AGENTS.md确认逐函数反编译后忠实实现，不将clean-room自称当法律隔离证明。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**
@@ -1434,6 +1438,9 @@
 
 ### 应用与客户端
 
+- [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
+- [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
+- [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
 - [重建Clay：flyingCedSeg称正用REA与Claude Artifact尝试](cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 作者称正在重建Clay，并建议Cloudflare MCP和Worker解决后端；未给功能范围、实现或运行结果。 **[REA · 进行中]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
@@ -2623,7 +2630,7 @@
 - [PDF 二进制最小修改：AI 文档结构操作的 idea](cases/pdf-binary-minimal-edit-ai-idea.md) — 帖子建议拆解PDF后最小修改文字，未给样本或结构保持测试。 **[其他 AI 逆向 · 待验证]**
 - [Supabase：用 REA 研究欧盟取向兼容版本的 idea](cases/supabase-eu-rea-idea.md) — 回复建议研究Supabase并制作面向欧盟的版本，没有实现或GDPR验收。 **[REA · 待验证]**
 - [日用语音输入 App：看懂客户端后仍需重建五小时的报告](cases/voice-input-client-cloud-ai-rebuild.md) — 作者自述AI研究安装包，发现识别润色留在云端，客户端只覆盖录音与粘贴链。 **[其他 AI 逆向 · 进行中]**
-- [BINNY：面向逆向研究的多模型 Agent harness 公测](cases/binny-agentic-reverse-harness.md) — 补查公开BINNY文档确认多模型分析框架、Ghidra、预算检查点及AGPL声明；报告与Docker隔离效果未经运行验证。 **[其他 AI 逆向 · 相关项目]**
+- [BINNY：面向逆向研究的多模型 Agent harness 公测](cases/binny-agentic-reverse-harness.md) — 多模型逆向框架新公布六专家与可保存任务管线，Parity在报告前复核；角色、Ghidra和Docker隔离均为项目报告，未运行验证。 **[其他 AI 逆向 · 相关项目]**
 - [Chrome 深色模式扩展：用 REA 研究以便改进](cases/chrome-dark-mode-extension-rea.md) — 作者称已用 REA 逆向一款深色模式扩展，但没有给出名称或改进结果。 **[REA · 进行中]**
 - [建设投标解密器：Claude Code 辅助研究密码报错的转述](cases/construction-bid-decryptor-claude-report.md) — 帖子称为十亿韩元投标研究失败的解密器，最终原因是 ^^ 被输为 ^6。 **[其他 AI 逆向 · 待验证]**
 - [Hermes REA 插件：MCP 与适配 Skill 的发布转述](cases/hermes-rea-plugin-release.md) — 用户报告集成与Python分析缺口，新工程摘要补充版本pin兼容和工具审批边界。 **[REA · 相关项目]**
@@ -2703,6 +2710,8 @@
 
 ### 算法与功能重建
 
+- [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
+- [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**
