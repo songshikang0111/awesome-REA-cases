@@ -1,5 +1,171 @@
 [
   {
+    "id":"gemini-haas-tl2-proprietary-thread-gcode-report",
+    "title":"Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。",
+    "description":"2026年11月30日07:55:54（北京时间），Wombat（@wombat8327）回复说，上周在Haas TL2车床上研究过一种专有螺纹形状。输入是螺纹截面截图和螺距，免费Gemini输出可用G代码，即控制机床运动的程序；作者称第一刀便能车出螺纹，但还做了几次铝材试切来校正细节。\n\n这是从几何参考重建加工行为的具体AI辅助实物逆向报告，不是软件反编译，也不是恢复原厂加工源码。首刀可用与后来修正并不等同尺寸、公差、配合、强度和生产安全全部合格。作者未给螺纹规格、材料牌号、截图、程序、测量数据、刀具与装夹条件或模型版本，不推断零人工调试或任何专有螺纹都可如此复制。\n\n补取原帖确认署名与全文。上周是作者回述操作时间，不是本窗口新做的试验；11月30日是报告日期。合集未运行G代码、操作机床或独立检验成品，REA未提，保留unverified，不提供加工参数或安全保证。",
+    "sources":[{"label":"Wombat的Haas TL2螺纹与Gemini试切报告，2026-11-30 07:55:54北京时间","url":"https://x.com/i/status/2127189844266742220"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、4浏览、0转发、0回复；上周、首刀与几次试切均为作者自述。"],
+    "en":{
+      "title":"A proprietary thread on a Haas TL2: Wombat reports free Gemini generating trial-cut G-code from a cross-section and pitch",
+      "summary":"Wombat reports using free Gemini last week to turn a cross-section screenshot and pitch into Haas TL2 G-code: threading on the first cut, then several aluminum trials to refine details. No dimensional inspection or independent reproduction is supplied.",
+      "description":"At 07:55:54 Beijing time on November 30, 2026, Wombat (@wombat8327) replies that they worked on a proprietary thread pattern on a Haas TL2 lathe the previous week. Inputs were a screenshot of the thread cross-section and its pitch. Free Gemini reportedly produced operable G-code, the program controlling machine motion. The author says it threaded on the first cut but also required a couple of aluminum test cuts to iron out details.\n\nThis is a concrete AI-assisted physical reverse-engineering report, rebuilding machining behavior from geometric reference, not software decompilation or recovery of the manufacturer's machining source. First-cut usability and subsequent refinement do not establish acceptable dimensions, tolerances, fit, strength or production safety. No thread specification, material grade, screenshot, program, measurements, tooling/fixturing conditions or model revision is supplied. Zero human debugging and applicability to every proprietary thread are not inferred.\n\nRetrieval confirmed attribution and full wording. Last week describes the author's retrospective operation date, not a new experiment in this window; November 30 is the report date. This collection ran no G-code, operated no machine and independently inspected no part. REA is unmentioned. Status remains unverified; no machining parameters or safety guarantees are provided.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 4 views, 0 reposts, 0 replies. Last week, first cut and the number of trial cuts are author reports."],
+      "source_labels":["Wombat's Haas TL2 thread and Gemini trial-cut report, November 30, 2026 at 07:55:54 Beijing time"]
+    }
+  },
+  {
+    "id":"wisprlow-local-parakeet-dictation-rebuild-report",
+    "title":"WisprLow：jvalaj取消Wispr Pro后，用本地Parakeet 0.6b做听写替代品",
+    "category":"apps", "rea":"unknown", "status":"unverified",
+    "summary":"jvalaj称自建WisprLow替代Wispr Flow，使用本地NVIDIA Parakeet 0.6b，认为不逊原版且免费；Claude只出现在逆向潮流背景中，未明确说明实际开发工具。",
+    "description":"2026年11月30日04:13:41（北京时间），jvalaj（@jvalaj13）说不再用Wispr Flow，取消Wispr Pro订阅，转用自己做的WisprLow。Wispr Flow是其原先付费使用的语音输入工具；作者明确说替代品采用NVIDIA Parakeet 0.6b并在本地运行，目标是保留日常听写用途而不再付原订阅费。\n\n帖子以大家都在用Claude逆向作背景，但没有明确说本人让Claude读过原App、抓过协议或编写了WisprLow。故REA与具体编程Agent均不作确认，rea标unknown；本地语音模型是明确AI部分，不把同类产品重建升级为已恢复原应用内部实现。\n\n作者称一样好甚至更好、100%免费，未给音频样本、识别错误率、延迟、平台兼容、功能覆盖、硬件要求或成本核算；不推断包含云端润色、全局快捷键和全部原版行为。补取确认作者与图片附件存在，没有可读源码或测试记录，未执行应用或验证完全离线，保留unverified。这与其他作者的Phonon／HoldToType不是已证实同一项目。",
+    "sources":[{"label":"jvalaj的WisprLow与本地Parakeet自述，2026-11-30 04:13:41北京时间","url":"https://x.com/i/status/2127133922207354955"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、40浏览、0转发、2回复；质量与免费均为作者说法，无量化对照。"],
+    "en":{
+      "title":"WisprLow: jvalaj replaces a Wispr Pro subscription with local Parakeet 0.6b dictation",
+      "summary":"jvalaj reports building WisprLow instead of using Wispr Flow, with local NVIDIA Parakeet 0.6b, claiming comparable or better quality for free. Claude appears only as background to the reversing trend, not confirmed development tooling.",
+      "description":"At 04:13:41 Beijing time on November 30, 2026, jvalaj (@jvalaj13) says they no longer use Wispr Flow, canceled Wispr Pro and built WisprLow. Wispr Flow was their paid voice-input tool. The replacement explicitly uses NVIDIA Parakeet 0.6b locally, aiming to retain everyday dictation without the original subscription.\n\nThe post invokes everyone reverse-engineering with Claude as background but does not explicitly say the author had Claude inspect the original app, capture its protocol or write WisprLow. Neither REA nor a particular coding agent is confirmed, so rea is unknown. The local speech model is the explicit AI component; rebuilding a similar product is not upgraded to recovery of the original app's internal implementation.\n\nThe author claims as good if not better and 100% free, without audio samples, recognition-error rates, latency, platform compatibility, feature coverage, hardware requirements or cost accounting. Cloud rewriting, global shortcuts and all original behavior are not inferred. Retrieval confirmed attribution and a photo attachment, not readable source or test records. This collection ran no app or fully-offline test. Retained as unverified, with no established project identity linking it to other authors' Phonon or HoldToType.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 40 views, 0 reposts, 2 replies. Quality and free operation are author claims without quantitative comparison."],
+      "source_labels":["jvalaj reports WisprLow and local Parakeet, November 30, 2026 at 04:13:41 Beijing time"]
+    }
+  },
+  {
+    "id":"claude-tv-custom-firmware-feature-rebuild-idea",
+    "title":"Vizio电视隐私争议下的idea：BJ建议Claude重写固件与自选功能",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"BJ回应Vizio电视隐私与HDMI争议，建议Claude写自定义固件并指导连接刷写；没有型号、启动链研究或实际刷写证据。",
+    "description":"2026年11月30日04:42:50（北京时间），BJ（@bobbyjkeel）建议给电视用Claude AI写自己的固件，由AI说明如何连接电视上传新固件，再按所需功能生成代码。目标是摆脱厂商行为限制、按自己需求使用已经买下的设备；这是一条具体固件替代idea，不是已完成的电视逆向。\n\n补读作者串，父帖HustleBitch于11月29日11:20:46北京时间转述一名Vizio用户称拒绝数据协议后Switch的HDMI不可用，接受后恢复。父帖在本窗口之前，仅解释建议背景；没有独立证据证明协议造成故障、厂商禁用了HDMI或具体型号受影响。\n\nBJ未报告读取原固件、协议分析、工具调用、源码、刷写接口、签名校验、恢复方法或测试。Claude能完成连接和任意功能是建议者的预期，不能视为所有电视可刷、已突破安全启动或成功恢复HDMI。合集只读帖子，未下载固件、连接设备或执行修改，保留unverified；REA未提。",
+    "sources":[
+      {"label":"BJ建议Claude编写电视固件，2026-11-30 04:42:50北京时间","url":"https://x.com/i/status/2127141256740442225"},
+      {"label":"补充父帖：Vizio隐私与HDMI用户经历转述，2026-11-29 11:20:46北京时间，窗口前","url":"https://x.com/i/status/2126879010743349382"}
+    ],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、126浏览、0转发、0回复；不使用父帖热度代替该idea。"],
+    "en":{
+      "title":"An idea amid Vizio privacy concerns: BJ suggests Claude-written firmware and user-chosen TV features",
+      "summary":"Responding to a Vizio privacy/HDMI controversy, BJ suggests Claude-written custom firmware and connection guidance. No model, boot-chain research or actual flashing is documented.",
+      "description":"At 04:42:50 Beijing time on November 30, 2026, BJ (@bobbyjkeel) suggests using Claude AI to write custom television firmware, explain how to connect the TV for uploading it and generate requested features. The goal is to escape vendor-imposed behavior and use purchased hardware on the owner's terms. This is a concrete firmware-replacement idea, not completed TV reversing.\n\nSupplementary thread reading finds a parent by HustleBitch at 11:20:46 Beijing time on November 29, relaying a Vizio owner's claim that refusing a data agreement disabled Nintendo Switch HDMI use and accepting it restored the connection. That parent predates this window and only explains the suggestion's background. It does not independently establish that the agreement caused the fault, the vendor disabled HDMI or particular models are affected.\n\nBJ reports no original-firmware reading, protocol analysis, tool calls, source, flashing interface, signature checks, recovery method or tests. Claude handling connection and arbitrary features is the suggestor's expectation, not evidence that every TV is flashable, secure boot was defeated or HDMI restored. This collection read posts only, downloading no firmware, connecting no device and executing no modification. Status remains unverified; REA is unmentioned.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 126 views, 0 reposts, 0 replies. Parent-post engagement is not attributed to this idea."],
+      "source_labels":["BJ suggests Claude-written TV firmware, November 30, 2026 at 04:42:50 Beijing time","Supplementary parent relaying a Vizio privacy/HDMI experience, November 29, 2026 at 11:20:46 Beijing time, before the window"]
+    }
+  },
+  {
+    "id":"rea-harness2-self-improving-app-feature-study-idea",
+    "title":"REA接harness2：Archive提出边研究闭源功能、边迭代Agent脚手架的idea",
+    "category":"apps", "rea":"REA", "status":"unverified",
+    "summary":"Archive建议REA在Codex中分析一个闭源功能，让harness2反复修改提示词、技能和子Agent；未给真实目标、评价指标或迭代成绩。",
+    "description":"2026年11月30日05:09:37（北京时间），Archive（@ArchiveExplorer）介绍REA加google-research/harness2的组合：先选日常闭源App的一项功能，让Codex中的REA打开目标并用代码证据解释行为，再让harness2通宵提出提示词、技能与子Agent修改，重复同一任务并保留表现更好的版本，早上审读答案与差异。\n\n具体问题是如何针对同一目标改进Agent研究配置，而不是只获取一次答案。帖子称无需答案键、每次运行都会更好，但没有应用名、成功判据、比较基线、执行日志或可核实的前后差异；不能把自评通过当正确性、宣称自主改进已经验证，或把通宵当已测工时。\n\n补取原帖确认署名和文字。仓库标识与工具能力为帖内建议，未静态审查harness2源码、确认两工具互操作或运行任何目标。合计481K星只为作者宣传值，未核查且不是有效性证据。REA明确为拟用工具，保留unverified的工作流idea。",
+    "sources":[{"label":"Archive的REA加harness2工作流建议，2026-11-30 05:09:37北京时间","url":"https://x.com/i/status/2127147996483637707"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：16赞、942浏览、1转发、3回复；未有任务成绩，481K合计星数未核。"],
+    "en":{
+      "title":"REA with harness2: Archive proposes iterating an agent harness while studying a closed-app feature",
+      "summary":"Archive suggests REA in Codex for one closed-source feature, with harness2 repeatedly editing prompts, skills and subagents. No actual target, evaluation metric or iteration result is supplied.",
+      "description":"At 05:09:37 Beijing time on November 30, 2026, Archive (@ArchiveExplorer) proposes combining REA with google-research/harness2. Pick one feature in an everyday closed-source app; have REA in Codex open it and explain behavior with code evidence; then let harness2 propose prompt, skill and subagent edits overnight, repeat the same task and retain the better-performing version. Read both the answer and configuration diff in the morning.\n\nThe specific problem is improving agent research configuration for the same target, rather than obtaining only one answer. The post claims no answer key is needed and every run improves, but supplies no app name, success criterion, baseline, execution logs or inspectable before/after diff. Passing self-evaluation is not treated as correctness or verified autonomous improvement, and overnight is not a measured work duration.\n\nRetrieval confirmed attribution and wording. Repository identity and capabilities are the poster's suggestions; this collection did not statically review harness2 source, establish interoperability or run a target. The combined 481K stars is an unchecked promotional claim, not evidence of effectiveness. REA is explicitly the proposed tool, not confirmed execution. Retained as an unverified workflow idea.",
+      "metadata":["Sealed candidate on November 30, 2026: 16 likes, 942 views, 1 repost, 3 replies. No task scores; the combined 481K-star claim is unchecked."],
+      "source_labels":["Archive proposes the REA/harness2 workflow, November 30, 2026 at 05:09:37 Beijing time"]
+    }
+  },
+  {
+    "id":"word-decompile-ai-native-rebuild-question-idea",
+    "title":"Word能否反编译成AI原生版：Jon Wu在律所部署讨论中的idea",
+    "category":"apps", "rea":"unknown", "status":"unverified",
+    "summary":"Jon Wu回应律所合伙人离不开Word的讨论，问能否直接反编译并重建AI原生版本；未选模型、提出兼容方案或开始实施。",
+    "description":"2026年11月30日05:27:02（北京时间），Jon Wu（@jonwu_）问为什么不把Word反编译后重建为AI原生版，并强调是认真提问。补读串显示背景是律所部署AI：有人说合伙人总问能否在Word里用，jake于11月30日02:03:13北京时间回应会让Agent在Word内工作。Jon提出另一条路线，即研究现有文字处理器并重建，而不只把Agent嵌入它。\n\n这不是已开展的反编译、恢复Office源码或兼容DOCX的报告。没有指定Word版本、平台、研究工具、模型、AI原生功能定义、文件格式兼容策略、代码或测试；不能据问题本身认定AI已参与逆向，rea为unknown。后续jake于05:40:44说传统合伙人不愿离开Word，作为接受度限制，不是证明技术路线不可行或已经完成。\n\n上述上文与回复只作补充语境，不作为本轮额外候选；未执行软件、读取文档或提供商业软件复制保证。以具体目标明确但未执行的idea保留unverified，区别于另一个观察Word行为再用Rust重写的课程转述。",
+    "sources":[{"label":"Jon Wu提出反编译Word并重建AI原生版，2026-11-30 05:27:02北京时间；同串提供律所背景","url":"https://x.com/i/status/2127152381347725578"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、14浏览、0转发、1回复；没有执行时长或兼容率。"],
+    "en":{
+      "title":"Could Word be decompiled into an AI-native version? Jon Wu's idea in a law-firm deployment discussion",
+      "summary":"Responding to law-firm partners' dependence on Word, Jon Wu asks about decompiling and rebuilding it as AI-native. No model, compatibility plan or implementation is supplied.",
+      "description":"At 05:27:02 Beijing time on November 30, 2026, Jon Wu (@jonwu_) asks why Word cannot simply be decompiled and rebuilt as AI-native, explicitly calling it a serious question. Supplementary thread reading places it in law-firm AI deployment: someone notes partners continually asking whether tools work in Word, and jake says at 02:03:13 Beijing time that agents will work inside Word. Jon suggests another route: studying and rebuilding the existing word processor rather than merely embedding an agent.\n\nThis is not a report of started decompilation, recovered Office source or DOCX compatibility. No Word version, platform, research tools, model, definition of AI-native features, file-format compatibility strategy, code or tests is supplied. The question itself does not confirm AI-assisted reversing, so rea is unknown. A later jake reply at 05:40:44 says traditional partners will not leave Word, a possible adoption constraint rather than evidence of technical impossibility or completion.\n\nParents and replies are supplementary context, not extra candidates in this window. This collection ran no software, read no user documents and offers no commercial-software-copying guarantee. Retained as an unverified, target-specific but unexecuted idea, distinct from the separate course account of observing Word behavior and rewriting it in Rust.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 14 views, 0 reposts, 1 reply. No execution duration or compatibility rate."],
+      "source_labels":["Jon Wu asks about decompiling Word into an AI-native version, November 30, 2026 at 05:27:02 Beijing time; the same thread provides law-firm context"]
+    }
+  },
+  {
+    "id":"rea-opencode-deepseek-custom-video-workbench-idea",
+    "title":"自定义视频工作台idea：Babayola建议OpenCode／REA研究原工具，再交DeepSeek构建",
+    "category":"apps", "rea":"REA", "status":"unverified",
+    "summary":"回应AI视频制作求助，Babayola建议REA在OpenCode中分析喜欢的平台，再用DeepSeek Harness Creator Mode做工作台；没有指定平台或已完成演示。",
+    "description":"2026年11月30日05:31:45（北京时间），Babayola（@PeterJev）在AI视频生成讨论里回复Patrick，给出DeepSeek Harness、OpenCode与REA的组合。他建议先用OpenCode内REA研究用户喜欢的工具或平台，再把所得交给DeepSeek Harness Creator Mode，变成自定义视频工作台。目标是按个人需要组织现有视频工具的能力，而非只是购买或调用一个现成界面。\n\n补读同串：11月30日03:39:18的上文谈免费AI视频知识传播，05:38:10作者又建议ComfyUI加DeepSeek Harness作为更容易的路线，称自己更喜欢玩REA和OpenCode。这些是补充上下文，不是新增候选，也不证明本idea已做成。\n\n帖子没有说具体要研究哪款平台、是否读了源码或接口、需要何种账户、产出了哪些功能、工作台源码或视频对照。组合可用性和免费制作都未经本合集验证；不把工具建议扩成平台功能全部复刻或免费服务保证。未安装工具、执行目标或生成视频，REA指明确拟用工具，状态unverified。",
+    "sources":[
+      {"label":"Babayola的OpenCode／REA与DeepSeek视频工作台建议，2026-11-30 05:31:45北京时间","url":"https://x.com/i/status/2127153567848894613"},
+      {"label":"补充同串：ComfyUI替代路线与个人工具偏好，2026-11-30 05:38:10北京时间，非新增候选","url":"https://x.com/i/status/2127155181695701128"}
+    ],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、42浏览、0转发、1回复；未有成品或性能数据。"],
+    "en":{
+      "title":"A custom video-workbench idea: Babayola suggests OpenCode/REA research followed by DeepSeek construction",
+      "summary":"Responding to AI-video questions, Babayola suggests studying a preferred platform with REA in OpenCode, then building a workbench with DeepSeek Harness Creator Mode. No platform or completed demo is identified.",
+      "description":"At 05:31:45 Beijing time on November 30, 2026, Babayola (@PeterJev) replies to Patrick in an AI-video discussion with a combination of DeepSeek Harness, OpenCode and REA. The suggestion is to study the user's preferred tool or platform using REA in OpenCode, then turn the findings into a custom video workbench with DeepSeek Harness Creator Mode. The goal is organizing existing video-tool capabilities around personal needs rather than merely buying or using a ready-made interface.\n\nSupplementary thread reading finds a 03:39:18 Beijing-time parent about access to free AI-video knowledge and a 05:38:10 follow-up suggesting ComfyUI plus DeepSeek Harness as easier, while saying the author prefers playing with REA and OpenCode. These are supplementary context, not additional candidates or evidence that this idea was completed.\n\nNo specific platform, source/API inspection, account requirements, implemented features, workbench source or video comparison is supplied. Interoperability and free production were not verified here; the suggestion is not expanded into a complete platform clone or free-service guarantee. This collection installed no tools, ran no target and generated no video. REA is explicitly proposed, not confirmed execution. Status remains unverified.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 42 views, 0 reposts, 1 reply. No finished artifact or performance data."],
+      "source_labels":["Babayola suggests an OpenCode/REA and DeepSeek video workbench, November 30, 2026 at 05:31:45 Beijing time","Supplementary same-thread ComfyUI alternative and tool preference, November 30, 2026 at 05:38:10 Beijing time; not a new candidate"]
+    }
+  },
+  {
+    "id":"darkbrew-poomp-claude-platform-research-project",
+    "title":"poomp：darkbrew_dev称Claude数周研究平台后，选择在原平台之上构建",
+    "category":"apps", "rea":"other-ai", "status":"in-progress",
+    "summary":"darkbrew_dev把数周Claude逆向与@buildonpoomp联系，称选择保留同一平台、在自己的条件下构建；目标短链未解析，不推定已克隆Pump.fun。",
+    "description":"2026年11月30日06:12:13（北京时间），darkbrew_dev（@darkbrewdev）说与Claude对一个平台进行了数周逆向，随后询问如何把它画成梗图，得到名为poomp的砖块形象。他还称研究后的选择是在原平台之上构建，仍用同一平台和相同规模（原文volume，口径未给），但按自己的条件，并提及@buildonpoomp。\n\n具体可保留的是具名作者的Claude研究跨度与上层构建方向。帖中目标只以重复短链接出现，补取未提供展开实体，未确认平台全名、接口、链或代码；不以poomp读音或共同领域推定就是已收录的Pump.fun重建，也不把相同规模当保证流量或交易成功。\n\n没有研究记录、仓库、部署、测试或可核实产出，数周不是人工工时，梗图回答不是逆向证据。补取仅确认署名与全文；合集未访问目标平台、运行程序或验证收益，REA未提。按in-progress保存作者报告的研究与项目方向，不宣称已有独立可用替代品。",
+    "sources":[{"label":"darkbrew_dev的Claude平台研究与poomp方向自述，2026-11-30 06:12:13北京时间","url":"https://x.com/i/status/2127163751850025051"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、63浏览、0转发、1回复；数周是作者回述跨度，未有功能覆盖或规模核验。"],
+    "en":{
+      "title":"poomp: darkbrew_dev reports weeks of Claude platform research, choosing to build on the original platform",
+      "summary":"darkbrew_dev connects weeks of Claude reversing to @buildonpoomp and building on the same platform on different terms. The target short link is unresolved; this is not assumed to be a completed Pump.fun clone.",
+      "description":"At 06:12:13 Beijing time on November 30, 2026, darkbrew_dev (@darkbrewdev) reports weeks of Claude reverse engineering of a platform, followed by asking how to portray it as a meme and receiving a brick called poomp. The author also says the conclusion was to build on top of the same platform with the same volume, whose measure is unspecified, but on their own terms, mentioning @buildonpoomp.\n\nThe supported specifics are the named author's reported Claude research span and intended platform-layer construction. The target appears only as a repeated short link. Retrieval supplied no expanded entities, and the platform's full name, API, chain and code were not established. Neither the sound of poomp nor a shared domain establishes identity with the separately collected Pump.fun reconstruction. Same volume is not treated as guaranteed traffic or successful trading.\n\nNo research records, repository, deployment, tests or inspectable output are supplied. Weeks is not human work hours, and a meme response is not reversing evidence. Retrieval confirmed attribution and full wording only. This collection visited no target platform, ran no program and verified no earnings. REA is unmentioned. Retained as in-progress for the reported research and project direction, not an independently usable replacement.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 63 views, 0 reposts, 1 reply. Weeks is the author's retrospective span; feature coverage and volume are unverified."],
+      "source_labels":["darkbrew_dev reports Claude platform research and the poomp direction, November 30, 2026 at 06:12:13 Beijing time"]
+    }
+  },
+  {
+    "id":"gta6-launch-ai-audio-cleaner-creator-demo-idea",
+    "title":"从GTA6传播到音频工具演示：Ivana提出AI读评论、设计婚礼誓词盲测的idea",
+    "category":"algorithms", "rea":"other-ai", "status":"unverified",
+    "summary":"Ivana建议AI分析10个竞争音频工具视频的字幕与评论，找未回答的测试需求，再设计10秒婚礼誓词盲测及导出跟踪；不是已实现转化数据。",
+    "description":"2026年11月30日06:34:06（北京时间），Ivana（@ivanainai）称拆解了GTA6发布传播，从粉丝反应和实地对照衍生出面向小应用的获客idea。她以假设中的AI音频清理器为例：搜索Adobe Podcast比较和婚礼音频修复视频，选10个相关视频，把字幕和高赞评论交给AI，要求找观众问过但创作者未做的测试，并引用评论、链接视频、说明需录制什么。这里逆向的是公开内容中的需求和传播机制，不是GTA6程序或Adobe内部算法。\n\n随后建议录10秒被掌声盖住的婚礼誓词，同一音频分别经自家工具与Adobe处理，对齐响度、隐藏标签让人先听再揭晓；给创作者原始音频，让其可以独立尝试。每个创作者链接打开对应演示，跟踪访客是否导出自己的清理文件，用真实使用动作而非访问量判断渠道价值。\n\n原文假设200访客中30次导出与另一渠道2000访客10次导出，并非实测；所称首支预告24小时9300万浏览、粉丝反应1.92亿也只是作者未附原统计的背景数字，不能证明因果或已产生收入。没有已上线音频工具、AI分析报告、盲测结果或转化记录，未指定模型与REA。补取确认作者、完整候选已读；合集未生成音频或运行营销实验，状态unverified。",
+    "sources":[{"label":"Ivana的GTA6传播拆解与音频工具假设工作流，2026-11-30 06:34:06北京时间","url":"https://x.com/i/status/2127169256949272655"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：6赞、287浏览、3转发、3回复；10视频、10秒与两组访客／导出数是方案示例，不是实验结果。"],
+    "en":{
+      "title":"From GTA6 distribution to audio demos: Ivana proposes AI comment analysis and a wedding-vow blind test",
+      "summary":"Ivana suggests AI analysis of transcripts/comments from 10 competitor-audio videos, identifying unanswered tests, then a 10-second wedding-vow blind demo and export tracking. Conversion numbers are hypothetical, not measured.",
+      "description":"At 06:34:06 Beijing time on November 30, 2026, Ivana (@ivanainai) says she reverse-engineered GTA6 launch distribution, deriving a small-app acquisition idea from fan reactions and real-location comparisons. For a hypothetical AI audio cleaner, search Adobe Podcast comparisons and wedding-audio repairs, choose 10 relevant videos and give their transcripts and top comments to AI. Ask it to identify audience-requested tests the creator never performed, quote the comment, link the video and specify what to record. This reverse research concerns demand and distribution visible in public content, not GTA6 software or Adobe's internal algorithm.\n\nThe next proposal is a 10-second wedding-vow sample buried under applause, processing the same file with the author's app and Adobe, matching loudness and hiding labels before revealing them. Supply the creator with raw audio for their own attempt. Give each creator a link opening that specific demo and track whether visitors export their own cleaned file, valuing actual use rather than visits alone.\n\nThe examples of 200 visitors with 30 exports versus 2,000 visitors with 10 exports are hypothetical, not measurements. Claims of 93 million first-trailer views in 24 hours and 192 million fan-reaction views are unchecked background figures without original statistics, not causality or revenue evidence. No launched audio tool, AI analysis report, blind-test results or conversion records are supplied; model and REA are unspecified. Retrieval confirmed attribution, and the complete candidate was read. This collection generated no audio or marketing experiment. Status remains unverified.",
+      "metadata":["Sealed candidate on November 30, 2026: 6 likes, 287 views, 3 reposts, 3 replies. Ten videos, ten seconds and both visitor/export examples describe the proposed design, not experimental results."],
+      "source_labels":["Ivana's GTA6 distribution analysis and hypothetical audio-tool workflow, November 30, 2026 at 06:34:06 Beijing time"]
+    }
+  },
+  {
+    "id":"mehdi-grokbot-treg-public-growth-teardown-report",
+    "title":"公开竞争者增长拆解：Mehdi称Grok Bot与Treg工作流花费0.06美元",
+    "category":"algorithms", "rea":"other-ai", "status":"unverified",
+    "summary":"Mehdi建议研究真正增长的公司，自述使用Grok Bot与Treg rea-marketing，称公开资料成本0.06美元；目标公司和报告未取得。",
+    "description":"2026年11月30日06:57:21（北京时间），Mehdi（@mehdichekkal）回应竞争者研究讨论，建议不要照抄一家公司，而应反向研究真正增长的公司。他说自己使用Grok Bot和@treg_ai的rea-marketing playbook，花费0.06美元，材料全部公开，并鼓励对竞争者运行同样方法。\n\n这是明确工具组合与成本的公开增长研究自述，不是分析Grok Bot软件本身，也没有证据与antinertia研究grokBot投放的案例属于同一项目。候选没有给目标公司、查询范围、研究步骤、计费依据、可读报告或随后执行的增长动作；无法将0.06美元视为完整项目成本或证明复制增长有效。\n\n补取确认署名与文字，补读会话未取得可用结果；不将未取得内容当作否定作者使用工具。REA-marketing是所述技能名，不等于确认morluto/rea参与，rea标other-ai。未调用付费工具、联系作者或验证转化，保留unverified的宽口径研究使用报告。",
+    "sources":[{"label":"Mehdi的Grok Bot／Treg公开研究与费用自述，2026-11-30 06:57:21北京时间","url":"https://x.com/i/status/2127175107676102860"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：0赞、16浏览、0转发、0回复；0.06美元仅为作者报告，未取得账单或报告。"],
+    "en":{
+      "title":"Public competitor-growth research: Mehdi reports a $0.06 Grok Bot and Treg workflow",
+      "summary":"Mehdi suggests studying growing companies and reports using Grok Bot with Treg's rea-marketing playbook for $0.06 from public information. Target companies and the report were not obtained.",
+      "description":"At 06:57:21 Beijing time on November 30, 2026, Mehdi (@mehdichekkal) replies in a competitor-research discussion, advising against copying one company and suggesting reverse research on companies actually growing. They report using Grok Bot and @treg_ai's rea-marketing playbook for $0.06, all public, and encourage applying the same approach to a competitor.\n\nThis is a public-growth research account with explicit tools and cost, not analysis of Grok Bot software itself. No evidence links it to antinertia's separate grokBot advertising study. The candidate supplies no target company, query scope, research steps, billing basis, readable report or subsequent growth action. The $0.06 is not treated as total project cost or proof that copying growth works.\n\nRetrieval confirmed attribution and wording; a supplementary conversation lookup returned no usable result. Missing material does not disprove the author's tool use. REA-marketing is the named skill, not confirmation of morluto/rea involvement, so rea is other-ai. This collection called no paid tool, contacted no author and verified no conversion. Retained as an unverified broad-scope research-use report.",
+      "metadata":["Sealed candidate on November 30, 2026: 0 likes, 16 views, 0 reposts, 0 replies. The $0.06 is author-reported; no bill or report was obtained."],
+      "source_labels":["Mehdi reports public research and cost with Grok Bot/Treg, November 30, 2026 at 06:57:21 Beijing time"]
+    }
+  },
+  {
+    "id":"rea-claude-three-feature-vercel-saas-subset-idea",
+    "title":"只重建三个功能：Corey Ganim的REA／Claude Code到Vercel订阅替代idea",
+    "category":"apps", "rea":"REA", "status":"unverified",
+    "summary":"Corey Ganim提出建仓库、用REA研究、Claude Code只重建三个常用功能并部署Vercel；49美元月费与普及时间均是假设，不是已实现节省。",
+    "description":"2026年11月30日07:22:31（北京时间），Corey Ganim（@coreyganim）问普通人何时会意识到能按需重建软件：先建GitHub仓库，指向reverse engineer anything，让Claude Code重建真正使用的三个功能，再免费部署Vercel、取消每月49美元订阅，对整套工具重复。核心目标是自用功能子集，而不是恢复整个商业产品。\n\n这条提出了具体工具和部署流程，但没有给SaaS名称、访问或观察方式、数据导入、身份验证、后台依赖、代码、测试和账单。指向仓库不自动等于REA能访问目标服务；免费部署也没有包含配额、模型调用和维护成本核算。不把永久不付费的口号当普遍可行结果。\n\n六个月、一年或两年是作者对普及速度的提问，不是工时或预测已验证；49美元只是场景月费，并非取消订阅凭证。补取确认署名，未执行流程或使用云服务。与现有Codex观察／Replit重建案例工具和作者不同，作为未执行的REA／Claude／Vercel idea单独保留unverified。",
+    "sources":[{"label":"Corey Ganim的三功能重建与Vercel部署idea，2026-11-30 07:22:31北京时间","url":"https://x.com/i/status/2127181440395739371"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-30候选封存：21赞、1679浏览、1转发、14回复；49美元为假设月费，无已实现节省。"],
+    "en":{
+      "title":"Rebuild only three features: Corey Ganim's REA/Claude Code to Vercel subscription-replacement idea",
+      "summary":"Corey Ganim proposes a repository, REA research, Claude Code rebuilding three used features and Vercel deployment. The $49 monthly bill and adoption timeline are hypothetical, not achieved savings.",
+      "description":"At 07:22:31 Beijing time on November 30, 2026, Corey Ganim (@coreyganim) asks when everyday users will realize they can rebuild software around their needs: create a GitHub repository, point reverse engineer anything at it, have Claude Code rebuild the three features actually used, deploy free on Vercel, cancel a $49 monthly subscription and repeat across the tool stack. The goal is a personal feature subset, not recovery of an entire commercial product.\n\nThe idea names concrete tools and deployment steps but supplies no SaaS target, access/observation method, data import, authentication, backend dependencies, code, tests or bills. Pointing at a repository does not establish REA access to the target service. Free deployment lacks quota, model-call and maintenance accounting. The never-pay-again slogan is not treated as a universally feasible result.\n\nSix months, one year or two years are questions about adoption, not work hours or a validated forecast. The $49 is a scenario's monthly fee, not evidence of subscription cancellation. Retrieval confirmed attribution; this collection executed no workflow or cloud service. With different tools and author from the existing Codex-observation/Replit-rebuild case, this unexecuted REA/Claude/Vercel idea is retained separately as unverified.",
+      "metadata":["Sealed candidate on November 30, 2026: 21 likes, 1,679 views, 1 repost, 14 replies. The $49 is a hypothetical monthly fee, not achieved savings."],
+      "source_labels":["Corey Ganim's three-feature rebuild and Vercel deployment idea, November 30, 2026 at 07:22:31 Beijing time"]
+    }
+  },
+  {
     "id":"fast-decomp-claude-rust-x86-64-decompiler-benchmark",
     "title":"fast-decomp：Dimitri Fourny称Claude数周构建Rust反编译器，公开受限Ghidra对照",
     "category":"apps", "rea":"other-ai", "status":"analysis-test",
@@ -156,16 +322,16 @@
     "id":"deepseek-v4-metatrader5-protocol-reversing-report",
     "title":"MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展",
     "category":"apps", "rea":"other-ai", "status":"in-progress",
-    "summary":"sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。",
-    "description":"2026年11月29日20:45:25（北京时间），./sattar（@i0x46）报告逆向MetaTrader 5的模型切换体验。MT5是金融交易终端；帖子具体提到想直接登录MT5服务器，而不是只在终端里调用交易功能。作者称与Claude 5.5工作三天没有进展，连直接登录也没做到。\n\n随后改用DeepSeek V4，作者说一天提示后得到good results，花费约4美元。这个模糊结果没有给出成功登录、会话建立、行情获取、下单或完整协议实现的判据，不能替作者补成登录已通，更不是受控模型性能比较、总人工工时或普遍成本保证。\n\n补取原帖确认署名和全文。未取得代码、网络记录、服务器环境、账号类型或测试日志；状态保留in-progress，未连接交易服务器或执行交易，REA未提。与此前Rapture转述为获取交易信号研究MetaTrader的案例目标不同：此处具名研究者自述直接连接MT5服务器，没有证据证明同一项目，故不合并。",
-    "sources":[{"label":"sattar报告MT5研究、模型切换与约4美元成本，2026-11-29 20:45:25北京时间","url":"https://x.com/i/status/2127021110319628740"}],
-    "snapshot_date":"2026-11-29", "metadata":["2026-11-29候选封存：0赞、22浏览、0转发、0回复；成本与天数均为作者自述。"],
+    "summary":"sattar研究MT5直接连接服务器，自述由Claude转DeepSeek后有进展；后续指Claude文档含假事实，但没有成功登录或接口覆盖记录，回复的两天与早帖三天不统一。",
+    "description":"2026年11月29日20:45:25（北京时间），./sattar（@i0x46）报告逆向MetaTrader 5的模型切换体验。MT5是金融交易终端；帖子具体提到想直接登录MT5服务器，而不是只在终端里调用交易功能。作者称与Claude 5.5工作三天没有进展，连直接登录也没做到。\n\n随后改用DeepSeek V4，作者说一天提示后得到good results，花费约4美元。这个模糊结果没有给出成功登录、会话建立、行情获取、下单或完整协议实现的判据，不能替作者补成登录已通，更不是受控模型性能比较、总人工工时或普遍成本保证。\n\n11月30日06:37:03北京时间，同一作者回复模型讨论，称从昨天开始让DeepSeek做逆向且有实际进展，之前与Claude耗了两天、所得文档包含大量假事实，后来由DeepSeek指出。补取确认署名与全文；这条是本窗口新候选，早帖为既有背景。回复未重述MT5、没有展示哪些事实或独立验证，因此作为同作者研究经历补充，不把任务同一性、DeepSeek判断正确或已成功登录视为确认。保留早帖三天与回复两天的原始说法，不擅自统一。\n\n未取得代码、网络记录、服务器环境、账号类型或测试日志；状态保留in-progress，未连接交易服务器或执行交易，REA未提。与此前Rapture转述为获取交易信号研究MetaTrader的案例目标不同：此处具名研究者自述直接连接MT5服务器，没有证据证明同一项目，故不合并。",
+    "sources":[{"label":"sattar报告MT5研究、模型切换与约4美元成本，2026-11-29 20:45:25北京时间","url":"https://x.com/i/status/2127021110319628740"},{"label":"sattar后续称DeepSeek有进展、Claude文档含假事实，2026-11-30 06:37:03北京时间；未重述目标","url":"https://x.com/i/status/2127169999659798812"}],
+    "snapshot_date":"2026-11-30", "metadata":["2026-11-29原帖封存：0赞、22浏览、0转发、0回复；2026-11-30后续封存：0赞、59浏览、0转发、0回复。成本、天数与假事实判断均为作者自述。"],
     "en":{
       "title":"MetaTrader 5 protocol research: sattar reports three stalled Claude days, then progress with DeepSeek in a day for about $4",
-      "summary":"sattar describes researching direct MT5 server access: three unsuccessful days with Claude 5.5, then good results after a day prompting DeepSeek V4. Successful login and interface coverage are not explicitly established.",
-      "description":"At 20:45:25 Beijing time on November 29, 2026, ./sattar (@i0x46) reports switching models while reverse-engineering MetaTrader 5. MT5 is a financial-trading terminal. The post specifically mentions directly logging into MT5 servers, rather than merely using trading functions inside the terminal. The author says three days with Claude 5.5 got nowhere, not even direct login.\n\nAfter switching to DeepSeek V4, the author reports good results from one day of prompting, costing approximately $4. That vague outcome supplies no acceptance criteria for login, session establishment, quotes, orders or full protocol implementation. It is not rewritten as successful login, a controlled model comparison, total human work hours or a general cost guarantee.\n\nRetrieval confirmed attribution and the full post. No code, network traces, server environment, account type or test logs were obtained. Retained as in-progress. This collection connected to no trading server and placed no trades; REA is unmentioned. The earlier case relayed by Rapture concerned researching MetaTrader for trading signals. This named author's direct-server-access work has a different stated goal and no established project relationship, so the records are not merged.",
-      "metadata":["Sealed candidate on November 29, 2026: 0 likes, 22 views, 0 reposts, 0 replies. Costs and days are author-reported."],
-      "source_labels":["sattar on MT5 research, switching models and approximately $4 cost, November 29, 2026 at 20:45:25 Beijing time"]
+      "summary":"sattar reports progress after switching from Claude to DeepSeek while studying direct MT5 server access, later alleging false facts in Claude's documents. No login or API coverage is demonstrated; the later two-day and earlier three-day accounts remain distinct.",
+      "description":"At 20:45:25 Beijing time on November 29, 2026, ./sattar (@i0x46) reports switching models while reverse-engineering MetaTrader 5. MT5 is a financial-trading terminal. The post specifically mentions directly logging into MT5 servers, rather than merely using trading functions inside the terminal. The author says three days with Claude 5.5 got nowhere, not even direct login.\n\nAfter switching to DeepSeek V4, the author reports good results from one day of prompting, costing approximately $4. That vague outcome supplies no acceptance criteria for login, session establishment, quotes, orders or full protocol implementation. It is not rewritten as successful login, a controlled model comparison, total human work hours or a general cost guarantee.\n\nAt 06:37:03 Beijing time on November 30, the same author replies in a model discussion that DeepSeek has made real progress on reversing since yesterday. They say two earlier days with Claude produced documents full of false facts that DeepSeek subsequently exposed. Retrieval confirmed attribution and full wording. This reply is a new candidate in this window; the earlier post is existing background. It does not restate MT5, identify the allegedly false facts or show independent validation. It is appended as the same author's research-experience follow-up, without confirming task identity, DeepSeek's correctness or successful login. The earlier three-day and later two-day accounts are preserved rather than silently reconciled.\n\nNo code, network traces, server environment, account type or test logs were obtained. Retained as in-progress. This collection connected to no trading server and placed no trades; REA is unmentioned. The earlier case relayed by Rapture concerned researching MetaTrader for trading signals. This named author's direct-server-access work has a different stated goal and no established project relationship, so the records are not merged.",
+      "metadata":["Sealed original on November 29, 2026: 0 likes, 22 views, 0 reposts, 0 replies; November 30 follow-up: 0 likes, 59 views, 0 reposts, 0 replies. Costs, days and allegations of false facts are author-reported."],
+      "source_labels":["sattar on MT5 research, switching models and approximately $4 cost, November 29, 2026 at 20:45:25 Beijing time","sattar later reports DeepSeek progress and false facts in Claude documents, November 30, 2026 at 06:37:03 Beijing time; the target is not restated"]
     }
   },
   {

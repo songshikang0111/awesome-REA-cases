@@ -2,12 +2,18 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [WisprLow：jvalaj取消Wispr Pro后，用本地Parakeet 0.6b做听写替代品](../cases/wisprlow-local-parakeet-dictation-rebuild-report.md) — jvalaj称自建WisprLow替代Wispr Flow，使用本地NVIDIA Parakeet 0.6b，认为不逊原版且免费；Claude只出现在逆向潮流背景中，未明确说明实际开发工具。 **[未确认使用 REA · 待验证]**
+- [REA接harness2：Archive提出边研究闭源功能、边迭代Agent脚手架的idea](../cases/rea-harness2-self-improving-app-feature-study-idea.md) — Archive建议REA在Codex中分析一个闭源功能，让harness2反复修改提示词、技能和子Agent；未给真实目标、评价指标或迭代成绩。 **[REA · 待验证]**
+- [Word能否反编译成AI原生版：Jon Wu在律所部署讨论中的idea](../cases/word-decompile-ai-native-rebuild-question-idea.md) — Jon Wu回应律所合伙人离不开Word的讨论，问能否直接反编译并重建AI原生版本；未选模型、提出兼容方案或开始实施。 **[未确认使用 REA · 待验证]**
+- [自定义视频工作台idea：Babayola建议OpenCode／REA研究原工具，再交DeepSeek构建](../cases/rea-opencode-deepseek-custom-video-workbench-idea.md) — 回应AI视频制作求助，Babayola建议REA在OpenCode中分析喜欢的平台，再用DeepSeek Harness Creator Mode做工作台；没有指定平台或已完成演示。 **[REA · 待验证]**
+- [poomp：darkbrew_dev称Claude数周研究平台后，选择在原平台之上构建](../cases/darkbrew-poomp-claude-platform-research-project.md) — darkbrew_dev把数周Claude逆向与@buildonpoomp联系，称选择保留同一平台、在自己的条件下构建；目标短链未解析，不推定已克隆Pump.fun。 **[其他 AI 逆向 · 进行中]**
+- [只重建三个功能：Corey Ganim的REA／Claude Code到Vercel订阅替代idea](../cases/rea-claude-three-feature-vercel-saas-subset-idea.md) — Corey Ganim提出建仓库、用REA研究、Claude Code只重建三个常用功能并部署Vercel；49美元月费与普及时间均是假设，不是已实现节省。 **[REA · 待验证]**
 - [fast-decomp：Dimitri Fourny称Claude数周构建Rust反编译器，公开受限Ghidra对照](../cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md) — Claude辅助构建x86-64 PE／ELF反编译器，项目报告OpenTTD导出6.4秒对27分钟；Ghidra受8GB限制且该项单线程，Godot无完成结果，非普遍速度或语义保证。 **[其他 AI 逆向 · 分析测试]**
 - [Antigravity桌面插件：白极熊称自写patch后Gemini逆向仍频繁拒绝](../cases/baxiom-antigravity-desktop-patch-gemini-refusal-report.md) — 白极熊报告自写插件patch Antigravity desktop，称月中Gemini能做逆向、现在频繁拒绝，询问审计机制；没有插件代码或绕过成功证据。 **[其他 AI 逆向 · 进行中]**
 - [Hormozi营销漏斗到Notion：Junior的自建AI与逆向研究工作流自述](../cases/junior-hormozi-funnel-notion-ai-research-workflow.md) — Junior称自建逆向工具与本地视频模型服务器，并把Hormozi整套漏斗放入Notion；未给页面、具体AI步骤或已重建转化系统的证据。 **[其他 AI 逆向 · 待验证]**
 - [TDCC Inference App隐私审计idea：厂商邀请用REA分析客户端](../cases/tdcc-inference-app-rea-privacy-audit-invitation.md) — 回应本地推理客户端的隐私疑问，TDCC建议用REA等框架检查应用；不收集数据是厂商承诺，没有已执行审计或流量报告。 **[REA · 待验证]**
 - [Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感](../cases/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur报告Claude从Blender预演反推SD 2.5 pro英文提示词；直接加入角色和物件参考仍像游戏，未给可复核对照。 **[其他 AI 逆向 · 待验证]**
-- [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](../cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。 **[其他 AI 逆向 · 进行中]**
+- [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](../cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，自述由Claude转DeepSeek后有进展；后续指Claude文档含假事实，但没有成功登录或接口覆盖记录，回复的两天与早帖三天不统一。 **[其他 AI 逆向 · 进行中]**
 - [BlackPhoenix：DarkFibre称改DSH编排器，以三模型决策约束逆向Agent](../cases/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — 内部工作台改Deepseek harness的Swarm Orchestrator，三模型做go/no-go，主管模型分派取证与逆向任务；两周运行与越界即沙箱为作者宣称。 **[其他 AI 逆向 · 相关项目]**
 - [atorch电源监控App：MX称Codex自行找到Ghidra，修复样本多时卡死](../cases/xmms-atorch-codex-ghidra-monitoring-app-fix.md) — MX让Codex修atorch监控应用，称界面杂乱和样本增多冻结得到解决；允许任意工具后，Agent找到本机Ghidra并使用，未公开修改与测试。 **[其他 AI 逆向 · 待验证]**
 - [拆解Shorts后把流程写成代码：Lucas的Claude脚本与三维动画流水线](../cases/lucas-builds-shorts-claude-coded-production-pipeline.md) — Lucas称先研究好Shorts的制作再编码，Claude写脚本、AI配音，代码动画围绕实拍；自报10月以来53条、总1550万播放，没有频道或分析记录。 **[其他 AI 逆向 · 待验证]**

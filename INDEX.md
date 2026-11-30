@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3027 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3037 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（599）
-- [硬件与设备互通](categories/hardware.md)（793）
-- [应用与客户端](categories/apps.md)（1250）
-- [算法与功能重建](categories/algorithms.md)（385）
+- [硬件与设备互通](categories/hardware.md)（795）
+- [应用与客户端](categories/apps.md)（1256）
+- [算法与功能重建](categories/algorithms.md)（387）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -628,6 +628,8 @@
 
 ### 硬件与设备互通
 
+- [Haas TL2专有螺纹：Wombat称免费Gemini从截面图与螺距生成可试切G代码](cases/gemini-haas-tl2-proprietary-thread-gcode-report.md) — Wombat报告上周用免费Gemini将截面截图和螺距转为Haas TL2车床G代码，首刀可车螺纹，再以几次铝试切修正细节；无尺寸检验或独立复现。 **[其他 AI 逆向 · 待验证]**
+- [Vizio电视隐私争议下的idea：BJ建议Claude重写固件与自选功能](cases/claude-tv-custom-firmware-feature-rebuild-idea.md) — BJ回应Vizio电视隐私与HDMI争议，建议Claude写自定义固件并指导连接刷写；没有型号、启动链研究或实际刷写证据。 **[其他 AI 逆向 · 待验证]**
 - [公司加密狗采购：peak称第一次用REA逆向省下60万，未有核验材料](cases/peak-rea-company-dongle-procurement-savings-claim.md) — peak自述首次使用REA研究加密狗，为公司省60万采购费；未说明软硬件、方法、币种、采购计算或授权，不作为已验证节省。 **[REA · 待验证]**
 - [Mac侧滚轮免拆修复：xqql.ai称AI找到刷写孔并指导接线刷固件](cases/xqql-ai-mac-side-wheel-firmware-repair.md) — 侧滚轮无法在Mac使用，作者称AI发现小孔可免拆刷固件，选购14元多工具并指导接线刷写；设备型号、模型与固件来源未给。 **[其他 AI 逆向 · 待验证]**
 - [Mighty MP3开始逆向：QingYue考虑使用REA，尚无成果报告](cases/mighty-mp3-rea-reversing-start-idea.md) — QingYue称开始研究自己花800元买的Mighty MP3，考虑使用REA；没有说明具体功能目标、已用AI工具或成功结果。 **[未确认使用 REA · 进行中]**
@@ -1424,12 +1426,18 @@
 
 ### 应用与客户端
 
+- [WisprLow：jvalaj取消Wispr Pro后，用本地Parakeet 0.6b做听写替代品](cases/wisprlow-local-parakeet-dictation-rebuild-report.md) — jvalaj称自建WisprLow替代Wispr Flow，使用本地NVIDIA Parakeet 0.6b，认为不逊原版且免费；Claude只出现在逆向潮流背景中，未明确说明实际开发工具。 **[未确认使用 REA · 待验证]**
+- [REA接harness2：Archive提出边研究闭源功能、边迭代Agent脚手架的idea](cases/rea-harness2-self-improving-app-feature-study-idea.md) — Archive建议REA在Codex中分析一个闭源功能，让harness2反复修改提示词、技能和子Agent；未给真实目标、评价指标或迭代成绩。 **[REA · 待验证]**
+- [Word能否反编译成AI原生版：Jon Wu在律所部署讨论中的idea](cases/word-decompile-ai-native-rebuild-question-idea.md) — Jon Wu回应律所合伙人离不开Word的讨论，问能否直接反编译并重建AI原生版本；未选模型、提出兼容方案或开始实施。 **[未确认使用 REA · 待验证]**
+- [自定义视频工作台idea：Babayola建议OpenCode／REA研究原工具，再交DeepSeek构建](cases/rea-opencode-deepseek-custom-video-workbench-idea.md) — 回应AI视频制作求助，Babayola建议REA在OpenCode中分析喜欢的平台，再用DeepSeek Harness Creator Mode做工作台；没有指定平台或已完成演示。 **[REA · 待验证]**
+- [poomp：darkbrew_dev称Claude数周研究平台后，选择在原平台之上构建](cases/darkbrew-poomp-claude-platform-research-project.md) — darkbrew_dev把数周Claude逆向与@buildonpoomp联系，称选择保留同一平台、在自己的条件下构建；目标短链未解析，不推定已克隆Pump.fun。 **[其他 AI 逆向 · 进行中]**
+- [只重建三个功能：Corey Ganim的REA／Claude Code到Vercel订阅替代idea](cases/rea-claude-three-feature-vercel-saas-subset-idea.md) — Corey Ganim提出建仓库、用REA研究、Claude Code只重建三个常用功能并部署Vercel；49美元月费与普及时间均是假设，不是已实现节省。 **[REA · 待验证]**
 - [fast-decomp：Dimitri Fourny称Claude数周构建Rust反编译器，公开受限Ghidra对照](cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md) — Claude辅助构建x86-64 PE／ELF反编译器，项目报告OpenTTD导出6.4秒对27分钟；Ghidra受8GB限制且该项单线程，Godot无完成结果，非普遍速度或语义保证。 **[其他 AI 逆向 · 分析测试]**
 - [Antigravity桌面插件：白极熊称自写patch后Gemini逆向仍频繁拒绝](cases/baxiom-antigravity-desktop-patch-gemini-refusal-report.md) — 白极熊报告自写插件patch Antigravity desktop，称月中Gemini能做逆向、现在频繁拒绝，询问审计机制；没有插件代码或绕过成功证据。 **[其他 AI 逆向 · 进行中]**
 - [Hormozi营销漏斗到Notion：Junior的自建AI与逆向研究工作流自述](cases/junior-hormozi-funnel-notion-ai-research-workflow.md) — Junior称自建逆向工具与本地视频模型服务器，并把Hormozi整套漏斗放入Notion；未给页面、具体AI步骤或已重建转化系统的证据。 **[其他 AI 逆向 · 待验证]**
 - [TDCC Inference App隐私审计idea：厂商邀请用REA分析客户端](cases/tdcc-inference-app-rea-privacy-audit-invitation.md) — 回应本地推理客户端的隐私疑问，TDCC建议用REA等框架检查应用；不收集数据是厂商承诺，没有已执行审计或流量报告。 **[REA · 待验证]**
 - [Blender预演到英文提示词：Abhishek称Claude反推后仍难摆脱游戏感](cases/claude-blender-previz-sd25-prompt-reconstruction.md) — Abhishek Mathur报告Claude从Blender预演反推SD 2.5 pro英文提示词；直接加入角色和物件参考仍像游戏，未给可复核对照。 **[其他 AI 逆向 · 待验证]**
-- [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，称Claude 5.5三天无果，DeepSeek V4一天提示后得到good results；并未明确报告成功登录或具体接口覆盖。 **[其他 AI 逆向 · 进行中]**
+- [MetaTrader 5协议研究：sattar称Claude三天停滞，DeepSeek一天约4美元后有进展](cases/deepseek-v4-metatrader5-protocol-reversing-report.md) — sattar研究MT5直接连接服务器，自述由Claude转DeepSeek后有进展；后续指Claude文档含假事实，但没有成功登录或接口覆盖记录，回复的两天与早帖三天不统一。 **[其他 AI 逆向 · 进行中]**
 - [BlackPhoenix：DarkFibre称改DSH编排器，以三模型决策约束逆向Agent](cases/blackphoenix-dsh-swarm-scoped-reversing-workbench.md) — 内部工作台改Deepseek harness的Swarm Orchestrator，三模型做go/no-go，主管模型分派取证与逆向任务；两周运行与越界即沙箱为作者宣称。 **[其他 AI 逆向 · 相关项目]**
 - [atorch电源监控App：MX称Codex自行找到Ghidra，修复样本多时卡死](cases/xmms-atorch-codex-ghidra-monitoring-app-fix.md) — MX让Codex修atorch监控应用，称界面杂乱和样本增多冻结得到解决；允许任意工具后，Agent找到本机Ghidra并使用，未公开修改与测试。 **[其他 AI 逆向 · 待验证]**
 - [拆解Shorts后把流程写成代码：Lucas的Claude脚本与三维动画流水线](cases/lucas-builds-shorts-claude-coded-production-pipeline.md) — Lucas称先研究好Shorts的制作再编码，Claude写脚本、AI配音，代码动画围绕实拍；自报10月以来53条、总1550万播放，没有频道或分析记录。 **[其他 AI 逆向 · 待验证]**
@@ -2677,6 +2685,8 @@
 
 ### 算法与功能重建
 
+- [从GTA6传播到音频工具演示：Ivana提出AI读评论、设计婚礼誓词盲测的idea](cases/gta6-launch-ai-audio-cleaner-creator-demo-idea.md) — Ivana建议AI分析10个竞争音频工具视频的字幕与评论，找未回答的测试需求，再设计10秒婚礼誓词盲测及导出跟踪；不是已实现转化数据。 **[其他 AI 逆向 · 待验证]**
+- [公开竞争者增长拆解：Mehdi称Grok Bot与Treg工作流花费0.06美元](cases/mehdi-grokbot-treg-public-growth-teardown-report.md) — Mehdi建议研究真正增长的公司，自述使用Grok Bot与Treg rea-marketing，称公开资料成本0.06美元；目标公司和报告未取得。 **[其他 AI 逆向 · 待验证]**
 - [3D Model Anything：LiDAR与照片作证据，Agent重建可编辑Three.js房间](cases/wesbos-3d-model-anything-lidar-agent-threejs-reconstruction.md) — 候选介绍Wes Bos的室内重建项目：iPhone采几何和照片，Agent对照同视角渲染迭代Three.js；固定README明确不是一键完美转换，原始扫描未公开。 **[其他 AI 逆向 · 待验证]**
 - [星际视觉参考片：Gemini拆镜、Claude校验与Colab三维底片的idea](cases/interstellar-style-video-gemini-claude-colab-rebuild-idea.md) — Leaf Yeah!对一段联想到星际穿越的视频提出分镜反推、三维重建运镜与video-to-video重绘路线，明确说是猜测；没有实际重建或原片制作证据。 **[其他 AI 逆向 · 待验证]**
 - [Magi-2与Seedance 2：读者对视频模型逆向和低价使用的转述](cases/magi2-seedance2-video-model-reconstruction-secondary-claim.md) — 读者称Magi-2是逆向Seedance 2的视频模型，期待较低积分成本，并把Claude联接其他应用训练模型作背景；无项目方来源或等价验证。 **[其他 AI 逆向 · 待验证]**
