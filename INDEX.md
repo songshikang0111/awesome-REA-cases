@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3114 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3128 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（613）
-- [硬件与设备互通](categories/hardware.md)（811）
-- [应用与客户端](categories/apps.md)（1289）
-- [算法与功能重建](categories/algorithms.md)（401）
+- [游戏与游戏保存](categories/games.md)（615）
+- [硬件与设备互通](categories/hardware.md)（814）
+- [应用与客户端](categories/apps.md)（1290）
+- [算法与功能重建](categories/algorithms.md)（409）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [童年网游单机版迁Mac：防守反击称多模型跑一周仍未完成](cases/yg6888-childhood-game-windows-mac-ai-port.md) — 作者只有Mac，想研究童年网游的Windows单机版并迁移；自述尝试多个模型、一周近100亿Token仍没做出，不是成功移植。 **[其他 AI 逆向 · 进行中]**
+- [为老游戏逆向微调inkling 2 mini：RusticStack开始训练自己的模型](cases/rusticstack-inkling2mini-old-game-reversing-finetune.md) — RusticStack称因Claude拒答而开始微调inkling 2 mini用于老游戏逆向与Mod，列Kaggle和Modal环境；未给数据、权重或具体游戏结果。 **[其他 AI 逆向 · 进行中]**
 - [Fury of the Furries重建实验：Matyo让AI Agent研究1993年平台游戏并移到Godot](cases/darkwood-fury-of-the-furries-ai-godot-rebuild.md) — Matyo介绍原作分析、AI重建玩法及Godot移植实验，列Enhanced版、手机触控与浏览器分发；不把实验清单写成完整通关或兼容验证。 **[其他 AI 逆向 · 进行中]**
 - [Dragon Quest IX Modern：Claude辅助DS重编译，单屏界面与Windows启动修复](cases/dqix-modern-claude-native-recompilation.md) — The Gaming Emporium介绍recompsmith与TitanFr199的Claude辅助DQIX重编译；固定文档称ARM转C，v4.7修复缺DLL启动失败。完整反编译与Godot重制仍进行中，未运行。 **[其他 AI 逆向 · 进行中]**
 - [FullDex v1.8：AI辅助宝可梦单屏增强，明确不是全原生反编译](cases/fulldex-ai-game-aware-emulation-launcher.md) — The Gaming Emporium转述mamesj的AI辅助FullDex，将DS／GBA／3DS游戏接入统一启动器与逐游戏增强；60fps含插帧，3DS仍beta，不是全原生移植。 **[其他 AI 逆向 · 待验证]**
@@ -642,6 +644,9 @@
 
 ### 硬件与设备互通
 
+- [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告为Plustek OpticBook4800研究USB协议并开发Linux SANE后端，明确大量AI辅助；无代码、版本与扫描测试，不混同8200i项目。 **[其他 AI 逆向 · 待验证]**
+- [Paper Mono lite跑Palm OS：Carlos让Codex基于ESP32-PALM适配](cases/carlos-gong-codex-palm-os-paper-mono-lite.md) — Carlos称首轮12分钟让Codex适配Palm OS，大致可用但Graffiti图标和休眠提示有缺陷；回复明确人负责取得固件与报错，不同于其Pebble OS项目。 **[其他 AI 逆向 · 进行中]**
+- [读不出的DC2000磁带：Dmitry Brant让Claude研究ROM与陌生磁通格式](cases/dmitry-brant-dc2000-claude-flux-recovery.md) — Brant报告Colorado250诊断模式绕过格式识别，以5美元逻辑分析仪取磁通，Claude辅助解码与轨道映射；100%恢复仅指他的磁带，自报未独立复测。 **[其他 AI 逆向 · 待验证]**
 - [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
 - [MMO鼠标在Linux调RGB：CodexHere考虑USB-REA接续未完成的协议研究](cases/mmo-mouse-linux-rgb-usb-rea-idea.md) — CodexHere曾研究自有MMO鼠标的Linux RGB控制，但未构建成品；看到USB-REA后考虑自动化接续，不是已证明开箱即用。 **[REA · 待验证]**
 - [一加线给OPPO快充？FunFurina提出让AI逆向快充协议的idea](cases/funfurina-ai-fast-charge-protocol-idea.md) — 在一加闪充数据线与OPPO互通问题下，FunFurina建议让AI逆向协议；只是建议，没有协商报文、实现或充电验证。 **[其他 AI 逆向 · 待验证]**
@@ -1456,6 +1461,7 @@
 
 ### 应用与客户端
 
+- [参考动画到Canvas2D：Leaf的Gemini测绘、确定性重建与同屏验收模板](cases/leaf-gemini-canvas2d-reference-animation-workflow.md) — Leaf给Gemini设计五步流程，从参考片测时间、按成人动画风格代码重建，再自检和同屏输出；1:1与90%翻车都是要求或个人说法，非量化结果。 **[其他 AI 逆向 · 待验证]**
 - [重签Reloc IPA审计争议：Codex静态发现与分享者的反驳](cases/reloc-resigned-ipa-codex-static-audit-dispute.md) — Etienne21报告Codex拆看重签定位应用的加密数据和钥匙串调用，但未解密、未找到明显上传；tutu承认非官方重签，反对把风险直接说成偷数据。 **[其他 AI 逆向 · 分析测试]**
 - [Antigravity启动地区检测：yahaa称REA研究Go客户端后修改可用](cases/antigravity-rea-go-client-region-check-report.md) — yahaa报告在Antigravity Go二进制发现客户端地区判断并修改后可使用；没有版本、补丁或复测，不代表绕过所有服务端限制或符合条款。 **[REA · 待验证]**
 - [REA＋DSH在线App X光机：WquGuru把安装包研究搬进浏览器](cases/rea-dsh-browser-package-audit-zenmux.md) — 浏览器审计项目以DSH驱动REA拆包，经ZenMux调用DeepSeek V4.1 Flash，报告域名、权限和可点入的代码证据；26格式与几分钟为项目主张，未用安装包复测。 **[REA · 相关项目]**
@@ -1479,7 +1485,7 @@
 - [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
 - [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
-- [重建Clay：flyingCedSeg称正用REA与Claude Artifact尝试](cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 作者称正在重建Clay，并建议Cloudflare MCP和Worker解决后端；未给功能范围、实现或运行结果。 **[REA · 进行中]**
+- [重建Clay：Cédric新称REA与Claude Artifact已复制，后端在Cloudflare](cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 从正在重建到声称复制完成：Cédric报告REA／Claude研究Clay并以Artifact呈现、Cloudflare承载后端；仍无功能清单、代码或等价测试。 **[REA · 待验证]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
 - [从参考视频复建可交互3D：端哥试YouArt／Fable，评论补述交互逻辑提取](cases/youart-fable-interactive-3d-reference-video-rebuild-report.md) — ZC回复端哥的YouArt案例，提界面控件、动作触发与参数调节；原作者报告Fable 5.2分析和复刻，但未取得作品或交互测试。 **[其他 AI 逆向 · 待验证]**
@@ -2748,6 +2754,14 @@
 
 ### 算法与功能重建
 
+- [TransformerLens：从权重与激活研究模型学到了什么算法](cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
+- [nnsight：在模型forward pass中观察与干预内部值](cases/interpretability-nnsight-forward-pass-interventions.md) — 七项目导读中的nnsight用trace描述内部层输出、梯度和注意力读写；文档区分本机执行与NDIF远程模型，不把可观察等同已解释。 **[未确认使用 REA · 相关项目]**
+- [SAELens：用稀疏自编码器拆解模型激活，而不是读取完整思维](cases/interpretability-saelens-sparse-autoencoder-research.md) — 七仓库导读列SAELens训练与分析稀疏自编码器；固定README说明可接任意PyTorch模型激活，特征分解不是唯一语义解释或安全认证。 **[未确认使用 REA · 相关项目]**
+- [circuit-tracer：用transcoder特征画归因图，再干预检查输出](cases/interpretability-circuit-tracer-attribution-graphs.md) — 固定README将circuit-tracer说明为计算特征直接影响、可视化并干预的工具；14B与15GB是导读说法，不代表已验证所有模型或完整思维。 **[未确认使用 REA · 相关项目]**
+- [Neuronpedia：在浏览器研究激活、特征与回路图的平台](cases/interpretability-neuronpedia-browser-research-platform.md) — 导读推荐免安装浏览归因图；项目README列steering、自动解释、评分与搜索等研究入口，浏览可用不等于解释正确或完全本地。 **[未确认使用 REA · 相关项目]**
+- [neuron-explorer：逐个操纵Qwen3.5-4B神经元，并让Claude经MCP研究](cases/interpretability-neuron-explorer-qwen35-steering.md) — 项目保存MLP神经元正负干预rollout并展示差异，固定README另有Claude CLI／MCP读取神经元和运行干预入口；不是所有神经元语义已验证。 **[其他 AI 逆向 · 相关项目]**
+- [AutoInterp：让Claude或Codex分阶段研究语言模型内部机制](cases/interpretability-autointerp-cli-agent-research.md) — AutoInterp固定README说明以研究问题驱动CLI Agent和API后备阶段，生成分析与报告，明确仍早期且可能有bug；不是已证明自主发现新机制。 **[其他 AI 逆向 · 进行中]**
+- [旅游品牌为何被AI推荐：Minty反查引用来源并追踪六个月GEO指标](cases/minty-travel-client-ai-search-source-reconstruction.md) — Minty转述旅游客户六个月可见率增12.8个百分点、声量增4.4个百分点及676次新增引用；反查AI答案来源是行为研究，不证明模型内部机制或收入因果。 **[未确认使用 REA · 待验证]**
 - [CoT-Factory：从历史Agent动作反向合成推理，而非找回闭源模型真实思维](cases/cot-factory-action-conditioned-reasoning-reconstruction.md) — 转述京东与清华从交互轨迹、目标动作合成思维链，用结构验证与Tree-SFT训练；Qwen3.5-4B的26.96%为研究报告数，不证明恢复了原模型内部推理。 **[其他 AI 逆向 · 分析测试]**
 - [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**

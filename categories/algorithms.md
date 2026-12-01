@@ -2,6 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [TransformerLens：从权重与激活研究模型学到了什么算法](../cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
+- [nnsight：在模型forward pass中观察与干预内部值](../cases/interpretability-nnsight-forward-pass-interventions.md) — 七项目导读中的nnsight用trace描述内部层输出、梯度和注意力读写；文档区分本机执行与NDIF远程模型，不把可观察等同已解释。 **[未确认使用 REA · 相关项目]**
+- [SAELens：用稀疏自编码器拆解模型激活，而不是读取完整思维](../cases/interpretability-saelens-sparse-autoencoder-research.md) — 七仓库导读列SAELens训练与分析稀疏自编码器；固定README说明可接任意PyTorch模型激活，特征分解不是唯一语义解释或安全认证。 **[未确认使用 REA · 相关项目]**
+- [circuit-tracer：用transcoder特征画归因图，再干预检查输出](../cases/interpretability-circuit-tracer-attribution-graphs.md) — 固定README将circuit-tracer说明为计算特征直接影响、可视化并干预的工具；14B与15GB是导读说法，不代表已验证所有模型或完整思维。 **[未确认使用 REA · 相关项目]**
+- [Neuronpedia：在浏览器研究激活、特征与回路图的平台](../cases/interpretability-neuronpedia-browser-research-platform.md) — 导读推荐免安装浏览归因图；项目README列steering、自动解释、评分与搜索等研究入口，浏览可用不等于解释正确或完全本地。 **[未确认使用 REA · 相关项目]**
+- [neuron-explorer：逐个操纵Qwen3.5-4B神经元，并让Claude经MCP研究](../cases/interpretability-neuron-explorer-qwen35-steering.md) — 项目保存MLP神经元正负干预rollout并展示差异，固定README另有Claude CLI／MCP读取神经元和运行干预入口；不是所有神经元语义已验证。 **[其他 AI 逆向 · 相关项目]**
+- [AutoInterp：让Claude或Codex分阶段研究语言模型内部机制](../cases/interpretability-autointerp-cli-agent-research.md) — AutoInterp固定README说明以研究问题驱动CLI Agent和API后备阶段，生成分析与报告，明确仍早期且可能有bug；不是已证明自主发现新机制。 **[其他 AI 逆向 · 进行中]**
+- [旅游品牌为何被AI推荐：Minty反查引用来源并追踪六个月GEO指标](../cases/minty-travel-client-ai-search-source-reconstruction.md) — Minty转述旅游客户六个月可见率增12.8个百分点、声量增4.4个百分点及676次新增引用；反查AI答案来源是行为研究，不证明模型内部机制或收入因果。 **[未确认使用 REA · 待验证]**
 - [CoT-Factory：从历史Agent动作反向合成推理，而非找回闭源模型真实思维](../cases/cot-factory-action-conditioned-reasoning-reconstruction.md) — 转述京东与清华从交互轨迹、目标动作合成思维链，用结构验证与Tree-SFT训练；Qwen3.5-4B的26.96%为研究报告数，不证明恢复了原模型内部推理。 **[其他 AI 逆向 · 分析测试]**
 - [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](../cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](../cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**

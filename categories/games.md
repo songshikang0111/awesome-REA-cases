@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [童年网游单机版迁Mac：防守反击称多模型跑一周仍未完成](../cases/yg6888-childhood-game-windows-mac-ai-port.md) — 作者只有Mac，想研究童年网游的Windows单机版并迁移；自述尝试多个模型、一周近100亿Token仍没做出，不是成功移植。 **[其他 AI 逆向 · 进行中]**
+- [为老游戏逆向微调inkling 2 mini：RusticStack开始训练自己的模型](../cases/rusticstack-inkling2mini-old-game-reversing-finetune.md) — RusticStack称因Claude拒答而开始微调inkling 2 mini用于老游戏逆向与Mod，列Kaggle和Modal环境；未给数据、权重或具体游戏结果。 **[其他 AI 逆向 · 进行中]**
 - [Fury of the Furries重建实验：Matyo让AI Agent研究1993年平台游戏并移到Godot](../cases/darkwood-fury-of-the-furries-ai-godot-rebuild.md) — Matyo介绍原作分析、AI重建玩法及Godot移植实验，列Enhanced版、手机触控与浏览器分发；不把实验清单写成完整通关或兼容验证。 **[其他 AI 逆向 · 进行中]**
 - [Dragon Quest IX Modern：Claude辅助DS重编译，单屏界面与Windows启动修复](../cases/dqix-modern-claude-native-recompilation.md) — The Gaming Emporium介绍recompsmith与TitanFr199的Claude辅助DQIX重编译；固定文档称ARM转C，v4.7修复缺DLL启动失败。完整反编译与Godot重制仍进行中，未运行。 **[其他 AI 逆向 · 进行中]**
 - [FullDex v1.8：AI辅助宝可梦单屏增强，明确不是全原生反编译](../cases/fulldex-ai-game-aware-emulation-launcher.md) — The Gaming Emporium转述mamesj的AI辅助FullDex，将DS／GBA／3DS游戏接入统一启动器与逐游戏增强；60fps含插帧，3DS仍beta，不是全原生移植。 **[其他 AI 逆向 · 待验证]**

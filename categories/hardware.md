@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](../cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告为Plustek OpticBook4800研究USB协议并开发Linux SANE后端，明确大量AI辅助；无代码、版本与扫描测试，不混同8200i项目。 **[其他 AI 逆向 · 待验证]**
+- [Paper Mono lite跑Palm OS：Carlos让Codex基于ESP32-PALM适配](../cases/carlos-gong-codex-palm-os-paper-mono-lite.md) — Carlos称首轮12分钟让Codex适配Palm OS，大致可用但Graffiti图标和休眠提示有缺陷；回复明确人负责取得固件与报错，不同于其Pebble OS项目。 **[其他 AI 逆向 · 进行中]**
+- [读不出的DC2000磁带：Dmitry Brant让Claude研究ROM与陌生磁通格式](../cases/dmitry-brant-dc2000-claude-flux-recovery.md) — Brant报告Colorado250诊断模式绕过格式识别，以5美元逻辑分析仪取磁通，Claude辅助解码与轨道映射；100%恢复仅指他的磁带，自报未独立复测。 **[其他 AI 逆向 · 待验证]**
 - [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](../cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
 - [MMO鼠标在Linux调RGB：CodexHere考虑USB-REA接续未完成的协议研究](../cases/mmo-mouse-linux-rgb-usb-rea-idea.md) — CodexHere曾研究自有MMO鼠标的Linux RGB控制，但未构建成品；看到USB-REA后考虑自动化接续，不是已证明开箱即用。 **[REA · 待验证]**
 - [一加线给OPPO快充？FunFurina提出让AI逆向快充协议的idea](../cases/funfurina-ai-fast-charge-protocol-idea.md) — 在一加闪充数据线与OPPO互通问题下，FunFurina建议让AI逆向协议；只是建议，没有协商报文、实现或充电验证。 **[其他 AI 逆向 · 待验证]**

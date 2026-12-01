@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [参考动画到Canvas2D：Leaf的Gemini测绘、确定性重建与同屏验收模板](../cases/leaf-gemini-canvas2d-reference-animation-workflow.md) — Leaf给Gemini设计五步流程，从参考片测时间、按成人动画风格代码重建，再自检和同屏输出；1:1与90%翻车都是要求或个人说法，非量化结果。 **[其他 AI 逆向 · 待验证]**
 - [重签Reloc IPA审计争议：Codex静态发现与分享者的反驳](../cases/reloc-resigned-ipa-codex-static-audit-dispute.md) — Etienne21报告Codex拆看重签定位应用的加密数据和钥匙串调用，但未解密、未找到明显上传；tutu承认非官方重签，反对把风险直接说成偷数据。 **[其他 AI 逆向 · 分析测试]**
 - [Antigravity启动地区检测：yahaa称REA研究Go客户端后修改可用](../cases/antigravity-rea-go-client-region-check-report.md) — yahaa报告在Antigravity Go二进制发现客户端地区判断并修改后可使用；没有版本、补丁或复测，不代表绕过所有服务端限制或符合条款。 **[REA · 待验证]**
 - [REA＋DSH在线App X光机：WquGuru把安装包研究搬进浏览器](../cases/rea-dsh-browser-package-audit-zenmux.md) — 浏览器审计项目以DSH驱动REA拆包，经ZenMux调用DeepSeek V4.1 Flash，报告域名、权限和可点入的代码证据；26格式与几分钟为项目主张，未用安装包复测。 **[REA · 相关项目]**
@@ -25,7 +26,7 @@
 - [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](../cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](../cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
 - [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](../cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
-- [重建Clay：flyingCedSeg称正用REA与Claude Artifact尝试](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 作者称正在重建Clay，并建议Cloudflare MCP和Worker解决后端；未给功能范围、实现或运行结果。 **[REA · 进行中]**
+- [重建Clay：Cédric新称REA与Claude Artifact已复制，后端在Cloudflare](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 从正在重建到声称复制完成：Cédric报告REA／Claude研究Clay并以Artifact呈现、Cloudflare承载后端；仍无功能清单、代码或等价测试。 **[REA · 待验证]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](../cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](../cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
 - [从参考视频复建可交互3D：端哥试YouArt／Fable，评论补述交互逻辑提取](../cases/youart-fable-interactive-3d-reference-video-rebuild-report.md) — ZC回复端哥的YouArt案例，提界面控件、动作触发与参数调节；原作者报告Fable 5.2分析和复刻，但未取得作品或交互测试。 **[其他 AI 逆向 · 待验证]**

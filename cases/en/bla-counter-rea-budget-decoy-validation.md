@@ -24,6 +24,7 @@ Bounded sample analyzer paths; token/cost multipliers are estimates, not indepen
 The October 27 report does not validate 3.0.0. November 7 candidate: 2 likes, 663 views, 1 repost.
 November 10 sealed additions respectively: 0 likes/15 views/0 reposts and 0 likes/7 views/0 reposts. Size and screenshot routes were not retested.
 The three-tool introduction at 14:13:10 Beijing time on November 17 warns of a pre-3.2.1 verify bug accepting broken files and recommends updating. Token costs are self-reported and hardening adds friction, not impossibility. This is a retelling; no corresponding repair commit or old/new validator rerun was checked, so the promotional promise of unchanged user behavior does not establish equivalence. Sealed candidate: 50 likes, 1,405 views, 10 reposts, 9 replies. Its Cloudflare section repeats the existing workflow; TruffleHog secret scanning is not a separate AI-reversing case.
+At 19:41:35 Beijing time on December 1, AI Quanting relays a four-million-token or eighty-model-response cap for the two BLA benchmarks, with unbriefed WASM reaching the cap after four minutes forty-eight seconds, having the core answer before reporting. It also reports 210 files/101 sources by November 17, nineteen antivirus flags on each of two suspected KREMLIN files, and YARA based on trap structure rather than renameable labels. Original logs were not checked; flags do not establish maliciousness and matches are not infections. The author's approximately 13,900 tokens/second is accumulated budget divided by elapsed time, not output throughput, paid tokens or a bill. Cache and counting rules are unknown. Sealed snapshot: 0 likes, 30 views, 0 reposts, 0 replies.
 
 ## Sources
 
@@ -40,5 +41,6 @@ The three-tool introduction at 14:13:10 Beijing time on November 17 warns of a p
 - [Gabe's main VerifiedIDA/BLA research post and thread, December 1, 2026 at 03:09:14–03:09:17 Beijing time](https://x.com/i/status/2127480088354812103)
 - [Supplementary author thread: YARA hits and suspected KREMLIN samples, December 1, 2026 at 03:09:16 Beijing time](https://x.com/i/status/2127480095585829043)
 - [Supplementary author thread: briefed/unbriefed timings and report budget cap, December 1, 2026 at 03:09:17 Beijing time](https://x.com/i/status/2127480101222989967)
+- [AI Quanting relays budget thresholds, WASM cap and structural detection, December 1, 2026 at 19:41:35 Beijing time](https://x.com/i/status/2127729821606441337)
 
 [中文](../bla-counter-rea-budget-decoy-validation.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)
