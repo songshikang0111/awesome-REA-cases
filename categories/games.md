@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](../cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**
 - [ps5-mvfg到PS5固件11.00：JayCee称尝试让Codex移植却遭拒](../cases/ps5-mvfg-codex-firmware-1100-port-refusal.md) — 作者请求ps5-mvfg适配11.00并愿意测试，称尝试移植时Codex拒绝。父帖识别帧生成项目，不证明这个适配已经可用。 **[其他 AI 逆向 · 进行中]**
 - [旧浏览器游戏：ignas称当前正投入REA研究](../cases/moonsteroid-rea-old-browser-game-project.md) — ignas把REA研究一款旧浏览器游戏列为当前AI投入之一；没有游戏名、代码、重建或运行结果，不将其写成已完成保存。 **[REA · 进行中]**
 - [K-on Houkago Live!!：DavithosLab用REA与opencode启动匹配反编译](../cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者招募协作，称以REA工具接opencode推进K-on Houkago Live!!匹配反编译；没有匹配比例、构建或游戏运行验证。 **[REA · 进行中]**

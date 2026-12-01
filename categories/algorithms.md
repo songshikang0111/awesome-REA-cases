@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](../cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](../cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
 - [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](../cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](../cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
@@ -9,7 +10,7 @@
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](../cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](../cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**
 - [参考图变style.json：LanzhiAI转述Gemini Neon提取视觉参数，也承认间距易错](../cases/gemini-neon-reference-image-style-json-extraction-idea.md) — 从参考图剥离主体、提取配色排版构图特效，缺项填null供CSS或生图复用；同作者承认间距容易翻车，没有量化还原测试。 **[其他 AI 逆向 · 待验证]**
-- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](../cases/after-effects-wiggle-claude-python-version-validation-question.md) — WallStreetAdvisor追问Mick West的Claude／AE机器码研究：4096项噪声表、150000次参数搜索及2014版本等价；West回应参数太少不能任意拟合，未核仓库。 **[其他 AI 逆向 · 待验证]**
+- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](../cases/after-effects-wiggle-claude-python-version-validation-question.md) — Claude／AE噪声研究仍有版本与拟合边界；Mick West补称直接减去2014 wiggle与AE噪声算法输出、Python数学生成而非视频提取，未取得实现或独立验证。 **[其他 AI 逆向 · 待验证]**
 - [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](../cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
 - [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](../cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](../cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
@@ -210,7 +211,7 @@
 - [置乱MNIST：Claude与Codex从像素相关性恢复空间排列](../cases/robert-lange-permuted-mnist-agent-spatial-prior.md) — Robert Lange报告两种Agent恢复784像素的隐藏排列后直接编程权重，Claude准确率88.8%、Codex87.0%；是作者实验，不是独立复现。 **[其他 AI 逆向 · 分析测试]**
 - [群晖Btrfs scrub：Delete提出借AI时代的逆向重建校验功能](../cases/synology-btrfs-scrub-ai-reconstruction-idea.md) — Delete希望研究群晖的Btrfs数据校验机制并借鉴到另一实现；没有Agent操作、代码或校验实验。 **[未确认使用 REA · 相关项目]**
 - [MIDI音乐拆解：armistice让Opus用DAW、Gemini听音，复杂内容仍困难](../cases/armistice-opus-gemini-midi-daw-investigation.md) — armistice在作曲工具讨论中报告用Opus和Gemini研究MIDI；没有指定曲目、DAW或质量对照，不升级为自动作曲成功。 **[其他 AI 逆向 · 进行中]**
-- [Polymarket体育双边套利：Crypto老鹰称用Opus重建交易逻辑](../cases/polymarket-sports-dual-side-opus-strategy-report.md) — Crypto老鹰称研究7877笔体育市场交易、用Claude Opus4.6重建双边套利与五步Bot架构；61.9万美元收益及每小时83美元均为未核实推广数字。 **[其他 AI 逆向 · 待验证]**
+- [Polymarket体育双边套利：Crypto老鹰称用Opus重建交易逻辑](../cases/polymarket-sports-dual-side-opus-strategy-report.md) — Crypto老鹰称用Opus4.6研究7877笔体育双边套利交易；12月1日同文传播补出完整钱包线索，但61.9万美元及83美元／小时仍无账本核对。 **[其他 AI 逆向 · 待验证]**
 - [交通视频测速：morsen转述学生用Claude重建并出售管线](../cases/claude-traffic-radar-student-sale-report.md) — 转述称19岁学生用Claude重建实时测速、证据录像与车牌流程；20美元、一个月和55万美元出售均无合同或测试证据。 **[其他 AI 逆向 · 待验证]**
 - [Linux内核安全研究：OpenAI报告AI流水线验证948项提权漏洞并生成补丁](../cases/openai-linux-kernel-948-vulnerability-pipeline-report.md) — 本窗转述称30小时跑通948个root漏洞；补查OpenAI原帖只支持项目自报验证948项、生成补丁及API费用120万美元，不等于已上游接纳。 **[其他 AI 逆向 · 分析测试]**
 - [Times Left风格短片：用Claude Opus 5.5把视觉与叙事拆成Canvas制作规格](../cases/times-left-claude-canvas-motion-comic-rebuild.md) — @fuckscales分享完整风格重建提示词：HTML Canvas角色、头顶数字、逐词字幕与编码流程；零成本和播放量仅为自述，未运行渲染。 **[其他 AI 逆向 · 待验证]**

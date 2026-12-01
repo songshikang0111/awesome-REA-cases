@@ -2,6 +2,7 @@
 
 [Editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [中文](../games.md)
 
+- [An alleged GTA VI v0.3 menu: Kuzo proposes Claude-assisted function mapping with runtime checks](../../cases/en/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo describes Ghidra inspection, Claude naming, x64dbg checks and hash mapping around an alleged GTA VI mod-menu video. Neither the build nor actual use of that workflow is confirmed. **[Other AI-assisted work · Needs verification]**
 - [ps5-mvfg on PS5 firmware 11.00: JayCee reports a Codex-assisted port attempt being refused](../../cases/en/ps5-mvfg-codex-firmware-1100-port-refusal.md) — The author asks for ps5-mvfg support on 11.00, offers testing and says Codex refused an attempted port. The parent identifies the frame-generation project, not a working adaptation. **[Other AI-assisted work · In progress]**
 - [An old browser game: ignas reports current REA research](../../cases/en/moonsteroid-rea-old-browser-game-project.md) — ignas lists REA work on an old browser game among current AI efforts. No game name, code, reconstruction or runtime result is supplied; completed preservation is not established. **[REA · In progress]**
 - [K-on Houkago Live!!: DavithosLab reports matching-decompilation work with REA and opencode](../../cases/en/kon-houkago-live-rea-opencode-matching-decompilation.md) — The author invites collaborators and credits REA tools on opencode for a K-on Houkago Live!! matching-decompilation project. No match percentage, build or gameplay validation is supplied. **[REA · In progress]**

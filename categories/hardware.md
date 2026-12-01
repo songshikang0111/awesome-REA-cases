@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](../cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
+- [让Neon查Waymo固件：Annoyed Canuck的玩笑式AI审计idea](../cases/annoyedcanuck-neon-waymo-firmware-audit-idea.md) — Annoyed Canuck写了一条让Neon找Waymo固件中所谓Claude sabotage的提示；没有取得固件、实施研究或发现破坏的证据。 **[其他 AI 逆向 · 待验证]**
+- [二手AirPods Max行为检查：Suprik称Claude协助调查异常与清理](../cases/suprik-airpods-max-claude-bluetooth-inspection-report.md) — Suprik称Claude检查蓝牙设备后怀疑AirPods Max及BTAudioSync录音上传；1284片段、63小时、41次上传无原始日志，不证明硬件篡改或Apple监控。 **[其他 AI 逆向 · 待验证]**
+- [clanker-rkqemu：GLM辅助重建RK3588硬件行为，Mali与NPU仍有限制](../cases/clanker-rkqemu-glm-rk3588-armbian-emulation.md) — Vikash转述GLM5.3参与RK3588 QEMU模型；固定README确认16GB LPDDR5、DDR训练、显示和Armbian启动主张，但依赖真Orange Pi5，Mali未实现、NPU待做。 **[其他 AI 逆向 · 进行中]**
+- [Pico W赞美诗板的CI：Michael称Claude补WiFi与电子墨水模拟](../cases/michael-spencer-picow-wifi-eink-claude-emulator-ci.md) — Michael Spencer为自有赞美诗板固件测试，称Claude不到一小时补Pico W WiFi及墨水屏模拟，串起Playwright管理端到显示更新；未取得源码或CI日志。 **[其他 AI 逆向 · 待验证]**
 - [EDK II的18年旧漏洞：MAIC转述内部Claude的固件研究与补丁](../cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — MAIC转述内部Claude的EDK II旧漏洞研究；CVE登记、PXE攻击条件与10月15日修复合入已核到官方文本，但模型贡献、18年历史与厂商部署仍未独立确认。 **[其他 AI 逆向 · 待验证]**
 - [Pixel 6停更后的固件愿望：Eric Stokes想让Gemini反编译成一致C代码](../cases/pixel6-gemini-firmware-byte-identical-c-idea.md) — 在GrapheneOS宣布Pixel 6／6 Pro官方固件停更后，Eric以给Gemini的愿望式提示提议反编译固件并逐半字节一致；没有实施或安全补丁成果。 **[其他 AI 逆向 · 待验证]**
 - [Shanling Q2 Pod：Travis称Claude主要编写改版固件，仓库有署名提交](../cases/shanling-q2-pod-claude-firmware-rebuild-report.md) — Travis Cole转述Claude帮助改善Shanling Q2播放器固件；公开项目列界面、播放与互通功能，固定提交有Claude共同署名，但未核AI占比或真机效果。 **[其他 AI 逆向 · 进行中]**

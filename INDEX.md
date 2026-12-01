@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3082 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3092 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（609）
-- [硬件与设备互通](categories/hardware.md)（800）
-- [应用与客户端](categories/apps.md)（1274）
-- [算法与功能重建](categories/algorithms.md)（399）
+- [游戏与游戏保存](categories/games.md)（610）
+- [硬件与设备互通](categories/hardware.md)（805）
+- [应用与客户端](categories/apps.md)（1277）
+- [算法与功能重建](categories/algorithms.md)（400）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**
 - [ps5-mvfg到PS5固件11.00：JayCee称尝试让Codex移植却遭拒](cases/ps5-mvfg-codex-firmware-1100-port-refusal.md) — 作者请求ps5-mvfg适配11.00并愿意测试，称尝试移植时Codex拒绝。父帖识别帧生成项目，不证明这个适配已经可用。 **[其他 AI 逆向 · 进行中]**
 - [旧浏览器游戏：ignas称当前正投入REA研究](cases/moonsteroid-rea-old-browser-game-project.md) — ignas把REA研究一款旧浏览器游戏列为当前AI投入之一；没有游戏名、代码、重建或运行结果，不将其写成已完成保存。 **[REA · 进行中]**
 - [K-on Houkago Live!!：DavithosLab用REA与opencode启动匹配反编译](cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者招募协作，称以REA工具接opencode推进K-on Houkago Live!!匹配反编译；没有匹配比例、构建或游戏运行验证。 **[REA · 进行中]**
@@ -638,6 +639,11 @@
 
 ### 硬件与设备互通
 
+- [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
+- [让Neon查Waymo固件：Annoyed Canuck的玩笑式AI审计idea](cases/annoyedcanuck-neon-waymo-firmware-audit-idea.md) — Annoyed Canuck写了一条让Neon找Waymo固件中所谓Claude sabotage的提示；没有取得固件、实施研究或发现破坏的证据。 **[其他 AI 逆向 · 待验证]**
+- [二手AirPods Max行为检查：Suprik称Claude协助调查异常与清理](cases/suprik-airpods-max-claude-bluetooth-inspection-report.md) — Suprik称Claude检查蓝牙设备后怀疑AirPods Max及BTAudioSync录音上传；1284片段、63小时、41次上传无原始日志，不证明硬件篡改或Apple监控。 **[其他 AI 逆向 · 待验证]**
+- [clanker-rkqemu：GLM辅助重建RK3588硬件行为，Mali与NPU仍有限制](cases/clanker-rkqemu-glm-rk3588-armbian-emulation.md) — Vikash转述GLM5.3参与RK3588 QEMU模型；固定README确认16GB LPDDR5、DDR训练、显示和Armbian启动主张，但依赖真Orange Pi5，Mali未实现、NPU待做。 **[其他 AI 逆向 · 进行中]**
+- [Pico W赞美诗板的CI：Michael称Claude补WiFi与电子墨水模拟](cases/michael-spencer-picow-wifi-eink-claude-emulator-ci.md) — Michael Spencer为自有赞美诗板固件测试，称Claude不到一小时补Pico W WiFi及墨水屏模拟，串起Playwright管理端到显示更新；未取得源码或CI日志。 **[其他 AI 逆向 · 待验证]**
 - [EDK II的18年旧漏洞：MAIC转述内部Claude的固件研究与补丁](cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — MAIC转述内部Claude的EDK II旧漏洞研究；CVE登记、PXE攻击条件与10月15日修复合入已核到官方文本，但模型贡献、18年历史与厂商部署仍未独立确认。 **[其他 AI 逆向 · 待验证]**
 - [Pixel 6停更后的固件愿望：Eric Stokes想让Gemini反编译成一致C代码](cases/pixel6-gemini-firmware-byte-identical-c-idea.md) — 在GrapheneOS宣布Pixel 6／6 Pro官方固件停更后，Eric以给Gemini的愿望式提示提议反编译固件并逐半字节一致；没有实施或安全补丁成果。 **[其他 AI 逆向 · 待验证]**
 - [Shanling Q2 Pod：Travis称Claude主要编写改版固件，仓库有署名提交](cases/shanling-q2-pod-claude-firmware-rebuild-report.md) — Travis Cole转述Claude帮助改善Shanling Q2播放器固件；公开项目列界面、播放与互通功能，固定提交有Claude共同署名，但未核AI占比或真机效果。 **[其他 AI 逆向 · 进行中]**
@@ -1441,6 +1447,9 @@
 
 ### 应用与客户端
 
+- [X视频的韩语字幕：Clunk称用REA重建Play商店翻译字幕应用](cases/clunk-rea-korean-live-caption-app-rebuild.md) — 手机实时字幕不能翻韩语，Clunk称找到可用Play应用后以REA复建自用版；原应用、模型、延迟与翻译质量均未披露。 **[REA · 待验证]**
+- [参考视频到刷卡机3D动画：Darlan称Claude按镜头节奏重建并封装skill](cases/darlan-claude-payment-terminal-reference-video-rebuild.md) — Darlan称Claude用代码复建参考视频节奏、八部件刷卡机和支付示意，包含镜头与声音；不是支付协议或硬件逆向验证。 **[其他 AI 逆向 · 待验证]**
+- [Execute Program式法语练习：Humayun称REA与Claude复建学习工具](cases/humayun-rea-executeprogram-french-learning-rebuild.md) — Humayun Khan称学TypeScript后，让带REA skills的Claude做Execute Program式法语版；没有原站分析输出、代码或学习效果验证。 **[REA · 待验证]**
 - [evm-decompile：让Agent从EVM字节码重建可编译Solidity，保留metadata例外](cases/evm-decompile-agent-solidity-byte-matching-project.md) — aaronjmars发布合约源码恢复skill；文档要求编译差分与10000次以上调用对照，但metadata hash不一致、代理未测，不能把宣传的完全相同当原源码恢复。 **[其他 AI 逆向 · 进行中]**
 - [ChatGPT的流式解析：Bryan想研究客户端来改善自己的交互](cases/chatgpt-client-streaming-parser-reconstruction-idea.md) — Bryan称自制方案流式解析未解决、没有ChatGPT顺滑，提出研究其客户端；未报告AI参与实施或已恢复解析器。 **[未确认使用 REA · 待验证]**
 - [先由Agent生成skill再研究CRM：shreyvijayvargiya的进行中尝试](cases/treyvijay-agent-generated-skill-crm-reverse-project.md) — 作者称按输入需求动态生成提示或skill，正试着研究CRM；没有展开目标产品、代码或重建结果，不能当完整CRM替代。 **[其他 AI 逆向 · 进行中]**
@@ -2718,6 +2727,7 @@
 
 ### 算法与功能重建
 
+- [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
 - [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
@@ -2725,7 +2735,7 @@
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**
 - [参考图变style.json：LanzhiAI转述Gemini Neon提取视觉参数，也承认间距易错](cases/gemini-neon-reference-image-style-json-extraction-idea.md) — 从参考图剥离主体、提取配色排版构图特效，缺项填null供CSS或生图复用；同作者承认间距容易翻车，没有量化还原测试。 **[其他 AI 逆向 · 待验证]**
-- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — WallStreetAdvisor追问Mick West的Claude／AE机器码研究：4096项噪声表、150000次参数搜索及2014版本等价；West回应参数太少不能任意拟合，未核仓库。 **[其他 AI 逆向 · 待验证]**
+- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — Claude／AE噪声研究仍有版本与拟合边界；Mick West补称直接减去2014 wiggle与AE噪声算法输出、Python数学生成而非视频提取，未取得实现或独立验证。 **[其他 AI 逆向 · 待验证]**
 - [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
 - [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
@@ -2926,7 +2936,7 @@
 - [置乱MNIST：Claude与Codex从像素相关性恢复空间排列](cases/robert-lange-permuted-mnist-agent-spatial-prior.md) — Robert Lange报告两种Agent恢复784像素的隐藏排列后直接编程权重，Claude准确率88.8%、Codex87.0%；是作者实验，不是独立复现。 **[其他 AI 逆向 · 分析测试]**
 - [群晖Btrfs scrub：Delete提出借AI时代的逆向重建校验功能](cases/synology-btrfs-scrub-ai-reconstruction-idea.md) — Delete希望研究群晖的Btrfs数据校验机制并借鉴到另一实现；没有Agent操作、代码或校验实验。 **[未确认使用 REA · 相关项目]**
 - [MIDI音乐拆解：armistice让Opus用DAW、Gemini听音，复杂内容仍困难](cases/armistice-opus-gemini-midi-daw-investigation.md) — armistice在作曲工具讨论中报告用Opus和Gemini研究MIDI；没有指定曲目、DAW或质量对照，不升级为自动作曲成功。 **[其他 AI 逆向 · 进行中]**
-- [Polymarket体育双边套利：Crypto老鹰称用Opus重建交易逻辑](cases/polymarket-sports-dual-side-opus-strategy-report.md) — Crypto老鹰称研究7877笔体育市场交易、用Claude Opus4.6重建双边套利与五步Bot架构；61.9万美元收益及每小时83美元均为未核实推广数字。 **[其他 AI 逆向 · 待验证]**
+- [Polymarket体育双边套利：Crypto老鹰称用Opus重建交易逻辑](cases/polymarket-sports-dual-side-opus-strategy-report.md) — Crypto老鹰称用Opus4.6研究7877笔体育双边套利交易；12月1日同文传播补出完整钱包线索，但61.9万美元及83美元／小时仍无账本核对。 **[其他 AI 逆向 · 待验证]**
 - [交通视频测速：morsen转述学生用Claude重建并出售管线](cases/claude-traffic-radar-student-sale-report.md) — 转述称19岁学生用Claude重建实时测速、证据录像与车牌流程；20美元、一个月和55万美元出售均无合同或测试证据。 **[其他 AI 逆向 · 待验证]**
 - [Linux内核安全研究：OpenAI报告AI流水线验证948项提权漏洞并生成补丁](cases/openai-linux-kernel-948-vulnerability-pipeline-report.md) — 本窗转述称30小时跑通948个root漏洞；补查OpenAI原帖只支持项目自报验证948项、生成补丁及API费用120万美元，不等于已上游接纳。 **[其他 AI 逆向 · 分析测试]**
 - [Times Left风格短片：用Claude Opus 5.5把视觉与叙事拆成Canvas制作规格](cases/times-left-claude-canvas-motion-comic-rebuild.md) — @fuckscales分享完整风格重建提示词：HTML Canvas角色、头顶数字、逐词字幕与编码流程；零成本和播放量仅为自述，未运行渲染。 **[其他 AI 逆向 · 待验证]**

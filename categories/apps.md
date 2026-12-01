@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [X视频的韩语字幕：Clunk称用REA重建Play商店翻译字幕应用](../cases/clunk-rea-korean-live-caption-app-rebuild.md) — 手机实时字幕不能翻韩语，Clunk称找到可用Play应用后以REA复建自用版；原应用、模型、延迟与翻译质量均未披露。 **[REA · 待验证]**
+- [参考视频到刷卡机3D动画：Darlan称Claude按镜头节奏重建并封装skill](../cases/darlan-claude-payment-terminal-reference-video-rebuild.md) — Darlan称Claude用代码复建参考视频节奏、八部件刷卡机和支付示意，包含镜头与声音；不是支付协议或硬件逆向验证。 **[其他 AI 逆向 · 待验证]**
+- [Execute Program式法语练习：Humayun称REA与Claude复建学习工具](../cases/humayun-rea-executeprogram-french-learning-rebuild.md) — Humayun Khan称学TypeScript后，让带REA skills的Claude做Execute Program式法语版；没有原站分析输出、代码或学习效果验证。 **[REA · 待验证]**
 - [evm-decompile：让Agent从EVM字节码重建可编译Solidity，保留metadata例外](../cases/evm-decompile-agent-solidity-byte-matching-project.md) — aaronjmars发布合约源码恢复skill；文档要求编译差分与10000次以上调用对照，但metadata hash不一致、代理未测，不能把宣传的完全相同当原源码恢复。 **[其他 AI 逆向 · 进行中]**
 - [ChatGPT的流式解析：Bryan想研究客户端来改善自己的交互](../cases/chatgpt-client-streaming-parser-reconstruction-idea.md) — Bryan称自制方案流式解析未解决、没有ChatGPT顺滑，提出研究其客户端；未报告AI参与实施或已恢复解析器。 **[未确认使用 REA · 待验证]**
 - [先由Agent生成skill再研究CRM：shreyvijayvargiya的进行中尝试](../cases/treyvijay-agent-generated-skill-crm-reverse-project.md) — 作者称按输入需求动态生成提示或skill，正试着研究CRM；没有展开目标产品、代码或重建结果，不能当完整CRM替代。 **[其他 AI 逆向 · 进行中]**
