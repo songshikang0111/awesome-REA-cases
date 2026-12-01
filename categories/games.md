@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Fury of the Furries重建实验：Matyo让AI Agent研究1993年平台游戏并移到Godot](../cases/darkwood-fury-of-the-furries-ai-godot-rebuild.md) — Matyo介绍原作分析、AI重建玩法及Godot移植实验，列Enhanced版、手机触控与浏览器分发；不把实验清单写成完整通关或兼容验证。 **[其他 AI 逆向 · 进行中]**
 - [Dragon Quest IX Modern：Claude辅助DS重编译，单屏界面与Windows启动修复](../cases/dqix-modern-claude-native-recompilation.md) — The Gaming Emporium介绍recompsmith与TitanFr199的Claude辅助DQIX重编译；固定文档称ARM转C，v4.7修复缺DLL启动失败。完整反编译与Godot重制仍进行中，未运行。 **[其他 AI 逆向 · 进行中]**
 - [FullDex v1.8：AI辅助宝可梦单屏增强，明确不是全原生反编译](../cases/fulldex-ai-game-aware-emulation-launcher.md) — The Gaming Emporium转述mamesj的AI辅助FullDex，将DS／GBA／3DS游戏接入统一启动器与逐游戏增强；60fps含插帧，3DS仍beta，不是全原生移植。 **[其他 AI 逆向 · 待验证]**
 - [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](../cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**

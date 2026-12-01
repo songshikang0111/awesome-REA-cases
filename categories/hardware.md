@@ -2,13 +2,18 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](../cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
+- [MMO鼠标在Linux调RGB：CodexHere考虑USB-REA接续未完成的协议研究](../cases/mmo-mouse-linux-rgb-usb-rea-idea.md) — CodexHere曾研究自有MMO鼠标的Linux RGB控制，但未构建成品；看到USB-REA后考虑自动化接续，不是已证明开箱即用。 **[REA · 待验证]**
+- [一加线给OPPO快充？FunFurina提出让AI逆向快充协议的idea](../cases/funfurina-ai-fast-charge-protocol-idea.md) — 在一加闪充数据线与OPPO互通问题下，FunFurina建议让AI逆向协议；只是建议，没有协商报文、实现或充电验证。 **[其他 AI 逆向 · 待验证]**
+- [Phob固件模仿Goomwave的风险idea：ssbmclips担心AI降低赛事检查门槛](../cases/phob-goomwave-ai-rea-firmware-risk-idea.md) — ssbmclips设想AI／REA可改Phob手柄固件加入类似Goomwave的ledgedash自动校正，质疑赛事如何检查；没有声称自己已做出补丁。 **[REA · 待验证]**
+- [ST-LINK编程器逆向：Dave Jones转述EEVblog用户受AI视频启发的研究](../cases/eevblog-stlink-programmer-ai-inspired-reversing-report.md) — Dave Jones说论坛用户受自己的AI逆向视频启发研究了ST-LINK编程器；仅核转述，未确认AI使用方式、恢复内容或硬件测试。 **[未确认使用 REA · 待验证]**
 - [遥控器单键不触发：DouO称Codex建议用PacketLogger研究底层包](../cases/dourok-codex-remote-packetlogger-firmware-idea.md) — DouO把原版遥控器单键失败归于固件差异，称Codex建议抓底层包实现；没有型号、协议或成功记录，保留互通idea而非已修复。 **[其他 AI 逆向 · 待验证]**
 - [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](../cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
 - [让Neon查Waymo固件：Annoyed Canuck的玩笑式AI审计idea](../cases/annoyedcanuck-neon-waymo-firmware-audit-idea.md) — Annoyed Canuck写了一条让Neon找Waymo固件中所谓Claude sabotage的提示；没有取得固件、实施研究或发现破坏的证据。 **[其他 AI 逆向 · 待验证]**
 - [二手AirPods Max行为检查：Suprik称Claude协助调查异常与清理](../cases/suprik-airpods-max-claude-bluetooth-inspection-report.md) — Suprik称Claude检查蓝牙设备后怀疑AirPods Max及BTAudioSync录音上传；1284片段、63小时、41次上传无原始日志，不证明硬件篡改或Apple监控。 **[其他 AI 逆向 · 待验证]**
 - [clanker-rkqemu：GLM辅助重建RK3588硬件行为，Mali与NPU仍有限制](../cases/clanker-rkqemu-glm-rk3588-armbian-emulation.md) — Vikash转述GLM5.3参与RK3588 QEMU模型；固定README确认16GB LPDDR5、DDR训练、显示和Armbian启动主张，但依赖真Orange Pi5，Mali未实现、NPU待做。 **[其他 AI 逆向 · 进行中]**
 - [Pico W赞美诗板的CI：Michael称Claude补WiFi与电子墨水模拟](../cases/michael-spencer-picow-wifi-eink-claude-emulator-ci.md) — Michael Spencer为自有赞美诗板固件测试，称Claude不到一小时补Pico W WiFi及墨水屏模拟，串起Playwright管理端到显示更新；未取得源码或CI日志。 **[其他 AI 逆向 · 待验证]**
-- [EDK II的18年旧漏洞：MAIC转述内部Claude的固件研究与补丁](../cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — MAIC转述内部Claude的EDK II旧漏洞研究；CVE登记、PXE攻击条件与10月15日修复合入已核到官方文本，但模型贡献、18年历史与厂商部署仍未独立确认。 **[其他 AI 逆向 · 待验证]**
+- [EDK II的18年旧漏洞：Claude固件研究转述与PXE复制错误补证](../cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — EDK II旧漏洞已有官方CVE、PXE条件与修复合入；新转述解释504字节复制的长度与偏移错误，但模型角色、18年历史及厂商部署仍非独立确认。 **[其他 AI 逆向 · 待验证]**
 - [Pixel 6停更后的固件愿望：Eric Stokes想让Gemini反编译成一致C代码](../cases/pixel6-gemini-firmware-byte-identical-c-idea.md) — 在GrapheneOS宣布Pixel 6／6 Pro官方固件停更后，Eric以给Gemini的愿望式提示提议反编译固件并逐半字节一致；没有实施或安全补丁成果。 **[其他 AI 逆向 · 待验证]**
 - [Shanling Q2 Pod：Travis称Claude主要编写改版固件，仓库有署名提交](../cases/shanling-q2-pod-claude-firmware-rebuild-report.md) — Travis Cole转述Claude帮助改善Shanling Q2播放器固件；公开项目列界面、播放与互通功能，固定提交有Claude共同署名，但未核AI占比或真机效果。 **[其他 AI 逆向 · 进行中]**
 - [Pebble OS到M5Stack Paper Mono lite：Carlos Gong开始让Codex移植](../cases/pebble-os-codex-m5stack-paper-mono-lite-port.md) — 作者称以6.2 Astra high fast开始让Codex移植Pebble OS到另一设备，尚无启动、驱动或行为对照结果。 **[其他 AI 逆向 · 进行中]**
@@ -321,7 +326,7 @@
 - [十年蓝牙耳机：Insomnia称Claude检查协议并改codec与EQ](../cases/claude-2016-bluetooth-headphone-codec-eq-report.md) — Insomnia自述Claude检查2016年廉价耳机的配置与通信，写脚本改codec、权限和EQ，称通话改善、续航1小时到近3小时；未公开型号或测量。 **[其他 AI 逆向 · 待验证]**
 - [M-vave FM1：读者建议与Claude把定制固件做成groovebox](../cases/m-vave-fm1-claude-groovebox-firmware-idea.md) — @HamasCOO点名M-vave FM1，建议Claude辅助定制固件改成groovebox；是具体设备改造idea，未给实际移植或逆向记录。 **[其他 AI 逆向 · 待验证]**
 - [ryumi的家庭路由器只读审计提示：把检查与修复分开](../cases/claude-home-router-readonly-audit-prompt.md) — ryumi发布Claude路由器检查提示词，要求核对固件、管理面暴露、登录与路由器自身连接；父帖的凭据填充与刷固件故事未附原始记录。 **[其他 AI 逆向 · 待验证]**
-- [ESP32插入iPhone：Vaibhav转述Henry Yuan的MCP硬件控制器](../cases/henry-yuan-esp32-iphone-mcp-deepseek-report.md) — Henry Yuan的ESP32手机控制器转述新增ESP32-S3／PSRAM、AssistiveTouch与固件0.2.2的安装边界；仍未取得原项目或读屏机制，非iOS漏洞或免硬件方案。 **[其他 AI 逆向 · 待验证]**
+- [ESP32 iPhone Agent：从Henry Yuan的MCP控制器到Manina AI架构转述](../cases/henry-yuan-esp32-iphone-mcp-deepseek-report.md) — 新转述将ESP32 iPhone Agent称Manina AI，解释AirPlay画面转发、USB HID与手机端视觉模型，并列校准和断连续跑；仍未读原项目或实机验证，非iOS漏洞或全离线方案。 **[其他 AI 逆向 · 待验证]**
 - [嵌入式固件研究：Arda报告Sol medium过早完成，改用xhigh](../cases/arda-sol-embedded-firmware-reasoning-effort-report.md) — Arda在未具名嵌入式固件逆向中用gpt-6.1-sol xhigh，称medium易提前宣告完成、绕开目标；属于工作流观察，没有定量模型比较。 **[其他 AI 逆向 · 进行中]**
 - [Famicom卡带时序：Kenta IDA让Claude研究QSPI随机读取是否来得及](../cases/ciniml-claude-famicom-qspi-memory-timing-study.md) — Kenta IDA借Claude调查红白机内存访问时序，担心QSPI命令、地址、dummy周期使随机读取错过卡带响应；尚无延迟预算或实机验证。 **[其他 AI 逆向 · 进行中]**
 - [Uniden扫描接收机：读者建议闭源固件研究后问Claude能否改写](../cases/uniden-scanner-claude-custom-firmware-reader-idea.md) — Crypiehef回应USDS100／UBCD4365T可否运行自定义算法，建议研究闭源固件、再问Claude写定制固件；没有提取、移植或解密实测。 **[其他 AI 逆向 · 待验证]**

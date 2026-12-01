@@ -2,6 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [重签Reloc IPA审计争议：Codex静态发现与分享者的反驳](../cases/reloc-resigned-ipa-codex-static-audit-dispute.md) — Etienne21报告Codex拆看重签定位应用的加密数据和钥匙串调用，但未解密、未找到明显上传；tutu承认非官方重签，反对把风险直接说成偷数据。 **[其他 AI 逆向 · 分析测试]**
+- [Antigravity启动地区检测：yahaa称REA研究Go客户端后修改可用](../cases/antigravity-rea-go-client-region-check-report.md) — yahaa报告在Antigravity Go二进制发现客户端地区判断并修改后可使用；没有版本、补丁或复测，不代表绕过所有服务端限制或符合条款。 **[REA · 待验证]**
+- [REA＋DSH在线App X光机：WquGuru把安装包研究搬进浏览器](../cases/rea-dsh-browser-package-audit-zenmux.md) — 浏览器审计项目以DSH驱动REA拆包，经ZenMux调用DeepSeek V4.1 Flash，报告域名、权限和可点入的代码证据；26格式与几分钟为项目主张，未用安装包复测。 **[REA · 相关项目]**
+- [nyxvmp夜盾公开测试：上百JSVMP变体，但作者承认AI仍可还原逻辑](../cases/nyxvmp-jsvmp-ai-reversing-hardening-beta.md) — Elnyx发布JavaScript虚拟化加固服务公测，以100多种变体增加逆向成本，明确不是前端绝对防护；没有AI对抗跑分或代码恢复样本。 **[未确认使用 REA · 相关项目]**
+- [OpenMausBot的REA分工：Chuunibyou Guild报告研究、GLM复核与编码隔离](../cases/openmausbot-rea-multimodel-review-workflow.md) — 作者称OpenMausBot用独立Agent调用REA，GLM检查后交Neon／Kimi编码，Opus／Fable决策；未给样本与测试，不把减少拒答当作研究正确性。 **[REA · 待验证]**
+- [七条抖音参考片到提示词：Leaf Yeah回顾Gemini视频反推系列](../cases/leaf-gemini-seven-douyin-video-prompt-study.md) — Leaf Yeah称用Gemini逆推七条抖音视频提示并提供原片对比；175万阅读与1.7万收藏是六篇文章总传播自述，不是重建准确度或视频收益。 **[其他 AI 逆向 · 待验证]**
+- [反应镜头到App演示：Stringers转述Simone的九维视频逆推与Wan流程](../cases/stringers-simone-wan3-reaction-ad-reference-workflow.md) — Stringers将六视角角色表、九维逐帧研究与Wan 3.0 Prime生成组合成App广告工作流；没有实际成片对照，省十倍与收入估计不作为验证。 **[其他 AI 逆向 · 待验证]**
+- [OriginShape Studio预告：B2B平台计划提供AI逆向工具](../cases/originshape-studio-ai-reverse-engineering-announcement.md) — OriginShape宣布下一步开发用于AI逆向的Studio；50家企业是现有平台入驻数，不是Studio采用或逆向成功数量。 **[其他 AI 逆向 · 进行中]**
 - [20条Shorts到STYLE_BIBLE：Smarter with AI的Claude代码动画教程转述](../cases/smarter-ai-twenty-shorts-style-bible-claude-workflow.md) — S1哥编译七段提示词教程：让Claude量参考片节奏与视觉参数，再用Three.js做原创比萨斜塔故事；约一小时是教程自报，非爆款或制作效果验证。 **[其他 AI 逆向 · 待验证]**
 - [Windows 7现代化重建idea：Armaan讨论AI反编译、补丁与供应链风险](../cases/windows7-ai-decompile-patch-modernization-caution-idea.md) — Armaan Sidhu转述用AI反编译并修补Windows7的愿望，重点提醒匿名重建版的安全与权利问题；没有启动重建或发布系统。 **[其他 AI 逆向 · 待验证]**
 - [旧代码业务逻辑交给团队：Anim8Studio的AI提示框架自述](../cases/anim8studio-legacy-business-logic-ai-prompt-framework.md) — Anim8Studio称将自写提示框架教给离岸开发团队，用AI恢复旧代码业务逻辑；80%日常自动化不等于逆向正确率，未公开框架或对照。 **[其他 AI 逆向 · 待验证]**

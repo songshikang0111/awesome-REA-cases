@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3099 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3114 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（612）
-- [硬件与设备互通](categories/hardware.md)（806）
-- [应用与客户端](categories/apps.md)（1281）
-- [算法与功能重建](categories/algorithms.md)（400）
+- [游戏与游戏保存](categories/games.md)（613）
+- [硬件与设备互通](categories/hardware.md)（811）
+- [应用与客户端](categories/apps.md)（1289）
+- [算法与功能重建](categories/algorithms.md)（401）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Fury of the Furries重建实验：Matyo让AI Agent研究1993年平台游戏并移到Godot](cases/darkwood-fury-of-the-furries-ai-godot-rebuild.md) — Matyo介绍原作分析、AI重建玩法及Godot移植实验，列Enhanced版、手机触控与浏览器分发；不把实验清单写成完整通关或兼容验证。 **[其他 AI 逆向 · 进行中]**
 - [Dragon Quest IX Modern：Claude辅助DS重编译，单屏界面与Windows启动修复](cases/dqix-modern-claude-native-recompilation.md) — The Gaming Emporium介绍recompsmith与TitanFr199的Claude辅助DQIX重编译；固定文档称ARM转C，v4.7修复缺DLL启动失败。完整反编译与Godot重制仍进行中，未运行。 **[其他 AI 逆向 · 进行中]**
 - [FullDex v1.8：AI辅助宝可梦单屏增强，明确不是全原生反编译](cases/fulldex-ai-game-aware-emulation-launcher.md) — The Gaming Emporium转述mamesj的AI辅助FullDex，将DS／GBA／3DS游戏接入统一启动器与逐游戏增强；60fps含插帧，3DS仍beta，不是全原生移植。 **[其他 AI 逆向 · 待验证]**
 - [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**
@@ -641,13 +642,18 @@
 
 ### 硬件与设备互通
 
+- [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
+- [MMO鼠标在Linux调RGB：CodexHere考虑USB-REA接续未完成的协议研究](cases/mmo-mouse-linux-rgb-usb-rea-idea.md) — CodexHere曾研究自有MMO鼠标的Linux RGB控制，但未构建成品；看到USB-REA后考虑自动化接续，不是已证明开箱即用。 **[REA · 待验证]**
+- [一加线给OPPO快充？FunFurina提出让AI逆向快充协议的idea](cases/funfurina-ai-fast-charge-protocol-idea.md) — 在一加闪充数据线与OPPO互通问题下，FunFurina建议让AI逆向协议；只是建议，没有协商报文、实现或充电验证。 **[其他 AI 逆向 · 待验证]**
+- [Phob固件模仿Goomwave的风险idea：ssbmclips担心AI降低赛事检查门槛](cases/phob-goomwave-ai-rea-firmware-risk-idea.md) — ssbmclips设想AI／REA可改Phob手柄固件加入类似Goomwave的ledgedash自动校正，质疑赛事如何检查；没有声称自己已做出补丁。 **[REA · 待验证]**
+- [ST-LINK编程器逆向：Dave Jones转述EEVblog用户受AI视频启发的研究](cases/eevblog-stlink-programmer-ai-inspired-reversing-report.md) — Dave Jones说论坛用户受自己的AI逆向视频启发研究了ST-LINK编程器；仅核转述，未确认AI使用方式、恢复内容或硬件测试。 **[未确认使用 REA · 待验证]**
 - [遥控器单键不触发：DouO称Codex建议用PacketLogger研究底层包](cases/dourok-codex-remote-packetlogger-firmware-idea.md) — DouO把原版遥控器单键失败归于固件差异，称Codex建议抓底层包实现；没有型号、协议或成功记录，保留互通idea而非已修复。 **[其他 AI 逆向 · 待验证]**
 - [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
 - [让Neon查Waymo固件：Annoyed Canuck的玩笑式AI审计idea](cases/annoyedcanuck-neon-waymo-firmware-audit-idea.md) — Annoyed Canuck写了一条让Neon找Waymo固件中所谓Claude sabotage的提示；没有取得固件、实施研究或发现破坏的证据。 **[其他 AI 逆向 · 待验证]**
 - [二手AirPods Max行为检查：Suprik称Claude协助调查异常与清理](cases/suprik-airpods-max-claude-bluetooth-inspection-report.md) — Suprik称Claude检查蓝牙设备后怀疑AirPods Max及BTAudioSync录音上传；1284片段、63小时、41次上传无原始日志，不证明硬件篡改或Apple监控。 **[其他 AI 逆向 · 待验证]**
 - [clanker-rkqemu：GLM辅助重建RK3588硬件行为，Mali与NPU仍有限制](cases/clanker-rkqemu-glm-rk3588-armbian-emulation.md) — Vikash转述GLM5.3参与RK3588 QEMU模型；固定README确认16GB LPDDR5、DDR训练、显示和Armbian启动主张，但依赖真Orange Pi5，Mali未实现、NPU待做。 **[其他 AI 逆向 · 进行中]**
 - [Pico W赞美诗板的CI：Michael称Claude补WiFi与电子墨水模拟](cases/michael-spencer-picow-wifi-eink-claude-emulator-ci.md) — Michael Spencer为自有赞美诗板固件测试，称Claude不到一小时补Pico W WiFi及墨水屏模拟，串起Playwright管理端到显示更新；未取得源码或CI日志。 **[其他 AI 逆向 · 待验证]**
-- [EDK II的18年旧漏洞：MAIC转述内部Claude的固件研究与补丁](cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — MAIC转述内部Claude的EDK II旧漏洞研究；CVE登记、PXE攻击条件与10月15日修复合入已核到官方文本，但模型贡献、18年历史与厂商部署仍未独立确认。 **[其他 AI 逆向 · 待验证]**
+- [EDK II的18年旧漏洞：Claude固件研究转述与PXE复制错误补证](cases/claude-edk2-18year-firmware-flaw-secondary-report.md) — EDK II旧漏洞已有官方CVE、PXE条件与修复合入；新转述解释504字节复制的长度与偏移错误，但模型角色、18年历史及厂商部署仍非独立确认。 **[其他 AI 逆向 · 待验证]**
 - [Pixel 6停更后的固件愿望：Eric Stokes想让Gemini反编译成一致C代码](cases/pixel6-gemini-firmware-byte-identical-c-idea.md) — 在GrapheneOS宣布Pixel 6／6 Pro官方固件停更后，Eric以给Gemini的愿望式提示提议反编译固件并逐半字节一致；没有实施或安全补丁成果。 **[其他 AI 逆向 · 待验证]**
 - [Shanling Q2 Pod：Travis称Claude主要编写改版固件，仓库有署名提交](cases/shanling-q2-pod-claude-firmware-rebuild-report.md) — Travis Cole转述Claude帮助改善Shanling Q2播放器固件；公开项目列界面、播放与互通功能，固定提交有Claude共同署名，但未核AI占比或真机效果。 **[其他 AI 逆向 · 进行中]**
 - [Pebble OS到M5Stack Paper Mono lite：Carlos Gong开始让Codex移植](cases/pebble-os-codex-m5stack-paper-mono-lite-port.md) — 作者称以6.2 Astra high fast开始让Codex移植Pebble OS到另一设备，尚无启动、驱动或行为对照结果。 **[其他 AI 逆向 · 进行中]**
@@ -960,7 +966,7 @@
 - [十年蓝牙耳机：Insomnia称Claude检查协议并改codec与EQ](cases/claude-2016-bluetooth-headphone-codec-eq-report.md) — Insomnia自述Claude检查2016年廉价耳机的配置与通信，写脚本改codec、权限和EQ，称通话改善、续航1小时到近3小时；未公开型号或测量。 **[其他 AI 逆向 · 待验证]**
 - [M-vave FM1：读者建议与Claude把定制固件做成groovebox](cases/m-vave-fm1-claude-groovebox-firmware-idea.md) — @HamasCOO点名M-vave FM1，建议Claude辅助定制固件改成groovebox；是具体设备改造idea，未给实际移植或逆向记录。 **[其他 AI 逆向 · 待验证]**
 - [ryumi的家庭路由器只读审计提示：把检查与修复分开](cases/claude-home-router-readonly-audit-prompt.md) — ryumi发布Claude路由器检查提示词，要求核对固件、管理面暴露、登录与路由器自身连接；父帖的凭据填充与刷固件故事未附原始记录。 **[其他 AI 逆向 · 待验证]**
-- [ESP32插入iPhone：Vaibhav转述Henry Yuan的MCP硬件控制器](cases/henry-yuan-esp32-iphone-mcp-deepseek-report.md) — Henry Yuan的ESP32手机控制器转述新增ESP32-S3／PSRAM、AssistiveTouch与固件0.2.2的安装边界；仍未取得原项目或读屏机制，非iOS漏洞或免硬件方案。 **[其他 AI 逆向 · 待验证]**
+- [ESP32 iPhone Agent：从Henry Yuan的MCP控制器到Manina AI架构转述](cases/henry-yuan-esp32-iphone-mcp-deepseek-report.md) — 新转述将ESP32 iPhone Agent称Manina AI，解释AirPlay画面转发、USB HID与手机端视觉模型，并列校准和断连续跑；仍未读原项目或实机验证，非iOS漏洞或全离线方案。 **[其他 AI 逆向 · 待验证]**
 - [嵌入式固件研究：Arda报告Sol medium过早完成，改用xhigh](cases/arda-sol-embedded-firmware-reasoning-effort-report.md) — Arda在未具名嵌入式固件逆向中用gpt-6.1-sol xhigh，称medium易提前宣告完成、绕开目标；属于工作流观察，没有定量模型比较。 **[其他 AI 逆向 · 进行中]**
 - [Famicom卡带时序：Kenta IDA让Claude研究QSPI随机读取是否来得及](cases/ciniml-claude-famicom-qspi-memory-timing-study.md) — Kenta IDA借Claude调查红白机内存访问时序，担心QSPI命令、地址、dummy周期使随机读取错过卡带响应；尚无延迟预算或实机验证。 **[其他 AI 逆向 · 进行中]**
 - [Uniden扫描接收机：读者建议闭源固件研究后问Claude能否改写](cases/uniden-scanner-claude-custom-firmware-reader-idea.md) — Crypiehef回应USDS100／UBCD4365T可否运行自定义算法，建议研究闭源固件、再问Claude写定制固件；没有提取、移植或解密实测。 **[其他 AI 逆向 · 待验证]**
@@ -1450,6 +1456,14 @@
 
 ### 应用与客户端
 
+- [重签Reloc IPA审计争议：Codex静态发现与分享者的反驳](cases/reloc-resigned-ipa-codex-static-audit-dispute.md) — Etienne21报告Codex拆看重签定位应用的加密数据和钥匙串调用，但未解密、未找到明显上传；tutu承认非官方重签，反对把风险直接说成偷数据。 **[其他 AI 逆向 · 分析测试]**
+- [Antigravity启动地区检测：yahaa称REA研究Go客户端后修改可用](cases/antigravity-rea-go-client-region-check-report.md) — yahaa报告在Antigravity Go二进制发现客户端地区判断并修改后可使用；没有版本、补丁或复测，不代表绕过所有服务端限制或符合条款。 **[REA · 待验证]**
+- [REA＋DSH在线App X光机：WquGuru把安装包研究搬进浏览器](cases/rea-dsh-browser-package-audit-zenmux.md) — 浏览器审计项目以DSH驱动REA拆包，经ZenMux调用DeepSeek V4.1 Flash，报告域名、权限和可点入的代码证据；26格式与几分钟为项目主张，未用安装包复测。 **[REA · 相关项目]**
+- [nyxvmp夜盾公开测试：上百JSVMP变体，但作者承认AI仍可还原逻辑](cases/nyxvmp-jsvmp-ai-reversing-hardening-beta.md) — Elnyx发布JavaScript虚拟化加固服务公测，以100多种变体增加逆向成本，明确不是前端绝对防护；没有AI对抗跑分或代码恢复样本。 **[未确认使用 REA · 相关项目]**
+- [OpenMausBot的REA分工：Chuunibyou Guild报告研究、GLM复核与编码隔离](cases/openmausbot-rea-multimodel-review-workflow.md) — 作者称OpenMausBot用独立Agent调用REA，GLM检查后交Neon／Kimi编码，Opus／Fable决策；未给样本与测试，不把减少拒答当作研究正确性。 **[REA · 待验证]**
+- [七条抖音参考片到提示词：Leaf Yeah回顾Gemini视频反推系列](cases/leaf-gemini-seven-douyin-video-prompt-study.md) — Leaf Yeah称用Gemini逆推七条抖音视频提示并提供原片对比；175万阅读与1.7万收藏是六篇文章总传播自述，不是重建准确度或视频收益。 **[其他 AI 逆向 · 待验证]**
+- [反应镜头到App演示：Stringers转述Simone的九维视频逆推与Wan流程](cases/stringers-simone-wan3-reaction-ad-reference-workflow.md) — Stringers将六视角角色表、九维逐帧研究与Wan 3.0 Prime生成组合成App广告工作流；没有实际成片对照，省十倍与收入估计不作为验证。 **[其他 AI 逆向 · 待验证]**
+- [OriginShape Studio预告：B2B平台计划提供AI逆向工具](cases/originshape-studio-ai-reverse-engineering-announcement.md) — OriginShape宣布下一步开发用于AI逆向的Studio；50家企业是现有平台入驻数，不是Studio采用或逆向成功数量。 **[其他 AI 逆向 · 进行中]**
 - [20条Shorts到STYLE_BIBLE：Smarter with AI的Claude代码动画教程转述](cases/smarter-ai-twenty-shorts-style-bible-claude-workflow.md) — S1哥编译七段提示词教程：让Claude量参考片节奏与视觉参数，再用Three.js做原创比萨斜塔故事；约一小时是教程自报，非爆款或制作效果验证。 **[其他 AI 逆向 · 待验证]**
 - [Windows 7现代化重建idea：Armaan讨论AI反编译、补丁与供应链风险](cases/windows7-ai-decompile-patch-modernization-caution-idea.md) — Armaan Sidhu转述用AI反编译并修补Windows7的愿望，重点提醒匿名重建版的安全与权利问题；没有启动重建或发布系统。 **[其他 AI 逆向 · 待验证]**
 - [旧代码业务逻辑交给团队：Anim8Studio的AI提示框架自述](cases/anim8studio-legacy-business-logic-ai-prompt-framework.md) — Anim8Studio称将自写提示框架教给离岸开发团队，用AI恢复旧代码业务逻辑；80%日常自动化不等于逆向正确率，未公开框架或对照。 **[其他 AI 逆向 · 待验证]**
@@ -2734,6 +2748,7 @@
 
 ### 算法与功能重建
 
+- [CoT-Factory：从历史Agent动作反向合成推理，而非找回闭源模型真实思维](cases/cot-factory-action-conditioned-reasoning-reconstruction.md) — 转述京东与清华从交互轨迹、目标动作合成思维链，用结构验证与Tree-SFT训练；Qwen3.5-4B的26.96%为研究报告数，不证明恢复了原模型内部推理。 **[其他 AI 逆向 · 分析测试]**
 - [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
 - [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
