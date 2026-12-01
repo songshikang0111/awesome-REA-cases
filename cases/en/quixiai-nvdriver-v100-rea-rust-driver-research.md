@@ -1,7 +1,7 @@
 # nvdriver: Eric Hartford credits REA for V100 driver research; the project reports a Rust rebuild and hardware comparisons
 
 Category: Hardware and interoperability · REA
-Record date: 2026-11-30
+Record date: 2026-12-01
 Stage: In progress
 
 At 05:29:12 Beijing time on November 28, 2026, Eric Hartford (@QuixiAI) introduces QuixiAI/nvdriver. Unable to use NVIDIA's open driver on V100s, he reverse-engineers it to gain control of driver behavior and explicitly thanks morluto's REA. He says he fixed it and attributes restrictions on older hardware to a push for upgrades. That commercial motivation is his interpretation, not verified vendor intent; lack of support is not automatically deliberate throttling.
@@ -18,9 +18,12 @@ At 21:14:10 on November 30, Richie vs AI Agents (@RichieVsAI) questions tension 
 
 Status remains in progress, without claiming every GPU works, complete feature equivalence or production safety. No driver was installed, kernel module loaded, target binary downloaded or repository code executed here. New figures are project-documentation reports, not measurements here, and do not erase the earlier four-GPU report's independent-verification limits.
 
+The new December 1, 2026 candidate at 08:31:13 Beijing time warns about T4 GSP startup placeholders and silent large-payload V100 NVLink errors. Supplementary issue3, created November 30 at 15:22:30 Beijing time, lists firmware-version gates, boot payload and queue gaps at ca94124, explicitly without physical T4 results. Its test tables contain placeholders, not failed hardware logs or permanent Turing non-support. Issue19, created December 1 at 04:39:36, reports corruption above roughly 5–8MB AllReduce payloads on four V100-SXM2-16GB cards at PR16. At 05:32:46 its author corrects the original ordering hypothesis to unscrubbed VRAM and separately identifies peer-atomic permissions. At 07:31:29 the author reports PR29 fixes: zero errors with default settings across 64KB–64MB and four NCCL protocols, plus 12/12 directed atomic tests. PR29 merged at 09:05:13. The warning has historical report support, but must not be described as a confirmed still-unfixed current defect, nor do subsequent self-reported passes establish independent reproduction or all-path safety. Issues and PR are supplementary tracing for this window's candidate, not additional candidates. This collection checked text, dates and merge state only.
+
 November 28, 2026 sealed candidate: 21 likes, 2,403 views, 5 reposts, 1 reply. Repository validation figures are project reports, not reproductions by this collection.
 Sealed November 30, 2026 candidate: 16 likes, 1,108 views, 4 reposts, 0 replies. Higher-clock performance is not a same-clock comparison; other architectures await live testing.
 Sealed November 30, 21:14 candidate: 1 like, 108 views, 0 reposts, 2 replies. Published AGENTS.md rules do not establish legal clean-room status or compliance in every run.
+Sealed December 1, 08:31 candidate: 5 likes, 736 views, 0 reposts, 10 replies. PR29 merging and self-reported passes are not independent hardware tests.
 
 ## Sources
 
@@ -31,5 +34,9 @@ Sealed November 30, 21:14 candidate: 1 like, 108 views, 0 reposts, 2 replies. Pu
 - [Supplementary pinned README: performance tables and pending-hardware matrix, committed November 30, 2026 at 04:38:17 Beijing time, before the candidate](https://github.com/QuixiAI/nvdriver/blob/ca94124c0ffd89b8a67ae90a6e7c1e80c4532305/README.md)
 - [RichieVsAI questions the clean-room method, November 30, 2026 at 21:14:10 Beijing time](https://x.com/i/status/2127390735398051942)
 - [Supplementary pinned AGENTS.md: function-by-function decompilation and faithful implementation; same November 30, 2026 at 04:38:17 commit, before the window](https://github.com/QuixiAI/nvdriver/blob/ca94124c0ffd89b8a67ae90a6e7c1e80c4532305/AGENTS.md)
+- [New candidate warning about T4 startup and NVLink errors, December 1, 2026 at 08:31:13 Beijing time](https://x.com/i/status/2127561120517071212)
+- [Supplementary issue3: static GSP gaps at ca94124, created November 30, 2026 without hardware results](https://github.com/QuixiAI/nvdriver/issues/3)
+- [Supplementary issue19 with the author's correction and fix reports, December 1, 2026 Beijing time](https://github.com/QuixiAI/nvdriver/issues/19)
+- [Supplementary PR29: fixes and project-reported retests, merged December 1, 2026 at 09:05:13 Beijing time](https://github.com/QuixiAI/nvdriver/pull/29)
 
 [中文](../quixiai-nvdriver-v100-rea-rust-driver-research.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

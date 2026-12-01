@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [遥控器单键不触发：DouO称Codex建议用PacketLogger研究底层包](../cases/dourok-codex-remote-packetlogger-firmware-idea.md) — DouO把原版遥控器单键失败归于固件差异，称Codex建议抓底层包实现；没有型号、协议或成功记录，保留互通idea而非已修复。 **[其他 AI 逆向 · 待验证]**
 - [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](../cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
 - [让Neon查Waymo固件：Annoyed Canuck的玩笑式AI审计idea](../cases/annoyedcanuck-neon-waymo-firmware-audit-idea.md) — Annoyed Canuck写了一条让Neon找Waymo固件中所谓Claude sabotage的提示；没有取得固件、实施研究或发现破坏的证据。 **[其他 AI 逆向 · 待验证]**
 - [二手AirPods Max行为检查：Suprik称Claude协助调查异常与清理](../cases/suprik-airpods-max-claude-bluetooth-inspection-report.md) — Suprik称Claude检查蓝牙设备后怀疑AirPods Max及BTAudioSync录音上传；1284片段、63小时、41次上传无原始日志，不证明硬件篡改或Apple监控。 **[其他 AI 逆向 · 待验证]**
@@ -38,7 +39,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](../cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](../cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](../cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](../cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；STREAM提升26.8%来自升高HBM2时钟，非Volta待真机。补读AGENTS.md确认逐函数反编译后忠实实现，不将clean-room自称当法律隔离证明。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](../cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；升频性能与clean-room边界保留。12月1日转述的NVLink损坏有issue依据，但PR29已合入并自报修复复测；T4旧启动缺口不当当前全架构结论。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](../cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](../cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](../cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**

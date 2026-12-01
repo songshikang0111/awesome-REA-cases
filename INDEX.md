@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3092 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3099 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（610）
-- [硬件与设备互通](categories/hardware.md)（805）
-- [应用与客户端](categories/apps.md)（1277）
+- [游戏与游戏保存](categories/games.md)（612）
+- [硬件与设备互通](categories/hardware.md)（806）
+- [应用与客户端](categories/apps.md)（1281）
 - [算法与功能重建](categories/algorithms.md)（400）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Dragon Quest IX Modern：Claude辅助DS重编译，单屏界面与Windows启动修复](cases/dqix-modern-claude-native-recompilation.md) — The Gaming Emporium介绍recompsmith与TitanFr199的Claude辅助DQIX重编译；固定文档称ARM转C，v4.7修复缺DLL启动失败。完整反编译与Godot重制仍进行中，未运行。 **[其他 AI 逆向 · 进行中]**
+- [FullDex v1.8：AI辅助宝可梦单屏增强，明确不是全原生反编译](cases/fulldex-ai-game-aware-emulation-launcher.md) — The Gaming Emporium转述mamesj的AI辅助FullDex，将DS／GBA／3DS游戏接入统一启动器与逐游戏增强；60fps含插帧，3DS仍beta，不是全原生移植。 **[其他 AI 逆向 · 待验证]**
 - [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**
 - [ps5-mvfg到PS5固件11.00：JayCee称尝试让Codex移植却遭拒](cases/ps5-mvfg-codex-firmware-1100-port-refusal.md) — 作者请求ps5-mvfg适配11.00并愿意测试，称尝试移植时Codex拒绝。父帖识别帧生成项目，不证明这个适配已经可用。 **[其他 AI 逆向 · 进行中]**
 - [旧浏览器游戏：ignas称当前正投入REA研究](cases/moonsteroid-rea-old-browser-game-project.md) — ignas把REA研究一款旧浏览器游戏列为当前AI投入之一；没有游戏名、代码、重建或运行结果，不将其写成已完成保存。 **[REA · 进行中]**
@@ -639,6 +641,7 @@
 
 ### 硬件与设备互通
 
+- [遥控器单键不触发：DouO称Codex建议用PacketLogger研究底层包](cases/dourok-codex-remote-packetlogger-firmware-idea.md) — DouO把原版遥控器单键失败归于固件差异，称Codex建议抓底层包实现；没有型号、协议或成功记录，保留互通idea而非已修复。 **[其他 AI 逆向 · 待验证]**
 - [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
 - [让Neon查Waymo固件：Annoyed Canuck的玩笑式AI审计idea](cases/annoyedcanuck-neon-waymo-firmware-audit-idea.md) — Annoyed Canuck写了一条让Neon找Waymo固件中所谓Claude sabotage的提示；没有取得固件、实施研究或发现破坏的证据。 **[其他 AI 逆向 · 待验证]**
 - [二手AirPods Max行为检查：Suprik称Claude协助调查异常与清理](cases/suprik-airpods-max-claude-bluetooth-inspection-report.md) — Suprik称Claude检查蓝牙设备后怀疑AirPods Max及BTAudioSync录音上传；1284片段、63小时、41次上传无原始日志，不证明硬件篡改或Apple监控。 **[其他 AI 逆向 · 待验证]**
@@ -675,7 +678,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；STREAM提升26.8%来自升高HBM2时钟，非Volta待真机。补读AGENTS.md确认逐函数反编译后忠实实现，不将clean-room自称当法律隔离证明。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；升频性能与clean-room边界保留。12月1日转述的NVLink损坏有issue依据，但PR29已合入并自报修复复测；T4旧启动缺口不当当前全架构结论。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**
@@ -1447,6 +1450,10 @@
 
 ### 应用与客户端
 
+- [20条Shorts到STYLE_BIBLE：Smarter with AI的Claude代码动画教程转述](cases/smarter-ai-twenty-shorts-style-bible-claude-workflow.md) — S1哥编译七段提示词教程：让Claude量参考片节奏与视觉参数，再用Three.js做原创比萨斜塔故事；约一小时是教程自报，非爆款或制作效果验证。 **[其他 AI 逆向 · 待验证]**
+- [Windows 7现代化重建idea：Armaan讨论AI反编译、补丁与供应链风险](cases/windows7-ai-decompile-patch-modernization-caution-idea.md) — Armaan Sidhu转述用AI反编译并修补Windows7的愿望，重点提醒匿名重建版的安全与权利问题；没有启动重建或发布系统。 **[其他 AI 逆向 · 待验证]**
+- [旧代码业务逻辑交给团队：Anim8Studio的AI提示框架自述](cases/anim8studio-legacy-business-logic-ai-prompt-framework.md) — Anim8Studio称将自写提示框架教给离岸开发团队，用AI恢复旧代码业务逻辑；80%日常自动化不等于逆向正确率，未公开框架或对照。 **[其他 AI 逆向 · 待验证]**
+- [ReVa 7.3.2：把Ghidra结果分片交AI探索的MCP服务器介绍](cases/reva-ghidra-mcp-incremental-context-732-report.md) — 吉川孝志介绍ReVa以小片段、命名空间与交叉引用辅助长程二进制分析；7.3.2为兼容更新，没有目标成功率或上下文改善实测。 **[其他 AI 逆向 · 相关项目]**
 - [X视频的韩语字幕：Clunk称用REA重建Play商店翻译字幕应用](cases/clunk-rea-korean-live-caption-app-rebuild.md) — 手机实时字幕不能翻韩语，Clunk称找到可用Play应用后以REA复建自用版；原应用、模型、延迟与翻译质量均未披露。 **[REA · 待验证]**
 - [参考视频到刷卡机3D动画：Darlan称Claude按镜头节奏重建并封装skill](cases/darlan-claude-payment-terminal-reference-video-rebuild.md) — Darlan称Claude用代码复建参考视频节奏、八部件刷卡机和支付示意，包含镜头与声音；不是支付协议或硬件逆向验证。 **[其他 AI 逆向 · 待验证]**
 - [Execute Program式法语练习：Humayun称REA与Claude复建学习工具](cases/humayun-rea-executeprogram-french-learning-rebuild.md) — Humayun Khan称学TypeScript后，让带REA skills的Claude做Execute Program式法语版；没有原站分析输出、代码或学习效果验证。 **[REA · 待验证]**

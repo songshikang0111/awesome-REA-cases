@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3092 cases & projects
+# 3099 cases & projects
 
-**Latest case source update:** December 1, 2026, 07:54 · **Last maintained:** December 1, 2026, 08:17 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 1, 2026, 11:19 · **Last maintained:** December 1, 2026, 12:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,13 +22,13 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display, revive an arcade racer—or turn a handwriting tablet sideways without its keyboard. Dates identify sources or author updates, not collection dates; reported tests do not establish universal equivalence.
+**10 worth reading**: recover a compiler, reopen a display, investigate a rebuilt GPU driver—or turn a handwriting tablet sideways without its keyboard. Dates identify sources or author updates, not collection dates; reported tests do not establish universal equivalence.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
 3. **[fast-decomp: build a decompiler for agents](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30` author report and pinned docs — Dimitri Fourny credits weeks of **Claude work on a Rust x86-64 decompiler**. Project tests report OpenTTD exports in **6.4 seconds versus 27 minutes**, but Ghidra ran with one decompiler thread and an 8GB cap; Godot never completed. Pseudocode is not recompilable source. Methods read, not rerun. `Analysis test`
 4. **[FreeCAD: build an interface instead of clicking](cases/en/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26` author update and pinned study — **DeepSeek/REA exposes FreeCAD through MCP**; five tasks, three runs per setup reportedly pass every check. The 55× speed/35× token demo excludes 30–85-minute server builds, not a universal CAD speedup. Methods read, tests not rerun. `Analysis test`
-5. **[Forza Motorsport 4: an Xbox racer on Windows and Mac](cases/en/i2kiselev-forza4-ai-static-recompilation.md)** · `2026-11-27` report; `2026-11-15` pinned docs — **AI-assisted static recompilation adds an Apple Silicon preview**, with contributor-reported M1 Max/M3 Free Play tests. Windows 5K at 102 fps is one PC's benchmark, not 5K at 240 fps or Mac performance. Own disc required; macOS 14 and some Mac features remain untested. Not built here. `In progress`
+5. **[nvdriver: rebuild a V100 driver, then follow the bug reports](cases/en/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-01` report and PR update — **Eric Hartford credits REA for a Rust driver rebuild**. A large-payload NVLink corruption report now has an author-reported fix and retests in merged PR29—not an independently proven cure for every workload. Higher-clock bandwidth gains are not same-clock software gains; old T4 startup gaps are not a current all-GPU verdict. Not loaded here. `In progress`
 6. **[Daytona USA 2: bring the arcade racer home](cases/en/daytona-usa2-power-edition-ai-native-port.md)** · `2026-11-29` introduction; `2026-11-28` release, Beijing dates — wanszai discloses **AI-assisted decompilation and a Windows/Xbox Series X native port**, with project-listed 4K, wheel support and LAN/online racing. Testing is private and project-reported; Xbox 360 is still planned. Own ROM required, not run here. `Unverified here`
 7. **[OpenFF3 Enhanced: change how Final Fantasy III plays](cases/en/openff3-enhanced-claude-final-fantasy3-native-port.md)** · `2026-11-30` v1.0.0 release and pinned docs — ausnick2001 credits **Claude for much coding and debugging on top of Zerratar's OpenFF decompilation**. Individual-turn battles, adjustable UI and Steam-save importing are project features; v1.0.0 adds health bars and weakness cues. Own game required; GOG is untested, Linux experimental and save conversion may mismatch fields. Not run here. `Unverified here`
 8. **[Luigi's Mansion 2 HD: a Windows rebuild from your own files](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29` report and pinned docs — The developer credits **Claude Code with almost all programming and reversing**, under human direction and review. Story and solo ScareScraper are project-reported playable; 360 fps and 8K are settings, not benchmarks. Multiplayer and non-Windows platforms remain untested or unavailable. Not built here. `Beta`
@@ -51,9 +51,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **610** |
-| [Hardware & interoperability](categories/en/hardware.md) | **805** |
-| [Applications & clients](categories/en/apps.md) | **1277** |
+| [Games & preservation](categories/en/games.md) | **612** |
+| [Hardware & interoperability](categories/en/hardware.md) | **806** |
+| [Applications & clients](categories/en/apps.md) | **1281** |
 | [Algorithms & feature recovery](categories/en/algorithms.md) | **400** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)

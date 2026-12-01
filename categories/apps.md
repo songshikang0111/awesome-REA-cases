@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [20条Shorts到STYLE_BIBLE：Smarter with AI的Claude代码动画教程转述](../cases/smarter-ai-twenty-shorts-style-bible-claude-workflow.md) — S1哥编译七段提示词教程：让Claude量参考片节奏与视觉参数，再用Three.js做原创比萨斜塔故事；约一小时是教程自报，非爆款或制作效果验证。 **[其他 AI 逆向 · 待验证]**
+- [Windows 7现代化重建idea：Armaan讨论AI反编译、补丁与供应链风险](../cases/windows7-ai-decompile-patch-modernization-caution-idea.md) — Armaan Sidhu转述用AI反编译并修补Windows7的愿望，重点提醒匿名重建版的安全与权利问题；没有启动重建或发布系统。 **[其他 AI 逆向 · 待验证]**
+- [旧代码业务逻辑交给团队：Anim8Studio的AI提示框架自述](../cases/anim8studio-legacy-business-logic-ai-prompt-framework.md) — Anim8Studio称将自写提示框架教给离岸开发团队，用AI恢复旧代码业务逻辑；80%日常自动化不等于逆向正确率，未公开框架或对照。 **[其他 AI 逆向 · 待验证]**
+- [ReVa 7.3.2：把Ghidra结果分片交AI探索的MCP服务器介绍](../cases/reva-ghidra-mcp-incremental-context-732-report.md) — 吉川孝志介绍ReVa以小片段、命名空间与交叉引用辅助长程二进制分析；7.3.2为兼容更新，没有目标成功率或上下文改善实测。 **[其他 AI 逆向 · 相关项目]**
 - [X视频的韩语字幕：Clunk称用REA重建Play商店翻译字幕应用](../cases/clunk-rea-korean-live-caption-app-rebuild.md) — 手机实时字幕不能翻韩语，Clunk称找到可用Play应用后以REA复建自用版；原应用、模型、延迟与翻译质量均未披露。 **[REA · 待验证]**
 - [参考视频到刷卡机3D动画：Darlan称Claude按镜头节奏重建并封装skill](../cases/darlan-claude-payment-terminal-reference-video-rebuild.md) — Darlan称Claude用代码复建参考视频节奏、八部件刷卡机和支付示意，包含镜头与声音；不是支付协议或硬件逆向验证。 **[其他 AI 逆向 · 待验证]**
 - [Execute Program式法语练习：Humayun称REA与Claude复建学习工具](../cases/humayun-rea-executeprogram-french-learning-rebuild.md) — Humayun Khan称学TypeScript后，让带REA skills的Claude做Execute Program式法语版；没有原站分析输出、代码或学习效果验证。 **[REA · 待验证]**
