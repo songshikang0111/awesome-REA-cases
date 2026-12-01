@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [导出Grokbot轨迹给自有Agent学习：LofiSu的实验idea](../cases/lofisu-grokbot-trajectory-agent-learning-idea.md) — LofiSu问能否逆向导出Grokbot运行轨迹给自己的Agent学习；尚无导出、训练、行为对照或具体方法，只收录这一实验设想。 **[其他 AI 逆向 · 待验证]**
+- [BLA保护的KREMLIN样本：Threatray称签名先分流，AI再解释未知代码](../cases/threatray-ai-reverser-bla-kremlin-report.md) — Threatray自报两份BLA保护DLL仍命中KREMLIN签名，AI Reverser数分钟解释未知代码；先用代码签名缩小模型输入，不代表BLA对所有Agent无效。 **[其他 AI 逆向 · 分析测试]**
+- [自制AI原生CapCut：MRR-SLOP的剪辑器逆向自述](../cases/mrrslop-capcut-ai-native-editor-report.md) — MRR-SLOP称逆向做了自己的CapCut并具AI原生剪辑能力；没有实现、功能列表或导出对照，不与其他作者的CapCut重建混为一体。 **[其他 AI 逆向 · 待验证]**
+- [课堂重建Lovable初始MVP：Sumedh的100xDevs第42天记录](../cases/100xdevs-winter-bootcamp-lovable-mvp-reconstruction.md) — Sumedh报告Winter Bootcamp讲上下文工程，并研究Lovable初始MVP，以harness约束不可靠LLM；无代码、功能清单或验收，不等于恢复官方实现。 **[其他 AI 逆向 · 进行中]**
+- [无API的20年旧系统：Senior CRUD Monkey建议备份后让REA研究](../cases/nvictorme-legacy-ibexpert-rea-data-access-idea.md) — 面对客户20多年、无API或Web service的旧系统，nvictorme建议先备份再用REA等分析报告；IBExpert只是求助者看到的线索，没有数据抽取成功证明。 **[REA · 待验证]**
 - [WMPFWorkbench-go：把微信小程序启动、调试与源码研究接给Agent](../cases/wmpfworkbench-go-wechat-miniapp-ai-analysis.md) — 娜美知识库转述小程序独立宿主与AI分析；项目文档提供MCP、CDP、包还原与导出，但依赖特定Windows运行时及在线授权，不等于恢复官方工程。 **[其他 AI 逆向 · 相关项目]**
 - [shuut Reverse Video：同片重建自报4分钟与SSIM 0.993](../cases/shuut-reverse-video-hyperframes-clip-ssim-comparison.md) — Shuut称用HyperFrames比较过的同一片段测试，报告4分钟、SSIM0.993及分层可编辑；其他工具数字与八倍少误差是其单片比较，不是独立基准。 **[其他 AI 逆向 · 分析测试]**
 - [Auday手表录音应用的AI同款转述：四天做壳，不等于端侧可靠性](../cases/auday-apple-watch-ai-clone-secondary-report.md) — 评论者以Auday为例称有人用AI四天做同款，并讨论从演示界面/宣传片反推；无同款名称或代码，近百竞品与60/40工作量仅为原文口径。 **[其他 AI 逆向 · 待验证]**

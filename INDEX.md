@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3140 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3147 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（617）
 - [硬件与设备互通](categories/hardware.md)（817）
-- [应用与客户端](categories/apps.md)（1295）
-- [算法与功能重建](categories/algorithms.md)（411）
+- [应用与客户端](categories/apps.md)（1300）
+- [算法与功能重建](categories/algorithms.md)（413）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -832,7 +832,7 @@
 - [Bugatti Jacqueline水壶接Home Assistant：Inna提出蓝牙研究，也质疑必要性](cases/inna-bugatti-jacqueline-ble-home-assistant-idea.md) — Inna Babicka在AI家居自动化讨论中想到研究自有水壶蓝牙，经ESP32或自定义集成接Home Assistant，但已有定时器让她质疑用途；尚未实施。 **[未确认使用 REA · 待验证]**
 - [假Kingston NV3的身份检查：Claude先误判，再查控制器与固件的转述](cases/fake-kingston-nv3-ssd-claude-controller-identity-report.md) — Vaibhav Sisinty转述Reddit用户：Claude Code多次误判硬件坏，经人质疑后查Windows设备身份，发现Realtek控制器与固件不符，标4TB盘据称约256GB。 **[其他 AI 逆向 · 待验证]**
 - [ClaudeWatch腕上审批：darkzodchi报告Apple Watch与Mac Agent桥接](cases/claudewatch-fable-apple-watch-agent-bridge-report.md) — ClaudeWatch通过Bonjour、Node桥和Claude Code hooks做腕上终端、审批和语音；新转述补SSE与暂停等待决定，不证明表上推理或watchOS逆向，配对安全未审。 **[未确认使用 REA · 待验证]**
-- [usb-rea：为依赖专用App的USB设备制作驱动的工具报道](cases/usb-rea-vendor-app-usb-driver-tool-report.md) — 新说明将usb-rea的确定性包差分与AI/MCP编排分开，列协议、Python驱动和dissector输出；具名设备验证只是转述，加密握手仍需研究厂商App。 **[未确认使用 REA · 相关项目]**
+- [usb-rea：为依赖专用App的USB设备制作驱动的工具报道](cases/usb-rea-vendor-app-usb-driver-tool-report.md) — usb-rea以确定性抓包分析配MCP让Agent研究USB设备；新转述署名Emir Mrkaljević，称Kraken风扇命令字节匹配并标alpha，未取得原始验证或硬件回读。 **[未确认使用 REA · 相关项目]**
 - [改装Meta眼镜重新导出照片：Marouane用Codex接入Sol与Darija语音](cases/marouane-meta-glasses-codex-export-darija-report.md) — Marouane称拒绝更新使改装Meta眼镜面临停用，借Codex恢复照片／视频导出，加入GPT-6.1 Sol与摩洛哥Darija语音；代码与设备未核，关闭录像灯的改装不作推广。 **[其他 AI 逆向 · 待验证]**
 - [Seestar S50望远镜：Rafael称Opus 4.8在40分钟后给出固件与功能发现](cases/rafael-seestar-s50-opus-firmware-analysis-report.md) — Rafael Silva称让Claude Opus 4.8研究Seestar S50，40分钟后得到root shell、固件转储与55项App没公开的功能；没有日志、功能列表或独立设备验证。 **[其他 AI 逆向 · 待验证]**
 - [Forescout检查十套TCP/IP栈：Claude漏洞报告仍需人工复核，也会漏报](cases/forescout-claude-ten-tcpip-stacks-vulnerability-study-report.md) — Andrej Drats转述Forescout用Claude检查十套网络栈：362项原始发现经人工核为99个bug、66个新发现；82个已知bug只找回33个。停产AP固件还报告七项问题，未读原研究或复现。 **[其他 AI 逆向 · 待验证]**
@@ -1466,6 +1466,11 @@
 
 ### 应用与客户端
 
+- [导出Grokbot轨迹给自有Agent学习：LofiSu的实验idea](cases/lofisu-grokbot-trajectory-agent-learning-idea.md) — LofiSu问能否逆向导出Grokbot运行轨迹给自己的Agent学习；尚无导出、训练、行为对照或具体方法，只收录这一实验设想。 **[其他 AI 逆向 · 待验证]**
+- [BLA保护的KREMLIN样本：Threatray称签名先分流，AI再解释未知代码](cases/threatray-ai-reverser-bla-kremlin-report.md) — Threatray自报两份BLA保护DLL仍命中KREMLIN签名，AI Reverser数分钟解释未知代码；先用代码签名缩小模型输入，不代表BLA对所有Agent无效。 **[其他 AI 逆向 · 分析测试]**
+- [自制AI原生CapCut：MRR-SLOP的剪辑器逆向自述](cases/mrrslop-capcut-ai-native-editor-report.md) — MRR-SLOP称逆向做了自己的CapCut并具AI原生剪辑能力；没有实现、功能列表或导出对照，不与其他作者的CapCut重建混为一体。 **[其他 AI 逆向 · 待验证]**
+- [课堂重建Lovable初始MVP：Sumedh的100xDevs第42天记录](cases/100xdevs-winter-bootcamp-lovable-mvp-reconstruction.md) — Sumedh报告Winter Bootcamp讲上下文工程，并研究Lovable初始MVP，以harness约束不可靠LLM；无代码、功能清单或验收，不等于恢复官方实现。 **[其他 AI 逆向 · 进行中]**
+- [无API的20年旧系统：Senior CRUD Monkey建议备份后让REA研究](cases/nvictorme-legacy-ibexpert-rea-data-access-idea.md) — 面对客户20多年、无API或Web service的旧系统，nvictorme建议先备份再用REA等分析报告；IBExpert只是求助者看到的线索，没有数据抽取成功证明。 **[REA · 待验证]**
 - [WMPFWorkbench-go：把微信小程序启动、调试与源码研究接给Agent](cases/wmpfworkbench-go-wechat-miniapp-ai-analysis.md) — 娜美知识库转述小程序独立宿主与AI分析；项目文档提供MCP、CDP、包还原与导出，但依赖特定Windows运行时及在线授权，不等于恢复官方工程。 **[其他 AI 逆向 · 相关项目]**
 - [shuut Reverse Video：同片重建自报4分钟与SSIM 0.993](cases/shuut-reverse-video-hyperframes-clip-ssim-comparison.md) — Shuut称用HyperFrames比较过的同一片段测试，报告4分钟、SSIM0.993及分层可编辑；其他工具数字与八倍少误差是其单片比较，不是独立基准。 **[其他 AI 逆向 · 分析测试]**
 - [Auday手表录音应用的AI同款转述：四天做壳，不等于端侧可靠性](cases/auday-apple-watch-ai-clone-secondary-report.md) — 评论者以Auday为例称有人用AI四天做同款，并讨论从演示界面/宣传片反推；无同款名称或代码，近百竞品与60/40工作量仅为原文口径。 **[其他 AI 逆向 · 待验证]**
@@ -2764,6 +2769,8 @@
 
 ### 算法与功能重建
 
+- [VoxelSpace自制地形：给Claude或Codex的2.5D算法重建idea](cases/voxelspace-claude-codex-procedural-terrain-idea.md) — 黑箱之外给出按VoxelSpace公开算法重建单文件飞行沙盒的提示词，要求程序化地图、y-buffer和LOD；不是已经核验的AI执行记录或Comanche源码恢复。 **[其他 AI 逆向 · 待验证]**
+- [收藏Reels反推15秒模板：MotionViz的Claude/Gemini内容重建流程](cases/saved-reels-claude-gemini-15second-template-report.md) — MotionViz称用收藏Reels截图让Claude/Gemini拆开场钩子，再重复15秒镜头模板；14天724575浏览为账号自报，不证明该流程造成增长。 **[其他 AI 逆向 · 待验证]**
 - [可编译不等于行为一致：七架构Ghidra伪代码修复审计转述](cases/llm-ghidra-compilability-behavior-trap-report.md) — Acorner-VJ称LLM让伪代码可编译率75%至90%，行为等价却74%至62%，部分CVE崩溃消失；未取得审计方法与原始数据，保留为转述。 **[其他 AI 逆向 · 待验证]**
 - [YouTube AI动画风格到Skill：Kelano称可数分钟制作新风格](cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano称拆解YouTube AI动画后整理为skill，作者串给资源入口并称开源；未取得技能内容或重建对照，百万播放指参考类型不是他的结果。 **[其他 AI 逆向 · 待验证]**
 - [TransformerLens：从权重与激活研究模型学到了什么算法](cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
@@ -2783,7 +2790,7 @@
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**
 - [参考图变style.json：LanzhiAI转述Gemini Neon提取视觉参数，也承认间距易错](cases/gemini-neon-reference-image-style-json-extraction-idea.md) — 从参考图剥离主体、提取配色排版构图特效，缺项填null供CSS或生图复用；同作者承认间距容易翻车，没有量化还原测试。 **[其他 AI 逆向 · 待验证]**
-- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — Claude／AE噪声研究仍有版本与拟合边界；Mick West补称直接减去2014 wiggle与AE噪声算法输出、Python数学生成而非视频提取，未取得实现或独立验证。 **[其他 AI 逆向 · 待验证]**
+- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — AE wiggle研究新增种子、版本缩放及前120帧拟合、后120帧预测的二手报告；Claude方法、作者回应与未取得实现的边界并存，不对视频真伪作独立结论。 **[其他 AI 逆向 · 待验证]**
 - [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
 - [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**
