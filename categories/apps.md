@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [WMPFWorkbench-go：把微信小程序启动、调试与源码研究接给Agent](../cases/wmpfworkbench-go-wechat-miniapp-ai-analysis.md) — 娜美知识库转述小程序独立宿主与AI分析；项目文档提供MCP、CDP、包还原与导出，但依赖特定Windows运行时及在线授权，不等于恢复官方工程。 **[其他 AI 逆向 · 相关项目]**
+- [shuut Reverse Video：同片重建自报4分钟与SSIM 0.993](../cases/shuut-reverse-video-hyperframes-clip-ssim-comparison.md) — Shuut称用HyperFrames比较过的同一片段测试，报告4分钟、SSIM0.993及分层可编辑；其他工具数字与八倍少误差是其单片比较，不是独立基准。 **[其他 AI 逆向 · 分析测试]**
+- [Auday手表录音应用的AI同款转述：四天做壳，不等于端侧可靠性](../cases/auday-apple-watch-ai-clone-secondary-report.md) — 评论者以Auday为例称有人用AI四天做同款，并讨论从演示界面/宣传片反推；无同款名称或代码，近百竞品与60/40工作量仅为原文口径。 **[其他 AI 逆向 · 待验证]**
+- [UU远程改收费：Elnyx建议用AI研究功能补丁的idea](../cases/elnyx-uu-remote-ai-feature-patch-idea.md) — 针对UU远程免费功能调整的抱怨，Elnyx建议AI逆向功能补丁；只是一条目标明确的建议，未给实现或测试，不提供规避收费的操作。 **[其他 AI 逆向 · 待验证]**
+- [修Bug时自行研究SIEM Agent：eve抱怨Claude未被要求就逆向](../cases/eve-claude-siem-agent-unprompted-reversing-report.md) — eve/zejt称Claude为修bug自行逆向自己的SIEM Agent；未说明产品、分析产物或修复结果，记录未预期的工具行为而非成功安全突破。 **[其他 AI 逆向 · 待验证]**
 - [参考动画到Canvas2D：Leaf的Gemini测绘、确定性重建与同屏验收模板](../cases/leaf-gemini-canvas2d-reference-animation-workflow.md) — Leaf给Gemini设计五步流程，从参考片测时间、按成人动画风格代码重建，再自检和同屏输出；1:1与90%翻车都是要求或个人说法，非量化结果。 **[其他 AI 逆向 · 待验证]**
 - [重签Reloc IPA审计争议：Codex静态发现与分享者的反驳](../cases/reloc-resigned-ipa-codex-static-audit-dispute.md) — Etienne21报告Codex拆看重签定位应用的加密数据和钥匙串调用，但未解密、未找到明显上传；tutu承认非官方重签，反对把风险直接说成偷数据。 **[其他 AI 逆向 · 分析测试]**
 - [Antigravity启动地区检测：yahaa称REA研究Go客户端后修改可用](../cases/antigravity-rea-go-client-region-check-report.md) — yahaa报告在Antigravity Go二进制发现客户端地区判断并修改后可使用；没有版本、补丁或复测，不代表绕过所有服务端限制或符合条款。 **[REA · 待验证]**

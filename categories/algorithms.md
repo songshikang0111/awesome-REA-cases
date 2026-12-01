@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [可编译不等于行为一致：七架构Ghidra伪代码修复审计转述](../cases/llm-ghidra-compilability-behavior-trap-report.md) — Acorner-VJ称LLM让伪代码可编译率75%至90%，行为等价却74%至62%，部分CVE崩溃消失；未取得审计方法与原始数据，保留为转述。 **[其他 AI 逆向 · 待验证]**
+- [YouTube AI动画风格到Skill：Kelano称可数分钟制作新风格](../cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano称拆解YouTube AI动画后整理为skill，作者串给资源入口并称开源；未取得技能内容或重建对照，百万播放指参考类型不是他的结果。 **[其他 AI 逆向 · 待验证]**
 - [TransformerLens：从权重与激活研究模型学到了什么算法](../cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
 - [nnsight：在模型forward pass中观察与干预内部值](../cases/interpretability-nnsight-forward-pass-interventions.md) — 七项目导读中的nnsight用trace描述内部层输出、梯度和注意力读写；文档区分本机执行与NDIF远程模型，不把可观察等同已解释。 **[未确认使用 REA · 相关项目]**
 - [SAELens：用稀疏自编码器拆解模型激活，而不是读取完整思维](../cases/interpretability-saelens-sparse-autoencoder-research.md) — 七仓库导读列SAELens训练与分析稀疏自编码器；固定README说明可接任意PyTorch模型激活，特征分解不是唯一语义解释或安全认证。 **[未确认使用 REA · 相关项目]**

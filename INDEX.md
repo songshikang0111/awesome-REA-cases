@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3128 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3140 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（615）
-- [硬件与设备互通](categories/hardware.md)（814）
-- [应用与客户端](categories/apps.md)（1290）
-- [算法与功能重建](categories/algorithms.md)（409）
+- [游戏与游戏保存](categories/games.md)（617）
+- [硬件与设备互通](categories/hardware.md)（817）
+- [应用与客户端](categories/apps.md)（1295）
+- [算法与功能重建](categories/algorithms.md)（411）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [clip2fly：让Claude或Codex把GTA6数秒视频重建为可游览3D扫描](cases/phosphen-clip2fly-gta6-footage-gaussian-reconstruction.md) — Phosphen给出Agent操作提示，使用OOOSplat从预告片重建Gaussian splats，再渲染新镜头；仅视频输入，不是游戏地图或代码恢复，离原视角太远会破碎。 **[其他 AI 逆向 · 待验证]**
+- [Class of Mayhem故意留Bug？Roski转述拖慢AI反编译与克隆的策略](cases/class-of-mayhem-unfixed-bugs-anti-ai-cloning-report.md) — Roski称万合团队有意保留Bug，意在拖慢AI反编译与快速同款；无开发者原始声明或受保护构建对照，销量和搞笑传播不能证明防护效果。 **[未确认使用 REA · 待验证]**
 - [童年网游单机版迁Mac：防守反击称多模型跑一周仍未完成](cases/yg6888-childhood-game-windows-mac-ai-port.md) — 作者只有Mac，想研究童年网游的Windows单机版并迁移；自述尝试多个模型、一周近100亿Token仍没做出，不是成功移植。 **[其他 AI 逆向 · 进行中]**
 - [为老游戏逆向微调inkling 2 mini：RusticStack开始训练自己的模型](cases/rusticstack-inkling2mini-old-game-reversing-finetune.md) — RusticStack称因Claude拒答而开始微调inkling 2 mini用于老游戏逆向与Mod，列Kaggle和Modal环境；未给数据、权重或具体游戏结果。 **[其他 AI 逆向 · 进行中]**
 - [Fury of the Furries重建实验：Matyo让AI Agent研究1993年平台游戏并移到Godot](cases/darkwood-fury-of-the-furries-ai-godot-rebuild.md) — Matyo介绍原作分析、AI重建玩法及Godot移植实验，列Enhanced版、手机触控与浏览器分发；不把实验清单写成完整通关或兼容验证。 **[其他 AI 逆向 · 进行中]**
@@ -644,6 +646,9 @@
 
 ### 硬件与设备互通
 
+- [旧Roku硬件逆向：9zq称正与AI一起研究](cases/9zq-old-roku-ai-hardware-reversing.md) — 9zq报告正在对一台旧Roku做AI辅助硬件逆向；没有型号、工具、具体协议或已实现功能，保留为进行中项目。 **[其他 AI 逆向 · 进行中]**
+- [vphone-aio：Mac上iOS 26.1越狱研究虚拟机的转述](cases/vphone-aio-ios26-research-vm-report.md) — OLDPAN介绍vphone-aio可在Mac运行预装越狱环境的iOS26.1，作为逆向调试环境；没有本轮运行验证，不将另一项目的Agent skill或iOS27能力挪过来。 **[未确认使用 REA · 相关项目]**
+- [vphone-cli：iOS 27研究虚拟机与Claude/Codex配置Skill的转述](cases/vphone-cli-ios27-agent-skill-research-environment.md) — OLDPAN称vphone-cli基于苹果虚拟化与PCC研究VM，支持iOS27并有Agent配置skill；训练手机操作Agent是未来设想，未核安装或启动。 **[其他 AI 逆向 · 相关项目]**
 - [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告为Plustek OpticBook4800研究USB协议并开发Linux SANE后端，明确大量AI辅助；无代码、版本与扫描测试，不混同8200i项目。 **[其他 AI 逆向 · 待验证]**
 - [Paper Mono lite跑Palm OS：Carlos让Codex基于ESP32-PALM适配](cases/carlos-gong-codex-palm-os-paper-mono-lite.md) — Carlos称首轮12分钟让Codex适配Palm OS，大致可用但Graffiti图标和休眠提示有缺陷；回复明确人负责取得固件与报错，不同于其Pebble OS项目。 **[其他 AI 逆向 · 进行中]**
 - [读不出的DC2000磁带：Dmitry Brant让Claude研究ROM与陌生磁通格式](cases/dmitry-brant-dc2000-claude-flux-recovery.md) — Brant报告Colorado250诊断模式绕过格式识别，以5美元逻辑分析仪取磁通，Claude辅助解码与轨道映射；100%恢复仅指他的磁带，自报未独立复测。 **[其他 AI 逆向 · 待验证]**
@@ -689,7 +694,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；升频性能与clean-room边界保留。12月1日转述的NVLink损坏有issue依据，但PR29已合入并自报修复复测；T4旧启动缺口不当当前全架构结论。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；PR29已合入并自报修复NVLink。Antoine另称无GPU云机918测试约40秒通过，不是硬件复现；升频与clean-room边界保留。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**
@@ -1461,6 +1466,11 @@
 
 ### 应用与客户端
 
+- [WMPFWorkbench-go：把微信小程序启动、调试与源码研究接给Agent](cases/wmpfworkbench-go-wechat-miniapp-ai-analysis.md) — 娜美知识库转述小程序独立宿主与AI分析；项目文档提供MCP、CDP、包还原与导出，但依赖特定Windows运行时及在线授权，不等于恢复官方工程。 **[其他 AI 逆向 · 相关项目]**
+- [shuut Reverse Video：同片重建自报4分钟与SSIM 0.993](cases/shuut-reverse-video-hyperframes-clip-ssim-comparison.md) — Shuut称用HyperFrames比较过的同一片段测试，报告4分钟、SSIM0.993及分层可编辑；其他工具数字与八倍少误差是其单片比较，不是独立基准。 **[其他 AI 逆向 · 分析测试]**
+- [Auday手表录音应用的AI同款转述：四天做壳，不等于端侧可靠性](cases/auday-apple-watch-ai-clone-secondary-report.md) — 评论者以Auday为例称有人用AI四天做同款，并讨论从演示界面/宣传片反推；无同款名称或代码，近百竞品与60/40工作量仅为原文口径。 **[其他 AI 逆向 · 待验证]**
+- [UU远程改收费：Elnyx建议用AI研究功能补丁的idea](cases/elnyx-uu-remote-ai-feature-patch-idea.md) — 针对UU远程免费功能调整的抱怨，Elnyx建议AI逆向功能补丁；只是一条目标明确的建议，未给实现或测试，不提供规避收费的操作。 **[其他 AI 逆向 · 待验证]**
+- [修Bug时自行研究SIEM Agent：eve抱怨Claude未被要求就逆向](cases/eve-claude-siem-agent-unprompted-reversing-report.md) — eve/zejt称Claude为修bug自行逆向自己的SIEM Agent；未说明产品、分析产物或修复结果，记录未预期的工具行为而非成功安全突破。 **[其他 AI 逆向 · 待验证]**
 - [参考动画到Canvas2D：Leaf的Gemini测绘、确定性重建与同屏验收模板](cases/leaf-gemini-canvas2d-reference-animation-workflow.md) — Leaf给Gemini设计五步流程，从参考片测时间、按成人动画风格代码重建，再自检和同屏输出；1:1与90%翻车都是要求或个人说法，非量化结果。 **[其他 AI 逆向 · 待验证]**
 - [重签Reloc IPA审计争议：Codex静态发现与分享者的反驳](cases/reloc-resigned-ipa-codex-static-audit-dispute.md) — Etienne21报告Codex拆看重签定位应用的加密数据和钥匙串调用，但未解密、未找到明显上传；tutu承认非官方重签，反对把风险直接说成偷数据。 **[其他 AI 逆向 · 分析测试]**
 - [Antigravity启动地区检测：yahaa称REA研究Go客户端后修改可用](cases/antigravity-rea-go-client-region-check-report.md) — yahaa报告在Antigravity Go二进制发现客户端地区判断并修改后可使用；没有版本、补丁或复测，不代表绕过所有服务端限制或符合条款。 **[REA · 待验证]**
@@ -2754,6 +2764,8 @@
 
 ### 算法与功能重建
 
+- [可编译不等于行为一致：七架构Ghidra伪代码修复审计转述](cases/llm-ghidra-compilability-behavior-trap-report.md) — Acorner-VJ称LLM让伪代码可编译率75%至90%，行为等价却74%至62%，部分CVE崩溃消失；未取得审计方法与原始数据，保留为转述。 **[其他 AI 逆向 · 待验证]**
+- [YouTube AI动画风格到Skill：Kelano称可数分钟制作新风格](cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano称拆解YouTube AI动画后整理为skill，作者串给资源入口并称开源；未取得技能内容或重建对照，百万播放指参考类型不是他的结果。 **[其他 AI 逆向 · 待验证]**
 - [TransformerLens：从权重与激活研究模型学到了什么算法](cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
 - [nnsight：在模型forward pass中观察与干预内部值](cases/interpretability-nnsight-forward-pass-interventions.md) — 七项目导读中的nnsight用trace描述内部层输出、梯度和注意力读写；文档区分本机执行与NDIF远程模型，不把可观察等同已解释。 **[未确认使用 REA · 相关项目]**
 - [SAELens：用稀疏自编码器拆解模型激活，而不是读取完整思维](cases/interpretability-saelens-sparse-autoencoder-research.md) — 七仓库导读列SAELens训练与分析稀疏自编码器；固定README说明可接任意PyTorch模型激活，特征分解不是唯一语义解释或安全认证。 **[未确认使用 REA · 相关项目]**

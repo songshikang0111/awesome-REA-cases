@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [clip2fly：让Claude或Codex把GTA6数秒视频重建为可游览3D扫描](../cases/phosphen-clip2fly-gta6-footage-gaussian-reconstruction.md) — Phosphen给出Agent操作提示，使用OOOSplat从预告片重建Gaussian splats，再渲染新镜头；仅视频输入，不是游戏地图或代码恢复，离原视角太远会破碎。 **[其他 AI 逆向 · 待验证]**
+- [Class of Mayhem故意留Bug？Roski转述拖慢AI反编译与克隆的策略](../cases/class-of-mayhem-unfixed-bugs-anti-ai-cloning-report.md) — Roski称万合团队有意保留Bug，意在拖慢AI反编译与快速同款；无开发者原始声明或受保护构建对照，销量和搞笑传播不能证明防护效果。 **[未确认使用 REA · 待验证]**
 - [童年网游单机版迁Mac：防守反击称多模型跑一周仍未完成](../cases/yg6888-childhood-game-windows-mac-ai-port.md) — 作者只有Mac，想研究童年网游的Windows单机版并迁移；自述尝试多个模型、一周近100亿Token仍没做出，不是成功移植。 **[其他 AI 逆向 · 进行中]**
 - [为老游戏逆向微调inkling 2 mini：RusticStack开始训练自己的模型](../cases/rusticstack-inkling2mini-old-game-reversing-finetune.md) — RusticStack称因Claude拒答而开始微调inkling 2 mini用于老游戏逆向与Mod，列Kaggle和Modal环境；未给数据、权重或具体游戏结果。 **[其他 AI 逆向 · 进行中]**
 - [Fury of the Furries重建实验：Matyo让AI Agent研究1993年平台游戏并移到Godot](../cases/darkwood-fury-of-the-furries-ai-godot-rebuild.md) — Matyo介绍原作分析、AI重建玩法及Godot移植实验，列Enhanced版、手机触控与浏览器分发；不把实验清单写成完整通关或兼容验证。 **[其他 AI 逆向 · 进行中]**

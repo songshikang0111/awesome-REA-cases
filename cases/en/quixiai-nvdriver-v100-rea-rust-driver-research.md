@@ -24,6 +24,7 @@ November 28, 2026 sealed candidate: 21 likes, 2,403 views, 5 reposts, 1 reply. R
 Sealed November 30, 2026 candidate: 16 likes, 1,108 views, 4 reposts, 0 replies. Higher-clock performance is not a same-clock comparison; other architectures await live testing.
 Sealed November 30, 21:14 candidate: 1 like, 108 views, 0 reposts, 2 replies. Published AGENTS.md rules do not establish legal clean-room status or compliance in every run.
 Sealed December 1, 08:31 candidate: 5 likes, 736 views, 0 reposts, 10 replies. PR29 merging and self-reported passes are not independent hardware tests.
+At 23:59:58 Beijing time on December 1, 2026, Antoine Carossio (@iCarossio) says he ran 918 tests on a cloud machine without a GPU, passing in about forty seconds including compilation. This is a third party's self-reported offline-test experience, not execution by this collection or validation of driver loading, live CUDA/NCCL behavior, eight-card coverage or the current NVLink repair. No pinned commit, commands or complete logs are supplied. Roughly 370,000 Rust lines, nearly 700 HN points and over 1,300 stars are his contemporaneous relayed snapshot, not refreshed exact project statistics. V100 hardware scope, higher clocks rather than same-clock gains and clean-room methodology questions remain. Sealed candidate: 0 likes, 1 view, 0 reposts, 0 replies; attribution retrieval does not overwrite that snapshot.
 
 ## Sources
 
@@ -38,5 +39,6 @@ Sealed December 1, 08:31 candidate: 5 likes, 736 views, 0 reposts, 10 replies. P
 - [Supplementary issue3: static GSP gaps at ca94124, created November 30, 2026 without hardware results](https://github.com/QuixiAI/nvdriver/issues/3)
 - [Supplementary issue19 with the author's correction and fix reports, December 1, 2026 Beijing time](https://github.com/QuixiAI/nvdriver/issues/19)
 - [Supplementary PR29: fixes and project-reported retests, merged December 1, 2026 at 09:05:13 Beijing time](https://github.com/QuixiAI/nvdriver/pull/29)
+- [Antoine Carossio reports 918 passing tests on a GPU-less cloud machine, December 1, 2026 at 23:59:58 Beijing time](https://x.com/i/status/2127794846924472700)
 
 [中文](../quixiai-nvdriver-v100-rea-rust-driver-research.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

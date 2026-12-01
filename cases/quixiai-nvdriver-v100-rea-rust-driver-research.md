@@ -24,6 +24,7 @@
 2026-11-30候选封存16赞、1108浏览、4转发、0回复；升频后的性能不当作同频对照，其他架构待真机。
 11月30日21:14候选封存1赞、108浏览、0转发、2回复；AGENTS.md规则可读，不据此审定法律clean room或实际全部执行。
 12月1日08:31候选封存5赞、736浏览、0转发、10回复；PR29合入与自报通过不等于独立实测。
+2026年12月1日23:59:58（北京时间），Antoine Carossio（@iCarossio）称自己在没有GPU的云机运行测试，918项约40秒通过、包含编译。这是第三方自报的离线测试见闻，不是本合集执行，也不能验证驱动加载、CUDA/NCCL真机行为、八卡覆盖或当前NVLink修复。帖子未附固定提交、命令与完整日志；其37万行Rust、近700 HN分及1300余星均为当时转述快照，不据此刷新项目精确统计。仍保留V100硬件范围、升频而非同频收益与clean-room方法争议。原候选封存0赞、1浏览、0转发、0回复，补取确认署名而不覆盖快照。
 
 ## 来源
 
@@ -38,5 +39,6 @@
 - [补充issue3：ca94124的GSP静态缺口，2026-11-30创建，尚无真机结果](https://github.com/QuixiAI/nvdriver/issues/3)
 - [补充issue19及作者后续更正与修复报告，2026-12-01北京时间](https://github.com/QuixiAI/nvdriver/issues/19)
 - [补充PR29：修复与项目自报复测，2026-12-01 09:05:13北京时间合入](https://github.com/QuixiAI/nvdriver/pull/29)
+- [Antoine Carossio自报无GPU云机918测试通过，2026-12-01 23:59:58北京时间](https://x.com/i/status/2127794846924472700)
 
 [English](en/quixiai-nvdriver-v100-rea-rust-driver-research.md) | [返回目录](../README.zh-CN.md)
