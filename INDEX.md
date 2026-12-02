@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3161 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3171 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（621）
-- [硬件与设备互通](categories/hardware.md)（820）
-- [应用与客户端](categories/apps.md)（1304）
-- [算法与功能重建](categories/algorithms.md)（416）
+- [游戏与游戏保存](categories/games.md)（623）
+- [硬件与设备互通](categories/hardware.md)（824）
+- [应用与客户端](categories/apps.md)（1306）
+- [算法与功能重建](categories/algorithms.md)（418）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [未具名游戏引擎：AStarsDiary称正用Claude逆向](cases/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary简述正在用Claude逆向一个游戏引擎，没有给名称、技术步骤或已完成结果。 **[其他 AI 逆向 · 进行中]**
+- [旧DOS游戏到Windows：Damian Gray称Claude帮写C++库并重定向IO](cases/damian-gray-claude-dos-windows-io-library.md) — Damian Gray报告用Claude构建反编译DOS二进制、重定向IO再重编译Windows的C++库，称试过数个Apogee与id旧作；无具名游戏和日志。 **[其他 AI 逆向 · 待验证]**
 - [PS5 14.xx的kstuff与PKG适配：给Claude的移植愿望](cases/claude-ps5-14xx-kstuff-pkg-port-idea.md) — 回复者请求Claude让kstuff与PKG在PS5 14.xx固件工作，未报告研究、代码或可运行结果。 **[其他 AI 逆向 · 待验证]**
 - [Recreate-AAA：观察游戏录像，以Agent从零重建Three.js片段](cases/recreate-aaa-video-frames-threejs-agent-research.md) — Weijia Zhang说明Recreate-AAA只公开Agent流程与skill，不反编译游戏；文档用录像与相同输入回放迭代重建，不能视为完整原游戏移植。 **[其他 AI 逆向 · 进行中]**
 - [未具名爱玩游戏到Rust：autistenkor称正用AI逆向客户端协议](cases/unnamed-favorite-game-ai-rust-client-protocol-rewrite.md) — autistenkor自述用AI以Rust重写喜欢的游戏，正在研究客户端协议；游戏名、代码与互通测试未提供。 **[其他 AI 逆向 · 进行中]**
@@ -650,6 +652,10 @@
 
 ### 硬件与设备互通
 
+- [Bevel OS：Claude为ESP32-S3重建90年代风格桌面，不是运行Win95](cases/bevel-os-claude-esp32s3-win95-desktop.md) — 转述称Claude在S3上写Win95式桌面；固定文档明确为FreeRTOS上的原创90年代界面，0.7秒启动为项目测量，USB双设备与浏览器仍有限制。 **[其他 AI 逆向 · 相关项目]**
+- [ESP32-OS：Claude参与Rust重建KolibriOS系统接口，原C程序重编译到P4](cases/esp32-os-claude-rust-kolibrios-syscalls.md) — ESP32-OS以Rust重新实现KolibriOS系统函数而非模拟x86，项目称原C程序可重编译到RISC-V；文档列板级数据，也保留共享地址空间与固件许可疑问。 **[其他 AI 逆向 · 待验证]**
+- [BMDS：Claude参与P4类DOS桌面，文档否定程序间内存隔离说法](cases/bmds-claude-esp32p4-dos-desktop.md) — BMDS把Olimex P4做成带Shell、SSH和软件包的类DOS电脑。转述称有内存保护，但固定README明确共享地址空间，坏程序仍能拖垮整机。 **[其他 AI 逆向 · 相关项目]**
+- [Apple TV无遥控器进DFU：Byte称Claude帮读tvOS引导固件找IR信号](cases/byte-claude-tvos-bootloader-ir-dfu.md) — Byte报告研究tvOS bootloader找到IR信号，以微控制器替代Apple TV遥控器进入DFU；未给型号、固件版本、信号参数或代码。 **[其他 AI 逆向 · 待验证]**
 - [检测手柄作弊固件：给Claude的应用idea](cases/claude-controller-cheater-firmware-detector-idea.md) — 回复者提出让Claude做检测手柄作弊固件的应用；只有目标，没有实现或检测准确率。 **[其他 AI 逆向 · 待验证]**
 - [Liberalis Linux的G14电源管理：James称Grok与Claude参与构建](cases/liberalis-linux-g14-rtx5080-ai-power-management.md) — James报告Fedora/KDE系统在G14拔电时由固件断RTX5080电源，电池功耗8W、此前约16W；AI参与构建明确，逆向方法未明。 **[其他 AI 逆向 · 相关项目]**
 - [对讲机CPU不同就另做固件：Shade的Claude辅助适配自述](cases/shade-baofeng-radio-claude-custom-firmware.md) — Shade称自己与另一GitHub作者用Claude制作对讲机自定义固件，因型号间CPU不同须自制；父帖谈UV-5R，具体变体与代码未核。 **[其他 AI 逆向 · 待验证]**
@@ -1473,6 +1479,8 @@
 
 ### 应用与客户端
 
+- [Docker微信接个人Agent：wx-cli逆向适配与消息整理的项目自述](cases/wechat-wx-cli-docker-agent-message-integration.md) — 作者称已整合Docker微信、wx-cli和Linux适配，让个人Agent查询聊天并整理摘要待办；未证明AI执行逆向。 **[未确认使用 REA · 相关项目]**
+- [Glisse：据报反编译macOS着色器，以Devin辅助重建网页液态玻璃](cases/glisse-liquid-glass-macos-shader-devin-rebuild.md) — Dank转述Glisse 1.0以GLSL重写macOS液态玻璃着色器，并用Devin云机对照SwiftUI打磨；固定README确认网页组件与Agent Skill，未验证还原度。 **[其他 AI 逆向 · 待验证]**
 - [用AI重建免费Pangram替代品：反问中的具体idea](cases/pangram-ai-free-replacement-sarcastic-idea.md) — 回复者反问为何不用REA和AI做免费Pangram；这是质疑软件已解决论的讽刺，不是实施报告。 **[其他 AI 逆向 · 待验证]**
 - [One UI 9.5主动回复适配：Chris Franklin得到另一个Gemma4建议应用](cases/oneui95-gemma4-smart-suggestions-adaptation.md) — Chris Franklin称尝试让Proactive Responses在One UI 9.5工作，最终改成另一个Gemma4 Smart Suggestions应用，仍需调整；不是原功能已完整修好。 **[其他 AI 逆向 · 进行中]**
 - [用AI克隆Napster：标注REA的音乐应用重建idea](cases/napster-ai-rea-clone-idea.md) — 帖子邀请用AI克隆Napster并标注REA，没有实现、目标版本或协议方案。 **[未确认使用 REA · 待验证]**
@@ -2599,7 +2607,7 @@
 - [Notion：追清复制文字和图片的内部链路](cases/notion-clipboard.md) — 追踪桌面客户端复制文字和图片的实现路径。 **[REA]**
 - [Flutter App：从安装包识别运行时和编译结构](cases/flutter-aot.md) — 识别 Flutter APK 的运行时、构建与 AOT 结构。 **[REA]**
 - [网站重建订单：作者自述的交付报告](cases/website-rebuild-report.md) — 作者称以 REA 辅助网站重建，缺少具体项目与验证。 **[REA · 待验证]**
-- [TradingView：复刻流程与免费 Premium 下载风险的证据边界](cases/tradingview-workflow.md) — TradingView重建与安装风险分开保留；Roshan新增REA研究、Claude／ChatGPT接独立Level 2订阅的idea，未给实现。免费行情、付费功能及年省32400美元仍未核。 **[REA · 待验证]**
+- [TradingView：复刻流程与免费 Premium 下载风险的证据边界](cases/tradingview-workflow.md) — TradingView重建与安装风险分开保留；FideEtFortitudine称不公开自用版本，建议Codex／REA和多类行情源。仍无代码与对照，免费数据、付费功能及年省32400美元未核。 **[REA · 待验证]**
 - [WHOOP：分析健康追踪设备的 Android App](cases/whoop-apk.md) — APK 分析线索新增 Zhoop / NOOP 替代客户端的二手报告，尚未独立验证。 **[未确认使用 REA · 待验证]**
 - [ArtCraft：不要把从零开发写成逆向 Adobe](cases/artcraft-boundary.md) — ArtCraft为从零重建的早期创作/Office套件；峰会转述称24小时得到Photoshop近似、约10倍启动速度，同时明确未100%等价，非反编译完成证明。 **[其他 AI 逆向 · 相关项目]**
 - [Obsidian：真实桌面包的大规模分析测试](cases/obsidian-asar.md) — 用户确认原 ASAR 包可完成分析，但没有具体功能重建。 **[REA · 分析测试]**
@@ -2780,6 +2788,8 @@
 
 ### 算法与功能重建
 
+- [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
+- [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [reverse-any-video：将成片反推为可编辑工程的项目转述](cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**
 - [OpenMythos：据公开跑分与论文猜测Claude Mythos架构的转述](cases/openmythos-public-benchmark-architecture-reconstruction-report.md) — 韩文长文称Kye Gomez以公开跑分和论文做OpenMythos非官方重建，猜测循环Transformer、MoE与MLA组合；明确不是已公开或证实的Mythos内部架构。 **[未确认使用 REA · 待验证]**
 - [参考视频到十分钟动画：uiui称Claude Code逐帧反推风格并用代码重建](cases/uiui-claude-reference-animation-ten-minute-episode.md) — uiui报告给Claude Code参考视频后逐帧研究风格、代码重建一集10分钟动画，配音用Gemini TTS；未给参考片名、代码或一致性测试。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](../cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
+- [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](../cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [reverse-any-video：将成片反推为可编辑工程的项目转述](../cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**
 - [OpenMythos：据公开跑分与论文猜测Claude Mythos架构的转述](../cases/openmythos-public-benchmark-architecture-reconstruction-report.md) — 韩文长文称Kye Gomez以公开跑分和论文做OpenMythos非官方重建，猜测循环Transformer、MoE与MLA组合；明确不是已公开或证实的Mythos内部架构。 **[未确认使用 REA · 待验证]**
 - [参考视频到十分钟动画：uiui称Claude Code逐帧反推风格并用代码重建](../cases/uiui-claude-reference-animation-ten-minute-episode.md) — uiui报告给Claude Code参考视频后逐帧研究风格、代码重建一集10分钟动画，配音用Gemini TTS；未给参考片名、代码或一致性测试。 **[其他 AI 逆向 · 待验证]**

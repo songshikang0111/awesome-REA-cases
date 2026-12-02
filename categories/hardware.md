@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Bevel OS：Claude为ESP32-S3重建90年代风格桌面，不是运行Win95](../cases/bevel-os-claude-esp32s3-win95-desktop.md) — 转述称Claude在S3上写Win95式桌面；固定文档明确为FreeRTOS上的原创90年代界面，0.7秒启动为项目测量，USB双设备与浏览器仍有限制。 **[其他 AI 逆向 · 相关项目]**
+- [ESP32-OS：Claude参与Rust重建KolibriOS系统接口，原C程序重编译到P4](../cases/esp32-os-claude-rust-kolibrios-syscalls.md) — ESP32-OS以Rust重新实现KolibriOS系统函数而非模拟x86，项目称原C程序可重编译到RISC-V；文档列板级数据，也保留共享地址空间与固件许可疑问。 **[其他 AI 逆向 · 待验证]**
+- [BMDS：Claude参与P4类DOS桌面，文档否定程序间内存隔离说法](../cases/bmds-claude-esp32p4-dos-desktop.md) — BMDS把Olimex P4做成带Shell、SSH和软件包的类DOS电脑。转述称有内存保护，但固定README明确共享地址空间，坏程序仍能拖垮整机。 **[其他 AI 逆向 · 相关项目]**
+- [Apple TV无遥控器进DFU：Byte称Claude帮读tvOS引导固件找IR信号](../cases/byte-claude-tvos-bootloader-ir-dfu.md) — Byte报告研究tvOS bootloader找到IR信号，以微控制器替代Apple TV遥控器进入DFU；未给型号、固件版本、信号参数或代码。 **[其他 AI 逆向 · 待验证]**
 - [检测手柄作弊固件：给Claude的应用idea](../cases/claude-controller-cheater-firmware-detector-idea.md) — 回复者提出让Claude做检测手柄作弊固件的应用；只有目标，没有实现或检测准确率。 **[其他 AI 逆向 · 待验证]**
 - [Liberalis Linux的G14电源管理：James称Grok与Claude参与构建](../cases/liberalis-linux-g14-rtx5080-ai-power-management.md) — James报告Fedora/KDE系统在G14拔电时由固件断RTX5080电源，电池功耗8W、此前约16W；AI参与构建明确，逆向方法未明。 **[其他 AI 逆向 · 相关项目]**
 - [对讲机CPU不同就另做固件：Shade的Claude辅助适配自述](../cases/shade-baofeng-radio-claude-custom-firmware.md) — Shade称自己与另一GitHub作者用Claude制作对讲机自定义固件，因型号间CPU不同须自制；父帖谈UV-5R，具体变体与代码未核。 **[其他 AI 逆向 · 待验证]**

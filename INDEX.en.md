@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3161 entries**, organized by use case, without a Top-N or popularity threshold.
+**3171 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (621)
-- [Hardware and interoperability](categories/en/hardware.md) (820)
-- [Applications and clients](categories/en/apps.md) (1304)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (416)
+- [Games and preservation](categories/en/games.md) (623)
+- [Hardware and interoperability](categories/en/hardware.md) (824)
+- [Applications and clients](categories/en/apps.md) (1306)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (418)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [An unnamed game engine: AStarsDiary reports reversing it with Claude](cases/en/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary says a game engine is being reverse-engineered with Claude, without a name, procedure or completed result. **[Other AI-assisted work · In progress]**
+- [Old DOS games to Windows: Damian Gray reports a Claude-built C++ library redirecting I/O](cases/en/damian-gray-claude-dos-windows-io-library.md) — Damian Gray reports a Claude-built C++ library decompiling DOS binaries and redirecting I/O for Windows recompilation, tried on several Apogee/id games. Titles and logs are absent. **[Other AI-assisted work · Needs verification]**
 - [kstuff and PKG support on PS5 14.xx: a porting wish for Claude](cases/en/claude-ps5-14xx-kstuff-pkg-port-idea.md) — A reply asks Claude to make kstuff and PKGs work on PS5 14.xx firmware. No investigation, code or runnable result is reported. **[Other AI-assisted work · Needs verification]**
 - [Recreate-AAA: agents rebuild Three.js game segments from observed footage](cases/en/recreate-aaa-video-frames-threejs-agent-research.md) — Weijia Zhang says Recreate-AAA opens its agent workflow and skill, not game decompilations. Docs iterate against footage and matching-input replays; this is not a full original-game port. **[Other AI-assisted work · In progress]**
 - [An unnamed favorite game to Rust: autistenkor reports AI-assisted client-protocol research](cases/en/unnamed-favorite-game-ai-rust-client-protocol-rewrite.md) — autistenkor says an AI-assisted Rust rewrite of a favorite game includes reversing its client protocol. The game, code and interoperability tests are unspecified. **[Other AI-assisted work · In progress]**
@@ -652,6 +654,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Bevel OS: Claude builds a 1990s-style desktop for ESP32-S3, not Windows 95](cases/en/bevel-os-claude-esp32s3-win95-desktop.md) — A roundup describes a Claude-built Win95-style S3 desktop. Pinned docs instead specify an original 1990s UI on FreeRTOS; 0.7-second boot is project-measured, with USB and browser limits. **[Other AI-assisted work · Related project]**
+- [ESP32-OS: Claude-assisted Rust reconstruction of KolibriOS system interfaces for P4](cases/en/esp32-os-claude-rust-kolibrios-syscalls.md) — ESP32-OS reimplements KolibriOS system functions in Rust rather than emulating x86, reportedly recompiling original C programs for RISC-V. Docs retain shared-address-space and firmware-license caveats. **[Other AI-assisted work · Needs verification]**
+- [BMDS: a Claude-assisted DOS-like P4 desktop, with no inter-program memory isolation in the docs](cases/en/bmds-claude-esp32p4-dos-desktop.md) — BMDS gives Olimex P4 a DOS-like desktop, shell, SSH and packages. A roundup claims memory protection, but pinned docs explicitly share one address space where faulty programs can crash the machine. **[Other AI-assisted work · Related project]**
+- [Apple TV DFU without a remote: Byte credits Claude and tvOS bootloader IR research](cases/en/byte-claude-tvos-bootloader-ir-dfu.md) — Byte reports finding an IR signal in tvOS bootloader firmware and using a microcontroller instead of an Apple TV remote to enter DFU. Models, versions, signal parameters and code are absent. **[Other AI-assisted work · Needs verification]**
 - [Detect cheating firmware on a controller: an app idea for Claude](cases/en/claude-controller-cheater-firmware-detector-idea.md) — A reply asks Claude for an app detecting cheating controller firmware. This supplies a target, not an implementation or detection accuracy. **[Other AI-assisted work · Needs verification]**
 - [G14 power management in Liberalis Linux: James credits Grok and Claude for the build](cases/en/liberalis-linux-g14-rtx5080-ai-power-management.md) — James reports firmware cutting RTX 5080 power when a G14 is unplugged: 8W on battery versus a previous roughly 16W idle. AI-assisted building is explicit; reversing methods are not. **[Other AI-assisted work · Related project]**
 - [Different radio CPUs, separate firmware: Shade's Claude-assisted adaptation report](cases/en/shade-baofeng-radio-claude-custom-firmware.md) — Shade says two GitHub contributors used Claude for custom radio firmware, with CPU differences requiring a separate build. The parent discusses a UV-5R; variant and code are unverified. **[Other AI-assisted work · Needs verification]**
@@ -1475,6 +1481,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Dockerized WeChat for a personal agent: a wx-cli reversing and Linux adaptation account](cases/en/wechat-wx-cli-docker-agent-message-integration.md) — An author reports integrating Dockerized WeChat, wx-cli and Linux support for agent-driven chat queries, summaries and tasks. AI performing the reversing is not established. **[REA use unconfirmed · Related project]**
+- [Glisse: a reported macOS-shader reconstruction of Liquid Glass for the web with Devin](cases/en/glisse-liquid-glass-macos-shader-devin-rebuild.md) — Dank relays Glisse 1.0 rewriting macOS Liquid Glass shaders in GLSL and iterating against SwiftUI in Devin cloud VMs. Pinned docs confirm web components and an agent skill, not fidelity. **[Other AI-assisted work · Needs verification]**
 - [Rebuild a free Pangram alternative with AI: a concrete idea in a sarcastic question](cases/en/pangram-ai-free-replacement-sarcastic-idea.md) — A reply asks why REA and AI are not used to make a free Pangram. It challenges claims that software is solved, rather than reporting implementation. **[Other AI-assisted work · Needs verification]**
 - [One UI 9.5 proactive replies: Chris Franklin ends up with a different Gemma 4 suggestions app](cases/en/oneui95-gemma4-smart-suggestions-adaptation.md) — Chris Franklin says an attempt to enable Proactive Responses on One UI 9.5 produced a different Gemma 4 Smart Suggestions app that still needs work, not a complete repair of the original feature. **[Other AI-assisted work · In progress]**
 - [Clone Napster with AI: a music-app reconstruction idea tagged REA](cases/en/napster-ai-rea-clone-idea.md) — A post invites someone to clone Napster with AI and tags REA. No implementation, target version or protocol design is supplied. **[REA use unconfirmed · Needs verification]**
@@ -2601,7 +2609,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Notion: clipboard paths](cases/en/notion-clipboard.md) — Trace static copy-text and copy-image paths across Electron processes. **[REA]**
 - [Flutter: build identity and AOT structure](cases/en/flutter-aot.md) — Identify runtime/build clues in real APKs, not complete Dart source. **[REA]**
 - [Website rebuild: delivery report](cases/en/website-rebuild-report.md) — A reported REA-assisted job without detailed target or acceptance evidence. **[REA · Needs verification]**
-- [TradingView: evidence limits of reconstruction workflows and free-Premium download warnings](cases/en/tradingview-workflow.md) — Rebuild reports and installer risks remain separate. Roshan adds a REA research idea with Claude/ChatGPT integrating a separate Level 2 subscription, without implementation. Free feeds, paid features and $32,400 savings remain unverified. **[REA · Needs verification]**
+- [TradingView: evidence limits of reconstruction workflows and free-Premium download warnings](cases/en/tradingview-workflow.md) — Rebuild reports and installer risks remain separate. FideEtFortitudine will not publish a personal version and suggests Codex/REA with multiple market feeds. Code and comparisons remain absent; free data, paid features and $32,400 savings are unverified. **[REA · Needs verification]**
 - [WHOOP Android app investigation](cases/en/whoop-apk.md) — An APK lead now accompanied by a secondary Zhoop/NOOP client report; local iPhone use and Claude Code protocol work are attributed, not independently verified. **[REA use unconfirmed · Needs verification]**
 - [ArtCraft: not proven Adobe or Office reverse engineering](cases/en/artcraft-boundary.md) — ArtCraft is an early creative/Office-style suite rebuilt from scratch. A summit retelling claims a Photoshop approximation in 24 hours and roughly 10× faster startup while explicitly denying full parity—not proof of completed decompilation. **[Other AI-assisted work · Related project]**
 - [Obsidian ASAR: large-package analysis](cases/en/obsidian-asar.md) — The user confirms analysis completed, without a demonstrated feature rebuild. **[REA · Analysis test]**
@@ -2782,6 +2790,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Reference footage to a new video: a Gemini Hydrogen breakdown and Omni Flash remake account](cases/en/gemini-hydrogen-omni-reference-video-reconstruction.md) — A post says Gemini 4 Hydrogen analyzes shots, action timing and prompts before calling Omni 1.2 Flash for generation. Comparable inputs and outputs are absent. **[Other AI-assisted work · Needs verification]**
+- [optics-agent-skills: Claude/Codex analyze Zemax lenses and diagnose differences across engines](cases/en/optical-skills-codex-claude-dual-engine-lens-analysis.md) — Optical skills connect agents to Zemax prescription analysis, inverse design and dual-engine diagnosis. Pinned docs detail Cooke glass-catalog differences and Hubble focal-length comparisons, not physical lens recovery or manufacturing validation. **[Other AI-assisted work · Related project]**
 - [reverse-any-video: a report of reconstructing finished footage as an editable project](cases/en/reverse-any-video-editable-project-report.md) — A post describes reverse-any-video rebuilding footage as editable projects with frame comparisons, for ad analysis and reuse. Code and actual comparison results are absent. **[REA use unconfirmed · Needs verification]**
 - [OpenMythos: a report of inferring Claude Mythos architecture from public benchmarks and papers](cases/en/openmythos-public-benchmark-architecture-reconstruction-report.md) — A Korean essay describes Kye Gomez's unofficial OpenMythos reconstruction, speculating about recurrent transformers, MoE and MLA. This is not a disclosed or established internal Mythos architecture. **[REA use unconfirmed · Needs verification]**
 - [Reference videos to a ten-minute animation: uiui reports Claude Code style analysis and code reconstruction](cases/en/uiui-claude-reference-animation-ten-minute-episode.md) — uiui says Claude Code studied reference animation frame by frame and rebuilt it in code for a ten-minute episode, voiced by Gemini TTS. Reference titles, code and fidelity tests are absent. **[Other AI-assisted work · Needs verification]**

@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3161 个案例与项目
+# 3171 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 2 日 07:32 · **最近维护：**2026 年 12 月 2 日 08:14 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 2 日 11:39 · **最近维护：**2026 年 12 月 2 日 12:13 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、重新开放显示屏、读取拒读磁带，也把数秒游戏视频重建成有边界的3D扫描。继续保留方法具体、测试边界清楚的推荐，不因新说法出现就替换；日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复编译器、重新开放显示屏、读取拒读磁带，也为单片机重建系统接口。具体方法比笼统的成功宣称更值得读；日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[OpenGlass Go：重新开放裸眼3D屏](cases/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22`作者串与固定构建文档 — Megabits将**逆向和初期代码归功Kimi，Armbian固件收尾归功Gemini Neon**。公开文档列3D媒体播放、文件传输与STM32控制；真机测试为项目自报，内核bug仍待提交。本合集未构建或刷写。`进行中`
@@ -32,7 +32,7 @@
 6. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
 7. **[OpenFF3 Enhanced：改变最终幻想III的玩法](cases/openff3-enhanced-claude-final-fantasy3-native-port.md)** · `2026-11-30`v1.0.0发布与固定文档 — ausnick2001明确**在Zerratar的OpenFF反编译基础上，由Claude编写调试大量代码**。逐人回合、可调界面和Steam存档导入为项目功能，1.0.0新增血条与弱点提示。须自备游戏；GOG未测、Linux实验性，存档转换可能字段不符。本合集未运行。`未独立核验`
 8. **[路易吉洋馆2 HD：自有文件构建Windows版](cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29`介绍与固定文档 — 开发者披露**几乎全部编程与逆向由Claude Code完成**，人负责指导与审阅。剧情与单人ScareScraper可玩为项目报告；360fps与8K是设置，不是跑分。多人不可用，非Windows平台未测；本合集未构建。`Beta`
-9. **[clip2fly：从游戏视频飞出新镜头](cases/phosphen-clip2fly-gta6-footage-gaussian-reconstruction.md)** · `2026-12-01`作者提示与固定README — Phosphen给**Claude Code／Codex一套视频到Gaussian splats流程**，取GTA6预告片2至7秒连续镜头。无需游戏文件，也不是恢复源码；移动车人会成鬼影，未拍区域会破碎，须贴近原相机。已读文档，未运行重建。`未独立核验`
+9. **[ESP32-OS：重建接口，不模拟x86](cases/esp32-os-claude-rust-kolibrios-syscalls.md)** · `2026-12-02`转述；`2026-11-30`固定文档（北京时间） — **Claude辅助用Rust重新实现KolibriOS系统函数**，让原C程序重编译到RISC-V。文档自报一款P4触屏板**3.5秒进桌面**，不是通用兼容；程序共享地址空间，固件分发许可仍待澄清。已读文档，本合集未刷板。`未独立核验`
 10. **[reMarkable 2：不用键盘，也能全界面横屏](cases/alihesari-remarkable2-claude-landscape-patch.md)** · `2026-12-01`作者报告与固定README — Ali Hesari将**两指令、七字节方向补丁归功Claude Code**，避免假键盘隐藏屏幕键盘的副作用。文档只列固件**3.29.1.0**测试，180度未测，更新会恢复原版；本合集未刷机。`未独立核验`
 
 ## 经典案例
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **621** |
-| [硬件与设备互通](categories/hardware.md) | **820** |
-| [应用与客户端](categories/apps.md) | **1304** |
-| [算法与功能重建](categories/algorithms.md) | **416** |
+| [游戏与游戏保存](categories/games.md) | **623** |
+| [硬件与设备互通](categories/hardware.md) | **824** |
+| [应用与客户端](categories/apps.md) | **1306** |
+| [算法与功能重建](categories/algorithms.md) | **418** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

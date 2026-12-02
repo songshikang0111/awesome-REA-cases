@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Docker微信接个人Agent：wx-cli逆向适配与消息整理的项目自述](../cases/wechat-wx-cli-docker-agent-message-integration.md) — 作者称已整合Docker微信、wx-cli和Linux适配，让个人Agent查询聊天并整理摘要待办；未证明AI执行逆向。 **[未确认使用 REA · 相关项目]**
+- [Glisse：据报反编译macOS着色器，以Devin辅助重建网页液态玻璃](../cases/glisse-liquid-glass-macos-shader-devin-rebuild.md) — Dank转述Glisse 1.0以GLSL重写macOS液态玻璃着色器，并用Devin云机对照SwiftUI打磨；固定README确认网页组件与Agent Skill，未验证还原度。 **[其他 AI 逆向 · 待验证]**
 - [用AI重建免费Pangram替代品：反问中的具体idea](../cases/pangram-ai-free-replacement-sarcastic-idea.md) — 回复者反问为何不用REA和AI做免费Pangram；这是质疑软件已解决论的讽刺，不是实施报告。 **[其他 AI 逆向 · 待验证]**
 - [One UI 9.5主动回复适配：Chris Franklin得到另一个Gemma4建议应用](../cases/oneui95-gemma4-smart-suggestions-adaptation.md) — Chris Franklin称尝试让Proactive Responses在One UI 9.5工作，最终改成另一个Gemma4 Smart Suggestions应用，仍需调整；不是原功能已完整修好。 **[其他 AI 逆向 · 进行中]**
 - [用AI克隆Napster：标注REA的音乐应用重建idea](../cases/napster-ai-rea-clone-idea.md) — 帖子邀请用AI克隆Napster并标注REA，没有实现、目标版本或协议方案。 **[未确认使用 REA · 待验证]**
@@ -1128,7 +1130,7 @@
 - [Notion：追清复制文字和图片的内部链路](../cases/notion-clipboard.md) — 追踪桌面客户端复制文字和图片的实现路径。 **[REA]**
 - [Flutter App：从安装包识别运行时和编译结构](../cases/flutter-aot.md) — 识别 Flutter APK 的运行时、构建与 AOT 结构。 **[REA]**
 - [网站重建订单：作者自述的交付报告](../cases/website-rebuild-report.md) — 作者称以 REA 辅助网站重建，缺少具体项目与验证。 **[REA · 待验证]**
-- [TradingView：复刻流程与免费 Premium 下载风险的证据边界](../cases/tradingview-workflow.md) — TradingView重建与安装风险分开保留；Roshan新增REA研究、Claude／ChatGPT接独立Level 2订阅的idea，未给实现。免费行情、付费功能及年省32400美元仍未核。 **[REA · 待验证]**
+- [TradingView：复刻流程与免费 Premium 下载风险的证据边界](../cases/tradingview-workflow.md) — TradingView重建与安装风险分开保留；FideEtFortitudine称不公开自用版本，建议Codex／REA和多类行情源。仍无代码与对照，免费数据、付费功能及年省32400美元未核。 **[REA · 待验证]**
 - [WHOOP：分析健康追踪设备的 Android App](../cases/whoop-apk.md) — APK 分析线索新增 Zhoop / NOOP 替代客户端的二手报告，尚未独立验证。 **[未确认使用 REA · 待验证]**
 - [ArtCraft：不要把从零开发写成逆向 Adobe](../cases/artcraft-boundary.md) — ArtCraft为从零重建的早期创作/Office套件；峰会转述称24小时得到Photoshop近似、约10倍启动速度，同时明确未100%等价，非反编译完成证明。 **[其他 AI 逆向 · 相关项目]**
 - [Obsidian：真实桌面包的大规模分析测试](../cases/obsidian-asar.md) — 用户确认原 ASAR 包可完成分析，但没有具体功能重建。 **[REA · 分析测试]**

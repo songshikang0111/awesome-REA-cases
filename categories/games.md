@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [未具名游戏引擎：AStarsDiary称正用Claude逆向](../cases/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary简述正在用Claude逆向一个游戏引擎，没有给名称、技术步骤或已完成结果。 **[其他 AI 逆向 · 进行中]**
+- [旧DOS游戏到Windows：Damian Gray称Claude帮写C++库并重定向IO](../cases/damian-gray-claude-dos-windows-io-library.md) — Damian Gray报告用Claude构建反编译DOS二进制、重定向IO再重编译Windows的C++库，称试过数个Apogee与id旧作；无具名游戏和日志。 **[其他 AI 逆向 · 待验证]**
 - [PS5 14.xx的kstuff与PKG适配：给Claude的移植愿望](../cases/claude-ps5-14xx-kstuff-pkg-port-idea.md) — 回复者请求Claude让kstuff与PKG在PS5 14.xx固件工作，未报告研究、代码或可运行结果。 **[其他 AI 逆向 · 待验证]**
 - [Recreate-AAA：观察游戏录像，以Agent从零重建Three.js片段](../cases/recreate-aaa-video-frames-threejs-agent-research.md) — Weijia Zhang说明Recreate-AAA只公开Agent流程与skill，不反编译游戏；文档用录像与相同输入回放迭代重建，不能视为完整原游戏移植。 **[其他 AI 逆向 · 进行中]**
 - [未具名爱玩游戏到Rust：autistenkor称正用AI逆向客户端协议](../cases/unnamed-favorite-game-ai-rust-client-protocol-rewrite.md) — autistenkor自述用AI以Rust重写喜欢的游戏，正在研究客户端协议；游戏名、代码与互通测试未提供。 **[其他 AI 逆向 · 进行中]**
