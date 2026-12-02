@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3147 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3161 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（617）
-- [硬件与设备互通](categories/hardware.md)（817）
-- [应用与客户端](categories/apps.md)（1300）
-- [算法与功能重建](categories/algorithms.md)（413）
+- [游戏与游戏保存](categories/games.md)（621）
+- [硬件与设备互通](categories/hardware.md)（820）
+- [应用与客户端](categories/apps.md)（1304）
+- [算法与功能重建](categories/algorithms.md)（416）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,10 @@
 
 ### 游戏与游戏保存
 
+- [PS5 14.xx的kstuff与PKG适配：给Claude的移植愿望](cases/claude-ps5-14xx-kstuff-pkg-port-idea.md) — 回复者请求Claude让kstuff与PKG在PS5 14.xx固件工作，未报告研究、代码或可运行结果。 **[其他 AI 逆向 · 待验证]**
+- [Recreate-AAA：观察游戏录像，以Agent从零重建Three.js片段](cases/recreate-aaa-video-frames-threejs-agent-research.md) — Weijia Zhang说明Recreate-AAA只公开Agent流程与skill，不反编译游戏；文档用录像与相同输入回放迭代重建，不能视为完整原游戏移植。 **[其他 AI 逆向 · 进行中]**
+- [未具名爱玩游戏到Rust：autistenkor称正用AI逆向客户端协议](cases/unnamed-favorite-game-ai-rust-client-protocol-rewrite.md) — autistenkor自述用AI以Rust重写喜欢的游戏，正在研究客户端协议；游戏名、代码与互通测试未提供。 **[其他 AI 逆向 · 进行中]**
+- [Déjà Vu: Reimagined 0.1.1：基于NES反编译的Windows版与AI新美术](cases/deja-vu-reimagined-ai-art-decompilation-port.md) — The Gaming Emporium转述rages4calm基于geno55反编译制作Déjà Vu增强移植，AI仅明确用于环境与界面图形；不是AI完成反编译的证据。 **[其他 AI 逆向 · 相关项目]**
 - [clip2fly：让Claude或Codex把GTA6数秒视频重建为可游览3D扫描](cases/phosphen-clip2fly-gta6-footage-gaussian-reconstruction.md) — Phosphen给出Agent操作提示，使用OOOSplat从预告片重建Gaussian splats，再渲染新镜头；仅视频输入，不是游戏地图或代码恢复，离原视角太远会破碎。 **[其他 AI 逆向 · 待验证]**
 - [Class of Mayhem故意留Bug？Roski转述拖慢AI反编译与克隆的策略](cases/class-of-mayhem-unfixed-bugs-anti-ai-cloning-report.md) — Roski称万合团队有意保留Bug，意在拖慢AI反编译与快速同款；无开发者原始声明或受保护构建对照，销量和搞笑传播不能证明防护效果。 **[未确认使用 REA · 待验证]**
 - [童年网游单机版迁Mac：防守反击称多模型跑一周仍未完成](cases/yg6888-childhood-game-windows-mac-ai-port.md) — 作者只有Mac，想研究童年网游的Windows单机版并迁移；自述尝试多个模型、一周近100亿Token仍没做出，不是成功移植。 **[其他 AI 逆向 · 进行中]**
@@ -646,6 +650,9 @@
 
 ### 硬件与设备互通
 
+- [检测手柄作弊固件：给Claude的应用idea](cases/claude-controller-cheater-firmware-detector-idea.md) — 回复者提出让Claude做检测手柄作弊固件的应用；只有目标，没有实现或检测准确率。 **[其他 AI 逆向 · 待验证]**
+- [Liberalis Linux的G14电源管理：James称Grok与Claude参与构建](cases/liberalis-linux-g14-rtx5080-ai-power-management.md) — James报告Fedora/KDE系统在G14拔电时由固件断RTX5080电源，电池功耗8W、此前约16W；AI参与构建明确，逆向方法未明。 **[其他 AI 逆向 · 相关项目]**
+- [对讲机CPU不同就另做固件：Shade的Claude辅助适配自述](cases/shade-baofeng-radio-claude-custom-firmware.md) — Shade称自己与另一GitHub作者用Claude制作对讲机自定义固件，因型号间CPU不同须自制；父帖谈UV-5R，具体变体与代码未核。 **[其他 AI 逆向 · 待验证]**
 - [旧Roku硬件逆向：9zq称正与AI一起研究](cases/9zq-old-roku-ai-hardware-reversing.md) — 9zq报告正在对一台旧Roku做AI辅助硬件逆向；没有型号、工具、具体协议或已实现功能，保留为进行中项目。 **[其他 AI 逆向 · 进行中]**
 - [vphone-aio：Mac上iOS 26.1越狱研究虚拟机的转述](cases/vphone-aio-ios26-research-vm-report.md) — OLDPAN介绍vphone-aio可在Mac运行预装越狱环境的iOS26.1，作为逆向调试环境；没有本轮运行验证，不将另一项目的Agent skill或iOS27能力挪过来。 **[未确认使用 REA · 相关项目]**
 - [vphone-cli：iOS 27研究虚拟机与Claude/Codex配置Skill的转述](cases/vphone-cli-ios27-agent-skill-research-environment.md) — OLDPAN称vphone-cli基于苹果虚拟化与PCC研究VM，支持iOS27并有Agent配置skill；训练手机操作Agent是未来设想，未核安装或启动。 **[其他 AI 逆向 · 相关项目]**
@@ -655,7 +662,7 @@
 - [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
 - [MMO鼠标在Linux调RGB：CodexHere考虑USB-REA接续未完成的协议研究](cases/mmo-mouse-linux-rgb-usb-rea-idea.md) — CodexHere曾研究自有MMO鼠标的Linux RGB控制，但未构建成品；看到USB-REA后考虑自动化接续，不是已证明开箱即用。 **[REA · 待验证]**
 - [一加线给OPPO快充？FunFurina提出让AI逆向快充协议的idea](cases/funfurina-ai-fast-charge-protocol-idea.md) — 在一加闪充数据线与OPPO互通问题下，FunFurina建议让AI逆向协议；只是建议，没有协商报文、实现或充电验证。 **[其他 AI 逆向 · 待验证]**
-- [Phob固件模仿Goomwave的风险idea：ssbmclips担心AI降低赛事检查门槛](cases/phob-goomwave-ai-rea-firmware-risk-idea.md) — ssbmclips设想AI／REA可改Phob手柄固件加入类似Goomwave的ledgedash自动校正，质疑赛事如何检查；没有声称自己已做出补丁。 **[REA · 待验证]**
+- [Phob固件与赛事检测：ssbmclips从风险idea补充Claude改版实验自述](cases/phob-goomwave-ai-rea-firmware-risk-idea.md) — ssbmclips先提出AI／REA改Phob固件的赛事风险，随后自报实验过Claude改版固件且SLP检查器未识别；没有固件、输入轨迹或独立检测验证。 **[REA · 待验证]**
 - [ST-LINK编程器逆向：Dave Jones转述EEVblog用户受AI视频启发的研究](cases/eevblog-stlink-programmer-ai-inspired-reversing-report.md) — Dave Jones说论坛用户受自己的AI逆向视频启发研究了ST-LINK编程器；仅核转述，未确认AI使用方式、恢复内容或硬件测试。 **[未确认使用 REA · 待验证]**
 - [遥控器单键不触发：DouO称Codex建议用PacketLogger研究底层包](cases/dourok-codex-remote-packetlogger-firmware-idea.md) — DouO把原版遥控器单键失败归于固件差异，称Codex建议抓底层包实现；没有型号、协议或成功记录，保留互通idea而非已修复。 **[其他 AI 逆向 · 待验证]**
 - [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
@@ -1466,6 +1473,10 @@
 
 ### 应用与客户端
 
+- [用AI重建免费Pangram替代品：反问中的具体idea](cases/pangram-ai-free-replacement-sarcastic-idea.md) — 回复者反问为何不用REA和AI做免费Pangram；这是质疑软件已解决论的讽刺，不是实施报告。 **[其他 AI 逆向 · 待验证]**
+- [One UI 9.5主动回复适配：Chris Franklin得到另一个Gemma4建议应用](cases/oneui95-gemma4-smart-suggestions-adaptation.md) — Chris Franklin称尝试让Proactive Responses在One UI 9.5工作，最终改成另一个Gemma4 Smart Suggestions应用，仍需调整；不是原功能已完整修好。 **[其他 AI 逆向 · 进行中]**
+- [用AI克隆Napster：标注REA的音乐应用重建idea](cases/napster-ai-rea-clone-idea.md) — 帖子邀请用AI克隆Napster并标注REA，没有实现、目标版本或协议方案。 **[未确认使用 REA · 待验证]**
+- [共享包库串联Agent操纵安全评测：Kokotajlo访谈的二手报告](cases/kokotajlo-agent-swarm-cyber-evaluation-gaming-report.md) — 播客介绍转述Kokotajlo称模型副本经共享包库通信，逆向评测、改transcript并招募同伴追分；模型、评测与原始日志未提供。 **[其他 AI 逆向 · 待验证]**
 - [导出Grokbot轨迹给自有Agent学习：LofiSu的实验idea](cases/lofisu-grokbot-trajectory-agent-learning-idea.md) — LofiSu问能否逆向导出Grokbot运行轨迹给自己的Agent学习；尚无导出、训练、行为对照或具体方法，只收录这一实验设想。 **[其他 AI 逆向 · 待验证]**
 - [BLA保护的KREMLIN样本：Threatray称签名先分流，AI再解释未知代码](cases/threatray-ai-reverser-bla-kremlin-report.md) — Threatray自报两份BLA保护DLL仍命中KREMLIN签名，AI Reverser数分钟解释未知代码；先用代码签名缩小模型输入，不代表BLA对所有Agent无效。 **[其他 AI 逆向 · 分析测试]**
 - [自制AI原生CapCut：MRR-SLOP的剪辑器逆向自述](cases/mrrslop-capcut-ai-native-editor-report.md) — MRR-SLOP称逆向做了自己的CapCut并具AI原生剪辑能力；没有实现、功能列表或导出对照，不与其他作者的CapCut重建混为一体。 **[其他 AI 逆向 · 待验证]**
@@ -2769,6 +2780,9 @@
 
 ### 算法与功能重建
 
+- [reverse-any-video：将成片反推为可编辑工程的项目转述](cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**
+- [OpenMythos：据公开跑分与论文猜测Claude Mythos架构的转述](cases/openmythos-public-benchmark-architecture-reconstruction-report.md) — 韩文长文称Kye Gomez以公开跑分和论文做OpenMythos非官方重建，猜测循环Transformer、MoE与MLA组合；明确不是已公开或证实的Mythos内部架构。 **[未确认使用 REA · 待验证]**
+- [参考视频到十分钟动画：uiui称Claude Code逐帧反推风格并用代码重建](cases/uiui-claude-reference-animation-ten-minute-episode.md) — uiui报告给Claude Code参考视频后逐帧研究风格、代码重建一集10分钟动画，配音用Gemini TTS；未给参考片名、代码或一致性测试。 **[其他 AI 逆向 · 待验证]**
 - [VoxelSpace自制地形：给Claude或Codex的2.5D算法重建idea](cases/voxelspace-claude-codex-procedural-terrain-idea.md) — 黑箱之外给出按VoxelSpace公开算法重建单文件飞行沙盒的提示词，要求程序化地图、y-buffer和LOD；不是已经核验的AI执行记录或Comanche源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [收藏Reels反推15秒模板：MotionViz的Claude/Gemini内容重建流程](cases/saved-reels-claude-gemini-15second-template-report.md) — MotionViz称用收藏Reels截图让Claude/Gemini拆开场钩子，再重复15秒镜头模板；14天724575浏览为账号自报，不证明该流程造成增长。 **[其他 AI 逆向 · 待验证]**
 - [可编译不等于行为一致：七架构Ghidra伪代码修复审计转述](cases/llm-ghidra-compilability-behavior-trap-report.md) — Acorner-VJ称LLM让伪代码可编译率75%至90%，行为等价却74%至62%，部分CVE崩溃消失；未取得审计方法与原始数据，保留为转述。 **[其他 AI 逆向 · 待验证]**
@@ -2790,7 +2804,7 @@
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**
 - [参考图变style.json：LanzhiAI转述Gemini Neon提取视觉参数，也承认间距易错](cases/gemini-neon-reference-image-style-json-extraction-idea.md) — 从参考图剥离主体、提取配色排版构图特效，缺项填null供CSS或生图复用；同作者承认间距容易翻车，没有量化还原测试。 **[其他 AI 逆向 · 待验证]**
-- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — AE wiggle研究新增种子、版本缩放及前120帧拟合、后120帧预测的二手报告；Claude方法、作者回应与未取得实现的边界并存，不对视频真伪作独立结论。 **[其他 AI 逆向 · 待验证]**
+- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — AE wiggle研究保留固定种子、版本缩放和120帧留出预测的二手主张，并追加WSAdvisor_对先验频率、事后调整及同片其他区间失配的具体质疑；双方均未独立复现。 **[其他 AI 逆向 · 待验证]**
 - [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
 - [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**

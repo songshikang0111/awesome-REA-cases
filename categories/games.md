@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [PS5 14.xx的kstuff与PKG适配：给Claude的移植愿望](../cases/claude-ps5-14xx-kstuff-pkg-port-idea.md) — 回复者请求Claude让kstuff与PKG在PS5 14.xx固件工作，未报告研究、代码或可运行结果。 **[其他 AI 逆向 · 待验证]**
+- [Recreate-AAA：观察游戏录像，以Agent从零重建Three.js片段](../cases/recreate-aaa-video-frames-threejs-agent-research.md) — Weijia Zhang说明Recreate-AAA只公开Agent流程与skill，不反编译游戏；文档用录像与相同输入回放迭代重建，不能视为完整原游戏移植。 **[其他 AI 逆向 · 进行中]**
+- [未具名爱玩游戏到Rust：autistenkor称正用AI逆向客户端协议](../cases/unnamed-favorite-game-ai-rust-client-protocol-rewrite.md) — autistenkor自述用AI以Rust重写喜欢的游戏，正在研究客户端协议；游戏名、代码与互通测试未提供。 **[其他 AI 逆向 · 进行中]**
+- [Déjà Vu: Reimagined 0.1.1：基于NES反编译的Windows版与AI新美术](../cases/deja-vu-reimagined-ai-art-decompilation-port.md) — The Gaming Emporium转述rages4calm基于geno55反编译制作Déjà Vu增强移植，AI仅明确用于环境与界面图形；不是AI完成反编译的证据。 **[其他 AI 逆向 · 相关项目]**
 - [clip2fly：让Claude或Codex把GTA6数秒视频重建为可游览3D扫描](../cases/phosphen-clip2fly-gta6-footage-gaussian-reconstruction.md) — Phosphen给出Agent操作提示，使用OOOSplat从预告片重建Gaussian splats，再渲染新镜头；仅视频输入，不是游戏地图或代码恢复，离原视角太远会破碎。 **[其他 AI 逆向 · 待验证]**
 - [Class of Mayhem故意留Bug？Roski转述拖慢AI反编译与克隆的策略](../cases/class-of-mayhem-unfixed-bugs-anti-ai-cloning-report.md) — Roski称万合团队有意保留Bug，意在拖慢AI反编译与快速同款；无开发者原始声明或受保护构建对照，销量和搞笑传播不能证明防护效果。 **[未确认使用 REA · 待验证]**
 - [童年网游单机版迁Mac：防守反击称多模型跑一周仍未完成](../cases/yg6888-childhood-game-windows-mac-ai-port.md) — 作者只有Mac，想研究童年网游的Windows单机版并迁移；自述尝试多个模型、一周近100亿Token仍没做出，不是成功移植。 **[其他 AI 逆向 · 进行中]**

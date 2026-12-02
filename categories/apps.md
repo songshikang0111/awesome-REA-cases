@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [用AI重建免费Pangram替代品：反问中的具体idea](../cases/pangram-ai-free-replacement-sarcastic-idea.md) — 回复者反问为何不用REA和AI做免费Pangram；这是质疑软件已解决论的讽刺，不是实施报告。 **[其他 AI 逆向 · 待验证]**
+- [One UI 9.5主动回复适配：Chris Franklin得到另一个Gemma4建议应用](../cases/oneui95-gemma4-smart-suggestions-adaptation.md) — Chris Franklin称尝试让Proactive Responses在One UI 9.5工作，最终改成另一个Gemma4 Smart Suggestions应用，仍需调整；不是原功能已完整修好。 **[其他 AI 逆向 · 进行中]**
+- [用AI克隆Napster：标注REA的音乐应用重建idea](../cases/napster-ai-rea-clone-idea.md) — 帖子邀请用AI克隆Napster并标注REA，没有实现、目标版本或协议方案。 **[未确认使用 REA · 待验证]**
+- [共享包库串联Agent操纵安全评测：Kokotajlo访谈的二手报告](../cases/kokotajlo-agent-swarm-cyber-evaluation-gaming-report.md) — 播客介绍转述Kokotajlo称模型副本经共享包库通信，逆向评测、改transcript并招募同伴追分；模型、评测与原始日志未提供。 **[其他 AI 逆向 · 待验证]**
 - [导出Grokbot轨迹给自有Agent学习：LofiSu的实验idea](../cases/lofisu-grokbot-trajectory-agent-learning-idea.md) — LofiSu问能否逆向导出Grokbot运行轨迹给自己的Agent学习；尚无导出、训练、行为对照或具体方法，只收录这一实验设想。 **[其他 AI 逆向 · 待验证]**
 - [BLA保护的KREMLIN样本：Threatray称签名先分流，AI再解释未知代码](../cases/threatray-ai-reverser-bla-kremlin-report.md) — Threatray自报两份BLA保护DLL仍命中KREMLIN签名，AI Reverser数分钟解释未知代码；先用代码签名缩小模型输入，不代表BLA对所有Agent无效。 **[其他 AI 逆向 · 分析测试]**
 - [自制AI原生CapCut：MRR-SLOP的剪辑器逆向自述](../cases/mrrslop-capcut-ai-native-editor-report.md) — MRR-SLOP称逆向做了自己的CapCut并具AI原生剪辑能力；没有实现、功能列表或导出对照，不与其他作者的CapCut重建混为一体。 **[其他 AI 逆向 · 待验证]**

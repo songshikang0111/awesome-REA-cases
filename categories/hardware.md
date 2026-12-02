@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [检测手柄作弊固件：给Claude的应用idea](../cases/claude-controller-cheater-firmware-detector-idea.md) — 回复者提出让Claude做检测手柄作弊固件的应用；只有目标，没有实现或检测准确率。 **[其他 AI 逆向 · 待验证]**
+- [Liberalis Linux的G14电源管理：James称Grok与Claude参与构建](../cases/liberalis-linux-g14-rtx5080-ai-power-management.md) — James报告Fedora/KDE系统在G14拔电时由固件断RTX5080电源，电池功耗8W、此前约16W；AI参与构建明确，逆向方法未明。 **[其他 AI 逆向 · 相关项目]**
+- [对讲机CPU不同就另做固件：Shade的Claude辅助适配自述](../cases/shade-baofeng-radio-claude-custom-firmware.md) — Shade称自己与另一GitHub作者用Claude制作对讲机自定义固件，因型号间CPU不同须自制；父帖谈UV-5R，具体变体与代码未核。 **[其他 AI 逆向 · 待验证]**
 - [旧Roku硬件逆向：9zq称正与AI一起研究](../cases/9zq-old-roku-ai-hardware-reversing.md) — 9zq报告正在对一台旧Roku做AI辅助硬件逆向；没有型号、工具、具体协议或已实现功能，保留为进行中项目。 **[其他 AI 逆向 · 进行中]**
 - [vphone-aio：Mac上iOS 26.1越狱研究虚拟机的转述](../cases/vphone-aio-ios26-research-vm-report.md) — OLDPAN介绍vphone-aio可在Mac运行预装越狱环境的iOS26.1，作为逆向调试环境；没有本轮运行验证，不将另一项目的Agent skill或iOS27能力挪过来。 **[未确认使用 REA · 相关项目]**
 - [vphone-cli：iOS 27研究虚拟机与Claude/Codex配置Skill的转述](../cases/vphone-cli-ios27-agent-skill-research-environment.md) — OLDPAN称vphone-cli基于苹果虚拟化与PCC研究VM，支持iOS27并有Agent配置skill；训练手机操作Agent是未来设想，未核安装或启动。 **[其他 AI 逆向 · 相关项目]**
@@ -11,7 +14,7 @@
 - [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](../cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
 - [MMO鼠标在Linux调RGB：CodexHere考虑USB-REA接续未完成的协议研究](../cases/mmo-mouse-linux-rgb-usb-rea-idea.md) — CodexHere曾研究自有MMO鼠标的Linux RGB控制，但未构建成品；看到USB-REA后考虑自动化接续，不是已证明开箱即用。 **[REA · 待验证]**
 - [一加线给OPPO快充？FunFurina提出让AI逆向快充协议的idea](../cases/funfurina-ai-fast-charge-protocol-idea.md) — 在一加闪充数据线与OPPO互通问题下，FunFurina建议让AI逆向协议；只是建议，没有协商报文、实现或充电验证。 **[其他 AI 逆向 · 待验证]**
-- [Phob固件模仿Goomwave的风险idea：ssbmclips担心AI降低赛事检查门槛](../cases/phob-goomwave-ai-rea-firmware-risk-idea.md) — ssbmclips设想AI／REA可改Phob手柄固件加入类似Goomwave的ledgedash自动校正，质疑赛事如何检查；没有声称自己已做出补丁。 **[REA · 待验证]**
+- [Phob固件与赛事检测：ssbmclips从风险idea补充Claude改版实验自述](../cases/phob-goomwave-ai-rea-firmware-risk-idea.md) — ssbmclips先提出AI／REA改Phob固件的赛事风险，随后自报实验过Claude改版固件且SLP检查器未识别；没有固件、输入轨迹或独立检测验证。 **[REA · 待验证]**
 - [ST-LINK编程器逆向：Dave Jones转述EEVblog用户受AI视频启发的研究](../cases/eevblog-stlink-programmer-ai-inspired-reversing-report.md) — Dave Jones说论坛用户受自己的AI逆向视频启发研究了ST-LINK编程器；仅核转述，未确认AI使用方式、恢复内容或硬件测试。 **[未确认使用 REA · 待验证]**
 - [遥控器单键不触发：DouO称Codex建议用PacketLogger研究底层包](../cases/dourok-codex-remote-packetlogger-firmware-idea.md) — DouO把原版遥控器单键失败归于固件差异，称Codex建议抓底层包实现；没有型号、协议或成功记录，保留互通idea而非已修复。 **[其他 AI 逆向 · 待验证]**
 - [reMarkable 2全界面横屏：Ali与Claude Code绕开实体键盘条件](../cases/alihesari-remarkable2-claude-landscape-patch.md) — Ali Hesari报告Claude Code研究xochitl横屏规则，以两指令七字节补丁保留手写与屏幕键盘；公开文档只列3.29.1.0测试，更新会恢复原版，未独立刷机。 **[其他 AI 逆向 · 待验证]**
