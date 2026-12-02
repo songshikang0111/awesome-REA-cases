@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
+- [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](../cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](../cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
 - [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](../cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**
 - [ReTri Beta2：Claude辅助将《塞尔达智慧的再现》静态重编译到原生平台](../cases/retri-claude-zelda-echoes-of-wisdom-recomp.md) — peiikai项目文档明确Claude Code负责几乎全部代码与逆向，人指导测试审阅；已核v0.2.0发行说明，自备游戏本地重编译，移动版仍试验。 **[其他 AI 逆向 · 进行中]**
@@ -394,7 +396,7 @@
 - [SNES逻辑与时序：JSONB让Agent驱动模拟器检查字节一致性](../cases/vyrotek-snes-asm-agent-emulator-parity.md) — JSONB称从SNES汇编dump逆向游戏逻辑和时序，再让Agent操作模拟器确认精确字节一致；游戏与对照范围未披露。 **[其他 AI 逆向 · 进行中]**
 - [The Sims 4：Sérgei用AI追踪编译Python与XML调校依赖](../cases/frooot-simmer-sims4-ai-python-xml-research.md) — Sérgei称AI帮助理解Sims4跨编译Python与XML的逻辑和依赖，减少手工研究负担；未给具名Mod或测试。 **[其他 AI 逆向 · 进行中]**
 - [mugen-unleashed：从2013年M.U.G.E.N引擎恢复C，提交披露Claude协作](../cases/zxmarcos-mugen-unleashed-claude-c-reconstruction.md) — zxmarcos公开M.U.G.E.N1.1 Beta1的C重建，初始提交署名Claude Opus5.5；项目称逐函数差分和多场景日志一致，未独立运行。 **[其他 AI 逆向 · 进行中]**
-- [Tokyo Mirage Sessions／TMSRecomp：Claude署名静态重编译，测试到第二章](../cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md) — TMSRecomp文档称Claude Code写逆向、工具与代码，人指导测试审阅；ARM转C、Windows／Vulkan，beta仅报告测到第二章，4K／240FPS非本合集跑分。 **[其他 AI 逆向 · 进行中]**
+- [Tokyo Mirage Sessions／TMSRecomp：Claude署名静态重编译，测试到第二章](../cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md) — TMSRecomp以Claude Code做ARM到C重编译；新固定v0.2.0文档扩到Windows AMD测试及玩法修复，仍仅第二章，Linux／Deck实验性，4K／240FPS非本合集跑分。 **[其他 AI 逆向 · 进行中]**
 - [ql：Bismuth提出用AI逆向，替代不满意的Steam版](../cases/bismuth-ql-ai-steam-alternative-idea.md) — 800IQ(Bismuth)希望有人用AI逆向ql，以摆脱其不满意的Steam版本；只是具体目标的读者idea。 **[其他 AI 逆向 · 待验证]**
 - [Tormentis混淆自测：开发者称AI恢复可读名称，但只是预测](../cases/tormentis-ai-obfuscated-name-recovery-test.md) — TormentisGame称以自有高混淆游戏测试AI，得到可理解的反编译命名；明确承认名称是预测，未展示对照。 **[其他 AI 逆向 · 分析测试]**
 - [Age of Empires Castle Siege：用REA研究停运旧版，计划浏览器与Android复活](../cases/castle-siege-rea-browser-android-revival.md) — criptoejesus420称正在逆向自己怀念的Castle Siege，准备在ChainLensNFT arcade浏览器及侧载Android APK中可玩；无构建或演示。 **[REA · 进行中]**

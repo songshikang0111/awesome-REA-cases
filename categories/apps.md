@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Snowball Desktop：为分析师与Agent整合反编译、调试与仿真的工作台](../cases/snowball-desktop-agent-binary-analysis-workbench.md) — Snowball团队扩大Apple silicon Mac邀请测试，称自带Agent及Claude Code等可共用二进制工作台，也可接本地模型；未独立试用。 **[其他 AI 逆向 · 进行中]**
+- [Fo原生Mac客户端：Samarth由网页哈希函数转向APK，Beam分析后Claude写Swift](../cases/samarth-fo-android-api-swift-mac-client.md) — Samarth称从Fo Android应用提接口，再交Claude做Swift客户端，提供实时语音、快捷输入与不切HFP的耳机输出；未取得源码或复测。 **[其他 AI 逆向 · 待验证]**
+- [动态网站拆解教程：DeepSeek Harness配REA，低缓存成本不等于免费复刻](../cases/deepseek-v41-flash-rea-dynamic-website-tutorial.md) — 作者称发布DeepSeek-V4.1-Flash与REA的复杂动态网站实操视频，强调输入缓存低价；目标、账单与交互对照缺失。 **[REA · 待验证]**
+- [Personal Agent Playbook：比较Grok Bot、Muse、Instinct与Dots的公开架构和分发](../cases/personal-agent-playbook-grok-muse-instinct-comparison.md) — 两帖推广个人Agent研究playbook，列消息分发、主动性、目标、工具沙箱与记忆；没有私有源码、实际调用轨迹或AI分析归因。 **[未确认使用 REA · 相关项目]**
 - [Dona Jefa诊所病历：用REA取回封闭系统数据的迁移idea](../cases/dona-jefa-clinic-rea-patient-data-export-idea.md) — 作者因诊所病历系统高额续费考虑用Claude Max和REA取回数据；回复建议控制PC导出CSV/JSON，尚无实际导出。 **[REA · 待验证]**
 - [五秒片头教程：Codex用Rea-Video提节奏，再交Remotion重做](../cases/codex-rea-video-remotion-five-second-intro-idea.md) — 教程建议从参考片生成VIDEO.md、定位鼠标点击与出字时间，再用自录屏做1920×1080五秒片头；没有实际成片。 **[其他 AI 逆向 · 待验证]**
 - [awesome-design-md：从公开CSS提设计供Agent使用，不是大厂官方规范](../cases/voltagent-awesome-design-md-public-css-caveats.md) — 作者追溯VoltAgent设计文件库，指出来自可见CSS而非官方，并列字体、落地页与授权风险；库规模和条款未独立核对。 **[未确认使用 REA · 相关项目]**
@@ -820,7 +824,7 @@
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](../cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](../cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](../cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
-- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](../cases/bla-counter-rea-budget-decoy-validation.md) — BLA的诱饵与预算测试不保证阻断逆向；Gabe新报告VerifiedIDA在两基准有提示不到5分钟、无提示不到7分钟已有答案，但后者报告前触顶；210文件观测不等于恶意软件数。 **[REA · 分析测试]**
+- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](../cases/bla-counter-rea-budget-decoy-validation.md) — BLA诱饵与预算测试不保证阻断逆向；新app.js测试称418字节变184KB，非Token实测。旧VerifiedIDA无提示先得答案后触顶、210文件非感染数的边界保留。 **[REA · 分析测试]**
 - [Rustify：用REA证据、产品规格与分片验证组织二进制到Rust重建](../cases/rustify-rea-binary-to-rust-agent-skills.md) — Runchao Han介绍Rustify跨Agent重建工作流，又提出用REA执行轨迹验证保真度；规格、Rust实现与缺口台账公开，但完整产品等价与轨迹验证仍需目标实测。 **[REA · 进行中]**
 - [REA/IDA双Agent隔离：规划者只接规格，专员保留原始分析的提案](../cases/annabel-rea-ida-dual-agent-isolation-proposal.md) — Annabel等提出分离规划者与REA/IDA专员；Cloud Whisperer另报告IDA片段受限和本地模型复杂推理不足。均未给受控对照，不能保证隔离或账号安全。 **[REA · 待验证]**
 - [Claude Code状态摘要：遥测成本研究与Bun定时器拦截的转述](../cases/claude-code-agent-summary-telemetry-timer-research.md) — 爆裂队长NEXT转述Flamerix的agent_summary成本与非官方Bun钩子；公开issue支持一次四小时会话及bundle分析，不证明所有用户成本相同，也未说明研究是否由AI辅助。 **[未确认使用 REA · 相关项目]**

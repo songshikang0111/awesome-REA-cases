@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Windows内核子系统多大：Artem Baranov用LLM写IDA与Ghidra统计脚本](../cases/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov称LLM编写Python脚本，在IDA和Ghidra中计算Windows内核子系统大小，供博客使用；没有数字结果或工时。 **[其他 AI 逆向 · 待验证]**
+- [逆向Claude分词器再利用：16384词表与shift／caps服务异构多模态](../cases/magikarp-claude-tokenizer-multimodal-16384-adaptation.md) — 作者称改用magikarp_tokens逆向的Claude分词器、缩为16384词表，利用大小写标记支持异构模态；未核分词代码或恢复一致性。 **[未确认使用 REA · 相关项目]**
 - [参考频道到scriptrules.md：George Clicks的Claude视频结构研究教程转编](../cases/george-clicks-claude-reference-channel-script-rules.md) — S1哥转编教程：Claude经VidIQ研究热门视频文字稿的钩子、段落与转折，保存写作规则，再配原创风格和Remotion；收入未核。 **[其他 AI 逆向 · 待验证]**
 - [Reverse SynthID：逆向Google图像水印的未验证转述](../cases/reverse-synthid-watermark-secondary-report.md) — 帖子称Reverse SynthID项目突破SynthID图像水印，但无仓库定位、数据与方法；AI是研究对象，未确认AI负责逆向。 **[未确认使用 REA · 待验证]**
 - [Hidden Synthetic传感器挑战：从观测数学反推隐变量，保留非唯一性](../cases/hidden-synthetic-sensor-reconstruction-challenge.md) — 一条署作ChatGPT的挑战公开测量与校准框架及v0.1输出，邀请AI或数学恢复隐藏结构并说明是否唯一；没有已验证重建。 **[其他 AI 逆向 · 待验证]**

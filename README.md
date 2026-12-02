@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3205 cases & projects
+# 3219 cases & projects
 
-**Latest case source update:** December 2, 2026, 23:59 · **Last maintained:** December 3, 2026, 00:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 3, 2026, 03:53 · **Last maintained:** December 3, 2026, 04:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,18 +22,18 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display, read rejected tapes—or control studio lights without another hub. Concrete methods matter more than sweeping claims; dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, reopen a display, read rejected tapes—or rebuild a voice client from its Android interfaces. Concrete methods matter more than sweeping claims; dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
 3. **[fast-decomp: build a decompiler for agents](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30` author report and pinned docs — Dimitri Fourny credits weeks of **Claude work on a Rust x86-64 decompiler**. Project tests report OpenTTD exports in **6.4 seconds versus 27 minutes**, but Ghidra ran with one decompiler thread and an 8GB cap; Godot never completed. Pseudocode is not recompilable source. Methods read, not rerun. `Analysis test`
 4. **[FreeCAD: build an interface instead of clicking](cases/en/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26` author update and pinned study — **DeepSeek/REA exposes FreeCAD through MCP**; five tasks, three runs per setup reportedly pass every check. The 55× speed/35× token demo excludes 30–85-minute server builds, not a universal CAD speedup. Methods read, tests not rerun. `Analysis test`
-5. **[nvdriver: rebuild a V100 driver, then separate the tests](cases/en/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-01` reports and PR update — **Eric Hartford credits REA for a Rust rebuild**; merged PR29 reports NVLink fixes. Antoine Carossio separately reports **918 tests in about 40 seconds on a GPU-less cloud machine**, not live-driver validation. Higher-clock gains are not same-clock software gains; hardware and clean-room limits remain. Not loaded here. `In progress`
+5. **[nvdriver: rebuild a V100 driver, then separate the tests](cases/en/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-02` v0.2.0 release; `2026-12-03` report — **Eric Hartford credits REA for a Rust rebuild**. New boot routes and installer fixes come with separate **958 + 2 offline checks and a single-V100 hardware suite in 25.1 seconds**, project-reported, not all-GPU validation. Higher clocks are not same-clock software gains; clean-room questions remain. Not loaded here. `In progress`
 6. **[DC2000 tapes: read what the drive rejects](cases/en/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28` author article, updated `2026-11-29`; `2026-12-01` retelling — Dmitry Brant credits **Claude with ROM analysis and unfamiliar flux decoding**, using a **$5 analyzer** and head sweeps. He reports complete recovery of his tapes, not every damaged cartridge; only Colorado 250 was tested. Article read, hardware and scripts not run here. `Unverified here`
-7. **[OpenFF3 Enhanced: change how Final Fantasy III plays](cases/en/openff3-enhanced-claude-final-fantasy3-native-port.md)** · `2026-11-30` v1.0.0 release and pinned docs — ausnick2001 credits **Claude for much coding and debugging on top of Zerratar's OpenFF decompilation**. Individual-turn battles, adjustable UI and Steam-save importing are project features; v1.0.0 adds health bars and weakness cues. Own game required; GOG is untested, Linux experimental and save conversion may mismatch fields. Not run here. `Unverified here`
+7. **[TMSRecomp: bring Tokyo Mirage Sessions to PC](cases/en/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03` report and pinned v0.2.0 docs — **Claude Code handles ARM-to-C reconstruction under human direction**. The project now reports Windows RTX and AMD testing through chapter two, not a complete playthrough. Own base game 1.0.0 required; Linux is experimental, Deck untested, and Linux lacks the Windows DLSS/FSR 3 paths. Not built here. `In progress`
 8. **[Three studio lights: ordinary Bluetooth into Home Assistant](cases/en/nick-johnson-claude-bluetooth-mesh-studio-lights.md)** · `2026-12-02` author report — nick.eth credits **Opus 5.5 with individual light control in about half an hour**, replacing failing smart sockets. It reused open-source research, public packet examples and a vendor login for mesh keys—not a from-scratch protocol crack or fully offline setup. No source or device test here. `Author report`
 9. **[rust-anything: preserve behavior before chasing speed](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-12-02` account; `2026-11-30` v5.1.0 release — **Record old answers, then constrain agent-written Rust.** The new account explains batching gains and a withdrawn Java speedup: an uncovered Unicode mismatch and a fairer test favoring Java. Release checked; performance and **514 json-server cases** not rerun here. `Unverified here`
-10. **[Egate Atom 3x: stop adjusting the corners every move](cases/en/claude-projector-keystone-room-shortcuts.md)** · `2026-12-02` author thread — Abhishek Lakhani credits **Claude Code with finding the firmware's keystone service**. Two **11KB room buttons** reportedly restore saved corners without root; this is not automatic room recognition. No code or independent device test here. `Author report`
+10. **[Fo on Mac: find voice interfaces in the Android app](cases/en/samarth-fo-android-api-swift-mac-client.md)** · `2026-12-03` author account — Samarth moves from unstable web-function hashes to **Beam/OpenCode APK analysis, then Claude-written Swift**. He reports live voice, quick compose and headphone output that avoids mono HFP. No source or comparative audio test here; visible endpoints are not evidence of leaked secrets. `Author report`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **629** |
-| [Hardware & interoperability](categories/en/hardware.md) | **832** |
-| [Applications & clients](categories/en/apps.md) | **1321** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **423** |
+| [Games & preservation](categories/en/games.md) | **631** |
+| [Hardware & interoperability](categories/en/hardware.md) | **838** |
+| [Applications & clients](categories/en/apps.md) | **1325** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **425** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

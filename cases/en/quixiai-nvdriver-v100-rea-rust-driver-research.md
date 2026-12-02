@@ -1,7 +1,7 @@
 # nvdriver: Eric Hartford credits REA for V100 driver research; the project reports a Rust rebuild and hardware comparisons
 
 Category: Hardware and interoperability · REA
-Record date: 2026-12-01
+Record date: 2026-12-03
 Stage: In progress
 
 At 05:29:12 Beijing time on November 28, 2026, Eric Hartford (@QuixiAI) introduces QuixiAI/nvdriver. Unable to use NVIDIA's open driver on V100s, he reverse-engineers it to gain control of driver behavior and explicitly thanks morluto's REA. He says he fixed it and attributes restrictions on older hardware to a push for upgrades. That commercial motivation is his interpretation, not verified vendor intent; lack of support is not automatically deliberate throttling.
@@ -20,6 +20,11 @@ Status remains in progress, without claiming every GPU works, complete feature e
 
 The new December 1, 2026 candidate at 08:31:13 Beijing time warns about T4 GSP startup placeholders and silent large-payload V100 NVLink errors. Supplementary issue3, created November 30 at 15:22:30 Beijing time, lists firmware-version gates, boot payload and queue gaps at ca94124, explicitly without physical T4 results. Its test tables contain placeholders, not failed hardware logs or permanent Turing non-support. Issue19, created December 1 at 04:39:36, reports corruption above roughly 5–8MB AllReduce payloads on four V100-SXM2-16GB cards at PR16. At 05:32:46 its author corrects the original ordering hypothesis to unscrubbed VRAM and separately identifies peer-atomic permissions. At 07:31:29 the author reports PR29 fixes: zero errors with default settings across 64KB–64MB and four NCCL protocols, plus 12/12 directed atomic tests. PR29 merged at 09:05:13. The warning has historical report support, but must not be described as a confirmed still-unfixed current defect, nor do subsequent self-reported passes establish independent reproduction or all-path safety. Issues and PR are supplementary tracing for this window's candidate, not additional candidates. This collection checked text, dates and merge state only.
 
+The December 3, 2026 candidate at 03:30:35 links a Phoronix nvdriver v0.2 report. Supplementary public v0.2.0 release notes were actually published December 2 at 07:28:14 Beijing time, before this window. They report removing architecture boot-refusal stubs from Maxwell through Blackwell, unified GSP-RM routing, Maxwell/Pascal firmware extraction, installer setup of modules/device nodes/boot configuration, and moving RMAPI allocation, DMA, mapping and GPU-slot lifecycle bookkeeping from C to no_std Rust. They also incorporate FWSEC, IOMMU and SEC2 fixes from community RTX 4060 AD107 testing. Removing stubs and adding routes do not validate every architecture on hardware. Installation changes system configuration; it was not run here.
+
+Release verification on 37d716a separately lists 958 + 2 offline checks, 18/18 kernel-module gate cases, and a single Tesla V100-SXM2-32GB VFIO VM passing CUDA-library/UVM/Graphs and related tests in 25.1 seconds with clean unloading. These are different project-reported layers, not one universal-coverage result combined with the earlier GPU-less 918 tests, eight-card comparisons or all-GPU support claims. Higher-clock comparison and clean-room-method caveats remain. No tests were independently rerun.
+
+December 3 v0.2 report sealed candidate: 0 likes, 10 views, 0 reposts, 0 replies. Project release notes were read; the Phoronix article and installer were not read or run, respectively.
 November 28, 2026 sealed candidate: 21 likes, 2,403 views, 5 reposts, 1 reply. Repository validation figures are project reports, not reproductions by this collection.
 Sealed November 30, 2026 candidate: 16 likes, 1,108 views, 4 reposts, 0 replies. Higher-clock performance is not a same-clock comparison; other architectures await live testing.
 Sealed November 30, 21:14 candidate: 1 like, 108 views, 0 reposts, 2 replies. Published AGENTS.md rules do not establish legal clean-room status or compliance in every run.
@@ -40,5 +45,7 @@ At 23:59:58 Beijing time on December 1, 2026, Antoine Carossio (@iCarossio) says
 - [Supplementary issue19 with the author's correction and fix reports, December 1, 2026 Beijing time](https://github.com/QuixiAI/nvdriver/issues/19)
 - [Supplementary PR29: fixes and project-reported retests, merged December 1, 2026 at 09:05:13 Beijing time](https://github.com/QuixiAI/nvdriver/pull/29)
 - [Antoine Carossio reports 918 passing tests on a GPU-less cloud machine, December 1, 2026 at 23:59:58 Beijing time](https://x.com/i/status/2127794846924472700)
+- [nvdriver v0.2 hardware and installer report entry point, December 3, 2026 at 03:30:35 Beijing time](https://x.com/i/status/2128210237656051980)
+- [Supplementary v0.2.0 project release notes, December 2, 2026 at 07:28:14 Beijing time; pre-window](https://github.com/QuixiAI/nvdriver/releases/tag/v0.2.0)
 
 [中文](../quixiai-nvdriver-v100-rea-rust-driver-research.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

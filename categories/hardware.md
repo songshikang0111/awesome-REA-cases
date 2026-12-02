@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [PhysDesignBench：把Agent物理设计重新构建仿真，而非只看输出图](../cases/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani介绍11种模型Agent设置、10项重实现与16项开放物理设计测试；作者串称最佳Astra达标19.2%，未核原始评测。 **[其他 AI 逆向 · 分析测试]**
+- [Pebble Index 01接MeDB：elsirion称Agent逆向原App，实现戒指提问与耳机回复](../cases/elsirion-pebble-index01-agent-medb-integration.md) — elsirion称刚拿到Index01，Agent已通过逆向原应用接入自建MeDB，路上用戒指说话、耳机听回复；没有协议或代码。 **[其他 AI 逆向 · 待验证]**
+- [畅呼吸旧设备兼容：锄禾哥称AI帮助App装上64位手机并升级固件](../cases/dev-china-ai-smartisan-air-app-64bit-firmware-upgrade.md) — 锄禾哥将畅呼吸App可在64位手机安装及固件5.0到6.0升级归功AI；未说明是寻找新版、改包还是重建。 **[其他 AI 逆向 · 待验证]**
+- [528KB UEFI上跑Qwen：Alexey Fateev报告RTX3090裸机SASS推理](../cases/superalesha-rtx3090-uefi-sass-qwen-inference.md) — Alexey Fateev称用汇编重建RTX3090启动、内存与推理路径，无Linux／CUDA；AI为工作负载，未确认AI辅助逆向，46%为作者对照。 **[未确认使用 REA · 相关项目]**
+- [Apple Neural Engine的FPGA算术重建：定点累加与上限的未验证转述](../cases/apple-neural-engine-fpga-fixed-point-rebuild-report.md) — 帖子称在FPGA重现Apple神经引擎算术，乘法后转1/65536粒度再整数累加、上限32768；未给原作者与验证集，不认可完整芯片等价。 **[未确认使用 REA · 待验证]**
+- [让Claude仿真手柄固件：Cart1416的玩笑式互通idea](../cases/cart1416-claude-gamepad-firmware-emulation-idea.md) — Cart1416用“no mistake please”语气建议Claude仿真手柄固件；无型号、协议或实现，不当已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [固件隐式状态机到TLA+：让LLM恢复模型并图解线程问题的idea](../cases/llm-firmware-implicit-state-machines-tlaplus-idea.md) — 帖子建议让LLM为固件显式与隐式状态机生成TLA+及图解，用于查线程问题；没有具名固件或模型检查结果。 **[其他 AI 逆向 · 待验证]**
 - [小米路由器固件：Colen称正用Gemini 4 Neon重写](../cases/gemini-neon-xiaomi-router-firmware-rewrite-report.md) — Colen称已用Gemini 4 Neon数日重写小米路由器固件，体验好于此前Claude拒绝的路径；型号、刷写与网络结果未给。 **[其他 AI 逆向 · 进行中]**
 - [三盏摄影灯接Home Assistant：Claude用普通蓝牙替掉故障智能插座](../cases/nick-johnson-claude-bluetooth-mesh-studio-lights.md) — nick.eth称Opus5.5参考既有开源方案、厂商API与公开包格式，用普通蓝牙适配器做三灯Home Assistant扩展；约半小时为自述。 **[其他 AI 逆向 · 待验证]**
@@ -65,7 +71,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](../cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](../cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](../cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](../cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；PR29已合入并自报修复NVLink。Antoine另称无GPU云机918测试约40秒通过，不是硬件复现；升频与clean-room边界保留。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](../cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford以REA研究V100并用Rust重建；v0.2发布新增启动路由与安装器，项目分列958＋2离线检查、单V100真机25.1秒通过；非全GPU验证，升频与clean-room边界保留。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](../cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](../cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](../cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**

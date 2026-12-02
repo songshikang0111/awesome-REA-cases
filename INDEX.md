@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3205 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3219 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（629）
-- [硬件与设备互通](categories/hardware.md)（832）
-- [应用与客户端](categories/apps.md)（1321）
-- [算法与功能重建](categories/algorithms.md)（423）
+- [游戏与游戏保存](categories/games.md)（631）
+- [硬件与设备互通](categories/hardware.md)（838）
+- [应用与客户端](categories/apps.md)（1325）
+- [算法与功能重建](categories/algorithms.md)（425）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
+- [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
 - [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**
 - [ReTri Beta2：Claude辅助将《塞尔达智慧的再现》静态重编译到原生平台](cases/retri-claude-zelda-echoes-of-wisdom-recomp.md) — peiikai项目文档明确Claude Code负责几乎全部代码与逆向，人指导测试审阅；已核v0.2.0发行说明，自备游戏本地重编译，移动版仍试验。 **[其他 AI 逆向 · 进行中]**
@@ -418,7 +420,7 @@
 - [SNES逻辑与时序：JSONB让Agent驱动模拟器检查字节一致性](cases/vyrotek-snes-asm-agent-emulator-parity.md) — JSONB称从SNES汇编dump逆向游戏逻辑和时序，再让Agent操作模拟器确认精确字节一致；游戏与对照范围未披露。 **[其他 AI 逆向 · 进行中]**
 - [The Sims 4：Sérgei用AI追踪编译Python与XML调校依赖](cases/frooot-simmer-sims4-ai-python-xml-research.md) — Sérgei称AI帮助理解Sims4跨编译Python与XML的逻辑和依赖，减少手工研究负担；未给具名Mod或测试。 **[其他 AI 逆向 · 进行中]**
 - [mugen-unleashed：从2013年M.U.G.E.N引擎恢复C，提交披露Claude协作](cases/zxmarcos-mugen-unleashed-claude-c-reconstruction.md) — zxmarcos公开M.U.G.E.N1.1 Beta1的C重建，初始提交署名Claude Opus5.5；项目称逐函数差分和多场景日志一致，未独立运行。 **[其他 AI 逆向 · 进行中]**
-- [Tokyo Mirage Sessions／TMSRecomp：Claude署名静态重编译，测试到第二章](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md) — TMSRecomp文档称Claude Code写逆向、工具与代码，人指导测试审阅；ARM转C、Windows／Vulkan，beta仅报告测到第二章，4K／240FPS非本合集跑分。 **[其他 AI 逆向 · 进行中]**
+- [Tokyo Mirage Sessions／TMSRecomp：Claude署名静态重编译，测试到第二章](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md) — TMSRecomp以Claude Code做ARM到C重编译；新固定v0.2.0文档扩到Windows AMD测试及玩法修复，仍仅第二章，Linux／Deck实验性，4K／240FPS非本合集跑分。 **[其他 AI 逆向 · 进行中]**
 - [ql：Bismuth提出用AI逆向，替代不满意的Steam版](cases/bismuth-ql-ai-steam-alternative-idea.md) — 800IQ(Bismuth)希望有人用AI逆向ql，以摆脱其不满意的Steam版本；只是具体目标的读者idea。 **[其他 AI 逆向 · 待验证]**
 - [Tormentis混淆自测：开发者称AI恢复可读名称，但只是预测](cases/tormentis-ai-obfuscated-name-recovery-test.md) — TormentisGame称以自有高混淆游戏测试AI，得到可理解的反编译命名；明确承认名称是预测，未展示对照。 **[其他 AI 逆向 · 分析测试]**
 - [Age of Empires Castle Siege：用REA研究停运旧版，计划浏览器与Android复活](cases/castle-siege-rea-browser-android-revival.md) — criptoejesus420称正在逆向自己怀念的Castle Siege，准备在ChainLensNFT arcade浏览器及侧载Android APK中可玩；无构建或演示。 **[REA · 进行中]**
@@ -658,6 +660,12 @@
 
 ### 硬件与设备互通
 
+- [PhysDesignBench：把Agent物理设计重新构建仿真，而非只看输出图](cases/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani介绍11种模型Agent设置、10项重实现与16项开放物理设计测试；作者串称最佳Astra达标19.2%，未核原始评测。 **[其他 AI 逆向 · 分析测试]**
+- [Pebble Index 01接MeDB：elsirion称Agent逆向原App，实现戒指提问与耳机回复](cases/elsirion-pebble-index01-agent-medb-integration.md) — elsirion称刚拿到Index01，Agent已通过逆向原应用接入自建MeDB，路上用戒指说话、耳机听回复；没有协议或代码。 **[其他 AI 逆向 · 待验证]**
+- [畅呼吸旧设备兼容：锄禾哥称AI帮助App装上64位手机并升级固件](cases/dev-china-ai-smartisan-air-app-64bit-firmware-upgrade.md) — 锄禾哥将畅呼吸App可在64位手机安装及固件5.0到6.0升级归功AI；未说明是寻找新版、改包还是重建。 **[其他 AI 逆向 · 待验证]**
+- [528KB UEFI上跑Qwen：Alexey Fateev报告RTX3090裸机SASS推理](cases/superalesha-rtx3090-uefi-sass-qwen-inference.md) — Alexey Fateev称用汇编重建RTX3090启动、内存与推理路径，无Linux／CUDA；AI为工作负载，未确认AI辅助逆向，46%为作者对照。 **[未确认使用 REA · 相关项目]**
+- [Apple Neural Engine的FPGA算术重建：定点累加与上限的未验证转述](cases/apple-neural-engine-fpga-fixed-point-rebuild-report.md) — 帖子称在FPGA重现Apple神经引擎算术，乘法后转1/65536粒度再整数累加、上限32768；未给原作者与验证集，不认可完整芯片等价。 **[未确认使用 REA · 待验证]**
+- [让Claude仿真手柄固件：Cart1416的玩笑式互通idea](cases/cart1416-claude-gamepad-firmware-emulation-idea.md) — Cart1416用“no mistake please”语气建议Claude仿真手柄固件；无型号、协议或实现，不当已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [固件隐式状态机到TLA+：让LLM恢复模型并图解线程问题的idea](cases/llm-firmware-implicit-state-machines-tlaplus-idea.md) — 帖子建议让LLM为固件显式与隐式状态机生成TLA+及图解，用于查线程问题；没有具名固件或模型检查结果。 **[其他 AI 逆向 · 待验证]**
 - [小米路由器固件：Colen称正用Gemini 4 Neon重写](cases/gemini-neon-xiaomi-router-firmware-rewrite-report.md) — Colen称已用Gemini 4 Neon数日重写小米路由器固件，体验好于此前Claude拒绝的路径；型号、刷写与网络结果未给。 **[其他 AI 逆向 · 进行中]**
 - [三盏摄影灯接Home Assistant：Claude用普通蓝牙替掉故障智能插座](cases/nick-johnson-claude-bluetooth-mesh-studio-lights.md) — nick.eth称Opus5.5参考既有开源方案、厂商API与公开包格式，用普通蓝牙适配器做三灯Home Assistant扩展；约半小时为自述。 **[其他 AI 逆向 · 待验证]**
@@ -721,7 +729,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford用REA研究V100驱动并以Rust重建；PR29已合入并自报修复NVLink。Antoine另称无GPU云机918测试约40秒通过，不是硬件复现；升频与clean-room边界保留。 **[REA · 进行中]**
+- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford以REA研究V100并用Rust重建；v0.2发布新增启动路由与安装器，项目分列958＋2离线检查、单V100真机25.1秒通过；非全GPU验证，升频与clean-room边界保留。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**
@@ -1493,6 +1501,10 @@
 
 ### 应用与客户端
 
+- [Snowball Desktop：为分析师与Agent整合反编译、调试与仿真的工作台](cases/snowball-desktop-agent-binary-analysis-workbench.md) — Snowball团队扩大Apple silicon Mac邀请测试，称自带Agent及Claude Code等可共用二进制工作台，也可接本地模型；未独立试用。 **[其他 AI 逆向 · 进行中]**
+- [Fo原生Mac客户端：Samarth由网页哈希函数转向APK，Beam分析后Claude写Swift](cases/samarth-fo-android-api-swift-mac-client.md) — Samarth称从Fo Android应用提接口，再交Claude做Swift客户端，提供实时语音、快捷输入与不切HFP的耳机输出；未取得源码或复测。 **[其他 AI 逆向 · 待验证]**
+- [动态网站拆解教程：DeepSeek Harness配REA，低缓存成本不等于免费复刻](cases/deepseek-v41-flash-rea-dynamic-website-tutorial.md) — 作者称发布DeepSeek-V4.1-Flash与REA的复杂动态网站实操视频，强调输入缓存低价；目标、账单与交互对照缺失。 **[REA · 待验证]**
+- [Personal Agent Playbook：比较Grok Bot、Muse、Instinct与Dots的公开架构和分发](cases/personal-agent-playbook-grok-muse-instinct-comparison.md) — 两帖推广个人Agent研究playbook，列消息分发、主动性、目标、工具沙箱与记忆；没有私有源码、实际调用轨迹或AI分析归因。 **[未确认使用 REA · 相关项目]**
 - [Dona Jefa诊所病历：用REA取回封闭系统数据的迁移idea](cases/dona-jefa-clinic-rea-patient-data-export-idea.md) — 作者因诊所病历系统高额续费考虑用Claude Max和REA取回数据；回复建议控制PC导出CSV/JSON，尚无实际导出。 **[REA · 待验证]**
 - [五秒片头教程：Codex用Rea-Video提节奏，再交Remotion重做](cases/codex-rea-video-remotion-five-second-intro-idea.md) — 教程建议从参考片生成VIDEO.md、定位鼠标点击与出字时间，再用自录屏做1920×1080五秒片头；没有实际成片。 **[其他 AI 逆向 · 待验证]**
 - [awesome-design-md：从公开CSS提设计供Agent使用，不是大厂官方规范](cases/voltagent-awesome-design-md-public-css-caveats.md) — 作者追溯VoltAgent设计文件库，指出来自可见CSS而非官方，并列字体、落地页与授权风险；库规模和条款未独立核对。 **[未确认使用 REA · 相关项目]**
@@ -2311,7 +2323,7 @@
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
-- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](cases/bla-counter-rea-budget-decoy-validation.md) — BLA的诱饵与预算测试不保证阻断逆向；Gabe新报告VerifiedIDA在两基准有提示不到5分钟、无提示不到7分钟已有答案，但后者报告前触顶；210文件观测不等于恶意软件数。 **[REA · 分析测试]**
+- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](cases/bla-counter-rea-budget-decoy-validation.md) — BLA诱饵与预算测试不保证阻断逆向；新app.js测试称418字节变184KB，非Token实测。旧VerifiedIDA无提示先得答案后触顶、210文件非感染数的边界保留。 **[REA · 分析测试]**
 - [Rustify：用REA证据、产品规格与分片验证组织二进制到Rust重建](cases/rustify-rea-binary-to-rust-agent-skills.md) — Runchao Han介绍Rustify跨Agent重建工作流，又提出用REA执行轨迹验证保真度；规格、Rust实现与缺口台账公开，但完整产品等价与轨迹验证仍需目标实测。 **[REA · 进行中]**
 - [REA/IDA双Agent隔离：规划者只接规格，专员保留原始分析的提案](cases/annabel-rea-ida-dual-agent-isolation-proposal.md) — Annabel等提出分离规划者与REA/IDA专员；Cloud Whisperer另报告IDA片段受限和本地模型复杂推理不足。均未给受控对照，不能保证隔离或账号安全。 **[REA · 待验证]**
 - [Claude Code状态摘要：遥测成本研究与Bun定时器拦截的转述](cases/claude-code-agent-summary-telemetry-timer-research.md) — 爆裂队长NEXT转述Flamerix的agent_summary成本与非官方Bun钩子；公开issue支持一次四小时会话及bundle分析，不证明所有用户成本相同，也未说明研究是否由AI辅助。 **[未确认使用 REA · 相关项目]**
@@ -2817,6 +2829,8 @@
 
 ### 算法与功能重建
 
+- [Windows内核子系统多大：Artem Baranov用LLM写IDA与Ghidra统计脚本](cases/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov称LLM编写Python脚本，在IDA和Ghidra中计算Windows内核子系统大小，供博客使用；没有数字结果或工时。 **[其他 AI 逆向 · 待验证]**
+- [逆向Claude分词器再利用：16384词表与shift／caps服务异构多模态](cases/magikarp-claude-tokenizer-multimodal-16384-adaptation.md) — 作者称改用magikarp_tokens逆向的Claude分词器、缩为16384词表，利用大小写标记支持异构模态；未核分词代码或恢复一致性。 **[未确认使用 REA · 相关项目]**
 - [参考频道到scriptrules.md：George Clicks的Claude视频结构研究教程转编](cases/george-clicks-claude-reference-channel-script-rules.md) — S1哥转编教程：Claude经VidIQ研究热门视频文字稿的钩子、段落与转折，保存写作规则，再配原创风格和Remotion；收入未核。 **[其他 AI 逆向 · 待验证]**
 - [Reverse SynthID：逆向Google图像水印的未验证转述](cases/reverse-synthid-watermark-secondary-report.md) — 帖子称Reverse SynthID项目突破SynthID图像水印，但无仓库定位、数据与方法；AI是研究对象，未确认AI负责逆向。 **[未确认使用 REA · 待验证]**
 - [Hidden Synthetic传感器挑战：从观测数学反推隐变量，保留非唯一性](cases/hidden-synthetic-sensor-reconstruction-challenge.md) — 一条署作ChatGPT的挑战公开测量与校准框架及v0.1输出，邀请AI或数学恢复隐藏结构并说明是否唯一；没有已验证重建。 **[其他 AI 逆向 · 待验证]**
