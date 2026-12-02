@@ -2,6 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Dona Jefa诊所病历：用REA取回封闭系统数据的迁移idea](../cases/dona-jefa-clinic-rea-patient-data-export-idea.md) — 作者因诊所病历系统高额续费考虑用Claude Max和REA取回数据；回复建议控制PC导出CSV/JSON，尚无实际导出。 **[REA · 待验证]**
+- [五秒片头教程：Codex用Rea-Video提节奏，再交Remotion重做](../cases/codex-rea-video-remotion-five-second-intro-idea.md) — 教程建议从参考片生成VIDEO.md、定位鼠标点击与出字时间，再用自录屏做1920×1080五秒片头；没有实际成片。 **[其他 AI 逆向 · 待验证]**
+- [awesome-design-md：从公开CSS提设计供Agent使用，不是大厂官方规范](../cases/voltagent-awesome-design-md-public-css-caveats.md) — 作者追溯VoltAgent设计文件库，指出来自可见CSS而非官方，并列字体、落地页与授权风险；库规模和条款未独立核对。 **[未确认使用 REA · 相关项目]**
+- [MacroFactor接Grok bot：营养日志互通受阻的自述](../cases/macrofactor-grok-bot-mcp-integration-blocked.md) — 作者想让Grok bot读食品标签、剩余热量与上周记录，称MacroFactor无API并封禁逆向MCP服务；未成功集成。 **[未确认使用 REA · 进行中]**
+- [AIWA：从参考网站提布局与风格，改用客户品牌重建](../cases/aiwa-reference-site-client-brand-rebuild.md) — AIWA推广把客户给的参考网站转为自己品牌的首稿，提布局、风格与感觉；没有输入输出对照或独立测试。 **[其他 AI 逆向 · 待验证]**
+- [国家反诈中心AI助手：逆向封装为OpenAI兼容接口的转述](../cases/anti-fraud-center-assistant-openai-wrapper-report.md) — 帖子称有人把反诈App内AI助手封装成兼容API，支持流式、令牌续期和多模态；未确认源码、授权或可用性。 **[未确认使用 REA · 相关项目]**
+- [单一客户定制SaaS：观察页面与API后自建AI竞争产品的匿名转述](../cases/single-client-saas-page-api-ai-rebuild-report.md) — 作者称一家长期单客户SaaS被客户逐页、逐API抓取后重建，未具名产品、AI工具或给出结果对照。 **[未确认使用 REA · 待验证]**
 - [Devin接入Magpie的接口疑问：用户从插件说明读到Windsurf protobuf RPC](../cases/devin-windsurf-connect-rpc-magpie-adapter-report.md) — lb7666读插件说明后称Devin通过逆向Windsurf API接入，列protobuf Connect RPC与服务地址变量，并建议检查Magpie各模型适配；没有调用验证。 **[未确认使用 REA · 相关项目]**
 - [flowmusic-cli：逆向Flow Music接口，供Antigravity调用音乐生成的转述](../cases/flowmusic-cli-google-flow-music-agent-interface.md) — 雪瑜介绍flowmusic-cli以非官方底层接口把Flow Music歌曲生成、混音与分轨接入终端和Agent，并提示风控风险；未确认具体仓库与实跑。 **[未确认使用 REA · 相关项目]**
 - [社媒链接到可编辑帖子：唐东的Post to code产品预告](../cases/social-post-to-code-agent-recreation-announcement.md) — 唐东预告以Codex、Claude Code等从参考链接重建图文与视频的产品；平台、Agent和模板数量均为预告，未验证发布与效果。 **[其他 AI 逆向 · 进行中]**

@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [参考频道到scriptrules.md：George Clicks的Claude视频结构研究教程转编](../cases/george-clicks-claude-reference-channel-script-rules.md) — S1哥转编教程：Claude经VidIQ研究热门视频文字稿的钩子、段落与转折，保存写作规则，再配原创风格和Remotion；收入未核。 **[其他 AI 逆向 · 待验证]**
+- [Reverse SynthID：逆向Google图像水印的未验证转述](../cases/reverse-synthid-watermark-secondary-report.md) — 帖子称Reverse SynthID项目突破SynthID图像水印，但无仓库定位、数据与方法；AI是研究对象，未确认AI负责逆向。 **[未确认使用 REA · 待验证]**
+- [Hidden Synthetic传感器挑战：从观测数学反推隐变量，保留非唯一性](../cases/hidden-synthetic-sensor-reconstruction-challenge.md) — 一条署作ChatGPT的挑战公开测量与校准框架及v0.1输出，邀请AI或数学恢复隐藏结构并说明是否唯一；没有已验证重建。 **[其他 AI 逆向 · 待验证]**
+- [在二进制放Prompt注入阻碍REA：评论者认为效果有限的idea](../cases/binary-prompt-injection-anti-rea-idea.md) — Synthetic Beef回应二进制Prompt注入建议，预计针对REA可能有限有效，但不能推及自建Ghidra系统；无样本或基准。 **[REA · 待验证]**
 - [沈月翎・敦煌幻梦：ChatGPT逆推参考图提示词，再作艺术改编](../cases/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues公开ChatGPT重建敦煌舞者参考图的详细提示词，并说明同会话微调与原创角色再诠释；不是找回原Prompt或定量还原。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](../cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
 - [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](../cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**

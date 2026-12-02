@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [固件隐式状态机到TLA+：让LLM恢复模型并图解线程问题的idea](../cases/llm-firmware-implicit-state-machines-tlaplus-idea.md) — 帖子建议让LLM为固件显式与隐式状态机生成TLA+及图解，用于查线程问题；没有具名固件或模型检查结果。 **[其他 AI 逆向 · 待验证]**
+- [小米路由器固件：Colen称正用Gemini 4 Neon重写](../cases/gemini-neon-xiaomi-router-firmware-rewrite-report.md) — Colen称已用Gemini 4 Neon数日重写小米路由器固件，体验好于此前Claude拒绝的路径；型号、刷写与网络结果未给。 **[其他 AI 逆向 · 进行中]**
+- [三盏摄影灯接Home Assistant：Claude用普通蓝牙替掉故障智能插座](../cases/nick-johnson-claude-bluetooth-mesh-studio-lights.md) — nick.eth称Opus5.5参考既有开源方案、厂商API与公开包格式，用普通蓝牙适配器做三灯Home Assistant扩展；约半小时为自述。 **[其他 AI 逆向 · 待验证]**
+- [ADtoKeil：从Altium工程连接关系恢复硬件结构，再让Agent写MCU固件](../cases/adtokeil-ai-netlist-to-mcu-firmware-workflow.md) — 转述ADtoKeil让Codex/Claude读网表、引脚与连接，再生成嵌入式程序、Keil工程和HEX；没有实物验证。 **[其他 AI 逆向 · 相关项目]**
 - [Egate Atom 3x投影仪：Claude找固件校正服务，用11KB按钮保存房间角点](../cases/claude-projector-keystone-room-shortcuts.md) — Abhishek Lakhani称Claude Code研究固件后找到原设置菜单的梯形校正服务，做两个房间快捷按钮，免root调用；没有代码或真机复测。 **[其他 AI 逆向 · 待验证]**
 - [不换智能手表：Gael Duval称用LLM辅助数小时蓝牙逆向修复](../cases/gael-duval-llm-bluetooth-smartwatch-repair.md) — Gael Duval称以LLM辅助蓝牙逆向修好自用智能手表，避免购买替代品；没有型号、具体故障、协议记录或修复代码。 **[其他 AI 逆向 · 待验证]**
 - [工业零件修复：以GODTECH的DED业务为背景的AI扫描逆向idea](../cases/godtech-ai-scan-ded-industrial-repair-idea.md) — 帖子在介绍GODTECH金属增材修复时，设想结合AI缺陷识别、三维扫描、逆向与自动加工；不是公司已实现该流程的证据。 **[未确认使用 REA · 待验证]**

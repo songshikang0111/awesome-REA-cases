@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [不等GTA6反编译：Victor的Claude团队开源替代idea](../cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
+- [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](../cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**
+- [ReTri Beta2：Claude辅助将《塞尔达智慧的再现》静态重编译到原生平台](../cases/retri-claude-zelda-echoes-of-wisdom-recomp.md) — peiikai项目文档明确Claude Code负责几乎全部代码与逆向，人指导测试审阅；已核v0.2.0发行说明，自备游戏本地重编译，移动版仍试验。 **[其他 AI 逆向 · 进行中]**
+- [Steam试玩版51份误导说明书：抗AI复制idea与逆向者的反驳](../cases/steam-demo-decoy-manuals-anti-ai-cloning-idea.md) — JV质疑混淆能否拖慢AI逆向；上文的具体idea是51份配置说明仅一份正确、以试玩版持有的密钥辨认，尚无实现。 **[未确认使用 REA · 待验证]**
 - [FC Space Harrier街机化：用Codex画Godarni，再人工重绘第三关Boss](../cases/famicom-space-harrier-arcade-codex-godarni-mod.md) — 作者报告将FC版Space Harrier第三关Boss从IDA群改成Godarni；Codex仅明确用于参考图，作者说不会原样使用。 **[其他 AI 逆向 · 进行中]**
 - [FFXIII民间PC反编译版：回复者转述，明确不确定AI参与](../cases/ffxiii-fan-pc-decompilation-uncertain-ai-report.md) — アレック回复FFXIII讨论，称有民间PC反编译与分辨率、帧率和难度扩展，但自己不确定是否用了AI；未取得项目身份与代码。 **[未确认使用 REA · 待验证]**
 - [未具名游戏引擎：AStarsDiary称正用Claude逆向](../cases/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary简述正在用Claude逆向一个游戏引擎，没有给名称、技术步骤或已完成结果。 **[其他 AI 逆向 · 进行中]**
@@ -460,7 +464,7 @@
 - [ROM到Zig／SDL：icpolicy称Codex重建游戏后加上像素法线光照](../cases/icpolicy-codex-rom-zig-sdl-pixel-lighting.md) — icpolicy称以ROM为参考让Codex反编译到Zig／SDL，再用Rust像素法线库增加光照；游戏未命名，作者明确不能分发。 **[其他 AI 逆向 · 待验证]**
 - [Stefan 3D AI：REA提取平台游戏跑跳参数，交Claude Code制作新游戏](../cases/stefan-platformer-rea-run-jump-targets.md) — Stefan称用Opus 5.5与REA从一款未命名的3D平台游戏提取跑跳数值，作为Claude Code制作自己游戏的目标；未给参数、原游戏名或逐帧对照。 **[REA · 待验证]**
 - [Vice City浏览器版：基于reVC既有逆向引擎的AI辅助移植转述](../cases/vice-city-wasm-revc-ai-browser-port-report.md) — Shivansh Gupta介绍oalanicolas基于reVC/wasm-revc把2002年Vice City移到浏览器，归因Codex集成测试、Claude界面及Gemini优化；性能与token数尚属转述。 **[其他 AI 逆向 · 待验证]**
-- [塞尔达传说：众神的三角力量2：LLM逐函数重建，单列hack与匹配检查豁免](../cases/albw-llm-function-matching-decomp.md) — albw-decomp-ai公开3DS美版逐函数C/C++重建，项目报16,544项匹配、其中882项依赖hack；检查器有重定位和外部跳转豁免，不是完整游戏二进制等价证明。 **[其他 AI 逆向 · 进行中]**
+- [塞尔达传说：众神的三角力量2：逐函数重建边界与v0.2.26原生移植转述](../cases/albw-llm-function-matching-decomp.md) — 保留albw-decomp-ai的美版单函数匹配与hack边界，新增spacestate1的v0.2.26原生移植转述；移植需欧版自有ROM，不能用可玩性倒证旧匹配指标。 **[其他 AI 逆向 · 进行中]**
 - [《怪物史莱克2》：研究重制版性能与反编译原作放大画面的两种 AI 愿望](../cases/shrek2-ai-decompile-upscale-ideas.md) — 两条补审回复分别建议Claude首日反编译重制版，以及AI反编译原作并提升画面；父帖确认Shrek 2，但没有实施成果。 **[其他 AI 逆向 · 待验证]**
 - [Anthem：REA 研究客户端、移入 Unreal 的建议与缺失掉落表边界](../cases/anthem-rea-unreal-client-loot-boundary.md) — Reddit Lies建议用REA反编译Anthem并把资产带入Unreal，后续称自己的反编译找不到服务器下发的掉落表；不证明完整游戏或后端已恢复。 **[REA · 进行中]**
 - [Reflex：用 AI 反编译研究旧代码、再制作续作的愿望](../cases/reflex-ai-decompile-sequel-idea.md) — swaguley询问Rainbow Studios能否用AI反编译Reflex，为Reflex 2找回实现依据；没有开发或代码恢复结果。 **[其他 AI 逆向 · 待验证]**

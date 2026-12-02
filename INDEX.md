@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3186 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3205 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（625）
-- [硬件与设备互通](categories/hardware.md)（828）
-- [应用与客户端](categories/apps.md)（1314）
-- [算法与功能重建](categories/algorithms.md)（419）
+- [游戏与游戏保存](categories/games.md)（629）
+- [硬件与设备互通](categories/hardware.md)（832）
+- [应用与客户端](categories/apps.md)（1321）
+- [算法与功能重建](categories/algorithms.md)（423）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,10 @@
 
 ### 游戏与游戏保存
 
+- [不等GTA6反编译：Victor的Claude团队开源替代idea](cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
+- [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**
+- [ReTri Beta2：Claude辅助将《塞尔达智慧的再现》静态重编译到原生平台](cases/retri-claude-zelda-echoes-of-wisdom-recomp.md) — peiikai项目文档明确Claude Code负责几乎全部代码与逆向，人指导测试审阅；已核v0.2.0发行说明，自备游戏本地重编译，移动版仍试验。 **[其他 AI 逆向 · 进行中]**
+- [Steam试玩版51份误导说明书：抗AI复制idea与逆向者的反驳](cases/steam-demo-decoy-manuals-anti-ai-cloning-idea.md) — JV质疑混淆能否拖慢AI逆向；上文的具体idea是51份配置说明仅一份正确、以试玩版持有的密钥辨认，尚无实现。 **[未确认使用 REA · 待验证]**
 - [FC Space Harrier街机化：用Codex画Godarni，再人工重绘第三关Boss](cases/famicom-space-harrier-arcade-codex-godarni-mod.md) — 作者报告将FC版Space Harrier第三关Boss从IDA群改成Godarni；Codex仅明确用于参考图，作者说不会原样使用。 **[其他 AI 逆向 · 进行中]**
 - [FFXIII民间PC反编译版：回复者转述，明确不确定AI参与](cases/ffxiii-fan-pc-decompilation-uncertain-ai-report.md) — アレック回复FFXIII讨论，称有民间PC反编译与分辨率、帧率和难度扩展，但自己不确定是否用了AI；未取得项目身份与代码。 **[未确认使用 REA · 待验证]**
 - [未具名游戏引擎：AStarsDiary称正用Claude逆向](cases/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary简述正在用Claude逆向一个游戏引擎，没有给名称、技术步骤或已完成结果。 **[其他 AI 逆向 · 进行中]**
@@ -484,7 +488,7 @@
 - [ROM到Zig／SDL：icpolicy称Codex重建游戏后加上像素法线光照](cases/icpolicy-codex-rom-zig-sdl-pixel-lighting.md) — icpolicy称以ROM为参考让Codex反编译到Zig／SDL，再用Rust像素法线库增加光照；游戏未命名，作者明确不能分发。 **[其他 AI 逆向 · 待验证]**
 - [Stefan 3D AI：REA提取平台游戏跑跳参数，交Claude Code制作新游戏](cases/stefan-platformer-rea-run-jump-targets.md) — Stefan称用Opus 5.5与REA从一款未命名的3D平台游戏提取跑跳数值，作为Claude Code制作自己游戏的目标；未给参数、原游戏名或逐帧对照。 **[REA · 待验证]**
 - [Vice City浏览器版：基于reVC既有逆向引擎的AI辅助移植转述](cases/vice-city-wasm-revc-ai-browser-port-report.md) — Shivansh Gupta介绍oalanicolas基于reVC/wasm-revc把2002年Vice City移到浏览器，归因Codex集成测试、Claude界面及Gemini优化；性能与token数尚属转述。 **[其他 AI 逆向 · 待验证]**
-- [塞尔达传说：众神的三角力量2：LLM逐函数重建，单列hack与匹配检查豁免](cases/albw-llm-function-matching-decomp.md) — albw-decomp-ai公开3DS美版逐函数C/C++重建，项目报16,544项匹配、其中882项依赖hack；检查器有重定位和外部跳转豁免，不是完整游戏二进制等价证明。 **[其他 AI 逆向 · 进行中]**
+- [塞尔达传说：众神的三角力量2：逐函数重建边界与v0.2.26原生移植转述](cases/albw-llm-function-matching-decomp.md) — 保留albw-decomp-ai的美版单函数匹配与hack边界，新增spacestate1的v0.2.26原生移植转述；移植需欧版自有ROM，不能用可玩性倒证旧匹配指标。 **[其他 AI 逆向 · 进行中]**
 - [《怪物史莱克2》：研究重制版性能与反编译原作放大画面的两种 AI 愿望](cases/shrek2-ai-decompile-upscale-ideas.md) — 两条补审回复分别建议Claude首日反编译重制版，以及AI反编译原作并提升画面；父帖确认Shrek 2，但没有实施成果。 **[其他 AI 逆向 · 待验证]**
 - [Anthem：REA 研究客户端、移入 Unreal 的建议与缺失掉落表边界](cases/anthem-rea-unreal-client-loot-boundary.md) — Reddit Lies建议用REA反编译Anthem并把资产带入Unreal，后续称自己的反编译找不到服务器下发的掉落表；不证明完整游戏或后端已恢复。 **[REA · 进行中]**
 - [Reflex：用 AI 反编译研究旧代码、再制作续作的愿望](cases/reflex-ai-decompile-sequel-idea.md) — swaguley询问Rainbow Studios能否用AI反编译Reflex，为Reflex 2找回实现依据；没有开发或代码恢复结果。 **[其他 AI 逆向 · 待验证]**
@@ -654,6 +658,10 @@
 
 ### 硬件与设备互通
 
+- [固件隐式状态机到TLA+：让LLM恢复模型并图解线程问题的idea](cases/llm-firmware-implicit-state-machines-tlaplus-idea.md) — 帖子建议让LLM为固件显式与隐式状态机生成TLA+及图解，用于查线程问题；没有具名固件或模型检查结果。 **[其他 AI 逆向 · 待验证]**
+- [小米路由器固件：Colen称正用Gemini 4 Neon重写](cases/gemini-neon-xiaomi-router-firmware-rewrite-report.md) — Colen称已用Gemini 4 Neon数日重写小米路由器固件，体验好于此前Claude拒绝的路径；型号、刷写与网络结果未给。 **[其他 AI 逆向 · 进行中]**
+- [三盏摄影灯接Home Assistant：Claude用普通蓝牙替掉故障智能插座](cases/nick-johnson-claude-bluetooth-mesh-studio-lights.md) — nick.eth称Opus5.5参考既有开源方案、厂商API与公开包格式，用普通蓝牙适配器做三灯Home Assistant扩展；约半小时为自述。 **[其他 AI 逆向 · 待验证]**
+- [ADtoKeil：从Altium工程连接关系恢复硬件结构，再让Agent写MCU固件](cases/adtokeil-ai-netlist-to-mcu-firmware-workflow.md) — 转述ADtoKeil让Codex/Claude读网表、引脚与连接，再生成嵌入式程序、Keil工程和HEX；没有实物验证。 **[其他 AI 逆向 · 相关项目]**
 - [Egate Atom 3x投影仪：Claude找固件校正服务，用11KB按钮保存房间角点](cases/claude-projector-keystone-room-shortcuts.md) — Abhishek Lakhani称Claude Code研究固件后找到原设置菜单的梯形校正服务，做两个房间快捷按钮，免root调用；没有代码或真机复测。 **[其他 AI 逆向 · 待验证]**
 - [不换智能手表：Gael Duval称用LLM辅助数小时蓝牙逆向修复](cases/gael-duval-llm-bluetooth-smartwatch-repair.md) — Gael Duval称以LLM辅助蓝牙逆向修好自用智能手表，避免购买替代品；没有型号、具体故障、协议记录或修复代码。 **[其他 AI 逆向 · 待验证]**
 - [工业零件修复：以GODTECH的DED业务为背景的AI扫描逆向idea](cases/godtech-ai-scan-ded-industrial-repair-idea.md) — 帖子在介绍GODTECH金属增材修复时，设想结合AI缺陷识别、三维扫描、逆向与自动加工；不是公司已实现该流程的证据。 **[未确认使用 REA · 待验证]**
@@ -1485,6 +1493,13 @@
 
 ### 应用与客户端
 
+- [Dona Jefa诊所病历：用REA取回封闭系统数据的迁移idea](cases/dona-jefa-clinic-rea-patient-data-export-idea.md) — 作者因诊所病历系统高额续费考虑用Claude Max和REA取回数据；回复建议控制PC导出CSV/JSON，尚无实际导出。 **[REA · 待验证]**
+- [五秒片头教程：Codex用Rea-Video提节奏，再交Remotion重做](cases/codex-rea-video-remotion-five-second-intro-idea.md) — 教程建议从参考片生成VIDEO.md、定位鼠标点击与出字时间，再用自录屏做1920×1080五秒片头；没有实际成片。 **[其他 AI 逆向 · 待验证]**
+- [awesome-design-md：从公开CSS提设计供Agent使用，不是大厂官方规范](cases/voltagent-awesome-design-md-public-css-caveats.md) — 作者追溯VoltAgent设计文件库，指出来自可见CSS而非官方，并列字体、落地页与授权风险；库规模和条款未独立核对。 **[未确认使用 REA · 相关项目]**
+- [MacroFactor接Grok bot：营养日志互通受阻的自述](cases/macrofactor-grok-bot-mcp-integration-blocked.md) — 作者想让Grok bot读食品标签、剩余热量与上周记录，称MacroFactor无API并封禁逆向MCP服务；未成功集成。 **[未确认使用 REA · 进行中]**
+- [AIWA：从参考网站提布局与风格，改用客户品牌重建](cases/aiwa-reference-site-client-brand-rebuild.md) — AIWA推广把客户给的参考网站转为自己品牌的首稿，提布局、风格与感觉；没有输入输出对照或独立测试。 **[其他 AI 逆向 · 待验证]**
+- [国家反诈中心AI助手：逆向封装为OpenAI兼容接口的转述](cases/anti-fraud-center-assistant-openai-wrapper-report.md) — 帖子称有人把反诈App内AI助手封装成兼容API，支持流式、令牌续期和多模态；未确认源码、授权或可用性。 **[未确认使用 REA · 相关项目]**
+- [单一客户定制SaaS：观察页面与API后自建AI竞争产品的匿名转述](cases/single-client-saas-page-api-ai-rebuild-report.md) — 作者称一家长期单客户SaaS被客户逐页、逐API抓取后重建，未具名产品、AI工具或给出结果对照。 **[未确认使用 REA · 待验证]**
 - [Devin接入Magpie的接口疑问：用户从插件说明读到Windsurf protobuf RPC](cases/devin-windsurf-connect-rpc-magpie-adapter-report.md) — lb7666读插件说明后称Devin通过逆向Windsurf API接入，列protobuf Connect RPC与服务地址变量，并建议检查Magpie各模型适配；没有调用验证。 **[未确认使用 REA · 相关项目]**
 - [flowmusic-cli：逆向Flow Music接口，供Antigravity调用音乐生成的转述](cases/flowmusic-cli-google-flow-music-agent-interface.md) — 雪瑜介绍flowmusic-cli以非官方底层接口把Flow Music歌曲生成、混音与分轨接入终端和Agent，并提示风控风险；未确认具体仓库与实跑。 **[未确认使用 REA · 相关项目]**
 - [社媒链接到可编辑帖子：唐东的Post to code产品预告](cases/social-post-to-code-agent-recreation-announcement.md) — 唐东预告以Codex、Claude Code等从参考链接重建图文与视频的产品；平台、Agent和模板数量均为预告，未验证发布与效果。 **[其他 AI 逆向 · 进行中]**
@@ -2802,6 +2817,10 @@
 
 ### 算法与功能重建
 
+- [参考频道到scriptrules.md：George Clicks的Claude视频结构研究教程转编](cases/george-clicks-claude-reference-channel-script-rules.md) — S1哥转编教程：Claude经VidIQ研究热门视频文字稿的钩子、段落与转折，保存写作规则，再配原创风格和Remotion；收入未核。 **[其他 AI 逆向 · 待验证]**
+- [Reverse SynthID：逆向Google图像水印的未验证转述](cases/reverse-synthid-watermark-secondary-report.md) — 帖子称Reverse SynthID项目突破SynthID图像水印，但无仓库定位、数据与方法；AI是研究对象，未确认AI负责逆向。 **[未确认使用 REA · 待验证]**
+- [Hidden Synthetic传感器挑战：从观测数学反推隐变量，保留非唯一性](cases/hidden-synthetic-sensor-reconstruction-challenge.md) — 一条署作ChatGPT的挑战公开测量与校准框架及v0.1输出，邀请AI或数学恢复隐藏结构并说明是否唯一；没有已验证重建。 **[其他 AI 逆向 · 待验证]**
+- [在二进制放Prompt注入阻碍REA：评论者认为效果有限的idea](cases/binary-prompt-injection-anti-rea-idea.md) — Synthetic Beef回应二进制Prompt注入建议，预计针对REA可能有限有效，但不能推及自建Ghidra系统；无样本或基准。 **[REA · 待验证]**
 - [沈月翎・敦煌幻梦：ChatGPT逆推参考图提示词，再作艺术改编](cases/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues公开ChatGPT重建敦煌舞者参考图的详细提示词，并说明同会话微调与原创角色再诠释；不是找回原Prompt或定量还原。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
 - [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
