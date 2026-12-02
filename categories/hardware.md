@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Egate Atom 3x投影仪：Claude找固件校正服务，用11KB按钮保存房间角点](../cases/claude-projector-keystone-room-shortcuts.md) — Abhishek Lakhani称Claude Code研究固件后找到原设置菜单的梯形校正服务，做两个房间快捷按钮，免root调用；没有代码或真机复测。 **[其他 AI 逆向 · 待验证]**
+- [不换智能手表：Gael Duval称用LLM辅助数小时蓝牙逆向修复](../cases/gael-duval-llm-bluetooth-smartwatch-repair.md) — Gael Duval称以LLM辅助蓝牙逆向修好自用智能手表，避免购买替代品；没有型号、具体故障、协议记录或修复代码。 **[其他 AI 逆向 · 待验证]**
 - [工业零件修复：以GODTECH的DED业务为背景的AI扫描逆向idea](../cases/godtech-ai-scan-ded-industrial-repair-idea.md) — 帖子在介绍GODTECH金属增材修复时，设想结合AI缺陷识别、三维扫描、逆向与自动加工；不是公司已实现该流程的证据。 **[未确认使用 REA · 待验证]**
 - [Satiator固件社区修补：artur设想把保护交给Claude研究](../cases/satiator-claude-firmware-community-patch-idea.md) — artur在Satiator更新停滞的讨论中建议用Claude研究固件保护，让社区自己修补；没有保护机制、破解或固件测试。 **[其他 AI 逆向 · 待验证]**
 - [Bevel OS：Claude为ESP32-S3重建90年代风格桌面，不是运行Win95](../cases/bevel-os-claude-esp32s3-win95-desktop.md) — 转述称Claude在S3上写Win95式桌面；固定文档明确为FreeRTOS上的原创90年代界面，0.7秒启动为项目测量，USB双设备与浏览器仍有限制。 **[其他 AI 逆向 · 相关项目]**

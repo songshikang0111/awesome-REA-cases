@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Devin接入Magpie的接口疑问：用户从插件说明读到Windsurf protobuf RPC](../cases/devin-windsurf-connect-rpc-magpie-adapter-report.md) — lb7666读插件说明后称Devin通过逆向Windsurf API接入，列protobuf Connect RPC与服务地址变量，并建议检查Magpie各模型适配；没有调用验证。 **[未确认使用 REA · 相关项目]**
+- [flowmusic-cli：逆向Flow Music接口，供Antigravity调用音乐生成的转述](../cases/flowmusic-cli-google-flow-music-agent-interface.md) — 雪瑜介绍flowmusic-cli以非官方底层接口把Flow Music歌曲生成、混音与分轨接入终端和Agent，并提示风控风险；未确认具体仓库与实跑。 **[未确认使用 REA · 相关项目]**
 - [社媒链接到可编辑帖子：唐东的Post to code产品预告](../cases/social-post-to-code-agent-recreation-announcement.md) — 唐东预告以Codex、Claude Code等从参考链接重建图文与视频的产品；平台、Agent和模板数量均为预告，未验证发布与效果。 **[其他 AI 逆向 · 进行中]**
 - [ida-ttd：Claude辅助编写IDA时间旅行调试插件，回溯值与解包代码](../cases/ida-ttd-claude-time-travel-debugger-plugin.md) — HullaBrian明确以Claude编写ida-ttd；固定README支持TTD记录前后调试、API与内存查询，作者只测自身用途，本合集未运行。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity关TUN即失联：Codex查日志定位language_server代理差异](../cases/antigravity-codex-language-server-proxy-diagnosis.md) — 作者称Codex从日志定位Antigravity前后台代理设置差异，先做临时脚本，再由Antigravity改用户变量；属于黑箱诊断自述，不是通用修复保证。 **[其他 AI 逆向 · 待验证]**
@@ -1216,7 +1218,7 @@
 - [Codex 下一句预测：研究提示词与配置后移到 Pi](../cases/codex-pi-next-hint.md) — 作者称提取版本5的预测配置并实现 pi-next-hint，提示不自动发送。 **[未确认使用 REA · 待验证]**
 - [飞书：Codex + REA 分析客户端后实现双账号并行](../cases/feishu-dual-instance-codex-rea.md) — 研究飞书8.1.17的模块与单实例边界，在本机副本隔离数据目录。 **[REA · 待验证]**
 - [洛克输入法：研究 Typeless 后用苹果端侧能力做本地输入](../cases/rokoinput-apple-local-voice.md) — 作者报告 REA 辅助研究后制作 Roko Input，公开源码并强制端侧语音识别。 **[REA · 进行中]**
-- [ReaCut：研究剪映本地行为，制作独立视频编辑器](../cases/reacut-jianying-open-editor.md) — 公开研究、独立项目格式和导出验证，明确不承诺商业剪映完整对等。 **[REA · 进行中]**
+- [ReaCut：研究剪映本地行为，制作独立视频编辑器](../cases/reacut-jianying-open-editor.md) — 作者新增Mac上ChatGPT登录、Codex剪片与可编辑字幕、本地TTS说明；固定README列预览版本和侧栏门槛，旧研究与项目测试不等于独立复现或商业剪映完整对等。 **[REA · 进行中]**
 - [REA + archify：把分析材料整理成可交互架构图](../cases/rea-archify-diagrams.md) — 作者报告将逆向结果交给架构图 Skill，生成独立 HTML 图示。 **[REA · 相关项目]**
 - [macOS 备忘录：REA三栏重建转述与Little Moments的同目标演示介绍](../cases/apple-notes-rea-swiftui-rebuild.md) — 较早转述称重建三栏SwiftUI笔记交互；Little Moments另介绍用REA制作类似Mac Notes应用的尝试，未给结果，不证明同一实现或同步兼容。 **[REA · 待验证]**
 - [Nuke / Houdini / Gurobi：让 AI 配合 Ghidra 研究替代品的 idea](../cases/industrial-tools-ai-ghidra-rebuild-idea.md) — 建议AI／Ghidra研究高价创作与求解软件；新增Houdini有用子集、REA辅助发现工具的观点，仍无实施或物理等价测试。 **[其他 AI 逆向 · 进行中]**

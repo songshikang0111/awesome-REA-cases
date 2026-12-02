@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [沈月翎・敦煌幻梦：ChatGPT逆推参考图提示词，再作艺术改编](../cases/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues公开ChatGPT重建敦煌舞者参考图的详细提示词，并说明同会话微调与原创角色再诠释；不是找回原Prompt或定量还原。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](../cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
 - [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](../cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [reverse-any-video：将成片反推为可编辑工程的项目转述](../cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3181 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3186 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（625）
-- [硬件与设备互通](categories/hardware.md)（826）
-- [应用与客户端](categories/apps.md)（1312）
-- [算法与功能重建](categories/algorithms.md)（418）
+- [硬件与设备互通](categories/hardware.md)（828）
+- [应用与客户端](categories/apps.md)（1314）
+- [算法与功能重建](categories/algorithms.md)（419）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -654,6 +654,8 @@
 
 ### 硬件与设备互通
 
+- [Egate Atom 3x投影仪：Claude找固件校正服务，用11KB按钮保存房间角点](cases/claude-projector-keystone-room-shortcuts.md) — Abhishek Lakhani称Claude Code研究固件后找到原设置菜单的梯形校正服务，做两个房间快捷按钮，免root调用；没有代码或真机复测。 **[其他 AI 逆向 · 待验证]**
+- [不换智能手表：Gael Duval称用LLM辅助数小时蓝牙逆向修复](cases/gael-duval-llm-bluetooth-smartwatch-repair.md) — Gael Duval称以LLM辅助蓝牙逆向修好自用智能手表，避免购买替代品；没有型号、具体故障、协议记录或修复代码。 **[其他 AI 逆向 · 待验证]**
 - [工业零件修复：以GODTECH的DED业务为背景的AI扫描逆向idea](cases/godtech-ai-scan-ded-industrial-repair-idea.md) — 帖子在介绍GODTECH金属增材修复时，设想结合AI缺陷识别、三维扫描、逆向与自动加工；不是公司已实现该流程的证据。 **[未确认使用 REA · 待验证]**
 - [Satiator固件社区修补：artur设想把保护交给Claude研究](cases/satiator-claude-firmware-community-patch-idea.md) — artur在Satiator更新停滞的讨论中建议用Claude研究固件保护，让社区自己修补；没有保护机制、破解或固件测试。 **[其他 AI 逆向 · 待验证]**
 - [Bevel OS：Claude为ESP32-S3重建90年代风格桌面，不是运行Win95](cases/bevel-os-claude-esp32s3-win95-desktop.md) — 转述称Claude在S3上写Win95式桌面；固定文档明确为FreeRTOS上的原创90年代界面，0.7秒启动为项目测量，USB双设备与浏览器仍有限制。 **[其他 AI 逆向 · 相关项目]**
@@ -1483,6 +1485,8 @@
 
 ### 应用与客户端
 
+- [Devin接入Magpie的接口疑问：用户从插件说明读到Windsurf protobuf RPC](cases/devin-windsurf-connect-rpc-magpie-adapter-report.md) — lb7666读插件说明后称Devin通过逆向Windsurf API接入，列protobuf Connect RPC与服务地址变量，并建议检查Magpie各模型适配；没有调用验证。 **[未确认使用 REA · 相关项目]**
+- [flowmusic-cli：逆向Flow Music接口，供Antigravity调用音乐生成的转述](cases/flowmusic-cli-google-flow-music-agent-interface.md) — 雪瑜介绍flowmusic-cli以非官方底层接口把Flow Music歌曲生成、混音与分轨接入终端和Agent，并提示风控风险；未确认具体仓库与实跑。 **[未确认使用 REA · 相关项目]**
 - [社媒链接到可编辑帖子：唐东的Post to code产品预告](cases/social-post-to-code-agent-recreation-announcement.md) — 唐东预告以Codex、Claude Code等从参考链接重建图文与视频的产品；平台、Agent和模板数量均为预告，未验证发布与效果。 **[其他 AI 逆向 · 进行中]**
 - [ida-ttd：Claude辅助编写IDA时间旅行调试插件，回溯值与解包代码](cases/ida-ttd-claude-time-travel-debugger-plugin.md) — HullaBrian明确以Claude编写ida-ttd；固定README支持TTD记录前后调试、API与内存查询，作者只测自身用途，本合集未运行。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity关TUN即失联：Codex查日志定位language_server代理差异](cases/antigravity-codex-language-server-proxy-diagnosis.md) — 作者称Codex从日志定位Antigravity前后台代理设置差异，先做临时脚本，再由Antigravity改用户变量；属于黑箱诊断自述，不是通用修复保证。 **[其他 AI 逆向 · 待验证]**
@@ -2697,7 +2701,7 @@
 - [Codex 下一句预测：研究提示词与配置后移到 Pi](cases/codex-pi-next-hint.md) — 作者称提取版本5的预测配置并实现 pi-next-hint，提示不自动发送。 **[未确认使用 REA · 待验证]**
 - [飞书：Codex + REA 分析客户端后实现双账号并行](cases/feishu-dual-instance-codex-rea.md) — 研究飞书8.1.17的模块与单实例边界，在本机副本隔离数据目录。 **[REA · 待验证]**
 - [洛克输入法：研究 Typeless 后用苹果端侧能力做本地输入](cases/rokoinput-apple-local-voice.md) — 作者报告 REA 辅助研究后制作 Roko Input，公开源码并强制端侧语音识别。 **[REA · 进行中]**
-- [ReaCut：研究剪映本地行为，制作独立视频编辑器](cases/reacut-jianying-open-editor.md) — 公开研究、独立项目格式和导出验证，明确不承诺商业剪映完整对等。 **[REA · 进行中]**
+- [ReaCut：研究剪映本地行为，制作独立视频编辑器](cases/reacut-jianying-open-editor.md) — 作者新增Mac上ChatGPT登录、Codex剪片与可编辑字幕、本地TTS说明；固定README列预览版本和侧栏门槛，旧研究与项目测试不等于独立复现或商业剪映完整对等。 **[REA · 进行中]**
 - [REA + archify：把分析材料整理成可交互架构图](cases/rea-archify-diagrams.md) — 作者报告将逆向结果交给架构图 Skill，生成独立 HTML 图示。 **[REA · 相关项目]**
 - [macOS 备忘录：REA三栏重建转述与Little Moments的同目标演示介绍](cases/apple-notes-rea-swiftui-rebuild.md) — 较早转述称重建三栏SwiftUI笔记交互；Little Moments另介绍用REA制作类似Mac Notes应用的尝试，未给结果，不证明同一实现或同步兼容。 **[REA · 待验证]**
 - [Nuke / Houdini / Gurobi：让 AI 配合 Ghidra 研究替代品的 idea](cases/industrial-tools-ai-ghidra-rebuild-idea.md) — 建议AI／Ghidra研究高价创作与求解软件；新增Houdini有用子集、REA辅助发现工具的观点，仍无实施或物理等价测试。 **[其他 AI 逆向 · 进行中]**
@@ -2798,6 +2802,7 @@
 
 ### 算法与功能重建
 
+- [沈月翎・敦煌幻梦：ChatGPT逆推参考图提示词，再作艺术改编](cases/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues公开ChatGPT重建敦煌舞者参考图的详细提示词，并说明同会话微调与原创角色再诠释；不是找回原Prompt或定量还原。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
 - [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [reverse-any-video：将成片反推为可编辑工程的项目转述](cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**

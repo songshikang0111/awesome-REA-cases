@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3181 entries**, organized by use case, without a Top-N or popularity threshold.
+**3186 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (625)
-- [Hardware and interoperability](categories/en/hardware.md) (826)
-- [Applications and clients](categories/en/apps.md) (1312)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (418)
+- [Hardware and interoperability](categories/en/hardware.md) (828)
+- [Applications and clients](categories/en/apps.md) (1314)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (419)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -656,6 +656,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Egate Atom 3x: Claude finds the firmware keystone service for 11KB room shortcuts](cases/en/claude-projector-keystone-room-shortcuts.md) — Abhishek Lakhani credits Claude Code with finding the projector's settings-menu keystone service and making two room buttons that call it without root. Code and independent hardware tests are absent. **[Other AI-assisted work · Needs verification]**
+- [Keep the smartwatch: Gael Duval reports an LLM-assisted Bluetooth repair](cases/en/gael-duval-llm-bluetooth-smartwatch-repair.md) — Gael Duval says a few hours of LLM-assisted Bluetooth reversing repaired his smartwatch instead of replacing it. Model, fault, protocol logs and repair code are absent. **[Other AI-assisted work · Needs verification]**
 - [Industrial-part repair: an AI scanning and reverse-engineering idea framed by GODTECH's DED work](cases/en/godtech-ai-scan-ded-industrial-repair-idea.md) — A post on GODTECH's metal repair business proposes combining AI defect detection, 3D scanning, reverse engineering and automated machining. It does not establish an implemented company workflow. **[REA use unconfirmed · Needs verification]**
 - [Community patches for Satiator firmware: artur suggests asking Claude to investigate protection](cases/en/satiator-claude-firmware-community-patch-idea.md) — In a discussion about stalled Satiator updates, artur proposes using Claude on firmware protection so the community can patch it. No mechanism, crack or firmware test is supplied. **[Other AI-assisted work · Needs verification]**
 - [Bevel OS: Claude builds a 1990s-style desktop for ESP32-S3, not Windows 95](cases/en/bevel-os-claude-esp32s3-win95-desktop.md) — A roundup describes a Claude-built Win95-style S3 desktop. Pinned docs instead specify an original 1990s UI on FreeRTOS; 0.7-second boot is project-measured, with USB and browser limits. **[Other AI-assisted work · Related project]**
@@ -1485,6 +1487,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [A Devin/Magpie adapter question: a user reads about Windsurf protobuf RPC](cases/en/devin-windsurf-connect-rpc-magpie-adapter-report.md) — After reading plugin docs, lb7666 describes reverse-engineered Windsurf API access for Devin, naming protobuf Connect RPC and a server variable, and recommends checking Magpie adapters. No calls were verified. **[REA use unconfirmed · Related project]**
+- [flowmusic-cli: a report of reversed Flow Music interfaces for Antigravity music tasks](cases/en/flowmusic-cli-google-flow-music-agent-interface.md) — Xueyu describes unofficial Flow Music interfaces for terminal/agent song generation, remixing and stem splitting, with account-risk warnings. Repository identity and live operation are unconfirmed. **[REA use unconfirmed · Related project]**
 - [Social links to editable posts: Tang Dong's Post to code product announcement](cases/en/social-post-to-code-agent-recreation-announcement.md) — Tang Dong previews recreating reference images and videos with Codex, Claude Code and other agents. Platform, agent and template counts are announced, not verified capabilities. **[Other AI-assisted work · In progress]**
 - [ida-ttd: a Claude-written IDA time-travel plugin for value origins and unpacked code](cases/en/ida-ttd-claude-time-travel-debugger-plugin.md) — HullaBrian explicitly credits Claude for ida-ttd's code. Pinned docs support bidirectional trace debugging and API/memory queries; testing covers the maintainer's own uses, not a run here. **[Other AI-assisted work · Needs verification]**
 - [Antigravity fails without TUN: Codex reportedly diagnoses language-server proxy behavior](cases/en/antigravity-codex-language-server-proxy-diagnosis.md) — An author credits Codex with diagnosing different frontend/backend proxy behavior from logs. A temporary script was followed by Antigravity editing user variables; this is a black-box diagnosis account, not a universal fix. **[Other AI-assisted work · Needs verification]**
@@ -2699,7 +2703,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Codex next-input prediction recreated for Pi](cases/en/codex-pi-next-hint.md) — The author reports extracting version-5 prompts/configuration and adapting them as pi-next-hint, with a 30-second deadline and suggestions that never auto-send. **[REA use unconfirmed · Needs verification]**
 - [Feishu: a dual-account Mac client after Codex/REA research](cases/en/feishu-dual-instance-codex-rea.md) — The author reports isolating a second Feishu 8.1.17 copy's data and single-instance lock, with local signature and separation checks; timing and safety claims are not independently reproduced. **[REA · Needs verification]**
 - [Roko Input: Apple on-device dictation after Typeless research](cases/en/rokoinput-apple-local-voice.md) — The author credits REA research; public source uses Apple speech APIs, stops without on-device support, and retains plaintext history by default. Personal non-commercial license; not independently tested. **[REA · In progress]**
-- [ReaCut: an independent editor informed by Jianying research](cases/en/reacut-jianying-open-editor.md) — Public research separates observed app behavior from original implementation; project validation reports real exports and plugin tests while retaining signing, CI, host and platform limitations. **[REA · In progress]**
+- [ReaCut: an independent editor informed by Jianying research](cases/en/reacut-jianying-open-editor.md) — The author adds Mac ChatGPT sign-in, Codex trimming/editable subtitles and local TTS. Pinned docs specify preview versions and sidebar prerequisites; earlier research and project tests are not independent reproduction or full CapCut parity. **[REA · In progress]**
 - [REA and archify: interactive architecture diagrams](cases/en/rea-archify-diagrams.md) — An author describes converting REA findings into typed diagram data and interactive HTML using archify; unnamed targets and diagram output do not establish a successful app rebuild. **[REA · Related project]**
 - [macOS Notes: a reported three-pane REA rebuild and Little Moments's same-target demo introduction](cases/en/apple-notes-rea-swiftui-rebuild.md) — An earlier account describes three-pane SwiftUI note interactions. Little Moments separately introduces an REA-assisted Mac Notes-like app attempt without results, not proof of the same implementation or sync compatibility. **[REA · Needs verification]**
 - [Nuke, Houdini and Gurobi: an AI/Ghidra replacement idea](cases/en/industrial-tools-ai-ghidra-rebuild-idea.md) — An AI/Ghidra idea targets costly creative and optimization tools. A later Houdini proposal favors useful subsets and REA-assisted tool discovery, still without implementation or physics-equivalence tests. **[Other AI-assisted work · In progress]**
@@ -2800,6 +2804,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Shen Yueling's Dunhuang dream: infer a reference-image prompt with ChatGPT, then reinterpret it](cases/en/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues publishes a detailed ChatGPT prompt for a Dunhuang dancer reference, describing same-chat refinements and an original-character reinterpretation, not recovered original prompts or measured fidelity. **[Other AI-assisted work · Needs verification]**
 - [Reference footage to a new video: a Gemini Hydrogen breakdown and Omni Flash remake account](cases/en/gemini-hydrogen-omni-reference-video-reconstruction.md) — A post says Gemini 4 Hydrogen analyzes shots, action timing and prompts before calling Omni 1.2 Flash for generation. Comparable inputs and outputs are absent. **[Other AI-assisted work · Needs verification]**
 - [optics-agent-skills: Claude/Codex analyze Zemax lenses and diagnose differences across engines](cases/en/optical-skills-codex-claude-dual-engine-lens-analysis.md) — Optical skills connect agents to Zemax prescription analysis, inverse design and dual-engine diagnosis. Pinned docs detail Cooke glass-catalog differences and Hubble focal-length comparisons, not physical lens recovery or manufacturing validation. **[Other AI-assisted work · Related project]**
 - [reverse-any-video: a report of reconstructing finished footage as an editable project](cases/en/reverse-any-video-editable-project-report.md) — A post describes reverse-any-video rebuilding footage as editable projects with frame comparisons, for ad analysis and reuse. Code and actual comparison results are absent. **[REA use unconfirmed · Needs verification]**
