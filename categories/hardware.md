@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [工业零件修复：以GODTECH的DED业务为背景的AI扫描逆向idea](../cases/godtech-ai-scan-ded-industrial-repair-idea.md) — 帖子在介绍GODTECH金属增材修复时，设想结合AI缺陷识别、三维扫描、逆向与自动加工；不是公司已实现该流程的证据。 **[未确认使用 REA · 待验证]**
+- [Satiator固件社区修补：artur设想把保护交给Claude研究](../cases/satiator-claude-firmware-community-patch-idea.md) — artur在Satiator更新停滞的讨论中建议用Claude研究固件保护，让社区自己修补；没有保护机制、破解或固件测试。 **[其他 AI 逆向 · 待验证]**
 - [Bevel OS：Claude为ESP32-S3重建90年代风格桌面，不是运行Win95](../cases/bevel-os-claude-esp32s3-win95-desktop.md) — 转述称Claude在S3上写Win95式桌面；固定文档明确为FreeRTOS上的原创90年代界面，0.7秒启动为项目测量，USB双设备与浏览器仍有限制。 **[其他 AI 逆向 · 相关项目]**
 - [ESP32-OS：Claude参与Rust重建KolibriOS系统接口，原C程序重编译到P4](../cases/esp32-os-claude-rust-kolibrios-syscalls.md) — ESP32-OS以Rust重新实现KolibriOS系统函数而非模拟x86，项目称原C程序可重编译到RISC-V；文档列板级数据，也保留共享地址空间与固件许可疑问。 **[其他 AI 逆向 · 待验证]**
 - [BMDS：Claude参与P4类DOS桌面，文档否定程序间内存隔离说法](../cases/bmds-claude-esp32p4-dos-desktop.md) — BMDS把Olimex P4做成带Shell、SSH和软件包的类DOS电脑。转述称有内存保护，但固定README明确共享地址空间，坏程序仍能拖垮整机。 **[其他 AI 逆向 · 相关项目]**

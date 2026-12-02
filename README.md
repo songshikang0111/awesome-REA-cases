@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3171 cases & projects
+# 3181 cases & projects
 
-**Latest case source update:** December 2, 2026, 11:39 · **Last maintained:** December 2, 2026, 12:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 2, 2026, 15:58 · **Last maintained:** December 2, 2026, 16:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display, read rejected tapes—or rebuild an OS interface for a microcontroller. Concrete methods matter more than sweeping claims; dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, reopen a display, read rejected tapes—or learn why a Rust migration got slower. Concrete methods matter more than sweeping claims; dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
@@ -32,8 +32,8 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[DC2000 tapes: read what the drive rejects](cases/en/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28` author article, updated `2026-11-29`; `2026-12-01` retelling — Dmitry Brant credits **Claude with ROM analysis and unfamiliar flux decoding**, using a **$5 analyzer** and head sweeps. He reports complete recovery of his tapes, not every damaged cartridge; only Colorado 250 was tested. Article read, hardware and scripts not run here. `Unverified here`
 7. **[OpenFF3 Enhanced: change how Final Fantasy III plays](cases/en/openff3-enhanced-claude-final-fantasy3-native-port.md)** · `2026-11-30` v1.0.0 release and pinned docs — ausnick2001 credits **Claude for much coding and debugging on top of Zerratar's OpenFF decompilation**. Individual-turn battles, adjustable UI and Steam-save importing are project features; v1.0.0 adds health bars and weakness cues. Own game required; GOG is untested, Linux experimental and save conversion may mismatch fields. Not run here. `Unverified here`
 8. **[Luigi's Mansion 2 HD: a Windows rebuild from your own files](cases/en/lm2-recomp-claude-luigis-mansion2-hd-windows.md)** · `2026-11-29` report and pinned docs — The developer credits **Claude Code with almost all programming and reversing**, under human direction and review. Story and solo ScareScraper are project-reported playable; 360 fps and 8K are settings, not benchmarks. Multiplayer and non-Windows platforms remain untested or unavailable. Not built here. `Beta`
-9. **[ESP32-OS: rebuild the interface, not the x86 CPU](cases/en/esp32-os-claude-rust-kolibrios-syscalls.md)** · `2026-12-02` report; `2026-11-30` pinned docs (Beijing time) — **Claude-assisted Rust reimplementation of KolibriOS system functions** lets original C programs be recompiled for RISC-V. Project docs report **3.5-second startup** on one P4 touch board, not universal compatibility. Programs share an address space; firmware distribution licensing remains unresolved. Docs read, not flashed here. `Unverified here`
-10. **[reMarkable 2: landscape without a keyboard](cases/en/alihesari-remarkable2-claude-landscape-patch.md)** · `2026-12-01` author report and pinned README — Ali Hesari credits **Claude Code with a two-instruction, seven-byte orientation patch**, avoiding the fake-keyboard approach that hid the on-screen keyboard. Docs list firmware **3.29.1.0** testing; 180° is untested and updates restore stock behavior. Not flashed here. `Unverified here`
+9. **[rust-anything: preserve behavior before chasing speed](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-12-02` account; `2026-11-30` v5.1.0 release — **Record old answers, then constrain agent-written Rust.** The new account explains batching gains and a withdrawn Java speedup: an uncovered Unicode mismatch and a fairer test favoring Java. Release checked; performance and **514 json-server cases** not rerun here. `Unverified here`
+10. **[ida-ttd: travel backward to a buffer's writer](cases/en/ida-ttd-claude-time-travel-debugger-plugin.md)** · `2026-12-02` introduction; `2026-11-30` pinned README — HullaBrian explicitly credits **Claude for the plugin's code**. Bring TTD recordings into IDA to trace values, query API calls and find unpacked code; Sogen traces can branch. Requires **Windows x64 / IDA 9.5**; testing covers the maintainer's uses, not a run here. `Unverified here`
 
 ## Classic cases
 
@@ -51,9 +51,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **623** |
-| [Hardware & interoperability](categories/en/hardware.md) | **824** |
-| [Applications & clients](categories/en/apps.md) | **1306** |
+| [Games & preservation](categories/en/games.md) | **625** |
+| [Hardware & interoperability](categories/en/hardware.md) | **826** |
+| [Applications & clients](categories/en/apps.md) | **1312** |
 | [Algorithms & feature recovery](categories/en/algorithms.md) | **418** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)

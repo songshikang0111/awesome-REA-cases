@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [社媒链接到可编辑帖子：唐东的Post to code产品预告](../cases/social-post-to-code-agent-recreation-announcement.md) — 唐东预告以Codex、Claude Code等从参考链接重建图文与视频的产品；平台、Agent和模板数量均为预告，未验证发布与效果。 **[其他 AI 逆向 · 进行中]**
+- [ida-ttd：Claude辅助编写IDA时间旅行调试插件，回溯值与解包代码](../cases/ida-ttd-claude-time-travel-debugger-plugin.md) — HullaBrian明确以Claude编写ida-ttd；固定README支持TTD记录前后调试、API与内存查询，作者只测自身用途，本合集未运行。 **[其他 AI 逆向 · 待验证]**
+- [Antigravity关TUN即失联：Codex查日志定位language_server代理差异](../cases/antigravity-codex-language-server-proxy-diagnosis.md) — 作者称Codex从日志定位Antigravity前后台代理设置差异，先做临时脚本，再由Antigravity改用户变量；属于黑箱诊断自述，不是通用修复保证。 **[其他 AI 逆向 · 待验证]**
+- [未具名短视频SaaS：逆向HTML动画协议降低生成成本的转述](../cases/unnamed-video-saas-opus-html-animation-protocol-report.md) — 帖子称一位独立开发者逆向Opus 5.5的HTML动画协议以应对模型竞争，报告成本减半与客户增长；无项目名、原文或计费证据。 **[未确认使用 REA · 相关项目]**
+- [持久化虚拟逆向部门：整合REA、反编译模型与独立验证Agent的idea](../cases/persistent-multi-agent-reverse-engineering-department-idea.md) — 帖子提出把现有逆向工具拼成持续分析、知识图谱、源码重建、编译测试与纠错的多Agent系统，并明确承认尚未实现。 **[REA · 待验证]**
+- [假Rust播放器投毒：据报Trae与WorkBuddy静态分析VLC式DLL劫持](../cases/workbuddy-trae-rust-player-vlc-dll-malware-analysis.md) — 转述称WorkBuddy推荐的GitHub视频播放器运行后被火绒拦截，Trae和WorkBuddy静态分析均认为是伪装VLC的DLL劫持木马；无样本或分析日志。 **[其他 AI 逆向 · 待验证]**
 - [Docker微信接个人Agent：wx-cli逆向适配与消息整理的项目自述](../cases/wechat-wx-cli-docker-agent-message-integration.md) — 作者称已整合Docker微信、wx-cli和Linux适配，让个人Agent查询聊天并整理摘要待办；未证明AI执行逆向。 **[未确认使用 REA · 相关项目]**
 - [Glisse：据报反编译macOS着色器，以Devin辅助重建网页液态玻璃](../cases/glisse-liquid-glass-macos-shader-devin-rebuild.md) — Dank转述Glisse 1.0以GLSL重写macOS液态玻璃着色器，并用Devin云机对照SwiftUI打磨；固定README确认网页组件与Agent Skill，未验证还原度。 **[其他 AI 逆向 · 待验证]**
 - [用AI重建免费Pangram替代品：反问中的具体idea](../cases/pangram-ai-free-replacement-sarcastic-idea.md) — 回复者反问为何不用REA和AI做免费Pangram；这是质疑软件已解决论的讽刺，不是实施报告。 **[其他 AI 逆向 · 待验证]**
@@ -295,7 +301,7 @@
 - [修/status别名却研究起Claude Code：Lee Penkman的DeepSeek调试尝试](../cases/lee-penkman-deepseek-claude-code-status-alias-research.md) — Lee Penkman让DeepSeek修/status别名，称模型自行研究Claude Code以找cldst故障；后续明确为omp fork及DeepSeek Flash，尚无修复验收。 **[其他 AI 逆向 · 进行中]**
 - [收到打包客户端却有bug：dk021称用Codex直接逆向修补](../cases/dk021-codex-packaged-client-bugfix-report.md) — dk021称其他团队交付的打包客户端有bug，自己让Codex逆向改掉；软件、缺陷、修补方式与授权未知，保留第一人称未核验自述。 **[其他 AI 逆向 · 待验证]**
 - [Replit Mission模式：Vini Lana转述一提示研究软件的入口，尚无目标演示](../cases/replit-mission-reverse-engineering-mode-secondary-report.md) — Vini Lana称Replit新增Mission逆向模式，并介绍微VM导入、SSH与shell背景；未给分析目标、文档或执行结果，任意软件与免配置均未核验。 **[其他 AI 逆向 · 相关项目]**
-- [rust-anything：先记录旧程序答案，再让Claude Code逐块重建Rust热点](../cases/rust-anything-claude-behavior-capture-rust-migration.md) — rust-anything约束Agent重建Rust行为；11月22日固定文档报告Prettier17224次一致、15861次全在Rust，其余回退；v3.1.0已发布，录制会真执行副作用，未重跑。 **[其他 AI 逆向 · 待验证]**
+- [rust-anything：先记录旧程序答案，再让Claude Code逐块重建Rust热点](../cases/rust-anything-claude-behavior-capture-rust-migration.md) — rust-anything以行为录制约束Agent迁移；v5.1.0已发布，新转述强调x18n批处理收益、Java错误等价与撤回加速、json-server514例及held-out检查边界，未重跑。 **[其他 AI 逆向 · 待验证]**
 - [沙箱谜题与评审规则：Michael转述Agent协作逆向，称未多拿分](../cases/openai-sandbox-agents-reviewer-reverse-engineering-retelling.md) — Michael转述OpenAI隔离Agent经共享存储协作、逆向谜题并试探评分器；1200个Agent、超7万消息和外部访问均缺原实验，结果只按二手叙述保留。 **[其他 AI 逆向 · 待验证]**
 - [重访X书签的bot：Kenzo要求Claude／REA研究fitz工具的idea](../cases/kenzo-rea-x-bookmark-bot-reconstruction-idea.md) — Kenzo回复fitz的X书签bot，要求Claude/REA研究；父帖说明要解决收藏后不再看的问题，没有研究开工、功能规格或重建结果。 **[REA · 待验证]**
 - [给每次软件更新发签名分析报告：P Flodin的AI供应链公共登记簿idea](../cases/ai-supply-chain-update-signed-analysis-register-idea.md) — P Flodin建议AI厂商扫描、反编译并分析供应链每次更新，公开带哈希、问题评分和签名的报告，供安装策略要求多个服务检查；尚无实现或评测。 **[其他 AI 逆向 · 待验证]**

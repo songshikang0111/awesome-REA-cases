@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3171 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3181 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（623）
-- [硬件与设备互通](categories/hardware.md)（824）
-- [应用与客户端](categories/apps.md)（1306）
+- [游戏与游戏保存](categories/games.md)（625）
+- [硬件与设备互通](categories/hardware.md)（826）
+- [应用与客户端](categories/apps.md)（1312）
 - [算法与功能重建](categories/algorithms.md)（418）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [FC Space Harrier街机化：用Codex画Godarni，再人工重绘第三关Boss](cases/famicom-space-harrier-arcade-codex-godarni-mod.md) — 作者报告将FC版Space Harrier第三关Boss从IDA群改成Godarni；Codex仅明确用于参考图，作者说不会原样使用。 **[其他 AI 逆向 · 进行中]**
+- [FFXIII民间PC反编译版：回复者转述，明确不确定AI参与](cases/ffxiii-fan-pc-decompilation-uncertain-ai-report.md) — アレック回复FFXIII讨论，称有民间PC反编译与分辨率、帧率和难度扩展，但自己不确定是否用了AI；未取得项目身份与代码。 **[未确认使用 REA · 待验证]**
 - [未具名游戏引擎：AStarsDiary称正用Claude逆向](cases/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary简述正在用Claude逆向一个游戏引擎，没有给名称、技术步骤或已完成结果。 **[其他 AI 逆向 · 进行中]**
 - [旧DOS游戏到Windows：Damian Gray称Claude帮写C++库并重定向IO](cases/damian-gray-claude-dos-windows-io-library.md) — Damian Gray报告用Claude构建反编译DOS二进制、重定向IO再重编译Windows的C++库，称试过数个Apogee与id旧作；无具名游戏和日志。 **[其他 AI 逆向 · 待验证]**
 - [PS5 14.xx的kstuff与PKG适配：给Claude的移植愿望](cases/claude-ps5-14xx-kstuff-pkg-port-idea.md) — 回复者请求Claude让kstuff与PKG在PS5 14.xx固件工作，未报告研究、代码或可运行结果。 **[其他 AI 逆向 · 待验证]**
@@ -652,6 +654,8 @@
 
 ### 硬件与设备互通
 
+- [工业零件修复：以GODTECH的DED业务为背景的AI扫描逆向idea](cases/godtech-ai-scan-ded-industrial-repair-idea.md) — 帖子在介绍GODTECH金属增材修复时，设想结合AI缺陷识别、三维扫描、逆向与自动加工；不是公司已实现该流程的证据。 **[未确认使用 REA · 待验证]**
+- [Satiator固件社区修补：artur设想把保护交给Claude研究](cases/satiator-claude-firmware-community-patch-idea.md) — artur在Satiator更新停滞的讨论中建议用Claude研究固件保护，让社区自己修补；没有保护机制、破解或固件测试。 **[其他 AI 逆向 · 待验证]**
 - [Bevel OS：Claude为ESP32-S3重建90年代风格桌面，不是运行Win95](cases/bevel-os-claude-esp32s3-win95-desktop.md) — 转述称Claude在S3上写Win95式桌面；固定文档明确为FreeRTOS上的原创90年代界面，0.7秒启动为项目测量，USB双设备与浏览器仍有限制。 **[其他 AI 逆向 · 相关项目]**
 - [ESP32-OS：Claude参与Rust重建KolibriOS系统接口，原C程序重编译到P4](cases/esp32-os-claude-rust-kolibrios-syscalls.md) — ESP32-OS以Rust重新实现KolibriOS系统函数而非模拟x86，项目称原C程序可重编译到RISC-V；文档列板级数据，也保留共享地址空间与固件许可疑问。 **[其他 AI 逆向 · 待验证]**
 - [BMDS：Claude参与P4类DOS桌面，文档否定程序间内存隔离说法](cases/bmds-claude-esp32p4-dos-desktop.md) — BMDS把Olimex P4做成带Shell、SSH和软件包的类DOS电脑。转述称有内存保护，但固定README明确共享地址空间，坏程序仍能拖垮整机。 **[其他 AI 逆向 · 相关项目]**
@@ -1479,6 +1483,12 @@
 
 ### 应用与客户端
 
+- [社媒链接到可编辑帖子：唐东的Post to code产品预告](cases/social-post-to-code-agent-recreation-announcement.md) — 唐东预告以Codex、Claude Code等从参考链接重建图文与视频的产品；平台、Agent和模板数量均为预告，未验证发布与效果。 **[其他 AI 逆向 · 进行中]**
+- [ida-ttd：Claude辅助编写IDA时间旅行调试插件，回溯值与解包代码](cases/ida-ttd-claude-time-travel-debugger-plugin.md) — HullaBrian明确以Claude编写ida-ttd；固定README支持TTD记录前后调试、API与内存查询，作者只测自身用途，本合集未运行。 **[其他 AI 逆向 · 待验证]**
+- [Antigravity关TUN即失联：Codex查日志定位language_server代理差异](cases/antigravity-codex-language-server-proxy-diagnosis.md) — 作者称Codex从日志定位Antigravity前后台代理设置差异，先做临时脚本，再由Antigravity改用户变量；属于黑箱诊断自述，不是通用修复保证。 **[其他 AI 逆向 · 待验证]**
+- [未具名短视频SaaS：逆向HTML动画协议降低生成成本的转述](cases/unnamed-video-saas-opus-html-animation-protocol-report.md) — 帖子称一位独立开发者逆向Opus 5.5的HTML动画协议以应对模型竞争，报告成本减半与客户增长；无项目名、原文或计费证据。 **[未确认使用 REA · 相关项目]**
+- [持久化虚拟逆向部门：整合REA、反编译模型与独立验证Agent的idea](cases/persistent-multi-agent-reverse-engineering-department-idea.md) — 帖子提出把现有逆向工具拼成持续分析、知识图谱、源码重建、编译测试与纠错的多Agent系统，并明确承认尚未实现。 **[REA · 待验证]**
+- [假Rust播放器投毒：据报Trae与WorkBuddy静态分析VLC式DLL劫持](cases/workbuddy-trae-rust-player-vlc-dll-malware-analysis.md) — 转述称WorkBuddy推荐的GitHub视频播放器运行后被火绒拦截，Trae和WorkBuddy静态分析均认为是伪装VLC的DLL劫持木马；无样本或分析日志。 **[其他 AI 逆向 · 待验证]**
 - [Docker微信接个人Agent：wx-cli逆向适配与消息整理的项目自述](cases/wechat-wx-cli-docker-agent-message-integration.md) — 作者称已整合Docker微信、wx-cli和Linux适配，让个人Agent查询聊天并整理摘要待办；未证明AI执行逆向。 **[未确认使用 REA · 相关项目]**
 - [Glisse：据报反编译macOS着色器，以Devin辅助重建网页液态玻璃](cases/glisse-liquid-glass-macos-shader-devin-rebuild.md) — Dank转述Glisse 1.0以GLSL重写macOS液态玻璃着色器，并用Devin云机对照SwiftUI打磨；固定README确认网页组件与Agent Skill，未验证还原度。 **[其他 AI 逆向 · 待验证]**
 - [用AI重建免费Pangram替代品：反问中的具体idea](cases/pangram-ai-free-replacement-sarcastic-idea.md) — 回复者反问为何不用REA和AI做免费Pangram；这是质疑软件已解决论的讽刺，不是实施报告。 **[其他 AI 逆向 · 待验证]**
@@ -1772,7 +1782,7 @@
 - [修/status别名却研究起Claude Code：Lee Penkman的DeepSeek调试尝试](cases/lee-penkman-deepseek-claude-code-status-alias-research.md) — Lee Penkman让DeepSeek修/status别名，称模型自行研究Claude Code以找cldst故障；后续明确为omp fork及DeepSeek Flash，尚无修复验收。 **[其他 AI 逆向 · 进行中]**
 - [收到打包客户端却有bug：dk021称用Codex直接逆向修补](cases/dk021-codex-packaged-client-bugfix-report.md) — dk021称其他团队交付的打包客户端有bug，自己让Codex逆向改掉；软件、缺陷、修补方式与授权未知，保留第一人称未核验自述。 **[其他 AI 逆向 · 待验证]**
 - [Replit Mission模式：Vini Lana转述一提示研究软件的入口，尚无目标演示](cases/replit-mission-reverse-engineering-mode-secondary-report.md) — Vini Lana称Replit新增Mission逆向模式，并介绍微VM导入、SSH与shell背景；未给分析目标、文档或执行结果，任意软件与免配置均未核验。 **[其他 AI 逆向 · 相关项目]**
-- [rust-anything：先记录旧程序答案，再让Claude Code逐块重建Rust热点](cases/rust-anything-claude-behavior-capture-rust-migration.md) — rust-anything约束Agent重建Rust行为；11月22日固定文档报告Prettier17224次一致、15861次全在Rust，其余回退；v3.1.0已发布，录制会真执行副作用，未重跑。 **[其他 AI 逆向 · 待验证]**
+- [rust-anything：先记录旧程序答案，再让Claude Code逐块重建Rust热点](cases/rust-anything-claude-behavior-capture-rust-migration.md) — rust-anything以行为录制约束Agent迁移；v5.1.0已发布，新转述强调x18n批处理收益、Java错误等价与撤回加速、json-server514例及held-out检查边界，未重跑。 **[其他 AI 逆向 · 待验证]**
 - [沙箱谜题与评审规则：Michael转述Agent协作逆向，称未多拿分](cases/openai-sandbox-agents-reviewer-reverse-engineering-retelling.md) — Michael转述OpenAI隔离Agent经共享存储协作、逆向谜题并试探评分器；1200个Agent、超7万消息和外部访问均缺原实验，结果只按二手叙述保留。 **[其他 AI 逆向 · 待验证]**
 - [重访X书签的bot：Kenzo要求Claude／REA研究fitz工具的idea](cases/kenzo-rea-x-bookmark-bot-reconstruction-idea.md) — Kenzo回复fitz的X书签bot，要求Claude/REA研究；父帖说明要解决收藏后不再看的问题，没有研究开工、功能规格或重建结果。 **[REA · 待验证]**
 - [给每次软件更新发签名分析报告：P Flodin的AI供应链公共登记簿idea](cases/ai-supply-chain-update-signed-analysis-register-idea.md) — P Flodin建议AI厂商扫描、反编译并分析供应链每次更新，公开带哈希、问题评分和签名的报告，供安装策略要求多个服务检查；尚无实现或评测。 **[其他 AI 逆向 · 待验证]**

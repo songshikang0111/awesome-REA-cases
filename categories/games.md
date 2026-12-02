@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [FC Space Harrier街机化：用Codex画Godarni，再人工重绘第三关Boss](../cases/famicom-space-harrier-arcade-codex-godarni-mod.md) — 作者报告将FC版Space Harrier第三关Boss从IDA群改成Godarni；Codex仅明确用于参考图，作者说不会原样使用。 **[其他 AI 逆向 · 进行中]**
+- [FFXIII民间PC反编译版：回复者转述，明确不确定AI参与](../cases/ffxiii-fan-pc-decompilation-uncertain-ai-report.md) — アレック回复FFXIII讨论，称有民间PC反编译与分辨率、帧率和难度扩展，但自己不确定是否用了AI；未取得项目身份与代码。 **[未确认使用 REA · 待验证]**
 - [未具名游戏引擎：AStarsDiary称正用Claude逆向](../cases/unnamed-game-engine-claude-reversing-report.md) — AStarsDiary简述正在用Claude逆向一个游戏引擎，没有给名称、技术步骤或已完成结果。 **[其他 AI 逆向 · 进行中]**
 - [旧DOS游戏到Windows：Damian Gray称Claude帮写C++库并重定向IO](../cases/damian-gray-claude-dos-windows-io-library.md) — Damian Gray报告用Claude构建反编译DOS二进制、重定向IO再重编译Windows的C++库，称试过数个Apogee与id旧作；无具名游戏和日志。 **[其他 AI 逆向 · 待验证]**
 - [PS5 14.xx的kstuff与PKG适配：给Claude的移植愿望](../cases/claude-ps5-14xx-kstuff-pkg-port-idea.md) — 回复者请求Claude让kstuff与PKG在PS5 14.xx固件工作，未报告研究、代码或可运行结果。 **[其他 AI 逆向 · 待验证]**
