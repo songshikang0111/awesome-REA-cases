@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3219 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3231 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（631）
-- [硬件与设备互通](categories/hardware.md)（838）
-- [应用与客户端](categories/apps.md)（1325）
-- [算法与功能重建](categories/algorithms.md)（425）
+- [游戏与游戏保存](categories/games.md)（633）
+- [硬件与设备互通](categories/hardware.md)（839）
+- [应用与客户端](categories/apps.md)（1332）
+- [算法与功能重建](categories/algorithms.md)（427）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
+- [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
 - [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
 - [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
@@ -660,6 +662,7 @@
 
 ### 硬件与设备互通
 
+- [买设备交Claude研究固件去云：lutfijd的未具名设备idea](cases/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd建议购买设备，让Claude逆向固件以移除云依赖；未核设备型号，没有固件分析或离线运行结果。 **[其他 AI 逆向 · 待验证]**
 - [PhysDesignBench：把Agent物理设计重新构建仿真，而非只看输出图](cases/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani介绍11种模型Agent设置、10项重实现与16项开放物理设计测试；作者串称最佳Astra达标19.2%，未核原始评测。 **[其他 AI 逆向 · 分析测试]**
 - [Pebble Index 01接MeDB：elsirion称Agent逆向原App，实现戒指提问与耳机回复](cases/elsirion-pebble-index01-agent-medb-integration.md) — elsirion称刚拿到Index01，Agent已通过逆向原应用接入自建MeDB，路上用戒指说话、耳机听回复；没有协议或代码。 **[其他 AI 逆向 · 待验证]**
 - [畅呼吸旧设备兼容：锄禾哥称AI帮助App装上64位手机并升级固件](cases/dev-china-ai-smartisan-air-app-64bit-firmware-upgrade.md) — 锄禾哥将畅呼吸App可在64位手机安装及固件5.0到6.0升级归功AI；未说明是寻找新版、改包还是重建。 **[其他 AI 逆向 · 待验证]**
@@ -1501,6 +1504,13 @@
 
 ### 应用与客户端
 
+- [摆脱冥想计时器广告：Wired文章译文中的AI自制iOS替代品](cases/wired-ai-meditation-timer-reimplementation-report.md) — 一篇Wired文章的中文转贴称，原文作者不懂Swift却借AI重做常用冥想计时器；仅为个人替代品自述，没有应用名或行为对照。 **[其他 AI 逆向 · 待验证]**
+- [细化网络访问拦截：Wired译文作者称让AI另起SelfControl版本](cases/wired-ai-selfcontrol-network-filter-fork-report.md) — Wired中文转贴中的原文作者称机器基于SelfControl代码另做版本，以更细地控制网络访问；未取得分支、规则或测试。 **[其他 AI 逆向 · 待验证]**
+- [担心剪贴板外泄：Wired译文作者称AI逆向后做可自审替代品](cases/wired-ai-clipboard-manager-audit-rebuild-report.md) — Wired译文中的作者因不确定剪贴板管理器是否外泄，称让机器逆向并重建，便于自行检查安全行为；不等于查证原软件窃取数据。 **[其他 AI 逆向 · 待验证]**
+- [C#文件比较工具转Rust却变慢：REA使用者报告Fable先承诺后改口](cases/rea-csharp-file-comparison-rust-rewrite-slower-report.md) — ヤーマン称REA分析C#工具、Fable设计Rust加.NET Framework前端，结果比原版慢；模型再分析称原版已到理论上限，但无跑分证明。 **[REA · 分析测试]**
+- [Claude搜索是谁提供的：Yua贴Opus更正Brave旧归因，Haiku仍非官方确认](cases/opus-claude-search-index-haiku-attribution-correction-report.md) — Yua借Opus研究Claude搜索与摘要链路，引用standard/extended结果差异并纠正旧知识；新索引和Haiku归因仍未获官方与独立实测确认。 **[其他 AI 逆向 · 分析测试]**
+- [聊天机器人改求职助手：Teo称收集岗位并用CV填写表单](cases/day15-chatbot-job-leads-cv-form-rework-report.md) — Teo在90天挑战第15天称重做自己的普通聊天机器人以找岗位、填申请表，并首次用Claude；没有来源、代码或实际投递证明。 **[未确认使用 REA · 进行中]**
+- [Manychat到Claude私信回复：Tom的REA与Meta API互通idea](cases/manychat-rea-meta-api-claude-dm-automation-idea.md) — Tom建议通过GitHub仓库研究Manychat，再经Meta API接Claude自动回私信；未给仓库或实施结果，不等同于已知OpenSetter实现。 **[REA · 待验证]**
 - [Snowball Desktop：为分析师与Agent整合反编译、调试与仿真的工作台](cases/snowball-desktop-agent-binary-analysis-workbench.md) — Snowball团队扩大Apple silicon Mac邀请测试，称自带Agent及Claude Code等可共用二进制工作台，也可接本地模型；未独立试用。 **[其他 AI 逆向 · 进行中]**
 - [Fo原生Mac客户端：Samarth由网页哈希函数转向APK，Beam分析后Claude写Swift](cases/samarth-fo-android-api-swift-mac-client.md) — Samarth称从Fo Android应用提接口，再交Claude做Swift客户端，提供实时语音、快捷输入与不切HFP的耳机输出；未取得源码或复测。 **[其他 AI 逆向 · 待验证]**
 - [动态网站拆解教程：DeepSeek Harness配REA，低缓存成本不等于免费复刻](cases/deepseek-v41-flash-rea-dynamic-website-tutorial.md) — 作者称发布DeepSeek-V4.1-Flash与REA的复杂动态网站实操视频，强调输入缓存低价；目标、账单与交互对照缺失。 **[REA · 待验证]**
@@ -2829,6 +2839,8 @@
 
 ### 算法与功能重建
 
+- [同片换主角：星砚用rea-video对照Grok与即梦，2.0多次失败](cases/rea-video-grok-seedance-character-replacement-comparison.md) — 星砚AI手记称用rea-video拆同一参考片，给Grok与即梦相同提示词；2.0混用新旧主角，2.5仅一次样片被评价尚可。 **[REA · 分析测试]**
+- [PenGPT：从扫描字迹反推笔触，用Claude与InkSight拟合手写风格](cases/pengpt-inksight-static-handwriting-stroke-reconstruction.md) — lifcc介绍Sam Greydanus的PenGPT；固定文档确认照片经Claude读词、InkSight追踪再拟合风格，但数据未公开，笔触重建不是找回真实历史笔顺。 **[其他 AI 逆向 · 分析测试]**
 - [Windows内核子系统多大：Artem Baranov用LLM写IDA与Ghidra统计脚本](cases/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov称LLM编写Python脚本，在IDA和Ghidra中计算Windows内核子系统大小，供博客使用；没有数字结果或工时。 **[其他 AI 逆向 · 待验证]**
 - [逆向Claude分词器再利用：16384词表与shift／caps服务异构多模态](cases/magikarp-claude-tokenizer-multimodal-16384-adaptation.md) — 作者称改用magikarp_tokens逆向的Claude分词器、缩为16384词表，利用大小写标记支持异构模态；未核分词代码或恢复一致性。 **[未确认使用 REA · 相关项目]**
 - [参考频道到scriptrules.md：George Clicks的Claude视频结构研究教程转编](cases/george-clicks-claude-reference-channel-script-rules.md) — S1哥转编教程：Claude经VidIQ研究热门视频文字稿的钩子、段落与转折，保存写作规则，再配原创风格和Remotion；收入未核。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](../cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
+- [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](../cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
 - [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
 - [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](../cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](../cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**

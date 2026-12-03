@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [同片换主角：星砚用rea-video对照Grok与即梦，2.0多次失败](../cases/rea-video-grok-seedance-character-replacement-comparison.md) — 星砚AI手记称用rea-video拆同一参考片，给Grok与即梦相同提示词；2.0混用新旧主角，2.5仅一次样片被评价尚可。 **[REA · 分析测试]**
+- [PenGPT：从扫描字迹反推笔触，用Claude与InkSight拟合手写风格](../cases/pengpt-inksight-static-handwriting-stroke-reconstruction.md) — lifcc介绍Sam Greydanus的PenGPT；固定文档确认照片经Claude读词、InkSight追踪再拟合风格，但数据未公开，笔触重建不是找回真实历史笔顺。 **[其他 AI 逆向 · 分析测试]**
 - [Windows内核子系统多大：Artem Baranov用LLM写IDA与Ghidra统计脚本](../cases/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov称LLM编写Python脚本，在IDA和Ghidra中计算Windows内核子系统大小，供博客使用；没有数字结果或工时。 **[其他 AI 逆向 · 待验证]**
 - [逆向Claude分词器再利用：16384词表与shift／caps服务异构多模态](../cases/magikarp-claude-tokenizer-multimodal-16384-adaptation.md) — 作者称改用magikarp_tokens逆向的Claude分词器、缩为16384词表，利用大小写标记支持异构模态；未核分词代码或恢复一致性。 **[未确认使用 REA · 相关项目]**
 - [参考频道到scriptrules.md：George Clicks的Claude视频结构研究教程转编](../cases/george-clicks-claude-reference-channel-script-rules.md) — S1哥转编教程：Claude经VidIQ研究热门视频文字稿的钩子、段落与转折，保存写作规则，再配原创风格和Remotion；收入未核。 **[其他 AI 逆向 · 待验证]**

@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3219 cases & projects
+# 3231 cases & projects
 
-**Latest case source update:** December 3, 2026, 03:53 · **Last maintained:** December 3, 2026, 04:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 3, 2026, 07:05 · **Last maintained:** December 3, 2026, 08:06 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, reopen a display, read rejected tapes—or rebuild a voice client from its Android interfaces. Concrete methods matter more than sweeping claims; dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, reopen a display, read rejected tapes—or infer pen strokes from scanned handwriting. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[OpenGlass Go: reopen a glasses-free 3D display](cases/en/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22` author thread and pinned builder docs — Megabits credits **Kimi for reversing and early code, Gemini Neon for finishing Armbian firmware**. Public docs describe 3D media playback, file transfer and STM32 control. Hardware testing is project-reported; the kernel bug awaits submission. Not built or flashed here. `In progress`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[TMSRecomp: bring Tokyo Mirage Sessions to PC](cases/en/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03` report and pinned v0.2.0 docs — **Claude Code handles ARM-to-C reconstruction under human direction**. The project now reports Windows RTX and AMD testing through chapter two, not a complete playthrough. Own base game 1.0.0 required; Linux is experimental, Deck untested, and Linux lacks the Windows DLSS/FSR 3 paths. Not built here. `In progress`
 8. **[Three studio lights: ordinary Bluetooth into Home Assistant](cases/en/nick-johnson-claude-bluetooth-mesh-studio-lights.md)** · `2026-12-02` author report — nick.eth credits **Opus 5.5 with individual light control in about half an hour**, replacing failing smart sockets. It reused open-source research, public packet examples and a vendor login for mesh keys—not a from-scratch protocol crack or fully offline setup. No source or device test here. `Author report`
 9. **[rust-anything: preserve behavior before chasing speed](cases/en/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-12-02` account; `2026-11-30` v5.1.0 release — **Record old answers, then constrain agent-written Rust.** The new account explains batching gains and a withdrawn Java speedup: an uncovered Unicode mismatch and a fairer test favoring Java. Release checked; performance and **514 json-server cases** not rerun here. `Unverified here`
-10. **[Fo on Mac: find voice interfaces in the Android app](cases/en/samarth-fo-android-api-swift-mac-client.md)** · `2026-12-03` author account — Samarth moves from unstable web-function hashes to **Beam/OpenCode APK analysis, then Claude-written Swift**. He reports live voice, quick compose and headphone output that avoids mono HFP. No source or comparative audio test here; visible endpoints are not evidence of leaked secrets. `Author report`
+10. **[PenGPT: turn scanned ink into editable strokes](cases/en/pengpt-inksight-static-handwriting-stroke-reconstruction.md)** · `2026-11-30` pinned project docs; `2026-12-03` retelling — **Claude reads photo words; InkSight traces them to fit a handwriting style.** The 6M-parameter handwriting model is project-reported, not a recovery of the writer's true pen order. Datasets are unreleased; demos are selected, not a success rate. Docs read, models not run. `Analysis test`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **631** |
-| [Hardware & interoperability](categories/en/hardware.md) | **838** |
-| [Applications & clients](categories/en/apps.md) | **1325** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **425** |
+| [Games & preservation](categories/en/games.md) | **633** |
+| [Hardware & interoperability](categories/en/hardware.md) | **839** |
+| [Applications & clients](categories/en/apps.md) | **1332** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **427** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

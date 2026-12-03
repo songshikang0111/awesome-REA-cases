@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3219 entries**, organized by use case, without a Top-N or popularity threshold.
+**3231 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (631)
-- [Hardware and interoperability](categories/en/hardware.md) (838)
-- [Applications and clients](categories/en/apps.md) (1325)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (425)
+- [Games and preservation](categories/en/games.md) (633)
+- [Hardware and interoperability](categories/en/hardware.md) (839)
+- [Applications and clients](categories/en/apps.md) (1332)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (427)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Master Chief in Kirby: an AI-decompilation and cross-game mod idea](cases/en/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry responds to a Switch 2 Kirby discussion by wishing for AI decompilation and a Master Chief mod. It is a joking idea, not code or work underway. **[Other AI-assisted work · Needs verification]**
+- [Asking Codex to decompile a PS2 game: Noobie's attempt and a reported Claude community contrast](cases/en/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie says they are trying Codex on an unnamed PS2 game while the community reportedly uses Claude without trouble. The game, refusal logs and runnable output are absent. **[Other AI-assisted work · In progress]**
 - [GTA6 shown on PS4? Rayan describes a Claude streaming wrapper, not a native game port](cases/en/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan claims Claude studied PS4's media runtime and built a 6.67 MB WebRTC video/controller bridge. No original developer, source or tests are supplied; a PSN title does not prove local GTA6 execution. **[Other AI-assisted work · Needs verification]**
 - [A discontinued game's server and hidden TV assets: Tinko's first serious AI-assisted client investigation](cases/en/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko is trying AI-assisted server reconstruction for a long-discontinued game and reports TV-edition resources in the ordinary client. Restoring the TV version remains a possibility. **[Other AI-assisted work · In progress]**
 - [Do not wait for GTA6 decompilation: Victor's Claude-team open-source alternative idea](cases/en/victor-claude-community-gta-alternative-idea.md) — Victor proposes a Claude-account team making a customizable community GTA-like alternative instead of waiting for decompilation. Under a month is speculation; he says he has not started. **[Other AI-assisted work · Needs verification]**
@@ -662,6 +664,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Buy a device and ask Claude to remove its cloud dependency: lutfijd's firmware idea](cases/en/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd suggests buying a device and having Claude reverse its firmware to remove cloud dependence. The model of device, firmware analysis and offline results are unverified. **[Other AI-assisted work · Needs verification]**
 - [PhysDesignBench: rebuild and simulate agent device designs instead of judging pictures](cases/en/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani describes eleven model–agent setups, ten reimplementation and sixteen open-ended physics-design tasks. His thread reports Astra meeting targets on 19.2%; raw evaluations were not checked. **[Other AI-assisted work · Analysis test]**
 - [Pebble Index 01 into MeDB: elsirion reports agent-led app reversing for ring input and headphone replies](cases/en/elsirion-pebble-index01-agent-medb-integration.md) — elsirion says an agent reversed Pebble's app to connect a new Index 01 to custom MeDB, allowing spoken questions on the move and replies in headphones. No protocol or code is supplied. **[Other AI-assisted work · Needs verification]**
 - [Smartisan Air compatibility: a user credits AI for a 64-bit-phone app install and firmware upgrade](cases/en/dev-china-ai-smartisan-air-app-64bit-firmware-upgrade.md) — @dev_china credits AI for installing an updated Smartisan Air app on a 64-bit phone and moving firmware from 5.0 to 6.0. Finding an existing update, patching and rebuilding remain indistinguishable. **[Other AI-assisted work · Needs verification]**
@@ -1503,6 +1506,13 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [An ad-free meditation-timer alternative: an AI rebuild described in a translated Wired essay](cases/en/wired-ai-meditation-timer-reimplementation-report.md) — A Chinese repost of a Wired essay says its author rebuilt a familiar iOS meditation timer with AI despite not knowing Swift. App names and behavioral comparisons are absent. **[Other AI-assisted work · Needs verification]**
+- [Finer network blocking: a translated Wired essay describes an AI-assisted SelfControl fork](cases/en/wired-ai-selfcontrol-network-filter-fork-report.md) — The essay's author says a machine forked SelfControl to control network access more precisely. The branch, rules and tests were not obtained. **[Other AI-assisted work · Needs verification]**
+- [A clipboard manager rebuilt for inspection: an AI-reversing account in a translated Wired essay](cases/en/wired-ai-clipboard-manager-audit-rebuild-report.md) — The essay's author, unsure whether a clipboard manager leaked input, reports machine-assisted reversing and a replacement whose security behavior they can inspect. This does not establish theft by the original. **[Other AI-assisted work · Needs verification]**
+- [A C# file comparer gets slower in Rust: an REA user's report of Fable reversing its prediction](cases/en/rea-csharp-file-comparison-rust-rewrite-slower-report.md) — @ya_man_Gd77209 reports REA analysis and a Fable-designed Rust/.NET Framework rebuild that ran slower. A later claim that the original reached a theoretical limit has no benchmark proof. **[REA · Analysis test]**
+- [Who supplies Claude search? Yua relays Opus correcting Brave attribution while Haiku remains unofficial](cases/en/opus-claude-search-index-haiku-attribution-correction-report.md) — Yua uses Opus to investigate Claude search and summarization, relaying standard/extended differences and stale attribution. Neither the new index nor Haiku attribution is officially or independently established here. **[Other AI-assisted work · Analysis test]**
+- [A chatbot reworked for job hunting: Teo reports job leads and CV-based form filling](cases/en/day15-chatbot-job-leads-cv-form-rework-report.md) — On day fifteen of a ninety-day challenge, Teo reports reworking a chatbot to find jobs and fill applications, while trying Claude for the first time. Code and actual submissions are not evidenced. **[REA use unconfirmed · In progress]**
+- [Manychat to Claude-powered direct messages: Tom's REA and Meta API integration idea](cases/en/manychat-rea-meta-api-claude-dm-automation-idea.md) — Tom suggests studying Manychat through a GitHub repository and connecting Meta's API to Claude for DM replies. No repository or implementation is supplied; identity with OpenSetter is unproven. **[REA · Needs verification]**
 - [Snowball Desktop: a shared decompilation, debugging and emulation workbench for analysts and agents](cases/en/snowball-desktop-agent-binary-analysis-workbench.md) — Snowball expands its Apple-silicon Mac invitation beta, advertising a shared binary workbench for its own agent and Claude Code-like clients, including local models. Not tried here. **[Other AI-assisted work · In progress]**
 - [A native Fo Mac client: Samarth moves from hashed web functions to APK analysis, then Beam to Claude and Swift](cases/en/samarth-fo-android-api-swift-mac-client.md) — Samarth reports extracting interfaces from Fo's Android app and having Claude build a Swift client with live voice, quick compose and headphone output that avoids HFP. No source or rerun was obtained. **[Other AI-assisted work · Needs verification]**
 - [Dynamic-site analysis with DeepSeek Harness and REA: cheap cached input is not a free rebuild](cases/en/deepseek-v41-flash-rea-dynamic-website-tutorial.md) — A poster advertises a DeepSeek-V4.1-Flash/REA dynamic-site tutorial, emphasizing cached-input pricing. The target, bill and interaction comparisons are absent. **[REA · Needs verification]**
@@ -2831,6 +2841,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Replacing a video's lead: rea-video, Grok and Seedance, with repeated 2.0 failures](cases/en/rea-video-grok-seedance-character-replacement-comparison.md) — @saber_kurama reports analyzing one reference with rea-video and using the same prompt with Grok and Seedance. Version 2.0 mixed old and new leads; one 2.5 sample was judged acceptable. **[REA · Analysis test]**
+- [PenGPT: reconstruct strokes from scanned handwriting, then fit style with Claude and InkSight](cases/en/pengpt-inksight-static-handwriting-stroke-reconstruction.md) — lifcc introduces Sam Greydanus's PenGPT. Pinned docs confirm Claude reading photo words and InkSight tracing them for style fitting, but datasets are unreleased and reconstructed strokes are not recovered historical pen order. **[Other AI-assisted work · Analysis test]**
 - [Sizing Windows kernel subsystems: Artem Baranov uses an LLM for IDA and Ghidra scripts](cases/en/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov says an LLM wrote Python scripts to measure Windows kernel subsystems in IDA and Ghidra for his blog. Numeric results and measured labor are absent. **[Other AI-assisted work · Needs verification]**
 - [Reusing a reversed Claude tokenizer: a 16,384 vocabulary and shift/caps for heterogeneous modalities](cases/en/magikarp-claude-tokenizer-multimodal-16384-adaptation.md) — A poster adapts @magikarp_tokens' reversed Claude tokenizer to a 16,384 vocabulary, describing capitalization markers for heterogeneous modalities. Code and behavioral equivalence were not checked. **[REA use unconfirmed · Related project]**
 - [Reference channels to scriptrules.md: a retelling of George Clicks's Claude video-structure workflow](cases/en/george-clicks-claude-reference-channel-script-rules.md) — S1 retells a tutorial in which Claude uses VidIQ transcripts to infer hooks, paragraphs and turns, saves rules, then makes original-style Remotion videos. Earnings are unverified. **[Other AI-assisted work · Needs verification]**

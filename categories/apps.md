@@ -2,6 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [摆脱冥想计时器广告：Wired文章译文中的AI自制iOS替代品](../cases/wired-ai-meditation-timer-reimplementation-report.md) — 一篇Wired文章的中文转贴称，原文作者不懂Swift却借AI重做常用冥想计时器；仅为个人替代品自述，没有应用名或行为对照。 **[其他 AI 逆向 · 待验证]**
+- [细化网络访问拦截：Wired译文作者称让AI另起SelfControl版本](../cases/wired-ai-selfcontrol-network-filter-fork-report.md) — Wired中文转贴中的原文作者称机器基于SelfControl代码另做版本，以更细地控制网络访问；未取得分支、规则或测试。 **[其他 AI 逆向 · 待验证]**
+- [担心剪贴板外泄：Wired译文作者称AI逆向后做可自审替代品](../cases/wired-ai-clipboard-manager-audit-rebuild-report.md) — Wired译文中的作者因不确定剪贴板管理器是否外泄，称让机器逆向并重建，便于自行检查安全行为；不等于查证原软件窃取数据。 **[其他 AI 逆向 · 待验证]**
+- [C#文件比较工具转Rust却变慢：REA使用者报告Fable先承诺后改口](../cases/rea-csharp-file-comparison-rust-rewrite-slower-report.md) — ヤーマン称REA分析C#工具、Fable设计Rust加.NET Framework前端，结果比原版慢；模型再分析称原版已到理论上限，但无跑分证明。 **[REA · 分析测试]**
+- [Claude搜索是谁提供的：Yua贴Opus更正Brave旧归因，Haiku仍非官方确认](../cases/opus-claude-search-index-haiku-attribution-correction-report.md) — Yua借Opus研究Claude搜索与摘要链路，引用standard/extended结果差异并纠正旧知识；新索引和Haiku归因仍未获官方与独立实测确认。 **[其他 AI 逆向 · 分析测试]**
+- [聊天机器人改求职助手：Teo称收集岗位并用CV填写表单](../cases/day15-chatbot-job-leads-cv-form-rework-report.md) — Teo在90天挑战第15天称重做自己的普通聊天机器人以找岗位、填申请表，并首次用Claude；没有来源、代码或实际投递证明。 **[未确认使用 REA · 进行中]**
+- [Manychat到Claude私信回复：Tom的REA与Meta API互通idea](../cases/manychat-rea-meta-api-claude-dm-automation-idea.md) — Tom建议通过GitHub仓库研究Manychat，再经Meta API接Claude自动回私信；未给仓库或实施结果，不等同于已知OpenSetter实现。 **[REA · 待验证]**
 - [Snowball Desktop：为分析师与Agent整合反编译、调试与仿真的工作台](../cases/snowball-desktop-agent-binary-analysis-workbench.md) — Snowball团队扩大Apple silicon Mac邀请测试，称自带Agent及Claude Code等可共用二进制工作台，也可接本地模型；未独立试用。 **[其他 AI 逆向 · 进行中]**
 - [Fo原生Mac客户端：Samarth由网页哈希函数转向APK，Beam分析后Claude写Swift](../cases/samarth-fo-android-api-swift-mac-client.md) — Samarth称从Fo Android应用提接口，再交Claude做Swift客户端，提供实时语音、快捷输入与不切HFP的耳机输出；未取得源码或复测。 **[其他 AI 逆向 · 待验证]**
 - [动态网站拆解教程：DeepSeek Harness配REA，低缓存成本不等于免费复刻](../cases/deepseek-v41-flash-rea-dynamic-website-tutorial.md) — 作者称发布DeepSeek-V4.1-Flash与REA的复杂动态网站实操视频，强调输入缓存低价；目标、账单与交互对照缺失。 **[REA · 待验证]**
