@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3246 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3255 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（633）
-- [硬件与设备互通](categories/hardware.md)（841）
-- [应用与客户端](categories/apps.md)（1338）
-- [算法与功能重建](categories/algorithms.md)（434）
+- [游戏与游戏保存](categories/games.md)（635）
+- [硬件与设备互通](categories/hardware.md)（843）
+- [应用与客户端](categories/apps.md)（1341）
+- [算法与功能重建](categories/algorithms.md)（436）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [所谓GTA6的ATM与摄像头Mod：morokxx称Claude改规则，演示真实性未核](cases/morokxx-alleged-gta6-claude-atm-camera-mod.md) — morokxx称Claude Code写18行脚本，在所谓GTA6中禁摄像头、改ATM行为，27秒拿到游戏内31500美元且零通缉；无代码、认证版本或可核演示，不是现实取款攻击。 **[其他 AI 逆向 · 待验证]**
+- [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
 - [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
 - [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
@@ -662,6 +664,8 @@
 
 ### 硬件与设备互通
 
+- [Jan的实验室Claude互通：电源、Picotech示波器与调试器，写刷固件并夜间测试](cases/claude-lab-psu-picotech-debug-probe-integration.md) — Jan Johansen称约两个月前开始让Claude控制实验设备，现已覆盖PSU、Picotech示波器及多种编程器，并写刷固件、自动夜测；未给协议逆向细节或测试日志。 **[其他 AI 逆向 · 相关项目]**
+- [电视蓝牙遥控协议研究被拒：Parneet称新会话Claude仍只给外接设备替代方案](cases/parneet-claude-tv-bluetooth-remote-protocol-refusal.md) — Parneet Guraya想不外接设备实现电视遥控器已有的蓝牙行为，称重试Claude仍拒绝逆向协议；只记录未成功尝试，没有型号、协议或实现。 **[其他 AI 逆向 · 待验证]**
 - [Seestar追低轨卫星：Claude与Python经Wi-Fi改写双轴跟踪流程](cases/seestar-claude-python-wifi-satellite-tracking.md) — 作者称用Claude、seestarpy与Skyfield计算卫星位置，持续调双轴速度、每两秒读位置纠偏；保留固件停轴导致跳动，不称重新刷固件或已核跟踪精度。 **[其他 AI 逆向 · 待验证]**
 - [净化器两年连不上Wi-Fi：Sol走App失败后，用REA查看配网代码](cases/rea-smart-air-purifier-wifi-pairing-investigation.md) — 作者称智能空气净化器两年不能连Wi-Fi，先让Sol 6.2通过App操作未成功，再用REA逆向连接逻辑；未报告最终连通、型号或代码结果。 **[REA · 进行中]**
 - [买设备交Claude研究固件去云：lutfijd的未具名设备idea](cases/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd建议购买设备，让Claude逆向固件以移除云依赖；未核设备型号，没有固件分析或离线运行结果。 **[其他 AI 逆向 · 待验证]**
@@ -1506,6 +1510,9 @@
 
 ### 应用与客户端
 
+- [STITCH Rehost：Ghidra与LLM重建三星媒体库，用原二进制约束可编译的错代码](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab报告把三星AArch64媒体库重建为可在x86-64加ASan的C；JPEG样本4059项输出一致、143个真机崩溃输入重现为项目测试，4个零日尚待披露，不是全部函数等价证明。 **[其他 AI 逆向 · 分析测试]**
+- [三个自写JS文件测REA：导入关系正确，却有140个unknowns与Electron误分类](cases/ethan-rea-owned-notes-three-js-static-test.md) — Ethan用已知真相的笔记网页样例检验REA，称4.4秒定位导入、函数和存储键，但搜索语义、防抖延迟与平台分类有缺口；无原始样例与复测。 **[REA · 分析测试]**
+- [Will的逆向Agent原语库：SQLite/FTS5检索340配方，再按实际成效重排](cases/will-re-primitives-shared-agent-outcome-library.md) — Will Archer描述多个逆向Agent共读写re-primitives，以前置条件、阶段与成效账本复用方法，称92条来自补挖运行；未取得库、样本或验证账本。 **[其他 AI 逆向 · 进行中]**
 - [DeepSeek v4.1-flash拆未具名安装包：163MB的32位PE与NSIS初步检查](cases/deepseek-v41-flash-unnamed-nsis-pe-inspection.md) — 实践出真知称让渠道标注DeepSeek v4.1-flash的模型逆向软件，自动检查目录并用7z查看163MB、32位PE的NSIS安装包；只有初步拆包自述，不证明破解或功能恢复。 **[其他 AI 逆向 · 进行中]**
 - [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
 - [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
@@ -2847,6 +2854,8 @@
 
 ### 算法与功能重建
 
+- [Claude陪读X推荐源码：loop0hole拆互动诱导标签、回复豁免与负反馈权重](cases/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole称与Claude逐版读X开源算法，报告211文件、约1.5万行更新中的标签与权重变化；最终开关不公开，不能确认生产已扣互动分。 **[其他 AI 逆向 · 分析测试]**
+- [从AI交易宣传反查实现：Codex拆开源架构、调用链与链上资金流的学习idea](cases/codex-web3-trading-architecture-fund-flow-study-idea.md) — 作者提出把未具名AI链上交易项目当技术索引，找开源对应物再用Codex研究钱包授权、PDA、跨链和资金流，最后测试网验证；未报告完成或收益。 **[其他 AI 逆向 · 待验证]**
 - [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
 - [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
 - [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**

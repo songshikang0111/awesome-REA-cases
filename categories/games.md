@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [所谓GTA6的ATM与摄像头Mod：morokxx称Claude改规则，演示真实性未核](../cases/morokxx-alleged-gta6-claude-atm-camera-mod.md) — morokxx称Claude Code写18行脚本，在所谓GTA6中禁摄像头、改ATM行为，27秒拿到游戏内31500美元且零通缉；无代码、认证版本或可核演示，不是现实取款攻击。 **[其他 AI 逆向 · 待验证]**
+- [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](../cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](../cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
 - [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](../cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
 - [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**

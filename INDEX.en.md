@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3246 entries**, organized by use case, without a Top-N or popularity threshold.
+**3255 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (633)
-- [Hardware and interoperability](categories/en/hardware.md) (841)
-- [Applications and clients](categories/en/apps.md) (1338)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (434)
+- [Games and preservation](categories/en/games.md) (635)
+- [Hardware and interoperability](categories/en/hardware.md) (843)
+- [Applications and clients](categories/en/apps.md) (1341)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (436)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [An alleged GTA6 ATM/camera mod: morokxx credits Claude with changed rules, but the demonstration is unverified](cases/en/morokxx-alleged-gta6-claude-atm-camera-mod.md) — morokxx claims an 18-line Claude Code script disables cameras and changes ATMs in alleged GTA6, yielding $31,500 in-game in 27 seconds without a wanted level. No code, authenticated build or checked demonstration supports it; this is not a real ATM attack. **[Other AI-assisted work · Needs verification]**
+- [DQX translation-related reversing: nucknyan reports more refusals from Claude and a more permissive Sol](cases/en/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan reports ongoing DQX translation work and compares Claude's and Sol's reactions to reverse engineering. No patch, target version or result is supplied; Orca is only a planned trial. **[Other AI-assisted work · In progress]**
 - [Master Chief in Kirby: an AI-decompilation and cross-game mod idea](cases/en/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry responds to a Switch 2 Kirby discussion by wishing for AI decompilation and a Master Chief mod. It is a joking idea, not code or work underway. **[Other AI-assisted work · Needs verification]**
 - [Asking Codex to decompile a PS2 game: Noobie's attempt and a reported Claude community contrast](cases/en/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie says they are trying Codex on an unnamed PS2 game while the community reportedly uses Claude without trouble. The game, refusal logs and runnable output are absent. **[Other AI-assisted work · In progress]**
 - [GTA6 shown on PS4? Rayan describes a Claude streaming wrapper, not a native game port](cases/en/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan claims Claude studied PS4's media runtime and built a 6.67 MB WebRTC video/controller bridge. No original developer, source or tests are supplied; a PSN title does not prove local GTA6 execution. **[Other AI-assisted work · Needs verification]**
@@ -664,6 +666,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Jan's Claude lab interoperability: PSU, Picotech scope and debug probes, with firmware work and overnight tests](cases/en/claude-lab-psu-picotech-debug-probe-integration.md) — Jan Johansen says he began about two months ago and now uses Claude to control a PSU, Picotech scope and programming/debug devices, write and flash firmware, and run overnight tests. Protocol-reversing details and test logs are absent. **[Other AI-assisted work · Related project]**
+- [A TV Bluetooth-remote protocol refusal: Parneet says fresh-session Claude still offers an external-device workaround](cases/en/parneet-claude-tv-bluetooth-remote-protocol-refusal.md) — Parneet Guraya wants existing Bluetooth-remote behavior without attaching anything to the TV, but reports Claude refusing protocol reversing even after a fresh-session retry. An unsuccessful attempt, without model numbers, protocol details or an implementation. **[Other AI-assisted work · Needs verification]**
 - [Tracking satellites with Seestar: Claude and Python extend Wi-Fi dual-axis control](cases/en/seestar-claude-python-wifi-satellite-tracking.md) — The author credits Claude, seestarpy and Skyfield for continuous satellite-position calculations, dual-axis speed control and corrections every two seconds. Firmware-induced jumps remain; no reflashing or measured accuracy is established. **[Other AI-assisted work · Needs verification]**
 - [An air purifier offline for two years: failed Sol app control, then REA pairing-code research](cases/en/rea-smart-air-purifier-wifi-pairing-investigation.md) — The author reports a smart air purifier unable to join Wi-Fi for over two years. Sol 6.2 app control failed, so REA inspected the app's connection logic. Final connectivity, model and analysis output remain unknown. **[REA · In progress]**
 - [Buy a device and ask Claude to remove its cloud dependency: lutfijd's firmware idea](cases/en/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd suggests buying a device and having Claude reverse its firmware to remove cloud dependence. The model of device, firmware analysis and offline results are unverified. **[Other AI-assisted work · Needs verification]**
@@ -1508,6 +1512,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [STITCH Rehost: rebuild Samsung media libraries with Ghidra and an LLM, then constrain wrong-but-compilable code against the binary](cases/en/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab reports rebuilding Samsung AArch64 libraries as C for x86-64 ASan fuzzing. Its JPEG tests report 4,059 matching outputs and reproduction of 143 phone-crashing inputs; four zero-days await disclosure. This is not equivalence proof for every function. **[Other AI-assisted work · Analysis test]**
+- [Testing REA on three owned JS files: correct imports, 140 unknowns and an Electron misclassification](cases/en/ethan-rea-owned-notes-three-js-static-test.md) — Ethan tests REA against a known notes-webpage sample, reporting imports, a function and a storage key in 4.4 seconds, but missing search semantics and debounce timing plus a platform error. Original files and independent reruns are absent. **[REA · Analysis test]**
+- [Will's RE-agent primitive library: search 340 recipes with SQLite/FTS5, then rerank by outcomes](cases/en/will-re-primitives-shared-agent-outcome-library.md) — Will Archer describes agents sharing re-primitives with preconditions, stages and an outcome ledger, saying 92 recipes came from backfill runs. The database, samples and verification ledger were not obtained. **[Other AI-assisted work · In progress]**
 - [DeepSeek v4.1-flash inspects an unnamed installer: initial analysis of a 163MB, 32-bit PE with NSIS](cases/en/deepseek-v41-flash-unnamed-nsis-pe-inspection.md) — Shijian Chu Zhenzhi reports asking a service-labeled DeepSeek v4.1-flash model to reverse software: it checks the directory and uses 7z to inspect a 163MB, 32-bit PE NSIS installer. This is an initial unpacking account, not a demonstrated crack or recovered functionality. **[Other AI-assisted work · In progress]**
 - [Rebuild only the CRM workflows you use: REA observation, quotations and invoicing](cases/en/rea-laravel-rust-personal-crm-quotation-invoicing.md) — To escape a subscription used for only about 20% of its features, the author has started a small CRM with quotations and invoicing. Read-only observation, sanitized HARs and workflow tests are prescribed, not demonstrated as passing. **[REA · In progress]**
 - [Jibiki to macOS Dictionary: Claude Code infers a native format from XML and a built-in sample](cases/en/marcarea-jibiki-claude-macos-dictionary.md) — The MarcArea author reports giving Claude Code Jibiki XML and a built-in dictionary sample, producing a native .dictionary bundle in days and iterating on edge cases and unit tests. Source, coverage and reruns are absent. **[Other AI-assisted work · Needs verification]**
@@ -2849,6 +2856,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Reading X ranking code with Claude: loop0hole on engagement-bait labels, reply exemptions and negative-feedback weights](cases/en/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole reports reading X's open algorithm with Claude and analyzing labels and weights in an update spanning 211 files and roughly 15,000 lines. A final private switch prevents confirmation that production already removes engagement scores. **[Other AI-assisted work · Analysis test]**
+- [Trace an AI-trading pitch back to implementation: a Codex architecture, call-graph and on-chain fund-flow study idea](cases/en/codex-web3-trading-architecture-fund-flow-study-idea.md) — A proposed workflow treats an unnamed AI on-chain trading project as an index to open implementations, using Codex to study wallet approvals, PDAs, bridges and fund flows before testnet validation. No completed analysis or returns are reported. **[Other AI-assisted work · Needs verification]**
 - [TapeSwarm: AI writes generators while tools verify equivalent circuits and reduce BCD depth](cases/en/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr reports 500 units reconstructing functionally equivalent circuits: AI proposes structures and tools generate and exhaustively check them. One output of a two-digit BCD-to-binary task reportedly drops from nine layers to five; netlists and verification logs were not obtained. **[Other AI-assisted work · In progress]**
 - [MeetMoves: trace ChatGPT citations across eight buyer questions, then rebuild pages to seek recommendations](cases/en/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani reports using ChatGPT answers and citations to improve public pages for a Google Meet background extension, moving from 0/8 mentions to first choice for two extension-selection questions in about ten weeks. Black-box observation and growth claims, not recovered ranking code or causal validation. **[Other AI-assisted work · Needs verification]**
 - [Popost beta: rebuild social videos and posts from links, then edit the result](cases/en/popost-agent-social-video-post-reconstruction.md) — The team announces a beta claiming 10+ social platforms, 200+ templates and 20+ agents for recreating videos and posts. Product claims do not establish success rates or viral reach. **[Other AI-assisted work · In progress]**

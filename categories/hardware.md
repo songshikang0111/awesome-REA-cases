@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Jan的实验室Claude互通：电源、Picotech示波器与调试器，写刷固件并夜间测试](../cases/claude-lab-psu-picotech-debug-probe-integration.md) — Jan Johansen称约两个月前开始让Claude控制实验设备，现已覆盖PSU、Picotech示波器及多种编程器，并写刷固件、自动夜测；未给协议逆向细节或测试日志。 **[其他 AI 逆向 · 相关项目]**
+- [电视蓝牙遥控协议研究被拒：Parneet称新会话Claude仍只给外接设备替代方案](../cases/parneet-claude-tv-bluetooth-remote-protocol-refusal.md) — Parneet Guraya想不外接设备实现电视遥控器已有的蓝牙行为，称重试Claude仍拒绝逆向协议；只记录未成功尝试，没有型号、协议或实现。 **[其他 AI 逆向 · 待验证]**
 - [Seestar追低轨卫星：Claude与Python经Wi-Fi改写双轴跟踪流程](../cases/seestar-claude-python-wifi-satellite-tracking.md) — 作者称用Claude、seestarpy与Skyfield计算卫星位置，持续调双轴速度、每两秒读位置纠偏；保留固件停轴导致跳动，不称重新刷固件或已核跟踪精度。 **[其他 AI 逆向 · 待验证]**
 - [净化器两年连不上Wi-Fi：Sol走App失败后，用REA查看配网代码](../cases/rea-smart-air-purifier-wifi-pairing-investigation.md) — 作者称智能空气净化器两年不能连Wi-Fi，先让Sol 6.2通过App操作未成功，再用REA逆向连接逻辑；未报告最终连通、型号或代码结果。 **[REA · 进行中]**
 - [买设备交Claude研究固件去云：lutfijd的未具名设备idea](../cases/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd建议购买设备，让Claude逆向固件以移除云依赖；未核设备型号，没有固件分析或离线运行结果。 **[其他 AI 逆向 · 待验证]**

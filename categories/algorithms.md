@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Claude陪读X推荐源码：loop0hole拆互动诱导标签、回复豁免与负反馈权重](../cases/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole称与Claude逐版读X开源算法，报告211文件、约1.5万行更新中的标签与权重变化；最终开关不公开，不能确认生产已扣互动分。 **[其他 AI 逆向 · 分析测试]**
+- [从AI交易宣传反查实现：Codex拆开源架构、调用链与链上资金流的学习idea](../cases/codex-web3-trading-architecture-fund-flow-study-idea.md) — 作者提出把未具名AI链上交易项目当技术索引，找开源对应物再用Codex研究钱包授权、PDA、跨链和资金流，最后测试网验证；未报告完成或收益。 **[其他 AI 逆向 · 待验证]**
 - [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](../cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
 - [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](../cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
 - [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](../cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**

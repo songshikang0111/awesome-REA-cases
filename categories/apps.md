@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [STITCH Rehost：Ghidra与LLM重建三星媒体库，用原二进制约束可编译的错代码](../cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab报告把三星AArch64媒体库重建为可在x86-64加ASan的C；JPEG样本4059项输出一致、143个真机崩溃输入重现为项目测试，4个零日尚待披露，不是全部函数等价证明。 **[其他 AI 逆向 · 分析测试]**
+- [三个自写JS文件测REA：导入关系正确，却有140个unknowns与Electron误分类](../cases/ethan-rea-owned-notes-three-js-static-test.md) — Ethan用已知真相的笔记网页样例检验REA，称4.4秒定位导入、函数和存储键，但搜索语义、防抖延迟与平台分类有缺口；无原始样例与复测。 **[REA · 分析测试]**
+- [Will的逆向Agent原语库：SQLite/FTS5检索340配方，再按实际成效重排](../cases/will-re-primitives-shared-agent-outcome-library.md) — Will Archer描述多个逆向Agent共读写re-primitives，以前置条件、阶段与成效账本复用方法，称92条来自补挖运行；未取得库、样本或验证账本。 **[其他 AI 逆向 · 进行中]**
 - [DeepSeek v4.1-flash拆未具名安装包：163MB的32位PE与NSIS初步检查](../cases/deepseek-v41-flash-unnamed-nsis-pe-inspection.md) — 实践出真知称让渠道标注DeepSeek v4.1-flash的模型逆向软件，自动检查目录并用7z查看163MB、32位PE的NSIS安装包；只有初步拆包自述，不证明破解或功能恢复。 **[其他 AI 逆向 · 进行中]**
 - [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](../cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
 - [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](../cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
