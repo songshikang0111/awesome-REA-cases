@@ -10,7 +10,7 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3243 entries**, organized by use case, without a Top-N or popularity threshold.
+**3246 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
@@ -18,8 +18,8 @@ English case details and category pages are available throughout this reading pa
 
 - [Games and preservation](categories/en/games.md) (633)
 - [Hardware and interoperability](categories/en/hardware.md) (841)
-- [Applications and clients](categories/en/apps.md) (1337)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (432)
+- [Applications and clients](categories/en/apps.md) (1338)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (434)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -1508,6 +1508,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [DeepSeek v4.1-flash inspects an unnamed installer: initial analysis of a 163MB, 32-bit PE with NSIS](cases/en/deepseek-v41-flash-unnamed-nsis-pe-inspection.md) — Shijian Chu Zhenzhi reports asking a service-labeled DeepSeek v4.1-flash model to reverse software: it checks the directory and uses 7z to inspect a 163MB, 32-bit PE NSIS installer. This is an initial unpacking account, not a demonstrated crack or recovered functionality. **[Other AI-assisted work · In progress]**
 - [Rebuild only the CRM workflows you use: REA observation, quotations and invoicing](cases/en/rea-laravel-rust-personal-crm-quotation-invoicing.md) — To escape a subscription used for only about 20% of its features, the author has started a small CRM with quotations and invoicing. Read-only observation, sanitized HARs and workflow tests are prescribed, not demonstrated as passing. **[REA · In progress]**
 - [Jibiki to macOS Dictionary: Claude Code infers a native format from XML and a built-in sample](cases/en/marcarea-jibiki-claude-macos-dictionary.md) — The MarcArea author reports giving Claude Code Jibiki XML and a built-in dictionary sample, producing a native .dictionary bundle in days and iterating on edge cases and unit tests. Source, coverage and reruns are absent. **[Other AI-assisted work · Needs verification]**
 - [Reviving Le Petit Robert 2011: Claude Code reverses .DAT data for native macOS entries and audio](cases/en/marcarea-petit-robert-2011-claude-dat-recovery.md) — The MarcArea author reports recovering binary data from an obsolete PowerPC/i386 dictionary into a native macOS bundle with pronunciations. Completion in days is self-reported; the converter and integrity tests are absent. **[Other AI-assisted work · Needs verification]**
@@ -2848,6 +2849,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [TapeSwarm: AI writes generators while tools verify equivalent circuits and reduce BCD depth](cases/en/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr reports 500 units reconstructing functionally equivalent circuits: AI proposes structures and tools generate and exhaustively check them. One output of a two-digit BCD-to-binary task reportedly drops from nine layers to five; netlists and verification logs were not obtained. **[Other AI-assisted work · In progress]**
+- [MeetMoves: trace ChatGPT citations across eight buyer questions, then rebuild pages to seek recommendations](cases/en/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani reports using ChatGPT answers and citations to improve public pages for a Google Meet background extension, moving from 0/8 mentions to first choice for two extension-selection questions in about ten weeks. Black-box observation and growth claims, not recovered ranking code or causal validation. **[Other AI-assisted work · Needs verification]**
 - [Popost beta: rebuild social videos and posts from links, then edit the result](cases/en/popost-agent-social-video-post-reconstruction.md) — The team announces a beta claiming 10+ social platforms, 200+ templates and 20+ agents for recreating videos and posts. Product claims do not establish success rates or viral reach. **[Other AI-assisted work · In progress]**
 - [Zelva/Rick-style shorts: REA Video parameters, a Gemini Style Bible and Three.js](cases/en/antigravity-gemini-zelva-rick-threejs-style-bible.md) — A tutorial retelling prescribes analyzing hooks, shots, speech and reversal timing, then writing reusable style rules and rendering code with Antigravity and Gemini Neon. The original tutorial and output comparisons were not obtained. **[REA · Needs verification]**
 - [A rifle's appearance from a reference image: Claude and a headless Blender alternative, with refusal limits](cases/en/claude-headless-blender-rifle-image-reconstruction.md) — The author compares a reference, a Claude result and a real rifle while testing a headless Blender reimplementation, reporting copyright refusals. Attachments, model files and geometry measurements were not reviewed. **[Other AI-assisted work · Analysis test]**

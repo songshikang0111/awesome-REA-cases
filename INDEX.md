@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3243 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3246 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（633）
 - [硬件与设备互通](categories/hardware.md)（841）
-- [应用与客户端](categories/apps.md)（1337）
-- [算法与功能重建](categories/algorithms.md)（432）
+- [应用与客户端](categories/apps.md)（1338）
+- [算法与功能重建](categories/algorithms.md)（434）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -1506,6 +1506,7 @@
 
 ### 应用与客户端
 
+- [DeepSeek v4.1-flash拆未具名安装包：163MB的32位PE与NSIS初步检查](cases/deepseek-v41-flash-unnamed-nsis-pe-inspection.md) — 实践出真知称让渠道标注DeepSeek v4.1-flash的模型逆向软件，自动检查目录并用7z查看163MB、32位PE的NSIS安装包；只有初步拆包自述，不证明破解或功能恢复。 **[其他 AI 逆向 · 进行中]**
 - [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
 - [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
 - [复活2011小罗贝尔词典：Claude Code逆向.DAT，恢复macOS词条与发音](cases/marcarea-petit-robert-2011-claude-dat-recovery.md) — MarcArea作者报告从已不能运行的PowerPC/i386版Le Petit Robert提取二进制数据，恢复原生词典和音频；数天完成为自述，未提供转换器或完整性测试。 **[其他 AI 逆向 · 待验证]**
@@ -2846,6 +2847,8 @@
 
 ### 算法与功能重建
 
+- [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
+- [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
 - [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**
 - [Zelva／Rick风格短片：REA Video拆参数，Gemini写Style Bible与Three.js](cases/antigravity-gemini-zelva-rick-threejs-style-bible.md) — 教程转述用Antigravity与Gemini Neon测参考3D短片的钩子、镜头、语速和反转时点，再固化风格规范、代码渲染并自查；未取得原教程或成片对照。 **[REA · 待验证]**
 - [参考图到步枪外观模型：Claude配无头Blender替代品的版权拒答测试](cases/claude-headless-blender-rifle-image-reconstruction.md) — 作者称以参考图、Claude生成物和真实步枪作比较，试用无头Blender重实现时遇版权说教；未见附件、模型文件或几何精度测量。 **[其他 AI 逆向 · 分析测试]**

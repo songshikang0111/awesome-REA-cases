@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](../cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
+- [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](../cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
 - [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](../cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**
 - [Zelva／Rick风格短片：REA Video拆参数，Gemini写Style Bible与Three.js](../cases/antigravity-gemini-zelva-rick-threejs-style-bible.md) — 教程转述用Antigravity与Gemini Neon测参考3D短片的钩子、镜头、语速和反转时点，再固化风格规范、代码渲染并自查；未取得原教程或成片对照。 **[REA · 待验证]**
 - [参考图到步枪外观模型：Claude配无头Blender替代品的版权拒答测试](../cases/claude-headless-blender-rifle-image-reconstruction.md) — 作者称以参考图、Claude生成物和真实步枪作比较，试用无头Blender重实现时遇版权说教；未见附件、模型文件或几何精度测量。 **[其他 AI 逆向 · 分析测试]**

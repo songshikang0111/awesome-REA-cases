@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [DeepSeek v4.1-flash拆未具名安装包：163MB的32位PE与NSIS初步检查](../cases/deepseek-v41-flash-unnamed-nsis-pe-inspection.md) — 实践出真知称让渠道标注DeepSeek v4.1-flash的模型逆向软件，自动检查目录并用7z查看163MB、32位PE的NSIS安装包；只有初步拆包自述，不证明破解或功能恢复。 **[其他 AI 逆向 · 进行中]**
 - [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](../cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
 - [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](../cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
 - [复活2011小罗贝尔词典：Claude Code逆向.DAT，恢复macOS词条与发音](../cases/marcarea-petit-robert-2011-claude-dat-recovery.md) — MarcArea作者报告从已不能运行的PowerPC/i386版Le Petit Robert提取二进制数据，恢复原生词典和音频；数天完成为自述，未提供转换器或完整性测试。 **[其他 AI 逆向 · 待验证]**
