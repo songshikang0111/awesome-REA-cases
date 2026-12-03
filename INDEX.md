@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3231 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3243 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（633）
-- [硬件与设备互通](categories/hardware.md)（839）
-- [应用与客户端](categories/apps.md)（1332）
-- [算法与功能重建](categories/algorithms.md)（427）
+- [硬件与设备互通](categories/hardware.md)（841）
+- [应用与客户端](categories/apps.md)（1337）
+- [算法与功能重建](categories/algorithms.md)（432）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -662,6 +662,8 @@
 
 ### 硬件与设备互通
 
+- [Seestar追低轨卫星：Claude与Python经Wi-Fi改写双轴跟踪流程](cases/seestar-claude-python-wifi-satellite-tracking.md) — 作者称用Claude、seestarpy与Skyfield计算卫星位置，持续调双轴速度、每两秒读位置纠偏；保留固件停轴导致跳动，不称重新刷固件或已核跟踪精度。 **[其他 AI 逆向 · 待验证]**
+- [净化器两年连不上Wi-Fi：Sol走App失败后，用REA查看配网代码](cases/rea-smart-air-purifier-wifi-pairing-investigation.md) — 作者称智能空气净化器两年不能连Wi-Fi，先让Sol 6.2通过App操作未成功，再用REA逆向连接逻辑；未报告最终连通、型号或代码结果。 **[REA · 进行中]**
 - [买设备交Claude研究固件去云：lutfijd的未具名设备idea](cases/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd建议购买设备，让Claude逆向固件以移除云依赖；未核设备型号，没有固件分析或离线运行结果。 **[其他 AI 逆向 · 待验证]**
 - [PhysDesignBench：把Agent物理设计重新构建仿真，而非只看输出图](cases/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani介绍11种模型Agent设置、10项重实现与16项开放物理设计测试；作者串称最佳Astra达标19.2%，未核原始评测。 **[其他 AI 逆向 · 分析测试]**
 - [Pebble Index 01接MeDB：elsirion称Agent逆向原App，实现戒指提问与耳机回复](cases/elsirion-pebble-index01-agent-medb-integration.md) — elsirion称刚拿到Index01，Agent已通过逆向原应用接入自建MeDB，路上用戒指说话、耳机听回复；没有协议或代码。 **[其他 AI 逆向 · 待验证]**
@@ -1504,6 +1506,11 @@
 
 ### 应用与客户端
 
+- [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
+- [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
+- [复活2011小罗贝尔词典：Claude Code逆向.DAT，恢复macOS词条与发音](cases/marcarea-petit-robert-2011-claude-dat-recovery.md) — MarcArea作者报告从已不能运行的PowerPC/i386版Le Petit Robert提取二进制数据，恢复原生词典和音频；数天完成为自述，未提供转换器或完整性测试。 **[其他 AI 逆向 · 待验证]**
+- [Forma：为Agent重建无头Blender建模工作流，95.5%是多次尝试口径](cases/forma-rust-headless-blender-agent-modeling.md) — Forma用Rust与声明式管道替代部分bpy建模、布尔和预览工作流；固定文档报告67对照试验Pass@3为95.5%，首次67.2%，不是全套Blender替代或独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [Oil Slide：把AI整页设计图量测重建为可编辑HTML和原生PPTX](cases/oil-slide-image-editable-html-pptx-reconstruction.md) — 作者报告本机从设计图量配色与坐标，编译出11个原生文本框和独立插图；固定文档确认图到可编辑幻灯片工作流，时延与95项单测仍未在此重跑。 **[其他 AI 逆向 · 分析测试]**
 - [摆脱冥想计时器广告：Wired文章译文中的AI自制iOS替代品](cases/wired-ai-meditation-timer-reimplementation-report.md) — 一篇Wired文章的中文转贴称，原文作者不懂Swift却借AI重做常用冥想计时器；仅为个人替代品自述，没有应用名或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [细化网络访问拦截：Wired译文作者称让AI另起SelfControl版本](cases/wired-ai-selfcontrol-network-filter-fork-report.md) — Wired中文转贴中的原文作者称机器基于SelfControl代码另做版本，以更细地控制网络访问；未取得分支、规则或测试。 **[其他 AI 逆向 · 待验证]**
 - [担心剪贴板外泄：Wired译文作者称AI逆向后做可自审替代品](cases/wired-ai-clipboard-manager-audit-rebuild-report.md) — Wired译文中的作者因不确定剪贴板管理器是否外泄，称让机器逆向并重建，便于自行检查安全行为；不等于查证原软件窃取数据。 **[其他 AI 逆向 · 待验证]**
@@ -2839,6 +2846,11 @@
 
 ### 算法与功能重建
 
+- [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**
+- [Zelva／Rick风格短片：REA Video拆参数，Gemini写Style Bible与Three.js](cases/antigravity-gemini-zelva-rick-threejs-style-bible.md) — 教程转述用Antigravity与Gemini Neon测参考3D短片的钩子、镜头、语速和反转时点，再固化风格规范、代码渲染并自查；未取得原教程或成片对照。 **[REA · 待验证]**
+- [参考图到步枪外观模型：Claude配无头Blender替代品的版权拒答测试](cases/claude-headless-blender-rifle-image-reconstruction.md) — 作者称以参考图、Claude生成物和真实步枪作比较，试用无头Blender重实现时遇版权说教；未见附件、模型文件或几何精度测量。 **[其他 AI 逆向 · 分析测试]**
+- [CameraLogBench：去掉元数据，让模型从视频画面反推相机Log曲线](cases/cameralogbench-video-log-curve-inference.md) — 日报转述MediaStormBench首个子集用330段真实未调色素材反推Log曲线；13模型最高25.9%，附规范也仅27%，不把识别结果当相机来源认证。 **[其他 AI 逆向 · 分析测试]**
+- [KuroCat照片捏猫：AI读取MCP schema，把自家猫外观重建成桌宠参数](cases/kurocat-photo-mcp-pet-appearance-reconstruction.md) — KuroCat介绍提出把宠物照片交桌面AI，经get_cat_schema与upsert_cat生成桌宠，并可微调耳色和异瞳；未给照片前后对照，不等于精确3D扫描。 **[其他 AI 逆向 · 待验证]**
 - [同片换主角：星砚用rea-video对照Grok与即梦，2.0多次失败](cases/rea-video-grok-seedance-character-replacement-comparison.md) — 星砚AI手记称用rea-video拆同一参考片，给Grok与即梦相同提示词；2.0混用新旧主角，2.5仅一次样片被评价尚可。 **[REA · 分析测试]**
 - [PenGPT：从扫描字迹反推笔触，用Claude与InkSight拟合手写风格](cases/pengpt-inksight-static-handwriting-stroke-reconstruction.md) — lifcc介绍Sam Greydanus的PenGPT；固定文档确认照片经Claude读词、InkSight追踪再拟合风格，但数据未公开，笔触重建不是找回真实历史笔顺。 **[其他 AI 逆向 · 分析测试]**
 - [Windows内核子系统多大：Artem Baranov用LLM写IDA与Ghidra统计脚本](cases/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov称LLM编写Python脚本，在IDA和Ghidra中计算Windows内核子系统大小，供博客使用；没有数字结果或工时。 **[其他 AI 逆向 · 待验证]**

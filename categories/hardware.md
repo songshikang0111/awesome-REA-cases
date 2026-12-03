@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Seestar追低轨卫星：Claude与Python经Wi-Fi改写双轴跟踪流程](../cases/seestar-claude-python-wifi-satellite-tracking.md) — 作者称用Claude、seestarpy与Skyfield计算卫星位置，持续调双轴速度、每两秒读位置纠偏；保留固件停轴导致跳动，不称重新刷固件或已核跟踪精度。 **[其他 AI 逆向 · 待验证]**
+- [净化器两年连不上Wi-Fi：Sol走App失败后，用REA查看配网代码](../cases/rea-smart-air-purifier-wifi-pairing-investigation.md) — 作者称智能空气净化器两年不能连Wi-Fi，先让Sol 6.2通过App操作未成功，再用REA逆向连接逻辑；未报告最终连通、型号或代码结果。 **[REA · 进行中]**
 - [买设备交Claude研究固件去云：lutfijd的未具名设备idea](../cases/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd建议购买设备，让Claude逆向固件以移除云依赖；未核设备型号，没有固件分析或离线运行结果。 **[其他 AI 逆向 · 待验证]**
 - [PhysDesignBench：把Agent物理设计重新构建仿真，而非只看输出图](../cases/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani介绍11种模型Agent设置、10项重实现与16项开放物理设计测试；作者串称最佳Astra达标19.2%，未核原始评测。 **[其他 AI 逆向 · 分析测试]**
 - [Pebble Index 01接MeDB：elsirion称Agent逆向原App，实现戒指提问与耳机回复](../cases/elsirion-pebble-index01-agent-medb-integration.md) — elsirion称刚拿到Index01，Agent已通过逆向原应用接入自建MeDB，路上用戒指说话、耳机听回复；没有协议或代码。 **[其他 AI 逆向 · 待验证]**

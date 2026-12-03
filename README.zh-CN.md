@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3231 个案例与项目
+# 3243 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 3 日 07:05 · **最近维护：**2026 年 12 月 3 日 08:06 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 3 日 11:39 · **最近维护：**2026 年 12 月 3 日 12:11 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、重新开放显示屏、读取拒读磁带，也从扫描字迹反推可编辑笔触。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复编译器、重新开放显示屏、复活旧词典，也为Agent重建建模流程。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[OpenGlass Go：重新开放裸眼3D屏](cases/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22`作者串与固定构建文档 — Megabits将**逆向和初期代码归功Kimi，Armbian固件收尾归功Gemini Neon**。公开文档列3D媒体播放、文件传输与STM32控制；真机测试为项目自报，内核bug仍待提交。本合集未构建或刷写。`进行中`
@@ -32,8 +32,8 @@
 6. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
 7. **[TMSRecomp：把幻影异闻录带到PC](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03`报道与固定v0.2.0文档 — **Claude Code在人指导下做ARM到C重建**。项目新增Windows RTX与AMD测到第二章的自报，不是完整通关。须自备基础版1.0.0；Linux实验性、Deck未测，Linux没有Windows的DLSS／FSR3路径。本合集未构建。`进行中`
 8. **[三盏摄影灯：普通蓝牙接Home Assistant](cases/nick-johnson-claude-bluetooth-mesh-studio-lights.md)** · `2026-12-02`作者报告 — nick.eth称**Opus5.5约半小时做出三灯独立控制**，替掉故障智能插座。复用了开源研究、公开包格式与厂商登录取mesh密钥，不是从零破解协议或完全离线；未取得源码或接设备复测。`作者自述`
-9. **[rust-anything：先保行为，再追速度](cases/rust-anything-claude-behavior-capture-rust-migration.md)** · `2026-12-02`转述；`2026-11-30`v5.1.0发行 — **录制旧程序答案，约束Agent编写Rust。**新长文解释批处理收益，也保留Java加速撤回：漏测Unicode差异，更公平对比反而Java快。已核发行；性能与**json-server的514例**未在此重跑。`未独立核验`
-10. **[PenGPT：扫描墨迹到可编辑笔触](cases/pengpt-inksight-static-handwriting-stroke-reconstruction.md)** · `2026-11-30`固定项目文档、`2026-12-03`转述 — **Claude读照片中的词，InkSight追踪后拟合手写风格。**600万参数手写模型是项目报告，不等于找回真实历史笔顺。数据集未公开，精选演示不是成功率；已读文档，未运行模型。`分析测试`
+9. **[Le Petit Robert：复活旧法语词典](cases/marcarea-petit-robert-2011-claude-dat-recovery.md)** · `2026-11-04`作者文章；`2026-12-03`转述 — MarcArea作者称**Claude Code逆向2011版.DAT数据，重建macOS原生词典并恢复发音**。据截图修排版与词条，但未给转换器或完整性测试；已读原文，未构建词典。`未独立核验`
+10. **[Forma：给Agent更小的建模流程](cases/forma-rust-headless-blender-agent-modeling.md)** · `2026-12-03`介绍与固定文档 — **Rust与Forma-Pipe替代部分无头Blender流程**，不是整个应用。67次成对试验，项目报告**首次成功67.2%、三次内95.5%**；77倍只指冷启动加导出。已读方法，未重跑基准。`分析测试`
 
 ## 经典案例
 
@@ -52,9 +52,9 @@
 | 分类 | 数量 |
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **633** |
-| [硬件与设备互通](categories/hardware.md) | **839** |
-| [应用与客户端](categories/apps.md) | **1332** |
-| [算法与功能重建](categories/algorithms.md) | **427** |
+| [硬件与设备互通](categories/hardware.md) | **841** |
+| [应用与客户端](categories/apps.md) | **1337** |
+| [算法与功能重建](categories/algorithms.md) | **432** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

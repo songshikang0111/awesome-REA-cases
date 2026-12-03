@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](../cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
+- [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](../cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
+- [复活2011小罗贝尔词典：Claude Code逆向.DAT，恢复macOS词条与发音](../cases/marcarea-petit-robert-2011-claude-dat-recovery.md) — MarcArea作者报告从已不能运行的PowerPC/i386版Le Petit Robert提取二进制数据，恢复原生词典和音频；数天完成为自述，未提供转换器或完整性测试。 **[其他 AI 逆向 · 待验证]**
+- [Forma：为Agent重建无头Blender建模工作流，95.5%是多次尝试口径](../cases/forma-rust-headless-blender-agent-modeling.md) — Forma用Rust与声明式管道替代部分bpy建模、布尔和预览工作流；固定文档报告67对照试验Pass@3为95.5%，首次67.2%，不是全套Blender替代或独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [Oil Slide：把AI整页设计图量测重建为可编辑HTML和原生PPTX](../cases/oil-slide-image-editable-html-pptx-reconstruction.md) — 作者报告本机从设计图量配色与坐标，编译出11个原生文本框和独立插图；固定文档确认图到可编辑幻灯片工作流，时延与95项单测仍未在此重跑。 **[其他 AI 逆向 · 分析测试]**
 - [摆脱冥想计时器广告：Wired文章译文中的AI自制iOS替代品](../cases/wired-ai-meditation-timer-reimplementation-report.md) — 一篇Wired文章的中文转贴称，原文作者不懂Swift却借AI重做常用冥想计时器；仅为个人替代品自述，没有应用名或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [细化网络访问拦截：Wired译文作者称让AI另起SelfControl版本](../cases/wired-ai-selfcontrol-network-filter-fork-report.md) — Wired中文转贴中的原文作者称机器基于SelfControl代码另做版本，以更细地控制网络访问；未取得分支、规则或测试。 **[其他 AI 逆向 · 待验证]**
 - [担心剪贴板外泄：Wired译文作者称AI逆向后做可自审替代品](../cases/wired-ai-clipboard-manager-audit-rebuild-report.md) — Wired译文中的作者因不确定剪贴板管理器是否外泄，称让机器逆向并重建，便于自行检查安全行为；不等于查证原软件窃取数据。 **[其他 AI 逆向 · 待验证]**

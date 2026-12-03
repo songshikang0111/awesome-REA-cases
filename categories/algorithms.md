@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](../cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**
+- [Zelva／Rick风格短片：REA Video拆参数，Gemini写Style Bible与Three.js](../cases/antigravity-gemini-zelva-rick-threejs-style-bible.md) — 教程转述用Antigravity与Gemini Neon测参考3D短片的钩子、镜头、语速和反转时点，再固化风格规范、代码渲染并自查；未取得原教程或成片对照。 **[REA · 待验证]**
+- [参考图到步枪外观模型：Claude配无头Blender替代品的版权拒答测试](../cases/claude-headless-blender-rifle-image-reconstruction.md) — 作者称以参考图、Claude生成物和真实步枪作比较，试用无头Blender重实现时遇版权说教；未见附件、模型文件或几何精度测量。 **[其他 AI 逆向 · 分析测试]**
+- [CameraLogBench：去掉元数据，让模型从视频画面反推相机Log曲线](../cases/cameralogbench-video-log-curve-inference.md) — 日报转述MediaStormBench首个子集用330段真实未调色素材反推Log曲线；13模型最高25.9%，附规范也仅27%，不把识别结果当相机来源认证。 **[其他 AI 逆向 · 分析测试]**
+- [KuroCat照片捏猫：AI读取MCP schema，把自家猫外观重建成桌宠参数](../cases/kurocat-photo-mcp-pet-appearance-reconstruction.md) — KuroCat介绍提出把宠物照片交桌面AI，经get_cat_schema与upsert_cat生成桌宠，并可微调耳色和异瞳；未给照片前后对照，不等于精确3D扫描。 **[其他 AI 逆向 · 待验证]**
 - [同片换主角：星砚用rea-video对照Grok与即梦，2.0多次失败](../cases/rea-video-grok-seedance-character-replacement-comparison.md) — 星砚AI手记称用rea-video拆同一参考片，给Grok与即梦相同提示词；2.0混用新旧主角，2.5仅一次样片被评价尚可。 **[REA · 分析测试]**
 - [PenGPT：从扫描字迹反推笔触，用Claude与InkSight拟合手写风格](../cases/pengpt-inksight-static-handwriting-stroke-reconstruction.md) — lifcc介绍Sam Greydanus的PenGPT；固定文档确认照片经Claude读词、InkSight追踪再拟合风格，但数据未公开，笔触重建不是找回真实历史笔顺。 **[其他 AI 逆向 · 分析测试]**
 - [Windows内核子系统多大：Artem Baranov用LLM写IDA与Ghidra统计脚本](../cases/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov称LLM编写Python脚本，在IDA和Ghidra中计算Windows内核子系统大小，供博客使用；没有数字结果或工时。 **[其他 AI 逆向 · 待验证]**

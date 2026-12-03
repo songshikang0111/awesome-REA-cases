@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3231 entries**, organized by use case, without a Top-N or popularity threshold.
+**3243 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (633)
-- [Hardware and interoperability](categories/en/hardware.md) (839)
-- [Applications and clients](categories/en/apps.md) (1332)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (427)
+- [Hardware and interoperability](categories/en/hardware.md) (841)
+- [Applications and clients](categories/en/apps.md) (1337)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (432)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -664,6 +664,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Tracking satellites with Seestar: Claude and Python extend Wi-Fi dual-axis control](cases/en/seestar-claude-python-wifi-satellite-tracking.md) — The author credits Claude, seestarpy and Skyfield for continuous satellite-position calculations, dual-axis speed control and corrections every two seconds. Firmware-induced jumps remain; no reflashing or measured accuracy is established. **[Other AI-assisted work · Needs verification]**
+- [An air purifier offline for two years: failed Sol app control, then REA pairing-code research](cases/en/rea-smart-air-purifier-wifi-pairing-investigation.md) — The author reports a smart air purifier unable to join Wi-Fi for over two years. Sol 6.2 app control failed, so REA inspected the app's connection logic. Final connectivity, model and analysis output remain unknown. **[REA · In progress]**
 - [Buy a device and ask Claude to remove its cloud dependency: lutfijd's firmware idea](cases/en/lutfijd-claude-firmware-remove-cloud-dependency-idea.md) — lutfijd suggests buying a device and having Claude reverse its firmware to remove cloud dependence. The model of device, firmware analysis and offline results are unverified. **[Other AI-assisted work · Needs verification]**
 - [PhysDesignBench: rebuild and simulate agent device designs instead of judging pictures](cases/en/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani describes eleven model–agent setups, ten reimplementation and sixteen open-ended physics-design tasks. His thread reports Astra meeting targets on 19.2%; raw evaluations were not checked. **[Other AI-assisted work · Analysis test]**
 - [Pebble Index 01 into MeDB: elsirion reports agent-led app reversing for ring input and headphone replies](cases/en/elsirion-pebble-index01-agent-medb-integration.md) — elsirion says an agent reversed Pebble's app to connect a new Index 01 to custom MeDB, allowing spoken questions on the move and replies in headphones. No protocol or code is supplied. **[Other AI-assisted work · Needs verification]**
@@ -1506,6 +1508,11 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Rebuild only the CRM workflows you use: REA observation, quotations and invoicing](cases/en/rea-laravel-rust-personal-crm-quotation-invoicing.md) — To escape a subscription used for only about 20% of its features, the author has started a small CRM with quotations and invoicing. Read-only observation, sanitized HARs and workflow tests are prescribed, not demonstrated as passing. **[REA · In progress]**
+- [Jibiki to macOS Dictionary: Claude Code infers a native format from XML and a built-in sample](cases/en/marcarea-jibiki-claude-macos-dictionary.md) — The MarcArea author reports giving Claude Code Jibiki XML and a built-in dictionary sample, producing a native .dictionary bundle in days and iterating on edge cases and unit tests. Source, coverage and reruns are absent. **[Other AI-assisted work · Needs verification]**
+- [Reviving Le Petit Robert 2011: Claude Code reverses .DAT data for native macOS entries and audio](cases/en/marcarea-petit-robert-2011-claude-dat-recovery.md) — The MarcArea author reports recovering binary data from an obsolete PowerPC/i386 dictionary into a native macOS bundle with pronunciations. Completion in days is self-reported; the converter and integrity tests are absent. **[Other AI-assisted work · Needs verification]**
+- [Forma rebuilds headless Blender workflows for agents: 95.5% is a multi-attempt result](cases/en/forma-rust-headless-blender-agent-modeling.md) — Rust and a declarative pipeline replace selected bpy modeling, boolean and preview workflows. Pinned docs report 95.5% Pass@3 over 67 paired trials but 67.2% on first attempts—not all of Blender or an independent rerun. **[Other AI-assisted work · Analysis test]**
+- [Oil Slide: measure AI slide images and reconstruct editable HTML and native PPTX](cases/en/oil-slide-image-editable-html-pptx-reconstruction.md) — A local-test account reports recovering colors and layout from a design image, with eleven native text boxes and a separate illustration in PPTX. Pinned docs confirm the workflow; timings and 95 tests were not rerun here. **[Other AI-assisted work · Analysis test]**
 - [An ad-free meditation-timer alternative: an AI rebuild described in a translated Wired essay](cases/en/wired-ai-meditation-timer-reimplementation-report.md) — A Chinese repost of a Wired essay says its author rebuilt a familiar iOS meditation timer with AI despite not knowing Swift. App names and behavioral comparisons are absent. **[Other AI-assisted work · Needs verification]**
 - [Finer network blocking: a translated Wired essay describes an AI-assisted SelfControl fork](cases/en/wired-ai-selfcontrol-network-filter-fork-report.md) — The essay's author says a machine forked SelfControl to control network access more precisely. The branch, rules and tests were not obtained. **[Other AI-assisted work · Needs verification]**
 - [A clipboard manager rebuilt for inspection: an AI-reversing account in a translated Wired essay](cases/en/wired-ai-clipboard-manager-audit-rebuild-report.md) — The essay's author, unsure whether a clipboard manager leaked input, reports machine-assisted reversing and a replacement whose security behavior they can inspect. This does not establish theft by the original. **[Other AI-assisted work · Needs verification]**
@@ -2841,6 +2848,11 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Popost beta: rebuild social videos and posts from links, then edit the result](cases/en/popost-agent-social-video-post-reconstruction.md) — The team announces a beta claiming 10+ social platforms, 200+ templates and 20+ agents for recreating videos and posts. Product claims do not establish success rates or viral reach. **[Other AI-assisted work · In progress]**
+- [Zelva/Rick-style shorts: REA Video parameters, a Gemini Style Bible and Three.js](cases/en/antigravity-gemini-zelva-rick-threejs-style-bible.md) — A tutorial retelling prescribes analyzing hooks, shots, speech and reversal timing, then writing reusable style rules and rendering code with Antigravity and Gemini Neon. The original tutorial and output comparisons were not obtained. **[REA · Needs verification]**
+- [A rifle's appearance from a reference image: Claude and a headless Blender alternative, with refusal limits](cases/en/claude-headless-blender-rifle-image-reconstruction.md) — The author compares a reference, a Claude result and a real rifle while testing a headless Blender reimplementation, reporting copyright refusals. Attachments, model files and geometry measurements were not reviewed. **[Other AI-assisted work · Analysis test]**
+- [CameraLogBench: infer a camera's Log curve from video after removing metadata](cases/en/cameralogbench-video-log-curve-inference.md) — A digest describes 330 ungraded clips in MediaStormBench's first subset. The best of thirteen models reportedly reaches 25.9%, or 27% with specifications—not reliable camera-provenance authentication. **[Other AI-assisted work · Analysis test]**
+- [KuroCat photo-to-pet workflow: desktop AI maps a cat's appearance into MCP parameters](cases/en/kurocat-photo-mcp-pet-appearance-reconstruction.md) — A KuroCat introduction describes giving desktop AI a pet photo, then using get_cat_schema and upsert_cat to create a desktop companion and adjust ear colors or heterochromia. No before/after example or exact 3D scan is established. **[Other AI-assisted work · Needs verification]**
 - [Replacing a video's lead: rea-video, Grok and Seedance, with repeated 2.0 failures](cases/en/rea-video-grok-seedance-character-replacement-comparison.md) — @saber_kurama reports analyzing one reference with rea-video and using the same prompt with Grok and Seedance. Version 2.0 mixed old and new leads; one 2.5 sample was judged acceptable. **[REA · Analysis test]**
 - [PenGPT: reconstruct strokes from scanned handwriting, then fit style with Claude and InkSight](cases/en/pengpt-inksight-static-handwriting-stroke-reconstruction.md) — lifcc introduces Sam Greydanus's PenGPT. Pinned docs confirm Claude reading photo words and InkSight tracing them for style fitting, but datasets are unreleased and reconstructed strokes are not recovered historical pen order. **[Other AI-assisted work · Analysis test]**
 - [Sizing Windows kernel subsystems: Artem Baranov uses an LLM for IDA and Ghidra scripts](cases/en/artem-baranov-llm-ida-ghidra-windows-kernel-sizing.md) — Artem I. Baranov says an LLM wrote Python scripts to measure Windows kernel subsystems in IDA and Ghidra for his blog. Numeric results and measured labor are absent. **[Other AI-assisted work · Needs verification]**
