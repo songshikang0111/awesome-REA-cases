@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [知乎广告怎么拉起微信小程序：Karuboniru称AI逆向发现白名单回退链路](../cases/zhihu-xiaomi-wechat-miniapp-ai-launch-analysis.md) — Karuboniru观察知乎广告越过小米启动限制，称ds与6.0能分析、6.2Astra拒绝，并推测先直启失败再开微信的白名单链路；没有代码、系统版本或抓包验证。 **[其他 AI 逆向 · 分析测试]**
 - [STITCH Rehost：Ghidra与LLM重建三星媒体库，用原二进制约束可编译的错代码](../cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab报告把三星AArch64媒体库重建为可在x86-64加ASan的C；JPEG样本4059项输出一致、143个真机崩溃输入重现为项目测试，4个零日尚待披露，不是全部函数等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [三个自写JS文件测REA：导入关系正确，却有140个unknowns与Electron误分类](../cases/ethan-rea-owned-notes-three-js-static-test.md) — Ethan用已知真相的笔记网页样例检验REA，称4.4秒定位导入、函数和存储键，但搜索语义、防抖延迟与平台分类有缺口；无原始样例与复测。 **[REA · 分析测试]**
 - [Will的逆向Agent原语库：SQLite/FTS5检索340配方，再按实际成效重排](../cases/will-re-primitives-shared-agent-outcome-library.md) — Will Archer描述多个逆向Agent共读写re-primitives，以前置条件、阶段与成效账本复用方法，称92条来自补挖运行；未取得库、样本或验证账本。 **[其他 AI 逆向 · 进行中]**

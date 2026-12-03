@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Game Agent Skill：转述先拆游戏成Rust模拟器，再限预算训练与回放](../cases/game-autoresearch-agent-rust-simulator-training-skill.md) — DDJCXX介绍game-autoresearch的反编译/封装、Rust模拟与训练闭环，列五款游戏和Gemini Neon成本宣传；没有核对目标仓库或测试，不认证一次生成超人Bot。 **[其他 AI 逆向 · 待验证]**
+- [极品飞车III静态重编译v1.1：转述Claude参与，PS3与Vita联网仍待真机](../cases/nfs3-hot-pursuit-claude-static-recompilation-v11.md) — TheEmporium83介绍Onur Buyukcaglar将1998年NFS III加Modern Patch的PC程序转C，目标Windows/PS3/Vita；帧率与功能为转述，主机联网明确未真机验证。 **[其他 AI 逆向 · 待验证]**
 - [所谓GTA6的ATM与摄像头Mod：morokxx称Claude改规则，演示真实性未核](../cases/morokxx-alleged-gta6-claude-atm-camera-mod.md) — morokxx称Claude Code写18行脚本，在所谓GTA6中禁摄像头、改ATM行为，27秒拿到游戏内31500美元且零通缉；无代码、认证版本或可核演示，不是现实取款攻击。 **[其他 AI 逆向 · 待验证]**
 - [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](../cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](../cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**

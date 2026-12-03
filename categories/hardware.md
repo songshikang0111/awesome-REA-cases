@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [旧坚果手机刷Android 13：neohob称AI组合Mokaa与Lineage并逐项修硬件](../cases/smartisan-ai-mokaa-lineage20-android13-port.md) — neohob报告两周AI辅助固件适配，组合Mokaa与Lineage20源码刷入Android13，再修指纹、触摸和无线问题；型号、代码与测试缺失，仍有小问题。 **[其他 AI 逆向 · 进行中]**
+- [Ricoh GR IV单位与画幅改造：LandmanLife称复用逆向仓库，AI角色未明](../cases/landmanlife-ricoh-griv-repo-settings-mod.md) — LandmanLife称借已有GitHub逆向项目把GR IV距离单位改为英尺并添加画幅与胶片风格；这是相机固件研究背景，未明确AI直接参与该目标。 **[未确认使用 REA · 相关项目]**
+- [Fujifilm X-Pro1自定义标签：Claude拒绝后ChatGPT给固件，尚未刷入](../cases/landmanlife-fujifilm-xpro1-chatgpt-profile-label-firmware.md) — LandmanLife想将Custom1/2改成胶片预设名，称Claude以网络研究限制拒绝、ChatGPT生成固件；仍等repacker检查校验和与测试，不能说真机可用。 **[其他 AI 逆向 · 进行中]**
 - [Jan的实验室Claude互通：电源、Picotech示波器与调试器，写刷固件并夜间测试](../cases/claude-lab-psu-picotech-debug-probe-integration.md) — Jan Johansen称约两个月前开始让Claude控制实验设备，现已覆盖PSU、Picotech示波器及多种编程器，并写刷固件、自动夜测；未给协议逆向细节或测试日志。 **[其他 AI 逆向 · 相关项目]**
 - [电视蓝牙遥控协议研究被拒：Parneet称新会话Claude仍只给外接设备替代方案](../cases/parneet-claude-tv-bluetooth-remote-protocol-refusal.md) — Parneet Guraya想不外接设备实现电视遥控器已有的蓝牙行为，称重试Claude仍拒绝逆向协议；只记录未成功尝试，没有型号、协议或实现。 **[其他 AI 逆向 · 待验证]**
 - [Seestar追低轨卫星：Claude与Python经Wi-Fi改写双轴跟踪流程](../cases/seestar-claude-python-wifi-satellite-tracking.md) — 作者称用Claude、seestarpy与Skyfield计算卫星位置，持续调双轴速度、每两秒读位置纠偏；保留固件停轴导致跳动，不称重新刷固件或已核跟踪精度。 **[其他 AI 逆向 · 待验证]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3255 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3264 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（635）
-- [硬件与设备互通](categories/hardware.md)（843）
-- [应用与客户端](categories/apps.md)（1341）
-- [算法与功能重建](categories/algorithms.md)（436）
+- [游戏与游戏保存](categories/games.md)（637）
+- [硬件与设备互通](categories/hardware.md)（846）
+- [应用与客户端](categories/apps.md)（1342）
+- [算法与功能重建](categories/algorithms.md)（439）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Game Agent Skill：转述先拆游戏成Rust模拟器，再限预算训练与回放](cases/game-autoresearch-agent-rust-simulator-training-skill.md) — DDJCXX介绍game-autoresearch的反编译/封装、Rust模拟与训练闭环，列五款游戏和Gemini Neon成本宣传；没有核对目标仓库或测试，不认证一次生成超人Bot。 **[其他 AI 逆向 · 待验证]**
+- [极品飞车III静态重编译v1.1：转述Claude参与，PS3与Vita联网仍待真机](cases/nfs3-hot-pursuit-claude-static-recompilation-v11.md) — TheEmporium83介绍Onur Buyukcaglar将1998年NFS III加Modern Patch的PC程序转C，目标Windows/PS3/Vita；帧率与功能为转述，主机联网明确未真机验证。 **[其他 AI 逆向 · 待验证]**
 - [所谓GTA6的ATM与摄像头Mod：morokxx称Claude改规则，演示真实性未核](cases/morokxx-alleged-gta6-claude-atm-camera-mod.md) — morokxx称Claude Code写18行脚本，在所谓GTA6中禁摄像头、改ATM行为，27秒拿到游戏内31500美元且零通缉；无代码、认证版本或可核演示，不是现实取款攻击。 **[其他 AI 逆向 · 待验证]**
 - [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
@@ -664,6 +666,9 @@
 
 ### 硬件与设备互通
 
+- [旧坚果手机刷Android 13：neohob称AI组合Mokaa与Lineage并逐项修硬件](cases/smartisan-ai-mokaa-lineage20-android13-port.md) — neohob报告两周AI辅助固件适配，组合Mokaa与Lineage20源码刷入Android13，再修指纹、触摸和无线问题；型号、代码与测试缺失，仍有小问题。 **[其他 AI 逆向 · 进行中]**
+- [Ricoh GR IV单位与画幅改造：LandmanLife称复用逆向仓库，AI角色未明](cases/landmanlife-ricoh-griv-repo-settings-mod.md) — LandmanLife称借已有GitHub逆向项目把GR IV距离单位改为英尺并添加画幅与胶片风格；这是相机固件研究背景，未明确AI直接参与该目标。 **[未确认使用 REA · 相关项目]**
+- [Fujifilm X-Pro1自定义标签：Claude拒绝后ChatGPT给固件，尚未刷入](cases/landmanlife-fujifilm-xpro1-chatgpt-profile-label-firmware.md) — LandmanLife想将Custom1/2改成胶片预设名，称Claude以网络研究限制拒绝、ChatGPT生成固件；仍等repacker检查校验和与测试，不能说真机可用。 **[其他 AI 逆向 · 进行中]**
 - [Jan的实验室Claude互通：电源、Picotech示波器与调试器，写刷固件并夜间测试](cases/claude-lab-psu-picotech-debug-probe-integration.md) — Jan Johansen称约两个月前开始让Claude控制实验设备，现已覆盖PSU、Picotech示波器及多种编程器，并写刷固件、自动夜测；未给协议逆向细节或测试日志。 **[其他 AI 逆向 · 相关项目]**
 - [电视蓝牙遥控协议研究被拒：Parneet称新会话Claude仍只给外接设备替代方案](cases/parneet-claude-tv-bluetooth-remote-protocol-refusal.md) — Parneet Guraya想不外接设备实现电视遥控器已有的蓝牙行为，称重试Claude仍拒绝逆向协议；只记录未成功尝试，没有型号、协议或实现。 **[其他 AI 逆向 · 待验证]**
 - [Seestar追低轨卫星：Claude与Python经Wi-Fi改写双轴跟踪流程](cases/seestar-claude-python-wifi-satellite-tracking.md) — 作者称用Claude、seestarpy与Skyfield计算卫星位置，持续调双轴速度、每两秒读位置纠偏；保留固件停轴导致跳动，不称重新刷固件或已核跟踪精度。 **[其他 AI 逆向 · 待验证]**
@@ -1510,6 +1515,7 @@
 
 ### 应用与客户端
 
+- [知乎广告怎么拉起微信小程序：Karuboniru称AI逆向发现白名单回退链路](cases/zhihu-xiaomi-wechat-miniapp-ai-launch-analysis.md) — Karuboniru观察知乎广告越过小米启动限制，称ds与6.0能分析、6.2Astra拒绝，并推测先直启失败再开微信的白名单链路；没有代码、系统版本或抓包验证。 **[其他 AI 逆向 · 分析测试]**
 - [STITCH Rehost：Ghidra与LLM重建三星媒体库，用原二进制约束可编译的错代码](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab报告把三星AArch64媒体库重建为可在x86-64加ASan的C；JPEG样本4059项输出一致、143个真机崩溃输入重现为项目测试，4个零日尚待披露，不是全部函数等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [三个自写JS文件测REA：导入关系正确，却有140个unknowns与Electron误分类](cases/ethan-rea-owned-notes-three-js-static-test.md) — Ethan用已知真相的笔记网页样例检验REA，称4.4秒定位导入、函数和存储键，但搜索语义、防抖延迟与平台分类有缺口；无原始样例与复测。 **[REA · 分析测试]**
 - [Will的逆向Agent原语库：SQLite/FTS5检索340配方，再按实际成效重排](cases/will-re-primitives-shared-agent-outcome-library.md) — Will Archer描述多个逆向Agent共读写re-primitives，以前置条件、阶段与成效账本复用方法，称92条来自补挖运行；未取得库、样本或验证账本。 **[其他 AI 逆向 · 进行中]**
@@ -2854,7 +2860,10 @@
 
 ### 算法与功能重建
 
-- [Claude陪读X推荐源码：loop0hole拆互动诱导标签、回复豁免与负反馈权重](cases/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole称与Claude逐版读X开源算法，报告211文件、约1.5万行更新中的标签与权重变化；最终开关不公开，不能确认生产已扣互动分。 **[其他 AI 逆向 · 分析测试]**
+- [石头到太空的30秒动画：sundyme称Opus重建、Gemini查逐帧拟合流程](cases/opus-threejs-stone-to-space-video-reconstruction.md) — sundyme转述chetaslua用新Opus把参考视频重建为Three.js，并称自己运行仓库、让Gemini检查源码；截图QA与轨迹拟合不是一句提示完成，未独立检查源码或画面对照。 **[其他 AI 逆向 · 待验证]**
+- [睡前交给Gemini的三条视频：Frank Fang的提示词逆向进行中计划](cases/gemini-three-video-prompt-reversal-overnight-plan.md) — Frank Fang说让Gemini继续做三个视频的提示词逆向；只记录明确的工作安排，视频身份、输出和效果未知，不把旁述Codex审查或效率预测当成果。 **[其他 AI 逆向 · 进行中]**
+- [自写图像反推提示词程序：Ay_Eye_Obscura9称每日使用，仍不清楚遗漏](cases/image-to-prompt-daily-study-program-report.md) — 作者称自写并每天用image-to-prompt逆向程序，所引账号是最初研究对象，也承认方法理解与覆盖不足；没有给源码、样图或重建对照。 **[其他 AI 逆向 · 进行中]**
+- [Claude陪读X推荐源码：loop0hole拆互动诱导标签、回复豁免与负反馈权重](cases/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole称与Claude读X算法的211文件更新；西语转述补同语言测试及禁用功能细节，不是独立验证，最终开关仍不公开，不能确认线上已扣互动分。 **[其他 AI 逆向 · 分析测试]**
 - [从AI交易宣传反查实现：Codex拆开源架构、调用链与链上资金流的学习idea](cases/codex-web3-trading-architecture-fund-flow-study-idea.md) — 作者提出把未具名AI链上交易项目当技术索引，找开源对应物再用Codex研究钱包授权、PDA、跨链和资金流，最后测试网验证；未报告完成或收益。 **[其他 AI 逆向 · 待验证]**
 - [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
 - [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
@@ -2880,7 +2889,7 @@
 - [VoxelSpace自制地形：给Claude或Codex的2.5D算法重建idea](cases/voxelspace-claude-codex-procedural-terrain-idea.md) — 黑箱之外给出按VoxelSpace公开算法重建单文件飞行沙盒的提示词，要求程序化地图、y-buffer和LOD；不是已经核验的AI执行记录或Comanche源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [收藏Reels反推15秒模板：MotionViz的Claude/Gemini内容重建流程](cases/saved-reels-claude-gemini-15second-template-report.md) — MotionViz称用收藏Reels截图让Claude/Gemini拆开场钩子，再重复15秒镜头模板；14天724575浏览为账号自报，不证明该流程造成增长。 **[其他 AI 逆向 · 待验证]**
 - [可编译不等于行为一致：七架构Ghidra伪代码修复审计转述](cases/llm-ghidra-compilability-behavior-trap-report.md) — Acorner-VJ称LLM让伪代码可编译率75%至90%，行为等价却74%至62%，部分CVE崩溃消失；未取得审计方法与原始数据，保留为转述。 **[其他 AI 逆向 · 待验证]**
-- [YouTube AI动画风格到Skill：Kelano称可数分钟制作新风格](cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano称拆解YouTube AI动画后整理为skill，作者串给资源入口并称开源；未取得技能内容或重建对照，百万播放指参考类型不是他的结果。 **[其他 AI 逆向 · 待验证]**
+- [reverse-video与style-short：Kelano从频道风格到132轮动画迭代，声音仍须人听](cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano把参考频道拆成风格数据再原创短片；12月3日转述与固定README补证8小时132轮、54秒样片，也披露声音失真及另一风格外观仅4/10，非数分钟普遍成功。 **[其他 AI 逆向 · 待验证]**
 - [TransformerLens：从权重与激活研究模型学到了什么算法](cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
 - [nnsight：在模型forward pass中观察与干预内部值](cases/interpretability-nnsight-forward-pass-interventions.md) — 七项目导读中的nnsight用trace描述内部层输出、梯度和注意力读写；文档区分本机执行与NDIF远程模型，不把可观察等同已解释。 **[未确认使用 REA · 相关项目]**
 - [SAELens：用稀疏自编码器拆解模型激活，而不是读取完整思维](cases/interpretability-saelens-sparse-autoencoder-research.md) — 七仓库导读列SAELens训练与分析稀疏自编码器；固定README说明可接任意PyTorch模型激活，特征分解不是唯一语义解释或安全认证。 **[未确认使用 REA · 相关项目]**

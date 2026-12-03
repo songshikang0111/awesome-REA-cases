@@ -2,7 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
-- [Claude陪读X推荐源码：loop0hole拆互动诱导标签、回复豁免与负反馈权重](../cases/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole称与Claude逐版读X开源算法，报告211文件、约1.5万行更新中的标签与权重变化；最终开关不公开，不能确认生产已扣互动分。 **[其他 AI 逆向 · 分析测试]**
+- [石头到太空的30秒动画：sundyme称Opus重建、Gemini查逐帧拟合流程](../cases/opus-threejs-stone-to-space-video-reconstruction.md) — sundyme转述chetaslua用新Opus把参考视频重建为Three.js，并称自己运行仓库、让Gemini检查源码；截图QA与轨迹拟合不是一句提示完成，未独立检查源码或画面对照。 **[其他 AI 逆向 · 待验证]**
+- [睡前交给Gemini的三条视频：Frank Fang的提示词逆向进行中计划](../cases/gemini-three-video-prompt-reversal-overnight-plan.md) — Frank Fang说让Gemini继续做三个视频的提示词逆向；只记录明确的工作安排，视频身份、输出和效果未知，不把旁述Codex审查或效率预测当成果。 **[其他 AI 逆向 · 进行中]**
+- [自写图像反推提示词程序：Ay_Eye_Obscura9称每日使用，仍不清楚遗漏](../cases/image-to-prompt-daily-study-program-report.md) — 作者称自写并每天用image-to-prompt逆向程序，所引账号是最初研究对象，也承认方法理解与覆盖不足；没有给源码、样图或重建对照。 **[其他 AI 逆向 · 进行中]**
+- [Claude陪读X推荐源码：loop0hole拆互动诱导标签、回复豁免与负反馈权重](../cases/loop0hole-claude-x-feed-ranking-source-analysis.md) — loop0hole称与Claude读X算法的211文件更新；西语转述补同语言测试及禁用功能细节，不是独立验证，最终开关仍不公开，不能确认线上已扣互动分。 **[其他 AI 逆向 · 分析测试]**
 - [从AI交易宣传反查实现：Codex拆开源架构、调用链与链上资金流的学习idea](../cases/codex-web3-trading-architecture-fund-flow-study-idea.md) — 作者提出把未具名AI链上交易项目当技术索引，找开源对应物再用Codex研究钱包授权、PDA、跨链和资金流，最后测试网验证；未报告完成或收益。 **[其他 AI 逆向 · 待验证]**
 - [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](../cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
 - [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](../cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
@@ -28,7 +31,7 @@
 - [VoxelSpace自制地形：给Claude或Codex的2.5D算法重建idea](../cases/voxelspace-claude-codex-procedural-terrain-idea.md) — 黑箱之外给出按VoxelSpace公开算法重建单文件飞行沙盒的提示词，要求程序化地图、y-buffer和LOD；不是已经核验的AI执行记录或Comanche源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [收藏Reels反推15秒模板：MotionViz的Claude/Gemini内容重建流程](../cases/saved-reels-claude-gemini-15second-template-report.md) — MotionViz称用收藏Reels截图让Claude/Gemini拆开场钩子，再重复15秒镜头模板；14天724575浏览为账号自报，不证明该流程造成增长。 **[其他 AI 逆向 · 待验证]**
 - [可编译不等于行为一致：七架构Ghidra伪代码修复审计转述](../cases/llm-ghidra-compilability-behavior-trap-report.md) — Acorner-VJ称LLM让伪代码可编译率75%至90%，行为等价却74%至62%，部分CVE崩溃消失；未取得审计方法与原始数据，保留为转述。 **[其他 AI 逆向 · 待验证]**
-- [YouTube AI动画风格到Skill：Kelano称可数分钟制作新风格](../cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano称拆解YouTube AI动画后整理为skill，作者串给资源入口并称开源；未取得技能内容或重建对照，百万播放指参考类型不是他的结果。 **[其他 AI 逆向 · 待验证]**
+- [reverse-video与style-short：Kelano从频道风格到132轮动画迭代，声音仍须人听](../cases/kelano-youtube-ai-animation-style-skill.md) — Baptiste/Kelano把参考频道拆成风格数据再原创短片；12月3日转述与固定README补证8小时132轮、54秒样片，也披露声音失真及另一风格外观仅4/10，非数分钟普遍成功。 **[其他 AI 逆向 · 待验证]**
 - [TransformerLens：从权重与激活研究模型学到了什么算法](../cases/interpretability-transformerlens-model-activation-hooks.md) — Gyomei的七仓库导读列TransformerLens；固定README明确通过缓存、编辑和替换激活研究训练所得算法，不等于直接读取真实思维。 **[未确认使用 REA · 相关项目]**
 - [nnsight：在模型forward pass中观察与干预内部值](../cases/interpretability-nnsight-forward-pass-interventions.md) — 七项目导读中的nnsight用trace描述内部层输出、梯度和注意力读写；文档区分本机执行与NDIF远程模型，不把可观察等同已解释。 **[未确认使用 REA · 相关项目]**
 - [SAELens：用稀疏自编码器拆解模型激活，而不是读取完整思维](../cases/interpretability-saelens-sparse-autoencoder-research.md) — 七仓库导读列SAELens训练与分析稀疏自编码器；固定README说明可接任意PyTorch模型激活，特征分解不是唯一语义解释或安全认证。 **[未确认使用 REA · 相关项目]**
