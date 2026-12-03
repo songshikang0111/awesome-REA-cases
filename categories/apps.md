@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [vMix的自有版本：NightNation用Craft Anything研究，想把Hermes嵌入广播工具](../cases/nightnation-vmix-craft-anything-hermes-rebuild.md) — NightNation称正在用Craft Anything研究vMix，目标是自有且可快速定制的广播录制工具，并将Hermes纳入设计；没有代码、功能对照或运行结果。 **[其他 AI 逆向 · 进行中]**
+- [GCSA安卓利用链研究：转述Agent串联驱动逆向与六台设备适配](../cases/gcsa-agent-apt29-android-six-device-chain-report.md) — 雪踏乌云称GCSA安全Agent把APT29安卓链的驱动逆向、堆布局校准与跨厂商seccomp适配组成流水线，几天内在六台设备复现；未取得团队原文或验证记录。 **[其他 AI 逆向 · 待验证]**
 - [知乎广告怎么拉起微信小程序：Karuboniru称AI逆向发现白名单回退链路](../cases/zhihu-xiaomi-wechat-miniapp-ai-launch-analysis.md) — Karuboniru观察知乎广告越过小米启动限制，称ds与6.0能分析、6.2Astra拒绝，并推测先直启失败再开微信的白名单链路；没有代码、系统版本或抓包验证。 **[其他 AI 逆向 · 分析测试]**
 - [STITCH Rehost：Ghidra与LLM重建三星媒体库，用原二进制约束可编译的错代码](../cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab报告把三星AArch64媒体库重建为可在x86-64加ASan的C；JPEG样本4059项输出一致、143个真机崩溃输入重现为项目测试，4个零日尚待披露，不是全部函数等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [三个自写JS文件测REA：导入关系正确，却有140个unknowns与Electron误分类](../cases/ethan-rea-owned-notes-three-js-static-test.md) — Ethan用已知真相的笔记网页样例检验REA，称4.4秒定位导入、函数和存储键，但搜索语义、防抖延迟与平台分类有缺口；无原始样例与复测。 **[REA · 分析测试]**

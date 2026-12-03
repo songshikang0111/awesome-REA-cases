@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3264 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3273 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（637）
-- [硬件与设备互通](categories/hardware.md)（846）
-- [应用与客户端](categories/apps.md)（1342）
-- [算法与功能重建](categories/algorithms.md)（439）
+- [游戏与游戏保存](categories/games.md)（638）
+- [硬件与设备互通](categories/hardware.md)（848）
+- [应用与客户端](categories/apps.md)（1344）
+- [算法与功能重建](categories/algorithms.md)（443）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Kamata重建《山脊赛车V》：转述Claude写C++、私有参考构建作对照](cases/kamata-ridge-racer-v-claude-native-cpp-port.md) — TheEmporium83介绍danisandoval的Kamata v1.0.0，将2000年PS2赛车重建为Windows C++程序；Claude参与、模拟对照与Deck 90Hz均为转述，画质增强仍实验性。 **[其他 AI 逆向 · 待验证]**
 - [Game Agent Skill：转述先拆游戏成Rust模拟器，再限预算训练与回放](cases/game-autoresearch-agent-rust-simulator-training-skill.md) — DDJCXX介绍game-autoresearch的反编译/封装、Rust模拟与训练闭环，列五款游戏和Gemini Neon成本宣传；没有核对目标仓库或测试，不认证一次生成超人Bot。 **[其他 AI 逆向 · 待验证]**
 - [极品飞车III静态重编译v1.1：转述Claude参与，PS3与Vita联网仍待真机](cases/nfs3-hot-pursuit-claude-static-recompilation-v11.md) — TheEmporium83介绍Onur Buyukcaglar将1998年NFS III加Modern Patch的PC程序转C，目标Windows/PS3/Vita；帧率与功能为转述，主机联网明确未真机验证。 **[其他 AI 逆向 · 待验证]**
 - [所谓GTA6的ATM与摄像头Mod：morokxx称Claude改规则，演示真实性未核](cases/morokxx-alleged-gta6-claude-atm-camera-mod.md) — morokxx称Claude Code写18行脚本，在所谓GTA6中禁摄像头、改ATM行为，27秒拿到游戏内31500美元且零通缉；无代码、认证版本或可核演示，不是现实取款攻击。 **[其他 AI 逆向 · 待验证]**
@@ -666,6 +667,8 @@
 
 ### 硬件与设备互通
 
+- [让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现](cases/toto-claude-firmware-flush-sound-idea.md) — TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。 **[其他 AI 逆向 · 待验证]**
+- [GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑](cases/gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea.md) — Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。 **[其他 AI 逆向 · 待验证]**
 - [旧坚果手机刷Android 13：neohob称AI组合Mokaa与Lineage并逐项修硬件](cases/smartisan-ai-mokaa-lineage20-android13-port.md) — neohob报告两周AI辅助固件适配，组合Mokaa与Lineage20源码刷入Android13，再修指纹、触摸和无线问题；型号、代码与测试缺失，仍有小问题。 **[其他 AI 逆向 · 进行中]**
 - [Ricoh GR IV单位与画幅改造：LandmanLife称复用逆向仓库，AI角色未明](cases/landmanlife-ricoh-griv-repo-settings-mod.md) — LandmanLife称借已有GitHub逆向项目把GR IV距离单位改为英尺并添加画幅与胶片风格；这是相机固件研究背景，未明确AI直接参与该目标。 **[未确认使用 REA · 相关项目]**
 - [Fujifilm X-Pro1自定义标签：Claude拒绝后ChatGPT给固件，尚未刷入](cases/landmanlife-fujifilm-xpro1-chatgpt-profile-label-firmware.md) — LandmanLife想将Custom1/2改成胶片预设名，称Claude以网络研究限制拒绝、ChatGPT生成固件；仍等repacker检查校验和与测试，不能说真机可用。 **[其他 AI 逆向 · 进行中]**
@@ -1515,6 +1518,8 @@
 
 ### 应用与客户端
 
+- [vMix的自有版本：NightNation用Craft Anything研究，想把Hermes嵌入广播工具](cases/nightnation-vmix-craft-anything-hermes-rebuild.md) — NightNation称正在用Craft Anything研究vMix，目标是自有且可快速定制的广播录制工具，并将Hermes纳入设计；没有代码、功能对照或运行结果。 **[其他 AI 逆向 · 进行中]**
+- [GCSA安卓利用链研究：转述Agent串联驱动逆向与六台设备适配](cases/gcsa-agent-apt29-android-six-device-chain-report.md) — 雪踏乌云称GCSA安全Agent把APT29安卓链的驱动逆向、堆布局校准与跨厂商seccomp适配组成流水线，几天内在六台设备复现；未取得团队原文或验证记录。 **[其他 AI 逆向 · 待验证]**
 - [知乎广告怎么拉起微信小程序：Karuboniru称AI逆向发现白名单回退链路](cases/zhihu-xiaomi-wechat-miniapp-ai-launch-analysis.md) — Karuboniru观察知乎广告越过小米启动限制，称ds与6.0能分析、6.2Astra拒绝，并推测先直启失败再开微信的白名单链路；没有代码、系统版本或抓包验证。 **[其他 AI 逆向 · 分析测试]**
 - [STITCH Rehost：Ghidra与LLM重建三星媒体库，用原二进制约束可编译的错代码](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md) — MobileHackingLab报告把三星AArch64媒体库重建为可在x86-64加ASan的C；JPEG样本4059项输出一致、143个真机崩溃输入重现为项目测试，4个零日尚待披露，不是全部函数等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [三个自写JS文件测REA：导入关系正确，却有140个unknowns与Electron误分类](cases/ethan-rea-owned-notes-three-js-static-test.md) — Ethan用已知真相的笔记网页样例检验REA，称4.4秒定位导入、函数和存储键，但搜索语义、防抖延迟与平台分类有缺口；无原始样例与复测。 **[REA · 分析测试]**
@@ -2860,6 +2865,10 @@
 
 ### 算法与功能重建
 
+- [从旧播客卡片重做引言图：ChatGPT Work教程称黑白版满意，但漏了名字](cases/chatgpt-work-diary-ceo-reference-quote-card.md) — 剑的AI实验室转述Taimur jan用自己的YouTube链接和Diary of a CEO旧卡片作参考生成轮播；首次风格不到位、后喜欢黑白版，仍需补名字，不能自动剪出对应片段。 **[其他 AI 逆向 · 待验证]**
+- [从小频道反推视频选题：Shane Hummus教程用Claude筛参考，再改成IT实验](cases/shane-hummus-claude-youtube-reference-format-study.md) — 剑的AI实验室转述Shane Hummus让Claude分析高播放小频道的标题、缩略图与剪辑，再把资深者尝试入门岗位的实验角度改为IT版本；数字须人工核对，未验证传播或收入。 **[其他 AI 逆向 · 待验证]**
+- [十份字幕反推What IF动画公式：Kreelux教程让Claude归纳七拍，再逐镜检查](cases/jeremy-bearimy-claude-transcript-animation-formula.md) — 剑的AI实验室转述Kreelux教程，用Jeremy Bearimy热门视频字幕让Claude归纳节奏、限制和笑点，再做原创Blender动画；报告遮脸和穿模需反复修，收入只是估计。 **[其他 AI 逆向 · 待验证]**
+- [从自己的代理系统专利重建Python：Ted Tanner的SnakeByte文字逆向实验](cases/snakebyte-agent-system-patent-python-reconstruction.md) — Ted C. Tanner Jr.称提取自己US 8,412,646专利权利要求，让Agent仅凭文字重建Python代理生成系统；没有公开核对实现、测试或原系统行为一致性。 **[其他 AI 逆向 · 待验证]**
 - [石头到太空的30秒动画：sundyme称Opus重建、Gemini查逐帧拟合流程](cases/opus-threejs-stone-to-space-video-reconstruction.md) — sundyme转述chetaslua用新Opus把参考视频重建为Three.js，并称自己运行仓库、让Gemini检查源码；截图QA与轨迹拟合不是一句提示完成，未独立检查源码或画面对照。 **[其他 AI 逆向 · 待验证]**
 - [睡前交给Gemini的三条视频：Frank Fang的提示词逆向进行中计划](cases/gemini-three-video-prompt-reversal-overnight-plan.md) — Frank Fang说让Gemini继续做三个视频的提示词逆向；只记录明确的工作安排，视频身份、输出和效果未知，不把旁述Codex审查或效率预测当成果。 **[其他 AI 逆向 · 进行中]**
 - [自写图像反推提示词程序：Ay_Eye_Obscura9称每日使用，仍不清楚遗漏](cases/image-to-prompt-daily-study-program-report.md) — 作者称自写并每天用image-to-prompt逆向程序，所引账号是最初研究对象，也承认方法理解与覆盖不足；没有给源码、样图或重建对照。 **[其他 AI 逆向 · 进行中]**

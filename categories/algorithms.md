@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从旧播客卡片重做引言图：ChatGPT Work教程称黑白版满意，但漏了名字](../cases/chatgpt-work-diary-ceo-reference-quote-card.md) — 剑的AI实验室转述Taimur jan用自己的YouTube链接和Diary of a CEO旧卡片作参考生成轮播；首次风格不到位、后喜欢黑白版，仍需补名字，不能自动剪出对应片段。 **[其他 AI 逆向 · 待验证]**
+- [从小频道反推视频选题：Shane Hummus教程用Claude筛参考，再改成IT实验](../cases/shane-hummus-claude-youtube-reference-format-study.md) — 剑的AI实验室转述Shane Hummus让Claude分析高播放小频道的标题、缩略图与剪辑，再把资深者尝试入门岗位的实验角度改为IT版本；数字须人工核对，未验证传播或收入。 **[其他 AI 逆向 · 待验证]**
+- [十份字幕反推What IF动画公式：Kreelux教程让Claude归纳七拍，再逐镜检查](../cases/jeremy-bearimy-claude-transcript-animation-formula.md) — 剑的AI实验室转述Kreelux教程，用Jeremy Bearimy热门视频字幕让Claude归纳节奏、限制和笑点，再做原创Blender动画；报告遮脸和穿模需反复修，收入只是估计。 **[其他 AI 逆向 · 待验证]**
+- [从自己的代理系统专利重建Python：Ted Tanner的SnakeByte文字逆向实验](../cases/snakebyte-agent-system-patent-python-reconstruction.md) — Ted C. Tanner Jr.称提取自己US 8,412,646专利权利要求，让Agent仅凭文字重建Python代理生成系统；没有公开核对实现、测试或原系统行为一致性。 **[其他 AI 逆向 · 待验证]**
 - [石头到太空的30秒动画：sundyme称Opus重建、Gemini查逐帧拟合流程](../cases/opus-threejs-stone-to-space-video-reconstruction.md) — sundyme转述chetaslua用新Opus把参考视频重建为Three.js，并称自己运行仓库、让Gemini检查源码；截图QA与轨迹拟合不是一句提示完成，未独立检查源码或画面对照。 **[其他 AI 逆向 · 待验证]**
 - [睡前交给Gemini的三条视频：Frank Fang的提示词逆向进行中计划](../cases/gemini-three-video-prompt-reversal-overnight-plan.md) — Frank Fang说让Gemini继续做三个视频的提示词逆向；只记录明确的工作安排，视频身份、输出和效果未知，不把旁述Codex审查或效率预测当成果。 **[其他 AI 逆向 · 进行中]**
 - [自写图像反推提示词程序：Ay_Eye_Obscura9称每日使用，仍不清楚遗漏](../cases/image-to-prompt-daily-study-program-report.md) — 作者称自写并每天用image-to-prompt逆向程序，所引账号是最初研究对象，也承认方法理解与覆盖不足；没有给源码、样图或重建对照。 **[其他 AI 逆向 · 进行中]**

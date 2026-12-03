@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现](../cases/toto-claude-firmware-flush-sound-idea.md) — TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。 **[其他 AI 逆向 · 待验证]**
+- [GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑](../cases/gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea.md) — Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。 **[其他 AI 逆向 · 待验证]**
 - [旧坚果手机刷Android 13：neohob称AI组合Mokaa与Lineage并逐项修硬件](../cases/smartisan-ai-mokaa-lineage20-android13-port.md) — neohob报告两周AI辅助固件适配，组合Mokaa与Lineage20源码刷入Android13，再修指纹、触摸和无线问题；型号、代码与测试缺失，仍有小问题。 **[其他 AI 逆向 · 进行中]**
 - [Ricoh GR IV单位与画幅改造：LandmanLife称复用逆向仓库，AI角色未明](../cases/landmanlife-ricoh-griv-repo-settings-mod.md) — LandmanLife称借已有GitHub逆向项目把GR IV距离单位改为英尺并添加画幅与胶片风格；这是相机固件研究背景，未明确AI直接参与该目标。 **[未确认使用 REA · 相关项目]**
 - [Fujifilm X-Pro1自定义标签：Claude拒绝后ChatGPT给固件，尚未刷入](../cases/landmanlife-fujifilm-xpro1-chatgpt-profile-label-firmware.md) — LandmanLife想将Custom1/2改成胶片预设名，称Claude以网络研究限制拒绝、ChatGPT生成固件；仍等repacker检查校验和与测试，不能说真机可用。 **[其他 AI 逆向 · 进行中]**

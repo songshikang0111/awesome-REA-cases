@@ -1,5 +1,176 @@
 [
   {
+    "id": "toto-claude-firmware-flush-sound-idea",
+    "title": "让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。",
+    "description": "2026年12月4日00:38:20（北京时间），TA（@BES_5_FNR）回复说让Claude修改Toto固件实现this，并加上make no mistakes。补读同串，this指其00:37:34的设想：记录排便表现、按情况播放Jim Cramer的Mad Money节目音效，例如较大一次配猪叫。根帖发表于12月3日23:53:20，拿Toto马桶与同名乐队开玩笑，问冲水为何不播热门歌。两条上下文仅作该候选的补证，不是新增候选。\n\n这是带幽默语气的AI固件改造愿望，不是向Claude实际提交过任务的证据。目标虽具体到Toto固件与音效行为，但没有设备型号、固件、协议、传感器、扬声器能力、模型会话或实现方案；不假定硬件能测量所说表现，也不称已有记录、播放或逆向成果。\n\n它不同于已有智能马桶从微信小程序到状态栏控制项目，没有两者关联证据。未获取固件、连接设备或运行代码，REA未提。",
+    "sources": [{"label": "TA请Claude改Toto固件的幽默idea，2026-12-04 00:38:20北京时间", "url": "https://x.com/i/status/2128529275250946070"}, {"label": "同串补充所指功能：按排便表现播放音效，2026-12-04 00:37:34北京时间；非另一候选", "url": "https://x.com/i/status/2128529084322034003"}, {"label": "窗口前笑话背景：Toto马桶与同名乐队，2026-12-03 23:53:20北京时间", "url": "https://x.com/i/status/2128517951615852689"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["候选封存1赞、57浏览、1转发、1回复；只有愿望，没有任务提交、实现、工时或真机测试。"],
+    "en": {
+      "title": "Sound effects from a Toto toilet: TA jokingly asks Claude to modify firmware; nothing is implemented",
+      "summary": "In a joke about Toto toilets and the band, TA proposes tracking bowel movements and playing Jim Cramer's show effects accordingly, then asks Claude to change Toto firmware. This is only a concrete modification idea, without a model, analysis or result.",
+      "description": "At 00:38:20 Beijing time on December 4, 2026, TA (@BES_5_FNR) replies that Claude should hack Toto firmware to do this and make no mistakes. Supplementary thread reading identifies this as TA's 00:37:34 proposal: track bowel-movement performance and play Jim Cramer's Mad Money sound effects accordingly, such as a hog sound for a large one. The root post at 23:53:20 on December 3 jokes about Toto toilets and the same-named band, asking why flushing does not play their hits. These two context posts supplement the candidate; they are not additional candidates.\n\nThis is a humorous AI-firmware-modification wish, not evidence that a task was actually submitted to Claude. The target identifies Toto firmware and sound behavior, but provides no device model, firmware, protocol, sensors, speaker capability, model session or implementation plan. Hardware measurement capabilities, tracking, playback and reversing results are not assumed.\n\nIt differs from the existing smart-toilet mini-app-to-menu-bar control project, with no evidence connecting them. No firmware was obtained, device connected or code run here. REA is unmentioned.",
+      "metadata": ["Sealed candidate: 1 like, 57 views, 1 repost, 1 reply. A wish only: no submitted model task, implementation, effort or hardware test."],
+      "source_labels": ["TA's humorous request for a Claude/Toto firmware modification, December 4, 2026 at 00:38:20 Beijing time", "Supplementary same-thread feature idea: sound effects based on bowel movements, December 4, 2026 at 00:37:34 Beijing time; not another candidate", "Pre-window joke context: Toto toilets and the band, December 3, 2026 at 23:53:20 Beijing time"]
+    }
+  },
+  {
+    "id": "nightnation-vmix-craft-anything-hermes-rebuild",
+    "title": "vMix的自有版本：NightNation用Craft Anything研究，想把Hermes嵌入广播工具",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "in-progress",
+    "summary": "NightNation称正在用Craft Anything研究vMix，目标是自有且可快速定制的广播录制工具，并将Hermes纳入设计；没有代码、功能对照或运行结果。",
+    "description": "2026年12月4日03:27:38（北京时间），NightNation（@RealNightNation）说正在对vMix做研究。vMix是其想重新实现的广播／录制工具；动机是摆脱现有产品给定的功能边界，让自己的版本能按需要快速修改，并把Hermes Agent嵌入设计。\n\n作者将入口称为Craft Anything，介绍可以连接Hermes或Codex这类Agent harness再研究软件。这里明确报告正在做vMix，不只是推荐工具，但没有说明实际使用了哪个模型、分析了什么版本、读取源码还是二进制、已恢复哪些接口，或Hermes已经接入。文中的REA作动词使用，不能据此确认调用了morluto/rea。\n\n补取同一原帖确认署名和正文。没有仓库、会话、演示或行为对照，按进行中重建目标记录，不称已替代vMix、具备完整播出能力或已完成Hermes移植。帖子中的网站文本带空格，不擅自修复成另一个已核URL。未访问或运行广播软件、目标代码或Hermes集成。",
+    "sources": [{"label": "NightNation的vMix／Craft Anything进行中自述，2026-12-04 03:27:38北京时间", "url": "https://x.com/i/status/2128571882949754963"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["候选封存0赞、60浏览、0转发、0回复；补取确认身份，不覆盖原快照；没有完成或性能测试。"],
+    "en": {
+      "title": "A personal vMix rebuild: NightNation uses Craft Anything and wants Hermes inside a broadcast tool",
+      "summary": "NightNation says vMix research is underway through Craft Anything, aiming for a rapidly customizable personal broadcast/recording tool with Hermes in its design. No code, behavior comparisons or running result is supplied.",
+      "description": "At 03:27:38 Beijing time on December 4, 2026, NightNation (@RealNightNation) says they are working on vMix. The broadcast/recording application is the intended reimplementation target: the author wants to escape the existing product's fixed feature boundaries, rapidly adapt a personal version and incorporate a Hermes agent into its design.\n\nThe author calls the entry point Craft Anything and describes connecting an agent harness such as Hermes or Codex to study software. The post explicitly reports ongoing work on vMix, rather than only recommending a tool, but identifies no model actually used, target revision, source-versus-binary analysis, recovered interface or completed Hermes connection. REA is used as a verb; that does not establish use of morluto/rea.\n\nRetrieval of the same post confirms attribution and text. There is no repository, session, demonstration or behavioral comparison. This records an ongoing rebuild objective, not a vMix replacement, complete broadcasting capability or completed Hermes port. The website text contains a space and is not silently repaired into a supposedly verified URL. No broadcasting software, target code or Hermes integration was accessed or run here.",
+      "metadata": ["Sealed candidate: 0 likes, 60 views, 0 reposts, 0 replies. Retrieval confirms identity without replacing the snapshot; no completion or performance tests."],
+      "source_labels": ["NightNation's ongoing vMix/Craft Anything report, December 4, 2026 at 03:27:38 Beijing time"]
+    }
+  },
+  {
+    "id": "chatgpt-work-diary-ceo-reference-quote-card",
+    "title": "从旧播客卡片重做引言图：ChatGPT Work教程称黑白版满意，但漏了名字",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "剑的AI实验室转述Taimur jan用自己的YouTube链接和Diary of a CEO旧卡片作参考生成轮播；首次风格不到位、后喜欢黑白版，仍需补名字，不能自动剪出对应片段。",
+    "description": "2026年12月4日02:56:34（北京时间），剑的AI实验室（@swordBluesy）编译TechByAdnan署名Taimur jan、标注12月2日的教程。其中具体重建目标是把作者自己的YouTube内容做成引言卡片和轮播，并参考其此前在Instagram制作的Diary of a CEO播客卡片，而非恢复原设计文件或原提示词。\n\n据转述，作者先给视频链接与风格参考，第一次效果还行但不到位；第二次提供上述旧卡片，要求简单且局部大胆，意外喜欢生成的黑白版。他发现名字遗漏，仍需补回。要求配上说出该引言的视频片段时，Work做不到；作者说会去Claude Code等其他工具完成，这是后续安排，不能写成已剪好。\n\n同帖还讲连接Notion、Gmail与云盘生成每周内容SOP和站点，这是工作流背景，不是另一个逆向软件项目。编译者承认没看到视频简介中的原提示词，文中是复述大意。补取同帖确认账号和文字，未取得原教程、参考卡片、输出图或对照视频；只记录视觉参考驱动的重建尝试，界面、套餐和工具能力也只是教程转述，不据此确认普遍可用。未连接任何私人应用、生成图片或剪片，REA未提。",
+    "sources": [{"label": "剑的AI实验室编译Taimur jan教程：参考卡片、漏名与剪片限制，2026-12-04 02:56:34北京时间", "url": "https://x.com/i/status/2128564065567932813"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["封存1赞、94浏览、0转发、5回复；原教程标注12月2日，是转述的背景日期，不是本窗口直接审查的另一候选。"],
+    "en": {
+      "title": "Rebuilding a quote card from an older podcast design: a ChatGPT Work tutorial reports a pleasing monochrome version with a missing name",
+      "summary": "swordBluesy relays Taimur jan using his own YouTube link and an older Diary of a CEO card for a carousel. The first style missed the mark; a monochrome revision appealed, but the name was missing and matching video clips could not be cut automatically.",
+      "description": "At 02:56:34 Beijing time on December 4, 2026, swordBluesy (@swordBluesy) translates a TechByAdnan tutorial credited to Taimur jan and dated December 2. Its concrete reconstruction target is turning the author's own YouTube content into quote cards and a carousel, referencing an earlier Diary of a CEO podcast card he made for Instagram, not recovering the original design file or prompt.\n\nAccording to the retelling, the author first supplies a video link and style reference; the result is acceptable but not right. He then supplies that older card and requests a simple design with selectively bold elements, unexpectedly liking the monochrome version. He notices the name is missing and needs restoring. Work cannot supply the corresponding video segment of him speaking the quote; he says he would use tools such as Claude Code for that. This is a future handoff, not a completed clip.\n\nThe same post describes connecting Notion, Gmail and cloud storage to create weekly content SOPs and a website. That is workflow context, not another reverse-engineered application. The translator admits not seeing the original prompts in the video description and paraphrases them. Retrieval confirms the same post's identity and wording; the original tutorial, reference card, output image and video comparison were not obtained. Recorded as a visual-reference-driven reconstruction attempt. Interface, subscription and capability statements also remain tutorial claims, not established universal availability. No private applications were connected, images generated or clips edited here. REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 1 like, 94 views, 0 reposts, 5 replies. December 2 is the relayed original tutorial date, not another candidate directly reviewed in this window."],
+      "source_labels": ["swordBluesy's translation of Taimur jan: reference card, missing name and clipping limits, December 4, 2026 at 02:56:34 Beijing time"]
+    }
+  },
+  {
+    "id": "kamata-ridge-racer-v-claude-native-cpp-port",
+    "title": "Kamata重建《山脊赛车V》：转述Claude写C++、私有参考构建作对照",
+    "category": "games",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "TheEmporium83介绍danisandoval的Kamata v1.0.0，将2000年PS2赛车重建为Windows C++程序；Claude参与、模拟对照与Deck 90Hz均为转述，画质增强仍实验性。",
+    "description": "2026年12月4日01:58:00（北京时间），The Gaming Emporium（@TheEmporium83）介绍danisandoval的Kamata v1.0.0：把Namco于2000年在PlayStation 2发行的Ridge Racer V重新实现为原生C++ Windows程序，保留驾驶、对手AI与竞赛机制，并支持现代显示和控制器。帖子将开发归功Anthropic Claude编码Agent，称用私有PS2Recomp参考构建做自动模拟精度对照；没有公开该对照的用例、覆盖率或日志，不能写成全游戏等价。\n\n宣传列90／120／144／240Hz和不封顶渲染、VRR且游戏速度不变；可调分辨率、TAA、NVIDIA DLAA、AMD FSR 2，以及车辆反射与环境阴影光追。光追、DLAA与FSR明确是实验性。模式列Grand Prix、Time Attack、Duel、车库和回放，另称输入延迟降低、加载变快、存档可移植，但未给测量。Steam Deck在Gaming Mode以90Hz测试、震动和自动设置均是报道说法，不是本合集真机验证。\n\n要求用户自备北美PS2版SLUS-20002的CHD，Windows 10／11 64位、DirectX 12与约700MB额外空间；Linux和Deck走Proton 10，不是原生Linux构建。GPL-3.0为报道所称许可证，不授权原游戏资产。补取原帖确认署名与完整正文，但未核仓库、发布包、许可证文件或私有参考，未观看验证演示、获取游戏、构建或运行代码。保留二手报告及未核验状态，REA未提。",
+    "sources": [{"label": "TheEmporium83转述Kamata v1.0.0、Claude与私有PS2Recomp对照，2026-12-04 01:58:00北京时间", "url": "https://x.com/i/status/2128549327614226596"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["原候选38赞、918浏览、3转发、1回复；不以补取热度覆盖封存快照。90Hz与忠实机制为二手自报，未独立测量。"],
+    "en": {
+      "title": "Kamata rebuilds Ridge Racer V: reported Claude-written C++ checked against a private reference build",
+      "summary": "TheEmporium83 introduces danisandoval's Kamata v1.0.0, a Windows C++ rebuild of the 2000 PS2 racer. Claude involvement, simulation comparisons and a 90 Hz Deck test are secondary reports; graphics enhancements remain experimental.",
+      "description": "At 01:58:00 Beijing time on December 4, 2026, The Gaming Emporium (@TheEmporium83) introduces danisandoval's Kamata v1.0.0: a native C++ Windows reimplementation of Namco's 2000 PlayStation 2 title Ridge Racer V, preserving driving, opponent AI and racing mechanics while supporting modern displays and controllers. The post credits Anthropic Claude coding agents and automated simulation accuracy comparisons against a private PS2Recomp reference build. No comparison cases, coverage or logs are supplied; full-game equivalence is not established.\n\nAdvertised features include 90/120/144/240 Hz and uncapped rendering, VRR without changed gameplay speed, configurable resolutions, TAA, NVIDIA DLAA, AMD FSR 2, and ray-traced vehicle reflections and environmental shadows. Ray tracing, DLAA and FSR are explicitly experimental. Listed modes are Grand Prix, Time Attack, Duel, garage and replays. Lower input latency, faster loading and portable saves have no measurements. Reported Steam Deck Gaming Mode testing at 90 Hz, vibration and automatic settings are secondary claims, not hardware validation here.\n\nUsers need an owned North American PS2 SLUS-20002 copy in CHD format, 64-bit Windows 10/11, DirectX 12 and about 700 MB extra space. Linux and Deck use Proton 10, not native Linux builds. GPL-3.0 is the reported license, not permission for original game assets. Retrieval confirms attribution and complete wording but not the repository, release package, license file or private reference. No demonstration was visually verified, game obtained or code built or run here. Secondary attribution and unverified status are retained. REA is unmentioned.",
+      "metadata": ["Original candidate: 38 likes, 918 views, 3 reposts, 1 reply. Retrieval engagement does not replace the sealed snapshot. The 90 Hz test and faithful mechanics are secondary reports, not independent measurements."],
+      "source_labels": ["TheEmporium83 relays Kamata v1.0.0, Claude and a private PS2Recomp comparison, December 4, 2026 at 01:58:00 Beijing time"]
+    }
+  },
+  {
+    "id": "shane-hummus-claude-youtube-reference-format-study",
+    "title": "从小频道反推视频选题：Shane Hummus教程用Claude筛参考，再改成IT实验",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "剑的AI实验室转述Shane Hummus让Claude分析高播放小频道的标题、缩略图与剪辑，再把资深者尝试入门岗位的实验角度改为IT版本；数字须人工核对，未验证传播或收入。",
+    "description": "2026年12月4日01:57:13（北京时间），剑的AI实验室（@swordBluesy）编译Shane Hummus标注11月29日的YouTube教程，据称基于Modern Creator字幕。此条聚焦具体的内容形式反推：让Claude Code筛选他人已发表的视频，从题目、缩略图、剪辑和开场推导可迁移结构，再写适合自己的原创版本，不是软件反编译或恢复原作者提示词。\n\n教程以IT支持出身、现带团队者为示范，先选帮助新人获得第一份IT工作的窄方向。参考筛选要求至少10万播放、频道不超过10万订阅、播放至少是订阅数5倍；示例约39.8万播放、约7000订阅，提取资深者还能否获得入门岗位的实验角度，再改为IT主题。Claude还产出标题、开场和缩略图草图，强调三者承诺一致；脚本通过采访作者形成，需要真实结果处留空。教程明确要求打开视频手工核数，Claude表格可能错误。\n\n频道170万订阅、累计150万美元广告收入、护士和医生学员收益等是原教程自述，不作为该反推流程的验证或收益保证。工具辅助剪静音和赘语，但情绪词与复杂剪辑仍需人工；没有十倍提速的测量。补取同帖确认账号和完整文字，未取得原视频、示例频道链接、模型会话或输出成片，未核平台数字，也未运行工具。按具体参考分析工作流收录，REA未提。",
+    "sources": [{"label": "剑的AI实验室编译Shane Hummus的Claude参考视频分析，2026-12-04 01:57:13北京时间", "url": "https://x.com/i/status/2128549130762911909"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["封存0赞、134浏览、0转发、4回复；11月29日是所引教程日期，播放订阅与收入未独立核验。"],
+    "en": {
+      "title": "Inferring video formats from small channels: a Shane Hummus tutorial uses Claude to study references and adapt an IT experiment",
+      "summary": "swordBluesy relays Shane Hummus using Claude to study high-view small-channel titles, thumbnails and editing, then adapting a senior-to-entry-level-job experiment for IT. Numbers require human checking; reach and income are unverified.",
+      "description": "At 01:57:13 Beijing time on December 4, 2026, swordBluesy (@swordBluesy) translates a Shane Hummus YouTube tutorial dated November 29, reportedly based on Modern Creator transcripts. This record focuses on concrete content-format inference: Claude Code selects published reference videos and derives transferable structure from topics, thumbnails, editing and openings for an original adaptation. It is not software decompilation or recovery of creators' original prompts.\n\nThe demonstration starts with someone from IT support who now leads a team, selecting the narrow niche of helping beginners get a first IT job. Reference filters require at least 100,000 views, at most 100,000 channel subscribers and views at least five times subscribers. An example reportedly has about 398,000 views and 7,000 subscribers; its experiment asks whether a senior person can still get an entry-level job, then adapts that angle to IT. Claude also produces title, opening and thumbnail drafts with aligned promises. An interview supplies the author's voice, with real-result fields left blank. The tutorial explicitly requires opening videos to check numbers manually because Claude's tables may be wrong.\n\nThe original tutorial's claims of 1.7 million channel subscribers, $1.5 million cumulative advertising revenue and nurse/doctor student earnings are not validation or income guarantees for this inference workflow. Tools reportedly help remove silence and filler, while emotional wording and complex editing still need people; no tenfold speed measurement is supplied. Retrieval confirms the same post's identity and complete wording. The original video, sample-channel links, model sessions and finished output were not obtained; platform numbers were not checked and tools were not run. Included as a concrete reference-analysis workflow. REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 0 likes, 134 views, 0 reposts, 4 replies. November 29 dates the cited tutorial; views, subscribers and earnings were not independently verified."],
+      "source_labels": ["swordBluesy translates Shane Hummus's Claude reference-video analysis, December 4, 2026 at 01:57:13 Beijing time"]
+    }
+  },
+  {
+    "id": "gcsa-agent-apt29-android-six-device-chain-report",
+    "title": "GCSA安卓利用链研究：转述Agent串联驱动逆向与六台设备适配",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "雪踏乌云称GCSA安全Agent把APT29安卓链的驱动逆向、堆布局校准与跨厂商seccomp适配组成流水线，几天内在六台设备复现；未取得团队原文或验证记录。",
+    "description": "2026年12月4日01:15:25（北京时间），雪踏乌云（@Pluvio9yte）在讨论AI安全攻防时转述GCSA：此前被归于APT29的安卓零点击利用链只有零散分析，团队用自己的安全Agent串联驱动逆向、堆布局校准和跨厂商seccomp适配，旨在重建可验证的完整链并给出防御检测信息。seccomp是Linux系统调用过滤机制，适配它不等于已绕过所有安卓防护。\n\n帖子报告几天内在Pixel、三星、小米等六台真机完整复现，并称防御和检测指标已公开。六是报道中的设备数量，不是已核型号、漏洞数量或独立重复次数；没有具体设备清单、系统版本、CVE、链路、模型、会话或测试日志，不能确认归因、适用范围、零点击前提或每台结果。\n\n同帖前半的ARTEX被滥用、金融攻击和供应链事件是评论背景，不作为本案例的实现成果，也未据此另建AI逆向项目。补取原帖确认署名和文字，未取得所引GCSA研究原文或指标，因此全部技术结果仍为二手说法。只保留高层研究摘要，不提供利用步骤、载荷或漏洞操作；未获取目标固件、运行代码、测试设备或网络，REA未提。",
+    "sources": [{"label": "雪踏乌云转述GCSA安卓驱动研究与六设备结果，2026-12-04 01:15:25北京时间", "url": "https://x.com/i/status/2128538609947152839"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["封存13赞、11192浏览、0转发、9回复；几天、六设备和公开检测指标均为二手报告，未独立查验。"],
+    "en": {
+      "title": "GCSA Android-chain research: an agent reportedly links driver reversing with adaptation across six devices",
+      "summary": "Pluvio9yte says a GCSA security agent combined driver reversing, heap-layout calibration and cross-vendor seccomp adaptation for an APT29 Android chain, reportedly reproducing it on six devices in days. The team's original research and validation records were not obtained.",
+      "description": "At 01:15:25 Beijing time on December 4, 2026, Pluvio9yte (@Pluvio9yte) discusses AI security and relays GCSA work: previously fragmented analysis of an Android zero-click chain attributed to APT29 was reportedly assembled with the team's security agent through driver reverse engineering, heap-layout calibration and cross-vendor seccomp adaptation. The aim is reconstructing a testable complete chain and publishing defensive detection information. Seccomp filters Linux system calls; adapting it does not establish bypass of every Android protection.\n\nThe post reports complete reproduction on six physical devices including Pixel, Samsung and Xiaomi within days, with defensive and detection indicators published. Six counts reported devices, not verified models, vulnerabilities or independent repetitions. There is no exact device list, OS version, CVE, chain, model, session or test log. Attribution, scope, zero-click prerequisites and each device's outcome cannot be confirmed.\n\nThe post's earlier ARTEX misuse, financial attacks and supply-chain incidents are commentary context, not this case's implementation results or separate reverse-engineering projects. Retrieval confirms attribution and wording, but the cited GCSA original and indicators were not obtained, so technical outcomes remain secondary claims. This retains a high-level research summary without exploitation steps, payloads or vulnerability operations. No target firmware was obtained, code run, device tested or network probed here. REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 13 likes, 11,192 views, 0 reposts, 9 replies. Days, six devices and published detection indicators are secondary reports, not independently checked."],
+      "source_labels": ["Pluvio9yte relays GCSA Android-driver research and six-device results, December 4, 2026 at 01:15:25 Beijing time"]
+    }
+  },
+  {
+    "id": "gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea",
+    "title": "GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。",
+    "description": "2026年12月4日01:05:46（北京时间），Kenta IDA（@ciniml）引用一项显示硬件讨论，辨认芯片为GW1NSR-LV4C，依据其内置PSRAM与Cortex-M3硬核推测：由CM3处理SPI收到的命令并绘入帧缓冲，再由可编程逻辑从帧缓冲生成HDMI信号。这里是从器件配置反推实现、再考虑重建逻辑的具体idea；被引用设备的型号并未在可读正文出现。\n\n作者说如今让Claude写这类逻辑数小时即可，并回忆做AtomDisplay时曾花不少功夫。数小时只是作者对未来可行性的估计，不是已记录Claude运行时长；AtomDisplay经历也没有明确AI参与，不能反推此目标已经实现。\n\n补取原帖确认作者和文字。原文以疑问语气推测逻辑分工，没有原理图、RTL、固件、会话、SPI捕获或HDMI输出测试，也未确认目标确实使用该架构。按未验证的AI辅助显示功能重建idea收录，不称已逆向协议、完成驱动或可替代原设备；未下载或执行代码、连接硬件，REA未提。",
+    "sources": [{"label": "Kenta IDA的GW1NSR-LV4C显示架构与Claude重建设想，2026-12-04 01:05:46北京时间", "url": "https://x.com/i/status/2128536180442710162"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["封存2赞、206浏览、0转发、1回复；数小时为前瞻估计，不是已测工时；架构分工未验证。"],
+    "en": {
+      "title": "A GW1NSR-LV4C display-rebuild idea: Kenta IDA infers CM3/SPI processing and suggests Claude for HDMI logic",
+      "summary": "Kenta IDA infers a display architecture from GW1NSR-LV4C's PSRAM and Cortex-M3: SPI commands feed a framebuffer and FPGA logic generates HDMI, which Claude could write. No analyzed code or hardware result is supplied.",
+      "description": "At 01:05:46 Beijing time on December 4, 2026, Kenta IDA (@ciniml) quotes a display-hardware discussion and identifies a GW1NSR-LV4C. From its built-in PSRAM and Cortex-M3 hard macro, the author infers that CM3 processes SPI commands and draws into a framebuffer, while programmable logic generates HDMI from that buffer. This is a concrete idea for inferring implementation from component choices and rebuilding its logic; the quoted device's model is absent from the readable text.\n\nThe author says Claude could now write such logic in a few hours, recalling difficulties with AtomDisplay. A few hours is a prospective feasibility estimate, not recorded Claude runtime. AI involvement in the earlier AtomDisplay work is unspecified and does not establish completion of this target.\n\nRetrieval confirms attribution and wording. The original uses tentative language for the division of work and provides no schematic, RTL, firmware, session, SPI capture or HDMI-output test. The target's actual architecture is unconfirmed. Included as an unverified AI-assisted display-function reconstruction idea, not a reversed protocol, completed driver or replacement device. No code was downloaded or run and no hardware connected here. REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 2 likes, 206 views, 0 reposts, 1 reply. A few hours is a forward-looking estimate, not measured effort; the architecture is unverified."],
+      "source_labels": ["Kenta IDA's GW1NSR-LV4C architecture inference and Claude rebuild idea, December 4, 2026 at 01:05:46 Beijing time"]
+    }
+  },
+  {
+    "id": "jeremy-bearimy-claude-transcript-animation-formula",
+    "title": "十份字幕反推What IF动画公式：Kreelux教程让Claude归纳七拍，再逐镜检查",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "剑的AI实验室转述Kreelux教程，用Jeremy Bearimy热门视频字幕让Claude归纳节奏、限制和笑点，再做原创Blender动画；报告遮脸和穿模需反复修，收入只是估计。",
+    "description": "2026年12月4日00:54:17（北京时间），剑的AI实验室（@swordBluesy）编译Kreelux标注11月29日、讨论Jeremy Bearimy频道的教程。具体逆向目标是从该频道热门前十条视频的字幕恢复可迁移的What IF叙事规则：让Claude只找重复的节拍、开场、规则与限制、升级、笑点、结尾评论钩子、时长语速和标题套路，再写原创故事，不恢复原提示词或逐字抄故事。\n\n转述归纳七拍：冷开场、前提、规则限制、升级蒙太奇、转折对手、规模跳升、问题收尾；约10分40秒、每分钟155词、约15秒换地点，均为教程说法。建议首次缩成两个角色、三个地点、四至五分钟，由Claude写时间码脚本、通过Blender MCP搭场景和动画，ElevenLabs配音、faster-whisper对齐、FFmpeg收尾与ChatGPT做缩略图。文中报告帽子挡脸、甲板认错、手指插鼻和人物穿船，要求先做十秒、低质预览全片并两至四轮修正，不是无人工验收的一键制作。\n\n每月约26美元、首片一个周末和约30分钟检查为教程估计；频道两个月75片、6.75万订阅、爆款100万至200万播放及5.4万美元收入均未核，最后一项明确是估计，不是本流程收益。补取原帖确认账号与全文，未取得Kreelux原文、十份字幕、Claude会话、工程或成片对照；教程中的工具版本、安装与平台规则不作独立认证。只记录具体内容结构分析及重建流程，没有运行工具或获取素材，REA未提。",
+    "sources": [{"label": "剑的AI实验室编译Kreelux的Jeremy Bearimy字幕分析与动画流程，2026-12-04 00:54:17北京时间", "url": "https://x.com/i/status/2128533289698808236"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["封存3赞、299浏览、0转发、7回复；11月29日为所引教程日期，5.4万美元是收入估计，非已核项目收益。"],
+    "en": {
+      "title": "Inferring a What IF animation formula from ten transcripts: a Kreelux tutorial has Claude extract seven beats and check shots",
+      "summary": "swordBluesy relays a Kreelux tutorial using popular Jeremy Bearimy transcripts to infer rhythm, constraints and jokes with Claude, then make original Blender animation. Occluded faces and clipping reportedly need repeated fixes; income is only estimated.",
+      "description": "At 00:54:17 Beijing time on December 4, 2026, swordBluesy (@swordBluesy) translates a Kreelux tutorial dated November 29 about the Jeremy Bearimy channel. The concrete inference target is transferable What IF narrative rules from the channel's ten most popular video transcripts. Claude is asked to find recurring beats, openings, rules and constraints, escalation, jokes, closing comment hooks, duration, speaking rate and title patterns, then create an original story, not recover original prompts or copy stories verbatim.\n\nThe retelling identifies seven beats: cold open, premise, constraints, escalating montage, twist/opponent, scale jump and a closing question. About 10 minutes 40 seconds, 155 words per minute and a location change every 15 seconds are tutorial claims. A first attempt should shrink to two characters, three locations and four to five minutes. Claude writes timestamped scripts and uses Blender MCP for scenes and animation, with ElevenLabs narration, faster-whisper alignment, FFmpeg finishing and ChatGPT thumbnails. Reported failures include a hat hiding a face, a misidentified ship deck, a finger inside a nose and a child clipping through a ship. A ten-second initial sequence, low-quality full previews and two to four revision rounds require human acceptance rather than one-click production.\n\nAbout $26 monthly, a weekend for the first film and roughly thirty minutes of checking are tutorial estimates. Claims of 75 channel videos in two months, 67,500 subscribers, million-to-two-million-view hits and $54,000 income are unchecked; income is explicitly estimated, not this workflow's proven earnings. Retrieval confirms the same post's identity and full text. The Kreelux original, ten transcripts, Claude sessions, project and output comparison were not obtained. Tool versions, installation and platform rules are not independently certified. This records concrete content-structure analysis and a rebuilding workflow; no tools were run or assets obtained here. REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 3 likes, 299 views, 0 reposts, 7 replies. November 29 dates the cited tutorial. $54,000 is estimated income, not verified project revenue."],
+      "source_labels": ["swordBluesy translates Kreelux's Jeremy Bearimy transcript analysis and animation workflow, December 4, 2026 at 00:54:17 Beijing time"]
+    }
+  },
+  {
+    "id": "snakebyte-agent-system-patent-python-reconstruction",
+    "title": "从自己的代理系统专利重建Python：Ted Tanner的SnakeByte文字逆向实验",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Ted C. Tanner Jr.称提取自己US 8,412,646专利权利要求，让Agent仅凭文字重建Python代理生成系统；没有公开核对实现、测试或原系统行为一致性。",
+    "description": "2026年12月4日00:15:46（北京时间），Ted C. Tanner Jr.（@tctjr）介绍新一期SnakeByte：不是选外部论文或库，而是取出自己与同事于2008年10月申请、2013年4月2日获批的US 8,412,646专利，标题为Systems and Methods for Automatic Creation of Agent-Based Systems。日期与专利背景均按作者原帖，未查登记。\n\n作者说提取权利要求，问能否只从文字逆向系统、写成pseudo-vibed Python并加上2026年的外观，最后明确称关于自动生成Agent的专利被Agent从文字重建。目标是把专利描述转换成现代可读实现，不是从二进制恢复原始源码。帖子没有命名模型、工作量、具体组件或可运行功能，不能补写自动编排、部署或学习能力。\n\n补取原帖确认身份与完整文字，但未取得所链SnakeByte文章、代码、会话、专利登记或测试记录；没有与原实现的行为对照，不能把文字重建称为专利全部权利要求已实现或系统已验证。只保留作者报告的具体文档到代码实验，未运行Python或目标代码，REA未提。",
+    "sources": [{"label": "Ted C. Tanner Jr.的SnakeByte专利到Python重建自述，2026-12-04 00:15:46北京时间", "url": "https://x.com/i/status/2128523597601796524"}],
+    "snapshot_date": "2026-12-04",
+    "metadata": ["候选封存9赞、22134浏览、0转发、4回复；补取不覆盖原快照；专利日期与重建结果为作者报告。"],
+    "en": {
+      "title": "Rebuilding his own agent-system patent in Python: Ted Tanner's SnakeByte text-to-code experiment",
+      "summary": "Ted C. Tanner Jr. says he extracted claims from his US 8,412,646 patent and had an agent reconstruct an agent-generation system in Python from text alone. Implementation, tests and equivalence with an original system were not checked.",
+      "description": "At 00:15:46 Beijing time on December 4, 2026, Ted C. Tanner Jr. (@tctjr) introduces a new SnakeByte installment. Instead of selecting an outside paper or library, he revisits US 8,412,646, Systems and Methods for Automatic Creation of Agent-Based Systems, reportedly filed with colleagues in October 2008 and granted April 2, 2013. Dates and patent background come from his post; registration was not checked.\n\nThe author says he extracted the claims and asked whether the system could be reverse-engineered from text alone into pseudo-vibed Python with a 2026 coat of paint. He then explicitly describes a patent about automatically generating agents being reconstructed from its text by an agent. The objective is translating the patent's description into a modern readable implementation, not recovering original source from a binary. No model, effort, specific components or running features are named; orchestration, deployment or learning capabilities are not invented.\n\nRetrieval confirms attribution and full wording, but the linked SnakeByte article, code, sessions, patent registration and tests were not obtained. There is no behavioral comparison with an original implementation, so text-based reconstruction does not establish implementation of every patent claim or a validated system. This retains the author's concrete document-to-code experiment. No Python or target code was run here. REA is unmentioned.",
+      "metadata": ["Sealed candidate: 9 likes, 22,134 views, 0 reposts, 4 replies. Retrieval does not replace the original snapshot; patent dates and reconstruction are author reports."],
+      "source_labels": ["Ted C. Tanner Jr.'s SnakeByte patent-to-Python reconstruction report, December 4, 2026 at 00:15:46 Beijing time"]
+    }
+  },
+  {
     "id":"opus-threejs-stone-to-space-video-reconstruction",
     "title":"石头到太空的30秒动画：sundyme称Opus重建、Gemini查逐帧拟合流程",
     "category":"algorithms","rea":"other-ai","status":"unverified",
