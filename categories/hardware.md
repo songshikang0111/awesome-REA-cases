@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [UEFI安全启动绕过：转述Google与Anthropic的AI发现18年旧漏洞](../cases/google-anthropic-uefi-secure-boot-18-year-secondary-report.md) — 候选转述两家AI发现UEFI高危旧漏洞并可绕过Secure Boot；无CVE、固件实现与原文链接，年龄及修复周期均不作已核事实。 **[其他 AI 逆向 · 待验证]**
+- [ATK-Logic MCP：把逻辑分析仪协议与波形存档接给Agent，保留触发缺陷](../cases/atk-logic-mcp-agent-waveform-protocol-analysis.md) — 非官方MCP以厂商源码和抓包重建ATK协议，供Agent采集和解码；项目报告17项真机自检，但只接CH0，触发不构成数据闸门，未在此复测。 **[其他 AI 逆向 · 相关项目]**
 - [从Gerber和BOM还原原理图：未具名AI电路重建工具的转述](../cases/ai-gerber-bom-to-schematic-secondary-report.md) — 候选介绍把PCB制造Gerber与物料清单转成原理图的AI工具，担心快速打样厂可推知设计；未给工具名、样板或准确率。 **[其他 AI 逆向 · 待验证]**
 - [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](../cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
 - [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](../cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
@@ -41,7 +43,7 @@
 - [旧Roku硬件逆向：9zq称正与AI一起研究](../cases/9zq-old-roku-ai-hardware-reversing.md) — 9zq报告正在对一台旧Roku做AI辅助硬件逆向；没有型号、工具、具体协议或已实现功能，保留为进行中项目。 **[其他 AI 逆向 · 进行中]**
 - [vphone-aio：Mac上iOS 26.1越狱研究虚拟机的转述](../cases/vphone-aio-ios26-research-vm-report.md) — OLDPAN介绍vphone-aio可在Mac运行预装越狱环境的iOS26.1，作为逆向调试环境；没有本轮运行验证，不将另一项目的Agent skill或iOS27能力挪过来。 **[未确认使用 REA · 相关项目]**
 - [vphone-cli：iOS 27研究虚拟机与Claude/Codex配置Skill的转述](../cases/vphone-cli-ios27-agent-skill-research-environment.md) — OLDPAN称vphone-cli基于苹果虚拟化与PCC研究VM，支持iOS27并有Agent配置skill；训练手机操作Agent是未来设想，未核安装或启动。 **[其他 AI 逆向 · 相关项目]**
-- [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](../cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告为Plustek OpticBook4800研究USB协议并开发Linux SANE后端，明确大量AI辅助；无代码、版本与扫描测试，不混同8200i项目。 **[其他 AI 逆向 · 待验证]**
+- [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](../cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告AI辅助OpticBook4800 USB与Linux SANE驱动；后续补称硬件控制、校准和图像处理，未给代码或扫描质量测试。 **[其他 AI 逆向 · 待验证]**
 - [Paper Mono lite跑Palm OS：Carlos让Codex基于ESP32-PALM适配](../cases/carlos-gong-codex-palm-os-paper-mono-lite.md) — Carlos称首轮12分钟让Codex适配Palm OS，大致可用但Graffiti图标和休眠提示有缺陷；回复明确人负责取得固件与报错，不同于其Pebble OS项目。 **[其他 AI 逆向 · 进行中]**
 - [读不出的DC2000磁带：Dmitry Brant让Claude研究ROM与陌生磁通格式](../cases/dmitry-brant-dc2000-claude-flux-recovery.md) — Brant报告Colorado250诊断模式绕过格式识别，以5美元逻辑分析仪取磁通，Claude辅助解码与轨道映射；100%恢复仅指他的磁带，自报未独立复测。 **[其他 AI 逆向 · 待验证]**
 - [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](../cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**

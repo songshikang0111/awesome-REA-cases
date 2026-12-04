@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Godot游戏移植macOS：作者称模型没读REA技能，转而大量手工推理](../cases/godot-macos-rea-skill-not-read-porting-test.md) — 作者用免费Godot游戏移植测试Reverse-Engineer-Anything技能，报告模型未读技能，未调用其中Ghidra、Kuna与Hopper连接；没有完成结果。 **[REA · 进行中]**
+- [Palworld到Unreal：请Claude用REA研究本机游戏的idea](../cases/palworld-claude-rea-unreal-reproduction-idea.md) — 葡语帖子要求Claude用REA重现本机安装的Palworld，并使用Unreal；没有实施、代码或完成报告。 **[REA · 待验证]**
 - [PS1心跳回忆修订分支：Unburger Mod区分gothamor的AI逆向引擎基础与文本纠错](../cases/tokimeki-memorial-ps1-gothamor-ai-engine-unburger-fork.md) — Unburger Mod称fork了gothamor使用AI的部分逆向引擎基础，目标是准确翻译PS1 Tokimeki Memorial；显示与建角画面修复为作者报告，首测版仍待发布。 **[其他 AI 逆向 · 进行中]**
 - [Namco 2X自定义分支：Claude Code辅助新街机移植，仍以原项目与MAME为基础](../cases/namco2x-custom-claude-arcade-decompilation.md) — PantaRei1983的Namco 2X分支把500 GP等新移植和图形修复归功Claude Code；固定文档解释Ghidra提升错误与参考依据，未独立构建或验证28游戏全兼容。 **[其他 AI 逆向 · 进行中]**
 - [TsukiREbuild重建月姬引擎：Claude写多数JS／WebGL2代码，存档互通有范围](../cases/tsukirebuild-tsukihime-claude-js-webgl-engine.md) — waifwu文档将月姬重制版引擎重建归功人工指导下的Claude；浏览器与桌面／Android共用Web引擎，Switch存档只互通设置与进度，不是全部存档槽。 **[其他 AI 逆向 · 进行中]**

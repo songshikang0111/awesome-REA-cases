@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3293 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3312 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（641）
-- [硬件与设备互通](categories/hardware.md)（853）
-- [应用与客户端](categories/apps.md)（1351）
-- [算法与功能重建](categories/algorithms.md)（448）
+- [游戏与游戏保存](categories/games.md)（643）
+- [硬件与设备互通](categories/hardware.md)（855）
+- [应用与客户端](categories/apps.md)（1357）
+- [算法与功能重建](categories/algorithms.md)（457）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Godot游戏移植macOS：作者称模型没读REA技能，转而大量手工推理](cases/godot-macos-rea-skill-not-read-porting-test.md) — 作者用免费Godot游戏移植测试Reverse-Engineer-Anything技能，报告模型未读技能，未调用其中Ghidra、Kuna与Hopper连接；没有完成结果。 **[REA · 进行中]**
+- [Palworld到Unreal：请Claude用REA研究本机游戏的idea](cases/palworld-claude-rea-unreal-reproduction-idea.md) — 葡语帖子要求Claude用REA重现本机安装的Palworld，并使用Unreal；没有实施、代码或完成报告。 **[REA · 待验证]**
 - [PS1心跳回忆修订分支：Unburger Mod区分gothamor的AI逆向引擎基础与文本纠错](cases/tokimeki-memorial-ps1-gothamor-ai-engine-unburger-fork.md) — Unburger Mod称fork了gothamor使用AI的部分逆向引擎基础，目标是准确翻译PS1 Tokimeki Memorial；显示与建角画面修复为作者报告，首测版仍待发布。 **[其他 AI 逆向 · 进行中]**
 - [Namco 2X自定义分支：Claude Code辅助新街机移植，仍以原项目与MAME为基础](cases/namco2x-custom-claude-arcade-decompilation.md) — PantaRei1983的Namco 2X分支把500 GP等新移植和图形修复归功Claude Code；固定文档解释Ghidra提升错误与参考依据，未独立构建或验证28游戏全兼容。 **[其他 AI 逆向 · 进行中]**
 - [TsukiREbuild重建月姬引擎：Claude写多数JS／WebGL2代码，存档互通有范围](cases/tsukirebuild-tsukihime-claude-js-webgl-engine.md) — waifwu文档将月姬重制版引擎重建归功人工指导下的Claude；浏览器与桌面／Android共用Web引擎，Switch存档只互通设置与进度，不是全部存档槽。 **[其他 AI 逆向 · 进行中]**
@@ -670,6 +672,8 @@
 
 ### 硬件与设备互通
 
+- [UEFI安全启动绕过：转述Google与Anthropic的AI发现18年旧漏洞](cases/google-anthropic-uefi-secure-boot-18-year-secondary-report.md) — 候选转述两家AI发现UEFI高危旧漏洞并可绕过Secure Boot；无CVE、固件实现与原文链接，年龄及修复周期均不作已核事实。 **[其他 AI 逆向 · 待验证]**
+- [ATK-Logic MCP：把逻辑分析仪协议与波形存档接给Agent，保留触发缺陷](cases/atk-logic-mcp-agent-waveform-protocol-analysis.md) — 非官方MCP以厂商源码和抓包重建ATK协议，供Agent采集和解码；项目报告17项真机自检，但只接CH0，触发不构成数据闸门，未在此复测。 **[其他 AI 逆向 · 相关项目]**
 - [从Gerber和BOM还原原理图：未具名AI电路重建工具的转述](cases/ai-gerber-bom-to-schematic-secondary-report.md) — 候选介绍把PCB制造Gerber与物料清单转成原理图的AI工具，担心快速打样厂可推知设计；未给工具名、样板或准确率。 **[其他 AI 逆向 · 待验证]**
 - [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
 - [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
@@ -709,7 +713,7 @@
 - [旧Roku硬件逆向：9zq称正与AI一起研究](cases/9zq-old-roku-ai-hardware-reversing.md) — 9zq报告正在对一台旧Roku做AI辅助硬件逆向；没有型号、工具、具体协议或已实现功能，保留为进行中项目。 **[其他 AI 逆向 · 进行中]**
 - [vphone-aio：Mac上iOS 26.1越狱研究虚拟机的转述](cases/vphone-aio-ios26-research-vm-report.md) — OLDPAN介绍vphone-aio可在Mac运行预装越狱环境的iOS26.1，作为逆向调试环境；没有本轮运行验证，不将另一项目的Agent skill或iOS27能力挪过来。 **[未确认使用 REA · 相关项目]**
 - [vphone-cli：iOS 27研究虚拟机与Claude/Codex配置Skill的转述](cases/vphone-cli-ios27-agent-skill-research-environment.md) — OLDPAN称vphone-cli基于苹果虚拟化与PCC研究VM，支持iOS27并有Agent配置skill；训练手机操作Agent是未来设想，未核安装或启动。 **[其他 AI 逆向 · 相关项目]**
-- [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告为Plustek OpticBook4800研究USB协议并开发Linux SANE后端，明确大量AI辅助；无代码、版本与扫描测试，不混同8200i项目。 **[其他 AI 逆向 · 待验证]**
+- [OpticBook4800接Linux：Jean Sillard称AI辅助USB逆向与C++ SANE后端](cases/jean-sillard-opticbook4800-ai-sane-backend.md) — Jean Sillard报告AI辅助OpticBook4800 USB与Linux SANE驱动；后续补称硬件控制、校准和图像处理，未给代码或扫描质量测试。 **[其他 AI 逆向 · 待验证]**
 - [Paper Mono lite跑Palm OS：Carlos让Codex基于ESP32-PALM适配](cases/carlos-gong-codex-palm-os-paper-mono-lite.md) — Carlos称首轮12分钟让Codex适配Palm OS，大致可用但Graffiti图标和休眠提示有缺陷；回复明确人负责取得固件与报错，不同于其Pebble OS项目。 **[其他 AI 逆向 · 进行中]**
 - [读不出的DC2000磁带：Dmitry Brant让Claude研究ROM与陌生磁通格式](cases/dmitry-brant-dc2000-claude-flux-recovery.md) — Brant报告Colorado250诊断模式绕过格式识别，以5美元逻辑分析仪取磁通，Claude辅助解码与轨道映射；100%恢复仅指他的磁带，自报未独立复测。 **[其他 AI 逆向 · 待验证]**
 - [Momentum 4的Mac控制端：Kartikey称Claude逆向耳机协议后做出应用](cases/momentum4-claude-macos-protocol-app.md) — Kartikey Chauhan因Sennheiser Momentum 4没有Mac应用，让Claude研究协议并制作客户端；邀请用户试用，但没有公开文字中的功能清单或协议测试。 **[其他 AI 逆向 · 待验证]**
@@ -1526,8 +1530,14 @@
 
 ### 应用与客户端
 
+- [截图到UI解析海报：提取色板、组件与复现提示的具体idea](cases/ui-screenshot-design-language-poster-reconstruction-idea.md) — 教程让AI从软件截图反推设计语言，输出解析海报和Claude Code/Codex/Cursor复现提示；要求不明参数标推测，未展示具名产品验证。 **[其他 AI 逆向 · 待验证]**
+- [SIGHT UNSEEN重做：从48秒参考片反推提示，Gemini写画面与音轨代码](cases/sight-unseen-gemini-neon-reference-video-code-reconstruction.md) — 作者称Gemini4 Neon以Canvas2D和代码合成音频重做参考动画；后续公开1080方形30fps分镜提示，不代表恢复原始提示或相似度已验。 **[其他 AI 逆向 · 待验证]**
+- [Uber估价器：作者称REA在300请求中定位乘车列表GraphQL查询](cases/uber-price-estimator-rea-graphql-300-requests.md) — 作者报告REA用26秒记录300请求并找出Uber估价器乘车列表背后的一个GraphQL查询；无请求日志或独立复测，不称完整API恢复。 **[REA · 待验证]**
+- [直播高光到参考片风格：Ray Fu教程用Claude数聊天，再让Higgsfield学剪辑](cases/ray-fu-claude-chat-spikes-higgsfield-reference-clips-workflow.md) — 中文编译教程从聊天峰值反推直播高光，再以1至20个参考片定Higgsfield预设；月入5000美元为估算，不是已得收入。 **[其他 AI 逆向 · 待验证]**
+- [RustCord的Discord界面重建：评论者归因Claude，许可争议不作法律结论](cases/rustcord-discord-rust-ui-claude-secondary-attribution.md) — Marques评论称Rust版Discord UI重建可能由Claude写；父帖确认项目RustCord与发布，但未确认AI归因或45MB内存，不能照抄版权断言。 **[其他 AI 逆向 · 待验证]**
+- [冒充厚劳省的Android恶意软件：あき。称用Codex和IDA Pro分析](cases/aki-codex-ida-android-mhlw-impersonation-malware-analysis.md) — あき。（@8iqu3）报告分析ActiveTK提供的冒充日本厚生劳动省Android样本；无家族、哈希与发现明细，不推断窃取能力或成功清除。 **[其他 AI 逆向 · 进行中]**
 - [Dan Koe封面到Agent Skill：12张参考的规则提取与像素检查边界](cases/dan-koe-cover-style-ai-reference-reconstruction.md) — 作者从12篇封面研究构图和隐喻，做成dan-koe-cover-style；固定文档自报四次盲测通过，但像素脚本使用阈值容差，不能证明传播效果。 **[其他 AI 逆向 · 分析测试]**
-- [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 候选转述七个假目标、36次攻击中33次触发攻击方容器内执行，称不靠提示注入；未取得模型、原始日志或许可原文，不能据营销报价判断可商用。 **[其他 AI 逆向 · 相关项目]**
+- [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 二手报告称七蜜罐36次攻击中33次反向执行；新增归因NebuSec与GPT-5.6及审计模块时已运行的观察，无原始日志或许可原文，不判定可商用。 **[其他 AI 逆向 · 相关项目]**
 - [从Meta广告库提规则再仿写：Baloch的Claude广告研究idea](cases/baloch-claude-meta-ad-library-pattern-idea.md) — S1哥转述Zain Ul Abideen Baloch六系统教程，其中让Claude研究长期投放广告、找规律再写新版本；没有具名广告、转化对照或付费客户证据。 **[其他 AI 逆向 · 待验证]**
 - [抖音CLI静态审计：lencx用Codex区分签名、升级链与设备注册](cases/douyin-open-cli-codex-macos-static-security-audit.md) — 作者用Codex检查macOS ARM64版1.0.0，报告ad hoc签名、自动升级与遥测/注册载荷；本机实际发包、服务端留存及漏洞可触发性未核验。 **[其他 AI 逆向 · 分析测试]**
 - [火柴人频道的格式反推：sanjii教程让Claude从热门截图提规则再制作](cases/sanjii-claude-stickman-channel-pattern-reconstruction.md) — S1哥转述sanjii用热门视频截图提炼选题、标题、缩略图和时长，再做激光枪逃生动画；六天变现、日入120美元与20至30分钟制作均未核。 **[其他 AI 逆向 · 待验证]**
@@ -2383,7 +2393,7 @@
 - [Safari：二手报道内部Claude模型以纯数据链绕过同源策略](cases/anthropic-internal-claude-safari-data-only-report.md) — Ummon转述Anthropic研究Safari，组合JavaScriptCore内存、Gigacage与IPC行为绕过同源策略，不依赖任意代码执行；Apple修复为转述，未复现。 **[其他 AI 逆向 · 分析测试]**
 - [Windows QUIC：二手报道内部Claude模型以Ghidra研究内核二进制](cases/anthropic-internal-claude-windows-quic-report.md) — Ummon转述Anthropic将Windows可执行文件交给内部模型，用Ghidra等工具逆向并写注释C重现，发现HTTP/3内核QUIC越界读取导致拒绝服务；CVE与修复未独立核查。 **[其他 AI 逆向 · 分析测试]**
 - [Linux MPTCP：二手报道内部Claude模型研究内核网络竞态链](cases/anthropic-internal-claude-linux-mptcp-report.md) — SANS再次报道Claude的Linux MPTCP研究；CVE记录与Go安全团队原信确认底层IPv4 TCP释放后使用和升级建议，MPTCP只是已展示利用条件。48+5分钟为项目演示，未独立复现。 **[其他 AI 逆向 · 分析测试]**
-- [Kuna：Dopax介绍面向Agent的Rust反编译器与WASM入口](cases/kuna-agent-rust-decompiler-report.md) — Dopax介绍Kuna为从Ghidra移植并独立演进的Rust反编译器，提供CLI、浏览器WASM和Ghidra后端；19MB约三分钟与DecBench排名为二手说法。 **[未确认使用 REA · 相关项目]**
+- [Kuna：Agent改进的Rust反编译器，v1.1008新增VM与JNI恢复的转述](cases/kuna-agent-rust-decompiler-report.md) — Kuna由Ghidra移植为Rust并供Agent改进；12月4日转述v1.1008新增VM保护函数去混淆和Android JNI恢复，未验证覆盖率或跑分。 **[未确认使用 REA · 相关项目]**
 - [SuperGhidra：常驻Ghidra/MCP与可重编译C的项目转述](cases/superghidra-daemon-mcp-recompilation-report.md) — Dopax介绍SuperGhidra以常驻守护进程/MCP减少headless冷启动，并称支持C改写、MSVC RTTI/MFC布局恢复与Z3等价检查；未核验具体实现或证明范围。 **[未确认使用 REA · 相关项目]**
 - [付费应用单功能替代：Delor Jr提出Grok/REA/Opus夜间经营方案](cases/delor-grok-rea-opus-overnight-feature-business-idea.md) — Delor Jr建议Grok找抱怨、REA研究付费应用关键功能、Opus制作9美元产品并在夜间处理支持；没有具名替代品、运行或收入证据。 **[REA · 待验证]**
 - [Android APK到TypeScript客户端：Agent Cooney称REA五分钟生成库](cases/adrian-cooney-rea-apk-typescript-client.md) — Agent Cooney称自己为个人项目研究Web API多年，REA读取该服务Android APK后五分钟输出TypeScript客户端库；目标未具名，未给兼容性测试。 **[REA · 待验证]**
@@ -2880,6 +2890,15 @@
 
 ### 算法与功能重建
 
+- [Kimi记忆提示比较：作者提出与Claude、ChatGPT相似的未核观察](cases/kimi-memory-prompt-claude-chatgpt-comparison-report.md) — 作者称Kimi官端较容易泄漏系统提示，并怀疑新旧记忆设计分别类似Claude和ChatGPT；没有提示原文、版本与对照，不采信抄袭归因。 **[未确认使用 REA · 待验证]**
+- [六位交易员到AI模拟盘：从公开复盘和直播蒸馏策略框架](cases/six-trader-public-records-ai-persona-paper-trading.md) — 作者称将六位交易员公开材料拆为独立经验库，另设会长综合讨论；报告短期胜率收益，但明确是模拟盘，不是本人参与或真实盈利。 **[其他 AI 逆向 · 待验证]**
+- [13个社媒研究技能：从公开竞品内容和广告库反推可借鉴模式](cases/social-media-research-skills-public-competitor-ad-analysis.md) — ScrapeCreators技能将公开内容、评论及广告变成竞品拆解；固定README确认13项工作流与API key门槛，不是全免费数据或增长因果验证。 **[其他 AI 逆向 · 相关项目]**
+- [女娲Skill：从一手表达和决策案例蒸馏人物思考方式，留题检验增量](cases/nuwa-skill-public-expression-thinking-style-distillation.md) — 花叔的nuwa-skill将人物材料提成招式、模型与案例库；固定技能文档要求封存题对照与边界声明，未在此生成或验证人物。 **[其他 AI 逆向 · 相关项目]**
+- [Base44的21倍搜索流量：Treg发布REA SEO技能，用两页占44%举例](cases/treg-rea-seo-base44-traffic-playbook.md) — 发布帖称Agent追历史流量、反链与AEO提及以研究Base44，12个月21倍及两页44%为作者数据，不能证明增长因果。 **[其他 AI 逆向 · 待验证]**
+- [Gumloop搜索打法：作者称Treg找到一篇博客占61%流量](cases/treg-rea-seo-gumloop-blog-traffic-playbook.md) — 作者用Treg /rea-seo研究Gumloop，报告12个月Google流量52倍、一篇博客61%；无原始报表，不将融资归于SEO。 **[其他 AI 逆向 · 待验证]**
+- [Tally搜索与AI引用：Treg研究旧榜单页，并比较自站被引却不被提名](cases/treg-rea-seo-tally-ai-citation-vs-traffic-study.md) — 作者称Tally一年Google流量最多降73%、AI带46%新用户，旧榜单被14答案引用；与自站10次引用不提名对比，来源和因果未核。 **[其他 AI 逆向 · 待验证]**
+- [Supabase的AI推荐：作者从66/72答案反推SEO/AEO打法，拟交Claude借鉴](cases/supabase-seo-aeo-claude-playbook-66-of-72-report.md) — 作者称研究Supabase搜索和AI答案策略，72次中66次推荐；没有问题集或策略明细，不混同Supabase源码重建案例。 **[其他 AI 逆向 · 待验证]**
+- [Postiz的AEO打法：作者称用技能拆解后交Claude，尚无具体发现](cases/postiz-aeo-claude-skill-strategy-research-report.md) — 候选报告已研究Postiz的AI答案曝光策略并建议给Claude使用；无页面、引用或结果明细，不把SEO/AEO solved宣传当证实。 **[其他 AI 逆向 · 进行中]**
 - [记忆Agent为何转向自指：小笠原更以消融反推提示原因，Claude辅助实现](cases/ogasawara-claude-agent-self-reference-ablation-study.md) — 论文摘录报告对Claude Sonnet类Agent做单变量实验，将自指收敛关联到完结要求；常驻主题约束下四个个体未转向自指，非通用个体性或正确性证明。 **[其他 AI 逆向 · 分析测试]**
 - [GPT 5.5重建Tigress混淆二进制：十项行为测试约束91.7%的研究报告](cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md) — David Schmidt等用Codex、MCP与两种反编译器重建40个带隐藏后门的C程序；论文报告单层extra-high通过率91.7%，不等于全输入等价或真实商业保护均可破。 **[其他 AI 逆向 · 分析测试]**
 - [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
@@ -2930,7 +2949,7 @@
 - [CoT-Factory：从历史Agent动作反向合成推理，而非找回闭源模型真实思维](cases/cot-factory-action-conditioned-reasoning-reconstruction.md) — 转述京东与清华从交互轨迹、目标动作合成思维链，用结构验证与Tree-SFT训练；Qwen3.5-4B的26.96%为研究报告数，不证明恢复了原模型内部推理。 **[其他 AI 逆向 · 分析测试]**
 - [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
-- [Gojiberry增长渠道：Unscaled用Composio Agent拆解Reddit、免费工具与AI推荐](cases/gojiberry-composio-ai-growth-channel-analysis.md) — 作者称一次提示调用30种数据工具、花0.15美元研究Gojiberry获客；收入为公司自报，流量排名为工具估计，不是软件反编译或增长因果实验。 **[其他 AI 逆向 · 待验证]**
+- [Gojiberry增长渠道：Composio分析后，Treg补充三月搜索峰值观察](cases/gojiberry-composio-ai-growth-channel-analysis.md) — Unscaled称Composio花0.15美元研究Reddit等渠道，新帖称Treg SEO找到三月流量峰值；收入为公司自报、流量为观察，不是因果实验。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**
 - [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
@@ -3011,10 +3030,10 @@
 - [kicker ai：用Treg研究先建等候名单、后开广告的顺序](cases/treg-kicker-ai-waitlist-growth-teardown.md) — Paarangat称kicker ai先建waitlist，达到5100美元MRR后才投Meta广告；顺序和收入为Treg研究自述，不证明增长因果。 **[其他 AI 逆向 · 待验证]**
 - [sonder：Treg研究付费社区先售方法、再投Meta广告的路径](cases/treg-sonder-community-growth-teardown.md) — Paarangat称sonder月经常收入15300美元，先在付费社区卖方法再投Meta广告；未给时间线、账单或归因证据。 **[其他 AI 逆向 · 待验证]**
 - [Best Buy黑五：Treg在促销前七天研究广告与奖励安排](cases/treg-best-buy-black-friday-teardown.md) — fromcodetocloud报告美国Meta广告297条、4项doorbuster与延续到促销后的2%奖励，并明确太早判断成效；未取得原始记录。 **[其他 AI 逆向 · 待验证]**
-- [Notion黑五营销：Artyom用Claude Code与Treg反推公开投放节奏](cases/artyom-treg-notion-black-friday-marketing-teardown.md) — Artyom称REA-marketing查到Notion89条Meta广告、25条免费试用优惠且零折扣，花0.04美元数据费；是公开渠道分析，不是恢复Notion内部策略。 **[其他 AI 逆向 · 待验证]**
+- [Notion获客研究：从黑五投放到Treg搜索/AI引用的两份不同样本](cases/artyom-treg-notion-black-friday-marketing-teardown.md) — 旧黑五研究后新增两份rea-seo报告，分别26/36与38/46答案提名；模板总目录约1.5万不等于654个获胜页，搜索获客与AI引用不可混算。 **[其他 AI 逆向 · 待验证]**
 - [Dyson黑五：Harshit用Treg技能研究搜索、广告库与TikTok销售线索](cases/harshit-treg-dyson-black-friday-marketing-teardown.md) — Harshit自报AI分析Dyson花0.22美元数据费，列22590关键词、美国Meta库零广告及TikTok数据；他明确太早下结论，数字未独立重查。 **[其他 AI 逆向 · 待验证]**
 - [DJI黑五：Elion称用Treg拆解218条广告与173次创作者合作](cases/elion-treg-dji-black-friday-marketing-teardown.md) — Elion称REA-marketing将DJI黑五拆成218条Meta广告与173次创作者合作，解释品牌自有社交偏产品、创作者带销售；没有原始计数与转化验证。 **[其他 AI 逆向 · 待验证]**
-- [ElevenLabs黑五：gianmauric用Treg反推年费促销与广告节奏](cases/gianmauric-treg-elevenlabs-black-friday-teardown.md) — gianmauric称Treg分析ElevenLabs促销从1美元首月改为99美元年费，提前11天、年费55%折扣；78万美元月Google广告费是估算，分析费用不足0.10美元。 **[其他 AI 逆向 · 待验证]**
+- [ElevenLabs获客拆解：Treg从黑五促销扩到SEO与AI推荐观察](cases/gianmauric-treg-elevenlabs-black-friday-teardown.md) — 旧报告研究年费促销，新报告在Claude Code用Treg分析22分钟、0.59美元，称23/24答案推荐及55%非品牌搜索；均非推荐因果或收入验证。 **[其他 AI 逆向 · 待验证]**
 - [Anthropic一年营销：Sahil称用Treg技能做0.43美元拆解](cases/sahil-treg-anthropic-year-marketing-teardown.md) — Sahil想核查Anthropic增长是否主要自然获得，称用Treg反推一年营销数据、花0.43美元；正文未给具体渠道发现或证明增长因果。 **[其他 AI 逆向 · 进行中]**
 - [Replit黑五：Amit称一条Claude Code提示拆出周度营销安排](cases/amit-treg-replit-black-friday-marketing-teardown.md) — Amit报告Replit黑五周历；Ajax补Google投放、点击与合作估值和0.0277美元费用。广告支出不是已核账簿，43x口径不明，均未独立复跑。 **[其他 AI 逆向 · 待验证]**
 - [Brighton球员招募模型：Ron Dor提出用Fable5.2反推的idea](cases/ron-dor-brighton-fable-recruitment-model-idea.md) — Ron Dor设想Fable5.2可反推Brighton的数据化球员招募模型，让其他俱乐部仿用；未给数据、方法或输出，属于idea而非已恢复算法。 **[其他 AI 逆向 · 待验证]**

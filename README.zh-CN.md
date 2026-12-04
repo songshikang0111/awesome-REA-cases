@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3293 个案例与项目
+# 3312 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 4 日 15:55 · **最近维护：**2026 年 12 月 4 日 16:17 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 4 日 19:56 · **最近维护：**2026 年 12 月 4 日 20:23 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,18 +22,18 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、重新开放显示屏、测试混淆，也检查Agent的官方CLI会发送什么、怎样更新。先看方法与对照，不只看像已完成的演示。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复编译器、让二进制库可测试、让Agent读总线，也研究哪些页面为产品带来流量。先看方法与证据边界，不只看像已完成的演示。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
-2. **[OpenGlass Go：重新开放裸眼3D屏](cases/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22`作者串与固定构建文档 — Megabits将**逆向和初期代码归功Kimi，Armbian固件收尾归功Gemini Neon**。公开文档列3D媒体播放、文件传输与STM32控制；真机测试为项目自报，内核bug仍待提交。本合集未构建或刷写。`进行中`
-3. **[fast-decomp：为Agent造反编译器](cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30`作者介绍与固定文档 — Dimitri Fourny称让**Claude数周构建Rust x86-64反编译器**。项目报告OpenTTD导出**6.4秒对27分钟**，但Ghidra受8GB上限且该项仅一个反编译线程，Godot未完成。伪代码不是可重编译源码；已读方法，未重跑。`分析测试`
-4. **[FreeCAD：不点屏幕，先造接口](cases/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26`作者更新与固定研究文档 — **DeepSeek／REA把FreeCAD接成MCP**，五任务各设置三次，自报全部检查通过。演示的55倍速度／35倍少Token不含30至85分钟的服务构建，并非通用CAD提速。已读方法，未重跑。`分析测试`
-5. **[nvdriver：不只比性能，也对照报告](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-02`发布、`2026-12-04`风险报道 — **Eric Hartford将Rust驱动重建归功REA**。v0.2分列离线与单V100检查，较旧账本却仍写**completion_proven:false**；账本早于发布，不是新版全功能裁决。1107MHz挂起尚为二手转述，升频收益不是纯软件收益。本合集未加载。`进行中`
-6. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
-7. **[TMSRecomp：把幻影异闻录带到PC](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03`报道与固定v0.2.0文档 — **Claude Code在人指导下做ARM到C重建**。项目新增Windows RTX与AMD测到第二章的自报，不是完整通关。须自备基础版1.0.0；Linux实验性、Deck未测，Linux没有Windows的DLSS／FSR3路径。本合集未构建。`进行中`
-8. **[STITCH Rehost：让三星二进制库能做fuzz](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01`方法文章；`2026-12-03`团队报告 — **Ghidra、GPT-5、指令提升与人工修复**重建JPEG路径，交x86-64 ASan测试。项目报告**4059项输出一致、143个已知崩溃回放**，不是所有输入等价；143函数未触达。4零日尚未披露，文档计数有差异。已读方法，未重跑。`分析测试`
-9. **[Tigress二进制：不只检查C能否编译](cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md)** · `2026-12-03`论文；`2026-12-04`分享 — Schmidt等让**Codex／GPT 5.5配Ghidra或Binary Ninja**重建40个带隐藏后门的程序。项目报告**单层extra-high通过率91.7%**，须过九项普通测试与后门触发，不是全输入等价；Token节省受MCP配置影响。已读论文，未重跑。`分析测试`
-10. **[抖音CLI：检查Agent的新入口](cases/douyin-open-cli-codex-macos-static-security-audit.md)** · `2026-12-04`静态分析报告 — 分析者被二手来源称为lencx，用**Codex检查macOS ARM64版1.0.0**的签名、自动更新与载荷。**命令遥测和设备注册是两条路径**，静态字段不等于已实际发送；服务端留存与漏洞可触发性未核。本合集未复跑。`分析测试`
+2. **[fast-decomp：为Agent造反编译器](cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30`作者介绍与固定文档 — Dimitri Fourny称让**Claude数周构建Rust x86-64反编译器**。项目报告OpenTTD导出**6.4秒对27分钟**，但Ghidra受8GB上限且该项仅一个反编译线程，Godot未完成。伪代码不是可重编译源码；已读方法，未重跑。`分析测试`
+3. **[FreeCAD：不点屏幕，先造接口](cases/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26`作者更新与固定研究文档 — **DeepSeek／REA把FreeCAD接成MCP**，五任务各设置三次，自报全部检查通过。演示的55倍速度／35倍少Token不含30至85分钟的服务构建，并非通用CAD提速。已读方法，未重跑。`分析测试`
+4. **[nvdriver：不只比性能，也对照报告](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-02`发布、`2026-12-04`风险报道 — **Eric Hartford将Rust驱动重建归功REA**。v0.2分列离线与单V100检查，较旧账本却仍写**completion_proven:false**；账本早于发布，不是新版全功能裁决。1107MHz挂起尚为二手转述，升频收益不是纯软件收益。本合集未加载。`进行中`
+5. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
+6. **[TMSRecomp：把幻影异闻录带到PC](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03`报道与固定v0.2.0文档 — **Claude Code在人指导下做ARM到C重建**。项目新增Windows RTX与AMD测到第二章的自报，不是完整通关。须自备基础版1.0.0；Linux实验性、Deck未测，Linux没有Windows的DLSS／FSR3路径。本合集未构建。`进行中`
+7. **[STITCH Rehost：让三星二进制库能做fuzz](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01`方法文章；`2026-12-03`团队报告 — **Ghidra、GPT-5、指令提升与人工修复**重建JPEG路径，交x86-64 ASan测试。项目报告**4059项输出一致、143个已知崩溃回放**，不是所有输入等价；143函数未触达。4零日尚未披露，文档计数有差异。已读方法，未重跑。`分析测试`
+8. **[Tigress二进制：不只检查C能否编译](cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md)** · `2026-12-03`论文；`2026-12-04`分享 — Schmidt等让**Codex／GPT 5.5配Ghidra或Binary Ninja**重建40个带隐藏后门的程序。项目报告**单层extra-high通过率91.7%**，须过九项普通测试与后门触发，不是全输入等价；Token节省受MCP配置影响。已读论文，未重跑。`分析测试`
+9. **[ATK-Logic MCP：让Agent直接读总线](cases/atk-logic-mcp-agent-waveform-protocol-analysis.md)** · `2026-12-04`介绍；`2026-09-11`项目测试 — 从厂商源码和USB抓包研究协议，把**波形采集、.atkdl存档与分层解码**交给Agent。17项真机检查为项目自报，只接CH0；该机固件的**触发不是数据闸门**。已读文档，未接设备。`相关项目`
+10. **[Base44：找出搜索增长背后的页面](cases/treg-rea-seo-base44-traffic-playbook.md)** · `2026-12-04`技能发布 — Treg的**REA SEO**追踪流量、反链与AI答案曝光，作者报告**12个月21倍流量、两页占44%**；无原始数据与因果验证，名称不代表使用morluto的REA。本合集未重跑。`未独立核验`
 
 ## 经典案例
 
@@ -43,7 +43,7 @@
 - **[《现代战争 2》](cases/mw2-decompilation.md)** — 作者报告多 Agent 重建，**83% 函数字节级匹配**；代码未公开，未独立复现。
 - **[Mac 菜单栏控制智能马桶](cases/smart-toilet.md)** — 作者报告研究蓝牙通信，并扩展到其他家居设备。
 - **[Apple TV 遥控器接入 Linux](cases/siri-remote-linux.md)** — 蓝牙互通与公开实现，未确认使用 REA。
-- **[Plustek 扫描仪与 ThinkPad 相机](cases/schaller-opticfilm-thinkpad-linux.md)** — 用Windows参考行为改善Linux驱动，公开测量仍保留低光与曝光缺陷。
+- **[OpenGlass Go](cases/openglass-go-kimi-gemini-armbian-firmware.md)** — Megabits将裸眼3D屏的逆向归功Kimi，Armbian固件归功Gemini Neon；真机结果仍为项目自报。
 - **[Fireface UCX接Linux](cases/johan-fireface-ucx-linux-rea-claude-driver.md)** — Johan报告REA／Claude研究驱动、终端混音器与**48kHz往返3.5ms**，仅一台第一代设备，本合集未复现。
 - **[LG PlxNative](cases/lg-plxnative.md)** — 原生 Plex 客户端；作者报告用户选择时间从 **30 秒降到 3 秒**。
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **641** |
-| [硬件与设备互通](categories/hardware.md) | **853** |
-| [应用与客户端](categories/apps.md) | **1351** |
-| [算法与功能重建](categories/algorithms.md) | **448** |
+| [游戏与游戏保存](categories/games.md) | **643** |
+| [硬件与设备互通](categories/hardware.md) | **855** |
+| [应用与客户端](categories/apps.md) | **1357** |
+| [算法与功能重建](categories/algorithms.md) | **457** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

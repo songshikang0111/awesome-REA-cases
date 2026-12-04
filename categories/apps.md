@@ -2,8 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [截图到UI解析海报：提取色板、组件与复现提示的具体idea](../cases/ui-screenshot-design-language-poster-reconstruction-idea.md) — 教程让AI从软件截图反推设计语言，输出解析海报和Claude Code/Codex/Cursor复现提示；要求不明参数标推测，未展示具名产品验证。 **[其他 AI 逆向 · 待验证]**
+- [SIGHT UNSEEN重做：从48秒参考片反推提示，Gemini写画面与音轨代码](../cases/sight-unseen-gemini-neon-reference-video-code-reconstruction.md) — 作者称Gemini4 Neon以Canvas2D和代码合成音频重做参考动画；后续公开1080方形30fps分镜提示，不代表恢复原始提示或相似度已验。 **[其他 AI 逆向 · 待验证]**
+- [Uber估价器：作者称REA在300请求中定位乘车列表GraphQL查询](../cases/uber-price-estimator-rea-graphql-300-requests.md) — 作者报告REA用26秒记录300请求并找出Uber估价器乘车列表背后的一个GraphQL查询；无请求日志或独立复测，不称完整API恢复。 **[REA · 待验证]**
+- [直播高光到参考片风格：Ray Fu教程用Claude数聊天，再让Higgsfield学剪辑](../cases/ray-fu-claude-chat-spikes-higgsfield-reference-clips-workflow.md) — 中文编译教程从聊天峰值反推直播高光，再以1至20个参考片定Higgsfield预设；月入5000美元为估算，不是已得收入。 **[其他 AI 逆向 · 待验证]**
+- [RustCord的Discord界面重建：评论者归因Claude，许可争议不作法律结论](../cases/rustcord-discord-rust-ui-claude-secondary-attribution.md) — Marques评论称Rust版Discord UI重建可能由Claude写；父帖确认项目RustCord与发布，但未确认AI归因或45MB内存，不能照抄版权断言。 **[其他 AI 逆向 · 待验证]**
+- [冒充厚劳省的Android恶意软件：あき。称用Codex和IDA Pro分析](../cases/aki-codex-ida-android-mhlw-impersonation-malware-analysis.md) — あき。（@8iqu3）报告分析ActiveTK提供的冒充日本厚生劳动省Android样本；无家族、哈希与发现明细，不推断窃取能力或成功清除。 **[其他 AI 逆向 · 进行中]**
 - [Dan Koe封面到Agent Skill：12张参考的规则提取与像素检查边界](../cases/dan-koe-cover-style-ai-reference-reconstruction.md) — 作者从12篇封面研究构图和隐喻，做成dan-koe-cover-style；固定文档自报四次盲测通过，但像素脚本使用阈值容差，不能证明传播效果。 **[其他 AI 逆向 · 分析测试]**
-- [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](../cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 候选转述七个假目标、36次攻击中33次触发攻击方容器内执行，称不靠提示注入；未取得模型、原始日志或许可原文，不能据营销报价判断可商用。 **[其他 AI 逆向 · 相关项目]**
+- [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](../cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 二手报告称七蜜罐36次攻击中33次反向执行；新增归因NebuSec与GPT-5.6及审计模块时已运行的观察，无原始日志或许可原文，不判定可商用。 **[其他 AI 逆向 · 相关项目]**
 - [从Meta广告库提规则再仿写：Baloch的Claude广告研究idea](../cases/baloch-claude-meta-ad-library-pattern-idea.md) — S1哥转述Zain Ul Abideen Baloch六系统教程，其中让Claude研究长期投放广告、找规律再写新版本；没有具名广告、转化对照或付费客户证据。 **[其他 AI 逆向 · 待验证]**
 - [抖音CLI静态审计：lencx用Codex区分签名、升级链与设备注册](../cases/douyin-open-cli-codex-macos-static-security-audit.md) — 作者用Codex检查macOS ARM64版1.0.0，报告ad hoc签名、自动升级与遥测/注册载荷；本机实际发包、服务端留存及漏洞可触发性未核验。 **[其他 AI 逆向 · 分析测试]**
 - [火柴人频道的格式反推：sanjii教程让Claude从热门截图提规则再制作](../cases/sanjii-claude-stickman-channel-pattern-reconstruction.md) — S1哥转述sanjii用热门视频截图提炼选题、标题、缩略图和时长，再做激光枪逃生动画；六天变现、日入120美元与20至30分钟制作均未核。 **[其他 AI 逆向 · 待验证]**
@@ -859,7 +865,7 @@
 - [Safari：二手报道内部Claude模型以纯数据链绕过同源策略](../cases/anthropic-internal-claude-safari-data-only-report.md) — Ummon转述Anthropic研究Safari，组合JavaScriptCore内存、Gigacage与IPC行为绕过同源策略，不依赖任意代码执行；Apple修复为转述，未复现。 **[其他 AI 逆向 · 分析测试]**
 - [Windows QUIC：二手报道内部Claude模型以Ghidra研究内核二进制](../cases/anthropic-internal-claude-windows-quic-report.md) — Ummon转述Anthropic将Windows可执行文件交给内部模型，用Ghidra等工具逆向并写注释C重现，发现HTTP/3内核QUIC越界读取导致拒绝服务；CVE与修复未独立核查。 **[其他 AI 逆向 · 分析测试]**
 - [Linux MPTCP：二手报道内部Claude模型研究内核网络竞态链](../cases/anthropic-internal-claude-linux-mptcp-report.md) — SANS再次报道Claude的Linux MPTCP研究；CVE记录与Go安全团队原信确认底层IPv4 TCP释放后使用和升级建议，MPTCP只是已展示利用条件。48+5分钟为项目演示，未独立复现。 **[其他 AI 逆向 · 分析测试]**
-- [Kuna：Dopax介绍面向Agent的Rust反编译器与WASM入口](../cases/kuna-agent-rust-decompiler-report.md) — Dopax介绍Kuna为从Ghidra移植并独立演进的Rust反编译器，提供CLI、浏览器WASM和Ghidra后端；19MB约三分钟与DecBench排名为二手说法。 **[未确认使用 REA · 相关项目]**
+- [Kuna：Agent改进的Rust反编译器，v1.1008新增VM与JNI恢复的转述](../cases/kuna-agent-rust-decompiler-report.md) — Kuna由Ghidra移植为Rust并供Agent改进；12月4日转述v1.1008新增VM保护函数去混淆和Android JNI恢复，未验证覆盖率或跑分。 **[未确认使用 REA · 相关项目]**
 - [SuperGhidra：常驻Ghidra/MCP与可重编译C的项目转述](../cases/superghidra-daemon-mcp-recompilation-report.md) — Dopax介绍SuperGhidra以常驻守护进程/MCP减少headless冷启动，并称支持C改写、MSVC RTTI/MFC布局恢复与Z3等价检查；未核验具体实现或证明范围。 **[未确认使用 REA · 相关项目]**
 - [付费应用单功能替代：Delor Jr提出Grok/REA/Opus夜间经营方案](../cases/delor-grok-rea-opus-overnight-feature-business-idea.md) — Delor Jr建议Grok找抱怨、REA研究付费应用关键功能、Opus制作9美元产品并在夜间处理支持；没有具名替代品、运行或收入证据。 **[REA · 待验证]**
 - [Android APK到TypeScript客户端：Agent Cooney称REA五分钟生成库](../cases/adrian-cooney-rea-apk-typescript-client.md) — Agent Cooney称自己为个人项目研究Web API多年，REA读取该服务Android APK后五分钟输出TypeScript客户端库；目标未具名，未给兼容性测试。 **[REA · 待验证]**
