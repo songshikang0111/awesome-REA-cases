@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](../cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
+- [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](../cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
+- [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](../cases/pixel-soc-llm-whitebox-firmware-idea.md) — MHF在Pixel SoC固件源码讨论中提议LLM白盒实现；GrapheneOS说没有签名密钥且必须保留verified boot，需专门硬件，尚非可刷固件。 **[其他 AI 逆向 · 待验证]**
+- [LG OLED的HDMI指纹：Suprik称Claude读流量，断网后周期报告消失](../cases/lg-oled-claude-hotspot-acr-traffic-report.md) — Suprik称记录LG OLED 24小时网络流量交Claude只读分析，发现ACR周期上报，关设置并断网后消失；指纹数量、内容及固件重开开关均未给原始证据。 **[其他 AI 逆向 · 待验证]**
 - [让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现](../cases/toto-claude-firmware-flush-sound-idea.md) — TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。 **[其他 AI 逆向 · 待验证]**
 - [GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑](../cases/gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea.md) — Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。 **[其他 AI 逆向 · 待验证]**
 - [旧坚果手机刷Android 13：neohob称AI组合Mokaa与Lineage并逐项修硬件](../cases/smartisan-ai-mokaa-lineage20-android13-port.md) — neohob报告两周AI辅助固件适配，组合Mokaa与Lineage20源码刷入Android13，再修指纹、触摸和无线问题；型号、代码与测试缺失，仍有小问题。 **[其他 AI 逆向 · 进行中]**

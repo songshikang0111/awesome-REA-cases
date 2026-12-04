@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3273 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3281 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（638）
-- [硬件与设备互通](categories/hardware.md)（848）
+- [游戏与游戏保存](categories/games.md)（639）
+- [硬件与设备互通](categories/hardware.md)（852）
 - [应用与客户端](categories/apps.md)（1344）
-- [算法与功能重建](categories/algorithms.md)（443）
+- [算法与功能重建](categories/algorithms.md)（446）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [TsukiREbuild重建月姬引擎：Claude写多数JS／WebGL2代码，存档互通有范围](cases/tsukirebuild-tsukihime-claude-js-webgl-engine.md) — waifwu文档将月姬重制版引擎重建归功人工指导下的Claude；浏览器与桌面／Android共用Web引擎，Switch存档只互通设置与进度，不是全部存档槽。 **[其他 AI 逆向 · 进行中]**
 - [Kamata重建《山脊赛车V》：转述Claude写C++、私有参考构建作对照](cases/kamata-ridge-racer-v-claude-native-cpp-port.md) — TheEmporium83介绍danisandoval的Kamata v1.0.0，将2000年PS2赛车重建为Windows C++程序；Claude参与、模拟对照与Deck 90Hz均为转述，画质增强仍实验性。 **[其他 AI 逆向 · 待验证]**
 - [Game Agent Skill：转述先拆游戏成Rust模拟器，再限预算训练与回放](cases/game-autoresearch-agent-rust-simulator-training-skill.md) — DDJCXX介绍game-autoresearch的反编译/封装、Rust模拟与训练闭环，列五款游戏和Gemini Neon成本宣传；没有核对目标仓库或测试，不认证一次生成超人Bot。 **[其他 AI 逆向 · 待验证]**
 - [极品飞车III静态重编译v1.1：转述Claude参与，PS3与Vita联网仍待真机](cases/nfs3-hot-pursuit-claude-static-recompilation-v11.md) — TheEmporium83介绍Onur Buyukcaglar将1998年NFS III加Modern Patch的PC程序转C，目标Windows/PS3/Vita；帧率与功能为转述，主机联网明确未真机验证。 **[其他 AI 逆向 · 待验证]**
@@ -83,7 +84,7 @@
 - [咸鱼之王自用版：玩家提出用AI尝试逆向以摆脱氪金](cases/xianyuzhiwang-ai-reverse-engineering-personal-play-idea.md) — 玩家说曾充值100多元后弃玩，考虑在AI时代逆向咸鱼之王供自己慢慢玩；只是idea，未给模型、实现或运行成果。 **[其他 AI 逆向 · 待验证]**
 - [Word Play被AI重建：新闻摘要转述Mark Brown的经历](cases/word-play-mark-brown-ai-recreation-secondary-report.md) — 一则称引自BBC的摘要说GMTK的Mark Brown看到自己的Word Play被重建；没有重建者、代码、模型、版本或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [204Snake未发售就被复制：AI游戏重建的新闻转述](cases/204snake-prelaunch-ai-copy-secondary-report.md) — 一则称引自BBC的摘要把204Snake列为发售前遭AI复制的独立游戏；未说明输入材料、模型、复制者或等价检查。 **[其他 AI 逆向 · 待验证]**
-- [DRIG：AI辅助把Race Driver: GRID行为重建到Rust与Bevy](cases/drig-grid-rust-bevy-ai-behavior-reimplementation.md) — PipeKnight披露AI编程Agent参与GRID引擎重建，以原版驾驶、AI和音频轨迹及局部字节对照检查；仍有崩溃、物理与画面差异。 **[其他 AI 逆向 · 进行中]**
+- [DRIG：AI辅助把Race Driver: GRID行为重建到Rust与Bevy](cases/drig-grid-rust-bevy-ai-behavior-reimplementation.md) — PipeKnight的AI辅助GRID引擎重建新增v0.1.1多平台、Flashback与模组转述；原生Linux测试有限、Android实验性，DLSS／DLAA／光追仍在探索。 **[其他 AI 逆向 · 进行中]**
 - [Marathon Recompiled：Sonic 2006静态重编译与AI提交署名转述](cases/marathon-sonic2006-static-recompilation-ai-credit-report.md) — yibie称Sonic 2006项目近期30提交有17处AI相关trailer；固定文档确认Xbox 360到三平台的重编译路线，但未披露AI分工。 **[未确认使用 REA · 相关项目]**
 - [Cosmic Supremacy重连服务器：GenAI辅助解码旧客户端，项目仍为多人beta](cases/cosmic-supremacy-resurgence-genai-server-reconstruction.md) — rsfutch77披露GenAI协助理解失落服务端命令并编写替代服务器；文档称多人仅一座沙盒星系、玩家消息未通，对手为规则AI而非强化学习。 **[其他 AI 逆向 · 进行中]**
 - [Xenosaga Trilogy Port：Claude辅助整合PS2反编译到Linux，第三部仍未开放](cases/xenosaga-trilogy-linux-claude-opokxeno-port.md) — 作者将Linux移植、启动器与工具归功Claude Code和OpokXeno反编译；自报第一部可玩、第二部测试中，第三部coming soon，许可仍有边界。 **[其他 AI 逆向 · 进行中]**
@@ -667,6 +668,10 @@
 
 ### 硬件与设备互通
 
+- [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
+- [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
+- [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](cases/pixel-soc-llm-whitebox-firmware-idea.md) — MHF在Pixel SoC固件源码讨论中提议LLM白盒实现；GrapheneOS说没有签名密钥且必须保留verified boot，需专门硬件，尚非可刷固件。 **[其他 AI 逆向 · 待验证]**
+- [LG OLED的HDMI指纹：Suprik称Claude读流量，断网后周期报告消失](cases/lg-oled-claude-hotspot-acr-traffic-report.md) — Suprik称记录LG OLED 24小时网络流量交Claude只读分析，发现ACR周期上报，关设置并断网后消失；指纹数量、内容及固件重开开关均未给原始证据。 **[其他 AI 逆向 · 待验证]**
 - [让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现](cases/toto-claude-firmware-flush-sound-idea.md) — TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。 **[其他 AI 逆向 · 待验证]**
 - [GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑](cases/gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea.md) — Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。 **[其他 AI 逆向 · 待验证]**
 - [旧坚果手机刷Android 13：neohob称AI组合Mokaa与Lineage并逐项修硬件](cases/smartisan-ai-mokaa-lineage20-android13-port.md) — neohob报告两周AI辅助固件适配，组合Mokaa与Lineage20源码刷入Android13，再修指纹、触摸和无线问题；型号、代码与测试缺失，仍有小问题。 **[其他 AI 逆向 · 进行中]**
@@ -2865,6 +2870,9 @@
 
 ### 算法与功能重建
 
+- [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
+- [AI Art Gallery复刻练习：felipe从构图与发丝反推提示词，非独立新会话](cases/ai-art-gallery-reference-image-prompt-reconstruction-practice.md) — felipe rodrigues称参考AI Art Gallery挑战，分析构图、光影、色彩、发丝动态和服饰后反推提示词并复刻；承认未完全遵守独立新会话规则，无相似度验证。 **[其他 AI 逆向 · 待验证]**
+- [聊斋动画的提示词反推：良子转述Gemini拆视频，再交MAGI-2生成](cases/gemini-magi2-liaozhai-video-prompt-reconstruction-report.md) — 良子转述有人用Gemini反推爆款视频提示词，以MAGI-2生成5至6分钟聊斋动画；20条视频近百万粉与一次成片均无原始证据，发帖者也称未核粉数。 **[其他 AI 逆向 · 待验证]**
 - [从旧播客卡片重做引言图：ChatGPT Work教程称黑白版满意，但漏了名字](cases/chatgpt-work-diary-ceo-reference-quote-card.md) — 剑的AI实验室转述Taimur jan用自己的YouTube链接和Diary of a CEO旧卡片作参考生成轮播；首次风格不到位、后喜欢黑白版，仍需补名字，不能自动剪出对应片段。 **[其他 AI 逆向 · 待验证]**
 - [从小频道反推视频选题：Shane Hummus教程用Claude筛参考，再改成IT实验](cases/shane-hummus-claude-youtube-reference-format-study.md) — 剑的AI实验室转述Shane Hummus让Claude分析高播放小频道的标题、缩略图与剪辑，再把资深者尝试入门岗位的实验角度改为IT版本；数字须人工核对，未验证传播或收入。 **[其他 AI 逆向 · 待验证]**
 - [十份字幕反推What IF动画公式：Kreelux教程让Claude归纳七拍，再逐镜检查](cases/jeremy-bearimy-claude-transcript-animation-formula.md) — 剑的AI实验室转述Kreelux教程，用Jeremy Bearimy热门视频字幕让Claude归纳节奏、限制和笑点，再做原创Blender动画；报告遮脸和穿模需反复修，收入只是估计。 **[其他 AI 逆向 · 待验证]**
@@ -3202,7 +3210,7 @@
 - [镜面旗袍舞蹈：sandmrk反推7.5秒Seedance单镜视频规格](cases/sandmrk-seedance-mirror-qipao-75s-prompt.md) — sandmrk反推Seedance2.5的白发旗袍镜面舞蹈，逐秒列动作和倒影几何约束；明确生成不能完全匹配原视频。 **[其他 AI 逆向 · 进行中]**
 - [抗衰老药丸成分：Bob设想气相色谱加AI反推配方](cases/bob-ai-chromatography-antiaging-pill-idea.md) — Bob设想用气相色谱和逆向AI识别抗衰老药丸成分，再委托制造；没有实验、配方或安全性证据。 **[其他 AI 逆向 · 待验证]**
 - [白发旗袍舞蹈：sandmrk为18秒视频反推Seedance提示词](cases/sandmrk-seedance-whitehair-qipao-dance-prompt.md) — sandmrk给出18秒固定机位舞蹈的Seedance2.5重建规格，含105.5BPM与逐秒动作，明确生成不能完全匹配原片。 **[其他 AI 逆向 · 进行中]**
-- [儿童频道创作公式：yuvraj转述Claude分析后生成原创内容](cases/heyliccia-kids-channel-claude-formula-secondary-report.md) — yuvraj据heyliccia讲解称有人用Claude归纳2850万订阅儿童频道公式，做成原创生成引擎；未给频道、prompt或对照。 **[其他 AI 逆向 · 待验证]**
+- [儿童频道创作公式：Claude分析与AI制作流水线的二手报告](cases/heyliccia-kids-channel-claude-formula-secondary-report.md) — yuvraj与Innopro转述Claude分析2850万订阅儿童频道的角色、故事和节奏，再串联AI制作Shorts；22岁、798条上传与1.8万美元收益均未核。 **[其他 AI 逆向 · 待验证]**
 - [代码艺术视频：shi_jinwei想检验AI能否反推复杂动态作品](cases/shi-jinwei-code-art-video-reconstruction-idea.md) — whenever-不可兼容好奇AI能否仅看视频复刻自己的代码艺术；称每件需手调五六十参数，明确还没试。 **[其他 AI 逆向 · 待验证]**
 - [Polymarket五分钟BTC：财经老王转述Grok Bot拆解盈利机器人策略](cases/laowang-grok-polymarket-bot-strategy-secondary-report.md) — 推广帖称逆向盈利机器人并做四模块AI风控，报告23天10774美元与6692笔交易；无账户、代码或原始交易记录，不能认证收益。 **[其他 AI 逆向 · 待验证]**
 - [小红书图片重建：麦麦提用Gemini反推提示词，再交大香蕉2.1生成](cases/maimaiti-gemini-argon-xiaohongshu-image-prompt-test.md) — 麦麦提称截图让Gemini4分析prompt，再用大香蕉2.1生成，觉得过度相似且自己怀疑；未独立比较图片或取得prompt。 **[其他 AI 逆向 · 分析测试]**

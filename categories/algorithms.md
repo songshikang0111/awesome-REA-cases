@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](../cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
+- [AI Art Gallery复刻练习：felipe从构图与发丝反推提示词，非独立新会话](../cases/ai-art-gallery-reference-image-prompt-reconstruction-practice.md) — felipe rodrigues称参考AI Art Gallery挑战，分析构图、光影、色彩、发丝动态和服饰后反推提示词并复刻；承认未完全遵守独立新会话规则，无相似度验证。 **[其他 AI 逆向 · 待验证]**
+- [聊斋动画的提示词反推：良子转述Gemini拆视频，再交MAGI-2生成](../cases/gemini-magi2-liaozhai-video-prompt-reconstruction-report.md) — 良子转述有人用Gemini反推爆款视频提示词，以MAGI-2生成5至6分钟聊斋动画；20条视频近百万粉与一次成片均无原始证据，发帖者也称未核粉数。 **[其他 AI 逆向 · 待验证]**
 - [从旧播客卡片重做引言图：ChatGPT Work教程称黑白版满意，但漏了名字](../cases/chatgpt-work-diary-ceo-reference-quote-card.md) — 剑的AI实验室转述Taimur jan用自己的YouTube链接和Diary of a CEO旧卡片作参考生成轮播；首次风格不到位、后喜欢黑白版，仍需补名字，不能自动剪出对应片段。 **[其他 AI 逆向 · 待验证]**
 - [从小频道反推视频选题：Shane Hummus教程用Claude筛参考，再改成IT实验](../cases/shane-hummus-claude-youtube-reference-format-study.md) — 剑的AI实验室转述Shane Hummus让Claude分析高播放小频道的标题、缩略图与剪辑，再把资深者尝试入门岗位的实验角度改为IT版本；数字须人工核对，未验证传播或收入。 **[其他 AI 逆向 · 待验证]**
 - [十份字幕反推What IF动画公式：Kreelux教程让Claude归纳七拍，再逐镜检查](../cases/jeremy-bearimy-claude-transcript-animation-formula.md) — 剑的AI实验室转述Kreelux教程，用Jeremy Bearimy热门视频字幕让Claude归纳节奏、限制和笑点，再做原创Blender动画；报告遮脸和穿模需反复修，收入只是估计。 **[其他 AI 逆向 · 待验证]**
@@ -339,7 +342,7 @@
 - [镜面旗袍舞蹈：sandmrk反推7.5秒Seedance单镜视频规格](../cases/sandmrk-seedance-mirror-qipao-75s-prompt.md) — sandmrk反推Seedance2.5的白发旗袍镜面舞蹈，逐秒列动作和倒影几何约束；明确生成不能完全匹配原视频。 **[其他 AI 逆向 · 进行中]**
 - [抗衰老药丸成分：Bob设想气相色谱加AI反推配方](../cases/bob-ai-chromatography-antiaging-pill-idea.md) — Bob设想用气相色谱和逆向AI识别抗衰老药丸成分，再委托制造；没有实验、配方或安全性证据。 **[其他 AI 逆向 · 待验证]**
 - [白发旗袍舞蹈：sandmrk为18秒视频反推Seedance提示词](../cases/sandmrk-seedance-whitehair-qipao-dance-prompt.md) — sandmrk给出18秒固定机位舞蹈的Seedance2.5重建规格，含105.5BPM与逐秒动作，明确生成不能完全匹配原片。 **[其他 AI 逆向 · 进行中]**
-- [儿童频道创作公式：yuvraj转述Claude分析后生成原创内容](../cases/heyliccia-kids-channel-claude-formula-secondary-report.md) — yuvraj据heyliccia讲解称有人用Claude归纳2850万订阅儿童频道公式，做成原创生成引擎；未给频道、prompt或对照。 **[其他 AI 逆向 · 待验证]**
+- [儿童频道创作公式：Claude分析与AI制作流水线的二手报告](../cases/heyliccia-kids-channel-claude-formula-secondary-report.md) — yuvraj与Innopro转述Claude分析2850万订阅儿童频道的角色、故事和节奏，再串联AI制作Shorts；22岁、798条上传与1.8万美元收益均未核。 **[其他 AI 逆向 · 待验证]**
 - [代码艺术视频：shi_jinwei想检验AI能否反推复杂动态作品](../cases/shi-jinwei-code-art-video-reconstruction-idea.md) — whenever-不可兼容好奇AI能否仅看视频复刻自己的代码艺术；称每件需手调五六十参数，明确还没试。 **[其他 AI 逆向 · 待验证]**
 - [Polymarket五分钟BTC：财经老王转述Grok Bot拆解盈利机器人策略](../cases/laowang-grok-polymarket-bot-strategy-secondary-report.md) — 推广帖称逆向盈利机器人并做四模块AI风控，报告23天10774美元与6692笔交易；无账户、代码或原始交易记录，不能认证收益。 **[其他 AI 逆向 · 待验证]**
 - [小红书图片重建：麦麦提用Gemini反推提示词，再交大香蕉2.1生成](../cases/maimaiti-gemini-argon-xiaohongshu-image-prompt-test.md) — 麦麦提称截图让Gemini4分析prompt，再用大香蕉2.1生成，觉得过度相似且自己怀疑；未独立比较图片或取得prompt。 **[其他 AI 逆向 · 分析测试]**
