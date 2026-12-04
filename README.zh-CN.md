@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3281 个案例与项目
+# 3285 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 4 日 07:44 · **最近维护：**2026 年 12 月 4 日 08:13 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 4 日 11:39 · **最近维护：**2026 年 12 月 4 日 12:11 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、重新开放显示屏、复活旧词典，也让耳机设置不再只靠手机。先看方法与对照，不只看像已完成的演示。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复编译器、重新开放显示屏、测试混淆还能保护什么，也让耳机设置不再只靠手机。先看方法与对照，不只看像已完成的演示。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[OpenGlass Go：重新开放裸眼3D屏](cases/openglass-go-kimi-gemini-armbian-firmware.md)** · `2026-11-22`作者串与固定构建文档 — Megabits将**逆向和初期代码归功Kimi，Armbian固件收尾归功Gemini Neon**。公开文档列3D媒体播放、文件传输与STM32控制；真机测试为项目自报，内核bug仍待提交。本合集未构建或刷写。`进行中`
@@ -32,7 +32,7 @@
 6. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
 7. **[TMSRecomp：把幻影异闻录带到PC](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03`报道与固定v0.2.0文档 — **Claude Code在人指导下做ARM到C重建**。项目新增Windows RTX与AMD测到第二章的自报，不是完整通关。须自备基础版1.0.0；Linux实验性、Deck未测，Linux没有Windows的DLSS／FSR3路径。本合集未构建。`进行中`
 8. **[STITCH Rehost：让三星二进制库能做fuzz](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01`方法文章；`2026-12-03`团队报告 — **Ghidra、GPT-5、指令提升与人工修复**重建JPEG路径，交x86-64 ASan测试。项目报告**4059项输出一致、143个已知崩溃回放**，不是所有输入等价；143函数未触达。4零日尚未披露，文档计数有差异。已读方法，未重跑。`分析测试`
-9. **[Le Petit Robert：复活旧法语词典](cases/marcarea-petit-robert-2011-claude-dat-recovery.md)** · `2026-11-04`作者文章；`2026-12-03`转述 — MarcArea作者称**Claude Code逆向2011版.DAT数据，重建macOS原生词典并恢复发音**。据截图修排版与词条，但未给转换器或完整性测试；已读原文，未构建词典。`未独立核验`
+9. **[Tigress二进制：不只检查C能否编译](cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md)** · `2026-12-03`论文；`2026-12-04`分享 — Schmidt等让**Codex／GPT 5.5配Ghidra或Binary Ninja**重建40个带隐藏后门的程序。项目报告**单层extra-high通过率91.7%**，须过九项普通测试与后门触发，不是全输入等价；Token节省受MCP配置影响。已读论文，未重跑。`分析测试`
 10. **[Soundcore Q30：在Linux切耳机模式](cases/soundcore-q30-agent-fedora-headphone-controls.md)** · `2026-12-04`作者报告与固定文档 — Vlad Tarko将手机应用控制能力归功**Agent试错**。Fedora工具可切**普通、户外降噪与通透**，收到设备ACK才报告成功。测试仅项目自报A3028固件05.24，不代表所有Soundcore型号或全部设置。已读文档，未接耳机复测。`未独立核验`
 
 ## 经典案例
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **639** |
+| [游戏与游戏保存](categories/games.md) | **641** |
 | [硬件与设备互通](categories/hardware.md) | **852** |
-| [应用与客户端](categories/apps.md) | **1344** |
-| [算法与功能重建](categories/algorithms.md) | **446** |
+| [应用与客户端](categories/apps.md) | **1345** |
+| [算法与功能重建](categories/algorithms.md) | **447** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

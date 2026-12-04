@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3281 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3285 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（639）
+- [游戏与游戏保存](categories/games.md)（641）
 - [硬件与设备互通](categories/hardware.md)（852）
-- [应用与客户端](categories/apps.md)（1344）
-- [算法与功能重建](categories/algorithms.md)（446）
+- [应用与客户端](categories/apps.md)（1345）
+- [算法与功能重建](categories/algorithms.md)（447）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [PS1心跳回忆修订分支：Unburger Mod区分gothamor的AI逆向引擎基础与文本纠错](cases/tokimeki-memorial-ps1-gothamor-ai-engine-unburger-fork.md) — Unburger Mod称fork了gothamor使用AI的部分逆向引擎基础，目标是准确翻译PS1 Tokimeki Memorial；显示与建角画面修复为作者报告，首测版仍待发布。 **[其他 AI 逆向 · 进行中]**
+- [Namco 2X自定义分支：Claude Code辅助新街机移植，仍以原项目与MAME为基础](cases/namco2x-custom-claude-arcade-decompilation.md) — PantaRei1983的Namco 2X分支把500 GP等新移植和图形修复归功Claude Code；固定文档解释Ghidra提升错误与参考依据，未独立构建或验证28游戏全兼容。 **[其他 AI 逆向 · 进行中]**
 - [TsukiREbuild重建月姬引擎：Claude写多数JS／WebGL2代码，存档互通有范围](cases/tsukirebuild-tsukihime-claude-js-webgl-engine.md) — waifwu文档将月姬重制版引擎重建归功人工指导下的Claude；浏览器与桌面／Android共用Web引擎，Switch存档只互通设置与进度，不是全部存档槽。 **[其他 AI 逆向 · 进行中]**
 - [Kamata重建《山脊赛车V》：转述Claude写C++、私有参考构建作对照](cases/kamata-ridge-racer-v-claude-native-cpp-port.md) — TheEmporium83介绍danisandoval的Kamata v1.0.0，将2000年PS2赛车重建为Windows C++程序；Claude参与、模拟对照与Deck 90Hz均为转述，画质增强仍实验性。 **[其他 AI 逆向 · 待验证]**
 - [Game Agent Skill：转述先拆游戏成Rust模拟器，再限预算训练与回放](cases/game-autoresearch-agent-rust-simulator-training-skill.md) — DDJCXX介绍game-autoresearch的反编译/封装、Rust模拟与训练闭环，列五款游戏和Gemini Neon成本宣传；没有核对目标仓库或测试，不认证一次生成超人Bot。 **[其他 AI 逆向 · 待验证]**
@@ -972,7 +974,7 @@
 - [UAVHive监控互通：AI搭YOLOX／ONVIF系统并研究商业CCTV API](cases/uavhive-yolox-onvif-commercial-cctv-api.md) — UAVHive称AI构建YOLOX视觉系统配合ONVIF，并逆向商业监控API连接不同系统；厂商、模型、接口及实际互通范围未披露。 **[其他 AI 逆向 · 待验证]**
 - [空调遥控器到IR dongle：Aleksander Data称与Claude一晚完成研究](cases/alexdataa-claude-ac-remote-ir-dongle.md) — Aleksander Data自述借Claude研究空调遥控器并转到红外dongle，称一晚完成；未给型号、码表、代码或实际控制测试。 **[其他 AI 逆向 · 待验证]**
 - [REA Discord里的BMW：morluto回忆用户曾研究自己的车](cases/morluto-discord-bmw-reversing-recollection.md) — REA作者morluto回忆早期Discord成员在逆向自己的BMW；没有车型、模块、工具或成果，不能据社群归属认定已用REA控制汽车。 **[未确认使用 REA · 待验证]**
-- [32年Jeep：SCI诊断、燃油修正公式与过检不等于合规的边界](cases/zulali-32year-jeep-claude-control-report.md) — Muhammad的Jeep诊断项目补上xj-scanner固定文档：单车56030117测试、约15美元材料与既有开源贡献。保留燃油修正与尾气转述，过检不等于合规，未实车验证。 **[其他 AI 逆向 · 待验证]**
+- [32年Jeep：SCI诊断之外，新增车身继电器与MCP控制的转述](cases/zulali-32year-jeep-claude-control-report.md) — 保留Muhammad的SCI诊断、单车测试与既有社区贡献；虚荣新增转述348页手册、44根线束、ESP32继电器与Jetson Nano MCP控制41项开关，未核实控制层或实车安全。 **[其他 AI 逆向 · 待验证]**
 - [Pico 4面眼追踪：Croiyaki希望拿设备用AI研究的idea](cases/pico4-face-eye-tracking-ai-reversing-wish.md) — Croiyaki希望拥有带面部与眼动追踪的Pico 4，并提到AI逆向机会；还只是设备研究意向，没有协议、驱动或实现。 **[其他 AI 逆向 · 进行中]**
 - [自有PCB固件调试：Thane Hunt称Claude追查传感器库与DRDY遗漏](cases/thanehunt-claude-custom-pcb-sensor-library-debug.md) — 作者称向Claude提供原理图后完成板卡bring-up和蓝牙OTA，发现两家芯片厂商库缺陷及间歇DRDY问题；未给板名、库版本或测试日志。 **[其他 AI 逆向 · 相关项目]**
 - [Prusa Buddy固件：报道一周Claude Opus辅助测试发现23缺陷与Rickroll演示](cases/prusa-buddy-claude-opus-firmware-defects.md) — Tom's Hardware称工程师以Claude Opus研究Prusa Buddy固件，一周报告23缺陷并通过远程代码执行让打印机播放Rickroll；未核对原始漏洞记录。 **[其他 AI 逆向 · 待验证]**
@@ -1523,6 +1525,7 @@
 
 ### 应用与客户端
 
+- [抖音CLI 0.0.39拆包：雨哥用Grok Bot接入，并区分互动数据与缺失播放量](cases/douyin-open-cli-grok-bot-binary-capability-audit.md) — 雨哥向前冲报告Grok Bot接入官方抖音CLI，拆包列40多子命令并称二进制尚未接播放量；AI接入有自述，拆包是否由AI完成未明，不是私有接口破解。 **[其他 AI 逆向 · 待验证]**
 - [vMix的自有版本：NightNation用Craft Anything研究，想把Hermes嵌入广播工具](cases/nightnation-vmix-craft-anything-hermes-rebuild.md) — NightNation称正在用Craft Anything研究vMix，目标是自有且可快速定制的广播录制工具，并将Hermes纳入设计；没有代码、功能对照或运行结果。 **[其他 AI 逆向 · 进行中]**
 - [GCSA安卓利用链研究：转述Agent串联驱动逆向与六台设备适配](cases/gcsa-agent-apt29-android-six-device-chain-report.md) — 雪踏乌云称GCSA安全Agent把APT29安卓链的驱动逆向、堆布局校准与跨厂商seccomp适配组成流水线，几天内在六台设备复现；未取得团队原文或验证记录。 **[其他 AI 逆向 · 待验证]**
 - [知乎广告怎么拉起微信小程序：Karuboniru称AI逆向发现白名单回退链路](cases/zhihu-xiaomi-wechat-miniapp-ai-launch-analysis.md) — Karuboniru观察知乎广告越过小米启动限制，称ds与6.0能分析、6.2Astra拒绝，并推测先直启失败再开微信的白名单链路；没有代码、系统版本或抓包验证。 **[其他 AI 逆向 · 分析测试]**
@@ -2870,6 +2873,7 @@
 
 ### 算法与功能重建
 
+- [GPT 5.5重建Tigress混淆二进制：十项行为测试约束91.7%的研究报告](cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md) — David Schmidt等用Codex、MCP与两种反编译器重建40个带隐藏后门的C程序；论文报告单层extra-high通过率91.7%，不等于全输入等价或真实商业保护均可破。 **[其他 AI 逆向 · 分析测试]**
 - [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
 - [AI Art Gallery复刻练习：felipe从构图与发丝反推提示词，非独立新会话](cases/ai-art-gallery-reference-image-prompt-reconstruction-practice.md) — felipe rodrigues称参考AI Art Gallery挑战，分析构图、光影、色彩、发丝动态和服饰后反推提示词并复刻；承认未完全遵守独立新会话规则，无相似度验证。 **[其他 AI 逆向 · 待验证]**
 - [聊斋动画的提示词反推：良子转述Gemini拆视频，再交MAGI-2生成](cases/gemini-magi2-liaozhai-video-prompt-reconstruction-report.md) — 良子转述有人用Gemini反推爆款视频提示词，以MAGI-2生成5至6分钟聊斋动画；20条视频近百万粉与一次成片均无原始证据，发帖者也称未核粉数。 **[其他 AI 逆向 · 待验证]**

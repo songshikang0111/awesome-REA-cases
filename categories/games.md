@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [PS1心跳回忆修订分支：Unburger Mod区分gothamor的AI逆向引擎基础与文本纠错](../cases/tokimeki-memorial-ps1-gothamor-ai-engine-unburger-fork.md) — Unburger Mod称fork了gothamor使用AI的部分逆向引擎基础，目标是准确翻译PS1 Tokimeki Memorial；显示与建角画面修复为作者报告，首测版仍待发布。 **[其他 AI 逆向 · 进行中]**
+- [Namco 2X自定义分支：Claude Code辅助新街机移植，仍以原项目与MAME为基础](../cases/namco2x-custom-claude-arcade-decompilation.md) — PantaRei1983的Namco 2X分支把500 GP等新移植和图形修复归功Claude Code；固定文档解释Ghidra提升错误与参考依据，未独立构建或验证28游戏全兼容。 **[其他 AI 逆向 · 进行中]**
 - [TsukiREbuild重建月姬引擎：Claude写多数JS／WebGL2代码，存档互通有范围](../cases/tsukirebuild-tsukihime-claude-js-webgl-engine.md) — waifwu文档将月姬重制版引擎重建归功人工指导下的Claude；浏览器与桌面／Android共用Web引擎，Switch存档只互通设置与进度，不是全部存档槽。 **[其他 AI 逆向 · 进行中]**
 - [Kamata重建《山脊赛车V》：转述Claude写C++、私有参考构建作对照](../cases/kamata-ridge-racer-v-claude-native-cpp-port.md) — TheEmporium83介绍danisandoval的Kamata v1.0.0，将2000年PS2赛车重建为Windows C++程序；Claude参与、模拟对照与Deck 90Hz均为转述，画质增强仍实验性。 **[其他 AI 逆向 · 待验证]**
 - [Game Agent Skill：转述先拆游戏成Rust模拟器，再限预算训练与回放](../cases/game-autoresearch-agent-rust-simulator-training-skill.md) — DDJCXX介绍game-autoresearch的反编译/封装、Rust模拟与训练闭环，列五款游戏和Gemini Neon成本宣传；没有核对目标仓库或测试，不认证一次生成超人Bot。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [GPT 5.5重建Tigress混淆二进制：十项行为测试约束91.7%的研究报告](../cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md) — David Schmidt等用Codex、MCP与两种反编译器重建40个带隐藏后门的C程序；论文报告单层extra-high通过率91.7%，不等于全输入等价或真实商业保护均可破。 **[其他 AI 逆向 · 分析测试]**
 - [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](../cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
 - [AI Art Gallery复刻练习：felipe从构图与发丝反推提示词，非独立新会话](../cases/ai-art-gallery-reference-image-prompt-reconstruction-practice.md) — felipe rodrigues称参考AI Art Gallery挑战，分析构图、光影、色彩、发丝动态和服饰后反推提示词并复刻；承认未完全遵守独立新会话规则，无相似度验证。 **[其他 AI 逆向 · 待验证]**
 - [聊斋动画的提示词反推：良子转述Gemini拆视频，再交MAGI-2生成](../cases/gemini-magi2-liaozhai-video-prompt-reconstruction-report.md) — 良子转述有人用Gemini反推爆款视频提示词，以MAGI-2生成5至6分钟聊斋动画；20条视频近百万粉与一次成片均无原始证据，发帖者也称未核粉数。 **[其他 AI 逆向 · 待验证]**
