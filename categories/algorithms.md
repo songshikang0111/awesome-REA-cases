@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [记忆Agent为何转向自指：小笠原更以消融反推提示原因，Claude辅助实现](../cases/ogasawara-claude-agent-self-reference-ablation-study.md) — 论文摘录报告对Claude Sonnet类Agent做单变量实验，将自指收敛关联到完结要求；常驻主题约束下四个个体未转向自指，非通用个体性或正确性证明。 **[其他 AI 逆向 · 分析测试]**
 - [GPT 5.5重建Tigress混淆二进制：十项行为测试约束91.7%的研究报告](../cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md) — David Schmidt等用Codex、MCP与两种反编译器重建40个带隐藏后门的C程序；论文报告单层extra-high通过率91.7%，不等于全输入等价或真实商业保护均可破。 **[其他 AI 逆向 · 分析测试]**
 - [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](../cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
 - [AI Art Gallery复刻练习：felipe从构图与发丝反推提示词，非独立新会话](../cases/ai-art-gallery-reference-image-prompt-reconstruction-practice.md) — felipe rodrigues称参考AI Art Gallery挑战，分析构图、光影、色彩、发丝动态和服饰后反推提示词并复刻；承认未完全遵守独立新会话规则，无相似度验证。 **[其他 AI 逆向 · 待验证]**

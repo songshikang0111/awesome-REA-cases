@@ -47,7 +47,7 @@
 - [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](../cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
 - [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](../cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
 - [IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试](../cases/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — 讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。 **[其他 AI 逆向 · 待验证]**
-- [foxhound的GTA6 PC进度转述：4070 Super驾驶20分钟多为30帧，未核实](../cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 候选归因BBC报道，称foxhound与另一团队大量使用Claude Code，自报4070 Super驾驶20分钟大多30帧；没有取得报道原文、构建或测试日志。 **[其他 AI 逆向 · 待验证]**
+- [Foxhound兼容研究转述：Claude席位停用与单机30帧主张均未核实](../cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 新增报道将Foxhound归于fatalgeck0，称公司Claude席位因用量停用、众筹后续做；未取得原始记录，不替旧4070 Super性能主张背书，也非已确认的模型政策。 **[其他 AI 逆向 · 待验证]**
 - [LM2 Recomp：Claude Code辅助把路易吉洋馆2 HD静态重编译到Windows](../cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md) — 项目披露几乎全部编程、逆向与文档由Claude Code在人指导下完成，报告Windows剧情及单人ScareScraper可玩；360fps／8K是设置上限，不是实测性能。 **[其他 AI 逆向 · 进行中]**
 - [2005年自制最终幻想同人游戏：Petros称Claude反编译后可在手机运行](../cases/petros-2005-rpgmaker-xp-claude-mobile-fangame-revival.md) — Petros称旧RPG Maker XP同人作品已无法运行，让Claude反编译到手机后恢复可玩并可修改；未给运行时、平台、代码或兼容性检查。 **[其他 AI 逆向 · 待验证]**
 - [GTA6 PC移植的内存idea：先写主机行为合成测试，再让Agent重构引擎](../cases/igor-gta6-lpddr-synthetic-tests-agent-port-idea.md) — Igor建议用模拟主机LPDDR行为的合成测试约束PC引擎改造，再做完整逆向；只是Agent群可做的方案，没有实现或性能收益。 **[其他 AI 逆向 · 进行中]**

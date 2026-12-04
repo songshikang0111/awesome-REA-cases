@@ -1,7 +1,7 @@
-# nvdriver: Eric Hartford credits REA for V100 driver research; the project reports a Rust rebuild and hardware comparisons
+# nvdriver's REA rebuild: separate hardware reports, clock risks and an older incomplete parity ledger
 
 Category: Hardware and interoperability · REA
-Record date: 2026-12-03
+Record date: 2026-12-04
 Stage: In progress
 
 At 05:29:12 Beijing time on November 28, 2026, Eric Hartford (@QuixiAI) introduces QuixiAI/nvdriver. Unable to use NVIDIA's open driver on V100s, he reverse-engineers it to gain control of driver behavior and explicitly thanks morluto's REA. He says he fixed it and attributes restrictions on older hardware to a push for upgrades. That commercial motivation is his interpretation, not verified vendor intent; lack of support is not automatically deliberate throttling.
@@ -24,6 +24,8 @@ The December 3, 2026 candidate at 03:30:35 links a Phoronix nvdriver v0.2 report
 
 Release verification on 37d716a separately lists 958 + 2 offline checks, 18/18 kernel-module gate cases, and a single Tesla V100-SXM2-32GB VFIO VM passing CUDA-library/UVM/Graphs and related tests in 25.1 seconds with clean unloading. These are different project-reported layers, not one universal-coverage result combined with the earlier GPU-less 918 tests, eight-card comparisons or all-GPU support claims. Higher-clock comparison and clean-room-method caveats remain. No tests were independently rerun.
 
+The December 4, 14:56:08 candidate relays a field V100 hanging at 1107 MHz while stock clocks work. Ninety-nine check scripts and 6,415 stars in seven days are also the post's figures. No original field post, card revision, workload or log is supplied; the cause is not independently established, earlier successful reports are not erased and installation is not recommended on that basis. Sealed snapshot: 1 like, 78 views, 0 reposts, 4 replies.
+Pinned ledger at 5879d3b confirms completion_proven:false. Four entries—gsp, uvm, multi_gpu_peer and display_drm_peermem—say unimplemented; cuda_execution separately says the original baseline is verified but replacement execution is unimplemented. Its policy explicitly excludes stock CUDA from Rust hardware evidence. runtime_validated_families lists only GV100, while another section distinguishes original_live_initialization and rust_hardware_execution_proven:false. A field list is not full-driver validation. The file's latest change, 4b6a77d, is dated November 27 at 20:45:30 UTC, before v0.2.0. This older ledger remains in a newer tree and has timing/scope tension with later release reports. It proves neither that all four subsystems remain absent in the new version nor that later claims are true. No tests were rerun or driver loaded.
 December 3 v0.2 report sealed candidate: 0 likes, 10 views, 0 reposts, 0 replies. Project release notes were read; the Phoronix article and installer were not read or run, respectively.
 November 28, 2026 sealed candidate: 21 likes, 2,403 views, 5 reposts, 1 reply. Repository validation figures are project reports, not reproductions by this collection.
 Sealed November 30, 2026 candidate: 16 likes, 1,108 views, 4 reposts, 0 replies. Higher-clock performance is not a same-clock comparison; other architectures await live testing.
@@ -47,5 +49,7 @@ At 23:59:58 Beijing time on December 1, 2026, Antoine Carossio (@iCarossio) says
 - [Antoine Carossio reports 918 passing tests on a GPU-less cloud machine, December 1, 2026 at 23:59:58 Beijing time](https://x.com/i/status/2127794846924472700)
 - [nvdriver v0.2 hardware and installer report entry point, December 3, 2026 at 03:30:35 Beijing time](https://x.com/i/status/2128210237656051980)
 - [Supplementary v0.2.0 project release notes, December 2, 2026 at 07:28:14 Beijing time; pre-window](https://github.com/QuixiAI/nvdriver/releases/tag/v0.2.0)
+- [Secondary warning about an overclock hang and incomplete ledger, December 4, 2026 at 14:56:08 Beijing time](https://x.com/i/status/2128745150335586544)
+- [Supplementary pinned parity ledger in the December 4, 2026 at 06:35:25 UTC tree; file last changed November 27, 2026 at 20:45:30 UTC](https://github.com/QuixiAI/nvdriver/blob/5879d3b33b13a10df22b403927027ca7c19111af/reports/parity-ledger.json)
 
 [中文](../quixiai-nvdriver-v100-rea-rust-driver-research.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

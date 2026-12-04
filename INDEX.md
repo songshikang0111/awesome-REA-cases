@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3285 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3293 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（641）
-- [硬件与设备互通](categories/hardware.md)（852）
-- [应用与客户端](categories/apps.md)（1345）
-- [算法与功能重建](categories/algorithms.md)（447）
+- [硬件与设备互通](categories/hardware.md)（853）
+- [应用与客户端](categories/apps.md)（1351）
+- [算法与功能重建](categories/algorithms.md)（448）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -71,7 +71,7 @@
 - [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
 - [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
 - [IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试](cases/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — 讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。 **[其他 AI 逆向 · 待验证]**
-- [foxhound的GTA6 PC进度转述：4070 Super驾驶20分钟多为30帧，未核实](cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 候选归因BBC报道，称foxhound与另一团队大量使用Claude Code，自报4070 Super驾驶20分钟大多30帧；没有取得报道原文、构建或测试日志。 **[其他 AI 逆向 · 待验证]**
+- [Foxhound兼容研究转述：Claude席位停用与单机30帧主张均未核实](cases/foxhound-gta6-claude-pc-4070super-secondary-report.md) — 新增报道将Foxhound归于fatalgeck0，称公司Claude席位因用量停用、众筹后续做；未取得原始记录，不替旧4070 Super性能主张背书，也非已确认的模型政策。 **[其他 AI 逆向 · 待验证]**
 - [LM2 Recomp：Claude Code辅助把路易吉洋馆2 HD静态重编译到Windows](cases/lm2-recomp-claude-luigis-mansion2-hd-windows.md) — 项目披露几乎全部编程、逆向与文档由Claude Code在人指导下完成，报告Windows剧情及单人ScareScraper可玩；360fps／8K是设置上限，不是实测性能。 **[其他 AI 逆向 · 进行中]**
 - [2005年自制最终幻想同人游戏：Petros称Claude反编译后可在手机运行](cases/petros-2005-rpgmaker-xp-claude-mobile-fangame-revival.md) — Petros称旧RPG Maker XP同人作品已无法运行，让Claude反编译到手机后恢复可玩并可修改；未给运行时、平台、代码或兼容性检查。 **[其他 AI 逆向 · 待验证]**
 - [GTA6 PC移植的内存idea：先写主机行为合成测试，再让Agent重构引擎](cases/igor-gta6-lpddr-synthetic-tests-agent-port-idea.md) — Igor建议用模拟主机LPDDR行为的合成测试约束PC引擎改造，再做完整逆向；只是Agent群可做的方案，没有实现或性能收益。 **[其他 AI 逆向 · 进行中]**
@@ -670,6 +670,7 @@
 
 ### 硬件与设备互通
 
+- [从Gerber和BOM还原原理图：未具名AI电路重建工具的转述](cases/ai-gerber-bom-to-schematic-secondary-report.md) — 候选介绍把PCB制造Gerber与物料清单转成原理图的AI工具，担心快速打样厂可推知设计；未给工具名、样板或准确率。 **[其他 AI 逆向 · 待验证]**
 - [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
 - [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
 - [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](cases/pixel-soc-llm-whitebox-firmware-idea.md) — MHF在Pixel SoC固件源码讨论中提议LLM白盒实现；GrapheneOS说没有签名密钥且必须保留verified boot，需专门硬件，尚非可刷固件。 **[其他 AI 逆向 · 待验证]**
@@ -753,7 +754,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — Eric Hartford以REA研究V100并用Rust重建；v0.2发布新增启动路由与安装器，项目分列958＋2离线检查、单V100真机25.1秒通过；非全GPU验证，升频与clean-room边界保留。 **[REA · 进行中]**
+- [nvdriver的REA重建：真机报告、升频风险与较旧未完成账本须分开](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — 保留REA归因与v0.2分层测试；新转述提醒1107MHz挂起和未完成账本。补读账本确认completion_proven:false，但其最后修改早于发布，不把旧状态当新版全功能裁决。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**
@@ -1525,6 +1526,12 @@
 
 ### 应用与客户端
 
+- [Dan Koe封面到Agent Skill：12张参考的规则提取与像素检查边界](cases/dan-koe-cover-style-ai-reference-reconstruction.md) — 作者从12篇封面研究构图和隐喻，做成dan-koe-cover-style；固定文档自报四次盲测通过，但像素脚本使用阈值容差，不能证明传播效果。 **[其他 AI 逆向 · 分析测试]**
+- [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 候选转述七个假目标、36次攻击中33次触发攻击方容器内执行，称不靠提示注入；未取得模型、原始日志或许可原文，不能据营销报价判断可商用。 **[其他 AI 逆向 · 相关项目]**
+- [从Meta广告库提规则再仿写：Baloch的Claude广告研究idea](cases/baloch-claude-meta-ad-library-pattern-idea.md) — S1哥转述Zain Ul Abideen Baloch六系统教程，其中让Claude研究长期投放广告、找规律再写新版本；没有具名广告、转化对照或付费客户证据。 **[其他 AI 逆向 · 待验证]**
+- [抖音CLI静态审计：lencx用Codex区分签名、升级链与设备注册](cases/douyin-open-cli-codex-macos-static-security-audit.md) — 作者用Codex检查macOS ARM64版1.0.0，报告ad hoc签名、自动升级与遥测/注册载荷；本机实际发包、服务端留存及漏洞可触发性未核验。 **[其他 AI 逆向 · 分析测试]**
+- [火柴人频道的格式反推：sanjii教程让Claude从热门截图提规则再制作](cases/sanjii-claude-stickman-channel-pattern-reconstruction.md) — S1哥转述sanjii用热门视频截图提炼选题、标题、缩略图和时长，再做激光枪逃生动画；六天变现、日入120美元与20至30分钟制作均未核。 **[其他 AI 逆向 · 待验证]**
+- [参考站到DESIGN.md：用Stitch技能反推设计规范再改版的idea](cases/stitch-extract-design-md-reference-site-rebuild-workflow.md) — 教程建议extract-design-md读取参考URL或旧项目提设计规范，再用code-to-design导入Stitch画布；没有具名站点、输出或布局对照。 **[其他 AI 逆向 · 待验证]**
 - [抖音CLI 0.0.39拆包：雨哥用Grok Bot接入，并区分互动数据与缺失播放量](cases/douyin-open-cli-grok-bot-binary-capability-audit.md) — 雨哥向前冲报告Grok Bot接入官方抖音CLI，拆包列40多子命令并称二进制尚未接播放量；AI接入有自述，拆包是否由AI完成未明，不是私有接口破解。 **[其他 AI 逆向 · 待验证]**
 - [vMix的自有版本：NightNation用Craft Anything研究，想把Hermes嵌入广播工具](cases/nightnation-vmix-craft-anything-hermes-rebuild.md) — NightNation称正在用Craft Anything研究vMix，目标是自有且可快速定制的广播录制工具，并将Hermes纳入设计；没有代码、功能对照或运行结果。 **[其他 AI 逆向 · 进行中]**
 - [GCSA安卓利用链研究：转述Agent串联驱动逆向与六台设备适配](cases/gcsa-agent-apt29-android-six-device-chain-report.md) — 雪踏乌云称GCSA安全Agent把APT29安卓链的驱动逆向、堆布局校准与跨厂商seccomp适配组成流水线，几天内在六台设备复现；未取得团队原文或验证记录。 **[其他 AI 逆向 · 待验证]**
@@ -2873,6 +2880,7 @@
 
 ### 算法与功能重建
 
+- [记忆Agent为何转向自指：小笠原更以消融反推提示原因，Claude辅助实现](cases/ogasawara-claude-agent-self-reference-ablation-study.md) — 论文摘录报告对Claude Sonnet类Agent做单变量实验，将自指收敛关联到完结要求；常驻主题约束下四个个体未转向自指，非通用个体性或正确性证明。 **[其他 AI 逆向 · 分析测试]**
 - [GPT 5.5重建Tigress混淆二进制：十项行为测试约束91.7%的研究报告](cases/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md) — David Schmidt等用Codex、MCP与两种反编译器重建40个带隐藏后门的C程序；论文报告单层extra-high通过率91.7%，不等于全输入等价或真实商业保护均可破。 **[其他 AI 逆向 · 分析测试]**
 - [阅读清单到知识对象：Miro Jurcevic称Claude先做导图，再补DOI链接](cases/claude-reading-list-mindmap-doi-object-reconstruction.md) — Miro Jurcevic称Claude正在逆向一份阅读清单，构建思维导图后创建带DOI链接的对象；未展示清单、对象结构或引用核对结果。 **[其他 AI 逆向 · 进行中]**
 - [AI Art Gallery复刻练习：felipe从构图与发丝反推提示词，非独立新会话](cases/ai-art-gallery-reference-image-prompt-reconstruction-practice.md) — felipe rodrigues称参考AI Art Gallery挑战，分析构图、光影、色彩、发丝动态和服饰后反推提示词并复刻；承认未完全遵守独立新会话规则，无相似度验证。 **[其他 AI 逆向 · 待验证]**

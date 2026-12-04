@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Dan Koe封面到Agent Skill：12张参考的规则提取与像素检查边界](../cases/dan-koe-cover-style-ai-reference-reconstruction.md) — 作者从12篇封面研究构图和隐喻，做成dan-koe-cover-style；固定文档自报四次盲测通过，但像素脚本使用阈值容差，不能证明传播效果。 **[其他 AI 逆向 · 分析测试]**
+- [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](../cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 候选转述七个假目标、36次攻击中33次触发攻击方容器内执行，称不靠提示注入；未取得模型、原始日志或许可原文，不能据营销报价判断可商用。 **[其他 AI 逆向 · 相关项目]**
+- [从Meta广告库提规则再仿写：Baloch的Claude广告研究idea](../cases/baloch-claude-meta-ad-library-pattern-idea.md) — S1哥转述Zain Ul Abideen Baloch六系统教程，其中让Claude研究长期投放广告、找规律再写新版本；没有具名广告、转化对照或付费客户证据。 **[其他 AI 逆向 · 待验证]**
+- [抖音CLI静态审计：lencx用Codex区分签名、升级链与设备注册](../cases/douyin-open-cli-codex-macos-static-security-audit.md) — 作者用Codex检查macOS ARM64版1.0.0，报告ad hoc签名、自动升级与遥测/注册载荷；本机实际发包、服务端留存及漏洞可触发性未核验。 **[其他 AI 逆向 · 分析测试]**
+- [火柴人频道的格式反推：sanjii教程让Claude从热门截图提规则再制作](../cases/sanjii-claude-stickman-channel-pattern-reconstruction.md) — S1哥转述sanjii用热门视频截图提炼选题、标题、缩略图和时长，再做激光枪逃生动画；六天变现、日入120美元与20至30分钟制作均未核。 **[其他 AI 逆向 · 待验证]**
+- [参考站到DESIGN.md：用Stitch技能反推设计规范再改版的idea](../cases/stitch-extract-design-md-reference-site-rebuild-workflow.md) — 教程建议extract-design-md读取参考URL或旧项目提设计规范，再用code-to-design导入Stitch画布；没有具名站点、输出或布局对照。 **[其他 AI 逆向 · 待验证]**
 - [抖音CLI 0.0.39拆包：雨哥用Grok Bot接入，并区分互动数据与缺失播放量](../cases/douyin-open-cli-grok-bot-binary-capability-audit.md) — 雨哥向前冲报告Grok Bot接入官方抖音CLI，拆包列40多子命令并称二进制尚未接播放量；AI接入有自述，拆包是否由AI完成未明，不是私有接口破解。 **[其他 AI 逆向 · 待验证]**
 - [vMix的自有版本：NightNation用Craft Anything研究，想把Hermes嵌入广播工具](../cases/nightnation-vmix-craft-anything-hermes-rebuild.md) — NightNation称正在用Craft Anything研究vMix，目标是自有且可快速定制的广播录制工具，并将Hermes纳入设计；没有代码、功能对照或运行结果。 **[其他 AI 逆向 · 进行中]**
 - [GCSA安卓利用链研究：转述Agent串联驱动逆向与六台设备适配](../cases/gcsa-agent-apt29-android-six-device-chain-report.md) — 雪踏乌云称GCSA安全Agent把APT29安卓链的驱动逆向、堆布局校准与跨厂商seccomp适配组成流水线，几天内在六台设备复现；未取得团队原文或验证记录。 **[其他 AI 逆向 · 待验证]**

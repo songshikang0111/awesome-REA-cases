@@ -1,7 +1,7 @@
-# nvdriver：Eric Hartford用REA研究V100驱动，项目报告Rust重建与真机对照
+# nvdriver的REA重建：真机报告、升频风险与较旧未完成账本须分开
 
 分类：硬件与设备互通 · REA
-记录日期：2026-12-03
+记录日期：2026-12-04
 阶段：进行中
 
 2026年11月28日05:29:12（北京时间），Eric Hartford（@QuixiAI）介绍QuixiAI/nvdriver：想使用V100，却发现不能使用NVIDIA的开放驱动，于是为掌握驱动行为而逆向，明确感谢morluto的REA。他称已经修好，并把旧硬件限制归因于厂商推动升级；后者是作者对商业动机的判断，不是已核实的厂商意图，也不能把所有不支持都等同故意降速。
@@ -24,6 +24,8 @@
 
 发布说明的37d716a验证分层为958＋2项离线检查、18/18内核模块门禁，以及单张Tesla V100-SXM2-32GB的VFIO虚机CUDA库／UVM／Graphs等25.1秒通过、干净卸载。这些是项目提交的不同层次报告，不与旧918项无GPU测试、旧八卡对照或所有GPU支持合并成一套全覆盖证据。保留升频对照和clean-room方法争议，未独立重跑。
 
+12月4日14:56:08候选新增转述：一个现场V100在1107MHz挂起、原厂时钟正常；99个检查脚本及6415星/七天也为帖中口径。未给现场原帖、卡型修订、负载或日志，不独立确认挂起原因，不用它抹去既有成功报告或作为安装建议。封存1赞、78浏览、0转发、4回复。
+补读固定5879d3b的parity ledger确认completion_proven:false，gsp、uvm、multi_gpu_peer、display_drm_peermem四项标unimplemented，cuda_execution另标原厂基线已验证而替代执行未实现，政策明确原厂CUDA不是Rust硬件证据。runtime_validated_families仅列GV100，但另一处明确区分original_live_initialization和rust_hardware_execution_proven:false。不能把字段列表当全驱动验证。文件路径最近修改提交4b6a77d为11月27日20:45:30 UTC，早于v0.2.0；这是仍留在较新树内的旧账本，与后续发行报告存在时序/范围张力，不足证明新版四子系统全部仍未实现，也不自动证明后续主张为真。未复跑或加载驱动。
 12月3日v0.2报道候选封存0赞、10浏览、0转发、0回复；已读项目发行说明，未读Phoronix正文或运行安装器。
 2026-11-28候选封存21赞、2403浏览、5转发、1回复；仓库验证数字为项目自报，不是本合集复现。
 2026-11-30候选封存16赞、1108浏览、4转发、0回复；升频后的性能不当作同频对照，其他架构待真机。
@@ -47,5 +49,7 @@
 - [Antoine Carossio自报无GPU云机918测试通过，2026-12-01 23:59:58北京时间](https://x.com/i/status/2127794846924472700)
 - [nvdriver v0.2硬件与安装器报道入口，2026-12-03 03:30:35北京时间](https://x.com/i/status/2128210237656051980)
 - [补充v0.2.0项目发布说明，2026-12-02 07:28:14北京时间，窗口前](https://github.com/QuixiAI/nvdriver/releases/tag/v0.2.0)
+- [升频挂起与未完成账本的二手提醒，2026-12-04 14:56:08北京时间](https://x.com/i/status/2128745150335586544)
+- [补充固定parity ledger，所在提交2026-12-04 06:35:25 UTC；文件最后修改为2026-11-27 20:45:30 UTC](https://github.com/QuixiAI/nvdriver/blob/5879d3b33b13a10df22b403927027ca7c19111af/reports/parity-ledger.json)
 
 [English](en/quixiai-nvdriver-v100-rea-rust-driver-research.md) | [返回目录](../README.zh-CN.md)
