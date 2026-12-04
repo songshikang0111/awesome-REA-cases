@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [PSP Go非官方固件尝试：Astra拒绝，Gemini Neon表示愿意帮助](../cases/psp-go-unofficial-firmware-astra-neon-refusal-report.md) — 作者在旧PSP Go项目中遇Astra Ultra拒绝非官方固件请求，准备转OpenCode/GLM后获Gemini 4 Neon同意；无具体功能和刷机结果。 **[其他 AI 逆向 · 进行中]**
 - [Godot游戏移植macOS：作者称模型没读REA技能，转而大量手工推理](../cases/godot-macos-rea-skill-not-read-porting-test.md) — 作者用免费Godot游戏移植测试Reverse-Engineer-Anything技能，报告模型未读技能，未调用其中Ghidra、Kuna与Hopper连接；没有完成结果。 **[REA · 进行中]**
 - [Palworld到Unreal：请Claude用REA研究本机游戏的idea](../cases/palworld-claude-rea-unreal-reproduction-idea.md) — 葡语帖子要求Claude用REA重现本机安装的Palworld，并使用Unreal；没有实施、代码或完成报告。 **[REA · 待验证]**
 - [PS1心跳回忆修订分支：Unburger Mod区分gothamor的AI逆向引擎基础与文本纠错](../cases/tokimeki-memorial-ps1-gothamor-ai-engine-unburger-fork.md) — Unburger Mod称fork了gothamor使用AI的部分逆向引擎基础，目标是准确翻译PS1 Tokimeki Memorial；显示与建角画面修复为作者报告，首测版仍待发布。 **[其他 AI 逆向 · 进行中]**
@@ -14,7 +15,7 @@
 - [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](../cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](../cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
 - [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](../cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
-- [GTA6在PS4显示运行？Rayan转述Claude远程串流壳，非本地游戏移植](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan称Claude研究PS4媒体运行时，做6.67MB WebRTC视频与手柄桥；无原作者、源码或测试，PSN标题不证明本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
+- [GTA6在PS4显示运行？串流壳与状态伪装的两种转述，非本地移植](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — 旧帖称6.67MB串流桥，新帖同一标题标识却描述空swap-chain与PSN状态伪装；240美元和8秒循环未核，均不证明PS4本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
 - [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](../cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](../cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
 - [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](../cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**

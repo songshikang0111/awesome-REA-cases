@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [短剧视频到结构化剧本：Gemini理解、Claude还原与LangGraph封装idea](../cases/short-drama-video-script-gemini-claude-langgraph-idea.md) — 作者提议抽帧、转录、切镜后让Gemini识别画面，Claude还原剧本并提炼叙事规律；八步工作流未报告实现。 **[其他 AI 逆向 · 待验证]**
 - [website-rebuild-skill：参考站到Next.js，网络、DOM与像素验收为项目宣传](../cases/website-rebuild-skill-network-dom-pixel-validation.md) — 两帖介绍Claude Code网站重建技能，以抓站、逆向、重建及网络/DOM/布局/像素对照形成工程；零像素差是未核演示，不保证功能等价。 **[其他 AI 逆向 · 相关项目]**
 - [空.pas方法到Ghidra：作者停止在补方法阶段，Claude恢复仍是设想](../cases/pas-method-bodies-ghidra-claude-recovery-attempt.md) — 葡语回复称反编译只得到方法名称映射，.pas方法体为空，要求Ghidra补回后停止；没有完整Pascal源码或运行结果。 **[未确认使用 REA · 进行中]**
 - [Claude安卓端的LSPosed hook：作者称已做，功能未披露](../cases/claude-android-lsposed-hook-author-report.md) — 作者因没有iPhone而研究Claude安卓客户端并做LSPosed hook；没有用途、代码与版本，不能猜为权限或订阅绕过。 **[未确认使用 REA · 待验证]**
@@ -861,7 +862,7 @@
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](../cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](../cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](../cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
-- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](../cases/bla-counter-rea-budget-decoy-validation.md) — BLA诱饵与预算测试不保证阻断逆向；新app.js测试称418字节变184KB，非Token实测。旧VerifiedIDA无提示先得答案后触顶、210文件非感染数的边界保留。 **[REA · 分析测试]**
+- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](../cases/bla-counter-rea-budget-decoy-validation.md) — 新转述称shell Agent仍过12项重建检查；BLA分析器预算与app.js体积膨胀不保证阻断逆向。旧VerifiedIDA计时与210文件非感染数的边界保留。 **[REA · 分析测试]**
 - [Rustify：用REA证据、产品规格与分片验证组织二进制到Rust重建](../cases/rustify-rea-binary-to-rust-agent-skills.md) — Runchao Han介绍Rustify跨Agent重建工作流，又提出用REA执行轨迹验证保真度；规格、Rust实现与缺口台账公开，但完整产品等价与轨迹验证仍需目标实测。 **[REA · 进行中]**
 - [REA/IDA双Agent隔离：规划者只接规格，专员保留原始分析的提案](../cases/annabel-rea-ida-dual-agent-isolation-proposal.md) — Annabel等提出分离规划者与REA/IDA专员；Cloud Whisperer另报告IDA片段受限和本地模型复杂推理不足。均未给受控对照，不能保证隔离或账号安全。 **[REA · 待验证]**
 - [Claude Code状态摘要：遥测成本研究与Bun定时器拦截的转述](../cases/claude-code-agent-summary-telemetry-timer-research.md) — 爆裂队长NEXT转述Flamerix的agent_summary成本与非官方Bun钩子；公开issue支持一次四小时会话及bundle分析，不证明所有用户成本相同，也未说明研究是否由AI辅助。 **[未确认使用 REA · 相关项目]**

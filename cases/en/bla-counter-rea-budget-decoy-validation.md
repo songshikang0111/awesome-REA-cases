@@ -1,8 +1,10 @@
 # BLA versus REA: public decoy and resource-budget tests, not a guarantee against reversing
 
 Category: Applications and clients · REA
-Record date: 2026-12-03
+Record date: 2026-12-05
 Stage: Analysis test
+
+At 00:37 Beijing time on December 5, 2026, a new candidate describes BLA as a Node CLI and MCP server planting decoys and budget traps to slow AI reverse engineering, while noting that the project's own study still had a shell agent pass all twelve reconstruction checks. The study revision, task table and logs were not obtained. Twelve checks are not twelve independent software targets and do not replace the earlier analyzer-budget tests. Roughly 8,000 stars and MIT are the post's promotional snapshot, not rechecked here. Neither hardening nor an agent was run.
 
 At 15:45:00 Beijing time on October 29, 2026, 0xMarioNawfal (@RoundtableSpace) introduces BLA (Blind LLM Agents), claiming decoys and resource-consuming structures in release artifacts make REA fail or exceed budgets while preserving user behavior. npm metadata maps bla-agents to qybaihe/bla. This defends one's own software, not reconstructing a third-party application.
 
@@ -20,6 +22,7 @@ Gabe reports VerifiedIDA ignoring fake Rust/Go records and prompt bait in a susp
 
 At 00:11:53 Beijing time on December 3, 2026, a new candidate reports personally running BLA on a small app.js: 418 bytes and 15 lines became 184 KB and 2,998 lines, reportedly preserving behavior with roughly 440-fold size growth. This is one JavaScript sample reported by its tester. The BLA version, source, hardened output, equivalence tests and agent-analysis logs are absent. Output expansion does not establish 440-fold token use, reliable blocking or unchanged semantics for arbitrary software. No hardening or retest was performed here.
 
+December 5 candidate sealed at 0 likes, 10 views, 0 reposts, 1 reply. Twelve reconstruction checks are a secondary report, not rerun here.
 December 3 app.js sealed candidate: 0 likes, 8 views, 0 reposts, 1 reply. Roughly 440-fold growth is reported size, not measured token use.
 December 1 sealed candidates: Tom, 7 likes, 764 views, 4 reposts, 3 replies; Gabe's main post, 2 likes, 144 views, 1 repost, 1 reply. The 210 files/101 sources are researcher observations, not an infection count; benchmark timings are author-reported, not rerun.
 Earlier candidate: 10 likes, 10,035 views, 1 repost; November 1: 1 like, 457 views, 0 reposts. Older snapshots retained.
@@ -32,6 +35,7 @@ A new account at 22:30:01 Beijing time on December 1 claims input/output equival
 
 ## Sources
 
+- [Account of BLA's shell agent passing twelve reconstruction checks, December 5, 2026 at 00:37 Beijing time](https://x.com/i/status/2128891338393624638)
 - [Personal BLA app.js size-expansion test, December 3, 2026 at 00:11:53 Beijing time](https://x.com/i/status/2128160233549881414)
 - [0xMarioNawfal introduces BLA and counter-REA results, October 29, 2026](https://x.com/i/status/2115711483049083166)
 - [Supplementary pinned BLA README separating measured paths, estimates and untested capabilities](https://github.com/qybaihe/bla/blob/e5a566a3f544f69ef8bbe153e721f1555901578a/README.md)

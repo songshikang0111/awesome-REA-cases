@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [ESP32录一次再PC回放：让Claude调固件，33ms仍为作者口径](../cases/esp32-record-pc-replay-claude-firmware-tuning.md) — 作者称把ESP32实机记录移到PC回放同一固件，让Claude调优，单次33毫秒替代5分钟刷机；没有仓库实现与等价测试。 **[其他 AI 逆向 · 相关项目]**
+- [智能设备去云隐私idea：Claude改开源固件，限制外连或用Tailscale](../cases/smart-device-claude-open-firmware-outbound-privacy-idea.md) — 西语回复建议让Claude替换智能设备固件、阻断外连或走Tailscale私网；型号未知、没有实现或隐私流量验收。 **[其他 AI 逆向 · 待验证]**
 - [TerraTec PHASE 88 RACK：本地Qwen辅助旧驱动研究，人负责上板测试](../cases/davide-gironi-terratec-phase88-qwen-linux-driver.md) — 二手报告称Davide Gironi以本地Qwen比较旧驱动反汇编与ALSA，约四天补齐板级初始化，并称补丁获接受；未核上游提交或复测。 **[其他 AI 逆向 · 待验证]**
 - [UEFI安全启动绕过：转述Google与Anthropic的AI发现18年旧漏洞](../cases/google-anthropic-uefi-secure-boot-18-year-secondary-report.md) — 候选转述两家AI发现UEFI高危旧漏洞并可绕过Secure Boot；无CVE、固件实现与原文链接，年龄及修复周期均不作已核事实。 **[其他 AI 逆向 · 待验证]**
 - [ATK-Logic MCP：把逻辑分析仪协议与波形存档接给Agent，保留触发缺陷](../cases/atk-logic-mcp-agent-waveform-protocol-analysis.md) — 非官方MCP以厂商源码和抓包重建ATK协议，供Agent采集和解码；项目报告17项真机自检，但只接CH0，触发不构成数据闸门，未在此复测。 **[其他 AI 逆向 · 相关项目]**
@@ -828,7 +830,7 @@
 - [Whirlpool 洗烘机：用 REA 调查随机 F13 的计划](../cases/whirlpool-f13-rea-investigation-idea.md) — 用户因随机错误与售后答复不足，计划研究设备；并未证明计划报废。 **[REA · 待验证]**
 - [Apple Watch Ultra 2：AI 逆向后连接 Android 的待验证转述](../cases/apple-watch-ultra2-android-ai-report.md) — Edenwoodfilm 称开源工具能让 Ultra 2 配对 Android，当前 Android 路线需要 root。 **[其他 AI 逆向 · 待验证]**
 - [Plustek 8200i / ThinkPad MIPI：用 Windows 参考行为改善 Linux 驱动](../cases/schaller-opticfilm-thinkpad-linux.md) — Schaller 用 Claude 与已知良好的设备参考，研究底片扫描仪 USB 及笔记本相机配置；公开测量与剩余缺陷。 **[其他 AI 逆向 · 进行中]**
-- [电视广告与隐私：固件 idea 与 CleanYourTV 的 ADB 清理边界](../cases/tv-firmware-ai-ad-removal-idea.md) — CleanYourTV新增清单与ADB风险转述，另有Hopper以DeepSeek制作电视逆向计划；清包、计划与真正固件重写须分开，恢复与隐私仍未实测。 **[其他 AI 逆向 · 待验证]**
+- [电视广告与隐私：固件 idea 与 CleanYourTV 的 ADB 清理边界](../cases/tv-firmware-ai-ad-removal-idea.md) — CleanYourTV新转述提到初代Mi TV Stick清包后无法启动及ADB暴露；禁包不等于固件重写，一键恢复与隐私承诺未经本合集实测。 **[其他 AI 逆向 · 待验证]**
 - [电路板功能重建：把 REA 思路用于硬件的 idea](../cases/rea-circuit-board-functional-rebuild-idea.md) — 作者提议做类似 REA 的程序，分析电路板功能后重新实现；尚无指定板卡或原型。 **[未确认使用 REA · 待验证]**
 - [Samsung 空调：Claude 部分协助的局域网控制研究](../cases/samsung-ac-local-claude-report.md) — 作者称逆向自己的 Samsung 空调实现本地控制；2022年后全型号支持未核验。 **[其他 AI 逆向 · 待验证]**
 - [Creality SpacePiX4：用 Gemini Argon 改善固件的计划](../cases/creality-spacepix4-gemini-firmware-idea.md) — 作者想用 Gemini Argon 为自己的具名设备做更好的固件，尚未说明研究或实现。 **[其他 AI 逆向 · 待验证]**

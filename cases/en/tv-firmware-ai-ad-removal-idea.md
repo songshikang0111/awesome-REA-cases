@@ -1,8 +1,10 @@
 # TV ads and privacy: firmware ideas and the limits of CleanYourTV ADB cleanup
 
 Category: Hardware and interoperability · Other AI-assisted work
-Record date: 2026-11-04
+Record date: 2026-12-05
 Stage: Needs verification
+
+At 02:30 Beijing time on December 5, 2026, a new candidate describes CleanYourTV's prompt-as-installer workflow: Claude Code on a same-Wi-Fi computer finds the TV and disables ads and preinstalled packages, reportedly without root or uninstalling, with one-command reversal. It also relays a counterexample from the project page: an original Mi TV Stick never booted again after a list, port 5555 is plaintext, and some firmware may allow any same-network device to obtain a shell. The 150,000 downloads is the post's unverified figure. Corresponding device logs, list revision and recovery records were not obtained. Universal reversibility, zero bricking risk or authorization-free access on all ADB firmware are not established. No TV was connected or test rerun here.
 
 On October 16, @j_larrieux replies to @DCinvestor's question about TV firmware that does not spy on users, proposing decompilation, ad removal, recompilation and reflashing with thorough AI-requested tests. This is an idea without a brand, model, firmware, build, signing method or ad/telemetry tests. Safe flashing or overcoming signing restrictions cannot be assumed.
 
@@ -16,6 +18,7 @@ A new introduction at 13:58:53 Beijing time on November 4, 2026 says CleanYourTV
 
 At 14:32:30 that day, Hopper (@hopper_research) separately says Claude refused to help someone with their own TV, so an abliterated DeepSeek was used to produce a reversing plan. This establishes a reported plan only, without a TV model, plan text, implementation or test. It is not identified with any earlier TV or CleanYourTV; request acceptance is not successful ad removal.
 
+December 5 candidate sealed at 1 like, 73 views, 0 reposts, 0 replies. The 150,000 downloads, boot failure and shell risks are secondary claims without original-record verification.
 October 16 original idea's candidate snapshot: 4 likes, 143 views; two later personal accounts have separate sources, neither with flashing or privacy acceptance tests.
 October 18 cleanup candidate snapshot: 22 likes, 4,015 views; no diagnostics or patches, not independent confirmation of malware removal.
 October 18 candidates at 17:03 and 18:20: 4 likes/446 views and 0 likes/58 views respectively. The later post's 675 stars is an unverified project-snapshot claim. The public README was read during earlier maintenance, without physical-device or privacy testing.
@@ -29,6 +32,7 @@ The October 20 candidate at 00:49 claims about 15 minutes per TV, 30 tested list
 
 ## Sources
 
+- [CleanYourTV original Mi TV Stick boot failure and exposed-ADB risk account, December 5, 2026 at 02:30 Beijing time](https://x.com/i/status/2128919767914319960)
 - [TV firmware modification proposal and conversation](https://x.com/i/status/2110919403961192504)
 - [Account of Claude firmware investigation and claimed ad/tracking removal](https://x.com/i/status/2111098983997186126)
 - [meta_syntactic: Codex analysis followed by abandonment; parent confirms TV context](https://x.com/i/status/2111108975454281750)

@@ -2,7 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
-- [Product Hunt的搜索与AI曝光：四份Treg研究保留不同统计口径](../cases/treg-product-hunt-seo-ai-answer-study.md) — 作者们用Treg研究Product Hunt以改进替代产品与indietool；关键词、流量及答案比例不一致，分别记录，不能当增长因果或统一推荐率。 **[其他 AI 逆向 · 待验证]**
+- [Mick West视频异常重建：争论者转述AI搜索、插件与去噪](../cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 回复者称Mick West用AI搜索、插件和去噪复现视频数据；未指明原片、模型或实验，不接受其关于动机和视频真实性的指控。 **[其他 AI 逆向 · 待验证]**
+- [Macron–Burnham文本：OSINT Intuit称用AI重建可能的俄语母稿](../cases/osint-intuit-macron-burnham-russian-parent-document-reconstruction.md) — OSINT Intuit自报用法证语言分析、AI文档重建与翻译实验，复现英日文本的若干语言异常；可能母稿不等于已找到真实原件。 **[其他 AI 逆向 · 待验证]**
+- [Overleaf的搜索足迹：作者用Treg REA研究增长打法](../cases/overleaf-treg-rea-search-strategy-study.md) — 作者自报用Treg REA研究Overleaf搜索策略，但没列关键词、页面或流量发现；不把名称当morluto/rea参与证明。 **[其他 AI 逆向 · 待验证]**
+- [Calendly获客研究：Brian Millot分享Treg提示，30/32是父帖样本](../cases/brian-millot-calendly-treg-seo-ai-answer-study.md) — 本轮回复分享Claude/Treg研究提示；补读窗口前父帖确认Calendly、84%品牌搜索、约2%博客、30/32答案与约0.39美元，均为作者自报。 **[其他 AI 逆向 · 待验证]**
+- [6187条X帖子到20种钩子：GrokBot内容模式研究自报](../cases/grokbot-6187-x-posts-viral-hook-pattern-study.md) — 作者称GrokBot研究四位具名创作者与另外103人的2020—2026内容，整理973条爆款与20模板；无数据集与判定标准。 **[其他 AI 逆向 · 待验证]**
+- [BrightLocal搜索下降却获24/28推荐：Treg答案可见性研究](../cases/brightlocal-treg-chatgpt-24-of-28-visibility-study.md) — 作者称Treg研究BrightLocal发现ChatGPT在28次中24次推荐，自然搜索可见性却下降；0.61美元与页面策略均未复测。 **[其他 AI 逆向 · 待验证]**
+- [Product Hunt的搜索与AI曝光：模板页面、提名与首位保持不同口径](../cases/treg-product-hunt-seo-ai-answer-study.md) — Treg研究新增按公司名建模板页与约半数首位的观察；旧14/15、96%提名等口径分开，不据此认定增长因果或统一推荐率。 **[其他 AI 逆向 · 待验证]**
 - [Tesla在EV答案里出现25/28次：Treg的小样本可见性研究](../cases/treg-tesla-ev-ai-answer-visibility.md) — 作者用Treg REA SEO研究未点名品牌的EV问题，称25/28次提到Tesla、花0.34美元；不代表AI带来实际流量。 **[其他 AI 逆向 · 待验证]**
 - [Setapp对macpip：Agent研究免费序列号页与AI推荐差距](../cases/treg-setapp-macpip-seo-ai-answer-comparison.md) — 作者称Agent用Treg花213调用、1.20美元研究Setapp；Google首位页是免费序列号检查器，80答案里Setapp35次、macpip2次。 **[其他 AI 逆向 · 待验证]**
 - [Granola的流量从哪里来：Treg称几乎全是品牌搜索](../cases/treg-granola-brand-search-content-study.md) — 为AI咨询站找方向，作者用REA SEO研究日用的Granola，称几乎没有内容搜索流量；没有数据表，不外推为博客无效。 **[其他 AI 逆向 · 待验证]**
