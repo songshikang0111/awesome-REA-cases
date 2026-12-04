@@ -317,7 +317,7 @@
 - [Castlevania: Symphony of the Night Ultimate：REA／Ghidra／Agent构建的标题报告](../cases/castlevania-sotn-ultimate-rea-ghidra-report.md) — AdyLovelace发布名为Symphony of the Night Ultimate的项目，并明确写Built with REA + Ghidra + AI Agents；没有代码、支持版本或实际功能证据，不推断完整移植。 **[REA · 待验证]**
 - [Moonlight Syndrome本地化：Wesley称AI用于实现与逆向，翻译来自Paradise Hotel](../cases/moonlight-syndrome-ai-implementation-localization-report.md) — 回复纠正把游戏补丁叫AI翻译的说法，称文本沿用Paradise Hotel脚本、AI仅做实现与逆向；没有补丁、代码或测试，不补称已经完整汉化或英化。 **[其他 AI 逆向 · 待验证]**
 - [球拍游戏提示实验：ConversationsWithAra称把具体游戏改为原创描述](../cases/ara-claude-paddle-game-description-test.md) — 作者说Claude拒绝重建现有游戏后，自己改为描述一款原创球拍游戏；没有生成结果、代码或原游戏名，不能认定成功绕过或完成重建。 **[其他 AI 逆向 · 分析测试]**
-- [REA Launcher SDK：Fabio Makita把旧赛车互通经验提炼为Agent启动器框架](../cases/makita-rea-launcher-sdk-retro-games.md) — 作者从Colin McRae、OutRun等启动器抽出共享Rust、Wine与打包能力，让Agent研究并配置玩家自己的旧游戏；90%是预期，不是兼容率。 **[REA · 进行中]**
+- [REA Launcher SDK：旧赛车经验到Agent框架，新增约30作品启动器的二手报告](../cases/makita-rea-launcher-sdk-retro-games.md) — 共享Rust、Wine与打包能力供Agent研究自有旧游戏；90%仍是作者预期。12月4日转述约30作品启动器实绩，非逐游戏兼容验证。 **[REA · 进行中]**
 - [Klonoa: Empire of Dreams到Dreamcast：WangblowsME称Claude辅助移植，音频与VMU仍实验性](../cases/wangblowsme-klonoa-dreamcast-claude-port-report.md) — 作者基于testyourmine的GBA反编译项目做Dreamcast移植，自称可完整游玩；Claude归因来自作者措辞，未核实移植仓库或运行效果，不把上游反编译归给AI。 **[其他 AI 逆向 · 进行中]**
 - [Soldier of Fortune 2：模组作者建议用REA恢复伪源码，打通改造死路](../cases/soldier-of-fortune2-rea-modding-idea.md) — 2002年SoF2模组作者主张用REA研究未公开源码的游戏二进制，增加Mod自由度；仅具体用途idea，没有开始或完成分析的报告。 **[REA · 待验证]**
 - [benilla：Rust／Bevy重建WoW1.12.1客户端，Claude归因来自转述](../cases/benilla-wow1121-claude-rust-bevy-client.md) — grokked称Claude辅助重写WoW客户端；公开实现与地址级研究文档可查。项目称可完整游玩，但不支持Warden，插件与性能仍在改进，未独立运行。 **[其他 AI 逆向 · 进行中]**

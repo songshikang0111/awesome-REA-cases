@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [TerraTec PHASE 88 RACK：本地Qwen辅助旧驱动研究，人负责上板测试](../cases/davide-gironi-terratec-phase88-qwen-linux-driver.md) — 二手报告称Davide Gironi以本地Qwen比较旧驱动反汇编与ALSA，约四天补齐板级初始化，并称补丁获接受；未核上游提交或复测。 **[其他 AI 逆向 · 待验证]**
 - [UEFI安全启动绕过：转述Google与Anthropic的AI发现18年旧漏洞](../cases/google-anthropic-uefi-secure-boot-18-year-secondary-report.md) — 候选转述两家AI发现UEFI高危旧漏洞并可绕过Secure Boot；无CVE、固件实现与原文链接，年龄及修复周期均不作已核事实。 **[其他 AI 逆向 · 待验证]**
 - [ATK-Logic MCP：把逻辑分析仪协议与波形存档接给Agent，保留触发缺陷](../cases/atk-logic-mcp-agent-waveform-protocol-analysis.md) — 非官方MCP以厂商源码和抓包重建ATK协议，供Agent采集和解码；项目报告17项真机自检，但只接CH0，触发不构成数据闸门，未在此复测。 **[其他 AI 逆向 · 相关项目]**
 - [从Gerber和BOM还原原理图：未具名AI电路重建工具的转述](../cases/ai-gerber-bom-to-schematic-secondary-report.md) — 候选介绍把PCB制造Gerber与物料清单转成原理图的AI工具，担心快速打样厂可推知设计；未给工具名、样板或准确率。 **[其他 AI 逆向 · 待验证]**

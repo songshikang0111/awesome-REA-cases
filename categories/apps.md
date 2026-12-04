@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [website-rebuild-skill：参考站到Next.js，网络、DOM与像素验收为项目宣传](../cases/website-rebuild-skill-network-dom-pixel-validation.md) — 两帖介绍Claude Code网站重建技能，以抓站、逆向、重建及网络/DOM/布局/像素对照形成工程；零像素差是未核演示，不保证功能等价。 **[其他 AI 逆向 · 相关项目]**
+- [空.pas方法到Ghidra：作者停止在补方法阶段，Claude恢复仍是设想](../cases/pas-method-bodies-ghidra-claude-recovery-attempt.md) — 葡语回复称反编译只得到方法名称映射，.pas方法体为空，要求Ghidra补回后停止；没有完整Pascal源码或运行结果。 **[未确认使用 REA · 进行中]**
+- [Claude安卓端的LSPosed hook：作者称已做，功能未披露](../cases/claude-android-lsposed-hook-author-report.md) — 作者因没有iPhone而研究Claude安卓客户端并做LSPosed hook；没有用途、代码与版本，不能猜为权限或订阅绕过。 **[未确认使用 REA · 待验证]**
+- [SciPy找bug交接中断：Neon额度耗尽后Codex与Daybreak拒绝](../cases/scipy-neon-codex-daybreak-security-refusal-report.md) — 作者称Neon愿反编译测试SciPy，额度耗尽后GPT Codex Astra6.2与Daybreak以安全顾虑拒绝继续；未给漏洞、命令或测试输出。 **[其他 AI 逆向 · 进行中]**
+- [月费软件的AI逆向失败：作者称服务器授权未能破解，转学Artex](../cases/unnamed-subscription-app-ai-server-license-failure.md) — 作者由昂贵订阅尝试AI逆向，发现普通破解不能处理服务器下发授权，转向学习红队与Artex；没有成功访问服务器报告。 **[其他 AI 逆向 · 进行中]**
 - [截图到UI解析海报：提取色板、组件与复现提示的具体idea](../cases/ui-screenshot-design-language-poster-reconstruction-idea.md) — 教程让AI从软件截图反推设计语言，输出解析海报和Claude Code/Codex/Cursor复现提示；要求不明参数标推测，未展示具名产品验证。 **[其他 AI 逆向 · 待验证]**
 - [SIGHT UNSEEN重做：从48秒参考片反推提示，Gemini写画面与音轨代码](../cases/sight-unseen-gemini-neon-reference-video-code-reconstruction.md) — 作者称Gemini4 Neon以Canvas2D和代码合成音频重做参考动画；后续公开1080方形30fps分镜提示，不代表恢复原始提示或相似度已验。 **[其他 AI 逆向 · 待验证]**
 - [Uber估价器：作者称REA在300请求中定位乘车列表GraphQL查询](../cases/uber-price-estimator-rea-graphql-300-requests.md) — 作者报告REA用26秒记录300请求并找出Uber估价器乘车列表背后的一个GraphQL查询；无请求日志或独立复测，不称完整API恢复。 **[REA · 待验证]**
