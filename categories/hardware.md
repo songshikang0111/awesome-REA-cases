@@ -93,7 +93,7 @@
 - [刺激贴片不再靠原App：Shashank称Claude辅助读BLE协议、重写Flutter客户端](../cases/shashank-vagus-patch-claude-ble-flutter-app.md) — Shashank Mayya报告以blutter与logcat对照刺激贴片BLE协议，重写后台保活与健康数据界面；200多测试与真机端到端测试均为自报，不证明电刺激安全或疗效。 **[其他 AI 逆向 · 待验证]**
 - [Roomba e5换电池后报错：wangtangkiki想找REA研究路径](../cases/roomba-e5-rea-battery-error11-error17-idea.md) — 作者称Roomba e5从错误11变为换电池后的17，猜测非原厂电池问题并征求REA帮助；尚无诊断或修复。 **[REA · 待验证]**
 - [Alpha手机系统：Shaw以Pixel设备树为起点，提醒AI移植可能变砖](../cases/pixel-device-tree-ai-phone-deployment-progress.md) — Shaw回应旧Android支持问题，称Alpha先做已有设备树的Pixel，其他设备须公开或逆向设备树；跨机型部署仍是作者意图。 **[其他 AI 逆向 · 进行中]**
-- [nvdriver的REA重建：真机报告、升频风险与较旧未完成账本须分开](../cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — 保留REA归因与v0.2分层测试；新转述提醒1107MHz挂起和未完成账本。补读账本确认completion_proven:false，但其最后修改早于发布，不把旧状态当新版全功能裁决。 **[REA · 进行中]**
+- [nvdriver的REA重建：真机报告、升频风险与较旧未完成账本须分开](../cases/quixiai-nvdriver-v100-rea-rust-driver-research.md) — 保留REA归因、v0.2分层测试与早于发布的未完成账本；新审阅帖质疑同频解码、Ada离线模拟及文档安全规则，并自称改用钩子，未取得改造或消融结果。 **[REA · 进行中]**
 - [Tesla节能模式开不了空调：Codex固件热补丁建议尚未执行](../cases/engelhardt-tesla-ble-climate-codex-hotpatch-idea.md) — Christoph Engelhardt报告Tesla BLE的Climate thermostat ON在节能模式失败，称Codex建议固件热补丁；只是一则求解与idea。 **[其他 AI 逆向 · 待验证]**
 - [鼠标增加原厂没有的功能：danci的Agent逆向自述](../cases/dncipnci-agent-mouse-oem-feature-extension.md) — danci称不熟悉逆向，但自己的Agent研究了鼠标并添加OEM固件没有的功能；未给型号、功能或实现。 **[其他 AI 逆向 · 待验证]**
 - [Fujifilm XF10固件改进尝试：Max Rozen称Claude拒读，Codex较愿推进](../cases/maxrozen-fujifilm-xf10-claude-codex-firmware-attempt.md) — Max Rozen想改善自有XF10相机固件，称Claude不愿看文件，Codex较愿尝试；尚无固件分析结果、修改或刷写测试。 **[其他 AI 逆向 · 进行中]**

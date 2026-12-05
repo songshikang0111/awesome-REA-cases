@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [ScreenBench：作者称REA静态分析三个JS文件，24秒追踪按键到数据库](../cases/screenbench-rea-javascript-keypress-database-trace.md) — 作者报告REA在陌生ScreenBench代码中追踪单功能路径，13247个AST节点、零解析失败；36秒setup与24秒分析分列，不是二进制逆向或运行等价验证。 **[REA · 分析测试]**
+- [快手柯南：转述Agent反汇编iOS 27的libobjc，定位class_rw_t缩小导致的崩溃](../cases/kuaishou-conan-ios27-libobjc-class-rw-diagnosis.md) — 柯南排障Agent据称在源码未公开时反汇编设备系统库，发现普通类class_rw_t从32变16字节，提出标志位兼容；团队整体L3采纳率不能当该题准确率。 **[其他 AI 逆向 · 待验证]**
 - [Claude进Premiere剪辑流程：广播图形重建与Canon MXF元数据读取自报](../cases/claude-premiere-broadcast-graphics-editor-workflow.md) — 一位自述20余年经验的剪辑师称Claude测量成片风格、重建广播图形并读Canon MXF头；99.96%像素准确率与真实项目应用均未独立核验。 **[其他 AI 逆向 · 待验证]**
 - [REA竞品UX对照idea：三站研究后以Markdown与Mermaid比较自己的产品](../cases/rea-competitor-ux-mermaid-goal-prompt-idea.md) — 作者分享/goal提示：让REA研究三个竞品站、提取UX和功能图，再与自家流程比较和改进；网址全是占位符，没有实际运行或100倍提升证据。 **[REA · 待验证]**
 - [Treg广告拆解教程转述：Claude Code存档292条广告，11步只报告实跑前8步](../cases/treg-claude-code-eleven-step-ad-teardown-tutorial.md) — S1哥转述11月27日Treg教程：Claude Code研究广告库、开头模式、画面与落地页，再生成素材；2.37美元/38分钟和产出为原文自报，后三步未跑广告账号。 **[其他 AI 逆向 · 待验证]**
@@ -239,7 +241,7 @@
 - [WorkBuddy与hy4Flash接管Chrome：作者称逆向接口并尝试定时发帖](../cases/workbuddy-hy4flash-chrome-posting-interface-research.md) — 0xfoxai报告两小时WorkBuddy＋hy4Flash体验：接管Chrome、研究发帖接口、遇坑调整方案；未说明平台、接口或实际发帖验证。 **[其他 AI 逆向 · 待验证]**
 - [重做Claude Projects记忆与主动性：raroque的周末实验仍不够好](../cases/t3-claude-projects-memory-proactivity-weekend-rebuild.md) — raroque从T3 Code裁剪转为重写协调器／线程系统，借他人逆向Claude Projects的材料降复杂度；承认不如原版、无发布计划，模型贡献与REA未说明。 **[未确认使用 REA · 进行中]**
 - [ARTEX研究自有Juice Shop：DeepSeek报10条finding，范围门控仍需网络隔离](../cases/artex-deepseek-juice-shop-scope-evidence-lab-test.md) — pingfengjj报告ARTEX＋deepseek-v4-pro在自有Juice Shop约27分钟给出10条finding，但存在重复且默认无流量录制；读源码发现target gate不约束Bash扫描器。 **[其他 AI 逆向 · 分析测试]**
-- [Ollama黑盒重建：MultiMax.ai称Ghidra与REA让编码任务快1.48倍](../cases/ollama-ghidra-rea-black-box-rebuild-report.md) — MultiMax.ai报告用Ghidra／REA黑盒研究Ollama并重建，声称编码任务1.48倍快；未给版本、改动、模型或基准，不能当已测性能。 **[REA · 待验证]**
+- [Ollama黑盒重建：REA与本地LLM的Rust路线，最后读源码补API](../cases/ollama-ghidra-rea-black-box-rebuild-report.md) — Ollama黑盒重建新增Rust与本地LLM路线自述，并承认最后读源码补未测API；旧1.48倍和新更快主张均无可复测基准，不证明洁净室或完整兼容。 **[REA · 待验证]**
 - [为X编辑做的Bloomberg式终端：Arron Knight用Hermes找、查、评分，自己写](../cases/arron-knight-hermes-x-editorial-research-terminal.md) — Arron Knight称Hermes在本机筛新闻、核前三条来源，再把稿件与14000帖中的50个近邻比较；Bloomberg是用途类比，不是恢复其专有协议。 **[其他 AI 逆向 · 待验证]**
 - [Grok Bot、Muse与Instinct的比较拆解：sarah讲记忆、主动性和Agent自己的电脑](../cases/sarah-agent-memory-proactivity-comparative-teardown.md) — sarah以一支比较教学视频自称研究多款个人Agent，列记忆、dreaming、iMessage及浏览器接入；未取得机制说明或独立重建验证。 **[未确认使用 REA · 待验证]**
 - [GTA6标签下的Web清单：Scientific Brad用REA盘点Rockstar相关入口](../cases/scientific-brad-rea-rockstar-web-surface-inventory.md) — Scientific Brad称REA找到126子域、289 URL、19 API路由和13微前端注册映射；这是Web表面研究，不是游戏反编译或漏洞验证。 **[REA · 待验证]**
@@ -493,7 +495,7 @@
 - [企业SaaS接口化：Yangyi提出用OpenCLI研究核心操作，再交给Agent](../cases/yangyi-opencli-enterprise-saas-agent-interface-idea.md) — Yangyi提出研究企业内部SaaS，把核心操作包装成Agent工具，再以元Agent编排流程；是企业AI落地方案，不是已交付接口或覆盖率测试。 **[其他 AI 逆向 · 待验证]**
 - [微信到企业上下文：Yangyi提出客户端研究与需求、任务自动汇报](../cases/yangyi-wechat-enterprise-context-reversing-idea.md) — Yangyi把微信客户端研究列为企业AI方案的一步，拟打通企业聊天数据、自动报告需求任务、补客户画像与决策上下文；没有实现、接口或数据授权验证。 **[其他 AI 逆向 · 待验证]**
 - [Hars的多机助手：用REA研究Grokbot与ChatGPT编排，再组合记忆与线程机制](../cases/hars-grokbot-chatgpt-rea-multimachine-assistant.md) — Hars称让Fable5.2运行REA研究Grokbot，并研究ChatGPT的本地／云线程编排，用于构建自己的助手变体；其他框架是拟借设计，没有代码或多机验收。 **[REA · 进行中]**
-- [Kingmaker本地AI：预装REA与CLI Anything的旧系统接入主张](../cases/kingmaker-local-owner-gated-rea-integration-report.md) — Hoid Dismas称自己的本地Kingmaker以owner-gated访问并预装REA、CLI Anything和渗透工具，配合launcher接旧系统；任意系统互通与PQC密钥库未获验证。 **[REA · 待验证]**
+- [Kingmaker本地AI：从REA旧系统接入主张到视频与仓库技能提炼](../cases/kingmaker-local-owner-gated-rea-integration-report.md) — Kingmaker原有REA／CLI Anything本地集成，新帖转向从视频与GitHub提炼method技能、由Codex监测；任意系统互通、2B超旗舰和PQC隔离均未核验。 **[REA · 待验证]**
 - [AI工具脚本研究：Cynthia转述REA反混淆后用Claude Code重写的流程](../cases/cynthia-unnamed-ai-tool-script-rea-rewrite-report.md) — Cynthia称所引作者跑通下载脚本、安装REA、反混淆与Claude Code重写；未取得目标名、原文或产物，只保留二手工作流，不补成某已知助手。 **[REA · 待验证]**
 - [Rust版IDM平替：溯源科技转述界面与插件功能，AI逆向方法未明](../cases/rust-idm-like-downloader-ai-rebuild-report.md) — 溯源科技推荐未具名的Rust开源下载器，称操作与界面近似IDM、插件可解析YouTube，并以AI时代全民逆向归因；未取得项目名、源码或功能对照。 **[未确认使用 REA · 待验证]**
 - [未具名产品逆向尝试：Nikshay称Claude直接拒绝](../cases/nikshay-claude-unnamed-product-reversing-refusal.md) — Nikshay在推荐REA的讨论串称自己用Claude逆向一个产品遭拒；没有目标、提示词、模型或拒绝全文，作为低细节失败尝试而非通用政策结论。 **[其他 AI 逆向 · 待验证]**

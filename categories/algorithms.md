@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [parse_video：把短视频拆成结构化剧本和Markdown／JSON分镜的技能转述](../cases/parse-video-short-drama-structured-script-skill.md) — 作者介绍parse_video将短视频反向解析成结构化剧本，连接镜头切分、工作流与生成；未给仓库、样片或实跑记录，不称完整复原原始脚本。 **[其他 AI 逆向 · 待验证]**
+- [数字鼠反应模型：日报转述ExinTx让Claude自主刺激、预测与对照三夜](../cases/exintx-claude-digital-mouse-response-model.md) — 日报称ExinTx用Claude Opus 5从活鼠感官与生理数据反推预测模型；390项留出试验的相关性为二手数字，不是完整鼠脑重建或因果机制验证。 **[其他 AI 逆向 · 待验证]**
 - [全Ethereum主网安全检查未达成：Gigahorse预处理后，AI验证卡在拒绝与假阴性](../cases/ethereum-mainnet-gigahorse-ai-security-spot-check-failure.md) — 作者自述构建逐块更新的合约、资产与反编译入口数据库，计划按风险值让隔离AI在主网分叉验证；称前沿模型拒绝、开放模型漏报，承认年度目标失败且不开源。 **[其他 AI 逆向 · 待验证]**
 - [Mick West视频异常重建：争论者转述AI搜索、插件与去噪](../cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 回复者称Mick West用AI搜索、插件和去噪复现视频数据；未指明原片、模型或实验，不接受其关于动机和视频真实性的指控。 **[其他 AI 逆向 · 待验证]**
 - [Macron–Burnham文本：OSINT Intuit称用AI重建可能的俄语母稿](../cases/osint-intuit-macron-burnham-russian-parent-document-reconstruction.md) — OSINT Intuit自报用法证语言分析、AI文档重建与翻译实验，复现英日文本的若干语言异常；可能母稿不等于已找到真实原件。 **[其他 AI 逆向 · 待验证]**

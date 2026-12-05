@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3346 个案例与项目
+# 3350 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 5 日 11:51 · **最近维护：**2026 年 12 月 5 日 12:14 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 5 日 15:41 · **最近维护：**2026 年 12 月 5 日 16:15 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -27,7 +27,7 @@
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[fast-decomp：为Agent造反编译器](cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30`作者介绍与固定文档 — Dimitri Fourny称让**Claude数周构建Rust x86-64反编译器**。项目报告OpenTTD导出**6.4秒对27分钟**，但Ghidra受8GB上限且该项仅一个反编译线程，Godot未完成。伪代码不是可重编译源码；已读方法，未重跑。`分析测试`
 3. **[FreeCAD：不点屏幕，先造接口](cases/aoqu-agent-native-freecad-binary-mcp-computer-use.md)** · `2026-11-26`作者更新与固定研究文档 — **DeepSeek／REA把FreeCAD接成MCP**，五任务各设置三次，自报全部检查通过。演示的55倍速度／35倍少Token不含30至85分钟的服务构建，并非通用CAD提速。已读方法，未重跑。`分析测试`
-4. **[nvdriver：不只比性能，也对照报告](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-02`发布、`2026-12-04`风险报道 — **Eric Hartford将Rust驱动重建归功REA**。v0.2分列离线与单V100检查，较旧账本却仍写**completion_proven:false**；账本早于发布，不是新版全功能裁决。1107MHz挂起尚为二手转述，升频收益不是纯软件收益。本合集未加载。`进行中`
+4. **[nvdriver：不只比性能，也对照报告](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-02`发布、`2026-12-05`审阅 — **Eric Hartford将Rust驱动重建归功REA**。v0.2分列离线与单V100检查，未完成账本早于发布。新审阅质疑**同频解码与Ada模拟测试**，本合集未独立核验其日志；升频收益不是纯软件收益，发布与批评均不能代替全功能裁决。本合集未加载。`进行中`
 5. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
 6. **[TMSRecomp：把幻影异闻录带到PC](cases/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03`报道与固定v0.2.0文档 — **Claude Code在人指导下做ARM到C重建**。项目新增Windows RTX与AMD测到第二章的自报，不是完整通关。须自备基础版1.0.0；Linux实验性、Deck未测，Linux没有Windows的DLSS／FSR3路径。本合集未构建。`进行中`
 7. **[STITCH Rehost：让三星二进制库能做fuzz](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01`方法文章；`2026-12-03`团队报告 — **Ghidra、GPT-5、指令提升与人工修复**重建JPEG路径，交x86-64 ASan测试。项目报告**4059项输出一致、143个已知崩溃回放**，不是所有输入等价；143函数未触达。4零日尚未披露，文档计数有差异。已读方法，未重跑。`分析测试`
@@ -53,8 +53,8 @@
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **646** |
 | [硬件与设备互通](categories/hardware.md) | **860** |
-| [应用与客户端](categories/apps.md) | **1367** |
-| [算法与功能重建](categories/algorithms.md) | **473** |
+| [应用与客户端](categories/apps.md) | **1369** |
+| [算法与功能重建](categories/algorithms.md) | **475** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
