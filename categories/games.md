@@ -17,7 +17,7 @@
 - [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](../cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](../cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
 - [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](../cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
-- [GTA6在PS4显示运行？串流壳与状态伪装的两种转述，非本地移植](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — 旧帖称6.67MB串流桥，新帖同一标题标识却描述空swap-chain与PSN状态伪装；240美元和8秒循环未核，均不证明PS4本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
+- [GTA6在PS4显示运行？串流、状态壳与85美元本地移植的矛盾转述](../cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan新帖称85美元Claude移植实现PS4本地渲染，与他此前6.67MB串流桥及另一帖状态壳叙述冲突；没有代码或构建日志，仍未证明本地运行。 **[其他 AI 逆向 · 待验证]**
 - [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](../cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](../cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
 - [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](../cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**

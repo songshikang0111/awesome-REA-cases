@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Xbox与PS5手柄维修模拟器：Kapri称用Claude重建逐层拆解展示](../cases/kapri-claude-xbox-ps5-controller-repair-simulator.md) — Kapri介绍Claude制作的手柄内部结构与常见故障演示；没有实物拆解依据或维修验证，收录为硬件可视化相关项目。 **[其他 AI 逆向 · 相关项目]**
+- [MediaTek Vulkan驱动idea：Will Faust建议AI辅助逆向，以Asahi为类比](../cases/mediatek-vulkan-ai-reverse-driver-idea.md) — Will Faust认为足够的AI辅助逆向或可做出良好的MediaTek Vulkan驱动；未指明GPU、系统或实现，保留为具体互通idea。 **[其他 AI 逆向 · 待验证]**
+- [Mac硬件接Linux：Niklas Sheth自述逆向驱动，并比较Neon与Claude优化](../cases/niklas-sheth-mac-hardware-linux-driver-neon-claude.md) — Niklas Sheth称正做Mac硬件的逆向Linux驱动，认为Neon优化胜过Claude；没有硬件型号、源码或同条件基准。 **[其他 AI 逆向 · 进行中]**
 - [Tapo P110智能插座：Yiğit用Claude研究固件，因用电安全放弃刷入](../cases/yigitech-tapo-p110-claude-firmware-unflashed-attempt.md) — Yiğit在智能插座使用串中称和Claude折腾过固件，但没有加载到设备；保留未部署尝试，不认定任何新增功能或安全性。 **[其他 AI 逆向 · 待验证]**
 - [Fritzbox固件审计转述：简报称Claude Mythos等报告约5000潜在问题](../cases/fritzbox-claude-mythos-firmware-audit-briefing.md) — 德语AI简报称Fritz用Claude Mythos等检查路由器固件，发现约5000潜在漏洞、部分由FritzOS8.50修复；未取得厂商公告或漏洞验证记录。 **[其他 AI 逆向 · 待验证]**
 - [Gegam的BMW固件研究：Claude诊断与方向盘加热、车机和摄像头修改尝试](../cases/gegam-bmw-claude-firmware-diagnostics-mod-attempt.md) — Gegam称Claude正在诊断其BMW并研究固件代码以扩展方向盘加热、Android应用及360摄像头；未说明车款或给日志，目标不等于已解锁。 **[其他 AI 逆向 · 进行中]**

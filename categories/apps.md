@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [工作站已存FTP口令恢复自述：FOE称Claude找回密码，非256位加密破解证据](../cases/foe-claude-workstation-saved-ftp-password-recovery-claim.md) — FOE称等待IT回复期间让Claude搜索工作站已存FTP材料并恢复密码；没有客户端、算法或日志，不能认定256位加密被破解。 **[其他 AI 逆向 · 待验证]**
+- [手机接REA沙箱：Devin Bandara介绍QuietRobotCorp远程逆向用途](../cases/quietrobot-phone-rea-sandbox-access.md) — Devin Bandara称可在手机上通过QuietRobotCorp沙箱使用REA；未给配置、具体目标或隔离验证，安全属于作者宣传。 **[REA · 相关项目]**
 - [网站工具转本地Rust：Mohamed让REA分析JS与行为，再比较重建结果](../cases/aivibecode-rea-web-utilities-rust-personal-rebuild.md) — Mohamed称Agent一边浏览试用网站工具，一边用REA研究JS、组件与依赖，再分清事实和推断、用Rust做个人本地版；部分功能已有初步自报，未给测试数据。 **[REA · 进行中]**
 - [哥飞SEO Agent自建尝试：作者考虑Claude逆向，分析后选择充值](../cases/gefei-seo-agent-claude-selfhost-abandoned-cost-report.md) — 作者因积分不够考虑用Claude重建哥飞SEO Agent，随后称不如充值、原服务是成本价；没有实现或成本账本，记录停止自建的判断而非复刻成功。 **[其他 AI 逆向 · 待验证]**
 - [REA-TASK.md提示工作流：ruiluckiest把证据分层、规格与断点恢复写进逆向流程](../cases/ruiluckiest-rea-task-prompt-evidence-resume-workflow.md) — 作者公开跨Agent的REA提示正文，以任务文件恢复调查、区分四类证据，再输出分析、SPEC或独立实现；是可读方法设计，不是跨客户端或目标验证记录。 **[REA · 相关项目]**

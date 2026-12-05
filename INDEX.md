@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3371 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3378 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（646）
-- [硬件与设备互通](categories/hardware.md)（863）
-- [应用与客户端](categories/apps.md)（1380）
-- [算法与功能重建](categories/algorithms.md)（482）
+- [硬件与设备互通](categories/hardware.md)（866）
+- [应用与客户端](categories/apps.md)（1382）
+- [算法与功能重建](categories/algorithms.md)（484）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -41,7 +41,7 @@
 - [DQX翻译相关逆向：nucknyan报告Claude拒绝较多、Sol更宽松](cases/dqx-translation-claude-sol-reverse-engineering.md) — nucknyan称正在做DQX翻译相关工作，比较Claude与Sol对逆向任务的反应；无补丁、目标版本或结果，Orca只是计划尝试。 **[其他 AI 逆向 · 进行中]**
 - [Kirby里加Master Chief：回复者设想AI反编译后做跨游戏Mod](cases/kirby-switch2-ai-decompile-master-chief-mod-idea.md) — Spartan Flash Sentry在讨论Switch2 Kirby的帖子下期待AI反编译并加入士官长；仅玩笑式idea，未开工、无代码。 **[其他 AI 逆向 · 待验证]**
 - [想让Codex反编译PS2游戏：Noobie的进行中尝试与Claude社区对比](cases/noobie-codex-unnamed-ps2-game-decompilation-attempt.md) — Noobie称正让Codex反编译一款PS2游戏，而社区使用Claude据称顺利；没有游戏名、拒绝记录或可运行产物。 **[其他 AI 逆向 · 进行中]**
-- [GTA6在PS4显示运行？串流壳与状态伪装的两种转述，非本地移植](cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — 旧帖称6.67MB串流桥，新帖同一标题标识却描述空swap-chain与PSN状态伪装；240美元和8秒循环未核，均不证明PS4本地运行GTA6。 **[其他 AI 逆向 · 待验证]**
+- [GTA6在PS4显示运行？串流、状态壳与85美元本地移植的矛盾转述](cases/rayan-claude-gta6-ps4-streaming-wrapper-report.md) — Rayan新帖称85美元Claude移植实现PS4本地渲染，与他此前6.67MB串流桥及另一帖状态壳叙述冲突；没有代码或构建日志，仍未证明本地运行。 **[其他 AI 逆向 · 待验证]**
 - [停服游戏私服与TV版资源：Tinko首次认真用AI研究客户端](cases/tinko-ai-discontinued-game-server-tv-assets.md) — Tinko尝试AI辅助为停服多年的游戏重做服务器，称发现普通客户端带TV版资源；还原TV版只是后续可能。 **[其他 AI 逆向 · 进行中]**
 - [不等GTA6反编译：Victor的Claude团队开源替代idea](cases/victor-claude-community-gta-alternative-idea.md) — Victor建议Claude账号团队创建社区开源、可定制GTA式游戏，而不是等待反编译；一个月只是猜测，他明确未动手。 **[其他 AI 逆向 · 待验证]**
 - [Game Gear的Gear Menu：REA研究卡带固件，Claude做封面与8主题](cases/hudson-game-gear-rea-claude-gear-menu.md) — Hudson Brendon称REA研究1990年Game Gear卡带固件，Claude据此做Gear Menu，含封面、8主题、收藏和声音启动；未真机复测。 **[REA · 待验证]**
@@ -675,6 +675,9 @@
 
 ### 硬件与设备互通
 
+- [Xbox与PS5手柄维修模拟器：Kapri称用Claude重建逐层拆解展示](cases/kapri-claude-xbox-ps5-controller-repair-simulator.md) — Kapri介绍Claude制作的手柄内部结构与常见故障演示；没有实物拆解依据或维修验证，收录为硬件可视化相关项目。 **[其他 AI 逆向 · 相关项目]**
+- [MediaTek Vulkan驱动idea：Will Faust建议AI辅助逆向，以Asahi为类比](cases/mediatek-vulkan-ai-reverse-driver-idea.md) — Will Faust认为足够的AI辅助逆向或可做出良好的MediaTek Vulkan驱动；未指明GPU、系统或实现，保留为具体互通idea。 **[其他 AI 逆向 · 待验证]**
+- [Mac硬件接Linux：Niklas Sheth自述逆向驱动，并比较Neon与Claude优化](cases/niklas-sheth-mac-hardware-linux-driver-neon-claude.md) — Niklas Sheth称正做Mac硬件的逆向Linux驱动，认为Neon优化胜过Claude；没有硬件型号、源码或同条件基准。 **[其他 AI 逆向 · 进行中]**
 - [Tapo P110智能插座：Yiğit用Claude研究固件，因用电安全放弃刷入](cases/yigitech-tapo-p110-claude-firmware-unflashed-attempt.md) — Yiğit在智能插座使用串中称和Claude折腾过固件，但没有加载到设备；保留未部署尝试，不认定任何新增功能或安全性。 **[其他 AI 逆向 · 待验证]**
 - [Fritzbox固件审计转述：简报称Claude Mythos等报告约5000潜在问题](cases/fritzbox-claude-mythos-firmware-audit-briefing.md) — 德语AI简报称Fritz用Claude Mythos等检查路由器固件，发现约5000潜在漏洞、部分由FritzOS8.50修复；未取得厂商公告或漏洞验证记录。 **[其他 AI 逆向 · 待验证]**
 - [Gegam的BMW固件研究：Claude诊断与方向盘加热、车机和摄像头修改尝试](cases/gegam-bmw-claude-firmware-diagnostics-mod-attempt.md) — Gegam称Claude正在诊断其BMW并研究固件代码以扩展方向盘加热、Android应用及360摄像头；未说明车款或给日志，目标不等于已解锁。 **[其他 AI 逆向 · 进行中]**
@@ -1541,6 +1544,8 @@
 
 ### 应用与客户端
 
+- [工作站已存FTP口令恢复自述：FOE称Claude找回密码，非256位加密破解证据](cases/foe-claude-workstation-saved-ftp-password-recovery-claim.md) — FOE称等待IT回复期间让Claude搜索工作站已存FTP材料并恢复密码；没有客户端、算法或日志，不能认定256位加密被破解。 **[其他 AI 逆向 · 待验证]**
+- [手机接REA沙箱：Devin Bandara介绍QuietRobotCorp远程逆向用途](cases/quietrobot-phone-rea-sandbox-access.md) — Devin Bandara称可在手机上通过QuietRobotCorp沙箱使用REA；未给配置、具体目标或隔离验证，安全属于作者宣传。 **[REA · 相关项目]**
 - [网站工具转本地Rust：Mohamed让REA分析JS与行为，再比较重建结果](cases/aivibecode-rea-web-utilities-rust-personal-rebuild.md) — Mohamed称Agent一边浏览试用网站工具，一边用REA研究JS、组件与依赖，再分清事实和推断、用Rust做个人本地版；部分功能已有初步自报，未给测试数据。 **[REA · 进行中]**
 - [哥飞SEO Agent自建尝试：作者考虑Claude逆向，分析后选择充值](cases/gefei-seo-agent-claude-selfhost-abandoned-cost-report.md) — 作者因积分不够考虑用Claude重建哥飞SEO Agent，随后称不如充值、原服务是成本价；没有实现或成本账本，记录停止自建的判断而非复刻成功。 **[其他 AI 逆向 · 待验证]**
 - [REA-TASK.md提示工作流：ruiluckiest把证据分层、规格与断点恢复写进逆向流程](cases/ruiluckiest-rea-task-prompt-evidence-resume-workflow.md) — 作者公开跨Agent的REA提示正文，以任务文件恢复调查、区分四类证据，再输出分析、SPEC或独立实现；是可读方法设计，不是跨客户端或目标验证记录。 **[REA · 相关项目]**
@@ -2924,6 +2929,8 @@
 
 ### 算法与功能重建
 
+- [PostHog获客研究：对照AI答案推荐与文档、比较页库存](cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
+- [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — 日报转述百度Unlimited-SVG把图片转成可编辑矢量结构；补读12月1日项目文档确认路线与推理示例，未运行模型或核实重绘精度。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**
 - [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — Arjun转引DePue称数日与Agent研究模型权重的初始模式，意外发现GPU类型线索；未给模型清单、检测代码或误差，不据此认定芯片采购或出口违法。 **[其他 AI 逆向 · 待验证]**
 - [五张截图到客户风格Shorts：John Cook教程让Claude提样式表，再重画火山地图](cases/john-cook-claude-five-frame-shorts-client-style-rebuild.md) — S1哥转述Claude从参考帧提颜色、字体、字幕与运动规则，以HyperFrames重画Krakatoa短片并修边距；教程报告耗时，报价练习不等于已接单或赚到钱。 **[其他 AI 逆向 · 待验证]**
@@ -2990,7 +2997,7 @@
 - [沈月翎・敦煌幻梦：ChatGPT逆推参考图提示词，再作艺术改编](cases/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues公开ChatGPT重建敦煌舞者参考图的详细提示词，并说明同会话微调与原创角色再诠释；不是找回原Prompt或定量还原。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
 - [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
-- [reverse-any-video：将成片反推为可编辑工程的项目转述](cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**
+- [reverse-any-video：成片重建HyperFrames工程与逐帧对照的转述](cases/reverse-any-video-editable-project-report.md) — 新帖明确reverse-any-video输出HyperFrames工程，称支持动态图形、口播、实拍与AI画面；9652次日安装和逐帧对照均为介绍口径，未取得实际误差。 **[未确认使用 REA · 待验证]**
 - [OpenMythos：据公开跑分与论文猜测Claude Mythos架构的转述](cases/openmythos-public-benchmark-architecture-reconstruction-report.md) — 韩文长文称Kye Gomez以公开跑分和论文做OpenMythos非官方重建，猜测循环Transformer、MoE与MLA组合；明确不是已公开或证实的Mythos内部架构。 **[未确认使用 REA · 待验证]**
 - [参考视频到十分钟动画：uiui称Claude Code逐帧反推风格并用代码重建](cases/uiui-claude-reference-animation-ten-minute-episode.md) — uiui报告给Claude Code参考视频后逐帧研究风格、代码重建一集10分钟动画，配音用Gemini TTS；未给参考片名、代码或一致性测试。 **[其他 AI 逆向 · 待验证]**
 - [VoxelSpace自制地形：给Claude或Codex的2.5D算法重建idea](cases/voxelspace-claude-codex-procedural-terrain-idea.md) — 黑箱之外给出按VoxelSpace公开算法重建单文件飞行沙盒的提示词，要求程序化地图、y-buffer和LOD；不是已经核验的AI执行记录或Comanche源码恢复。 **[其他 AI 逆向 · 待验证]**

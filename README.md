@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3371 cases & projects
+# 3378 cases & projects
 
-**Latest case source update:** December 5, 2026, 23:30 · **Last maintained:** December 6, 2026, 00:32 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 6, 2026, 02:00 · **Last maintained:** December 6, 2026, 04:11 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, make binary libraries testable, preserve document pagination—or reconstruct a video-effect function and inspect its checks. These picks favor concrete methods over completion claims; dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, make binary libraries testable, preserve document pagination—or reconstruct a video-effect function and inspect its checks. These picks favor documented methods and explicit limits over headline claims; dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[fast-decomp: build a decompiler for agents](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30` author report and pinned docs — Dimitri Fourny credits weeks of **Claude work on a Rust x86-64 decompiler**. Project tests report OpenTTD exports in **6.4 seconds versus 27 minutes**, but Ghidra ran with one decompiler thread and an 8GB cap; Godot never completed. Pseudocode is not recompilable source. Methods read, not rerun. `Analysis test`
@@ -52,9 +52,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | Category | Entries |
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **646** |
-| [Hardware & interoperability](categories/en/hardware.md) | **863** |
-| [Applications & clients](categories/en/apps.md) | **1380** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **482** |
+| [Hardware & interoperability](categories/en/hardware.md) | **866** |
+| [Applications & clients](categories/en/apps.md) | **1382** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **484** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

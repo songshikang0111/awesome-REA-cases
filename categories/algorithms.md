@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [PostHog获客研究：对照AI答案推荐与文档、比较页库存](../cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
+- [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](../cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — 日报转述百度Unlimited-SVG把图片转成可编辑矢量结构；补读12月1日项目文档确认路线与推理示例，未运行模型或核实重绘精度。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](../cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**
 - [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](../cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — Arjun转引DePue称数日与Agent研究模型权重的初始模式，意外发现GPU类型线索；未给模型清单、检测代码或误差，不据此认定芯片采购或出口违法。 **[其他 AI 逆向 · 待验证]**
 - [五张截图到客户风格Shorts：John Cook教程让Claude提样式表，再重画火山地图](../cases/john-cook-claude-five-frame-shorts-client-style-rebuild.md) — S1哥转述Claude从参考帧提颜色、字体、字幕与运动规则，以HyperFrames重画Krakatoa短片并修边距；教程报告耗时，报价练习不等于已接单或赚到钱。 **[其他 AI 逆向 · 待验证]**
@@ -68,7 +70,7 @@
 - [沈月翎・敦煌幻梦：ChatGPT逆推参考图提示词，再作艺术改编](../cases/chatgpt-shen-yueling-dunhuang-reference-reinterpretation.md) — felipe rodrigues公开ChatGPT重建敦煌舞者参考图的详细提示词，并说明同会话微调与原创角色再诠释；不是找回原Prompt或定量还原。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到新片：Gemini Hydrogen拆分镜、Omni Flash重绘的自述](../cases/gemini-hydrogen-omni-reference-video-reconstruction.md) — 帖子称Gemini 4 Hydrogen分析原视频分镜、动作时序与提示词，再调Omni 1.2 Flash生成；没有可比较的输入输出。 **[其他 AI 逆向 · 待验证]**
 - [optics-agent-skills：Claude／Codex读Zemax镜头，以双引擎排查光学差异](../cases/optical-skills-codex-claude-dual-engine-lens-analysis.md) — 光学Skill把Zemax处方分析、逆向设计与双引擎诊断交给Agent；固定文档列Cooke玻璃目录差异与Hubble焦距对照，不是实物镜头逆向或制造验证。 **[其他 AI 逆向 · 相关项目]**
-- [reverse-any-video：将成片反推为可编辑工程的项目转述](../cases/reverse-any-video-editable-project-report.md) — 帖子介绍reverse-any-video将视频重建为可编辑工程并逐帧对照，面向广告拆解与二创；没有代码或实际对照结果。 **[未确认使用 REA · 待验证]**
+- [reverse-any-video：成片重建HyperFrames工程与逐帧对照的转述](../cases/reverse-any-video-editable-project-report.md) — 新帖明确reverse-any-video输出HyperFrames工程，称支持动态图形、口播、实拍与AI画面；9652次日安装和逐帧对照均为介绍口径，未取得实际误差。 **[未确认使用 REA · 待验证]**
 - [OpenMythos：据公开跑分与论文猜测Claude Mythos架构的转述](../cases/openmythos-public-benchmark-architecture-reconstruction-report.md) — 韩文长文称Kye Gomez以公开跑分和论文做OpenMythos非官方重建，猜测循环Transformer、MoE与MLA组合；明确不是已公开或证实的Mythos内部架构。 **[未确认使用 REA · 待验证]**
 - [参考视频到十分钟动画：uiui称Claude Code逐帧反推风格并用代码重建](../cases/uiui-claude-reference-animation-ten-minute-episode.md) — uiui报告给Claude Code参考视频后逐帧研究风格、代码重建一集10分钟动画，配音用Gemini TTS；未给参考片名、代码或一致性测试。 **[其他 AI 逆向 · 待验证]**
 - [VoxelSpace自制地形：给Claude或Codex的2.5D算法重建idea](../cases/voxelspace-claude-codex-procedural-terrain-idea.md) — 黑箱之外给出按VoxelSpace公开算法重建单文件飞行沙盒的提示词，要求程序化地图、y-buffer和LOD；不是已经核验的AI执行记录或Comanche源码恢复。 **[其他 AI 逆向 · 待验证]**
