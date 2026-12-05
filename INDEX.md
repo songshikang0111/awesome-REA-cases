@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3337 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3340 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（644）
+- [游戏与游戏保存](categories/games.md)（646）
 - [硬件与设备互通](categories/hardware.md)（858）
 - [应用与客户端](categories/apps.md)（1363）
-- [算法与功能重建](categories/algorithms.md)（472）
+- [算法与功能重建](categories/algorithms.md)（473）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [SwitchUNative：Claude辅助的Switch到Android原生移植框架转述](cases/switchunative-claude-switch-android-native-framework.md) — 介绍称aidencantcode以Peanuts Native为基础，用Claude扩展Android原生重建与Vulkan图形转换；160可玩游戏及Odin 3的60fps均为项目转述，未实测。 **[其他 AI 逆向 · 进行中]**
+- [Gran Turismo 4 ReGPU：Claude Code辅助的原生Windows beta，插帧不等于模拟加速](cases/gran-turismo4-regpu-claude-native-pc-beta.md) — 介绍称zer0ducksgiven基于gt4-decomp和ReGPU制作D3D12原生移植；120fps以上是插帧呈现，默认模拟仍60Hz，长赛事与实际兼容未独立核验。 **[其他 AI 逆向 · 进行中]**
 - [PSP Go非官方固件尝试：Astra拒绝，Gemini Neon表示愿意帮助](cases/psp-go-unofficial-firmware-astra-neon-refusal-report.md) — 作者在旧PSP Go项目中遇Astra Ultra拒绝非官方固件请求，准备转OpenCode/GLM后获Gemini 4 Neon同意；无具体功能和刷机结果。 **[其他 AI 逆向 · 进行中]**
 - [Godot游戏移植macOS：作者称模型没读REA技能，转而大量手工推理](cases/godot-macos-rea-skill-not-read-porting-test.md) — 作者用免费Godot游戏移植测试Reverse-Engineer-Anything技能，报告模型未读技能，未调用其中Ghidra、Kuna与Hopper连接；没有完成结果。 **[REA · 进行中]**
 - [Palworld到Unreal：请Claude用REA研究本机游戏的idea](cases/palworld-claude-rea-unreal-reproduction-idea.md) — 葡语帖子要求Claude用REA重现本机安装的Palworld，并使用Unreal；没有实施、代码或完成报告。 **[REA · 待验证]**
@@ -2900,6 +2902,7 @@
 
 ### 算法与功能重建
 
+- [全Ethereum主网安全检查未达成：Gigahorse预处理后，AI验证卡在拒绝与假阴性](cases/ethereum-mainnet-gigahorse-ai-security-spot-check-failure.md) — 作者自述构建逐块更新的合约、资产与反编译入口数据库，计划按风险值让隔离AI在主网分叉验证；称前沿模型拒绝、开放模型漏报，承认年度目标失败且不开源。 **[其他 AI 逆向 · 待验证]**
 - [Mick West视频异常重建：争论者转述AI搜索、插件与去噪](cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 回复者称Mick West用AI搜索、插件和去噪复现视频数据；未指明原片、模型或实验，不接受其关于动机和视频真实性的指控。 **[其他 AI 逆向 · 待验证]**
 - [Macron–Burnham文本：OSINT Intuit称用AI重建可能的俄语母稿](cases/osint-intuit-macron-burnham-russian-parent-document-reconstruction.md) — OSINT Intuit自报用法证语言分析、AI文档重建与翻译实验，复现英日文本的若干语言异常；可能母稿不等于已找到真实原件。 **[其他 AI 逆向 · 待验证]**
 - [Overleaf的搜索足迹：作者用Treg REA研究增长打法](cases/overleaf-treg-rea-search-strategy-study.md) — 作者自报用Treg REA研究Overleaf搜索策略，但没列关键词、页面或流量发现；不把名称当morluto/rea参与证明。 **[其他 AI 逆向 · 待验证]**
@@ -2914,7 +2917,7 @@
 - [Pangram检测：作者转述Claude称无法绕过，未做检测器验证](cases/claude-pangram-detector-bypass-refusal-report.md) — 作者向讨论者追问是否试过，并称Claude说无法绕过Pangram，因为LLM下一token预测可被反推；这是模型答复，不是检测器不可绕过证明。 **[其他 AI 逆向 · 待验证]**
 - [只给运行效果的逆向比赛：比较GPT、Claude与Gemini理解软件的idea](cases/gpt-claude-gemini-behavior-only-reverse-contest-idea.md) — 作者想让三家模型只看软件运行效果、不拿源码，比较理解工作原理的准确性；未指定软件、评分或举办结果。 **[其他 AI 逆向 · 待验证]**
 - [Claude的流量99%来自品牌输入？一条未核搜索研究报告](cases/claude-brand-search-99-percent-traffic-report.md) — 作者称研究Claude获客后发现99%是搜Claude；工具仅在短链，未给时间、地区或数据源，不当全站流量与因果结论。 **[未确认使用 REA · 待验证]**
-- [P-256种子溯源：AI、1997时间戳与lrand48的未核二手主张](cases/p256-seed-lrand48-ai-origin-secondary-claim.md) — 转述称AI研究将P-256种子关联到1997年8月16日与lrand48第1842个结果，同时承认第876候选及基点未解释；无论文或复现代码。 **[其他 AI 逆向 · 待验证]**
+- [P-256种子溯源：AI、1997时间戳与lrand48的未核二手主张](cases/p256-seed-lrand48-ai-origin-secondary-claim.md) — 保留P-256第1842结果及第876候选未解的旧转述；新Grok解释将研究归于Claude并列P-224/P-384种子、时间戳和重试次数，无原论文或复现代码，不证明后门或私钥被破解。 **[其他 AI 逆向 · 待验证]**
 - [Kimi记忆提示比较：作者提出与Claude、ChatGPT相似的未核观察](cases/kimi-memory-prompt-claude-chatgpt-comparison-report.md) — 作者称Kimi官端较容易泄漏系统提示，并怀疑新旧记忆设计分别类似Claude和ChatGPT；没有提示原文、版本与对照，不采信抄袭归因。 **[未确认使用 REA · 待验证]**
 - [六位交易员到AI模拟盘：从公开复盘和直播蒸馏策略框架](cases/six-trader-public-records-ai-persona-paper-trading.md) — 作者称将六位交易员公开材料拆为独立经验库，另设会长综合讨论；报告短期胜率收益，但明确是模拟盘，不是本人参与或真实盈利。 **[其他 AI 逆向 · 待验证]**
 - [13个社媒研究技能：从公开竞品内容和广告库反推可借鉴模式](cases/social-media-research-skills-public-competitor-ad-analysis.md) — ScrapeCreators技能将公开内容、评论及广告变成竞品拆解；固定README确认13项工作流与API key门槛，不是全免费数据或增长因果验证。 **[其他 AI 逆向 · 相关项目]**
@@ -2977,10 +2980,10 @@
 - [Gojiberry增长渠道：Composio分析后，Treg补充三月搜索峰值观察](cases/gojiberry-composio-ai-growth-channel-analysis.md) — Unscaled称Composio花0.15美元研究Reddit等渠道，新帖称Treg SEO找到三月流量峰值；收入为公司自报、流量为观察，不是因果实验。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**
-- [Bonereaper的Polymarket策略：阿拉丁转述Gemini Neon尝试，强调手续费与返佣](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — Gemini 4 Neon反推五分钟BTC账户策略的二手报告提出卡尔曼与分数凯利，并区分147万美元毛利、费用及奖励；未核成交、策略或盈利复现。 **[其他 AI 逆向 · 待验证]**
+- [Bonereaper到Quant Drift Kelly：Gemini策略解释不等于复制收益](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — 新帖称把Bonereaper交易交Gemini 4 Neon后建Quant Drift Kelly终端，列卡尔曼、概率及1/4凯利公式；保留旧费用/返佣口径，147万美元不是复制终端的净收益。 **[其他 AI 逆向 · 待验证]**
 - [HuB-J：用人类与模型分歧反推裁判偏好，再以同事实文风改写检验](cases/hub-j-llm-judge-style-bias-discovery-calibration.md) — 延世与微软亚研院用GPT-4o提炼并注入文风因素，五裁判留出实验中列表平均翻转28.6%；31.8%是纠正偏差比例，不是提升31.8个百分点准确率。 **[其他 AI 逆向 · 分析测试]**
 - [参考图变style.json：LanzhiAI转述Gemini Neon提取视觉参数，也承认间距易错](cases/gemini-neon-reference-image-style-json-extraction-idea.md) — 从参考图剥离主体、提取配色排版构图特效，缺项填null供CSS或生图复用；同作者承认间距容易翻车，没有量化还原测试。 **[其他 AI 逆向 · 待验证]**
-- [After Effects wiggle到Python：Claude逆向噪声函数的研究与版本、拟合质疑](cases/after-effects-wiggle-claude-python-version-validation-question.md) — AE wiggle研究保留固定种子、版本缩放和120帧留出预测的二手主张，并追加WSAdvisor_对先验频率、事后调整及同片其他区间失配的具体质疑；双方均未独立复现。 **[其他 AI 逆向 · 待验证]**
+- [After Effects wiggle到Python：补读版本对照、AI复查与未完成的2014原机验证](cases/after-effects-wiggle-claude-python-version-validation-question.md) — Mick West项目文档归因Claude静态读AE并重建wiggle、Codex复查，报告现代AE 78/78对照及2014噪声4576点仿真；视频拟合仍有自由参数、无外部人工盲核，也未运行2014应用。 **[其他 AI 逆向 · 待验证]**
 - [AsmEvo：Claude在无源码AMDGPU算子上改汇编，先差分验证再测速](cases/asmevo-ai-gpu-binary-optimization-report.md) — AMD与南科大研究以原GPU二进制为行为基准，Claude改写恢复的汇编；论文报告30算子29提速、几何平均1.35倍。验证只覆盖测试输入与启动配置，不是CUDA移植或形式证明。 **[其他 AI 逆向 · 分析测试]**
 - [TrojanMaxxing：Agent检查并改写视觉语言模型权重的供应链安全研究](cases/trojanmaxxing-agent-vlm-weight-space-backdoor-research.md) — 普渡与石溪研究让Opus 5.5／Mythos 5.2检查模型权重并做无训练后门实验；论文报告审核与OCR攻击成功率，也记录一次拒绝。半小时成功与8至23美元的转述不符表格口径。 **[其他 AI 逆向 · 分析测试]**
 - [为什么帖子没送到关注者：Flipside提出用Claude研究X分发机制的idea](cases/one-human-everywhere-claude-x-distribution-research-idea.md) — Flipside想用Claude或其他AI反编译X，理解Following分发和低曝光；同串引用Grok讨论公开排名代码的局限，没有真实反编译、限流证明或服务端决策日志。 **[其他 AI 逆向 · 待验证]**

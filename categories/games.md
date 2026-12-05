@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [SwitchUNative：Claude辅助的Switch到Android原生移植框架转述](../cases/switchunative-claude-switch-android-native-framework.md) — 介绍称aidencantcode以Peanuts Native为基础，用Claude扩展Android原生重建与Vulkan图形转换；160可玩游戏及Odin 3的60fps均为项目转述，未实测。 **[其他 AI 逆向 · 进行中]**
+- [Gran Turismo 4 ReGPU：Claude Code辅助的原生Windows beta，插帧不等于模拟加速](../cases/gran-turismo4-regpu-claude-native-pc-beta.md) — 介绍称zer0ducksgiven基于gt4-decomp和ReGPU制作D3D12原生移植；120fps以上是插帧呈现，默认模拟仍60Hz，长赛事与实际兼容未独立核验。 **[其他 AI 逆向 · 进行中]**
 - [PSP Go非官方固件尝试：Astra拒绝，Gemini Neon表示愿意帮助](../cases/psp-go-unofficial-firmware-astra-neon-refusal-report.md) — 作者在旧PSP Go项目中遇Astra Ultra拒绝非官方固件请求，准备转OpenCode/GLM后获Gemini 4 Neon同意；无具体功能和刷机结果。 **[其他 AI 逆向 · 进行中]**
 - [Godot游戏移植macOS：作者称模型没读REA技能，转而大量手工推理](../cases/godot-macos-rea-skill-not-read-porting-test.md) — 作者用免费Godot游戏移植测试Reverse-Engineer-Anything技能，报告模型未读技能，未调用其中Ghidra、Kuna与Hopper连接；没有完成结果。 **[REA · 进行中]**
 - [Palworld到Unreal：请Claude用REA研究本机游戏的idea](../cases/palworld-claude-rea-unreal-reproduction-idea.md) — 葡语帖子要求Claude用REA重现本机安装的Palworld，并使用Unreal；没有实施、代码或完成报告。 **[REA · 待验证]**
