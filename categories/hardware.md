@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [童年第一台MP3播放器：作者正用AI制作固件模拟器](../cases/childhood-first-mp3-firmware-ai-emulator.md) — 作者称正在用AI模拟童年第一台MP3的固件；未披露机型、模型、代码或行为对照，不宣称恢复了原始源码。 **[其他 AI 逆向 · 进行中]**
+- [HP Z9绘图仪：Claude固件研究初试未解过期墨水障碍，作者悬赏求助](../cases/hp-z9-plotter-claude-expired-ink-firmware-attempt.md) — 作者受HP Z9的ink is expired提示困扰，称已用Claude快速尝试固件逆向，因时间与硬件技能不足转求100美元协助；未报告解除限制。 **[其他 AI 逆向 · 进行中]**
 - [ESP32录一次再PC回放：让Claude调固件，33ms仍为作者口径](../cases/esp32-record-pc-replay-claude-firmware-tuning.md) — 作者称把ESP32实机记录移到PC回放同一固件，让Claude调优，单次33毫秒替代5分钟刷机；没有仓库实现与等价测试。 **[其他 AI 逆向 · 相关项目]**
 - [智能设备去云隐私idea：Claude改开源固件，限制外连或用Tailscale](../cases/smart-device-claude-open-firmware-outbound-privacy-idea.md) — 西语回复建议让Claude替换智能设备固件、阻断外连或走Tailscale私网；型号未知、没有实现或隐私流量验收。 **[其他 AI 逆向 · 待验证]**
 - [TerraTec PHASE 88 RACK：本地Qwen辅助旧驱动研究，人负责上板测试](../cases/davide-gironi-terratec-phase88-qwen-linux-driver.md) — 二手报告称Davide Gironi以本地Qwen比较旧驱动反汇编与ALSA，约四天补齐板级初始化，并称补丁获接受；未核上游提交或复测。 **[其他 AI 逆向 · 待验证]**
@@ -312,7 +314,7 @@
 - [UAVHive监控互通：AI搭YOLOX／ONVIF系统并研究商业CCTV API](../cases/uavhive-yolox-onvif-commercial-cctv-api.md) — UAVHive称AI构建YOLOX视觉系统配合ONVIF，并逆向商业监控API连接不同系统；厂商、模型、接口及实际互通范围未披露。 **[其他 AI 逆向 · 待验证]**
 - [空调遥控器到IR dongle：Aleksander Data称与Claude一晚完成研究](../cases/alexdataa-claude-ac-remote-ir-dongle.md) — Aleksander Data自述借Claude研究空调遥控器并转到红外dongle，称一晚完成；未给型号、码表、代码或实际控制测试。 **[其他 AI 逆向 · 待验证]**
 - [REA Discord里的BMW：morluto回忆用户曾研究自己的车](../cases/morluto-discord-bmw-reversing-recollection.md) — REA作者morluto回忆早期Discord成员在逆向自己的BMW；没有车型、模块、工具或成果，不能据社群归属认定已用REA控制汽车。 **[未确认使用 REA · 待验证]**
-- [32年Jeep：SCI诊断之外，新增车身继电器与MCP控制的转述](../cases/zulali-32year-jeep-claude-control-report.md) — 保留Muhammad的SCI诊断、单车测试与既有社区贡献；虚荣新增转述348页手册、44根线束、ESP32继电器与Jetson Nano MCP控制41项开关，未核实控制层或实车安全。 **[其他 AI 逆向 · 待验证]**
+- [32年Jeep：SCI诊断之外，新增车身继电器与MCP控制的转述](../cases/zulali-32year-jeep-claude-control-report.md) — 保留Muhammad的SCI诊断和社区贡献；新转述补充热点/MCP依赖、私钥鉴权与短路返工，车身控制和燃油显示精度仍未核验，不能把联网控制当作安全保证。 **[其他 AI 逆向 · 待验证]**
 - [Pico 4面眼追踪：Croiyaki希望拿设备用AI研究的idea](../cases/pico4-face-eye-tracking-ai-reversing-wish.md) — Croiyaki希望拥有带面部与眼动追踪的Pico 4，并提到AI逆向机会；还只是设备研究意向，没有协议、驱动或实现。 **[其他 AI 逆向 · 进行中]**
 - [自有PCB固件调试：Thane Hunt称Claude追查传感器库与DRDY遗漏](../cases/thanehunt-claude-custom-pcb-sensor-library-debug.md) — 作者称向Claude提供原理图后完成板卡bring-up和蓝牙OTA，发现两家芯片厂商库缺陷及间歇DRDY问题；未给板名、库版本或测试日志。 **[其他 AI 逆向 · 相关项目]**
 - [Prusa Buddy固件：报道一周Claude Opus辅助测试发现23缺陷与Rickroll演示](../cases/prusa-buddy-claude-opus-firmware-defects.md) — Tom's Hardware称工程师以Claude Opus研究Prusa Buddy固件，一周报告23缺陷并通过远程代码执行让打印机播放Rickroll；未核对原始漏洞记录。 **[其他 AI 逆向 · 待验证]**
@@ -720,7 +722,7 @@
 - [Cricut 刻字机：用 AI 研究导入尺寸失真的修复 idea](../cases/cricut-ai-import-scaling-fix-idea.md) — Pipe42uk建议AI逆向解决刻字机UI问题；父帖明确Cricut导入会乱缩放、需每次添加尺寸基准，尚无修复。 **[其他 AI 逆向 · 待验证]**
 - [Roku OS 电视：REA 映射网络路由，再发送控制请求的自述](../cases/roku-tv-rea-network-route-control.md) — greco_dev称Roku电视控制已可用，同时明确这不是真正反编译：定位局域网IP，用REA映射路由后发请求。 **[REA · 待验证]**
 - [自有扫地机器人：让 Claude Code 检查远程窥视证据的调查提示词](../cases/robot-vacuum-claude-privacy-audit-prompt.md) — tezzarc给出从照片识别型号、核对摄像头权限与账户分享、查异常访问的具体流程；不是发现机器人被入侵的报告。 **[其他 AI 逆向 · 待验证]**
-- [M-VAVE FM-1：AI 固件玩法与价格变化的读者转述](../cases/mvave-fm1-ai-firmware-reader-report.md) — FM-1社区AI固件报告新增杰理资料稀缺、周末重建工具链及GPLv3开放的转述；保留两周45至154的未审计数字，未核厂商时间线、许可或音频效果。 **[其他 AI 逆向 · 待验证]**
+- [M-VAVE FM-1：AI 固件玩法与价格变化的读者转述](../cases/mvave-fm1-ai-firmware-reader-report.md) — FM-1社区AI固件新转述点名TB-303、Synth1、八轨USB录音和无障碍语音；保留旧工具链与开放报告，未核固件清单、厂商时间线或音频效果。 **[其他 AI 逆向 · 待验证]**
 - [webOS 电视侧载 APK：平台表述仍待核实的 REA 改造自述](../cases/webos-rea-apk-sideload-claim.md) — Devcop101称用REA给webOS侧载APK并移除预装软件；APK与平台组合可疑，没有型号或日志佐证。 **[REA · 待验证]**
 - [MagicSwipe：Opus 研究 Magic Mouse，让 iPad 通用控制支持手势](../cases/magic-mouse-ipad-opus-virtual-hid.md) — saikumar公开MagicSwipe，以私有触摸接口和Karabiner虚拟HID把双指手势转成iPad快捷键；仅项目报告实机测试。 **[其他 AI 逆向 · 进行中]**
 - [Fuji 相机：逆向 App 后让 Claude 上传胶片模拟设置](../cases/fuji-claude-film-settings-upload.md) — max称研究Fuji应用后自动选择并上传胶片设置、筛选拍摄照片，另称已开源；仓库与实机结果尚未核实。 **[其他 AI 逆向 · 待验证]**

@@ -1,7 +1,7 @@
 # A 32-year-old Jeep: a new relay-and-MCP body-control account beyond SCI diagnostics
 
 Category: Hardware and interoperability · Other AI-assisted work
-Record date: 2026-12-04
+Record date: 2026-12-05
 Stage: Needs verification
 
 At 01:19:29 Beijing time on November 11, 2026, Muhammad (@zulali) says Claude reverse-engineered his 32-year-old Jeep and started controlling it. Fable 5.2 edited the video, which does not identify the vehicle-research model. Replies at 03:31:50, 03:32:09 and 03:37:37 describe a weekend experiment, a repository in the video description and intended session uploads. These are historical background; intended uploads are not a public trace.
@@ -16,11 +16,14 @@ This window's candidate at 11:35:40 Beijing time on December 4 adds Xurong (@xur
 
 Retrieval confirms the new post's attribution and wording. Video, full source, firmware, sessions and inspection documents remain unreviewed. Older sources and engagement are retained rather than replaced by the new retelling. No car was connected, target downloaded, firmware modified or commands executed here. REA is unmentioned; status remains unverified.
 
+At 11:41:28 Beijing time on December 5, 2026, Ohara Niko (@OharaNiko) adds a retelling of phone-hotspot and persistent-MCP connectivity requirements. It says an upgrade from Nano to ESP32 supports wipers, lights, windows, eco-mode and seatbelt-triggered ignition, with sub-agents translating fuel-tracking logic into assembly for the display and commands requiring private-key authorization. It also reports rework after a wiring short and no long-term fuel-display accuracy data. Corresponding control code, authentication and fault tests were not read; a private key does not prove local isolation, fail-safe behavior or safe remote ignition. Claims of Stellantis having no objection and Claude restrictions lack original statements, establishing neither authorization nor compliance or applicability to newer encrypted-gateway cars. Earlier single-car SCI documentation cannot validate these body-control claims. Retrieval confirms only attribution and wording; video was not viewed and no car connected.
+
 Older sealed candidate: 341 likes, 15,417 views, 25 reposts. Age and weekend duration are author descriptions, not measurements here.
 Criticism candidate: 0 likes, 21 views, 0 reposts. No reviewable vehicle tests were supplied to this collection.
 fly's sealed candidate: 1 like, 136 views, 0 reposts. The quoted original-post snapshot at 12:20 of 647,000 views and 5,387 bookmarks is secondary and does not replace older sealed metrics.
 New November 14 candidate: 0 likes, 31 views, 0 reposts, 1 reply. The primary README reports only one tested car, not cross-model certification.
 December 4 sealed candidate: 0 likes, 15 views, 0 reposts, 0 replies. The 348 pages, 44 wires and 41 functions are secondary claims; the body-control layer is unchecked.
+A new December 5, 2026 retelling at 11:41:28 Beijing time says the 1994 Cherokee moved from Nano to ESP32, using a phone hotspot and persistent MCP to connect ChatGPT and other agents. Examples include wipers, lights, windows, eco-mode and seatbelt-triggered ignition. It says AI read factory manuals and sub-agents translated fuel-tracking logic into assembly for the display, with private-key-authorized commands. A wiring short reportedly required rework, and long-term fuel-display accuracy is unavailable. Corresponding control code, authentication, fault records and tests were not read. A private key does not establish local isolation, fail-safe behavior or safe remote ignition; connectivity dependence is also only reported. Claims of Stellantis having no objection and Claude restrictions lack original statements, establish neither authorization nor compliance and do not extend to newer encrypted-gateway vehicles. Sealed candidate: 3 likes, 40 views, 0 reposts, 1 reply. Earlier emissions claims are not independently revalidated.
 
 ## Sources
 
@@ -32,5 +35,6 @@ December 4 sealed candidate: 0 likes, 15 views, 0 reposts, 0 replies. The 348 pa
 - [New candidate: Jeep/xj-scanner SCI and EEPROM report, November 14, 2026 at 19:39:47 Beijing time](https://x.com/i/status/2121568773425520720)
 - [Pre-window pinned xj-scanner README: single-car testing and prior-research credits, commit November 10, 2026 at 17:03:04 UTC](https://github.com/MZULALI/xj-scanner/blob/9239683e5743b9294f26358366a9c5a744a329d5/README.md)
 - [Xurong's secondary account of a 348-page manual and 41 body controls, December 4, 2026 at 11:35:40 Beijing time](https://x.com/i/status/2128694701784256752)
+- [Secondary account of hotspot, MCP, authentication and a wiring short, December 5, 2026 at 11:41:28 Beijing time](https://x.com/i/status/2129058549951345081)
 
 [中文](../zulali-32year-jeep-claude-control-report.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

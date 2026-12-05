@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Claude进Premiere剪辑流程：广播图形重建与Canon MXF元数据读取自报](../cases/claude-premiere-broadcast-graphics-editor-workflow.md) — 一位自述20余年经验的剪辑师称Claude测量成片风格、重建广播图形并读Canon MXF头；99.96%像素准确率与真实项目应用均未独立核验。 **[其他 AI 逆向 · 待验证]**
+- [REA竞品UX对照idea：三站研究后以Markdown与Mermaid比较自己的产品](../cases/rea-competitor-ux-mermaid-goal-prompt-idea.md) — 作者分享/goal提示：让REA研究三个竞品站、提取UX和功能图，再与自家流程比较和改进；网址全是占位符，没有实际运行或100倍提升证据。 **[REA · 待验证]**
+- [Treg广告拆解教程转述：Claude Code存档292条广告，11步只报告实跑前8步](../cases/treg-claude-code-eleven-step-ad-teardown-tutorial.md) — S1哥转述11月27日Treg教程：Claude Code研究广告库、开头模式、画面与落地页，再生成素材；2.37美元/38分钟和产出为原文自报，后三步未跑广告账号。 **[其他 AI 逆向 · 待验证]**
+- [AdWorld创意研究系统：作者称用Claude Code与Notion拆解竞品广告、漏斗和优惠](../cases/adworld-claude-notion-creative-strategy-os.md) — 作者自述六个月构建50提示、35技能、29工作流和10资料库，/analyze按欲望、人物与角度标广告；属于广告模式研究项目宣传，未提供具体客户或转化验证。 **[其他 AI 逆向 · 相关项目]**
 - [短剧视频到结构化剧本：Gemini理解、Claude还原与LangGraph封装idea](../cases/short-drama-video-script-gemini-claude-langgraph-idea.md) — 作者提议抽帧、转录、切镜后让Gemini识别画面，Claude还原剧本并提炼叙事规律；八步工作流未报告实现。 **[其他 AI 逆向 · 待验证]**
 - [website-rebuild-skill：参考站到Next.js，网络、DOM与像素验收为项目宣传](../cases/website-rebuild-skill-network-dom-pixel-validation.md) — 两帖介绍Claude Code网站重建技能，以抓站、逆向、重建及网络/DOM/布局/像素对照形成工程；零像素差是未核演示，不保证功能等价。 **[其他 AI 逆向 · 相关项目]**
 - [空.pas方法到Ghidra：作者停止在补方法阶段，Claude恢复仍是设想](../cases/pas-method-bodies-ghidra-claude-recovery-attempt.md) — 葡语回复称反编译只得到方法名称映射，.pas方法体为空，要求Ghidra补回后停止；没有完整Pascal源码或运行结果。 **[未确认使用 REA · 进行中]**
