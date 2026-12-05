@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3350 cases & projects
+# 3364 cases & projects
 
-**Latest case source update:** December 5, 2026, 15:41 · **Last maintained:** December 5, 2026, 16:15 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 5, 2026, 23:17 · **Last maintained:** December 6, 2026, 00:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, make binary libraries testable, read a hardware bus—or reconstruct a video-effect function and inspect its checks. These picks favor concrete methods over completion claims; dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, make binary libraries testable, preserve document pagination—or reconstruct a video-effect function and inspect its checks. These picks favor concrete methods over completion claims; dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[fast-decomp: build a decompiler for agents](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30` author report and pinned docs — Dimitri Fourny credits weeks of **Claude work on a Rust x86-64 decompiler**. Project tests report OpenTTD exports in **6.4 seconds versus 27 minutes**, but Ghidra ran with one decompiler thread and an 8GB cap; Godot never completed. Pseudocode is not recompilable source. Methods read, not rerun. `Analysis test`
@@ -32,7 +32,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[TMSRecomp: bring Tokyo Mirage Sessions to PC](cases/en/tokyo-mirage-sessions-ai-pc-port-secondary-report.md)** · `2026-12-03` report and pinned v0.2.0 docs — **Claude Code handles ARM-to-C reconstruction under human direction**. The project now reports Windows RTX and AMD testing through chapter two, not a complete playthrough. Own base game 1.0.0 required; Linux is experimental, Deck untested, and Linux lacks the Windows DLSS/FSR 3 paths. Not built here. `In progress`
 7. **[STITCH Rehost: make Samsung's binary libraries fuzzable](cases/en/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01` method article; `2026-12-03` team report — **Ghidra, GPT-5, instruction lifting and manual fixes** reconstruct a JPEG path for x86-64 ASan. The project reports **4,059 matching outputs and 143 known-crash replays**, not all-input equivalence; 143 functions remain unreached. Four zero-days are undisclosed and document counts differ. Methods read, tests not rerun. `Analysis test`
 8. **[Tigress binaries: test more than compilable C](cases/en/gpt55-tigress-obfuscated-binaries-reconstruction-benchmark.md)** · `2026-12-03` paper; `2026-12-04` sharing — Schmidt and colleagues use **Codex/GPT 5.5 with Ghidra or Binary Ninja** on 40 programs with hidden backdoors. Their **91.7% single-layer extra-high pass rate** requires nine ordinary tests plus the trigger, not all-input equivalence. Token savings depend on the MCP setup. Paper read, tests not rerun. `Analysis test`
-9. **[ATK-Logic MCP: let an agent read the bus](cases/en/atk-logic-mcp-agent-waveform-protocol-analysis.md)** · `2026-12-04` introduction; `2026-09-11` project tests — Vendor-source and USB-capture research exposes **waveform acquisition, .atkdl archives and stacked decoding** to agents. Seventeen hardware checks are project-reported, with only CH0 wired; **triggering is not a data gate** on the tested firmware. Docs read, hardware not tested here. `Related project`
+9. **[F-Office: edit a DOCX without losing its page breaks](cases/en/f-office-word-pagination-agent-docx-rendering.md)** · `2026-12-05` introduction and pinned docs — A Rust/Wasm Word-layout rebuild gives agents **addressed edits, page rendering and cropped diffs**, with metric-compatible fonts. Charts, revisions and East Asian layout remain incomplete; AI participation in the reversing itself is unestablished. Docs read, no fidelity tests rerun. `Related project`
 10. **[After Effects wiggle: separate a rebuilt function from a video verdict](cases/en/after-effects-wiggle-claude-python-version-validation-question.md)** · `2026-12-05` report and pinned project update — Mick West credits **Claude reconstruction and Codex auditing**. Project records report **78/78 modern-AE checks and 4,576 emulated legacy-noise points**; the 2014 application still has not run. Video fits and AI-led replications are not blind human validation. Methods read, tests not rerun. `Unverified here`
 
 ## Classic cases
@@ -52,9 +52,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | Category | Entries |
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **646** |
-| [Hardware & interoperability](categories/en/hardware.md) | **860** |
-| [Applications & clients](categories/en/apps.md) | **1369** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **475** |
+| [Hardware & interoperability](categories/en/hardware.md) | **862** |
+| [Applications & clients](categories/en/apps.md) | **1377** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **479** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

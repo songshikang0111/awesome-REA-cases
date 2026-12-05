@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [高RPM频道模式提取：用Gemini反推文案驱动视频的推广路线](../cases/gemini-high-rpm-channel-content-pattern-reconstruction.md) — 推广帖提出用Gemini提取中老年与欧美垂直频道的内容模式，再制作弱画面、强文案视频；未提供频道、样片、收入或计时记录。 **[其他 AI 逆向 · 待验证]**
+- [FavStash Creator Skills：从异常视频拆格式，以Claude／Codex做变体再复盘](../cases/favstash-creator-skills-reference-video-iteration.md) — 教程将现成爆款的话题、首帧、第一句和时长拆成参考，以Claude／Codex及HyperFrames制作变体；百万播放是推广背景，不是每个频道的可复现结果。 **[其他 AI 逆向 · 待验证]**
+- [IPE逆向物理引擎：从视频运动反推稠密物理属性的模型转述](../cases/ipe-video-inverse-physics-counterfactual-bayesian-model.md) — 转述介绍IPE用反事实仿真视频训练、融合外观先验与运动似然，从像素反演物理属性；未取得论文、代码或基准数值，不认证超过GPT-6 Astra。 **[其他 AI 逆向 · 待验证]**
+- [参考关键帧转GLSL：Fable5.2重建动画角色底座的转述](../cases/fable52-reference-keyframes-glsl-animation-rebuild.md) — 帖子称用少量参考图锁定关键静帧、转成可复用代码，再让Fable5.2写GLSL驱动动画；角色、BGM和演唱都在代码中是未核演示说法。 **[其他 AI 逆向 · 待验证]**
 - [parse_video：把短视频拆成结构化剧本和Markdown／JSON分镜的技能转述](../cases/parse-video-short-drama-structured-script-skill.md) — 作者介绍parse_video将短视频反向解析成结构化剧本，连接镜头切分、工作流与生成；未给仓库、样片或实跑记录，不称完整复原原始脚本。 **[其他 AI 逆向 · 待验证]**
 - [数字鼠反应模型：日报转述ExinTx让Claude自主刺激、预测与对照三夜](../cases/exintx-claude-digital-mouse-response-model.md) — 日报称ExinTx用Claude Opus 5从活鼠感官与生理数据反推预测模型；390项留出试验的相关性为二手数字，不是完整鼠脑重建或因果机制验证。 **[其他 AI 逆向 · 待验证]**
 - [全Ethereum主网安全检查未达成：Gigahorse预处理后，AI验证卡在拒绝与假阴性](../cases/ethereum-mainnet-gigahorse-ai-security-spot-check-failure.md) — 作者自述构建逐块更新的合约、资产与反编译入口数据库，计划按风险值让隔离AI在主网分叉验证；称前沿模型拒绝、开放模型漏报，承认年度目标失败且不开源。 **[其他 AI 逆向 · 待验证]**

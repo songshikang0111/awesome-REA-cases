@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3350 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3364 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（646）
-- [硬件与设备互通](categories/hardware.md)（860）
-- [应用与客户端](categories/apps.md)（1369）
-- [算法与功能重建](categories/algorithms.md)（475）
+- [硬件与设备互通](categories/hardware.md)（862）
+- [应用与客户端](categories/apps.md)（1377）
+- [算法与功能重建](categories/algorithms.md)（479）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -578,7 +578,7 @@
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
 - [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](cases/battlefield-frostbite-ai-open-idea.md) — 读者猜想有人可能正在用 AI 逆向 Battlefield 或 Frostbite，以做玩家想要的游戏；没有项目证据。 **[其他 AI 逆向 · 待验证]**
-- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — GTA6社区移植传闻新增Discord着色器处理观察，以及私人Linux／Blackwell的8K240FPS宣称；没有具名构建、原始日志或性能验证，不与此前黑屏、60fps传闻拼成连续进度。 **[其他 AI 逆向 · 待验证]**
+- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — GTA6社区移植又有上万仓库下架与Windows11／RTX5070启动转述，后者仍卡着色器；无具名构建、通知或日志，不将这些传闻拼成可玩PC版证据。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**
@@ -675,6 +675,8 @@
 
 ### 硬件与设备互通
 
+- [Fritzbox固件审计转述：简报称Claude Mythos等报告约5000潜在问题](cases/fritzbox-claude-mythos-firmware-audit-briefing.md) — 德语AI简报称Fritz用Claude Mythos等检查路由器固件，发现约5000潜在漏洞、部分由FritzOS8.50修复；未取得厂商公告或漏洞验证记录。 **[其他 AI 逆向 · 待验证]**
+- [Gegam的BMW固件研究：Claude诊断与方向盘加热、车机和摄像头修改尝试](cases/gegam-bmw-claude-firmware-diagnostics-mod-attempt.md) — Gegam称Claude正在诊断其BMW并研究固件代码以扩展方向盘加热、Android应用及360摄像头；未说明车款或给日志，目标不等于已解锁。 **[其他 AI 逆向 · 进行中]**
 - [童年第一台MP3播放器：作者正用AI制作固件模拟器](cases/childhood-first-mp3-firmware-ai-emulator.md) — 作者称正在用AI模拟童年第一台MP3的固件；未披露机型、模型、代码或行为对照，不宣称恢复了原始源码。 **[其他 AI 逆向 · 进行中]**
 - [HP Z9绘图仪：Claude固件研究初试未解过期墨水障碍，作者悬赏求助](cases/hp-z9-plotter-claude-expired-ink-firmware-attempt.md) — 作者受HP Z9的ink is expired提示困扰，称已用Claude快速尝试固件逆向，因时间与硬件技能不足转求100美元协助；未报告解除限制。 **[其他 AI 逆向 · 进行中]**
 - [ESP32录一次再PC回放：让Claude调固件，33ms仍为作者口径](cases/esp32-record-pc-replay-claude-firmware-tuning.md) — 作者称把ESP32实机记录移到PC回放同一固件，让Claude调优，单次33毫秒替代5分钟刷机；没有仓库实现与等价测试。 **[其他 AI 逆向 · 相关项目]**
@@ -1538,6 +1540,14 @@
 
 ### 应用与客户端
 
+- [Mercury获客研究：以Claude银行推荐样本对照公开内容布局](cases/mercury-claude-business-banking-aeo-probe-study.md) — 作者称Claude的60个商业银行问题中Mercury有58次第一，并对照投资者库、优惠页和文章；卡产品与个人银行未同样获推，不据此证明AEO因果。 **[其他 AI 逆向 · 待验证]**
+- [Grok Bot内容系统重建宣传：四平台九Agent的两分钟本地设置说法](cases/grokbot-nine-agent-content-system-rebuild-promotion.md) — 帖子声称把Grok Bot内容系统逆向成覆盖X、LinkedIn、Reels和Shorts的九Agent本地方案；未给设置指南、分析步骤、源码或收入记录。 **[未确认使用 REA · 相关项目]**
+- [youtube-agent-skill：Claude按频道基准找异常视频，再提取标题与钩子](cases/youtube-agent-skill-claude-outlier-hook-research.md) — 教程转述Jakeschincariol的11项Claude技能，以/yt-viral比较视频与频道常态、标出标题和钩子，再交脚本技能重写；无流量或收益验证。 **[其他 AI 逆向 · 相关项目]**
+- [Siemens NX变Agent工具：作者称Astra用Ghidra与Volatility研究接口，再交Codex求解](cases/siemens-nx-astra-ghidra-volatility-agent-harness.md) — xxsaissa称Astra研究Siemens NX并搭更适合Agent的harness，让Codex配合NVDA Warp做物理求解、仿真与分析；未给接口代码、测试或精度记录。 **[其他 AI 逆向 · 待验证]**
+- [hanshuang-codex：把Seep逆向工作台接入九种AI客户端的配置与部署层](cases/hanshuang-codex-seep-multiclient-reverse-workbench.md) — 寒霜以Electron与PowerShell管理提示词、技能备份与Seep部署；固定README支持工具封装设计，不证明任意目标可逆向、无拒答或2887项案例已验证。 **[其他 AI 逆向 · 相关项目]**
+- [Wednesday Alfred：研究竞品页面与AI答案引用，再改写获客内容的教程转述](cases/wednesday-alfred-ai-answer-competitor-growth-research.md) — Wednesday的CRO介绍Alfred在Claude等工具中检查网站、比较竞品关键词和AI引用榜单；收入、用户与联系率均为卖方自报，不是独立效果测试。 **[其他 AI 逆向 · 待验证]**
+- [F-Office：重建Word分页，让Agent改DOCX后渲染检查的Rust／Wasm引擎](cases/f-office-word-pagination-agent-docx-rendering.md) — Goge介绍f-office黑盒重建Word排版；固定README支持读改渲染与MCP设计，但未证明AI参与逆向、全文件像素一致或完整Office替代。 **[未确认使用 REA · 相关项目]**
+- [Vetora的SEO研究：Jefferson把竞品页面拆解做成免费工具路线的Claude技能](cases/vetora-jeffsmf-claude-free-seo-reverse-skill.md) — Jefferson在Vetora研究Google结果、sitemap、HTML与Search Console，称发现排名70名后和竞品约2000词页面模式，再整理八步Claude技能；没有排名提升实证。 **[其他 AI 逆向 · 待验证]**
 - [ScreenBench：作者称REA静态分析三个JS文件，24秒追踪按键到数据库](cases/screenbench-rea-javascript-keypress-database-trace.md) — 作者报告REA在陌生ScreenBench代码中追踪单功能路径，13247个AST节点、零解析失败；36秒setup与24秒分析分列，不是二进制逆向或运行等价验证。 **[REA · 分析测试]**
 - [快手柯南：转述Agent反汇编iOS 27的libobjc，定位class_rw_t缩小导致的崩溃](cases/kuaishou-conan-ios27-libobjc-class-rw-diagnosis.md) — 柯南排障Agent据称在源码未公开时反汇编设备系统库，发现普通类class_rw_t从32变16字节，提出标志位兼容；团队整体L3采纳率不能当该题准确率。 **[其他 AI 逆向 · 待验证]**
 - [Claude进Premiere剪辑流程：广播图形重建与Canon MXF元数据读取自报](cases/claude-premiere-broadcast-graphics-editor-workflow.md) — 一位自述20余年经验的剪辑师称Claude测量成片风格、重建广播图形并读Canon MXF头；99.96%像素准确率与真实项目应用均未独立核验。 **[其他 AI 逆向 · 待验证]**
@@ -2849,7 +2859,7 @@
 - [网易UU远程：Linux互通自述与REA重建OpenUURemote的新idea](cases/uu-remote-linux-ai-client.md) — 已有Claude／Codex Linux被控端和GPT银河麒麟登录连接自述；Maru Meow在收费讨论下新提REA研究OpenUURemote，尚无实现，不与旧项目合并成果。 **[其他 AI 逆向 · 进行中]**
 - [DexSQL：让 Agent 用 SQL 查询 APK 与 DEX 的调用关系](cases/dexsql-agent-apk-query.md) — LSPosed 提供直接读取 DEX 的 CLI / MCP；公开 QQ 样本对照，但核心工具并非开源。 **[其他 AI 逆向 · 相关项目]**
 - [沉浸式翻译类扩展：用 Codex 研究自带 Token 的替代版本](cases/codex-immersive-translation-extension.md) — 作者正在逆向 Chrome 翻译扩展，希望直接使用自己购买的模型 Token。 **[其他 AI 逆向 · 进行中]**
-- [ChatGPT Intelligent UI：Codex研究请求与DIL状态界面重建自述](cases/chatgpt-intelligent-ui-codex-study.md) — 早期作者请Codex研究ChatGPT Intelligent UI；JinmingYang新称在自用AI Chat App复刻React-like DIL state DSL，未给代码、官方架构证据或模型参与步骤。 **[其他 AI 逆向 · 进行中]**
+- [ChatGPT Intelligent UI：Codex研究请求与DIL状态界面重建自述](cases/chatgpt-intelligent-ui-codex-study.md) — 早期作者请Codex研究ChatGPT Intelligent UI；JinmingYang持续报告React-like DIL复刻，12月5日补称支持HTML，仍无代码、官方架构或模型参与步骤证据。 **[其他 AI 逆向 · 进行中]**
 - [Claude Code 主页背景：REA 辅助重建宁静动画的报告](cases/claude-code-home-animation-rea.md) — Henry Fan 称用 REA 检查软件，一次重建主页背景动画并开源；不等于开源 Claude Code。 **[REA · 待验证]**
 - [ChatGPT Work Cloud：通过自省提示研究云端 Agent 的工具边界](cases/chatgpt-work-cloud-introspection-report.md) — 帖子转述 Simon Willison 的自省提示与自动建站测试，工具数量和安全机制尚未独立核验。 **[其他 AI 逆向 · 待验证]**
 - [Indian Kanoon：Claude Code 辅助的法律检索集成自述](cases/indian-kanoon-claude-legal-workflow.md) — 作者把 reverse engineering、Claude Code 与 Indian Kanoon API 联系到自己的法律检索流程，未公开实现。 **[其他 AI 逆向 · 待验证]**
@@ -2910,6 +2920,10 @@
 
 ### 算法与功能重建
 
+- [高RPM频道模式提取：用Gemini反推文案驱动视频的推广路线](cases/gemini-high-rpm-channel-content-pattern-reconstruction.md) — 推广帖提出用Gemini提取中老年与欧美垂直频道的内容模式，再制作弱画面、强文案视频；未提供频道、样片、收入或计时记录。 **[其他 AI 逆向 · 待验证]**
+- [FavStash Creator Skills：从异常视频拆格式，以Claude／Codex做变体再复盘](cases/favstash-creator-skills-reference-video-iteration.md) — 教程将现成爆款的话题、首帧、第一句和时长拆成参考，以Claude／Codex及HyperFrames制作变体；百万播放是推广背景，不是每个频道的可复现结果。 **[其他 AI 逆向 · 待验证]**
+- [IPE逆向物理引擎：从视频运动反推稠密物理属性的模型转述](cases/ipe-video-inverse-physics-counterfactual-bayesian-model.md) — 转述介绍IPE用反事实仿真视频训练、融合外观先验与运动似然，从像素反演物理属性；未取得论文、代码或基准数值，不认证超过GPT-6 Astra。 **[其他 AI 逆向 · 待验证]**
+- [参考关键帧转GLSL：Fable5.2重建动画角色底座的转述](cases/fable52-reference-keyframes-glsl-animation-rebuild.md) — 帖子称用少量参考图锁定关键静帧、转成可复用代码，再让Fable5.2写GLSL驱动动画；角色、BGM和演唱都在代码中是未核演示说法。 **[其他 AI 逆向 · 待验证]**
 - [parse_video：把短视频拆成结构化剧本和Markdown／JSON分镜的技能转述](cases/parse-video-short-drama-structured-script-skill.md) — 作者介绍parse_video将短视频反向解析成结构化剧本，连接镜头切分、工作流与生成；未给仓库、样片或实跑记录，不称完整复原原始脚本。 **[其他 AI 逆向 · 待验证]**
 - [数字鼠反应模型：日报转述ExinTx让Claude自主刺激、预测与对照三夜](cases/exintx-claude-digital-mouse-response-model.md) — 日报称ExinTx用Claude Opus 5从活鼠感官与生理数据反推预测模型；390项留出试验的相关性为二手数字，不是完整鼠脑重建或因果机制验证。 **[其他 AI 逆向 · 待验证]**
 - [全Ethereum主网安全检查未达成：Gigahorse预处理后，AI验证卡在拒绝与假阴性](cases/ethereum-mainnet-gigahorse-ai-security-spot-check-failure.md) — 作者自述构建逐块更新的合约、资产与反编译入口数据库，计划按风险值让隔离AI在主网分叉验证；称前沿模型拒绝、开放模型漏报，承认年度目标失败且不开源。 **[其他 AI 逆向 · 待验证]**

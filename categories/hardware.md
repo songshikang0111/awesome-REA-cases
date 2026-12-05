@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Fritzbox固件审计转述：简报称Claude Mythos等报告约5000潜在问题](../cases/fritzbox-claude-mythos-firmware-audit-briefing.md) — 德语AI简报称Fritz用Claude Mythos等检查路由器固件，发现约5000潜在漏洞、部分由FritzOS8.50修复；未取得厂商公告或漏洞验证记录。 **[其他 AI 逆向 · 待验证]**
+- [Gegam的BMW固件研究：Claude诊断与方向盘加热、车机和摄像头修改尝试](../cases/gegam-bmw-claude-firmware-diagnostics-mod-attempt.md) — Gegam称Claude正在诊断其BMW并研究固件代码以扩展方向盘加热、Android应用及360摄像头；未说明车款或给日志，目标不等于已解锁。 **[其他 AI 逆向 · 进行中]**
 - [童年第一台MP3播放器：作者正用AI制作固件模拟器](../cases/childhood-first-mp3-firmware-ai-emulator.md) — 作者称正在用AI模拟童年第一台MP3的固件；未披露机型、模型、代码或行为对照，不宣称恢复了原始源码。 **[其他 AI 逆向 · 进行中]**
 - [HP Z9绘图仪：Claude固件研究初试未解过期墨水障碍，作者悬赏求助](../cases/hp-z9-plotter-claude-expired-ink-firmware-attempt.md) — 作者受HP Z9的ink is expired提示困扰，称已用Claude快速尝试固件逆向，因时间与硬件技能不足转求100美元协助；未报告解除限制。 **[其他 AI 逆向 · 进行中]**
 - [ESP32录一次再PC回放：让Claude调固件，33ms仍为作者口径](../cases/esp32-record-pc-replay-claude-firmware-tuning.md) — 作者称把ESP32实机记录移到PC回放同一固件，让Claude调优，单次33毫秒替代5分钟刷机；没有仓库实现与等价测试。 **[其他 AI 逆向 · 相关项目]**

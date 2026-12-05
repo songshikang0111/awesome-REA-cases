@@ -2,6 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Mercury获客研究：以Claude银行推荐样本对照公开内容布局](../cases/mercury-claude-business-banking-aeo-probe-study.md) — 作者称Claude的60个商业银行问题中Mercury有58次第一，并对照投资者库、优惠页和文章；卡产品与个人银行未同样获推，不据此证明AEO因果。 **[其他 AI 逆向 · 待验证]**
+- [Grok Bot内容系统重建宣传：四平台九Agent的两分钟本地设置说法](../cases/grokbot-nine-agent-content-system-rebuild-promotion.md) — 帖子声称把Grok Bot内容系统逆向成覆盖X、LinkedIn、Reels和Shorts的九Agent本地方案；未给设置指南、分析步骤、源码或收入记录。 **[未确认使用 REA · 相关项目]**
+- [youtube-agent-skill：Claude按频道基准找异常视频，再提取标题与钩子](../cases/youtube-agent-skill-claude-outlier-hook-research.md) — 教程转述Jakeschincariol的11项Claude技能，以/yt-viral比较视频与频道常态、标出标题和钩子，再交脚本技能重写；无流量或收益验证。 **[其他 AI 逆向 · 相关项目]**
+- [Siemens NX变Agent工具：作者称Astra用Ghidra与Volatility研究接口，再交Codex求解](../cases/siemens-nx-astra-ghidra-volatility-agent-harness.md) — xxsaissa称Astra研究Siemens NX并搭更适合Agent的harness，让Codex配合NVDA Warp做物理求解、仿真与分析；未给接口代码、测试或精度记录。 **[其他 AI 逆向 · 待验证]**
+- [hanshuang-codex：把Seep逆向工作台接入九种AI客户端的配置与部署层](../cases/hanshuang-codex-seep-multiclient-reverse-workbench.md) — 寒霜以Electron与PowerShell管理提示词、技能备份与Seep部署；固定README支持工具封装设计，不证明任意目标可逆向、无拒答或2887项案例已验证。 **[其他 AI 逆向 · 相关项目]**
+- [Wednesday Alfred：研究竞品页面与AI答案引用，再改写获客内容的教程转述](../cases/wednesday-alfred-ai-answer-competitor-growth-research.md) — Wednesday的CRO介绍Alfred在Claude等工具中检查网站、比较竞品关键词和AI引用榜单；收入、用户与联系率均为卖方自报，不是独立效果测试。 **[其他 AI 逆向 · 待验证]**
+- [F-Office：重建Word分页，让Agent改DOCX后渲染检查的Rust／Wasm引擎](../cases/f-office-word-pagination-agent-docx-rendering.md) — Goge介绍f-office黑盒重建Word排版；固定README支持读改渲染与MCP设计，但未证明AI参与逆向、全文件像素一致或完整Office替代。 **[未确认使用 REA · 相关项目]**
+- [Vetora的SEO研究：Jefferson把竞品页面拆解做成免费工具路线的Claude技能](../cases/vetora-jeffsmf-claude-free-seo-reverse-skill.md) — Jefferson在Vetora研究Google结果、sitemap、HTML与Search Console，称发现排名70名后和竞品约2000词页面模式，再整理八步Claude技能；没有排名提升实证。 **[其他 AI 逆向 · 待验证]**
 - [ScreenBench：作者称REA静态分析三个JS文件，24秒追踪按键到数据库](../cases/screenbench-rea-javascript-keypress-database-trace.md) — 作者报告REA在陌生ScreenBench代码中追踪单功能路径，13247个AST节点、零解析失败；36秒setup与24秒分析分列，不是二进制逆向或运行等价验证。 **[REA · 分析测试]**
 - [快手柯南：转述Agent反汇编iOS 27的libobjc，定位class_rw_t缩小导致的崩溃](../cases/kuaishou-conan-ios27-libobjc-class-rw-diagnosis.md) — 柯南排障Agent据称在源码未公开时反汇编设备系统库，发现普通类class_rw_t从32变16字节，提出标志位兼容；团队整体L3采纳率不能当该题准确率。 **[其他 AI 逆向 · 待验证]**
 - [Claude进Premiere剪辑流程：广播图形重建与Canon MXF元数据读取自报](../cases/claude-premiere-broadcast-graphics-editor-workflow.md) — 一位自述20余年经验的剪辑师称Claude测量成片风格、重建广播图形并读Canon MXF头；99.96%像素准确率与真实项目应用均未独立核验。 **[其他 AI 逆向 · 待验证]**
@@ -1313,7 +1321,7 @@
 - [网易UU远程：Linux互通自述与REA重建OpenUURemote的新idea](../cases/uu-remote-linux-ai-client.md) — 已有Claude／Codex Linux被控端和GPT银河麒麟登录连接自述；Maru Meow在收费讨论下新提REA研究OpenUURemote，尚无实现，不与旧项目合并成果。 **[其他 AI 逆向 · 进行中]**
 - [DexSQL：让 Agent 用 SQL 查询 APK 与 DEX 的调用关系](../cases/dexsql-agent-apk-query.md) — LSPosed 提供直接读取 DEX 的 CLI / MCP；公开 QQ 样本对照，但核心工具并非开源。 **[其他 AI 逆向 · 相关项目]**
 - [沉浸式翻译类扩展：用 Codex 研究自带 Token 的替代版本](../cases/codex-immersive-translation-extension.md) — 作者正在逆向 Chrome 翻译扩展，希望直接使用自己购买的模型 Token。 **[其他 AI 逆向 · 进行中]**
-- [ChatGPT Intelligent UI：Codex研究请求与DIL状态界面重建自述](../cases/chatgpt-intelligent-ui-codex-study.md) — 早期作者请Codex研究ChatGPT Intelligent UI；JinmingYang新称在自用AI Chat App复刻React-like DIL state DSL，未给代码、官方架构证据或模型参与步骤。 **[其他 AI 逆向 · 进行中]**
+- [ChatGPT Intelligent UI：Codex研究请求与DIL状态界面重建自述](../cases/chatgpt-intelligent-ui-codex-study.md) — 早期作者请Codex研究ChatGPT Intelligent UI；JinmingYang持续报告React-like DIL复刻，12月5日补称支持HTML，仍无代码、官方架构或模型参与步骤证据。 **[其他 AI 逆向 · 进行中]**
 - [Claude Code 主页背景：REA 辅助重建宁静动画的报告](../cases/claude-code-home-animation-rea.md) — Henry Fan 称用 REA 检查软件，一次重建主页背景动画并开源；不等于开源 Claude Code。 **[REA · 待验证]**
 - [ChatGPT Work Cloud：通过自省提示研究云端 Agent 的工具边界](../cases/chatgpt-work-cloud-introspection-report.md) — 帖子转述 Simon Willison 的自省提示与自动建站测试，工具数量和安全机制尚未独立核验。 **[其他 AI 逆向 · 待验证]**
 - [Indian Kanoon：Claude Code 辅助的法律检索集成自述](../cases/indian-kanoon-claude-legal-workflow.md) — 作者把 reverse engineering、Claude Code 与 Indian Kanoon API 联系到自己的法律检索流程，未公开实现。 **[其他 AI 逆向 · 待验证]**
