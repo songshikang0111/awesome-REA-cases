@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3364 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3371 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（646）
-- [硬件与设备互通](categories/hardware.md)（862）
-- [应用与客户端](categories/apps.md)（1377）
-- [算法与功能重建](categories/algorithms.md)（479）
+- [硬件与设备互通](categories/hardware.md)（863）
+- [应用与客户端](categories/apps.md)（1380）
+- [算法与功能重建](categories/algorithms.md)（482）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -584,7 +584,7 @@
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**
 - [JS 游戏广告行为：Claude 读混淆逻辑的调查自述](cases/claude-js-game-ad-behavior-inspection.md) — AnechoicMedia 称让 Claude 阅读游戏混淆 JavaScript；父串在讨论广告与故意失败的指控，尚无运行验证。 **[其他 AI 逆向 · 分析测试]**
 - [CM 01-02 到 FM26：用 REA 研究足球经理数据迁移的 idea](cases/cm0102-fm26-rea-data-migration-idea.md) — 读者已导出 CM 01-02 数据，询问 REA 能否帮助导入 FM26；未有格式研究或转换器。 **[REA · 待验证]**
-- [Universal Modder：用 AI 给现有游戏做 Mod](cases/universal-modder.md) — 分析游戏代码与文件格式，制作跨游戏Mod；另附Fortnite混合规则宣传，未确认同作者或同实现。 **[其他 AI 逆向]**
+- [Universal Modder：用 AI 给现有游戏做 Mod](cases/universal-modder.md) — Claude辅助游戏Mod；新介绍强调12技能、游戏内核验与可复用field note，素材和多Agent另有成本。任意游戏能力与另附Fortnite混合宣传仍未独立核验。 **[其他 AI 逆向]**
 - [Firefighter：把老 DOS 游戏恢复成可维护的 Rust 代码](cases/firefighter-rust.md) — 从旧 DOS 二进制恢复 Pascal，再转写为 Rust。 **[其他 AI 逆向]**
 - [《现代战争 2》：用多 Agent 重建游戏代码](cases/mw2-decompilation.md) — 多 Agent 反编译游戏，以原二进制核对恢复函数。 **[其他 AI 逆向]**
 - [Urban Terror：把桌面多人射击游戏移植到浏览器](cases/urban-terror-web.md) — 定位引擎与字节码布局差异，将游戏移植到浏览器。 **[其他 AI 逆向]**
@@ -675,6 +675,7 @@
 
 ### 硬件与设备互通
 
+- [Tapo P110智能插座：Yiğit用Claude研究固件，因用电安全放弃刷入](cases/yigitech-tapo-p110-claude-firmware-unflashed-attempt.md) — Yiğit在智能插座使用串中称和Claude折腾过固件，但没有加载到设备；保留未部署尝试，不认定任何新增功能或安全性。 **[其他 AI 逆向 · 待验证]**
 - [Fritzbox固件审计转述：简报称Claude Mythos等报告约5000潜在问题](cases/fritzbox-claude-mythos-firmware-audit-briefing.md) — 德语AI简报称Fritz用Claude Mythos等检查路由器固件，发现约5000潜在漏洞、部分由FritzOS8.50修复；未取得厂商公告或漏洞验证记录。 **[其他 AI 逆向 · 待验证]**
 - [Gegam的BMW固件研究：Claude诊断与方向盘加热、车机和摄像头修改尝试](cases/gegam-bmw-claude-firmware-diagnostics-mod-attempt.md) — Gegam称Claude正在诊断其BMW并研究固件代码以扩展方向盘加热、Android应用及360摄像头；未说明车款或给日志，目标不等于已解锁。 **[其他 AI 逆向 · 进行中]**
 - [童年第一台MP3播放器：作者正用AI制作固件模拟器](cases/childhood-first-mp3-firmware-ai-emulator.md) — 作者称正在用AI模拟童年第一台MP3的固件；未披露机型、模型、代码或行为对照，不宣称恢复了原始源码。 **[其他 AI 逆向 · 进行中]**
@@ -1540,11 +1541,14 @@
 
 ### 应用与客户端
 
+- [网站工具转本地Rust：Mohamed让REA分析JS与行为，再比较重建结果](cases/aivibecode-rea-web-utilities-rust-personal-rebuild.md) — Mohamed称Agent一边浏览试用网站工具，一边用REA研究JS、组件与依赖，再分清事实和推断、用Rust做个人本地版；部分功能已有初步自报，未给测试数据。 **[REA · 进行中]**
+- [哥飞SEO Agent自建尝试：作者考虑Claude逆向，分析后选择充值](cases/gefei-seo-agent-claude-selfhost-abandoned-cost-report.md) — 作者因积分不够考虑用Claude重建哥飞SEO Agent，随后称不如充值、原服务是成本价；没有实现或成本账本，记录停止自建的判断而非复刻成功。 **[其他 AI 逆向 · 待验证]**
+- [REA-TASK.md提示工作流：ruiluckiest把证据分层、规格与断点恢复写进逆向流程](cases/ruiluckiest-rea-task-prompt-evidence-resume-workflow.md) — 作者公开跨Agent的REA提示正文，以任务文件恢复调查、区分四类证据，再输出分析、SPEC或独立实现；是可读方法设计，不是跨客户端或目标验证记录。 **[REA · 相关项目]**
 - [Mercury获客研究：以Claude银行推荐样本对照公开内容布局](cases/mercury-claude-business-banking-aeo-probe-study.md) — 作者称Claude的60个商业银行问题中Mercury有58次第一，并对照投资者库、优惠页和文章；卡产品与个人银行未同样获推，不据此证明AEO因果。 **[其他 AI 逆向 · 待验证]**
 - [Grok Bot内容系统重建宣传：四平台九Agent的两分钟本地设置说法](cases/grokbot-nine-agent-content-system-rebuild-promotion.md) — 帖子声称把Grok Bot内容系统逆向成覆盖X、LinkedIn、Reels和Shorts的九Agent本地方案；未给设置指南、分析步骤、源码或收入记录。 **[未确认使用 REA · 相关项目]**
 - [youtube-agent-skill：Claude按频道基准找异常视频，再提取标题与钩子](cases/youtube-agent-skill-claude-outlier-hook-research.md) — 教程转述Jakeschincariol的11项Claude技能，以/yt-viral比较视频与频道常态、标出标题和钩子，再交脚本技能重写；无流量或收益验证。 **[其他 AI 逆向 · 相关项目]**
 - [Siemens NX变Agent工具：作者称Astra用Ghidra与Volatility研究接口，再交Codex求解](cases/siemens-nx-astra-ghidra-volatility-agent-harness.md) — xxsaissa称Astra研究Siemens NX并搭更适合Agent的harness，让Codex配合NVDA Warp做物理求解、仿真与分析；未给接口代码、测试或精度记录。 **[其他 AI 逆向 · 待验证]**
-- [hanshuang-codex：把Seep逆向工作台接入九种AI客户端的配置与部署层](cases/hanshuang-codex-seep-multiclient-reverse-workbench.md) — 寒霜以Electron与PowerShell管理提示词、技能备份与Seep部署；固定README支持工具封装设计，不证明任意目标可逆向、无拒答或2887项案例已验证。 **[其他 AI 逆向 · 相关项目]**
+- [hanshuang-codex：把Seep逆向工作台接入九种AI客户端的配置与部署层](cases/hanshuang-codex-seep-multiclient-reverse-workbench.md) — 寒霜集成Seep与客户端配置；新帖称v2.0.2支持国内WorkBuddy并随包近八万字提示词，与固定旧README的自备正文口径分开，不认证解除限制或目标成果。 **[其他 AI 逆向 · 相关项目]**
 - [Wednesday Alfred：研究竞品页面与AI答案引用，再改写获客内容的教程转述](cases/wednesday-alfred-ai-answer-competitor-growth-research.md) — Wednesday的CRO介绍Alfred在Claude等工具中检查网站、比较竞品关键词和AI引用榜单；收入、用户与联系率均为卖方自报，不是独立效果测试。 **[其他 AI 逆向 · 待验证]**
 - [F-Office：重建Word分页，让Agent改DOCX后渲染检查的Rust／Wasm引擎](cases/f-office-word-pagination-agent-docx-rendering.md) — Goge介绍f-office黑盒重建Word排版；固定README支持读改渲染与MCP设计，但未证明AI参与逆向、全文件像素一致或完整Office替代。 **[未确认使用 REA · 相关项目]**
 - [Vetora的SEO研究：Jefferson把竞品页面拆解做成免费工具路线的Claude技能](cases/vetora-jeffsmf-claude-free-seo-reverse-skill.md) — Jefferson在Vetora研究Google结果、sitemap、HTML与Search Console，称发现排名70名后和竞品约2000词页面模式，再整理八步Claude技能；没有排名提升实证。 **[其他 AI 逆向 · 待验证]**
@@ -2920,6 +2924,9 @@
 
 ### 算法与功能重建
 
+- [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**
+- [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — Arjun转引DePue称数日与Agent研究模型权重的初始模式，意外发现GPU类型线索；未给模型清单、检测代码或误差，不据此认定芯片采购或出口违法。 **[其他 AI 逆向 · 待验证]**
+- [五张截图到客户风格Shorts：John Cook教程让Claude提样式表，再重画火山地图](cases/john-cook-claude-five-frame-shorts-client-style-rebuild.md) — S1哥转述Claude从参考帧提颜色、字体、字幕与运动规则，以HyperFrames重画Krakatoa短片并修边距；教程报告耗时，报价练习不等于已接单或赚到钱。 **[其他 AI 逆向 · 待验证]**
 - [高RPM频道模式提取：用Gemini反推文案驱动视频的推广路线](cases/gemini-high-rpm-channel-content-pattern-reconstruction.md) — 推广帖提出用Gemini提取中老年与欧美垂直频道的内容模式，再制作弱画面、强文案视频；未提供频道、样片、收入或计时记录。 **[其他 AI 逆向 · 待验证]**
 - [FavStash Creator Skills：从异常视频拆格式，以Claude／Codex做变体再复盘](cases/favstash-creator-skills-reference-video-iteration.md) — 教程将现成爆款的话题、首帧、第一句和时长拆成参考，以Claude／Codex及HyperFrames制作变体；百万播放是推广背景，不是每个频道的可复现结果。 **[其他 AI 逆向 · 待验证]**
 - [IPE逆向物理引擎：从视频运动反推稠密物理属性的模型转述](cases/ipe-video-inverse-physics-counterfactual-bayesian-model.md) — 转述介绍IPE用反事实仿真视频训练、融合外观先验与运动似然，从像素反演物理属性；未取得论文、代码或基准数值，不认证超过GPT-6 Astra。 **[其他 AI 逆向 · 待验证]**

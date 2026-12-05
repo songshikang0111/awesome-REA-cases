@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](../cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**
+- [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](../cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — Arjun转引DePue称数日与Agent研究模型权重的初始模式，意外发现GPU类型线索；未给模型清单、检测代码或误差，不据此认定芯片采购或出口违法。 **[其他 AI 逆向 · 待验证]**
+- [五张截图到客户风格Shorts：John Cook教程让Claude提样式表，再重画火山地图](../cases/john-cook-claude-five-frame-shorts-client-style-rebuild.md) — S1哥转述Claude从参考帧提颜色、字体、字幕与运动规则，以HyperFrames重画Krakatoa短片并修边距；教程报告耗时，报价练习不等于已接单或赚到钱。 **[其他 AI 逆向 · 待验证]**
 - [高RPM频道模式提取：用Gemini反推文案驱动视频的推广路线](../cases/gemini-high-rpm-channel-content-pattern-reconstruction.md) — 推广帖提出用Gemini提取中老年与欧美垂直频道的内容模式，再制作弱画面、强文案视频；未提供频道、样片、收入或计时记录。 **[其他 AI 逆向 · 待验证]**
 - [FavStash Creator Skills：从异常视频拆格式，以Claude／Codex做变体再复盘](../cases/favstash-creator-skills-reference-video-iteration.md) — 教程将现成爆款的话题、首帧、第一句和时长拆成参考，以Claude／Codex及HyperFrames制作变体；百万播放是推广背景，不是每个频道的可复现结果。 **[其他 AI 逆向 · 待验证]**
 - [IPE逆向物理引擎：从视频运动反推稠密物理属性的模型转述](../cases/ipe-video-inverse-physics-counterfactual-bayesian-model.md) — 转述介绍IPE用反事实仿真视频训练、融合外观先验与运动似然，从像素反演物理属性；未取得论文、代码或基准数值，不认证超过GPT-6 Astra。 **[其他 AI 逆向 · 待验证]**

@@ -2,11 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [网站工具转本地Rust：Mohamed让REA分析JS与行为，再比较重建结果](../cases/aivibecode-rea-web-utilities-rust-personal-rebuild.md) — Mohamed称Agent一边浏览试用网站工具，一边用REA研究JS、组件与依赖，再分清事实和推断、用Rust做个人本地版；部分功能已有初步自报，未给测试数据。 **[REA · 进行中]**
+- [哥飞SEO Agent自建尝试：作者考虑Claude逆向，分析后选择充值](../cases/gefei-seo-agent-claude-selfhost-abandoned-cost-report.md) — 作者因积分不够考虑用Claude重建哥飞SEO Agent，随后称不如充值、原服务是成本价；没有实现或成本账本，记录停止自建的判断而非复刻成功。 **[其他 AI 逆向 · 待验证]**
+- [REA-TASK.md提示工作流：ruiluckiest把证据分层、规格与断点恢复写进逆向流程](../cases/ruiluckiest-rea-task-prompt-evidence-resume-workflow.md) — 作者公开跨Agent的REA提示正文，以任务文件恢复调查、区分四类证据，再输出分析、SPEC或独立实现；是可读方法设计，不是跨客户端或目标验证记录。 **[REA · 相关项目]**
 - [Mercury获客研究：以Claude银行推荐样本对照公开内容布局](../cases/mercury-claude-business-banking-aeo-probe-study.md) — 作者称Claude的60个商业银行问题中Mercury有58次第一，并对照投资者库、优惠页和文章；卡产品与个人银行未同样获推，不据此证明AEO因果。 **[其他 AI 逆向 · 待验证]**
 - [Grok Bot内容系统重建宣传：四平台九Agent的两分钟本地设置说法](../cases/grokbot-nine-agent-content-system-rebuild-promotion.md) — 帖子声称把Grok Bot内容系统逆向成覆盖X、LinkedIn、Reels和Shorts的九Agent本地方案；未给设置指南、分析步骤、源码或收入记录。 **[未确认使用 REA · 相关项目]**
 - [youtube-agent-skill：Claude按频道基准找异常视频，再提取标题与钩子](../cases/youtube-agent-skill-claude-outlier-hook-research.md) — 教程转述Jakeschincariol的11项Claude技能，以/yt-viral比较视频与频道常态、标出标题和钩子，再交脚本技能重写；无流量或收益验证。 **[其他 AI 逆向 · 相关项目]**
 - [Siemens NX变Agent工具：作者称Astra用Ghidra与Volatility研究接口，再交Codex求解](../cases/siemens-nx-astra-ghidra-volatility-agent-harness.md) — xxsaissa称Astra研究Siemens NX并搭更适合Agent的harness，让Codex配合NVDA Warp做物理求解、仿真与分析；未给接口代码、测试或精度记录。 **[其他 AI 逆向 · 待验证]**
-- [hanshuang-codex：把Seep逆向工作台接入九种AI客户端的配置与部署层](../cases/hanshuang-codex-seep-multiclient-reverse-workbench.md) — 寒霜以Electron与PowerShell管理提示词、技能备份与Seep部署；固定README支持工具封装设计，不证明任意目标可逆向、无拒答或2887项案例已验证。 **[其他 AI 逆向 · 相关项目]**
+- [hanshuang-codex：把Seep逆向工作台接入九种AI客户端的配置与部署层](../cases/hanshuang-codex-seep-multiclient-reverse-workbench.md) — 寒霜集成Seep与客户端配置；新帖称v2.0.2支持国内WorkBuddy并随包近八万字提示词，与固定旧README的自备正文口径分开，不认证解除限制或目标成果。 **[其他 AI 逆向 · 相关项目]**
 - [Wednesday Alfred：研究竞品页面与AI答案引用，再改写获客内容的教程转述](../cases/wednesday-alfred-ai-answer-competitor-growth-research.md) — Wednesday的CRO介绍Alfred在Claude等工具中检查网站、比较竞品关键词和AI引用榜单；收入、用户与联系率均为卖方自报，不是独立效果测试。 **[其他 AI 逆向 · 待验证]**
 - [F-Office：重建Word分页，让Agent改DOCX后渲染检查的Rust／Wasm引擎](../cases/f-office-word-pagination-agent-docx-rendering.md) — Goge介绍f-office黑盒重建Word排版；固定README支持读改渲染与MCP设计，但未证明AI参与逆向、全文件像素一致或完整Office替代。 **[未确认使用 REA · 相关项目]**
 - [Vetora的SEO研究：Jefferson把竞品页面拆解做成免费工具路线的Claude技能](../cases/vetora-jeffsmf-claude-free-seo-reverse-skill.md) — Jefferson在Vetora研究Google结果、sitemap、HTML与Search Console，称发现排名70名后和竞品约2000词页面模式，再整理八步Claude技能；没有排名提升实证。 **[其他 AI 逆向 · 待验证]**

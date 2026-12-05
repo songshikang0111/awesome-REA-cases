@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Tapo P110智能插座：Yiğit用Claude研究固件，因用电安全放弃刷入](../cases/yigitech-tapo-p110-claude-firmware-unflashed-attempt.md) — Yiğit在智能插座使用串中称和Claude折腾过固件，但没有加载到设备；保留未部署尝试，不认定任何新增功能或安全性。 **[其他 AI 逆向 · 待验证]**
 - [Fritzbox固件审计转述：简报称Claude Mythos等报告约5000潜在问题](../cases/fritzbox-claude-mythos-firmware-audit-briefing.md) — 德语AI简报称Fritz用Claude Mythos等检查路由器固件，发现约5000潜在漏洞、部分由FritzOS8.50修复；未取得厂商公告或漏洞验证记录。 **[其他 AI 逆向 · 待验证]**
 - [Gegam的BMW固件研究：Claude诊断与方向盘加热、车机和摄像头修改尝试](../cases/gegam-bmw-claude-firmware-diagnostics-mod-attempt.md) — Gegam称Claude正在诊断其BMW并研究固件代码以扩展方向盘加热、Android应用及360摄像头；未说明车款或给日志，目标不等于已解锁。 **[其他 AI 逆向 · 进行中]**
 - [童年第一台MP3播放器：作者正用AI制作固件模拟器](../cases/childhood-first-mp3-firmware-ai-emulator.md) — 作者称正在用AI模拟童年第一台MP3的固件；未披露机型、模型、代码或行为对照，不宣称恢复了原始源码。 **[其他 AI 逆向 · 进行中]**
