@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3407 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3411 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（650）
+- [游戏与游戏保存](categories/games.md)（651）
 - [硬件与设备互通](categories/hardware.md)（876）
-- [应用与客户端](categories/apps.md)（1391）
-- [算法与功能重建](categories/algorithms.md)（490）
+- [应用与客户端](categories/apps.md)（1393）
+- [算法与功能重建](categories/algorithms.md)（491）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [SimCity 2013大城市Mod idea：用Claude反编译，再扩展城市范围](cases/simcity-2013-claude-decompile-expanded-cities-idea.md) — 读者询问能否让Claude反编译SimCity 2013，以便改造和支持更大城市；只有明确目标与用途，未报告开工、代码或结果。 **[其他 AI 逆向 · 待验证]**
 - [IRIS Engine重建Beyond Good & Evil：早期人工逆向，后期Agent帮助恢复脚本](cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md) — ka87文档区分2015年起的格式研究、2020年前后的人工引擎逆向与后来AI脚本恢复；现代Windows／Linux运行仍为Beta，只支持GOG原版。 **[其他 AI 逆向 · 进行中]**
 - [初代Crash Bandicoot到Linux：Michal称Claude／REA复用wurlyfox反编译，而非打包PS1模拟器](cases/claude-rea-crash-bandicoot-native-linux-port.md) — Michal称Claude Code配REA、Ghidra做原生Linux移植，明确借用了wurlyfox公开反编译；未取得构建、源码差异或可玩性对照。 **[REA · 待验证]**
 - [原版Warcraft 3到Linux：Michal称Claude／REA移植后Alt+Tab不再黑贴图](cases/claude-rea-warcraft3-native-linux-port.md) — 作者为解决Proton切窗黑贴图，用自存捷克旧版让Claude Code配REA／Ghidra做Linux移植，并自称检查未套Wine；无构建或依赖审计。 **[REA · 待验证]**
@@ -1558,6 +1559,8 @@
 
 ### 应用与客户端
 
+- [自建远控替代UU：yahaa提出Tailscale与家宽IPv6的vibe方案](cases/yahaa-tailscale-ipv6-vibe-remote-desktop-alternative.md) — yahaa以避开年费与8Mbps限制为目标，提出SSH、原生硬编与加密UDP远控方案；5ms补充仅限家中同WiFi，未核端到端延迟。 **[其他 AI 逆向 · 待验证]**
+- [Go Anything：让Agent逐步改写Go，用原程序录制行为检查迁移](cases/go-anything-agent-incremental-go-behavior-migration.md) — Ram Maheshwari介绍boracomet的实验性迁移工具；文档区分AI写Go与回放检查，STATUS仍称一键流程未用真实Agent跑过，有限用例不证明全输入等价。 **[其他 AI 逆向 · 进行中]**
 - [32位旧程序加功能：Claude分析DLL加载与地址冲突，作者报告终于可用](cases/claude-unnamed-32bit-legacy-dll-address-conflict.md) — 作者请Claude扩展自用旧程序，生成DLL后经历加载失败、程序崩溃与地址冲突修复；未具名软件或公开日志。 **[其他 AI 逆向 · 待验证]**
 - [OpenSEO与SEO Party：让Agent从竞品页面、外链与AI引用反推获客打法](cases/openseo-mcp-seo-party-competitor-research.md) — 两条介绍把OpenSEO的MCP数据工具与SEO Party拆解技能接给AI；项目文档明确后者是实验性非官方技能，部分AI答案研究需付费。 **[其他 AI 逆向 · 相关项目]**
 - [Obsidian里的AGENTS.md为何没生效：Claude Code与Codex加载边界自报](cases/obsidian-agents-md-claude-codex-loading-pitfalls.md) — 作者从Obsidian指令文件使用中归纳旧Claude Code忽略、配置屏蔽及Codex超过32KiB截断；未给版本与完整实验。 **[其他 AI 逆向 · 待验证]**
@@ -1630,7 +1633,7 @@
 - [Personal Agent Playbook：比较Grok Bot、Muse、Instinct与Dots的公开架构和分发](cases/personal-agent-playbook-grok-muse-instinct-comparison.md) — 两帖推广个人Agent研究playbook，列消息分发、主动性、目标、工具沙箱与记忆；没有私有源码、实际调用轨迹或AI分析归因。 **[未确认使用 REA · 相关项目]**
 - [Dona Jefa诊所病历：用REA取回封闭系统数据的迁移idea](cases/dona-jefa-clinic-rea-patient-data-export-idea.md) — 作者因诊所病历系统高额续费考虑用Claude Max和REA取回数据；回复建议控制PC导出CSV/JSON，尚无实际导出。 **[REA · 待验证]**
 - [五秒片头教程：Codex用Rea-Video提节奏，再交Remotion重做](cases/codex-rea-video-remotion-five-second-intro-idea.md) — 教程建议从参考片生成VIDEO.md、定位鼠标点击与出字时间，再用自录屏做1920×1080五秒片头；没有实际成片。 **[其他 AI 逆向 · 待验证]**
-- [awesome-design-md：从公开CSS提设计供Agent使用，不是大厂官方规范](cases/voltagent-awesome-design-md-public-css-caveats.md) — 作者追溯VoltAgent设计文件库，指出来自可见CSS而非官方，并列字体、落地页与授权风险；库规模和条款未独立核对。 **[未确认使用 REA · 相关项目]**
+- [awesome-design-md：从公开CSS提设计供Agent使用，不是大厂官方规范](cases/voltagent-awesome-design-md-public-css-caveats.md) — 12月6日新介绍称134份设计文档；补读项目README确认该徽章及公开CSS定位，但不是逐文件审计、品牌官方规范或重建效果验证，保留字体与授权边界。 **[未确认使用 REA · 相关项目]**
 - [MacroFactor接Grok bot：营养日志互通受阻的自述](cases/macrofactor-grok-bot-mcp-integration-blocked.md) — 作者想让Grok bot读食品标签、剩余热量与上周记录，称MacroFactor无API并封禁逆向MCP服务；未成功集成。 **[未确认使用 REA · 进行中]**
 - [AIWA：从参考网站提布局与风格，改用客户品牌重建](cases/aiwa-reference-site-client-brand-rebuild.md) — AIWA推广把客户给的参考网站转为自己品牌的首稿，提布局、风格与感觉；没有输入输出对照或独立测试。 **[其他 AI 逆向 · 待验证]**
 - [国家反诈中心AI助手：逆向封装为OpenAI兼容接口的转述](cases/anti-fraud-center-assistant-openai-wrapper-report.md) — 帖子称有人把反诈App内AI助手封装成兼容API，支持流式、令牌续期和多模态；未确认源码、授权或可用性。 **[未确认使用 REA · 相关项目]**
@@ -2952,6 +2955,7 @@
 
 ### 算法与功能重建
 
+- [Strata的CUDA DFlash2：ferstar称靠AI补齐4090 D上的Qwen4推理路径](cases/strata-qwen4-4090d-ai-cuda-dflash2-support.md) — ferstar报告AI协助修改Strata底层，提交两个PR；同二进制对照外置MTP自报代码313到435 tok/s，未取得PR差异或独立跑分。 **[其他 AI 逆向 · 待验证]**
 - [网页Shader提取方案：让Agent定位Canvas、恢复Uniform依赖再移植GLSL](cases/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — 帖子给出URL到WebGL／Three.js着色器提取、反混淆与移植的四步Skill方案，但未展示具名目标、源码或对照结果。 **[其他 AI 逆向 · 待验证]**
 - [早期Bitcoin随机数再检查idea：以AI恢复XP SP2测试环境，不等于私钥破解](cases/bitcoin-xp-prng-ai-revisit-idea.md) — 读者借t4t5的历史构建环境工作，提议用AI重建测试环境、重审早期Bitcoin随机性；没有随机数缺陷或密钥恢复结果。 **[其他 AI 逆向 · 待验证]**
 - [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**

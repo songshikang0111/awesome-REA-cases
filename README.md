@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3407 cases & projects
+# 3411 cases & projects
 
-**Latest case source update:** December 6, 2026, 15:40 · **Last maintained:** December 6, 2026, 16:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 6, 2026, 19:40 · **Last maintained:** December 6, 2026, 20:10 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **650** |
+| [Games & preservation](categories/en/games.md) | **651** |
 | [Hardware & interoperability](categories/en/hardware.md) | **876** |
-| [Applications & clients](categories/en/apps.md) | **1391** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **490** |
+| [Applications & clients](categories/en/apps.md) | **1393** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **491** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

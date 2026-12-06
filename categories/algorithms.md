@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Strata的CUDA DFlash2：ferstar称靠AI补齐4090 D上的Qwen4推理路径](../cases/strata-qwen4-4090d-ai-cuda-dflash2-support.md) — ferstar报告AI协助修改Strata底层，提交两个PR；同二进制对照外置MTP自报代码313到435 tok/s，未取得PR差异或独立跑分。 **[其他 AI 逆向 · 待验证]**
 - [网页Shader提取方案：让Agent定位Canvas、恢复Uniform依赖再移植GLSL](../cases/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — 帖子给出URL到WebGL／Three.js着色器提取、反混淆与移植的四步Skill方案，但未展示具名目标、源码或对照结果。 **[其他 AI 逆向 · 待验证]**
 - [早期Bitcoin随机数再检查idea：以AI恢复XP SP2测试环境，不等于私钥破解](../cases/bitcoin-xp-prng-ai-revisit-idea.md) — 读者借t4t5的历史构建环境工作，提议用AI重建测试环境、重审早期Bitcoin随机性；没有随机数缺陷或密钥恢复结果。 **[其他 AI 逆向 · 待验证]**
 - [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](../cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**

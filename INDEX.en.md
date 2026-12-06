@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3407 entries**, organized by use case, without a Top-N or popularity threshold.
+**3411 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (650)
+- [Games and preservation](categories/en/games.md) (651)
 - [Hardware and interoperability](categories/en/hardware.md) (876)
-- [Applications and clients](categories/en/apps.md) (1391)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (490)
+- [Applications and clients](categories/en/apps.md) (1393)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (491)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [A bigger-city SimCity 2013 mod idea: decompile with Claude, then expand city space](cases/en/simcity-2013-claude-decompile-expanded-cities-idea.md) — A reader asks whether Claude could decompile SimCity 2013 for an overhaul and larger-city mods. This provides a target and use, not a reported start, code or result. **[Other AI-assisted work · Needs verification]**
 - [IRIS Engine rebuilds Beyond Good & Evil: manual engine research first, agent-assisted script recovery later](cases/en/iris-engine-beyond-good-evil-ai-script-reconstruction.md) — ka87 separates format research since 2015 and manual engine reversing around 2020 from later AI-assisted script recovery. Modern Windows/Linux support remains beta and requires the original GOG release. **[Other AI-assisted work · In progress]**
 - [Original Crash Bandicoot on Linux: Michal credits Claude/REA and wurlyfox's decompilation, not a bundled PS1 emulator](cases/en/claude-rea-crash-bandicoot-native-linux-port.md) — Michal reports a native Linux port using Claude Code, REA and Ghidra, explicitly reusing wurlyfox's public decompilation. Builds, code changes and playability comparisons were not obtained. **[REA · Needs verification]**
 - [Original Warcraft 3 on Linux: Michal reports Claude/REA porting without Alt+Tab black textures](cases/en/claude-rea-warcraft3-native-linux-port.md) — To avoid Proton's window-switching texture bug, the author reports porting an old Czech copy with Claude Code, REA and Ghidra and checking it did not bundle Wine. No build or dependency audit was obtained. **[REA · Needs verification]**
@@ -1560,6 +1561,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [A self-built alternative to UU Remote: yahaa's Tailscale and home-IPv6 vibe proposal](cases/en/yahaa-tailscale-ipv6-vibe-remote-desktop-alternative.md) — To avoid annual fees and an 8 Mbps limit, yahaa proposes SSH, native hardware encoding and encrypted UDP. A follow-up limits 5 ms to the same home Wi-Fi; end-to-end latency is unchecked. **[Other AI-assisted work · Needs verification]**
+- [Go Anything: agents incrementally port to Go while recordings check original behavior](cases/en/go-anything-agent-incremental-go-behavior-migration.md) — Ram Maheshwari introduces boracomet's experimental migration tool. Docs separate AI-written Go from replay checks; STATUS says the one-command loop has not run with a real agent. Finite cases do not prove all-input equivalence. **[Other AI-assisted work · In progress]**
 - [Extending an old 32-bit program: Claude investigates DLL loading and address conflicts](cases/en/claude-unnamed-32bit-legacy-dll-address-conflict.md) — An author asks Claude to extend a legacy program. A generated DLL initially fails to load, then crashes the host; the author reports an address-conflict fix, without identifying the software or publishing logs. **[Other AI-assisted work · Needs verification]**
 - [OpenSEO and SEO Party: agents infer acquisition tactics from competitor pages, links and AI citations](cases/en/openseo-mcp-seo-party-competitor-research.md) — Two posts connect OpenSEO's MCP data tools to SEO Party research skills. Project docs call the latter experimental and unofficial; some AI-answer research requires payment. **[Other AI-assisted work · Related project]**
 - [Why AGENTS.md may not take effect in Obsidian: reported Claude Code and Codex loading limits](cases/en/obsidian-agents-md-claude-codex-loading-pitfalls.md) — An author reports older Claude Code ignoring the file, local configurations masking it, and Codex truncation above 32 KiB. Versions and complete experiments are absent. **[Other AI-assisted work · Needs verification]**
@@ -1632,7 +1635,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Personal Agent Playbook: comparing Grok Bot, Muse, Instinct and Dots architecture and distribution](cases/en/personal-agent-playbook-grok-muse-instinct-comparison.md) — Two posts promote a personal-agent playbook covering messaging, proactivity, goals, tool sandboxes and memory. Private source, execution traces and AI-assisted analysis are not supplied. **[REA use unconfirmed · Related project]**
 - [Dona Jefa's clinic records: an idea to recover closed-system data with REA](cases/en/dona-jefa-clinic-rea-patient-data-export-idea.md) — Facing an expensive clinic-software renewal, a poster considers Claude Max and REA to recover records. A reply proposes PC-driven CSV/JSON export; no export has been demonstrated. **[REA · Needs verification]**
 - [A five-second intro recipe: Codex extracts beats with Rea-Video, then rebuilds in Remotion](cases/en/codex-rea-video-remotion-five-second-intro-idea.md) — A tutorial proposes VIDEO.md and click/title timing from reference footage, then a 1920×1080 five-second intro from one's own recording. No rendered result is supplied. **[Other AI-assisted work · Needs verification]**
-- [awesome-design-md: public-CSS design extraction for agents, not official brand specifications](cases/en/voltagent-awesome-design-md-public-css-caveats.md) — A writer traces VoltAgent's design-file library to visible CSS rather than official brand rules, flagging fonts, landing-page fit and licensing. Size and terms were not independently checked. **[REA use unconfirmed · Related project]**
+- [awesome-design-md: public-CSS design extraction for agents, not official brand specifications](cases/en/voltagent-awesome-design-md-public-css-caveats.md) — A December 6 introduction advertises 134 design documents. Project README reading confirms that badge and its public-CSS scope, not a file-by-file audit, official brand rules or reconstruction quality; font and licensing limits remain. **[REA use unconfirmed · Related project]**
 - [MacroFactor into Grok bot: a reported nutrition-log integration blocked by missing access](cases/en/macrofactor-grok-bot-mcp-integration-blocked.md) — A user wants Grok bot to read food labels, remaining calories and last week's meals, reporting no MacroFactor API and bans on reversed MCP servers. Integration has not succeeded. **[REA use unconfirmed · In progress]**
 - [AIWA: extract a reference site's layout and style, then rebuild with a client's brand](cases/en/aiwa-reference-site-client-brand-rebuild.md) — AIWA promotes turning a client-supplied site reference into a branded first draft, extracting layout, style and feel. Input/output comparisons and independent tests are absent. **[Other AI-assisted work · Needs verification]**
 - [National Anti-Fraud Center AI assistant: a reported OpenAI-compatible wrapper](cases/en/anti-fraud-center-assistant-openai-wrapper-report.md) — A post says an app's AI assistant was reversed into a compatible API with streaming, token renewal and multimodal parsing. Source, authorization and availability remain unconfirmed. **[REA use unconfirmed · Related project]**
@@ -2954,6 +2957,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Strata CUDA DFlash2: ferstar credits AI with a Qwen4 inference path on a 4090 D](cases/en/strata-qwen4-4090d-ai-cuda-dflash2-support.md) — ferstar reports AI-assisted Strata changes and two PRs. A same-binary comparison with external MTP reportedly raises code throughput from 313 to 435 tok/s; PR diffs and independent benchmarks were not obtained. **[Other AI-assisted work · Needs verification]**
 - [A web-shader extraction idea: agents locate canvases, recover uniform dependencies and port GLSL](cases/en/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — A post outlines a four-step skill for extracting, deobfuscating and porting WebGL/Three.js shaders from URLs, but supplies no named target, code or comparison results. **[Other AI-assisted work · Needs verification]**
 - [Revisiting early Bitcoin randomness: an AI-assisted XP SP2 test-environment idea, not private-key recovery](cases/en/bitcoin-xp-prng-ai-revisit-idea.md) — A reader cites t4t5's build archaeology to propose AI-assisted reconstruction of historical test environments and a fresh randomness review. No PRNG flaw or recovered key is reported. **[Other AI-assisted work · Needs verification]**
 - [From 12 followers to 29.5 million views: Grok infers X distribution without reading ranking weights](cases/en/grok-x-twelve-followers-viral-distribution-inference.md) — A reply analyzes Grok's explanation of a low-follower viral example as an engagement-velocity hypothesis. A screenshot cannot establish follower-count irrelevance or privileged internal access. **[Other AI-assisted work · Needs verification]**
