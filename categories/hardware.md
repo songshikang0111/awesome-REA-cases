@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [PDP-11/44的H7140替代电源：Dave Plummer用Claude与ChatGPT重建信号和保护设计](../cases/dave-plummer-pdp1144-h7140-ai-power-supply-rebuild.md) — Dave Plummer称让Claude与ChatGPT在浏览器操作EasyEDA，设计兼容28针背板接口的替代电源；时序、保护和安装仍待实测，不是可直接照做的安全方案。 **[其他 AI 逆向 · 进行中]**
+- [Ubuntu升级后手机断网：作者称Claude猜中iwlwifi持续2.4GHz扫描行为](../cases/claude-ubuntu-iwlwifi-24ghz-scan-diagnosis.md) — 波斯语帖报告笔记本开机时手机没网，归因升级后的Intel驱动或固件不断扫描；Claude首次猜中为作者自述，没有抓包、版本或修复对照。 **[其他 AI 逆向 · 待验证]**
 - [Watchy电子墨水表：作者用Codex修改C++固件与自制表盘](../cases/watchy-codex-custom-cpp-watch-faces.md) — 现成方案不合需求，作者买开源Watchy，让Codex协助修改固件与表盘；未披露具体显示功能或代码。 **[其他 AI 逆向 · 待验证]**
 - [给Claude一双硬件手：NetBurner／Efinix MCP台架，作者报告烧写与双串口验证](../cases/netburner-efinix-mcp-claude-embedded-io-bench.md) — 16路IO经FPGA交叉开关接串口、CAN、I2C与SWD，供Agent做硬件研究；作者报告Claude操作MSPM0C1104，众筹与开源仍是计划。 **[其他 AI 逆向 · 进行中]**
 - [THEIA把旧工程图重建成原生CAD：近70%首轮尺寸通过是企业转述](../cases/sp3d-theia-engineering-drawings-native-cad-reconstruction.md) — 帖子介绍SP3D从纸质、扫描或手绘技术图重建SolidWorks／Siemens NX可编辑模型，面向备件与后续尺寸修改；无测试样本。 **[其他 AI 逆向 · 待验证]**
@@ -236,7 +238,7 @@
 - [遥控越野车照片到3D装配：OpenAI重建模型、动画与零件目录的二手报告](../cases/openai-rc-offroad-car-photo-manual-3d-reconstruction-report.md) — 帖子称OpenAI仅据公开照片和说明书生成遥控越野车3D模型、内部结构、装配动画及零件目录；车型、模型与尺寸精度未知，不能推成可制造零件。 **[其他 AI 逆向 · 待验证]**
 - [Darmoshark TOP75接Mac：AI辅助研究Windows工具，再以IOKit验证蓝牙命令](../cases/darmoshark-top75-macos-ai-protocol-report.md) — Bedirhan称借AI研究Windows工具，以IOKit测试TOP75；固定文档记录USB／蓝牙命令、写后读回和回退，也保留宏写入重枚举、GIF未实机确认等限制。 **[其他 AI 逆向 · 待验证]**
 - [二手Echo 2刷LibreEcho：Roman报告本地模型选择与SSH，Codex连接仍失败](../cases/rzykov-libreecho-echo2-local-assistant-report.md) — Roman Zykov拆开二手Echo 2焊USB、刷LibreEcho，报告SSH可用、Codex连接失败；固定文档确认既有解锁研究与本地语音／可选LLM路线，不证明AI发现漏洞。 **[未确认使用 REA · 相关项目]**
-- [三菱设备本地接HA：j2rs称Claude给出ESP32采购清单、固件与集成](../cases/j2rs-mitsubishi-claude-atom-lite-home-assistant-report.md) — j2rs称Mitsubishi设备可用Atom Lite／ESP32与一欧元线材本地控制，Claude提供清单、固件和Home Assistant集成；未见型号、协议分析或实机日志。 **[其他 AI 逆向 · 待验证]**
+- [三菱设备本地接HA：j2rs的Claude清单与Oliver的ESPHome适配计划](../cases/j2rs-mitsubishi-claude-atom-lite-home-assistant-report.md) — 保留j2rs归功Claude的Atom Lite／ESP32本地控制报告；另一作者Oliver用已有逆向串口协议与AI适配ESPHome，拟经HA接Apple Home，尚待测试。 **[其他 AI 逆向 · 待验证]**
 - [ProcReverser：以执行反馈推进处理器黑箱微架构研究的多Agent项目介绍](../cases/procreverser-multi-agent-microarchitecture-research-report.md) — ProcReverser以多Agent与执行反馈研究处理器黑箱微架构；11月19日目录帖补上完整题名、漏洞分析用途及七位作者，论文与实验仍未核验。 **[其他 AI 逆向 · 待验证]**
 - [CMP 170HX解锁转述：Pico 2控制稳压芯片，AI编写不可逆配置脚本](../cases/cmp170hx-pico2-ai-configuration-script-report.md) — 天宫打工人转述玩家以Pico 2和四线连接研究CMP 170HX，AI编写一次性配置脚本，报告识别80GB和126组计算单元；未核源码、样卡或性能，不等于完整A100。 **[其他 AI 逆向 · 待验证]**
 - [31张SEM照片重建流片形貌：CosmosMind硅光工艺反馈的报道](../cases/cosmosmind-sem-chip-as-built-geometry-reconstruction-report.md) — 署名编辑李希的报道说CosmosMind系统从31张电镜照片提取刻蚀边缘、重建三维形貌并校准35B工艺模型；这是制造实物到数字几何的重建自述，未审照片或量测。 **[其他 AI 逆向 · 待验证]**
@@ -247,7 +249,7 @@
 - [Bugatti Jacqueline水壶接Home Assistant：Inna提出蓝牙研究，也质疑必要性](../cases/inna-bugatti-jacqueline-ble-home-assistant-idea.md) — Inna Babicka在AI家居自动化讨论中想到研究自有水壶蓝牙，经ESP32或自定义集成接Home Assistant，但已有定时器让她质疑用途；尚未实施。 **[未确认使用 REA · 待验证]**
 - [假Kingston NV3的身份检查：Claude先误判，再查控制器与固件的转述](../cases/fake-kingston-nv3-ssd-claude-controller-identity-report.md) — Vaibhav Sisinty转述Reddit用户：Claude Code多次误判硬件坏，经人质疑后查Windows设备身份，发现Realtek控制器与固件不符，标4TB盘据称约256GB。 **[其他 AI 逆向 · 待验证]**
 - [ClaudeWatch腕上审批：darkzodchi报告Apple Watch与Mac Agent桥接](../cases/claudewatch-fable-apple-watch-agent-bridge-report.md) — ClaudeWatch通过Bonjour、Node桥和Claude Code hooks做腕上终端、审批和语音；新转述补SSE与暂停等待决定，不证明表上推理或watchOS逆向，配对安全未审。 **[未确认使用 REA · 待验证]**
-- [usb-rea：为依赖专用App的USB设备制作驱动的工具报道](../cases/usb-rea-vendor-app-usb-driver-tool-report.md) — usb-rea以确定性抓包分析配MCP让Agent研究USB设备；新转述署名Emir Mrkaljević，称Kraken风扇命令字节匹配并标alpha，未取得原始验证或硬件回读。 **[未确认使用 REA · 相关项目]**
+- [usb-rea：为依赖专用App的USB设备制作驱动的工具报道](../cases/usb-rea-vendor-app-usb-driver-tool-report.md) — usb-rea以确定性抓包分析配MCP研究USB设备；新转述将验证限定为主要已知协议及一份用户真实抓包，Kraken命令字节匹配不等于完整Linux驱动已验收。 **[未确认使用 REA · 相关项目]**
 - [改装Meta眼镜重新导出照片：Marouane用Codex接入Sol与Darija语音](../cases/marouane-meta-glasses-codex-export-darija-report.md) — Marouane称拒绝更新使改装Meta眼镜面临停用，借Codex恢复照片／视频导出，加入GPT-6.1 Sol与摩洛哥Darija语音；代码与设备未核，关闭录像灯的改装不作推广。 **[其他 AI 逆向 · 待验证]**
 - [Seestar S50望远镜：Rafael称Opus 4.8在40分钟后给出固件与功能发现](../cases/rafael-seestar-s50-opus-firmware-analysis-report.md) — Rafael Silva称让Claude Opus 4.8研究Seestar S50，40分钟后得到root shell、固件转储与55项App没公开的功能；没有日志、功能列表或独立设备验证。 **[其他 AI 逆向 · 待验证]**
 - [Forescout检查十套TCP/IP栈：Claude漏洞报告仍需人工复核，也会漏报](../cases/forescout-claude-ten-tcpip-stacks-vulnerability-study-report.md) — Andrej Drats转述Forescout用Claude检查十套网络栈：362项原始发现经人工核为99个bug、66个新发现；82个已知bug只找回33个。停产AP固件还报告七项问题，未读原研究或复现。 **[其他 AI 逆向 · 待验证]**

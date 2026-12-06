@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Tony Hawk 1反编译移植：TrekkiesUnite118称用Claude制作，展示真机录制](../cases/tony-hawk1-claude-decompilation-hardware-port.md) — 作者分享用Claude进行的Tony Hawk 1反编译项目移植，标WIP并称视频来自真机；没有平台、代码版本或完整通关验证。 **[其他 AI 逆向 · 进行中]**
 - [GTA VI CNF的DLSS 5提案：把Vulkan重实现转DX12并训练自定义渲染模型](../cases/gta6-cnf-dlss5-neural-rendering-integration-proposal.md) — malexc_ai转述Frazer招募开发者，把开源DLSS 5神经渲染重实现集成所谓GTA VI PC CNF构建；帖子明确不是已工作的实现，AI开发贡献未说明。 **[未确认使用 REA · 待验证]**
 - [SimCity 2013大城市Mod idea：用Claude反编译，再扩展城市范围](../cases/simcity-2013-claude-decompile-expanded-cities-idea.md) — 读者询问能否让Claude反编译SimCity 2013，以便改造和支持更大城市；只有明确目标与用途，未报告开工、代码或结果。 **[其他 AI 逆向 · 待验证]**
 - [IRIS Engine重建Beyond Good & Evil：早期人工逆向，后期Agent帮助恢复脚本](../cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md) — ka87文档区分2015年起的格式研究、2020年前后的人工引擎逆向与后来AI脚本恢复；现代Windows／Linux运行仍为Beta，只支持GOG原版。 **[其他 AI 逆向 · 进行中]**
@@ -98,7 +99,7 @@
 - [Capcom vs. SNK 2：Claude辅助三版本反编译，字节匹配与跨平台移植分开看](../cases/cvs2-naomi-dc-claude-decompilation-native-ports.md) — gibletto公开文档披露Claude参与，将CvS2三版SH-4程序重写为C／汇编，报告字节匹配并提供五平台移植；游戏数据、SDK复用与移植缺口仍保留。 **[其他 AI 逆向 · 待验证]**
 - [Sonic Adventure 2：Andrew Omori转述多Agent反编译与现代化](../cases/andrew-omori-sonic-adventure2-agent-decompilation-report.md) — Andrew Omori称协调Agent群反编译Sonic Adventure 2，100%恢复并现代化；没有项目、平台版本、源码或匹配报告。 **[其他 AI 逆向 · 待验证]**
 - [GTA6 PC内存占用：Satwik建议Claude研究Xbox资源与着色器优化](../cases/satwik-gta6-xbox-claude-memory-optimization-idea.md) — Satwik Hegde建议先稳定GTA6 PC项目，再让Claude研究Xbox优化来减少资源／着色器内存；并承认资产本身体积可能限制收益，尚未实施。 **[其他 AI 逆向 · 待验证]**
-- [游戏逆向别猜偏移：Neon长提示词与Claude三种加载入口](../cases/neon-claude-game-reversing-ground-truth-prompt.md) — 游戏逆向提示词要求实测偏移、引擎分流及编译／真机检查；新评论指出角色冲突和无工具时的保证不可信，未验证jailbreak效果。 **[其他 AI 逆向 · 相关项目]**
+- [游戏逆向别猜偏移：Neon长提示词与Claude三种加载入口](../cases/neon-claude-game-reversing-ground-truth-prompt.md) — 保留要求实测偏移与编译／真机分离的Neon／Claude提示词及角色冲突批评；新介绍给出Google/Gemini-4-Neon.md入口，但不保证绕过安全，也未证明模板相同。 **[其他 AI 逆向 · 相关项目]**
 - [从GBA合成引擎恢复MIDI：Werewolf Freak的AI辅助研究自述](../cases/werewolf-gba-krawell-ai-midi-recovery-report.md) — Werewolf Freak称AI帮助从GBA游戏的krawell合成引擎反编译MIDI，同时提到自己做N64重编译；游戏、模型、文件和对照未给。 **[其他 AI 逆向 · 待验证]**
 - [Belobug的GTA6 PC画面：Martin转述Claude Code与Gemini参与兼容研究](../cases/belobug-gta6-claude-gemini-pc-runtime-report.md) — Martin称Belobug借Claude Code和Gemini让Xbox版GTA6在PC显示世界、车辆与行人；未取得README、仓库或运行记录，不认证可玩性。 **[其他 AI 逆向 · 待验证]**
 - [只给交互直播画面也能重建？Darkside提出REA式MCP游戏复建idea](../cases/darkside-streamed-game-ai-mcp-reconstruction-idea.md) — Darkside建议用AI从游戏流画面重建游戏，再用类似REA的MCP支持；作者承认可能消耗大量Token，没有实施。 **[REA · 待验证]**
