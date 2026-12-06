@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [32位旧程序加功能：Claude分析DLL加载与地址冲突，作者报告终于可用](../cases/claude-unnamed-32bit-legacy-dll-address-conflict.md) — 作者请Claude扩展自用旧程序，生成DLL后经历加载失败、程序崩溃与地址冲突修复；未具名软件或公开日志。 **[其他 AI 逆向 · 待验证]**
+- [OpenSEO与SEO Party：让Agent从竞品页面、外链与AI引用反推获客打法](../cases/openseo-mcp-seo-party-competitor-research.md) — 两条介绍把OpenSEO的MCP数据工具与SEO Party拆解技能接给AI；项目文档明确后者是实验性非官方技能，部分AI答案研究需付费。 **[其他 AI 逆向 · 相关项目]**
+- [Obsidian里的AGENTS.md为何没生效：Claude Code与Codex加载边界自报](../cases/obsidian-agents-md-claude-codex-loading-pitfalls.md) — 作者从Obsidian指令文件使用中归纳旧Claude Code忽略、配置屏蔽及Codex超过32KiB截断；未给版本与完整实验。 **[其他 AI 逆向 · 待验证]**
+- [RevEng.AI创始人访谈线索：以基础模型分析二进制与软件供应链](../cases/reveng-ai-binary-supply-chain-security-founder-interview.md) — 访谈简介点名RevEng.AI与James Patrick-Evans，描述用基础AI模型检查二进制、检测恶意软件；未提供具体样本或评测。 **[其他 AI 逆向 · 相关项目]**
+- [Android模拟器相关逆向交接：作者称GPT跳过，Gemini解决](../cases/android-emulator-reversing-gpt-gemini-handoff-report.md) — 回复者回忆上周的Android模拟器相关逆向受阻后转Gemini，未说明目标版本、所需功能或解决产物。 **[其他 AI 逆向 · 待验证]**
 - [Claude Code桌面端重建：作者指导Opus团队写Swift界面与Rust常驻层，沿用官方CLI](../cases/claude-desktop-swift-rust-opus-native-rebuild.md) — 作者称逆向桌面App后用Swift与Rust重做，保留官方CLI会话和71工具，体积76MB对712MB、3600会话检索15ms均是自报。 **[其他 AI 逆向 · 待验证]**
 - [未具名大型电商APP：作者称AI一周恢复签名算法并发现归一化鉴权问题](../cases/unnamed-commerce-app-ai-signature-normalization-audit.md) — 作者自述静态与动态分析、接口和签名研究后恢复算法并绕过鉴权；未给目标、授权、漏洞编号或请求证据，不接受全网普遍漏洞的外推。 **[其他 AI 逆向 · 待验证]**
 - [每天听本书的本地替代：作者称Agent把其所称得道App重建成个性化听书skill](../cases/dedao-daily-book-agent-local-listening-skill.md) — 作者称Agent逆向每天听本书功能，加找书、归纳和喜好声音，每天把结果发手机；未说明接口、代码、内容或声音授权。 **[其他 AI 逆向 · 待验证]**

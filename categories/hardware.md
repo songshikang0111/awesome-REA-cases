@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Watchy电子墨水表：作者用Codex修改C++固件与自制表盘](../cases/watchy-codex-custom-cpp-watch-faces.md) — 现成方案不合需求，作者买开源Watchy，让Codex协助修改固件与表盘；未披露具体显示功能或代码。 **[其他 AI 逆向 · 待验证]**
+- [给Claude一双硬件手：NetBurner／Efinix MCP台架，作者报告烧写与双串口验证](../cases/netburner-efinix-mcp-claude-embedded-io-bench.md) — 16路IO经FPGA交叉开关接串口、CAN、I2C与SWD，供Agent做硬件研究；作者报告Claude操作MSPM0C1104，众筹与开源仍是计划。 **[其他 AI 逆向 · 进行中]**
+- [THEIA把旧工程图重建成原生CAD：近70%首轮尺寸通过是企业转述](../cases/sp3d-theia-engineering-drawings-native-cad-reconstruction.md) — 帖子介绍SP3D从纸质、扫描或手绘技术图重建SolidWorks／Siemens NX可编辑模型，面向备件与后续尺寸修改；无测试样本。 **[其他 AI 逆向 · 待验证]**
+- [安卓外接ToF房间重建：Claude写VL53L5CX固件与ARCore网格流程的转述](../cases/claude-vl53l5cx-android-arcore-room-mesh-report.md) — 帖子用约15美元ToF传感器加USB主控，描述8×8深度帧、Kotlin预览与ARCore融合导出OBJ；不是苹果LiDAR等价或精度验证。 **[其他 AI 逆向 · 待验证]**
 - [智能相框去云尝试：作者研究父亲收到的设备，Claude被安全分类器阻止](../cases/smart-picture-frame-claude-cloud-privacy-refusal.md) — 为避免把所有照片上传陌生云端，作者着手逆向AI相框并求助Claude，但报告模型拒绝；未给品牌、协议或离线成果。 **[其他 AI 逆向 · 待验证]**
 - [改造RTX3050的功耗通道阈值：转述SkatterBencher用Claude诊断，提分伴随失败与重启](../cases/skatterbencher-rtx3050-claude-power-channel-threshold.md) — 二手报告称Claude Code辅助追到37.5W通道阈值，45W跑分4408到5055，50W仅四次两次完成；不是原厂卡纯软件提速或长期安全证明。 **[其他 AI 逆向 · 分析测试]**
 - [NuPhy键盘自定义固件失败：作者称Claude把设备弄成砖](../cases/nuphy-keyboard-claude-custom-firmware-brick.md) — 作者报告为NuPhy键盘构建自定义固件时设备变砖，并归因Claude；没有型号、固件、刷写日志或恢复情况。 **[其他 AI 逆向 · 待验证]**

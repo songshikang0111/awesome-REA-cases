@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3396 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3407 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（649）
-- [硬件与设备互通](categories/hardware.md)（872）
-- [应用与客户端](categories/apps.md)（1386）
-- [算法与功能重建](categories/algorithms.md)（489）
+- [游戏与游戏保存](categories/games.md)（650）
+- [硬件与设备互通](categories/hardware.md)（876）
+- [应用与客户端](categories/apps.md)（1391）
+- [算法与功能重建](categories/algorithms.md)（490）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [IRIS Engine重建Beyond Good & Evil：早期人工逆向，后期Agent帮助恢复脚本](cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md) — ka87文档区分2015年起的格式研究、2020年前后的人工引擎逆向与后来AI脚本恢复；现代Windows／Linux运行仍为Beta，只支持GOG原版。 **[其他 AI 逆向 · 进行中]**
 - [初代Crash Bandicoot到Linux：Michal称Claude／REA复用wurlyfox反编译，而非打包PS1模拟器](cases/claude-rea-crash-bandicoot-native-linux-port.md) — Michal称Claude Code配REA、Ghidra做原生Linux移植，明确借用了wurlyfox公开反编译；未取得构建、源码差异或可玩性对照。 **[REA · 待验证]**
 - [原版Warcraft 3到Linux：Michal称Claude／REA移植后Alt+Tab不再黑贴图](cases/claude-rea-warcraft3-native-linux-port.md) — 作者为解决Proton切窗黑贴图，用自存捷克旧版让Claude Code配REA／Ghidra做Linux移植，并自称检查未套Wine；无构建或依赖审计。 **[REA · 待验证]**
 - [Sid Meier's Alpha Centauri到Linux：Michal的Claude／REA移植自述，细节尚少](cases/claude-rea-alpha-centauri-native-linux-port.md) — Michal将Alpha Centauri列为Claude Code配REA、Ghidra完成原生Linux移植的三个游戏之一；没有此目标的实现或测试细节。 **[REA · 待验证]**
@@ -678,6 +679,10 @@
 
 ### 硬件与设备互通
 
+- [Watchy电子墨水表：作者用Codex修改C++固件与自制表盘](cases/watchy-codex-custom-cpp-watch-faces.md) — 现成方案不合需求，作者买开源Watchy，让Codex协助修改固件与表盘；未披露具体显示功能或代码。 **[其他 AI 逆向 · 待验证]**
+- [给Claude一双硬件手：NetBurner／Efinix MCP台架，作者报告烧写与双串口验证](cases/netburner-efinix-mcp-claude-embedded-io-bench.md) — 16路IO经FPGA交叉开关接串口、CAN、I2C与SWD，供Agent做硬件研究；作者报告Claude操作MSPM0C1104，众筹与开源仍是计划。 **[其他 AI 逆向 · 进行中]**
+- [THEIA把旧工程图重建成原生CAD：近70%首轮尺寸通过是企业转述](cases/sp3d-theia-engineering-drawings-native-cad-reconstruction.md) — 帖子介绍SP3D从纸质、扫描或手绘技术图重建SolidWorks／Siemens NX可编辑模型，面向备件与后续尺寸修改；无测试样本。 **[其他 AI 逆向 · 待验证]**
+- [安卓外接ToF房间重建：Claude写VL53L5CX固件与ARCore网格流程的转述](cases/claude-vl53l5cx-android-arcore-room-mesh-report.md) — 帖子用约15美元ToF传感器加USB主控，描述8×8深度帧、Kotlin预览与ARCore融合导出OBJ；不是苹果LiDAR等价或精度验证。 **[其他 AI 逆向 · 待验证]**
 - [智能相框去云尝试：作者研究父亲收到的设备，Claude被安全分类器阻止](cases/smart-picture-frame-claude-cloud-privacy-refusal.md) — 为避免把所有照片上传陌生云端，作者着手逆向AI相框并求助Claude，但报告模型拒绝；未给品牌、协议或离线成果。 **[其他 AI 逆向 · 待验证]**
 - [改造RTX3050的功耗通道阈值：转述SkatterBencher用Claude诊断，提分伴随失败与重启](cases/skatterbencher-rtx3050-claude-power-channel-threshold.md) — 二手报告称Claude Code辅助追到37.5W通道阈值，45W跑分4408到5055，50W仅四次两次完成；不是原厂卡纯软件提速或长期安全证明。 **[其他 AI 逆向 · 分析测试]**
 - [NuPhy键盘自定义固件失败：作者称Claude把设备弄成砖](cases/nuphy-keyboard-claude-custom-firmware-brick.md) — 作者报告为NuPhy键盘构建自定义固件时设备变砖，并归因Claude；没有型号、固件、刷写日志或恢复情况。 **[其他 AI 逆向 · 待验证]**
@@ -1553,6 +1558,11 @@
 
 ### 应用与客户端
 
+- [32位旧程序加功能：Claude分析DLL加载与地址冲突，作者报告终于可用](cases/claude-unnamed-32bit-legacy-dll-address-conflict.md) — 作者请Claude扩展自用旧程序，生成DLL后经历加载失败、程序崩溃与地址冲突修复；未具名软件或公开日志。 **[其他 AI 逆向 · 待验证]**
+- [OpenSEO与SEO Party：让Agent从竞品页面、外链与AI引用反推获客打法](cases/openseo-mcp-seo-party-competitor-research.md) — 两条介绍把OpenSEO的MCP数据工具与SEO Party拆解技能接给AI；项目文档明确后者是实验性非官方技能，部分AI答案研究需付费。 **[其他 AI 逆向 · 相关项目]**
+- [Obsidian里的AGENTS.md为何没生效：Claude Code与Codex加载边界自报](cases/obsidian-agents-md-claude-codex-loading-pitfalls.md) — 作者从Obsidian指令文件使用中归纳旧Claude Code忽略、配置屏蔽及Codex超过32KiB截断；未给版本与完整实验。 **[其他 AI 逆向 · 待验证]**
+- [RevEng.AI创始人访谈线索：以基础模型分析二进制与软件供应链](cases/reveng-ai-binary-supply-chain-security-founder-interview.md) — 访谈简介点名RevEng.AI与James Patrick-Evans，描述用基础AI模型检查二进制、检测恶意软件；未提供具体样本或评测。 **[其他 AI 逆向 · 相关项目]**
+- [Android模拟器相关逆向交接：作者称GPT跳过，Gemini解决](cases/android-emulator-reversing-gpt-gemini-handoff-report.md) — 回复者回忆上周的Android模拟器相关逆向受阻后转Gemini，未说明目标版本、所需功能或解决产物。 **[其他 AI 逆向 · 待验证]**
 - [Claude Code桌面端重建：作者指导Opus团队写Swift界面与Rust常驻层，沿用官方CLI](cases/claude-desktop-swift-rust-opus-native-rebuild.md) — 作者称逆向桌面App后用Swift与Rust重做，保留官方CLI会话和71工具，体积76MB对712MB、3600会话检索15ms均是自报。 **[其他 AI 逆向 · 待验证]**
 - [未具名大型电商APP：作者称AI一周恢复签名算法并发现归一化鉴权问题](cases/unnamed-commerce-app-ai-signature-normalization-audit.md) — 作者自述静态与动态分析、接口和签名研究后恢复算法并绕过鉴权；未给目标、授权、漏洞编号或请求证据，不接受全网普遍漏洞的外推。 **[其他 AI 逆向 · 待验证]**
 - [每天听本书的本地替代：作者称Agent把其所称得道App重建成个性化听书skill](cases/dedao-daily-book-agent-local-listening-skill.md) — 作者称Agent逆向每天听本书功能，加找书、归纳和喜好声音，每天把结果发手机；未说明接口、代码、内容或声音授权。 **[其他 AI 逆向 · 待验证]**
@@ -2942,13 +2952,14 @@
 
 ### 算法与功能重建
 
+- [网页Shader提取方案：让Agent定位Canvas、恢复Uniform依赖再移植GLSL](cases/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — 帖子给出URL到WebGL／Three.js着色器提取、反混淆与移植的四步Skill方案，但未展示具名目标、源码或对照结果。 **[其他 AI 逆向 · 待验证]**
 - [早期Bitcoin随机数再检查idea：以AI恢复XP SP2测试环境，不等于私钥破解](cases/bitcoin-xp-prng-ai-revisit-idea.md) — 读者借t4t5的历史构建环境工作，提议用AI重建测试环境、重审早期Bitcoin随机性；没有随机数缺陷或密钥恢复结果。 **[其他 AI 逆向 · 待验证]**
 - [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**
 - [stickstyle：用Claude与Blender重建Ricks Clips式2.5D火柴人短片的教程转述](cases/stickstyle-ricks-clips-claude-blender-style-reconstruction.md) — S1哥转述Mickey Stefani的风格套件教程：代码画人物、Blender渲染场景，配音对时后人工审预览；参考频道的3200万播放不是套件成绩。 **[其他 AI 逆向 · 待验证]**
 - [VRS视频逆向工作室：Fukuiz把rea-video拆镜、导演交付与Playwright预览接成技能](cases/fukuiz-video-reverse-studio-agent-skill.md) — Fukuiz介绍供Claude Code等使用的VRS；固定文档确认单次取片、去重联系表、rea-video分析及四种交付模式，未验证零Token浪费或视觉等价。 **[其他 AI 逆向 · 进行中]**
 - [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 中文帖子转述Anthropic比较四种逻辑漏洞发现方法，涉及Caliptra、macOS、Linux eBPF与Rust；15对1、316与127均未核原始研究和维护者记录。 **[其他 AI 逆向 · 分析测试]**
 - [PostHog获客研究：对照AI答案推荐与文档、比较页库存](cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
-- [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — 日报转述百度Unlimited-SVG把图片转成可编辑矢量结构；补读12月1日项目文档确认路线与推理示例，未运行模型或核实重绘精度。 **[其他 AI 逆向 · 相关项目]**
+- [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — Unlimited-SVG从图片重建SVG；新评论补充3.34B总参数口径与文字转路径、缺评测和部署改码限制，均未独立实测。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**
 - [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — Arjun转引DePue称数日与Agent研究模型权重的初始模式，意外发现GPU类型线索；未给模型清单、检测代码或误差，不据此认定芯片采购或出口违法。 **[其他 AI 逆向 · 待验证]**
 - [五张截图到客户风格Shorts：John Cook教程让Claude提样式表，再重画火山地图](cases/john-cook-claude-five-frame-shorts-client-style-rebuild.md) — S1哥转述Claude从参考帧提颜色、字体、字幕与运动规则，以HyperFrames重画Krakatoa短片并修边距；教程报告耗时，报价练习不等于已接单或赚到钱。 **[其他 AI 逆向 · 待验证]**
