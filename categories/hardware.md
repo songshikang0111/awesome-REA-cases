@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [智能相框去云尝试：作者研究父亲收到的设备，Claude被安全分类器阻止](../cases/smart-picture-frame-claude-cloud-privacy-refusal.md) — 为避免把所有照片上传陌生云端，作者着手逆向AI相框并求助Claude，但报告模型拒绝；未给品牌、协议或离线成果。 **[其他 AI 逆向 · 待验证]**
+- [改造RTX3050的功耗通道阈值：转述SkatterBencher用Claude诊断，提分伴随失败与重启](../cases/skatterbencher-rtx3050-claude-power-channel-threshold.md) — 二手报告称Claude Code辅助追到37.5W通道阈值，45W跑分4408到5055，50W仅四次两次完成；不是原厂卡纯软件提速或长期安全证明。 **[其他 AI 逆向 · 分析测试]**
+- [NuPhy键盘自定义固件失败：作者称Claude把设备弄成砖](../cases/nuphy-keyboard-claude-custom-firmware-brick.md) — 作者报告为NuPhy键盘构建自定义固件时设备变砖，并归因Claude；没有型号、固件、刷写日志或恢复情况。 **[其他 AI 逆向 · 待验证]**
 - [旧室外照明接入智能家居：Alex Rhea称逆向后让Claude写插件](../cases/alex-rhea-claude-legacy-outdoor-lighting-plugin.md) — Alex Rhea称为前屋主留下的照明系统做逆向并让Claude构建插件；上下文是Home Assistant接HomeKit，未公开品牌、协议或代码。 **[其他 AI 逆向 · 待验证]**
 - [旧Sony DPT-RP1变离线照片框：Strong Liu称Codex协助制作原厂系统APK](../cases/sony-dpt-rp1-codex-offline-photo-frame.md) — Strong Liu称在旧13.3英寸电子纸上安装Codex协助制作的Android 5.1应用，导出2580张灰度照片离线轮播；未报告固件或协议逆向。 **[其他 AI 逆向 · 相关项目]**
 - [DeathAdder Essential侧键修复：AK Nahin与Claude读HID与板载设置，不刷固件](../cases/aknahin-deathadder-essential-claude-onboard-button-fix.md) — AK Nahin称Claude定位Razer鼠标两侧键被板载配置禁用，通过USB控制协议重写后不需后台映射；固定文档限定1532:0098，演示GIF用假设备。 **[其他 AI 逆向 · 待验证]**

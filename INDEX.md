@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3384 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3396 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（646）
-- [硬件与设备互通](categories/hardware.md)（869）
-- [应用与客户端](categories/apps.md)（1382）
-- [算法与功能重建](categories/algorithms.md)（487）
+- [游戏与游戏保存](categories/games.md)（649）
+- [硬件与设备互通](categories/hardware.md)（872）
+- [应用与客户端](categories/apps.md)（1386）
+- [算法与功能重建](categories/algorithms.md)（489）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [初代Crash Bandicoot到Linux：Michal称Claude／REA复用wurlyfox反编译，而非打包PS1模拟器](cases/claude-rea-crash-bandicoot-native-linux-port.md) — Michal称Claude Code配REA、Ghidra做原生Linux移植，明确借用了wurlyfox公开反编译；未取得构建、源码差异或可玩性对照。 **[REA · 待验证]**
+- [原版Warcraft 3到Linux：Michal称Claude／REA移植后Alt+Tab不再黑贴图](cases/claude-rea-warcraft3-native-linux-port.md) — 作者为解决Proton切窗黑贴图，用自存捷克旧版让Claude Code配REA／Ghidra做Linux移植，并自称检查未套Wine；无构建或依赖审计。 **[REA · 待验证]**
+- [Sid Meier's Alpha Centauri到Linux：Michal的Claude／REA移植自述，细节尚少](cases/claude-rea-alpha-centauri-native-linux-port.md) — Michal将Alpha Centauri列为Claude Code配REA、Ghidra完成原生Linux移植的三个游戏之一；没有此目标的实现或测试细节。 **[REA · 待验证]**
 - [SwitchUNative：Claude辅助的Switch到Android原生移植框架转述](cases/switchunative-claude-switch-android-native-framework.md) — 介绍称aidencantcode以Peanuts Native为基础，用Claude扩展Android原生重建与Vulkan图形转换；160可玩游戏及Odin 3的60fps均为项目转述，未实测。 **[其他 AI 逆向 · 进行中]**
 - [Gran Turismo 4 ReGPU：Claude Code辅助的原生Windows beta，插帧不等于模拟加速](cases/gran-turismo4-regpu-claude-native-pc-beta.md) — 介绍称zer0ducksgiven基于gt4-decomp和ReGPU制作D3D12原生移植；120fps以上是插帧呈现，默认模拟仍60Hz，长赛事与实际兼容未独立核验。 **[其他 AI 逆向 · 进行中]**
 - [PSP Go非官方固件尝试：Astra拒绝，Gemini Neon表示愿意帮助](cases/psp-go-unofficial-firmware-astra-neon-refusal-report.md) — 作者在旧PSP Go项目中遇Astra Ultra拒绝非官方固件请求，准备转OpenCode/GLM后获Gemini 4 Neon同意；无具体功能和刷机结果。 **[其他 AI 逆向 · 进行中]**
@@ -675,6 +678,9 @@
 
 ### 硬件与设备互通
 
+- [智能相框去云尝试：作者研究父亲收到的设备，Claude被安全分类器阻止](cases/smart-picture-frame-claude-cloud-privacy-refusal.md) — 为避免把所有照片上传陌生云端，作者着手逆向AI相框并求助Claude，但报告模型拒绝；未给品牌、协议或离线成果。 **[其他 AI 逆向 · 待验证]**
+- [改造RTX3050的功耗通道阈值：转述SkatterBencher用Claude诊断，提分伴随失败与重启](cases/skatterbencher-rtx3050-claude-power-channel-threshold.md) — 二手报告称Claude Code辅助追到37.5W通道阈值，45W跑分4408到5055，50W仅四次两次完成；不是原厂卡纯软件提速或长期安全证明。 **[其他 AI 逆向 · 分析测试]**
+- [NuPhy键盘自定义固件失败：作者称Claude把设备弄成砖](cases/nuphy-keyboard-claude-custom-firmware-brick.md) — 作者报告为NuPhy键盘构建自定义固件时设备变砖，并归因Claude；没有型号、固件、刷写日志或恢复情况。 **[其他 AI 逆向 · 待验证]**
 - [旧室外照明接入智能家居：Alex Rhea称逆向后让Claude写插件](cases/alex-rhea-claude-legacy-outdoor-lighting-plugin.md) — Alex Rhea称为前屋主留下的照明系统做逆向并让Claude构建插件；上下文是Home Assistant接HomeKit，未公开品牌、协议或代码。 **[其他 AI 逆向 · 待验证]**
 - [旧Sony DPT-RP1变离线照片框：Strong Liu称Codex协助制作原厂系统APK](cases/sony-dpt-rp1-codex-offline-photo-frame.md) — Strong Liu称在旧13.3英寸电子纸上安装Codex协助制作的Android 5.1应用，导出2580张灰度照片离线轮播；未报告固件或协议逆向。 **[其他 AI 逆向 · 相关项目]**
 - [DeathAdder Essential侧键修复：AK Nahin与Claude读HID与板载设置，不刷固件](cases/aknahin-deathadder-essential-claude-onboard-button-fix.md) — AK Nahin称Claude定位Razer鼠标两侧键被板载配置禁用，通过USB控制协议重写后不需后台映射；固定文档限定1532:0098，演示GIF用假设备。 **[其他 AI 逆向 · 待验证]**
@@ -1547,6 +1553,10 @@
 
 ### 应用与客户端
 
+- [Claude Code桌面端重建：作者指导Opus团队写Swift界面与Rust常驻层，沿用官方CLI](cases/claude-desktop-swift-rust-opus-native-rebuild.md) — 作者称逆向桌面App后用Swift与Rust重做，保留官方CLI会话和71工具，体积76MB对712MB、3600会话检索15ms均是自报。 **[其他 AI 逆向 · 待验证]**
+- [未具名大型电商APP：作者称AI一周恢复签名算法并发现归一化鉴权问题](cases/unnamed-commerce-app-ai-signature-normalization-audit.md) — 作者自述静态与动态分析、接口和签名研究后恢复算法并绕过鉴权；未给目标、授权、漏洞编号或请求证据，不接受全网普遍漏洞的外推。 **[其他 AI 逆向 · 待验证]**
+- [每天听本书的本地替代：作者称Agent把其所称得道App重建成个性化听书skill](cases/dedao-daily-book-agent-local-listening-skill.md) — 作者称Agent逆向每天听本书功能，加找书、归纳和喜好声音，每天把结果发手机；未说明接口、代码、内容或声音授权。 **[其他 AI 逆向 · 待验证]**
+- [Colab上的Qwen4逆向重打包样本：7.8MB去符号二进制的dylib注入分析自述](cases/colab-qwen4-repacked-dylib-injection-analysis.md) — 作者称用Qwen4-35B-A3B Uncensored Q8_0分析95万行反汇编，一分钟内15次CLI调用恢复注入链和混淆字符串；无样本名、日志或准确率对照。 **[其他 AI 逆向 · 分析测试]**
 - [工作站已存FTP口令恢复自述：FOE称Claude找回密码，非256位加密破解证据](cases/foe-claude-workstation-saved-ftp-password-recovery-claim.md) — FOE称等待IT回复期间让Claude搜索工作站已存FTP材料并恢复密码；没有客户端、算法或日志，不能认定256位加密被破解。 **[其他 AI 逆向 · 待验证]**
 - [手机接REA沙箱：Devin Bandara介绍QuietRobotCorp远程逆向用途](cases/quietrobot-phone-rea-sandbox-access.md) — Devin Bandara称可在手机上通过QuietRobotCorp沙箱使用REA；未给配置、具体目标或隔离验证，安全属于作者宣传。 **[REA · 相关项目]**
 - [网站工具转本地Rust：Mohamed让REA分析JS与行为，再比较重建结果](cases/aivibecode-rea-web-utilities-rust-personal-rebuild.md) — Mohamed称Agent一边浏览试用网站工具，一边用REA研究JS、组件与依赖，再分清事实和推断、用Rust做个人本地版；部分功能已有初步自报，未给测试数据。 **[REA · 进行中]**
@@ -2344,7 +2354,7 @@
 - [Kensho Momentum仪表盘：Payal建议用REA／Claude Code研究替代](cases/kensho-momentum-dashboard-rea-claude-idea.md) — Payal Mantry回应付费股票研究仪表盘推广，建议用REA与Claude Code逆向；父帖可识别目标，但没有重建或数据接入结果。 **[REA · 待验证]**
 - [Elementor Pro：Aakash希望用REA做轻量快速的主题构建器](cases/elementor-pro-rea-lightweight-theme-builder-idea.md) — Aakash Kavaiya请求REA辅助的Elementor Pro替代品，保留广泛定制又更轻更快；没有实现、性能或兼容性结果。 **[REA · 待验证]**
 - [mcp-reverse现名Decompile：把二进制分析与多AI协作接到同一MCP入口](cases/mcp-reverse-multi-client-binary-analysis-orchestration.md) — mcp-reverse已更名Decompile，公开API确认为同一仓库；新介绍增加UE pak解析与常量定位用途，数量及安全边界仍未经运行审计。 **[其他 AI 逆向 · 相关项目]**
-- [SolidCraft：AI时代CAD替代品的转述，项目称依据公开文档独立设计](cases/solidcraft-ai-era-cad-alternative-report.md) — genZ_Tigers将SolidCraft与AI逆向联系；公开Rust参数化CAD提供MCP，但README说按公开文档、CAD惯例和用户反馈设计，不证明反编译Fusion或SolidWorks。 **[其他 AI 逆向 · 相关项目]**
+- [SolidCraft：公开文档式CAD重建与Claude帽架建模自述，非Fusion反编译证明](cases/solidcraft-ai-era-cad-alternative-report.md) — Rust参数化CAD称按公开文档独立设计；新用户称Claude做Skaddis洞洞板帽架并交BambuStudio，但未给打印或尺寸验证，亦不证明反编译Fusion。 **[其他 AI 逆向 · 相关项目]**
 - [Exoframe／Nova：编排REA与可替换语义助手的本地优先设计](cases/exoframe-nova-local-rea-orchestration-design.md) — Nova账号介绍Exoframe协调上下文、工具执行、持续工作与恢复，REA承担应用分析；完整本地闭环仍待集成和测试。 **[REA · 进行中]**
 - [注视加语音改软件：UltimApe提出REA辅助交互idea](cases/rea-gaze-voice-software-improvement-idea.md) — UltimApe设想接通视线检测后，由AI定位自己正在看的软件，再按口述添加改进；尚无实现或测试。 **[REA · 待验证]**
 - [PiliPala：Estelle Lee称大肥鱼加REA修复多个旧bug](cases/pilipala-rea-dafeiyu-bugfix-report.md) — Estelle Lee回复BBLL修复帖，报告自己也用“大肥鱼”与REA修好PiliPala的一批bug；无具体版本或修改记录。 **[REA · 待验证]**
@@ -2932,6 +2942,8 @@
 
 ### 算法与功能重建
 
+- [早期Bitcoin随机数再检查idea：以AI恢复XP SP2测试环境，不等于私钥破解](cases/bitcoin-xp-prng-ai-revisit-idea.md) — 读者借t4t5的历史构建环境工作，提议用AI重建测试环境、重审早期Bitcoin随机性；没有随机数缺陷或密钥恢复结果。 **[其他 AI 逆向 · 待验证]**
+- [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**
 - [stickstyle：用Claude与Blender重建Ricks Clips式2.5D火柴人短片的教程转述](cases/stickstyle-ricks-clips-claude-blender-style-reconstruction.md) — S1哥转述Mickey Stefani的风格套件教程：代码画人物、Blender渲染场景，配音对时后人工审预览；参考频道的3200万播放不是套件成绩。 **[其他 AI 逆向 · 待验证]**
 - [VRS视频逆向工作室：Fukuiz把rea-video拆镜、导演交付与Playwright预览接成技能](cases/fukuiz-video-reverse-studio-agent-skill.md) — Fukuiz介绍供Claude Code等使用的VRS；固定文档确认单次取片、去重联系表、rea-video分析及四种交付模式，未验证零Token浪费或视觉等价。 **[其他 AI 逆向 · 进行中]**
 - [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 中文帖子转述Anthropic比较四种逻辑漏洞发现方法，涉及Caliptra、macOS、Linux eBPF与Rust；15对1、316与127均未核原始研究和维护者记录。 **[其他 AI 逆向 · 分析测试]**

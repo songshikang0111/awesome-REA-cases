@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [早期Bitcoin随机数再检查idea：以AI恢复XP SP2测试环境，不等于私钥破解](../cases/bitcoin-xp-prng-ai-revisit-idea.md) — 读者借t4t5的历史构建环境工作，提议用AI重建测试环境、重审早期Bitcoin随机性；没有随机数缺陷或密钥恢复结果。 **[其他 AI 逆向 · 待验证]**
+- [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](../cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**
 - [stickstyle：用Claude与Blender重建Ricks Clips式2.5D火柴人短片的教程转述](../cases/stickstyle-ricks-clips-claude-blender-style-reconstruction.md) — S1哥转述Mickey Stefani的风格套件教程：代码画人物、Blender渲染场景，配音对时后人工审预览；参考频道的3200万播放不是套件成绩。 **[其他 AI 逆向 · 待验证]**
 - [VRS视频逆向工作室：Fukuiz把rea-video拆镜、导演交付与Playwright预览接成技能](../cases/fukuiz-video-reverse-studio-agent-skill.md) — Fukuiz介绍供Claude Code等使用的VRS；固定文档确认单次取片、去重联系表、rea-video分析及四种交付模式，未验证零Token浪费或视觉等价。 **[其他 AI 逆向 · 进行中]**
 - [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](../cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 中文帖子转述Anthropic比较四种逻辑漏洞发现方法，涉及Caliptra、macOS、Linux eBPF与Rust；15对1、316与127均未核原始研究和维护者记录。 **[其他 AI 逆向 · 分析测试]**

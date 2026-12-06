@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Claude Code桌面端重建：作者指导Opus团队写Swift界面与Rust常驻层，沿用官方CLI](../cases/claude-desktop-swift-rust-opus-native-rebuild.md) — 作者称逆向桌面App后用Swift与Rust重做，保留官方CLI会话和71工具，体积76MB对712MB、3600会话检索15ms均是自报。 **[其他 AI 逆向 · 待验证]**
+- [未具名大型电商APP：作者称AI一周恢复签名算法并发现归一化鉴权问题](../cases/unnamed-commerce-app-ai-signature-normalization-audit.md) — 作者自述静态与动态分析、接口和签名研究后恢复算法并绕过鉴权；未给目标、授权、漏洞编号或请求证据，不接受全网普遍漏洞的外推。 **[其他 AI 逆向 · 待验证]**
+- [每天听本书的本地替代：作者称Agent把其所称得道App重建成个性化听书skill](../cases/dedao-daily-book-agent-local-listening-skill.md) — 作者称Agent逆向每天听本书功能，加找书、归纳和喜好声音，每天把结果发手机；未说明接口、代码、内容或声音授权。 **[其他 AI 逆向 · 待验证]**
+- [Colab上的Qwen4逆向重打包样本：7.8MB去符号二进制的dylib注入分析自述](../cases/colab-qwen4-repacked-dylib-injection-analysis.md) — 作者称用Qwen4-35B-A3B Uncensored Q8_0分析95万行反汇编，一分钟内15次CLI调用恢复注入链和混淆字符串；无样本名、日志或准确率对照。 **[其他 AI 逆向 · 分析测试]**
 - [工作站已存FTP口令恢复自述：FOE称Claude找回密码，非256位加密破解证据](../cases/foe-claude-workstation-saved-ftp-password-recovery-claim.md) — FOE称等待IT回复期间让Claude搜索工作站已存FTP材料并恢复密码；没有客户端、算法或日志，不能认定256位加密被破解。 **[其他 AI 逆向 · 待验证]**
 - [手机接REA沙箱：Devin Bandara介绍QuietRobotCorp远程逆向用途](../cases/quietrobot-phone-rea-sandbox-access.md) — Devin Bandara称可在手机上通过QuietRobotCorp沙箱使用REA；未给配置、具体目标或隔离验证，安全属于作者宣传。 **[REA · 相关项目]**
 - [网站工具转本地Rust：Mohamed让REA分析JS与行为，再比较重建结果](../cases/aivibecode-rea-web-utilities-rust-personal-rebuild.md) — Mohamed称Agent一边浏览试用网站工具，一边用REA研究JS、组件与依赖，再分清事实和推断、用Rust做个人本地版；部分功能已有初步自报，未给测试数据。 **[REA · 进行中]**
@@ -799,7 +803,7 @@
 - [Kensho Momentum仪表盘：Payal建议用REA／Claude Code研究替代](../cases/kensho-momentum-dashboard-rea-claude-idea.md) — Payal Mantry回应付费股票研究仪表盘推广，建议用REA与Claude Code逆向；父帖可识别目标，但没有重建或数据接入结果。 **[REA · 待验证]**
 - [Elementor Pro：Aakash希望用REA做轻量快速的主题构建器](../cases/elementor-pro-rea-lightweight-theme-builder-idea.md) — Aakash Kavaiya请求REA辅助的Elementor Pro替代品，保留广泛定制又更轻更快；没有实现、性能或兼容性结果。 **[REA · 待验证]**
 - [mcp-reverse现名Decompile：把二进制分析与多AI协作接到同一MCP入口](../cases/mcp-reverse-multi-client-binary-analysis-orchestration.md) — mcp-reverse已更名Decompile，公开API确认为同一仓库；新介绍增加UE pak解析与常量定位用途，数量及安全边界仍未经运行审计。 **[其他 AI 逆向 · 相关项目]**
-- [SolidCraft：AI时代CAD替代品的转述，项目称依据公开文档独立设计](../cases/solidcraft-ai-era-cad-alternative-report.md) — genZ_Tigers将SolidCraft与AI逆向联系；公开Rust参数化CAD提供MCP，但README说按公开文档、CAD惯例和用户反馈设计，不证明反编译Fusion或SolidWorks。 **[其他 AI 逆向 · 相关项目]**
+- [SolidCraft：公开文档式CAD重建与Claude帽架建模自述，非Fusion反编译证明](../cases/solidcraft-ai-era-cad-alternative-report.md) — Rust参数化CAD称按公开文档独立设计；新用户称Claude做Skaddis洞洞板帽架并交BambuStudio，但未给打印或尺寸验证，亦不证明反编译Fusion。 **[其他 AI 逆向 · 相关项目]**
 - [Exoframe／Nova：编排REA与可替换语义助手的本地优先设计](../cases/exoframe-nova-local-rea-orchestration-design.md) — Nova账号介绍Exoframe协调上下文、工具执行、持续工作与恢复，REA承担应用分析；完整本地闭环仍待集成和测试。 **[REA · 进行中]**
 - [注视加语音改软件：UltimApe提出REA辅助交互idea](../cases/rea-gaze-voice-software-improvement-idea.md) — UltimApe设想接通视线检测后，由AI定位自己正在看的软件，再按口述添加改进；尚无实现或测试。 **[REA · 待验证]**
 - [PiliPala：Estelle Lee称大肥鱼加REA修复多个旧bug](../cases/pilipala-rea-dafeiyu-bugfix-report.md) — Estelle Lee回复BBLL修复帖，报告自己也用“大肥鱼”与REA修好PiliPala的一批bug；无具体版本或修改记录。 **[REA · 待验证]**

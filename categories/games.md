@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [初代Crash Bandicoot到Linux：Michal称Claude／REA复用wurlyfox反编译，而非打包PS1模拟器](../cases/claude-rea-crash-bandicoot-native-linux-port.md) — Michal称Claude Code配REA、Ghidra做原生Linux移植，明确借用了wurlyfox公开反编译；未取得构建、源码差异或可玩性对照。 **[REA · 待验证]**
+- [原版Warcraft 3到Linux：Michal称Claude／REA移植后Alt+Tab不再黑贴图](../cases/claude-rea-warcraft3-native-linux-port.md) — 作者为解决Proton切窗黑贴图，用自存捷克旧版让Claude Code配REA／Ghidra做Linux移植，并自称检查未套Wine；无构建或依赖审计。 **[REA · 待验证]**
+- [Sid Meier's Alpha Centauri到Linux：Michal的Claude／REA移植自述，细节尚少](../cases/claude-rea-alpha-centauri-native-linux-port.md) — Michal将Alpha Centauri列为Claude Code配REA、Ghidra完成原生Linux移植的三个游戏之一；没有此目标的实现或测试细节。 **[REA · 待验证]**
 - [SwitchUNative：Claude辅助的Switch到Android原生移植框架转述](../cases/switchunative-claude-switch-android-native-framework.md) — 介绍称aidencantcode以Peanuts Native为基础，用Claude扩展Android原生重建与Vulkan图形转换；160可玩游戏及Odin 3的60fps均为项目转述，未实测。 **[其他 AI 逆向 · 进行中]**
 - [Gran Turismo 4 ReGPU：Claude Code辅助的原生Windows beta，插帧不等于模拟加速](../cases/gran-turismo4-regpu-claude-native-pc-beta.md) — 介绍称zer0ducksgiven基于gt4-decomp和ReGPU制作D3D12原生移植；120fps以上是插帧呈现，默认模拟仍60Hz，长赛事与实际兼容未独立核验。 **[其他 AI 逆向 · 进行中]**
 - [PSP Go非官方固件尝试：Astra拒绝，Gemini Neon表示愿意帮助](../cases/psp-go-unofficial-firmware-astra-neon-refusal-report.md) — 作者在旧PSP Go项目中遇Astra Ultra拒绝非官方固件请求，准备转OpenCode/GLM后获Gemini 4 Neon同意；无具体功能和刷机结果。 **[其他 AI 逆向 · 进行中]**
