@@ -2,6 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [网易易盾脱壳自述：awe0称Gemini 4Neon配MCP与模拟器30分钟完成](../cases/awe0-gemini4neon-netease-yidun-unpacking-report.md) — awe0_io称仅提供MCP逆向工具和模拟器，Gemini在30分钟内处理易盾主业务及第三方SDK；没有目标App版本、脚本或校验记录。 **[其他 AI 逆向 · 待验证]**
+- [ZCode Link：AI辅助研究本地数据层，把桌面任务接到安卓控制台](../cases/zcode-link-ai-sqlite-android-console.md) — vgcil7称用AI初建手机控制台；项目文档说明SQLite只读会话、SSE增量、CLI接续和定时库写入，不是远程桌面，也不是所有功能均已真机验证。 **[其他 AI 逆向 · 进行中]**
+- [参考风格修照片：Agent Flow配Wispr Flow的作者使用报告](../cases/agent-flow-reference-style-photo-edit-report.md) — 作者说把风格参考与待修图片交Agent Flow，用Wispr Flow口述要求；有具体参考重建用途，但没有参数、质量对照或实际费用。 **[其他 AI 逆向 · 待验证]**
+- [AGY周额度约100美元？xiaochi用本地token字段与GPT反推计费行为](../cases/xiaochi-agy-weekly-token-budget-gpt-inference.md) — xiaochi2称四组数据接近100美元，据此推断Google AI Pro的AGY Gemini周额度；作者承认字段解析有误差，谷歌没有确认。 **[其他 AI 逆向 · 待验证]**
+- [Mutable OS的Metamorphosis：把vibe原型逆向整理为人可读重建版本](../cases/mutable-os-metamorphosis-clean-room-rebuild.md) — mutableos说此前只公开vibe-coded原型，现开始clean-room、人可读代码重建；近期重点是架构，没有完成或性能结果。 **[其他 AI 逆向 · 进行中]**
+- [参考短片到二创：Tynric的ffmpeg拆帧、六帧验片与剪辑MCP工作流](../cases/tynric-ai-ffmpeg-mcp-video-remake-workflow.md) — Tynric_carter公开五工位流程，从画面与声音证据反推分镜，再锁角色、低清试片、自动粗剪；节时70%和积分节省没有原始记录。 **[其他 AI 逆向 · 待验证]**
+- [无源码客户程序在模拟器里调试：zevorn的Agent指令流分析协作自述](../cases/zevorn-agent-emulator-binary-trace-diff-report.md) — zevorn86488回顾用IDA、GDB分析客户二进制和亿级指令tracing／diff，如今称Agent注意力与处理效率更强，人工经验仍用于解卡；没有量化对照。 **[其他 AI 逆向 · 待验证]**
+- [Gemini Task立体绘本动画skill：从实际制作经验反推纸艺、表演与验片流程](../cases/gemini-task-popup-book-animation-skill.md) — d!l3+ttant3发布popup-book-animation并称用它做了说明动画；固定文档给纸艺折页、角色锚图、Three.js与成片验片，其他运行环境未独立测试。 **[其他 AI 逆向 · 相关项目]**
 - [自建远控替代UU：yahaa提出Tailscale与家宽IPv6的vibe方案](../cases/yahaa-tailscale-ipv6-vibe-remote-desktop-alternative.md) — yahaa以避开年费与8Mbps限制为目标，提出SSH、原生硬编与加密UDP远控方案；5ms补充仅限家中同WiFi，未核端到端延迟。 **[其他 AI 逆向 · 待验证]**
 - [Go Anything：让Agent逐步改写Go，用原程序录制行为检查迁移](../cases/go-anything-agent-incremental-go-behavior-migration.md) — Ram Maheshwari介绍boracomet的实验性迁移工具；文档区分AI写Go与回放检查，STATUS仍称一键流程未用真实Agent跑过，有限用例不证明全输入等价。 **[其他 AI 逆向 · 进行中]**
 - [32位旧程序加功能：Claude分析DLL加载与地址冲突，作者报告终于可用](../cases/claude-unnamed-32bit-legacy-dll-address-conflict.md) — 作者请Claude扩展自用旧程序，生成DLL后经历加载失败、程序崩溃与地址冲突修复；未具名软件或公开日志。 **[其他 AI 逆向 · 待验证]**

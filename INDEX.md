@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3411 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3421 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（651）
+- [游戏与游戏保存](categories/games.md)（652）
 - [硬件与设备互通](categories/hardware.md)（876）
-- [应用与客户端](categories/apps.md)（1393）
-- [算法与功能重建](categories/algorithms.md)（491）
+- [应用与客户端](categories/apps.md)（1401）
+- [算法与功能重建](categories/algorithms.md)（492）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [GTA VI CNF的DLSS 5提案：把Vulkan重实现转DX12并训练自定义渲染模型](cases/gta6-cnf-dlss5-neural-rendering-integration-proposal.md) — malexc_ai转述Frazer招募开发者，把开源DLSS 5神经渲染重实现集成所谓GTA VI PC CNF构建；帖子明确不是已工作的实现，AI开发贡献未说明。 **[未确认使用 REA · 待验证]**
 - [SimCity 2013大城市Mod idea：用Claude反编译，再扩展城市范围](cases/simcity-2013-claude-decompile-expanded-cities-idea.md) — 读者询问能否让Claude反编译SimCity 2013，以便改造和支持更大城市；只有明确目标与用途，未报告开工、代码或结果。 **[其他 AI 逆向 · 待验证]**
 - [IRIS Engine重建Beyond Good & Evil：早期人工逆向，后期Agent帮助恢复脚本](cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md) — ka87文档区分2015年起的格式研究、2020年前后的人工引擎逆向与后来AI脚本恢复；现代Windows／Linux运行仍为Beta，只支持GOG原版。 **[其他 AI 逆向 · 进行中]**
 - [初代Crash Bandicoot到Linux：Michal称Claude／REA复用wurlyfox反编译，而非打包PS1模拟器](cases/claude-rea-crash-bandicoot-native-linux-port.md) — Michal称Claude Code配REA、Ghidra做原生Linux移植，明确借用了wurlyfox公开反编译；未取得构建、源码差异或可玩性对照。 **[REA · 待验证]**
@@ -1559,6 +1560,14 @@
 
 ### 应用与客户端
 
+- [网易易盾脱壳自述：awe0称Gemini 4Neon配MCP与模拟器30分钟完成](cases/awe0-gemini4neon-netease-yidun-unpacking-report.md) — awe0_io称仅提供MCP逆向工具和模拟器，Gemini在30分钟内处理易盾主业务及第三方SDK；没有目标App版本、脚本或校验记录。 **[其他 AI 逆向 · 待验证]**
+- [ZCode Link：AI辅助研究本地数据层，把桌面任务接到安卓控制台](cases/zcode-link-ai-sqlite-android-console.md) — vgcil7称用AI初建手机控制台；项目文档说明SQLite只读会话、SSE增量、CLI接续和定时库写入，不是远程桌面，也不是所有功能均已真机验证。 **[其他 AI 逆向 · 进行中]**
+- [参考风格修照片：Agent Flow配Wispr Flow的作者使用报告](cases/agent-flow-reference-style-photo-edit-report.md) — 作者说把风格参考与待修图片交Agent Flow，用Wispr Flow口述要求；有具体参考重建用途，但没有参数、质量对照或实际费用。 **[其他 AI 逆向 · 待验证]**
+- [AGY周额度约100美元？xiaochi用本地token字段与GPT反推计费行为](cases/xiaochi-agy-weekly-token-budget-gpt-inference.md) — xiaochi2称四组数据接近100美元，据此推断Google AI Pro的AGY Gemini周额度；作者承认字段解析有误差，谷歌没有确认。 **[其他 AI 逆向 · 待验证]**
+- [Mutable OS的Metamorphosis：把vibe原型逆向整理为人可读重建版本](cases/mutable-os-metamorphosis-clean-room-rebuild.md) — mutableos说此前只公开vibe-coded原型，现开始clean-room、人可读代码重建；近期重点是架构，没有完成或性能结果。 **[其他 AI 逆向 · 进行中]**
+- [参考短片到二创：Tynric的ffmpeg拆帧、六帧验片与剪辑MCP工作流](cases/tynric-ai-ffmpeg-mcp-video-remake-workflow.md) — Tynric_carter公开五工位流程，从画面与声音证据反推分镜，再锁角色、低清试片、自动粗剪；节时70%和积分节省没有原始记录。 **[其他 AI 逆向 · 待验证]**
+- [无源码客户程序在模拟器里调试：zevorn的Agent指令流分析协作自述](cases/zevorn-agent-emulator-binary-trace-diff-report.md) — zevorn86488回顾用IDA、GDB分析客户二进制和亿级指令tracing／diff，如今称Agent注意力与处理效率更强，人工经验仍用于解卡；没有量化对照。 **[其他 AI 逆向 · 待验证]**
+- [Gemini Task立体绘本动画skill：从实际制作经验反推纸艺、表演与验片流程](cases/gemini-task-popup-book-animation-skill.md) — d!l3+ttant3发布popup-book-animation并称用它做了说明动画；固定文档给纸艺折页、角色锚图、Three.js与成片验片，其他运行环境未独立测试。 **[其他 AI 逆向 · 相关项目]**
 - [自建远控替代UU：yahaa提出Tailscale与家宽IPv6的vibe方案](cases/yahaa-tailscale-ipv6-vibe-remote-desktop-alternative.md) — yahaa以避开年费与8Mbps限制为目标，提出SSH、原生硬编与加密UDP远控方案；5ms补充仅限家中同WiFi，未核端到端延迟。 **[其他 AI 逆向 · 待验证]**
 - [Go Anything：让Agent逐步改写Go，用原程序录制行为检查迁移](cases/go-anything-agent-incremental-go-behavior-migration.md) — Ram Maheshwari介绍boracomet的实验性迁移工具；文档区分AI写Go与回放检查，STATUS仍称一键流程未用真实Agent跑过，有限用例不证明全输入等价。 **[其他 AI 逆向 · 进行中]**
 - [32位旧程序加功能：Claude分析DLL加载与地址冲突，作者报告终于可用](cases/claude-unnamed-32bit-legacy-dll-address-conflict.md) — 作者请Claude扩展自用旧程序，生成DLL后经历加载失败、程序崩溃与地址冲突修复；未具名软件或公开日志。 **[其他 AI 逆向 · 待验证]**
@@ -2955,13 +2964,14 @@
 
 ### 算法与功能重建
 
+- [dartc的来由：shiweidu为缩小Dart转Node模块而AI辅助重建编译器](cases/shiweidu-dartc-ai-compiler-napi-rebuild.md) — 作者由napi加法例子6.2MiB出发，先改官方SDK裁剪，再做dartc；称历时两月并逐行审AI代码，没有可核对体积或语义回归结果。 **[其他 AI 逆向 · 进行中]**
 - [Strata的CUDA DFlash2：ferstar称靠AI补齐4090 D上的Qwen4推理路径](cases/strata-qwen4-4090d-ai-cuda-dflash2-support.md) — ferstar报告AI协助修改Strata底层，提交两个PR；同二进制对照外置MTP自报代码313到435 tok/s，未取得PR差异或独立跑分。 **[其他 AI 逆向 · 待验证]**
 - [网页Shader提取方案：让Agent定位Canvas、恢复Uniform依赖再移植GLSL](cases/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — 帖子给出URL到WebGL／Three.js着色器提取、反混淆与移植的四步Skill方案，但未展示具名目标、源码或对照结果。 **[其他 AI 逆向 · 待验证]**
 - [早期Bitcoin随机数再检查idea：以AI恢复XP SP2测试环境，不等于私钥破解](cases/bitcoin-xp-prng-ai-revisit-idea.md) — 读者借t4t5的历史构建环境工作，提议用AI重建测试环境、重审早期Bitcoin随机性；没有随机数缺陷或密钥恢复结果。 **[其他 AI 逆向 · 待验证]**
 - [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**
 - [stickstyle：用Claude与Blender重建Ricks Clips式2.5D火柴人短片的教程转述](cases/stickstyle-ricks-clips-claude-blender-style-reconstruction.md) — S1哥转述Mickey Stefani的风格套件教程：代码画人物、Blender渲染场景，配音对时后人工审预览；参考频道的3200万播放不是套件成绩。 **[其他 AI 逆向 · 待验证]**
 - [VRS视频逆向工作室：Fukuiz把rea-video拆镜、导演交付与Playwright预览接成技能](cases/fukuiz-video-reverse-studio-agent-skill.md) — Fukuiz介绍供Claude Code等使用的VRS；固定文档确认单次取片、去重联系表、rea-video分析及四种交付模式，未验证零Token浪费或视觉等价。 **[其他 AI 逆向 · 进行中]**
-- [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 中文帖子转述Anthropic比较四种逻辑漏洞发现方法，涉及Caliptra、macOS、Linux eBPF与Rust；15对1、316与127均未核原始研究和维护者记录。 **[其他 AI 逆向 · 分析测试]**
+- [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 两种语言转述Anthropic四种逻辑漏洞方法；新帖称21题盲审找到11题，提示不变量后20或21题。15对1与316／127属另一转述口径，均未核原研究。 **[其他 AI 逆向 · 分析测试]**
 - [PostHog获客研究：对照AI答案推荐与文档、比较页库存](cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
 - [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — Unlimited-SVG从图片重建SVG；新评论补充3.34B总参数口径与文字转路径、缺评测和部署改码限制，均未独立实测。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**

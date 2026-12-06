@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [GTA VI CNF的DLSS 5提案：把Vulkan重实现转DX12并训练自定义渲染模型](../cases/gta6-cnf-dlss5-neural-rendering-integration-proposal.md) — malexc_ai转述Frazer招募开发者，把开源DLSS 5神经渲染重实现集成所谓GTA VI PC CNF构建；帖子明确不是已工作的实现，AI开发贡献未说明。 **[未确认使用 REA · 待验证]**
 - [SimCity 2013大城市Mod idea：用Claude反编译，再扩展城市范围](../cases/simcity-2013-claude-decompile-expanded-cities-idea.md) — 读者询问能否让Claude反编译SimCity 2013，以便改造和支持更大城市；只有明确目标与用途，未报告开工、代码或结果。 **[其他 AI 逆向 · 待验证]**
 - [IRIS Engine重建Beyond Good & Evil：早期人工逆向，后期Agent帮助恢复脚本](../cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md) — ka87文档区分2015年起的格式研究、2020年前后的人工引擎逆向与后来AI脚本恢复；现代Windows／Linux运行仍为Beta，只支持GOG原版。 **[其他 AI 逆向 · 进行中]**
 - [初代Crash Bandicoot到Linux：Michal称Claude／REA复用wurlyfox反编译，而非打包PS1模拟器](../cases/claude-rea-crash-bandicoot-native-linux-port.md) — Michal称Claude Code配REA、Ghidra做原生Linux移植，明确借用了wurlyfox公开反编译；未取得构建、源码差异或可玩性对照。 **[REA · 待验证]**
