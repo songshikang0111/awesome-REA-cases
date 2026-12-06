@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [stickstyle：用Claude与Blender重建Ricks Clips式2.5D火柴人短片的教程转述](../cases/stickstyle-ricks-clips-claude-blender-style-reconstruction.md) — S1哥转述Mickey Stefani的风格套件教程：代码画人物、Blender渲染场景，配音对时后人工审预览；参考频道的3200万播放不是套件成绩。 **[其他 AI 逆向 · 待验证]**
+- [VRS视频逆向工作室：Fukuiz把rea-video拆镜、导演交付与Playwright预览接成技能](../cases/fukuiz-video-reverse-studio-agent-skill.md) — Fukuiz介绍供Claude Code等使用的VRS；固定文档确认单次取片、去重联系表、rea-video分析及四种交付模式，未验证零Token浪费或视觉等价。 **[其他 AI 逆向 · 进行中]**
+- [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](../cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 中文帖子转述Anthropic比较四种逻辑漏洞发现方法，涉及Caliptra、macOS、Linux eBPF与Rust；15对1、316与127均未核原始研究和维护者记录。 **[其他 AI 逆向 · 分析测试]**
 - [PostHog获客研究：对照AI答案推荐与文档、比较页库存](../cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
 - [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](../cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — 日报转述百度Unlimited-SVG把图片转成可编辑矢量结构；补读12月1日项目文档确认路线与推理示例，未运行模型或核实重绘精度。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](../cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**

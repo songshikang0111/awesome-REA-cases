@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [旧室外照明接入智能家居：Alex Rhea称逆向后让Claude写插件](../cases/alex-rhea-claude-legacy-outdoor-lighting-plugin.md) — Alex Rhea称为前屋主留下的照明系统做逆向并让Claude构建插件；上下文是Home Assistant接HomeKit，未公开品牌、协议或代码。 **[其他 AI 逆向 · 待验证]**
+- [旧Sony DPT-RP1变离线照片框：Strong Liu称Codex协助制作原厂系统APK](../cases/sony-dpt-rp1-codex-offline-photo-frame.md) — Strong Liu称在旧13.3英寸电子纸上安装Codex协助制作的Android 5.1应用，导出2580张灰度照片离线轮播；未报告固件或协议逆向。 **[其他 AI 逆向 · 相关项目]**
+- [DeathAdder Essential侧键修复：AK Nahin与Claude读HID与板载设置，不刷固件](../cases/aknahin-deathadder-essential-claude-onboard-button-fix.md) — AK Nahin称Claude定位Razer鼠标两侧键被板载配置禁用，通过USB控制协议重写后不需后台映射；固定文档限定1532:0098，演示GIF用假设备。 **[其他 AI 逆向 · 待验证]**
 - [Xbox与PS5手柄维修模拟器：Kapri称用Claude重建逐层拆解展示](../cases/kapri-claude-xbox-ps5-controller-repair-simulator.md) — Kapri介绍Claude制作的手柄内部结构与常见故障演示；没有实物拆解依据或维修验证，收录为硬件可视化相关项目。 **[其他 AI 逆向 · 相关项目]**
 - [MediaTek Vulkan驱动idea：Will Faust建议AI辅助逆向，以Asahi为类比](../cases/mediatek-vulkan-ai-reverse-driver-idea.md) — Will Faust认为足够的AI辅助逆向或可做出良好的MediaTek Vulkan驱动；未指明GPU、系统或实现，保留为具体互通idea。 **[其他 AI 逆向 · 待验证]**
 - [Mac硬件接Linux：Niklas Sheth自述逆向驱动，并比较Neon与Claude优化](../cases/niklas-sheth-mac-hardware-linux-driver-neon-claude.md) — Niklas Sheth称正做Mac硬件的逆向Linux驱动，认为Neon优化胜过Claude；没有硬件型号、源码或同条件基准。 **[其他 AI 逆向 · 进行中]**
@@ -33,7 +36,7 @@
 - [PhysDesignBench：把Agent物理设计重新构建仿真，而非只看输出图](../cases/physdesignbench-ai-engineering-reimplementation-benchmark.md) — Babak Rahmani介绍11种模型Agent设置、10项重实现与16项开放物理设计测试；作者串称最佳Astra达标19.2%，未核原始评测。 **[其他 AI 逆向 · 分析测试]**
 - [Pebble Index 01接MeDB：elsirion称Agent逆向原App，实现戒指提问与耳机回复](../cases/elsirion-pebble-index01-agent-medb-integration.md) — elsirion称刚拿到Index01，Agent已通过逆向原应用接入自建MeDB，路上用戒指说话、耳机听回复；没有协议或代码。 **[其他 AI 逆向 · 待验证]**
 - [畅呼吸旧设备兼容：锄禾哥称AI帮助App装上64位手机并升级固件](../cases/dev-china-ai-smartisan-air-app-64bit-firmware-upgrade.md) — 锄禾哥将畅呼吸App可在64位手机安装及固件5.0到6.0升级归功AI；未说明是寻找新版、改包还是重建。 **[其他 AI 逆向 · 待验证]**
-- [528KB UEFI上跑Qwen：Alexey Fateev报告RTX3090裸机SASS推理](../cases/superalesha-rtx3090-uefi-sass-qwen-inference.md) — Alexey Fateev称用汇编重建RTX3090启动、内存与推理路径，无Linux／CUDA；AI为工作负载，未确认AI辅助逆向，46%为作者对照。 **[未确认使用 REA · 相关项目]**
+- [llm.asm裸机GPU推理：Qwen4热加载自述与Linux对照跑分的边界更正](../cases/superalesha-rtx3090-uefi-sass-qwen-inference.md) — llm.asm文档报告Qwen4在RTX3090上145至150 tok/s与受限C字节码热加载；旧224.55／46.3%明确是Linux静态ELF对比，不能当裸机收益。AI辅助逆向仍未确认。 **[未确认使用 REA · 相关项目]**
 - [Apple Neural Engine的FPGA算术重建：定点累加与上限的未验证转述](../cases/apple-neural-engine-fpga-fixed-point-rebuild-report.md) — 帖子称在FPGA重现Apple神经引擎算术，乘法后转1/65536粒度再整数累加、上限32768；未给原作者与验证集，不认可完整芯片等价。 **[未确认使用 REA · 待验证]**
 - [让Claude仿真手柄固件：Cart1416的玩笑式互通idea](../cases/cart1416-claude-gamepad-firmware-emulation-idea.md) — Cart1416用“no mistake please”语气建议Claude仿真手柄固件；无型号、协议或实现，不当已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [固件隐式状态机到TLA+：让LLM恢复模型并图解线程问题的idea](../cases/llm-firmware-implicit-state-machines-tlaplus-idea.md) — 帖子建议让LLM为固件显式与隐式状态机生成TLA+及图解，用于查线程问题；没有具名固件或模型检查结果。 **[其他 AI 逆向 · 待验证]**
