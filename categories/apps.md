@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [REA接INK Studio的idea：用固定视觉风格重建逆向对象](../cases/rea-ink-studio-gaussian-splat-style-integration-idea.md) — zVooDooMedic询问REA能否对接JungleSilicon的INK Studio，把逆向对象重建为固定视觉风格；Gaussian splat能力是提问者描述，无接口或实现证据。 **[REA · 待验证]**
+- [截图到方块角色Shorts：Claude与Masonry的风格研究及分镜生成教程](../cases/masonry-claude-blocky-shorts-screenshot-workflow.md) — 中文编译帖转述Gaurav Bisen教程：从YouTube搜索页截图提炼冲突、表情与反转，再用Claude和Masonry制作原创45至60秒短片；成本、产出与政策均为教程说法。 **[其他 AI 逆向 · 待验证]**
 - [个人财务App到重建提示词：Vivek整理交易导出，用AI替代多年表格流程](../cases/vivek-personal-finance-app-reconstruction-prompt.md) — Vivek kodira称AI辅助制作财务App，再分享反推的重建提示词而非私人代码；作者报告Chrome导出方案笨拙，最终选Google与Amazon数据下载。 **[其他 AI 逆向 · 待验证]**
 - [网易易盾脱壳自述：awe0称Gemini 4Neon配MCP与模拟器30分钟完成](../cases/awe0-gemini4neon-netease-yidun-unpacking-report.md) — awe0_io称仅提供MCP逆向工具和模拟器，Gemini在30分钟内处理易盾主业务及第三方SDK；没有目标App版本、脚本或校验记录。 **[其他 AI 逆向 · 待验证]**
 - [ZCode Link：AI辅助研究本地数据层，把桌面任务接到安卓控制台](../cases/zcode-link-ai-sqlite-android-console.md) — vgcil7称用AI初建手机控制台；项目文档说明SQLite只读会话、SSE增量、CLI接续和定时库写入，不是远程桌面，也不是所有功能均已真机验证。 **[其他 AI 逆向 · 进行中]**

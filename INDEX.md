@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3425 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3430 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（653）
-- [硬件与设备互通](categories/hardware.md)（878）
-- [应用与客户端](categories/apps.md)（1402）
+- [游戏与游戏保存](categories/games.md)（655）
+- [硬件与设备互通](categories/hardware.md)（879）
+- [应用与客户端](categories/apps.md)（1404）
 - [算法与功能重建](categories/algorithms.md)（492）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Bliss SMP去付费限制idea：HotPockat认为Claude可用于反编译](cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat在批评Bliss SMP的引述帖中提出Claude反编译并移除付费限制的可能性；没有实施、具体组件、产物或授权证据。 **[其他 AI 逆向 · 待验证]**
+- [ClueFinders四年级版到PS2：Iron Sniper称用Claude反编译后移植](cases/cluefinders-fourth-grade-claude-ps2-port-report.md) — Iron Sniper回复称为娱乐，用Claude反编译ClueFinders 4th Grade，再移植PlayStation 2；没有源码、版本、视频或运行测试。 **[其他 AI 逆向 · 待验证]**
 - [Tony Hawk 1反编译移植：TrekkiesUnite118称用Claude制作，展示真机录制](cases/tony-hawk1-claude-decompilation-hardware-port.md) — 作者分享用Claude进行的Tony Hawk 1反编译项目移植，标WIP并称视频来自真机；没有平台、代码版本或完整通关验证。 **[其他 AI 逆向 · 进行中]**
 - [GTA VI CNF的DLSS 5提案：把Vulkan重实现转DX12并训练自定义渲染模型](cases/gta6-cnf-dlss5-neural-rendering-integration-proposal.md) — malexc_ai转述Frazer招募开发者，把开源DLSS 5神经渲染重实现集成所谓GTA VI PC CNF构建；帖子明确不是已工作的实现，AI开发贡献未说明。 **[未确认使用 REA · 待验证]**
 - [SimCity 2013大城市Mod idea：用Claude反编译，再扩展城市范围](cases/simcity-2013-claude-decompile-expanded-cities-idea.md) — 读者询问能否让Claude反编译SimCity 2013，以便改造和支持更大城市；只有明确目标与用途，未报告开工、代码或结果。 **[其他 AI 逆向 · 待验证]**
@@ -682,6 +684,7 @@
 
 ### 硬件与设备互通
 
+- [Stream Deck Pedal接Linux：Tom Kaminski抓USB流量，称Claude辅助实现](cases/tom-kaminski-stream-deck-pedal-linux-claude-usb.md) — 作者为在Linux使用Elgato脚踏控制器，在Windows虚拟机运行官方应用、宿主机捕获USB流量反推协议，并称Claude帮助制作实现；未取得代码或设备测试。 **[其他 AI 逆向 · 待验证]**
 - [PDP-11/44的H7140替代电源：Dave Plummer用Claude与ChatGPT重建信号和保护设计](cases/dave-plummer-pdp1144-h7140-ai-power-supply-rebuild.md) — Dave Plummer称让Claude与ChatGPT在浏览器操作EasyEDA，设计兼容28针背板接口的替代电源；时序、保护和安装仍待实测，不是可直接照做的安全方案。 **[其他 AI 逆向 · 进行中]**
 - [Ubuntu升级后手机断网：作者称Claude猜中iwlwifi持续2.4GHz扫描行为](cases/claude-ubuntu-iwlwifi-24ghz-scan-diagnosis.md) — 波斯语帖报告笔记本开机时手机没网，归因升级后的Intel驱动或固件不断扫描；Claude首次猜中为作者自述，没有抓包、版本或修复对照。 **[其他 AI 逆向 · 待验证]**
 - [Watchy电子墨水表：作者用Codex修改C++固件与自制表盘](cases/watchy-codex-custom-cpp-watch-faces.md) — 现成方案不合需求，作者买开源Watchy，让Codex协助修改固件与表盘；未披露具体显示功能或代码。 **[其他 AI 逆向 · 待验证]**
@@ -1563,6 +1566,8 @@
 
 ### 应用与客户端
 
+- [REA接INK Studio的idea：用固定视觉风格重建逆向对象](cases/rea-ink-studio-gaussian-splat-style-integration-idea.md) — zVooDooMedic询问REA能否对接JungleSilicon的INK Studio，把逆向对象重建为固定视觉风格；Gaussian splat能力是提问者描述，无接口或实现证据。 **[REA · 待验证]**
+- [截图到方块角色Shorts：Claude与Masonry的风格研究及分镜生成教程](cases/masonry-claude-blocky-shorts-screenshot-workflow.md) — 中文编译帖转述Gaurav Bisen教程：从YouTube搜索页截图提炼冲突、表情与反转，再用Claude和Masonry制作原创45至60秒短片；成本、产出与政策均为教程说法。 **[其他 AI 逆向 · 待验证]**
 - [个人财务App到重建提示词：Vivek整理交易导出，用AI替代多年表格流程](cases/vivek-personal-finance-app-reconstruction-prompt.md) — Vivek kodira称AI辅助制作财务App，再分享反推的重建提示词而非私人代码；作者报告Chrome导出方案笨拙，最终选Google与Amazon数据下载。 **[其他 AI 逆向 · 待验证]**
 - [网易易盾脱壳自述：awe0称Gemini 4Neon配MCP与模拟器30分钟完成](cases/awe0-gemini4neon-netease-yidun-unpacking-report.md) — awe0_io称仅提供MCP逆向工具和模拟器，Gemini在30分钟内处理易盾主业务及第三方SDK；没有目标App版本、脚本或校验记录。 **[其他 AI 逆向 · 待验证]**
 - [ZCode Link：AI辅助研究本地数据层，把桌面任务接到安卓控制台](cases/zcode-link-ai-sqlite-android-console.md) — vgcil7称用AI初建手机控制台；项目文档说明SQLite只读会话、SSE增量、CLI接续和定时库写入，不是远程桌面，也不是所有功能均已真机验证。 **[其他 AI 逆向 · 进行中]**
@@ -2975,7 +2980,7 @@
 - [12粉丝到2950万曝光：用Grok反推X传播事件，作者强调不是读取推荐权重](cases/grok-x-twelve-followers-viral-distribution-inference.md) — 回复者分析给Grok的低粉丝爆帖样本，归纳互动加速带动分发的假说；截图不能证明粉丝数失效或模型有X内部访问权。 **[其他 AI 逆向 · 待验证]**
 - [stickstyle：用Claude与Blender重建Ricks Clips式2.5D火柴人短片的教程转述](cases/stickstyle-ricks-clips-claude-blender-style-reconstruction.md) — S1哥转述Mickey Stefani的风格套件教程：代码画人物、Blender渲染场景，配音对时后人工审预览；参考频道的3200万播放不是套件成绩。 **[其他 AI 逆向 · 待验证]**
 - [VRS视频逆向工作室：Fukuiz把rea-video拆镜、导演交付与Playwright预览接成技能](cases/fukuiz-video-reverse-studio-agent-skill.md) — Fukuiz介绍供Claude Code等使用的VRS；固定文档确认单次取片、去重联系表、rea-video分析及四种交付模式，未验证零Token浪费或视觉等价。 **[其他 AI 逆向 · 进行中]**
-- [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 两种语言转述Anthropic四种逻辑漏洞方法；新帖称21题盲审找到11题，提示不变量后20或21题。15对1与316／127属另一转述口径，均未核原研究。 **[其他 AI 逆向 · 分析测试]**
+- [Claude Mythos逻辑漏洞研究转述：盲审代码、模型对照与四类目标的发现边界](cases/anthropic-mythos-logic-bug-code-audit-study-report.md) — 多帖转述Anthropic逻辑漏洞研究；12月7日新帖将11/21归Mythos 5、15/21归5.2，并给Caliptra TOCTOU编号CVE-2026-11835。尚未核原研究，不与提示不变量后的成绩混算。 **[其他 AI 逆向 · 分析测试]**
 - [PostHog获客研究：对照AI答案推荐与文档、比较页库存](cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
 - [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — Unlimited-SVG从图片重建SVG；新评论补充3.34B总参数口径与文字转路径、缺评测和部署改码限制，均未独立实测。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**

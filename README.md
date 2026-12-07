@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3425 cases & projects
+# 3430 cases & projects
 
-**Latest case source update:** December 7, 2026, 03:59 · **Last maintained:** December 7, 2026, 04:16 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 7, 2026, 07:29 · **Last maintained:** December 7, 2026, 08:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, make binary libraries testable, restore a mouse's missing buttons—or see where AI entered an eleven-year game-engine project. These documented methods remain useful starting points. The full index also follows hardware-replacement designs and game ports still awaiting tests. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, make binary libraries testable, restore a mouse's missing buttons—or see where AI entered an eleven-year game-engine project. These documented methods remain useful starting points. The full index also follows a new Linux foot-controller report and game-port ideas with thinner evidence. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[fast-decomp: build a decompiler for agents](cases/en/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30` author report and pinned docs — Dimitri Fourny credits weeks of **Claude work on a Rust x86-64 decompiler**. Project tests report OpenTTD exports in **6.4 seconds versus 27 minutes**, but Ghidra ran with one decompiler thread and an 8GB cap; Godot never completed. Pseudocode is not recompilable source. Methods read, not rerun. `Analysis test`
@@ -51,9 +51,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **653** |
-| [Hardware & interoperability](categories/en/hardware.md) | **878** |
-| [Applications & clients](categories/en/apps.md) | **1402** |
+| [Games & preservation](categories/en/games.md) | **655** |
+| [Hardware & interoperability](categories/en/hardware.md) | **879** |
+| [Applications & clients](categories/en/apps.md) | **1404** |
 | [Algorithms & feature recovery](categories/en/algorithms.md) | **492** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
