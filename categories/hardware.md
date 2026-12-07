@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Lawnbreak替换Rain Bird云模块：Nicholas Page与Claude抓线缆协议，保留控制器](../cases/rain-bird-claude-local-module-firmware-iphone.md) — 作者用Claude辅助硬件、抓包工具与固件，将ESP-Me3的LNK2换成本地模块；报告57条编码一致和实际开阀，也记录整流器引脚错误、仅单型号测试与App仍在审核。 **[其他 AI 逆向 · 进行中]**
+- [Sayo O3C三键工作室：usb-rea找到字段，人补16位校验和，再让Claude问、按键答](../cases/storagebits-three-key-macropad-usb-rea-checksum.md) — Francois Lesage抓WebHID并转换usbmon pcap，纠正usb-rea将校验和误当查表的推断；项目报告116帧吻合，RAM改灯、OLED与键位，再用三键和旋钮操控Claude生成应用。 **[其他 AI 逆向 · 进行中]**
+- [Robotics Lab重建八款开发板外观：Opus 5.6生成3D教学台，不是MCU仿真](../cases/robotics-lab-opus-procedural-eight-board-workbench.md) — 转述称Movez用Opus 5.6程序化生成八款真实板卡的Three.js外观与接线练习；只读参考草图、模块规则和电压检查，不是可编译固件或SPICE仿真。 **[其他 AI 逆向 · 待验证]**
 - [吸尘设备固件交给Agent：Ryan Weddle称已提取，正在拆解](../cases/ryan-weddle-vacuum-firmware-agent-analysis.md) — Ryan Weddle报告vacuum固件已经提取，Agent当晚正在分析；没有品牌、型号、提取方法或研究结论，不能确认具体工具或REA参与。 **[未确认使用 REA · 进行中]**
 - [投影仪固件任务：SyberG转述Codex停滞，Claude Code配GLM完成](../cases/syberg-projector-firmware-claude-code-glm-report.md) — SyberG转述用户在投影仪固件任务中换Claude Code和GLM后解决问题；型号、任务内容与验证缺失，同时更换客户端与模型不能隔离成功原因。 **[其他 AI 逆向 · 待验证]**
 - [Stream Deck Pedal接Linux：Tom Kaminski抓USB流量，称Claude辅助实现](../cases/tom-kaminski-stream-deck-pedal-linux-claude-usb.md) — 作者为在Linux使用Elgato脚踏控制器，在Windows虚拟机运行官方应用、宿主机捕获USB流量反推协议，并称Claude帮助制作实现；未取得代码或设备测试。 **[其他 AI 逆向 · 待验证]**

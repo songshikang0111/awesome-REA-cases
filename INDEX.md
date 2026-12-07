@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3437 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3447 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（656）
-- [硬件与设备互通](categories/hardware.md)（881）
-- [应用与客户端](categories/apps.md)（1408）
-- [算法与功能重建](categories/algorithms.md)（492）
+- [游戏与游戏保存](categories/games.md)（657）
+- [硬件与设备互通](categories/hardware.md)（884）
+- [应用与客户端](categories/apps.md)（1411）
+- [算法与功能重建](categories/algorithms.md)（495）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,8 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [Project Veronica增强PS2原生PC移植：保留社区反编译，加入画面、控制与成就选项](cases/project-veronica-code-veronica-x-enhanced-native-port.md) — 介绍帖称camybiohazard沿用aikatore移植与AshfordFamily反编译，底层项目使用AI；固定README说明原始30FPS逻辑和PS2边界仿真，不能写成AI从零恢复全游戏。 **[其他 AI 逆向 · 进行中]**
 - [DmC动画格式与Mod工具：Alyssa说明AI只做GUI和格式研究，主体仍靠人工](cases/deepgameres-dmc-animation-format-ai-mod-tool.md) — DeepGameResearch称AI制作Mod工具GUI并解出DmC动画格式；本人、朋友及多年经验承担大部分逆向，98/2只是作者概括，未核验格式或工具。 **[其他 AI 逆向 · 待验证]**
-- [Bliss SMP去付费限制idea：HotPockat认为Claude可用于反编译](cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat在批评Bliss SMP的引述帖中提出Claude反编译并移除付费限制的可能性；没有实施、具体组件、产物或授权证据。 **[其他 AI 逆向 · 待验证]**
+- [Bliss SMP插件重建idea：Wiz提出拿到文件才用AI反编译，并保留人工检查](cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat先提出Claude去付费限制，Wiz随后说明BlissSMP插件大部分人工编写、AI代码会检查，若拿到插件才用AI反编译；仍是条件性计划，无产物或授权证明。 **[其他 AI 逆向 · 待验证]**
 - [ClueFinders四年级版到PS2：Iron Sniper称用Claude反编译后移植](cases/cluefinders-fourth-grade-claude-ps2-port-report.md) — Iron Sniper回复称为娱乐，用Claude反编译ClueFinders 4th Grade，再移植PlayStation 2；没有源码、版本、视频或运行测试。 **[其他 AI 逆向 · 待验证]**
 - [Tony Hawk 1反编译移植：TrekkiesUnite118称用Claude制作，展示真机录制](cases/tony-hawk1-claude-decompilation-hardware-port.md) — 作者分享用Claude进行的Tony Hawk 1反编译项目移植，标WIP并称视频来自真机；没有平台、代码版本或完整通关验证。 **[其他 AI 逆向 · 进行中]**
 - [GTA VI CNF的DLSS 5提案：把Vulkan重实现转DX12并训练自定义渲染模型](cases/gta6-cnf-dlss5-neural-rendering-integration-proposal.md) — malexc_ai转述Frazer招募开发者，把开源DLSS 5神经渲染重实现集成所谓GTA VI PC CNF构建；帖子明确不是已工作的实现，AI开发贡献未说明。 **[未确认使用 REA · 待验证]**
@@ -685,6 +686,9 @@
 
 ### 硬件与设备互通
 
+- [Lawnbreak替换Rain Bird云模块：Nicholas Page与Claude抓线缆协议，保留控制器](cases/rain-bird-claude-local-module-firmware-iphone.md) — 作者用Claude辅助硬件、抓包工具与固件，将ESP-Me3的LNK2换成本地模块；报告57条编码一致和实际开阀，也记录整流器引脚错误、仅单型号测试与App仍在审核。 **[其他 AI 逆向 · 进行中]**
+- [Sayo O3C三键工作室：usb-rea找到字段，人补16位校验和，再让Claude问、按键答](cases/storagebits-three-key-macropad-usb-rea-checksum.md) — Francois Lesage抓WebHID并转换usbmon pcap，纠正usb-rea将校验和误当查表的推断；项目报告116帧吻合，RAM改灯、OLED与键位，再用三键和旋钮操控Claude生成应用。 **[其他 AI 逆向 · 进行中]**
+- [Robotics Lab重建八款开发板外观：Opus 5.6生成3D教学台，不是MCU仿真](cases/robotics-lab-opus-procedural-eight-board-workbench.md) — 转述称Movez用Opus 5.6程序化生成八款真实板卡的Three.js外观与接线练习；只读参考草图、模块规则和电压检查，不是可编译固件或SPICE仿真。 **[其他 AI 逆向 · 待验证]**
 - [吸尘设备固件交给Agent：Ryan Weddle称已提取，正在拆解](cases/ryan-weddle-vacuum-firmware-agent-analysis.md) — Ryan Weddle报告vacuum固件已经提取，Agent当晚正在分析；没有品牌、型号、提取方法或研究结论，不能确认具体工具或REA参与。 **[未确认使用 REA · 进行中]**
 - [投影仪固件任务：SyberG转述Codex停滞，Claude Code配GLM完成](cases/syberg-projector-firmware-claude-code-glm-report.md) — SyberG转述用户在投影仪固件任务中换Claude Code和GLM后解决问题；型号、任务内容与验证缺失，同时更换客户端与模型不能隔离成功原因。 **[其他 AI 逆向 · 待验证]**
 - [Stream Deck Pedal接Linux：Tom Kaminski抓USB流量，称Claude辅助实现](cases/tom-kaminski-stream-deck-pedal-linux-claude-usb.md) — 作者为在Linux使用Elgato脚踏控制器，在Windows虚拟机运行官方应用、宿主机捕获USB流量反推协议，并称Claude帮助制作实现；未取得代码或设备测试。 **[其他 AI 逆向 · 待验证]**
@@ -1569,6 +1573,9 @@
 
 ### 应用与客户端
 
+- [labview-mcp：把二进制VI框图交给Agent阅读、修改和运行的项目转述](cases/labview-mcp-binary-vi-ai-interface.md) — 托米Tommy介绍labview-mcp直接驱动LabVIEW，把图形程序转文字供AI理解，并生成、改动和运行VI；184星与Windows／2020以上为帖文口径，未确认具体仓库或兼容性。 **[其他 AI 逆向 · 相关项目]**
+- [话题、形式与钩子拆片：摩克莫提出rea-video接HyperFrames的重建流程](cases/rea-video-hyperframes-topic-format-hook-remake-workflow.md) — 文章把Tuan Le内容结构方法、12种开头法、rea-video镜头分析与HyperFrames渲染串成短视频改写idea；未展示输入视频、产出MP4或传播对照。 **[其他 AI 逆向 · 待验证]**
+- [从历史帖子反推表达基因：Dan Koe的Eden／Claude个人内容重建工作流转译](cases/dan-koe-eden-mcp-personal-content-pattern-workflow.md) — 老熊转译Dan Koe以访谈、跨平台高表现帖和Eden MCP建立品牌／内容基准，再用Claude或ChatGPT起草选题；没有独立收益、风格一致性或产能实验。 **[其他 AI 逆向 · 待验证]**
 - [GNOME做macOS外观：Mauricio James称Claude制作个性化界面元素](cases/maojam7-gnome-macos-style-claude-ui-elements.md) — 作者称换到原文所写Catchy OS，加GNOME做macOS式界面，并让Claude制作合口味的元素；没有说明具体控件或实现，不是完整应用逆向证明。 **[其他 AI 逆向 · 待验证]**
 - [应用连DLL一起移植Linux：LetTheBlueGetIn建议Grok接REA制作工具](cases/grok-rea-linux-app-dll-dependency-porting-idea.md) — LetTheBlueGetIn向Elon Musk提出Grok使用REA，把应用、DLL及依赖一起迁往Linux的工具idea；没有实现、目标程序或兼容性证据。 **[REA · 待验证]**
 - [小红书笔记拆解提示词：让DeepSeek、Claude或ChatGPT逐项引用可见证据](cases/xiaohongshu-visible-note-ai-teardown-prompt.md) — 杀破鸟提供七项笔记拆解提示词，以截图、链接和公开互动研究标题、封面与叙事结构，要求标缺失数据；未展示具体笔记分析或传播改进。 **[其他 AI 逆向 · 待验证]**
@@ -2980,6 +2987,9 @@
 
 ### 算法与功能重建
 
+- [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
+- [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**
+- [Colab T4上的binary_auditor.py：Yeadon称Qwen4生成ELF／Mach-O静态审计脚本](cases/yeadon-colab-qwen4-binary-auditor-generation.md) — 作者将生成二进制静态检查脚本作为Qwen4部署测试，报告1分33秒输出2897 token；未给脚本全文、真实样本执行或检测正确性。 **[其他 AI 逆向 · 待验证]**
 - [dartc的来由：shiweidu为缩小Dart转Node模块而AI辅助重建编译器](cases/shiweidu-dartc-ai-compiler-napi-rebuild.md) — 作者由napi加法例子6.2MiB出发，先改官方SDK裁剪，再做dartc；称历时两月并逐行审AI代码，没有可核对体积或语义回归结果。 **[其他 AI 逆向 · 进行中]**
 - [Strata的CUDA DFlash2：ferstar称靠AI补齐4090 D上的Qwen4推理路径](cases/strata-qwen4-4090d-ai-cuda-dflash2-support.md) — ferstar报告AI协助修改Strata底层，提交两个PR；同二进制对照外置MTP自报代码313到435 tok/s，未取得PR差异或独立跑分。 **[其他 AI 逆向 · 待验证]**
 - [网页Shader提取方案：让Agent定位Canvas、恢复Uniform依赖再移植GLSL](cases/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — 帖子给出URL到WebGL／Three.js着色器提取、反混淆与移植的四步Skill方案，但未展示具名目标、源码或对照结果。 **[其他 AI 逆向 · 待验证]**

@@ -2,8 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Project Veronica增强PS2原生PC移植：保留社区反编译，加入画面、控制与成就选项](../cases/project-veronica-code-veronica-x-enhanced-native-port.md) — 介绍帖称camybiohazard沿用aikatore移植与AshfordFamily反编译，底层项目使用AI；固定README说明原始30FPS逻辑和PS2边界仿真，不能写成AI从零恢复全游戏。 **[其他 AI 逆向 · 进行中]**
 - [DmC动画格式与Mod工具：Alyssa说明AI只做GUI和格式研究，主体仍靠人工](../cases/deepgameres-dmc-animation-format-ai-mod-tool.md) — DeepGameResearch称AI制作Mod工具GUI并解出DmC动画格式；本人、朋友及多年经验承担大部分逆向，98/2只是作者概括，未核验格式或工具。 **[其他 AI 逆向 · 待验证]**
-- [Bliss SMP去付费限制idea：HotPockat认为Claude可用于反编译](../cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat在批评Bliss SMP的引述帖中提出Claude反编译并移除付费限制的可能性；没有实施、具体组件、产物或授权证据。 **[其他 AI 逆向 · 待验证]**
+- [Bliss SMP插件重建idea：Wiz提出拿到文件才用AI反编译，并保留人工检查](../cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat先提出Claude去付费限制，Wiz随后说明BlissSMP插件大部分人工编写、AI代码会检查，若拿到插件才用AI反编译；仍是条件性计划，无产物或授权证明。 **[其他 AI 逆向 · 待验证]**
 - [ClueFinders四年级版到PS2：Iron Sniper称用Claude反编译后移植](../cases/cluefinders-fourth-grade-claude-ps2-port-report.md) — Iron Sniper回复称为娱乐，用Claude反编译ClueFinders 4th Grade，再移植PlayStation 2；没有源码、版本、视频或运行测试。 **[其他 AI 逆向 · 待验证]**
 - [Tony Hawk 1反编译移植：TrekkiesUnite118称用Claude制作，展示真机录制](../cases/tony-hawk1-claude-decompilation-hardware-port.md) — 作者分享用Claude进行的Tony Hawk 1反编译项目移植，标WIP并称视频来自真机；没有平台、代码版本或完整通关验证。 **[其他 AI 逆向 · 进行中]**
 - [GTA VI CNF的DLSS 5提案：把Vulkan重实现转DX12并训练自定义渲染模型](../cases/gta6-cnf-dlss5-neural-rendering-integration-proposal.md) — malexc_ai转述Frazer招募开发者，把开源DLSS 5神经渲染重实现集成所谓GTA VI PC CNF构建；帖子明确不是已工作的实现，AI开发贡献未说明。 **[未确认使用 REA · 待验证]**

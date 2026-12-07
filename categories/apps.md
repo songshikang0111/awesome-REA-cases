@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [labview-mcp：把二进制VI框图交给Agent阅读、修改和运行的项目转述](../cases/labview-mcp-binary-vi-ai-interface.md) — 托米Tommy介绍labview-mcp直接驱动LabVIEW，把图形程序转文字供AI理解，并生成、改动和运行VI；184星与Windows／2020以上为帖文口径，未确认具体仓库或兼容性。 **[其他 AI 逆向 · 相关项目]**
+- [话题、形式与钩子拆片：摩克莫提出rea-video接HyperFrames的重建流程](../cases/rea-video-hyperframes-topic-format-hook-remake-workflow.md) — 文章把Tuan Le内容结构方法、12种开头法、rea-video镜头分析与HyperFrames渲染串成短视频改写idea；未展示输入视频、产出MP4或传播对照。 **[其他 AI 逆向 · 待验证]**
+- [从历史帖子反推表达基因：Dan Koe的Eden／Claude个人内容重建工作流转译](../cases/dan-koe-eden-mcp-personal-content-pattern-workflow.md) — 老熊转译Dan Koe以访谈、跨平台高表现帖和Eden MCP建立品牌／内容基准，再用Claude或ChatGPT起草选题；没有独立收益、风格一致性或产能实验。 **[其他 AI 逆向 · 待验证]**
 - [GNOME做macOS外观：Mauricio James称Claude制作个性化界面元素](../cases/maojam7-gnome-macos-style-claude-ui-elements.md) — 作者称换到原文所写Catchy OS，加GNOME做macOS式界面，并让Claude制作合口味的元素；没有说明具体控件或实现，不是完整应用逆向证明。 **[其他 AI 逆向 · 待验证]**
 - [应用连DLL一起移植Linux：LetTheBlueGetIn建议Grok接REA制作工具](../cases/grok-rea-linux-app-dll-dependency-porting-idea.md) — LetTheBlueGetIn向Elon Musk提出Grok使用REA，把应用、DLL及依赖一起迁往Linux的工具idea；没有实现、目标程序或兼容性证据。 **[REA · 待验证]**
 - [小红书笔记拆解提示词：让DeepSeek、Claude或ChatGPT逐项引用可见证据](../cases/xiaohongshu-visible-note-ai-teardown-prompt.md) — 杀破鸟提供七项笔记拆解提示词，以截图、链接和公开互动研究标题、封面与叙事结构，要求标缺失数据；未展示具体笔记分析或传播改进。 **[其他 AI 逆向 · 待验证]**

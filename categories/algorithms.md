@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](../cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
+- [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](../cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**
+- [Colab T4上的binary_auditor.py：Yeadon称Qwen4生成ELF／Mach-O静态审计脚本](../cases/yeadon-colab-qwen4-binary-auditor-generation.md) — 作者将生成二进制静态检查脚本作为Qwen4部署测试，报告1分33秒输出2897 token；未给脚本全文、真实样本执行或检测正确性。 **[其他 AI 逆向 · 待验证]**
 - [dartc的来由：shiweidu为缩小Dart转Node模块而AI辅助重建编译器](../cases/shiweidu-dartc-ai-compiler-napi-rebuild.md) — 作者由napi加法例子6.2MiB出发，先改官方SDK裁剪，再做dartc；称历时两月并逐行审AI代码，没有可核对体积或语义回归结果。 **[其他 AI 逆向 · 进行中]**
 - [Strata的CUDA DFlash2：ferstar称靠AI补齐4090 D上的Qwen4推理路径](../cases/strata-qwen4-4090d-ai-cuda-dflash2-support.md) — ferstar报告AI协助修改Strata底层，提交两个PR；同二进制对照外置MTP自报代码313到435 tok/s，未取得PR差异或独立跑分。 **[其他 AI 逆向 · 待验证]**
 - [网页Shader提取方案：让Agent定位Canvas、恢复Uniform依赖再移植GLSL](../cases/webgl-glsl-agent-skill-extract-deobfuscate-port-idea.md) — 帖子给出URL到WebGL／Three.js着色器提取、反混淆与移植的四步Skill方案，但未展示具名目标、源码或对照结果。 **[其他 AI 逆向 · 待验证]**
