@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3430 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3437 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（655）
-- [硬件与设备互通](categories/hardware.md)（879）
-- [应用与客户端](categories/apps.md)（1404）
+- [游戏与游戏保存](categories/games.md)（656）
+- [硬件与设备互通](categories/hardware.md)（881）
+- [应用与客户端](categories/apps.md)（1408）
 - [算法与功能重建](categories/algorithms.md)（492）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [DmC动画格式与Mod工具：Alyssa说明AI只做GUI和格式研究，主体仍靠人工](cases/deepgameres-dmc-animation-format-ai-mod-tool.md) — DeepGameResearch称AI制作Mod工具GUI并解出DmC动画格式；本人、朋友及多年经验承担大部分逆向，98/2只是作者概括，未核验格式或工具。 **[其他 AI 逆向 · 待验证]**
 - [Bliss SMP去付费限制idea：HotPockat认为Claude可用于反编译](cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat在批评Bliss SMP的引述帖中提出Claude反编译并移除付费限制的可能性；没有实施、具体组件、产物或授权证据。 **[其他 AI 逆向 · 待验证]**
 - [ClueFinders四年级版到PS2：Iron Sniper称用Claude反编译后移植](cases/cluefinders-fourth-grade-claude-ps2-port-report.md) — Iron Sniper回复称为娱乐，用Claude反编译ClueFinders 4th Grade，再移植PlayStation 2；没有源码、版本、视频或运行测试。 **[其他 AI 逆向 · 待验证]**
 - [Tony Hawk 1反编译移植：TrekkiesUnite118称用Claude制作，展示真机录制](cases/tony-hawk1-claude-decompilation-hardware-port.md) — 作者分享用Claude进行的Tony Hawk 1反编译项目移植，标WIP并称视频来自真机；没有平台、代码版本或完整通关验证。 **[其他 AI 逆向 · 进行中]**
@@ -81,7 +82,7 @@
 - [PS2战神原生PC重编译：Claude署名提交与仍待全流程通关的项目](cases/god-of-war-ps2-recomp-claude-contributor-project.md) — yibie发现God of War项目的AI提交归属；补读文档与Claude Opus 5.5署名，项目报告启动与船上战斗，完整通关仍未验证。 **[其他 AI 逆向 · 进行中]**
 - [Paper Mario匹配反编译：能核到Copilot提交，但不能把所有trailer都算AI](cases/paper-mario-pmret-copilot-contributor-decompilation.md) — yibie转述Paper Mario项目AI参与；补读pmret找到一项Copilot共同署名的链接符号修改，其余trailer包括人类与Dependabot，不能照抄15处全是AI。 **[其他 AI 逆向 · 进行中]**
 - [OP-lite的GTA VI PC研究转述：18至19fps与可重复四分钟基准的主张](cases/op-lite-gta6-ai-ghidra-optimization-secondary-report.md) — malexc_ai转述Oplite的OP-lite发布和GPU优化，并提建议Ghidra接AI Agent；未取得项目或测试，不能等同其他GTA6移植或确认实际AI调用。 **[未确认使用 REA · 待验证]**
-- [OpenFF3 Enhanced v1.0.0：Claude辅助在既有FF3反编译上改战斗、界面与存档](cases/openff3-enhanced-claude-final-fantasy3-native-port.md) — ausnick2001的FF3 3D原生增强版基于Zerratar的OpenFF，文档明确Claude编写调试大量代码；v1.0.0增加血条与弱点提示等，GOG未测、Linux实验性，未独立运行。 **[其他 AI 逆向 · 待验证]**
+- [OpenFF3 Enhanced v1.1.0：Claude辅助增强FF3，新增实验性Android与双屏](cases/openff3-enhanced-claude-final-fantasy3-native-port.md) — 基于Zerratar的OpenFF，ausnick2001与Claude增强FF3 3D版；v1.1.0发布说明确认Android APK和双屏，需实体按键、仅两款设备自测，GOG未测，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [WorldBox性能重建：MelvinShwuaner计划用AI反编译再重编译](cases/melvinshwuaner-worldbox-ai-decompile-performance-project.md) — 作者回到WorldBox mod开发，计划AI辅助反编译和重编译解决低性能；未给模型、源码、瓶颈分析或速度对照。 **[其他 AI 逆向 · 进行中]**
 - [Monsters Can Cook被改成射牛小游戏：原作者转述朋友四分钟AI反编译修改](cases/monsters-can-cook-ai-decompile-cow-shooter-report.md) — pfrrr gamedev说朋友用AI反编译本周发布的Monsters Can Cook，四分钟加入射牛小游戏；无修改构建或录像，作者提出反对而非许可。 **[其他 AI 逆向 · 待验证]**
 - [IL2CPP demo能挡住AI吗：PotatoePet计划做有限范围反编译测试](cases/potatoepet-il2cpp-demo-ai-decompilation-test-idea.md) — 讨论独立游戏demo防复制与mod社区时，PotatoePet提出今年试用AI反编译IL2CPP游戏；尚未选游戏、模型或给结果。 **[其他 AI 逆向 · 待验证]**
@@ -182,7 +183,7 @@
 - [GTA VI文件研究idea：monokern把本地Strata模型接入Hermes](cases/monokern-gta6-local-strata-hermes-file-research-idea.md) — monokern称在M4 Pro用Strata本地运行模型并连接Hermes，想找GTA VI文件与删减过场；只报告搭环境，没有文件提取、反编译或PC移植结果。 **[其他 AI 逆向 · 待验证]**
 - [Yoda Stories：Ghidra配Claude转写引擎，字节匹配暂停、SDL仍在推进](cases/yoda-stories-ghidra-claude-engine-transcription.md) — whyamas介绍ShinyQuagsire的Yodecomp；固定README报告100%引擎转写C++并可构建EXE，但字节匹配因停滞暂停。作者手工监督命名与Ghidra记录，非全自动完成。 **[其他 AI 逆向 · 进行中]**
 - [Tiger Woods PGA Tour 2004：项目报告7647函数匹配，Claude参与后续维护](cases/tiger-woods-pga2004-claude-matching-decompilation.md) — whyamas称GameCube版7647函数字节一致；固定README支持项目的完整匹配声明，Claude署名提交可见维护工作，不证明全由AI完成或已独立重建。 **[其他 AI 逆向 · 待验证]**
-- [Xenogears PC：匹配反编译之上的原生移植与Claude署名维护](cases/xenogears-claude-native-port-report.md) — whyamas称EtherAura做Linux／Windows原生版、70提交中68署名Claude；文档与抽读提交支持项目与AI参与，未复核68计数或实机玩法。 **[其他 AI 逆向 · 进行中]**
+- [Xenogears PC：匹配反编译之上的原生移植与Claude署名维护](cases/xenogears-claude-native-port-report.md) — EtherAura的Xenogears原生版新增Android与FreeBSD，固定文档自报双碟从开局到字幕可玩并明确Claude参与；25模块100%匹配来自转述，未复核匹配或通关。 **[其他 AI 逆向 · 进行中]**
 - [Sonic Jam的3D hub：AI游戏争论中的逆向起点建议](cases/sonic-jam-3d-hub-ai-reconstruction-idea.md) — 一位读者在AI项目争论中建议先逆向Sonic Jam的3D hub再推进；只有具体起点idea，未给AI模型、代码或实施成果。 **[未确认使用 REA · 待验证]**
 - [LEGO Racers：Claude署名提交参与1999年游戏的匹配反编译](cases/lego-racers-claude-matching-decompilation.md) — isledecomp重建LEGO Racers与GolDP，Claude署名提交报告具体函数匹配改善；项目称已可玩但软件渲染未完成，不是整文件字节一致或跨平台移植完成。 **[其他 AI 逆向 · 进行中]**
 - [CPS-2 Recomp：Claude署名参与街机原生重编译，时序对照仍有缺口](cases/cps2recomp-claude-native-arcade-recompilation.md) — 项目把卡普空街机68000程序提前译为C++，提供多平台启动器、训练与回滚联机；Claude署名时序修改有模型对照，但并非所有游戏、声画或实机已验证。 **[其他 AI 逆向 · 进行中]**
@@ -684,6 +685,8 @@
 
 ### 硬件与设备互通
 
+- [吸尘设备固件交给Agent：Ryan Weddle称已提取，正在拆解](cases/ryan-weddle-vacuum-firmware-agent-analysis.md) — Ryan Weddle报告vacuum固件已经提取，Agent当晚正在分析；没有品牌、型号、提取方法或研究结论，不能确认具体工具或REA参与。 **[未确认使用 REA · 进行中]**
+- [投影仪固件任务：SyberG转述Codex停滞，Claude Code配GLM完成](cases/syberg-projector-firmware-claude-code-glm-report.md) — SyberG转述用户在投影仪固件任务中换Claude Code和GLM后解决问题；型号、任务内容与验证缺失，同时更换客户端与模型不能隔离成功原因。 **[其他 AI 逆向 · 待验证]**
 - [Stream Deck Pedal接Linux：Tom Kaminski抓USB流量，称Claude辅助实现](cases/tom-kaminski-stream-deck-pedal-linux-claude-usb.md) — 作者为在Linux使用Elgato脚踏控制器，在Windows虚拟机运行官方应用、宿主机捕获USB流量反推协议，并称Claude帮助制作实现；未取得代码或设备测试。 **[其他 AI 逆向 · 待验证]**
 - [PDP-11/44的H7140替代电源：Dave Plummer用Claude与ChatGPT重建信号和保护设计](cases/dave-plummer-pdp1144-h7140-ai-power-supply-rebuild.md) — Dave Plummer称让Claude与ChatGPT在浏览器操作EasyEDA，设计兼容28针背板接口的替代电源；时序、保护和安装仍待实测，不是可直接照做的安全方案。 **[其他 AI 逆向 · 进行中]**
 - [Ubuntu升级后手机断网：作者称Claude猜中iwlwifi持续2.4GHz扫描行为](cases/claude-ubuntu-iwlwifi-24ghz-scan-diagnosis.md) — 波斯语帖报告笔记本开机时手机没网，归因升级后的Intel驱动或固件不断扫描；Claude首次猜中为作者自述，没有抓包、版本或修复对照。 **[其他 AI 逆向 · 待验证]**
@@ -1566,6 +1569,10 @@
 
 ### 应用与客户端
 
+- [GNOME做macOS外观：Mauricio James称Claude制作个性化界面元素](cases/maojam7-gnome-macos-style-claude-ui-elements.md) — 作者称换到原文所写Catchy OS，加GNOME做macOS式界面，并让Claude制作合口味的元素；没有说明具体控件或实现，不是完整应用逆向证明。 **[其他 AI 逆向 · 待验证]**
+- [应用连DLL一起移植Linux：LetTheBlueGetIn建议Grok接REA制作工具](cases/grok-rea-linux-app-dll-dependency-porting-idea.md) — LetTheBlueGetIn向Elon Musk提出Grok使用REA，把应用、DLL及依赖一起迁往Linux的工具idea；没有实现、目标程序或兼容性证据。 **[REA · 待验证]**
+- [小红书笔记拆解提示词：让DeepSeek、Claude或ChatGPT逐项引用可见证据](cases/xiaohongshu-visible-note-ai-teardown-prompt.md) — 杀破鸟提供七项笔记拆解提示词，以截图、链接和公开互动研究标题、封面与叙事结构，要求标缺失数据；未展示具体笔记分析或传播改进。 **[其他 AI 逆向 · 待验证]**
+- [redec：让Claude先用Rust反编译器定位，再交IDA或Ghidra深入分析](cases/redec-rust-x86-mcp-claude-secondary-report.md) — کدنامه介绍redec的Rust多线程x86/x64伪C与Claude MCP；固定README补充二进制初筛和UE5.3+静态反射方法，性能为项目测试，未独立重跑。 **[其他 AI 逆向 · 相关项目]**
 - [REA接INK Studio的idea：用固定视觉风格重建逆向对象](cases/rea-ink-studio-gaussian-splat-style-integration-idea.md) — zVooDooMedic询问REA能否对接JungleSilicon的INK Studio，把逆向对象重建为固定视觉风格；Gaussian splat能力是提问者描述，无接口或实现证据。 **[REA · 待验证]**
 - [截图到方块角色Shorts：Claude与Masonry的风格研究及分镜生成教程](cases/masonry-claude-blocky-shorts-screenshot-workflow.md) — 中文编译帖转述Gaurav Bisen教程：从YouTube搜索页截图提炼冲突、表情与反转，再用Claude和Masonry制作原创45至60秒短片；成本、产出与政策均为教程说法。 **[其他 AI 逆向 · 待验证]**
 - [个人财务App到重建提示词：Vivek整理交易导出，用AI替代多年表格流程](cases/vivek-personal-finance-app-reconstruction-prompt.md) — Vivek kodira称AI辅助制作财务App，再分享反推的重建提示词而非私人代码；作者报告Chrome导出方案笨拙，最终选Google与Amazon数据下载。 **[其他 AI 逆向 · 待验证]**

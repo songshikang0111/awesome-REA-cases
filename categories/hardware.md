@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [吸尘设备固件交给Agent：Ryan Weddle称已提取，正在拆解](../cases/ryan-weddle-vacuum-firmware-agent-analysis.md) — Ryan Weddle报告vacuum固件已经提取，Agent当晚正在分析；没有品牌、型号、提取方法或研究结论，不能确认具体工具或REA参与。 **[未确认使用 REA · 进行中]**
+- [投影仪固件任务：SyberG转述Codex停滞，Claude Code配GLM完成](../cases/syberg-projector-firmware-claude-code-glm-report.md) — SyberG转述用户在投影仪固件任务中换Claude Code和GLM后解决问题；型号、任务内容与验证缺失，同时更换客户端与模型不能隔离成功原因。 **[其他 AI 逆向 · 待验证]**
 - [Stream Deck Pedal接Linux：Tom Kaminski抓USB流量，称Claude辅助实现](../cases/tom-kaminski-stream-deck-pedal-linux-claude-usb.md) — 作者为在Linux使用Elgato脚踏控制器，在Windows虚拟机运行官方应用、宿主机捕获USB流量反推协议，并称Claude帮助制作实现；未取得代码或设备测试。 **[其他 AI 逆向 · 待验证]**
 - [PDP-11/44的H7140替代电源：Dave Plummer用Claude与ChatGPT重建信号和保护设计](../cases/dave-plummer-pdp1144-h7140-ai-power-supply-rebuild.md) — Dave Plummer称让Claude与ChatGPT在浏览器操作EasyEDA，设计兼容28针背板接口的替代电源；时序、保护和安装仍待实测，不是可直接照做的安全方案。 **[其他 AI 逆向 · 进行中]**
 - [Ubuntu升级后手机断网：作者称Claude猜中iwlwifi持续2.4GHz扫描行为](../cases/claude-ubuntu-iwlwifi-24ghz-scan-diagnosis.md) — 波斯语帖报告笔记本开机时手机没网，归因升级后的Intel驱动或固件不断扫描；Claude首次猜中为作者自述，没有抓包、版本或修复对照。 **[其他 AI 逆向 · 待验证]**

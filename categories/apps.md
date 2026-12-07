@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [GNOME做macOS外观：Mauricio James称Claude制作个性化界面元素](../cases/maojam7-gnome-macos-style-claude-ui-elements.md) — 作者称换到原文所写Catchy OS，加GNOME做macOS式界面，并让Claude制作合口味的元素；没有说明具体控件或实现，不是完整应用逆向证明。 **[其他 AI 逆向 · 待验证]**
+- [应用连DLL一起移植Linux：LetTheBlueGetIn建议Grok接REA制作工具](../cases/grok-rea-linux-app-dll-dependency-porting-idea.md) — LetTheBlueGetIn向Elon Musk提出Grok使用REA，把应用、DLL及依赖一起迁往Linux的工具idea；没有实现、目标程序或兼容性证据。 **[REA · 待验证]**
+- [小红书笔记拆解提示词：让DeepSeek、Claude或ChatGPT逐项引用可见证据](../cases/xiaohongshu-visible-note-ai-teardown-prompt.md) — 杀破鸟提供七项笔记拆解提示词，以截图、链接和公开互动研究标题、封面与叙事结构，要求标缺失数据；未展示具体笔记分析或传播改进。 **[其他 AI 逆向 · 待验证]**
+- [redec：让Claude先用Rust反编译器定位，再交IDA或Ghidra深入分析](../cases/redec-rust-x86-mcp-claude-secondary-report.md) — کدنامه介绍redec的Rust多线程x86/x64伪C与Claude MCP；固定README补充二进制初筛和UE5.3+静态反射方法，性能为项目测试，未独立重跑。 **[其他 AI 逆向 · 相关项目]**
 - [REA接INK Studio的idea：用固定视觉风格重建逆向对象](../cases/rea-ink-studio-gaussian-splat-style-integration-idea.md) — zVooDooMedic询问REA能否对接JungleSilicon的INK Studio，把逆向对象重建为固定视觉风格；Gaussian splat能力是提问者描述，无接口或实现证据。 **[REA · 待验证]**
 - [截图到方块角色Shorts：Claude与Masonry的风格研究及分镜生成教程](../cases/masonry-claude-blocky-shorts-screenshot-workflow.md) — 中文编译帖转述Gaurav Bisen教程：从YouTube搜索页截图提炼冲突、表情与反转，再用Claude和Masonry制作原创45至60秒短片；成本、产出与政策均为教程说法。 **[其他 AI 逆向 · 待验证]**
 - [个人财务App到重建提示词：Vivek整理交易导出，用AI替代多年表格流程](../cases/vivek-personal-finance-app-reconstruction-prompt.md) — Vivek kodira称AI辅助制作财务App，再分享反推的重建提示词而非私人代码；作者报告Chrome导出方案笨拙，最终选Google与Amazon数据下载。 **[其他 AI 逆向 · 待验证]**
