@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Gemini桌面MCP反复确认：作者称DeepSeek扫二进制区分沙盒权限与工具声明](../cases/deepseek-gemini-desktop-mcp-destructivehint-analysis.md) — 作者称DeepSeek以strings定位Gemini桌面App的MCP确认逻辑，随后改成通用终端与后台任务；未给版本或工件，终端标非破坏性并不保证安全。 **[其他 AI 逆向 · 待验证]**
+- [鹈鹕艺术史网页改WebAssembly：作者称AI约20分钟重建、资源约减半](../cases/pelican-art-history-ai-webassembly-rebuild.md) — 作者不满AI网页体积与内存，称让AI把鹈鹕艺术史转为WebAssembly，效果不变且文件、内存和GPU占用约减半；无代码或测量方法，不能视为通用Wasm收益。 **[其他 AI 逆向 · 待验证]**
+- [未具名iOS应用逆向自述：作者称能看源码，AI工具与恢复范围未说明](../cases/unnamed-ios-app-ai-reversing-report-dec7.md) — 作者称刚逆向iOS应用，随后讨论AI降低软件门槛；没有目标名、工具或输出，不把源码随便看升级为原始源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [labview-mcp：把二进制VI框图交给Agent阅读、修改和运行的项目转述](../cases/labview-mcp-binary-vi-ai-interface.md) — 托米Tommy介绍labview-mcp直接驱动LabVIEW，把图形程序转文字供AI理解，并生成、改动和运行VI；184星与Windows／2020以上为帖文口径，未确认具体仓库或兼容性。 **[其他 AI 逆向 · 相关项目]**
 - [话题、形式与钩子拆片：摩克莫提出rea-video接HyperFrames的重建流程](../cases/rea-video-hyperframes-topic-format-hook-remake-workflow.md) — 文章把Tuan Le内容结构方法、12种开头法、rea-video镜头分析与HyperFrames渲染串成短视频改写idea；未展示输入视频、产出MP4或传播对照。 **[其他 AI 逆向 · 待验证]**
 - [从历史帖子反推表达基因：Dan Koe的Eden／Claude个人内容重建工作流转译](../cases/dan-koe-eden-mcp-personal-content-pattern-workflow.md) — 老熊转译Dan Koe以访谈、跨平台高表现帖和Eden MCP建立品牌／内容基准，再用Claude或ChatGPT起草选题；没有独立收益、风格一致性或产能实验。 **[其他 AI 逆向 · 待验证]**
@@ -382,7 +385,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](../cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](../cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](../cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api：v1.9.0扩展互通入口，满血模型仍是作者宣称](../cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨的v1.9.0介绍列出原生HTTP/2、OpenAI兼容多账号gateway及六类接入；未核源码、模型能力或账号安全，不能把新版满血宣传当作解除旧证据限制。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.13.0：长会话缓存、视频与搜索接入，满血模型仍是作者宣称](../cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.13.0加入可选前缀缓存、图片上限、原生YouTube、Hydrogen搜索与Carbon支持；未核源码、额度测量或账号安全，新版宣传不解除旧模型能力证据限制。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](../cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](../cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](../cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**

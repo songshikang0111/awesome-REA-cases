@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Hookshot时之笛重制版移植转述：AI反编译、Windows／Linux及DLSS均待核实](../cases/hookshot-ocarina-remake-native-port-report.md) — 帖子称Hookshot在重制版发售两天后完成Windows／Linux原生移植，并支持高帧率、分辨率和DLSS；没有仓库、构建或演示验证，不与同目标的模拟器混计。 **[其他 AI 逆向 · 待验证]**
+- [旧Windows游戏临时搬到Mac：作者称Claude Code配Wine或逆向原生移植，未公开成果](../cases/claude-code-ad-hoc-windows-games-mac-port-workflow.md) — 作者为自己玩旧游戏，让Claude Code临时做Wine路径，有时逆向成Mac原生移植；称尚无失败但不打算发布，缺游戏名、工件和兼容测试。 **[其他 AI 逆向 · 待验证]**
+- [AI Passport上重做Chrome恐龙：作者称Claude首试在公开固件设备上运行](../cases/ai-passport-claude-chrome-dino-device-remake.md) — AI小设备评测者让Claude做Chrome恐龙游戏，称首次真机成功；设备固件公开，属于功能重建报告，不是破解硬件，SaaS仪表盘仍是计划。 **[其他 AI 逆向 · 待验证]**
 - [Project Veronica增强PS2原生PC移植：保留社区反编译，加入画面、控制与成就选项](../cases/project-veronica-code-veronica-x-enhanced-native-port.md) — 介绍帖称camybiohazard沿用aikatore移植与AshfordFamily反编译，底层项目使用AI；固定README说明原始30FPS逻辑和PS2边界仿真，不能写成AI从零恢复全游戏。 **[其他 AI 逆向 · 进行中]**
 - [DmC动画格式与Mod工具：Alyssa说明AI只做GUI和格式研究，主体仍靠人工](../cases/deepgameres-dmc-animation-format-ai-mod-tool.md) — DeepGameResearch称AI制作Mod工具GUI并解出DmC动画格式；本人、朋友及多年经验承担大部分逆向，98/2只是作者概括，未核验格式或工具。 **[其他 AI 逆向 · 待验证]**
 - [Bliss SMP插件重建idea：Wiz提出拿到文件才用AI反编译，并保留人工检查](../cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat先提出Claude去付费限制，Wiz随后说明BlissSMP插件大部分人工编写、AI代码会检查，若拿到插件才用AI反编译；仍是条件性计划，无产物或授权证明。 **[其他 AI 逆向 · 待验证]**

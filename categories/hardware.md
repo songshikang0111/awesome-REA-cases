@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [两款USB Blaster的CPLD溯源：Doug Brown与Claude迭代Quartus，报告30682熔丝全匹配](../cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md) — Brown让Claude用Quartus试设计、反推EPM3064A熔丝图；首次差90位，提供既有ixo-jtag来源并持续提示后，两款出厂设计自报全匹配，非独立复现或GPL判决。 **[其他 AI 逆向 · 分析测试]**
+- [UltimateVibeController：转述MiraBox原始HID逆向后，用LCD键管理六个Claude会话](../cases/ultimate-vibe-controller-mirabox-claude-hid.md) — 介绍称Kajamaz反汇编传输库，研究40美元MiraBox／VSD N1的HID与显示槽位，再做Claude状态、审批、语音和旋钮控制；未核仓库或确认AI参与逆向。 **[未确认使用 REA · 相关项目]**
+- [本地Qwen 3.8分析固件安全特征：作者称找到私钥，目标与有效性未披露](../cases/local-qwen38-firmware-security-key-report.md) — 作者称Claude与Gippty拒绝后，本地Qwen 3.8仍在分析固件并找到私钥；未给设备、固件版本、样本或验证，不能当成密码算法被攻破。 **[其他 AI 逆向 · 待验证]**
+- [为恢复WiFi研究不稳定网络kext：Agent修问题语境中的进行中自述](../cases/agent-flaky-network-kext-wifi-reversing-wip.md) — 作者在让Agent修问题的讨论中称，正在逆向不稳定的网络内核扩展以让WiFi可用；未给设备、扩展名或已修复结果。 **[其他 AI 逆向 · 进行中]**
 - [Lawnbreak替换Rain Bird云模块：Nicholas Page与Claude抓线缆协议，保留控制器](../cases/rain-bird-claude-local-module-firmware-iphone.md) — 作者用Claude辅助硬件、抓包工具与固件，将ESP-Me3的LNK2换成本地模块；报告57条编码一致和实际开阀，也记录整流器引脚错误、仅单型号测试与App仍在审核。 **[其他 AI 逆向 · 进行中]**
 - [Sayo O3C三键工作室：usb-rea找到字段，人补16位校验和，再让Claude问、按键答](../cases/storagebits-three-key-macropad-usb-rea-checksum.md) — Francois Lesage抓WebHID并转换usbmon pcap，纠正usb-rea将校验和误当查表的推断；项目报告116帧吻合，RAM改灯、OLED与键位，再用三键和旋钮操控Claude生成应用。 **[其他 AI 逆向 · 进行中]**
 - [Robotics Lab重建八款开发板外观：Opus 5.6生成3D教学台，不是MCU仿真](../cases/robotics-lab-opus-procedural-eight-board-workbench.md) — 转述称Movez用Opus 5.6程序化生成八款真实板卡的Three.js外观与接线练习；只读参考草图、模块规则和电压检查，不是可编译固件或SPICE仿真。 **[其他 AI 逆向 · 待验证]**

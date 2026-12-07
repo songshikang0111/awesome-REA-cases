@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3447 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3458 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（657）
-- [硬件与设备互通](categories/hardware.md)（884）
-- [应用与客户端](categories/apps.md)（1411）
-- [算法与功能重建](categories/algorithms.md)（495）
+- [游戏与游戏保存](categories/games.md)（660）
+- [硬件与设备互通](categories/hardware.md)（888）
+- [应用与客户端](categories/apps.md)（1414）
+- [算法与功能重建](categories/algorithms.md)（496）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [Hookshot时之笛重制版移植转述：AI反编译、Windows／Linux及DLSS均待核实](cases/hookshot-ocarina-remake-native-port-report.md) — 帖子称Hookshot在重制版发售两天后完成Windows／Linux原生移植，并支持高帧率、分辨率和DLSS；没有仓库、构建或演示验证，不与同目标的模拟器混计。 **[其他 AI 逆向 · 待验证]**
+- [旧Windows游戏临时搬到Mac：作者称Claude Code配Wine或逆向原生移植，未公开成果](cases/claude-code-ad-hoc-windows-games-mac-port-workflow.md) — 作者为自己玩旧游戏，让Claude Code临时做Wine路径，有时逆向成Mac原生移植；称尚无失败但不打算发布，缺游戏名、工件和兼容测试。 **[其他 AI 逆向 · 待验证]**
+- [AI Passport上重做Chrome恐龙：作者称Claude首试在公开固件设备上运行](cases/ai-passport-claude-chrome-dino-device-remake.md) — AI小设备评测者让Claude做Chrome恐龙游戏，称首次真机成功；设备固件公开，属于功能重建报告，不是破解硬件，SaaS仪表盘仍是计划。 **[其他 AI 逆向 · 待验证]**
 - [Project Veronica增强PS2原生PC移植：保留社区反编译，加入画面、控制与成就选项](cases/project-veronica-code-veronica-x-enhanced-native-port.md) — 介绍帖称camybiohazard沿用aikatore移植与AshfordFamily反编译，底层项目使用AI；固定README说明原始30FPS逻辑和PS2边界仿真，不能写成AI从零恢复全游戏。 **[其他 AI 逆向 · 进行中]**
 - [DmC动画格式与Mod工具：Alyssa说明AI只做GUI和格式研究，主体仍靠人工](cases/deepgameres-dmc-animation-format-ai-mod-tool.md) — DeepGameResearch称AI制作Mod工具GUI并解出DmC动画格式；本人、朋友及多年经验承担大部分逆向，98/2只是作者概括，未核验格式或工具。 **[其他 AI 逆向 · 待验证]**
 - [Bliss SMP插件重建idea：Wiz提出拿到文件才用AI反编译，并保留人工检查](cases/bliss-smp-claude-decompile-unpaywall-idea.md) — HotPockat先提出Claude去付费限制，Wiz随后说明BlissSMP插件大部分人工编写、AI代码会检查，若拿到插件才用AI反编译；仍是条件性计划，无产物或授权证明。 **[其他 AI 逆向 · 待验证]**
@@ -686,6 +689,10 @@
 
 ### 硬件与设备互通
 
+- [两款USB Blaster的CPLD溯源：Doug Brown与Claude迭代Quartus，报告30682熔丝全匹配](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md) — Brown让Claude用Quartus试设计、反推EPM3064A熔丝图；首次差90位，提供既有ixo-jtag来源并持续提示后，两款出厂设计自报全匹配，非独立复现或GPL判决。 **[其他 AI 逆向 · 分析测试]**
+- [UltimateVibeController：转述MiraBox原始HID逆向后，用LCD键管理六个Claude会话](cases/ultimate-vibe-controller-mirabox-claude-hid.md) — 介绍称Kajamaz反汇编传输库，研究40美元MiraBox／VSD N1的HID与显示槽位，再做Claude状态、审批、语音和旋钮控制；未核仓库或确认AI参与逆向。 **[未确认使用 REA · 相关项目]**
+- [本地Qwen 3.8分析固件安全特征：作者称找到私钥，目标与有效性未披露](cases/local-qwen38-firmware-security-key-report.md) — 作者称Claude与Gippty拒绝后，本地Qwen 3.8仍在分析固件并找到私钥；未给设备、固件版本、样本或验证，不能当成密码算法被攻破。 **[其他 AI 逆向 · 待验证]**
+- [为恢复WiFi研究不稳定网络kext：Agent修问题语境中的进行中自述](cases/agent-flaky-network-kext-wifi-reversing-wip.md) — 作者在让Agent修问题的讨论中称，正在逆向不稳定的网络内核扩展以让WiFi可用；未给设备、扩展名或已修复结果。 **[其他 AI 逆向 · 进行中]**
 - [Lawnbreak替换Rain Bird云模块：Nicholas Page与Claude抓线缆协议，保留控制器](cases/rain-bird-claude-local-module-firmware-iphone.md) — 作者用Claude辅助硬件、抓包工具与固件，将ESP-Me3的LNK2换成本地模块；报告57条编码一致和实际开阀，也记录整流器引脚错误、仅单型号测试与App仍在审核。 **[其他 AI 逆向 · 进行中]**
 - [Sayo O3C三键工作室：usb-rea找到字段，人补16位校验和，再让Claude问、按键答](cases/storagebits-three-key-macropad-usb-rea-checksum.md) — Francois Lesage抓WebHID并转换usbmon pcap，纠正usb-rea将校验和误当查表的推断；项目报告116帧吻合，RAM改灯、OLED与键位，再用三键和旋钮操控Claude生成应用。 **[其他 AI 逆向 · 进行中]**
 - [Robotics Lab重建八款开发板外观：Opus 5.6生成3D教学台，不是MCU仿真](cases/robotics-lab-opus-procedural-eight-board-workbench.md) — 转述称Movez用Opus 5.6程序化生成八款真实板卡的Three.js外观与接线练习；只读参考草图、模块规则和电压检查，不是可编译固件或SPICE仿真。 **[其他 AI 逆向 · 待验证]**
@@ -1573,6 +1580,9 @@
 
 ### 应用与客户端
 
+- [Gemini桌面MCP反复确认：作者称DeepSeek扫二进制区分沙盒权限与工具声明](cases/deepseek-gemini-desktop-mcp-destructivehint-analysis.md) — 作者称DeepSeek以strings定位Gemini桌面App的MCP确认逻辑，随后改成通用终端与后台任务；未给版本或工件，终端标非破坏性并不保证安全。 **[其他 AI 逆向 · 待验证]**
+- [鹈鹕艺术史网页改WebAssembly：作者称AI约20分钟重建、资源约减半](cases/pelican-art-history-ai-webassembly-rebuild.md) — 作者不满AI网页体积与内存，称让AI把鹈鹕艺术史转为WebAssembly，效果不变且文件、内存和GPU占用约减半；无代码或测量方法，不能视为通用Wasm收益。 **[其他 AI 逆向 · 待验证]**
+- [未具名iOS应用逆向自述：作者称能看源码，AI工具与恢复范围未说明](cases/unnamed-ios-app-ai-reversing-report-dec7.md) — 作者称刚逆向iOS应用，随后讨论AI降低软件门槛；没有目标名、工具或输出，不把源码随便看升级为原始源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [labview-mcp：把二进制VI框图交给Agent阅读、修改和运行的项目转述](cases/labview-mcp-binary-vi-ai-interface.md) — 托米Tommy介绍labview-mcp直接驱动LabVIEW，把图形程序转文字供AI理解，并生成、改动和运行VI；184星与Windows／2020以上为帖文口径，未确认具体仓库或兼容性。 **[其他 AI 逆向 · 相关项目]**
 - [话题、形式与钩子拆片：摩克莫提出rea-video接HyperFrames的重建流程](cases/rea-video-hyperframes-topic-format-hook-remake-workflow.md) — 文章把Tuan Le内容结构方法、12种开头法、rea-video镜头分析与HyperFrames渲染串成短视频改写idea；未展示输入视频、产出MP4或传播对照。 **[其他 AI 逆向 · 待验证]**
 - [从历史帖子反推表达基因：Dan Koe的Eden／Claude个人内容重建工作流转译](cases/dan-koe-eden-mcp-personal-content-pattern-workflow.md) — 老熊转译Dan Koe以访谈、跨平台高表现帖和Eden MCP建立品牌／内容基准，再用Claude或ChatGPT起草选题；没有独立收益、风格一致性或产能实验。 **[其他 AI 逆向 · 待验证]**
@@ -1953,7 +1963,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api：v1.9.0扩展互通入口，满血模型仍是作者宣称](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨的v1.9.0介绍列出原生HTTP/2、OpenAI兼容多账号gateway及六类接入；未核源码、模型能力或账号安全，不能把新版满血宣传当作解除旧证据限制。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.13.0：长会话缓存、视频与搜索接入，满血模型仍是作者宣称](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.13.0加入可选前缀缓存、图片上限、原生YouTube、Hydrogen搜索与Carbon支持；未核源码、额度测量或账号安全，新版宣传不解除旧模型能力证据限制。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**
@@ -2987,6 +2997,7 @@
 
 ### 算法与功能重建
 
+- [先拆成功频道再选题：Claude从标题、浏览量与格式提取内容规律的转述](cases/claude-winning-channel-content-pattern-workflow.md) — 介绍称创作者先将已有高浏览频道接给Claude，分析标题、主题、格式和反复模式，再找空缺；没有命名频道、接入方式或实际增长结果。 **[其他 AI 逆向 · 待验证]**
 - [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
 - [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**
 - [Colab T4上的binary_auditor.py：Yeadon称Qwen4生成ELF／Mach-O静态审计脚本](cases/yeadon-colab-qwen4-binary-auditor-generation.md) — 作者将生成二进制静态检查脚本作为Qwen4部署测试，报告1分33秒输出2897 token；未给脚本全文、真实样本执行或检测正确性。 **[其他 AI 逆向 · 待验证]**
