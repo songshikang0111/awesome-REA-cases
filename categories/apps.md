@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](../cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
+- [笔记本尝试REA遇到LM Studio卡住：用户报告工具接入失败](../cases/rea-laptop-lm-studio-stall-user-report.md) — 法语用户抱怨在笔记本下载Reverse Engineer Anything后LM Studio卡住，并认为没有Claude Code不值得尝试；没有配置或日志，不将个人失败当官方依赖。 **[REA · 待验证]**
 - [混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工](../cases/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — 用户把一段混淆JavaScript交给Gemini，称关键逻辑与字符串已恢复，但反调试层仍需自己补两步；没有样本或对照。 **[其他 AI 逆向 · 待验证]**
 - [先列风险又提议本机执行：用户提醒逆向Agent应放进VM](../cases/agent-reversing-tool-laptop-vm-isolation-correction.md) — 用户回顾2026年10月Agent安装逆向工具的建议：虽列出风险，仍提议在笔记本运行，经人提醒才认可VM隔离。 **[未确认使用 REA · 待验证]**
 - [VPS一键脚本先读后跑：让AI按代码行追踪下载、混淆与持久化的idea](../cases/vps-installer-ai-readonly-static-audit-idea.md) — 教程建议ChatGPT、Claude或Gemini只读分析Shell安装器，列出二次下载、持久化、敏感文件访问及证据行；不是已查出后门。 **[其他 AI 逆向 · 待验证]**
@@ -174,7 +176,7 @@
 - [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](../cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](../cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
 - [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](../cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
-- [重建Clay：Cédric新称REA与Claude Artifact已复制，后端在Cloudflare](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 从正在重建到声称复制完成：Cédric报告REA／Claude研究Clay并以Artifact呈现、Cloudflare承载后端；仍无功能清单、代码或等价测试。 **[REA · 待验证]**
+- [Clay的两条重建自述：REA／Artifact与Claude+Grok的Apollo交付](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 保留Cédric的REA／Claude Artifact与Cloudflare自述；另一用户称四月用Claude+Grok重建Clay、改进intent scraping并向Apollo作headless交付。两者未确认同项目，无等价测试。 **[REA · 待验证]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](../cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](../cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
 - [从参考视频复建可交互3D：端哥试YouArt／Fable，评论补述交互逻辑提取](../cases/youart-fable-interactive-3d-reference-video-rebuild-report.md) — ZC回复端哥的YouArt案例，提界面控件、动作触发与参数调节；原作者报告Fable 5.2分析和复刻，但未取得作品或交互测试。 **[其他 AI 逆向 · 待验证]**

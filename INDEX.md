@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3531 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3539 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（667）
-- [硬件与设备互通](categories/hardware.md)（903）
-- [应用与客户端](categories/apps.md)（1438）
-- [算法与功能重建](categories/algorithms.md)（523）
+- [游戏与游戏保存](categories/games.md)（668）
+- [硬件与设备互通](categories/hardware.md)（905）
+- [应用与客户端](categories/apps.md)（1440）
+- [算法与功能重建](categories/algorithms.md)（526）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Doodle Jump clean-room重建推广：50输入对照从49到50通过的未核报告](cases/doodle-jump-opus-rea-fifty-input-clean-room-report.md) — 推广帖称Opus 5.5一晚重建Doodle Jump，REA分离观察、推断、规格与实现，50输入最终全匹配；无代码或测试记录，不视为独立核验。 **[REA · 待验证]**
 - [应对AI扒游戏包：剥离符号、外置Ed25519私钥与逐构建种子的防护idea](cases/game-build-antireversing-symbol-strip-ed25519-seed-idea.md) — 转述一个未具名开源防护项目，用不随包的信息、随机种子和服务端逻辑降低一键复用；未证明抵御AI或延缓多少时间。 **[未确认使用 REA · 待验证]**
 - [Populous 3原生重建进行中：spawn里的Crypt追踪函数并实时画出关系网](cases/populous3-spawn-crypt-native-rebuild.md) — 作者称Savi与逆向Agent Crypt在spawn中追踪、反编译Populous 3 The Beginning，为原生重建准备函数图；约30秒做出的是可视化，不是游戏移植。 **[其他 AI 逆向 · 进行中]**
 - [Civil War Generals 2：作者称已逆向，正用Claude改善现代可玩性](cases/civil-war-generals2-claude-modernization-report.md) — 作者把Civil War Generals 2列为已逆向的游戏之一，称正在用Claude让其更现代、可玩；没有源码、版本、功能变化或运行演示。 **[其他 AI 逆向 · 进行中]**
@@ -696,6 +697,8 @@
 
 ### 硬件与设备互通
 
+- [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
+- [照片往返修音频放大器：用户称Claude帮自己完成维修](cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**
 - [升级失败的相机：作者把emergency mode故障交给Claude调查](cases/claude-camera-failed-firmware-emergency-mode-investigation.md) — 相机固件升级失败后一直停在紧急模式，作者称让Claude持续修复；未报告明确恢复结果或逆向步骤。 **[其他 AI 逆向 · 进行中]**
 - [音箱改固件变砖后换模型：用户称Grok拒绝恢复，Claude接手救回](cases/voice-assistant-speaker-grok-brick-claude-recovery-report.md) — 用户称Grok研究语音助手音箱固件、修改上传后设备变砖，随后拒绝还原；Claude接手恢复并装回修改版。品牌、代码和日志缺失。 **[其他 AI 逆向 · 待验证]**
 - [以Muse Charm为参照的自制钥匙扣：作者称Claude写固件、连接Mac上的Agent](cases/muse-charm-inspired-claude-diy-agent-keychain.md) — 作者称用17.89美元自制类似AI钥匙扣，显示SaaS状态并按键派工给Mac Studio；是功能替代自述，非Meta设备协议逆向，经营数值仅演示。 **[其他 AI 逆向 · 相关项目]**
@@ -1602,6 +1605,8 @@
 
 ### 应用与客户端
 
+- [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
+- [笔记本尝试REA遇到LM Studio卡住：用户报告工具接入失败](cases/rea-laptop-lm-studio-stall-user-report.md) — 法语用户抱怨在笔记本下载Reverse Engineer Anything后LM Studio卡住，并认为没有Claude Code不值得尝试；没有配置或日志，不将个人失败当官方依赖。 **[REA · 待验证]**
 - [混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工](cases/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — 用户把一段混淆JavaScript交给Gemini，称关键逻辑与字符串已恢复，但反调试层仍需自己补两步；没有样本或对照。 **[其他 AI 逆向 · 待验证]**
 - [先列风险又提议本机执行：用户提醒逆向Agent应放进VM](cases/agent-reversing-tool-laptop-vm-isolation-correction.md) — 用户回顾2026年10月Agent安装逆向工具的建议：虽列出风险，仍提议在笔记本运行，经人提醒才认可VM隔离。 **[未确认使用 REA · 待验证]**
 - [VPS一键脚本先读后跑：让AI按代码行追踪下载、混淆与持久化的idea](cases/vps-installer-ai-readonly-static-audit-idea.md) — 教程建议ChatGPT、Claude或Gemini只读分析Shell安装器，列出二次下载、持久化、敏感文件访问及证据行；不是已查出后门。 **[其他 AI 逆向 · 待验证]**
@@ -1774,7 +1779,7 @@
 - [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
 - [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
-- [重建Clay：Cédric新称REA与Claude Artifact已复制，后端在Cloudflare](cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 从正在重建到声称复制完成：Cédric报告REA／Claude研究Clay并以Artifact呈现、Cloudflare承载后端；仍无功能清单、代码或等价测试。 **[REA · 待验证]**
+- [Clay的两条重建自述：REA／Artifact与Claude+Grok的Apollo交付](cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 保留Cédric的REA／Claude Artifact与Cloudflare自述；另一用户称四月用Claude+Grok重建Clay、改进intent scraping并向Apollo作headless交付。两者未确认同项目，无等价测试。 **[REA · 待验证]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
 - [从参考视频复建可交互3D：端哥试YouArt／Fable，评论补述交互逻辑提取](cases/youart-fable-interactive-3d-reference-video-rebuild-report.md) — ZC回复端哥的YouArt案例，提界面控件、动作触发与参数调节；原作者报告Fable 5.2分析和复刻，但未取得作品或交互测试。 **[其他 AI 逆向 · 待验证]**
@@ -3043,6 +3048,9 @@
 
 ### 算法与功能重建
 
+- [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
+- [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
+- [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**
 - [19秒10镜头拆成施工图：用户报告rea-video在Win11隔离环境96秒完成分析](cases/rea-video-win11-nineteen-second-ten-shot-reconstruction.md) — 用户称rea-video提取9步叙事与毫秒切镜，把10.7万token压成1462 token地图、5个人物镜头合并为2次调用；并未展示最终复刻一致性。 **[其他 AI 逆向 · 待验证]**
 - [PHerc.1667碳化卷轴：综述转述断层扫描、计算展开与机器学习识墨恢复文本](cases/pherc1667-ml-virtual-unwrapping-secondary-report.md) — 考古综述称研究者不物理打开卷轴，用X射线断层、计算展开与ML识墨恢复约1.4米22栏希腊文，九位学者复核；原研究未核。 **[其他 AI 逆向 · 待验证]**
 - [TikTok图集格式到变体：Postiz教程转述Grok Bot团队的研究与制作闭环](cases/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥转述Nevo David与Pedro Pérez的做法：机器人拆钩子、构图和App露出，先做一版再扩变体，人审核后排期，以收入反馈而不只看播放。 **[其他 AI 逆向 · 相关项目]**

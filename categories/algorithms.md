@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](../cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
+- [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](../cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
+- [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](../cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**
 - [19秒10镜头拆成施工图：用户报告rea-video在Win11隔离环境96秒完成分析](../cases/rea-video-win11-nineteen-second-ten-shot-reconstruction.md) — 用户称rea-video提取9步叙事与毫秒切镜，把10.7万token压成1462 token地图、5个人物镜头合并为2次调用；并未展示最终复刻一致性。 **[其他 AI 逆向 · 待验证]**
 - [PHerc.1667碳化卷轴：综述转述断层扫描、计算展开与机器学习识墨恢复文本](../cases/pherc1667-ml-virtual-unwrapping-secondary-report.md) — 考古综述称研究者不物理打开卷轴，用X射线断层、计算展开与ML识墨恢复约1.4米22栏希腊文，九位学者复核；原研究未核。 **[其他 AI 逆向 · 待验证]**
 - [TikTok图集格式到变体：Postiz教程转述Grok Bot团队的研究与制作闭环](../cases/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥转述Nevo David与Pedro Pérez的做法：机器人拆钩子、构图和App露出，先做一版再扩变体，人审核后排期，以收入反馈而不只看播放。 **[其他 AI 逆向 · 相关项目]**

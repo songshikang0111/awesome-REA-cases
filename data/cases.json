@@ -1,5 +1,133 @@
 [
   {
+    "id": "rea-video-three-second-smoke-test-no-vlm",
+    "title": "3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计",
+    "category": "algorithms", "rea": "other-ai", "status": "analysis-test",
+    "summary": "用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。",
+    "description": "2026年12月9日00:12:00（北京时间），一位用户在七项Muse技能的安装回顾中，报告亲自用rea-video拆解3秒测试片。其目标是分析参考视频如何制作，再得到复刻方案；技能介绍涵盖逐镜区分实拍、AI、3D和代码渲染，标注字幕、花字与贴纸及声音分轨。\n\n作者称完整decompose流程用138秒跑通，得到report.html、breakdown.json及分镜图，单镜头被判为代码渲染100%。这是一个分类输出的自述，不是100%检测准确率，也没有说明人工参考标签。作者同时指出未配置VLM时，AI与实拍的区别只依赖像素统计，可信度有限；OCR模型首次需下载149MB。此处保留成功产物与方法局限，不将生成报告等同于正确理解制作流程。\n\n原帖没有输入片段的可核文件、模型与工具版本、运行命令、报告全文或重建成片。其他技能的浏览器冒烟失败和文本阅读不是该视频的重建结果，也不拆成逆向案例。本合集未取得报告或运行工具；138秒、149MB与分类值均按作者自述，不代表通用速度、质量或独立复现。",
+    "sources": [{"label": "七项技能回顾中的rea-video三秒测试与无VLM限制，2026-12-09 00:12:00北京时间", "url": "https://x.com/i/status/2130334589105451234"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存快照1赞、180浏览、0转发、1回复；单镜头分类100%不是检测准确率。"],
+    "en": {
+      "title": "A three-second clip breakdown: user reports rea-video completion, but pixel-only analysis without a VLM",
+      "summary": "A user reports decompose completed a three-second clip in 138 seconds, producing reports, JSON and storyboard images. A 100% code-rendered classification is not accuracy; AI/live-action separation without a VLM remains limited.",
+      "description": "At 00:12:00 Beijing time on December 9, 2026, a user reviewing seven installed Muse skills reports personally using rea-video on a three-second test clip. The goal is to understand how a reference video was made and obtain a reconstruction plan. The skill introduction covers shot-level live-action, AI, 3D and code-rendered classifications, subtitles, decorative text and stickers, and audio-track separation.\n\nThe author says the full decompose workflow completed in 138 seconds, producing report.html, breakdown.json and storyboard images, with its single shot classified as 100% code-rendered. This is a reported classification output, not 100% detection accuracy, and no human reference label is specified. The author also warns that without a configured VLM, AI/live-action separation relies only on pixel statistics and has limited credibility; the OCR model requires a first download of 149 MB. Both the produced artifacts and the method limitation are retained: a generated report is not proof of correctly understanding the production process.\n\nThe post supplies no inspectable input file, model or tool version, command, full report or reconstructed video. Other skills' browser smoke-test failures and text reading are not reconstruction results for this clip and are not split into reversing cases. This collection obtained no report and ran no tool. The 138 seconds, 149 MB and classification value follow the author, not general speed, quality or independent reproduction.",
+      "metadata": ["December 9, 2026 sealed snapshot: 1 like, 180 views, 0 reposts, 1 reply. A 100% single-shot classification is not detection accuracy."],
+      "source_labels": ["Seven-skill review: rea-video three-second test and no-VLM limitation, December 9, 2026 at 00:12:00 Beijing time"]
+    }
+  },
+  {
+    "id": "better-tomorrow-codex-rea-video-tela-remake",
+    "title": "《英雄本色》参考片重做：Codex控制rea-video，再交tela生成",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。",
+    "description": "2026年12月9日01:12:34（北京时间），用户以《英雄本色》标签介绍一条参考影片重做流程：用Codex控制rea-video分析原影片，把分析交给原文拼作tela的工具生成影片。具体目标是由参考片的制作分析转入视频生成，而非电影二进制、游戏或完整剪辑软件的反编译。\n\n原帖附短链接并称唯一花钱的部分只有Codex，但没有明确原片段、分析结果、提示词、生成设置、片长或逐镜对照。本合集未读取链接内影片或核对tela产品身份，保留原拼写，不改成其他工具名称；不能确认生成片的相似度、质量、权利许可或普遍免费。未运行工具、生成或分发电影素材，仅收录作者报告的分析到生成串接，状态未验证。",
+    "sources": [{"label": "用户报告Codex/rea-video到tela的英雄本色影片流程，2026-12-09 01:12:34北京时间", "url": "https://x.com/i/status/2130349829905854671"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存0赞、4浏览、0转发、0回复；成本无账单或免费额度说明。"],
+    "en": {
+      "title": "An A Better Tomorrow reference remake: Codex controls rea-video, then hands off to tela",
+      "summary": "A user reports Codex-controlled rea-video analysis followed by generation in tela, tagged A Better Tomorrow. No shot comparison is supplied; paying only for Codex is a personal cost claim.",
+      "description": "At 01:12:34 Beijing time on December 9, 2026, a user tags A Better Tomorrow while describing a reference-video remake workflow: Codex controls rea-video to analyze the original, then sends the analysis to a tool spelled tela in the post to generate a video. The target is a handoff from reference-production analysis to video generation, not decompiling a film binary, game or complete video editor.\n\nThe post includes a shortened link and says Codex is the only paid component, but identifies no exact source segment, analysis output, prompt, generation settings, duration or shot-by-shot comparison. This collection did not view the linked video or establish tela's product identity, retaining the original spelling rather than substituting another tool. Similarity, quality, rights clearance and generally free use cannot be confirmed. No tool was run and no film assets generated or distributed. Included only as an unverified author-reported analysis-to-generation workflow.",
+      "metadata": ["December 9, 2026 sealed snapshot: 0 likes, 4 views, 0 reposts, 0 replies. No bill or free-quota explanation supports the cost claim."],
+      "source_labels": ["User reports the Codex/rea-video-to-tela A Better Tomorrow workflow, December 9, 2026 at 01:12:34 Beijing time"]
+    }
+  },
+  {
+    "id": "cardputer-adv-ai-emulator-jit-display-loss",
+    "title": "Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据",
+    "category": "hardware", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。",
+    "description": "2026年12月9日01:57:30（北京时间），作者报告向AI许愿后做出了Cardputer ADV模拟器。目标是让别人写的设备固件以bin形式直接在模拟环境中使用，而不是要求逐份固件重新移植。作者称不太复杂的情况基本上JIT能达到约0.9x模拟倍率。\n\n作者也明确报告内置显示屏频率升高时容易丢数据，显示部分需要优化，并认为AI对3D模型视觉处理仍有不足。因此这是可运行能力与未解决显示问题并存的进行中自述，不是全外设或全部固件兼容。帖子没有说明AI模型、宿主平台、CPU/外设实现、固件样本、计时方法或源码；0.9x不能脱离样本当通用性能指标。附带媒体未读，本合集没有获取或执行固件、运行模拟器、连接设备或独立复测，也不将模拟器开发自动等同于已恢复硬件原始设计。",
+    "sources": [{"label": "作者报告AI辅助Cardputer ADV模拟器及显示缺陷，2026-12-09 01:57:30北京时间", "url": "https://x.com/i/status/2130361140823900357"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存0赞、18浏览、0转发、0回复；约0.9x只限作者所说不太复杂的情况。"],
+    "en": {
+      "title": "A Cardputer ADV emulator: author credits AI with firmware-bin JIT execution, with display data loss unresolved",
+      "summary": "An author reports an AI-assisted Cardputer ADV emulator running less-complex firmware at roughly 0.9× with JIT. High display frequency loses data; display and 3D visual work still need improvement.",
+      "description": "At 01:57:30 Beijing time on December 9, 2026, an author reports obtaining a Cardputer ADV emulator after asking AI to build one. The goal is to use others' device firmware directly as bin files in an emulated environment rather than porting each firmware separately. The author says JIT generally achieves about 0.9× emulation speed in cases that are not too complex.\n\nThe author explicitly reports data loss when the built-in display frequency increases, says the display needs optimization and considers AI's handling of 3D-model visuals inadequate. This remains an in-progress account combining claimed execution with unresolved display problems, not compatibility with all peripherals or firmware. The post identifies no model, host platform, CPU/peripheral implementation, firmware samples, timing method or source code. Roughly 0.9× is not a general performance metric without its sample scope. Linked media was not viewed. This collection obtained or executed no firmware, ran no emulator, connected no device and independently retested nothing. Emulator development does not automatically establish recovery of the original hardware design.",
+      "metadata": ["December 9, 2026 sealed snapshot: 0 likes, 18 views, 0 reposts, 0 replies. Roughly 0.9× is limited to the author's less-complex cases."],
+      "source_labels": ["Author reports an AI-assisted Cardputer ADV emulator and display defects, December 9, 2026 at 01:57:30 Beijing time"]
+    }
+  },
+  {
+    "id": "doodle-jump-opus-rea-fifty-input-clean-room-report",
+    "title": "Doodle Jump clean-room重建推广：50输入对照从49到50通过的未核报告",
+    "category": "games", "rea": "REA", "status": "unverified",
+    "summary": "推广帖称Opus 5.5一晚重建Doodle Jump，REA分离观察、推断、规格与实现，50输入最终全匹配；无代码或测试记录，不视为独立核验。",
+    "description": "2026年12月9日02:17:15（北京时间），一篇带引用的推广帖称Opus 5.5一晚clean-room重建Doodle Jump，即跳台游戏的行为。它介绍REA工作流：先备份配置、列计划，trace逐项标为观察、推断或未知，xref追踪调用，再只以行为写SPEC.md，不含地址与复制代码，最后由规格重建落地跳跃、弹簧倍数及棕色平台断裂规则。\n\n帖子给出game.js:212、onLand()设置vy、弹簧为跳跃的1.5倍等叙述示例，称xref有412次调用，并列40观察、16推断与6未知。原文仍把棕色平台断裂称为推断，不能把这些计数当恢复了完整游戏。对照方案让原版与重建版接收同样50输入：30普通、10边界、10畸形。帖内先描述49/50，score +12出现一个低严重度分歧，再称重跑50/50、0分歧才算完成；标题的全匹配是该帖宣称的最终结果，不是本合集跑出的测试。\n\n帖尾提供授权目标、行为规格与测试门槛的可复制提示词，但没有原版版本、样本、仓库、SPEC.md、运行日志或逐输入结果，无法判断叙述中的运行细节是实录还是工作流示例。一晚、25000多星和本地不上传也没有在此独立核验；本合集未访问目标、运行游戏或测试，有限50输入不证明全游戏等价，clean-room标签本身不证明法律合规。保留未验证推广报告，不将其提升为经复现成果。",
+    "sources": [{"label": "Doodle Jump的REA clean-room工作流与50输入对照推广，2026-12-09 02:17:15北京时间", "url": "https://x.com/i/status/2130366109874290751"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存34赞、476浏览、6转发、8回复；50/50、一晚和模型名称均为帖子自述，未取得测试产物。"],
+    "en": {
+      "title": "Doodle Jump clean-room promotion: an unverified report of moving from 49 to 50 matching inputs",
+      "summary": "A promotion credits Opus 5.5 with an evening Doodle Jump rebuild, using REA to separate observations, inferences, specification and implementation, with 50 final matches. No code or test records establish independent verification.",
+      "description": "At 02:17:15 Beijing time on December 9, 2026, a quote-post promotion claims Opus 5.5 rebuilt the platform-jumping behavior of Doodle Jump clean-room in one evening. Its REA workflow starts with a plan and configuration backup, labels trace findings as observations, inferences or unknowns, follows calls with xref, then writes a behavior-only SPEC.md without addresses or copied code. Implementation follows the specification for landing and jumping, spring multipliers and breaking brown platforms.\n\nThe post gives narrative examples including game.js:212, onLand() setting vy and a spring multiplier of 1.5× the jump. It claims 412 xref calls and counts 40 observations, 16 inferences and six unknowns. Brown-platform breaking remains an inference in the text; these counts do not establish recovery of the full game. Its comparison plan feeds the same 50 inputs to original and rebuild: 30 normal, ten edge and ten malformed. It first describes 49/50 with a low-severity divergence on score +12, then says completion requires a rerun at 50/50 and zero divergences. The headline's full match is the post's claimed final outcome, not a test performed by this collection.\n\nA closing prompt specifies authorized targets, behavioral specifications and test gates, but supplies no original version, sample, repository, SPEC.md, run logs or per-input results. Whether the detailed narrative is a recorded run or a workflow illustration cannot be established. One evening, over 25,000 stars and local-only/no-upload claims were not independently checked here. This collection accessed no target and ran neither game nor tests. Fifty finite inputs do not prove whole-game equivalence, and a clean-room label does not itself establish legal compliance. Retained as an unverified promotional report, not a reproduced achievement.",
+      "metadata": ["December 9, 2026 sealed snapshot: 34 likes, 476 views, 6 reposts, 8 replies. The 50/50 result, one evening and model name are post claims; no test artifacts were obtained."],
+      "source_labels": ["Doodle Jump REA clean-room workflow and 50-input comparison promotion, December 9, 2026 at 02:17:15 Beijing time"]
+    }
+  },
+  {
+    "id": "customer-service-quote-js-claude-sandbox-investigation",
+    "title": "客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链",
+    "category": "apps", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。",
+    "description": "2026年12月9日02:26:42（北京时间），作者报告客服遭遇另一封攻击尝试：对方称附件是其他商店更好的报价，实际附一个.js文件。作者说自家过滤器已将它拦下，并认为此类情况在巴西变多；后者是个人观察，不是统计。\n\n作者明确称正在隔离沙盒中用Claude Mythos逆向脚本，目的是在实际运行造成影响前理解完整链条、改进防御，并仍在撰写分析。模型名称沿用原帖，没有确认官方身份。帖子未给样本、哈希、代码、沙盒日志、载荷、网络指标或发现结论，不能补写窃密、持久化、解包成功或已阻断的后续链条；隔离方式和是否动态执行也未说明。本合集没有获取或运行附件、连接客服系统或访问凭据，仅记录具体防御调查中的进行中项目，REA未确认。",
+    "sources": [{"label": "客服报价诱饵JavaScript的Claude沙盒调查自述，2026-12-09 02:26:42北京时间", "url": "https://x.com/i/status/2130368488221069560"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存0赞、7浏览、0转发、0回复；附件被拦与沙盒研究均为作者报告，未公开分析结果。"],
+    "en": {
+      "title": "A fake quote sent to customer service as .js: author investigates the chain with Claude in an isolated sandbox",
+      "summary": "An author says filters blocked a JavaScript attachment disguised as another store's quote and is using Claude Mythos in an isolated sandbox to understand the chain and improve defenses. Analysis is not yet published.",
+      "description": "At 02:26:42 Beijing time on December 9, 2026, an author reports another attempted attack on customer service: a supposed better quote from another store arrives as a .js attachment. The author says their filters blocked it and considers such attempts increasingly common in Brazil. The latter is a personal observation, not a statistic.\n\nThe author explicitly says they are reverse-engineering the script with Claude Mythos in an isolated sandbox to understand the full chain and improve defenses before it can actually run, while still preparing the breakdown. The model name follows the post without official identification. No sample, hash, code, sandbox log, payload, network indicator or finding is supplied. Credential theft, persistence, successful unpacking or interruption of later chain stages must not be invented; isolation details and whether dynamic execution occurred are also unspecified. This collection obtained or ran no attachment, connected to no customer-service system and accessed no credentials. Included only as a concrete in-progress defensive investigation; REA use is unconfirmed.",
+      "metadata": ["December 9, 2026 sealed snapshot: 0 likes, 7 views, 0 reposts, 0 replies. Filtering and sandbox research are author reports without published analysis findings."],
+      "source_labels": ["Author reports a Claude sandbox investigation of a customer-service quote-lure JavaScript attachment, December 9, 2026 at 02:26:42 Beijing time"]
+    }
+  },
+  {
+    "id": "claude-photo-guided-audio-amplifier-repair-report",
+    "title": "照片往返修音频放大器：用户称Claude帮自己完成维修",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。",
+    "description": "2026年12月9日03:03:59（北京时间），一位西班牙语用户说Claude让自己不用付钱请人修音频放大器，并称通过照片来回交流把它修好了。具体目标是恢复已有音频设备的工作，AI以视觉问答参与，而非从头设计新放大器。\n\n帖子用100 lucas表达原本可能的维修开支，但未给国家、货币、正式报价或实际账单，不换算成确定金额或节费。没有品牌型号、故障症状、电路、照片、检测读数、换件步骤或修复前后音频记录，不能推断Claude反向画出了电路、读了固件或定位了某个元件。本条按广义AI辅助硬件理解与修复的用户自述收录，技术深度与结果未独立验证，不当成已公开的逆向方法；本合集未接触设备、指导带电操作或复现维修，REA未说明。",
+    "sources": [{"label": "用户称通过照片和Claude修复音频放大器，2026-12-09 03:03:59北京时间", "url": "https://x.com/i/status/2130377871135011165"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存6赞、130浏览、0转发、0回复；100 lucas为原文非标准金额表达，币种未确认。"],
+    "en": {
+      "title": "Repairing an audio amplifier through photo exchanges: a user credits Claude with a DIY fix",
+      "summary": "A Spanish-language user says back-and-forth photos with Claude helped repair an audio amplifier without hiring a repairer. No model, fault or measurements are supplied; this is a limited AI-assisted device-diagnosis account.",
+      "description": "At 03:03:59 Beijing time on December 9, 2026, a Spanish-language user says Claude spared them paying someone to repair an audio amplifier and that they fixed it through back-and-forth photographs. The concrete goal is restoring an existing audio device, with AI participating through visual questions and answers rather than designing a new amplifier from scratch.\n\nThe post expresses the prospective repair cost as 100 lucas, without a country, currency, formal quote or actual bill. This is not converted into a definite amount or savings figure. No brand or model, symptoms, circuit, photographs, readings, replaced components or before/after audio records are supplied. Circuit reconstruction, firmware reading or identification of a particular component by Claude cannot be inferred. Included broadly as a user's AI-assisted hardware-understanding and repair account, with technical depth and outcome independently unverified, not a published reversing method. This collection touched no device, advised no live electrical work and reproduced no repair. REA use is unstated.",
+      "metadata": ["December 9, 2026 sealed snapshot: 6 likes, 130 views, 0 reposts, 0 replies. The original nonstandard amount 100 lucas has no confirmed currency."],
+      "source_labels": ["User credits photos and Claude with repairing an audio amplifier, December 9, 2026 at 03:03:59 Beijing time"]
+    }
+  },
+  {
+    "id": "hyperliquid-dex-ai-wallet-strategy-reconstruction-idea",
+    "title": "Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。",
+    "description": "2026年12月9日03:21:37（北京时间），用户在回复中提出，借助Hyperliquid和其他去中心化交易所的可观察钱包活动，可以让AI找出持续盈利的自动化钱包，反推其交易策略。作者还说自己曾花几个月研究所能找到的自动化钱包并拿走策略。\n\n这里的具体目标是从外部交易行为理解自动系统决策，不是反编译Hyperliquid节点、撮合服务器或恢复私钥。帖子没有钱包地址、模型、数据范围、交易特征、推断规则、代码、回测或跟随结果，也没有证明所谓持续盈利已计手续费、资金费和风险。保留AI辅助筛选再研究策略的idea及作者经历自述，不认定每个钱包都能被精确复制、已部署机器人或可盈利；观测成交无法单独确定隐含头寸与链下信息。本合集没有连接钱包、访问凭据、交易或复测，REA未确认。",
+    "sources": [{"label": "Hyperliquid等DEX自动钱包的AI策略反推建议与数月经历自述，2026-12-09 03:21:37北京时间", "url": "https://x.com/i/status/2130382306455986363"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存2赞、344浏览、0转发、2回复；数月与盈利钱包均为作者说法，无绩效证据。"],
+    "en": {
+      "title": "Automated wallets on Hyperliquid and other DEXs: an idea to use AI to find consistent earners and infer strategies",
+      "summary": "A user proposes AI-assisted strategy research on consistently profitable automated wallets across Hyperliquid and other DEXs and claims months of personal work. No wallets, input/output records or returns comparison establish a copied trading system.",
+      "description": "At 03:21:37 Beijing time on December 9, 2026, a user replies that observable wallet activity on Hyperliquid and other decentralized exchanges can let AI identify consistently profitable automated wallets and reverse-engineer their strategies. The author also says they spent a few months studying every automated wallet they could find and taking its strategy.\n\nThe concrete target is inferring automated decisions from external trading behavior, not decompiling Hyperliquid nodes or matching servers or recovering private keys. No wallet addresses, model, dataset scope, trading features, inferred rules, code, backtest or follow-trading results are supplied. Consistent profitability after fees, funding and risk is not established. Retained as an AI-assisted screening-and-strategy-research idea and a personal-experience claim, not exact recovery of every wallet, a deployed bot or proven profit. Observed fills alone cannot determine hidden positions or off-chain information. This collection connected to no wallet, accessed no credentials, traded nothing and repeated no tests. REA use is unconfirmed.",
+      "metadata": ["December 9, 2026 sealed snapshot: 2 likes, 344 views, 0 reposts, 2 replies. Months of work and profitable wallets are author claims without performance evidence."],
+      "source_labels": ["AI strategy-inference proposal for automated Hyperliquid/DEX wallets and claimed months of experience, December 9, 2026 at 03:21:37 Beijing time"]
+    }
+  },
+  {
+    "id": "rea-laptop-lm-studio-stall-user-report",
+    "title": "笔记本尝试REA遇到LM Studio卡住：用户报告工具接入失败",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "法语用户抱怨在笔记本下载Reverse Engineer Anything后LM Studio卡住，并认为没有Claude Code不值得尝试；没有配置或日志，不将个人失败当官方依赖。",
+    "description": "2026年12月9日03:24:06（北京时间），一位法语用户以踩坑口吻说不要在笔记本下载Reverse Engineer Anything，称没有Claude Code就没有必要，LM Studio会卡住。可确认的是作者报告一次REA相关工具使用障碍，而不是完成了被分析目标的逆向。\n\n帖子没有笔记本配置、操作系统、REA或LM Studio版本、本地模型、接入命令、错误日志、内存情况及具体卡住阶段，不能推断根因为资源不足、协议不兼容或REA缺陷。没有Claude Code就无法用是该用户评价，不是经过文档核实的官方依赖，也不能推广为所有笔记本不可运行。本合集未安装工具、改配置或复现卡顿，作为AI逆向工作流中的失败自述保留未验证状态，没有补造目标成果。",
+    "sources": [{"label": "用户报告笔记本尝试Reverse Engineer Anything时LM Studio卡住，2026-12-09 03:24:06北京时间", "url": "https://x.com/i/status/2130382934729515451"}],
+    "snapshot_date": "2026-12-09", "metadata": ["2026-12-09封存0赞、25浏览、0转发、0回复；无环境或错误日志，不确认失败根因。"],
+    "en": {
+      "title": "A laptop REA attempt stalls in LM Studio: a user's tool-integration failure report",
+      "summary": "A French-language user complains that LM Studio stalls after a laptop attempt with Reverse Engineer Anything and considers trying without Claude Code pointless. No settings or logs establish an official dependency.",
+      "description": "At 03:24:06 Beijing time on December 9, 2026, a French-language user warns against downloading Reverse Engineer Anything onto a laptop, says it is not worth trying without Claude Code and reports LM Studio getting stuck. This establishes an author's account of a REA-related tool-use obstacle, not successful reversing of an analyzed target.\n\nThe post supplies no laptop specifications, operating system, REA or LM Studio version, local model, integration command, error log, memory information or exact stage of the stall. Insufficient resources, protocol incompatibility or a REA defect cannot be identified as the cause. The claim that it is pointless without Claude Code is the user's opinion, not a documented official requirement, and cannot establish that all laptops fail. This collection installed no tool, changed no settings and reproduced no stall. Retained as an unverified failure account in an AI-reversing workflow, without inventing a target achievement.",
+      "metadata": ["December 9, 2026 sealed snapshot: 0 likes, 25 views, 0 reposts, 0 replies. No environment details or error logs establish a root cause."],
+      "source_labels": ["User reports LM Studio stalling during a laptop attempt with Reverse Engineer Anything, December 9, 2026 at 03:24:06 Beijing time"]
+    }
+  },
+  {
     "id": "gemini-neon-obfuscated-js-antidebug-manual-steps",
     "title": "混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工",
     "category": "apps", "rea": "other-ai", "status": "unverified",
@@ -6229,13 +6357,19 @@
   },
   {
     "id":"clay-rea-claude-artifact-cloudflare-rebuild-project",
-    "title":"重建Clay：Cédric新称REA与Claude Artifact已复制，后端在Cloudflare",
+    "title":"Clay的两条重建自述：REA／Artifact与Claude+Grok的Apollo交付",
     "category":"apps","rea":"REA","status":"unverified",
-    "summary":"从正在重建到声称复制完成：Cédric报告REA／Claude研究Clay并以Artifact呈现、Cloudflare承载后端；仍无功能清单、代码或等价测试。",
-    "description":"2026年11月30日17:49:01（北京时间），Cédric（@flyingCedSeg）列出安装REA、指向现有软件、以Claude artifact重建的流程，明确写正在重建Clay；并建议Cloudflare MCP及5美元Worker的后端方案。Clay按原帖名称保留，具体产品版本及域名未确认。\n\n12月1日17:26:48，同作者新称让Claude指向REA、将其转成artifact，登录Clay后复制整个产品，并称后端在Cloudflare、能做Clay的一切。他邀请读者索要演示视频。本条据此由进行中改为未验证的完成自述，而不是仍称作者只在计划，也不是认定全功能等价。\n\n两帖都没有实际REA调用、明确功能范围、数据接入、artifact、后端代码、账单或对照测试。5美元不是完整系统成本，登录不证明有权复制所有内容，Cloudflare部署自述也不证明每项集成可用。补取核对同一作者和文字，未访问账户、部署或运行目标；不从此例推出所有SaaS已可被替代。",
-    "sources":[{"label":"flyingCedSeg的Clay重建与Cloudflare建议，2026-11-30 17:49:01北京时间","url":"https://x.com/i/status/2127339106485096618"},{"label":"Cédric称复制Clay完成、后端在Cloudflare，2026-12-01 17:26:48北京时间","url":"https://x.com/i/status/2127695902831763488"}],
-    "snapshot_date":"2026-12-01","metadata":["旧候选封存0赞、30浏览、0转发、1回复；新候选0赞、25浏览、0转发、0回复；完成及全功能仅作者说法。"],
-    "en":{"title":"Rebuilding Clay: Cédric now claims an REA/Claude Artifact copy with a Cloudflare backend","summary":"Cédric moves from rebuilding to claiming a completed copy: REA/Claude investigation, an Artifact interface and a Cloudflare backend. Features, code and equivalence tests remain unavailable.","description":"At 17:49:01 Beijing time on November 30, 2026, Cédric (@flyingCedSeg) outlines installing REA, pointing it at existing software and rebuilding it as a Claude artifact, explicitly saying Clay is being rebuilt. He suggests Cloudflare MCP and a $5 Worker for the backend. Clay remains as named; the product version and domain are unconfirmed.\n\nAt 17:26:48 on December 1, the same author now says he pointed Claude at REA, converted it to an artifact, logged into Clay and replicated the whole product. He claims the backend is on Cloudflare and can do everything Clay does, inviting requests for a video. Accordingly this entry moves from in-progress to an unverified completion report: neither continuing to describe only a plan nor establishing full feature parity.\n\nNeither post supplies actual REA calls, a feature inventory, integrations, the artifact, backend code, bills or comparison tests. Five dollars is not the total system cost; logging in establishes no blanket copying permission, and claimed Cloudflare deployment does not prove all integrations work. Retrieval checked the same author's identity and wording. No account access, deployment or target execution occurred here, and this example does not establish that all SaaS is replaceable.","metadata":["Older sealed candidate: 0 likes, 30 views, 0 reposts, 1 reply. New candidate: 0 likes, 25 views, 0 reposts, 0 replies. Completion and full functionality are author claims only."],"source_labels":["flyingCedSeg's Clay rebuild and Cloudflare suggestion, November 30, 2026 at 17:49:01 Beijing time","Cédric claims a completed Clay copy and Cloudflare backend, December 1, 2026 at 17:26:48 Beijing time"]}
+    "summary":"保留Cédric的REA／Claude Artifact与Cloudflare自述；另一用户称四月用Claude+Grok重建Clay、改进intent scraping并向Apollo作headless交付。两者未确认同项目，无等价测试。",
+    "description":"2026年11月30日17:49:01（北京时间），Cédric（@flyingCedSeg）列出安装REA、指向现有软件、以Claude artifact重建的流程，明确写正在重建Clay；并建议Cloudflare MCP及5美元Worker的后端方案。Clay按原帖名称保留，具体产品版本及域名未确认。\n\n12月1日17:26:48，同作者新称让Claude指向REA、将其转成artifact，登录Clay后复制整个产品，并称后端在Cloudflare、能做Clay的一切。他邀请读者索要演示视频。本条据此由进行中改为未验证的完成自述，而不是仍称作者只在计划，也不是认定全功能等价。\n\n两帖都没有实际REA调用、明确功能范围、数据接入、artifact、后端代码、账单或对照测试。5美元不是完整系统成本，登录不证明有权复制所有内容，Cloudflare部署自述也不证明每项集成可用。此前补取核对同一作者和文字，未访问账户、部署或运行目标；不从此例推出所有SaaS已可被替代。\n\n12月9日00:53:35的新回复提供同一Clay目标的另一条实施自述：用户称四月用Claude+Grok逆向整个平台，改进intent scraping，即原文所称意向信息抓取，并向@useapolloio以headless方式跨业务线交付。它没有明确四月的年份、产品版本、接口或交付对象的确认，也不能据提及Apollo推断对方接受或验证。该用户没有表明使用REA、Artifact或Cloudflare，未确认与Cédric同一人或同一实现；按同目标追加，不将两人的成果拼成一个系统。\n\n新帖还暗示将有更便宜的大规模sequencing替代，但没有实现或结果，不当作已完成的附加功能。没有源码、演示、抓取质量、业务覆盖清单或等价测试，整个平台和跨全部业务线仍是作者说法。本合集未运行目标或接触账号，保留unverified。",
+    "sources":[{"label":"flyingCedSeg的Clay重建与Cloudflare建议，2026-11-30 17:49:01北京时间","url":"https://x.com/i/status/2127339106485096618"},{"label":"Cédric称复制Clay完成、后端在Cloudflare，2026-12-01 17:26:48北京时间","url":"https://x.com/i/status/2127695902831763488"},{"label":"另一用户的Claude+Grok重建Clay与Apollo headless交付自述，2026-12-09 00:53:35北京时间","url":"https://x.com/i/status/2130345055428788226"}],
+    "snapshot_date":"2026-12-09","metadata":["旧候选封存0赞、30浏览、0转发、1回复；12月1日候选0赞、25浏览、0转发、0回复；完成及全功能仅作者说法。","2026-12-09新候选封存0赞、183浏览、0转发、0回复；四月是回溯实施时间，12月9日为公开报告时间，未核交付。"],
+    "en":{
+      "title":"Two Clay rebuild accounts: REA/Artifact and a Claude+Grok headless delivery claim involving Apollo",
+      "summary":"Cédric's REA/Claude Artifact and Cloudflare account is retained. Another user claims an April Claude+Grok rebuild, improved intent scraping and headless delivery to Apollo. These are not established as the same project, and no equivalence tests are supplied.",
+      "description":"At 17:49:01 Beijing time on November 30, 2026, Cédric (@flyingCedSeg) outlines installing REA, pointing it at existing software and rebuilding it as a Claude artifact, explicitly saying Clay is being rebuilt. He suggests Cloudflare MCP and a $5 Worker for the backend. Clay remains as named; the product version and domain are unconfirmed.\n\nAt 17:26:48 on December 1, the same author now says he pointed Claude at REA, converted it to an artifact, logged into Clay and replicated the whole product. He claims the backend is on Cloudflare and can do everything Clay does, inviting requests for a video. Accordingly this entry moves from in-progress to an unverified completion report: neither continuing to describe only a plan nor establishing full feature parity.\n\nNeither post supplies actual REA calls, a feature inventory, integrations, the artifact, backend code, bills or comparison tests. Five dollars is not the total system cost; logging in establishes no blanket copying permission, and claimed Cloudflare deployment does not prove all integrations work. Earlier retrieval checked the same author's identity and wording. No account access, deployment or target execution occurred here, and this example does not establish that all SaaS is replaceable.\n\nA new reply at 00:53:35 Beijing time on December 9 adds another implementation account targeting Clay. A user says they reverse-engineered the entire platform with Claude+Grok in April, improved what they call intent scraping, then shipped headless to @useapolloio across all lines of business. The year of that April, product version, interfaces and confirmation from the delivery recipient are unspecified. Mentioning Apollo does not establish acceptance or verification by it. The user does not identify REA, Artifact or Cloudflare use and is not established as Cédric or the same implementation. This is appended under the same target without combining the two people's achievements into one system.\n\nThe new post also hints at a cheaper alternative to sequencing at scale, but supplies no implementation or result, so this is not recorded as a completed extra feature. Without source, demonstration, scraping-quality measurements, a business-coverage inventory or equivalence tests, entire-platform and all-lines-of-business scope remain author claims. This collection ran no target and accessed no accounts; status remains unverified.",
+      "metadata":["Older sealed candidate: 0 likes, 30 views, 0 reposts, 1 reply. December 1 candidate: 0 likes, 25 views, 0 reposts, 0 replies. Completion and full functionality are author claims only.","December 9, 2026 new candidate: 0 likes, 183 views, 0 reposts, 0 replies. April is the retrospective implementation period; December 9 is the public report date. Delivery was not verified."],
+      "source_labels":["flyingCedSeg's Clay rebuild and Cloudflare suggestion, November 30, 2026 at 17:49:01 Beijing time","Cédric claims a completed Clay copy and Cloudflare backend, December 1, 2026 at 17:26:48 Beijing time","Another user's Claude+Grok Clay rebuild and Apollo headless-delivery account, December 9, 2026 at 00:53:35 Beijing time"]
+    }
   },
   {
     "id":"cap-exe-gemini-carbon-encoder-fallback-repair-report",

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](../cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
+- [照片往返修音频放大器：用户称Claude帮自己完成维修](../cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**
 - [升级失败的相机：作者把emergency mode故障交给Claude调查](../cases/claude-camera-failed-firmware-emergency-mode-investigation.md) — 相机固件升级失败后一直停在紧急模式，作者称让Claude持续修复；未报告明确恢复结果或逆向步骤。 **[其他 AI 逆向 · 进行中]**
 - [音箱改固件变砖后换模型：用户称Grok拒绝恢复，Claude接手救回](../cases/voice-assistant-speaker-grok-brick-claude-recovery-report.md) — 用户称Grok研究语音助手音箱固件、修改上传后设备变砖，随后拒绝还原；Claude接手恢复并装回修改版。品牌、代码和日志缺失。 **[其他 AI 逆向 · 待验证]**
 - [以Muse Charm为参照的自制钥匙扣：作者称Claude写固件、连接Mac上的Agent](../cases/muse-charm-inspired-claude-diy-agent-keychain.md) — 作者称用17.89美元自制类似AI钥匙扣，显示SaaS状态并按键派工给Mac Studio；是功能替代自述，非Meta设备协议逆向，经营数值仅演示。 **[其他 AI 逆向 · 相关项目]**
