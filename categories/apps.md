@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟](../cases/agent-parallel-android-apk-decompile-desktop-freeze.md) — 作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。 **[其他 AI 逆向 · 分析测试]**
+- [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
 - [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。 **[其他 AI 逆向 · 分析测试]**
@@ -1313,7 +1315,7 @@
 - [Ledger Reborn：研究 QuickBooks 后制作独立记账应用](../cases/ledger-reborn-accounting-app.md) — 第三方报告称REA／Ghidra研究QuickBooks后制作Python／SQLite记账应用；11月1日新增Mac2024版、逐账户到分对照三张报表的说法，仍无独立审计。 **[REA · 相关项目]**
 - [红果短剧：用 REA 逆向并去除广告与悬浮窗](../cases/hongguo-short-drama-ad-removal.md) — 发帖者自述用 REA 逆向红果短剧应用，实现去广告和去悬浮窗功能；连续观看一天未见广告的结果尚未独立核验。 **[REA · 待验证]**
 - [Profound：用 REA 研究并重建 SaaS 工作台](../cases/profound-rea-reconstruction.md) — 作者称用 REA 逆向 Profound 的官网、工作台与管理后台并开源重建项目；所述数据为虚构示例，功能尚未独立核验。 **[REA · 待验证]**
-- [Codex Desktop：REA差异研究、开源平替与OpenClaw桌面idea](../cases/codex-desktop-rea-attempt.md) — 早期REA差异研究未报发现，读者另提Grok开源平替；Jon Brown新称曾做有bug的OpenClaw桌面应用，考虑借REA重试，尚未实施验证。 **[REA · 进行中]**
+- [Codex Desktop：REA差异研究、开源平替与OpenClaw桌面idea](../cases/codex-desktop-rea-attempt.md) — 早期REA差异研究未报发现，另有Grok平替与OpenClaw桌面idea；12月8日读者再提用REA理解Codex表现，仍无实施或发现。 **[REA · 进行中]**
 - [Mac 桌面软件：用 REA 制作分析文档与 UI 参考手册](../cases/mac-app-rea-analysis-workflow.md) — 作者称用 WorkBuddy、DeepSeek 与 REA 分析 Mac 软件，并生成技术/UI 文档及采集工具。 **[REA · 待验证]**
 - [Apple Weather：作者自述用 REA 重建天气应用](../cases/apple-weather-rea-rebuild.md) — 发帖者称用 REA 制作 Apple Weather 克隆；其评分比较未说明方法或独立验证。 **[REA · 待验证]**
 - [Linux cal：从无符号程序追出 1752 年日历切换](../cases/linux-cal-1752-switch.md) — 用 REA 分析无符号 calendar 二进制，定位 1752 年缺失日期规则并作选项测试。 **[REA]**

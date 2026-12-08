@@ -1,5 +1,117 @@
 [
   {
+    "id": "claude-obscure-childhood-games-web-replay",
+    "title": "童年冷门游戏放上网页：作者称Claude寻找、反编译并恢复可玩",
+    "category": "games", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称让Claude寻找并反编译一批童年冷门游戏，放到网站供自己重玩和朋友分享；游戏、网站与实现未公开。",
+    "description": "2026年12月8日04:57:18（北京时间），一位回复作者以童年喜欢的冷门游戏为例，称让Claude找到这些游戏、反编译，并让它们在网站上运行，方便自己重玩和与朋友分享。目标是把难以获取或运行的旧游戏恢复成易分享的网页体验，而非单纯生成相似新游戏。\n\n帖子没有给出游戏名称、原平台、网站、源码、使用的反编译器、资源来源或运行对照，无法判断是完整移植、部分玩法恢复还是结合模拟器的网页封装。找到、反编译和网页可玩均为作者自述，不证明源码匹配、完整通关或授权情况。材料未提供署名；未取得游戏、访问其网站或运行代码，按具体但未独立核验的游戏保存报告收录。",
+    "sources": [{"label": "作者回复称Claude寻找、反编译童年冷门游戏并放到网站，2026-12-08 04:57:18北京时间", "url": "https://x.com/i/status/2130043998597423355"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存0赞、156浏览、0转发、2回复；没有可检查的游戏清单或网站。"],
+    "en": {
+      "title": "Obscure childhood games on the web: an author credits Claude with finding, decompiling and making them playable",
+      "summary": "The author says Claude found and decompiled obscure childhood games and made them work on a website for replay and sharing. The games, website and implementation are undisclosed.",
+      "description": "At 04:57:18 Beijing time on December 8, 2026, a reply author gives beloved obscure childhood games as an example: they had Claude find and decompile the games and make them work on a website for personal replay and easy sharing with friends. The target is recovering older games as an accessible, shareable web experience, rather than merely generating similar new games.\n\nThe post supplies no game names, original platforms, website, source code, decompiler, asset provenance or execution comparison. It is unclear whether this means full ports, partial gameplay recovery or web packaging around emulation. Discovery, decompilation and web playability are all author reports, not proof of source matching, complete playthroughs or rights clearance. Attribution is absent from the material. No game was obtained, website visited or code run here. Included as a concrete but independently unverified game-preservation report.",
+      "metadata": ["December 8, 2026 sealed snapshot: 0 likes, 156 views, 0 reposts, 2 replies. No inspectable game list or website."],
+      "source_labels": ["Author says Claude found and decompiled obscure childhood games for a website, December 8, 2026 at 04:57:18 Beijing time"]
+    }
+  },
+  {
+    "id": "agent-parallel-android-apk-decompile-desktop-freeze",
+    "title": "同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟",
+    "category": "apps", "rea": "other-ai", "status": "analysis-test",
+    "summary": "作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。",
+    "description": "2026年12月8日05:15:19（北京时间），作者称在hunting过程中，一个Agent试图同时反编译两个Android APK，导致CPU承压，整个桌面冻结近一分钟；随后另一个Agent查明了原因。APK是Android应用安装包，具体应用与研究目标没有具名，不能据hunting推定发现了漏洞。\n\n这条记录保留AI辅助逆向的资源管理失败经验，而非成功还原应用的报告。作者以此强调guardrails，但没有披露Agent或模型、反编译器、机器配置、并发策略、监测数据、确切根因或修复措施。近一分钟为作者估计，并非本合集测量；另一Agent能够诊断也不等于问题已经修复或提供了可复现的诊断。材料缺署名，未运行APK或重现冻结，analysis-test表示分析与失败经验，不表示独立测试通过。",
+    "sources": [{"label": "作者报告并行反编译Android APK导致桌面冻结与另一Agent诊断，2026-12-08 05:15:19北京时间", "url": "https://x.com/i/status/2130048535253160280"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存0赞、270浏览、0转发、0回复；目标、根因与修复未披露。"],
+    "en": {
+      "title": "Two Android APKs decompiled at once: an author reports an agent task freezing the desktop for almost a minute",
+      "summary": "An author says simultaneous APK decompilation overloaded the CPU and another agent diagnosed the desktop freeze. APK identities, tools, root cause and remediation are undisclosed.",
+      "description": "At 05:15:19 Beijing time on December 8, 2026, an author says that while hunting, an agent tried to decompile two Android APKs simultaneously, overwhelming the CPU and freezing the whole desktop for almost a minute. Another agent subsequently identified why it froze. APKs are Android application packages; neither the applications nor the research target is named, and hunting alone does not establish a vulnerability discovery.\n\nThis records a resource-management failure during AI-assisted reversing, not successful application reconstruction. The author invokes guardrails but supplies no agent or model, decompiler, hardware configuration, concurrency policy, monitoring data, exact root cause or fix. Almost a minute is the author's estimate, not a measurement by this collection. An agent diagnosing the issue does not establish that it was fixed or that a reproducible diagnosis was published. Attribution is absent. No APK was run and no freeze reproduced here; analysis-test denotes analysis and failure experience, not an independently passed test.",
+      "metadata": ["December 8, 2026 sealed snapshot: 0 likes, 270 views, 0 reposts, 0 replies. Targets, root cause and fix are undisclosed."],
+      "source_labels": ["Author reports a desktop freeze from parallel Android APK decompilation and another agent's diagnosis, December 8, 2026 at 05:15:19 Beijing time"]
+    }
+  },
+  {
+    "id": "benefits-buyers-ai-citations-claude-marketing-research",
+    "title": "福利服务买家问AI该找谁：作者称Claude Code反查引用网站后推进内容与外联",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者报告Grok写简报、Claude Code研究AI给福利服务买家的引用来源、Neon写三篇文章并向来源站点外联；没有推荐效果对照。",
+    "description": "2026年12月8日05:19:59（北京时间），作者称把一则号召放进Grok的帖子交给Grok，约一小时内推进了一套营销流程：Grok读帖并写一页简报，Claude Code组成的营销部门反查福利服务买家询问该雇谁时AI引用哪些网站，Neon写三篇文章并上线，随后向AI反复引用的网站发出外联邮件。研究对象是AI推荐结果中可观察的引用来源，不是恢复模型权重或推荐算法源码。\n\n约一小时是整套流程的自报时长，不是单独逆向工时。帖子未列出被查询的AI、提问样本、福利服务类别、引用站点、文章、邮件或前后推荐率；Neon的具体产品与模型也未说明。不能由上线与外联推断获得收录、客户或更好的AI可见度。材料缺署名；没有复查引用、访问文章或发送邮件，仅按未核验的黑盒引用研究及后续内容工作流自述保留。",
+    "sources": [{"label": "作者自述Grok简报、Claude Code引用研究与Neon内容外联流程，2026-12-08 05:19:59北京时间", "url": "https://x.com/i/status/2130049708437512359"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存0赞、10浏览、0转发、0回复；三篇上线文章与约一小时均为作者自述。"],
+    "en": {
+      "title": "Who should benefits buyers hire? An author reports Claude Code citation research leading to content and outreach",
+      "summary": "The author reports a Grok brief, Claude Code analysis of sites AI cites for benefits buyers, three Neon-written articles and outreach to cited sites. No recommendation-effect comparison is supplied.",
+      "description": "At 05:19:59 Beijing time on December 8, 2026, an author says they put a post asking to be fed to Grok into Grok and advanced a marketing workflow in about an hour. Grok read the post and wrote a one-page brief. Their Claude Code marketing department reverse-engineered which sites AI cites when benefits buyers ask whom to hire. Neon wrote three articles that went live, and outreach emails went to sites AI repeatedly cites. The research target is observable citation sources in AI recommendations, not recovery of model weights or recommendation-algorithm source code.\n\nAbout an hour is the reported duration of the overall workflow, not isolated reversing time. The post supplies no queried AI, prompt sample, benefits-service category, cited sites, articles, emails or before/after recommendation rate. The specific Neon product and model are also unspecified. Publication and outreach do not establish placement, customers or improved AI visibility. Attribution is absent. No citations were rechecked, articles visited or emails sent here. Retained as an unverified account of black-box citation research and subsequent content work.",
+      "metadata": ["December 8, 2026 sealed snapshot: 0 likes, 10 views, 0 reposts, 0 replies. Three live articles and about an hour are author reports."],
+      "source_labels": ["Author describes a Grok brief, Claude Code citation research and Neon content/outreach workflow, December 8, 2026 at 05:19:59 Beijing time"]
+    }
+  },
+  {
+    "id": "instagram-three-video-format-claude-coded-animation-skill",
+    "title": "拆解三条视频的Instagram账号：作者把格式做成Claude代码动画技能",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称逆向一个三条视频获1970万浏览的账号格式，再让Claude写代码生成自己的动画；自报新视频两小时6.2万浏览，未独立核验。",
+    "description": "2026年12月8日06:07:56（北京时间），作者称拆解一个只有三条视频、合计1970万浏览的Instagram账号，将其格式转换成Claude skill，再用自己的版本发布视频，自报两小时已有6.2万浏览。目标是把可观察的视频叙事与呈现格式转为可复用的代码生成流程，而非恢复Instagram软件或推荐算法。\n\n作者明确强调不是视频生成模型：Claude编写构建角色、环境、动画、镜头运动以及渲染视频的代码，并称无需手动动画。帖子没有公开参考账号、具体三条视频、格式拆解、代码、技能正文、渲染引擎或对照。技能只给出短链，未审其实现或观看生成视频；无法验证全流程无人工动画或复制忠实度。1970万与6.2万是帖子转述的账号与作品表现，不是候选帖子自身浏览量，也不证明格式拆解造成传播增长。材料缺署名，按具体但未核验的作品格式研究与技能报告收录。",
+    "sources": [{"label": "作者报告Instagram三视频格式拆解、Claude代码动画技能与两小时浏览量，2026-12-08 06:07:56北京时间", "url": "https://x.com/i/status/2130061776876433916"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08候选自身快照34赞、1785浏览、2转发、3回复；区别于正文自报的作品浏览量。"],
+    "en": {
+      "title": "An Instagram account with three videos: turning its format into a Claude-coded animation skill",
+      "summary": "The author says they analyzed an account format with 19.7 million views from three videos, then used Claude-written animation code for their own video, reportedly reaching 62,000 views in two hours. Not independently verified.",
+      "description": "At 06:07:56 Beijing time on December 8, 2026, the author says they reverse-engineered the format of an Instagram account with only three videos and 19.7 million views, turned it into a Claude skill and published their own version, reportedly reaching 62,000 views in two hours. The target is converting observable narrative and presentation patterns into a reusable code-generation workflow, not recovering Instagram software or its recommendation algorithm.\n\nThe author explicitly distinguishes this from video-generation models: Claude writes code for characters, environments, animations, camera movements and rendering, reportedly without manual animation. The post provides no reference account, specific three videos, format breakdown, code, skill text, rendering engine or comparison. The skill appears only as a short link; its implementation was not inspected and the generated video was not watched. An entirely manual-animation-free workflow and recreation fidelity remain unverified. The 19.7 million and 62,000 figures concern reported account and video performance, not the candidate post's own views, and do not establish that format analysis caused growth. Attribution is absent. Included as a concrete but unverified creative-format research and skill report.",
+      "metadata": ["December 8, 2026 candidate snapshot: 34 likes, 1,785 views, 2 reposts, 3 replies. These differ from the video-view figures reported in the text."],
+      "source_labels": ["Author reports an Instagram three-video format analysis, Claude-coded animation skill and two-hour view count, December 8, 2026 at 06:07:56 Beijing time"]
+    }
+  },
+  {
+    "id": "ai-trading-ea-reconstruction-m1-tick-data-critique",
+    "title": "AI重建交易EA的视频批评：评论者指出M1测试缺真实tick数据",
+    "category": "algorithms", "rea": "other-ai", "status": "analysis-test",
+    "summary": "评论者讨论从历史与创建者描述重建交易算法的视频，认为M1测试在缺真实tick数据时不可靠；未给EA身份、原始测试数据或独立重跑。",
+    "description": "2026年12月8日06:50:01（北京时间），评论者称多次看过一段实验视频后决定分析：从交易历史、EA创建者的描述及其他信息反推交易算法可以有效，但视频作者忽略了在M1上测试却没有真实tick数据的问题。EA即Expert Advisor，是自动执行交易策略的程序；M1是一分钟周期，tick是更细粒度的市场报价记录。研究目标是由可观察交易行为恢复策略，评论焦点是验证是否足以支持效果主张。\n\n评论者认为这样的M1测试容易制造盈利印象，强调AI发展之后更应重视彻底验证。能与原策略相似甚至更好是评论者的一般判断，不是此项目已测得的结果。材料未命名EA、视频作者、交易平台、模型、区间、费用、原始行情或收益对照；未观看所链视频、核对其tick设置或重跑回测，因此缺数据的批评也保留评论者归因。不能确认与既有EA多Agent架构idea是同一项目，不强行合并；按二手实验批评收录，不推荐策略或承诺收益。",
+    "sources": [{"label": "评论者分析交易算法重建视频并质疑M1与真实tick数据，2026-12-08 06:50:01北京时间", "url": "https://x.com/i/status/2130072364830306552"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存6赞、503浏览、1转发、0回复；分析测试为评论者报告，没有独立回测。"],
+    "en": {
+      "title": "Critiquing an AI trading-EA reconstruction video: a commenter flags M1 testing without real tick data",
+      "summary": "A commenter discusses reconstructing trading algorithms from history and creator descriptions, warning that M1 tests without real tick data are unreliable. EA identity, original test data and an independent rerun are absent.",
+      "description": "At 06:50:01 Beijing time on December 8, 2026, a commenter says they decided to analyze an experiment video after watching it repeatedly. They argue that inferring trading algorithms from trading history, EA creator descriptions and other information can work, but that the video author neglected the problem of M1 tests without real tick data. EA means Expert Advisor, an automated trading-strategy program; M1 is a one-minute timeframe and ticks are finer-grained market quote records. The target is recovering a strategy from observable trading behavior; the critique concerns whether validation supports performance claims.\n\nThe commenter argues that such M1 tests can create an appearance of profitability and that thorough verification becomes more important as AI develops. Similar or even better than the original is their general assessment, not a measured result for this project. The material names no EA, video author, trading platform, model, period, costs, raw market data or return comparison. The linked video was not watched, its tick settings not checked and backtests not rerun here, so the missing-data criticism also remains attributed to the commenter. Identity with the existing multi-agent EA architecture idea is unestablished and the records are not forcibly merged. Included as secondary experimental criticism, not a strategy recommendation or return promise.",
+      "metadata": ["December 8, 2026 sealed snapshot: 6 likes, 503 views, 1 repost, 0 replies. The analysis is a commenter report, without an independent backtest."],
+      "source_labels": ["Commenter analyzes a trading-algorithm reconstruction video and questions M1/real-tick testing, December 8, 2026 at 06:50:01 Beijing time"]
+    }
+  },
+  {
+    "id": "rea-reviews-notion-treg-cross-site-feedback",
+    "title": "/REA-reviews研究Notion：作者称跨10站读1809条评论、成本0.12美元",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者以Notion演示Agent评论研究技能，自报10站1809条评论、0.12美元并称AI是首要抱怨；采样、统计方法与完整结果未公开。",
+    "description": "2026年12月8日06:58（北京时间），作者介绍/REA-reviews，称该skill让AI Agent阅读公司的用户评论，并以Notion为实际示例：跨10个站点读1809条评论，花费0.12美元，首要抱怨是AI。它运行在treg之上，作者称不需要账号或API密钥。目标是从公开用户反馈反推产品痛点，而非反编译Notion客户端；名称含REA不代表已确认使用本地二进制逆向工具。\n\n材料没有列出10个站点、评论时间范围、去重方法、样本、主题计数、模型、成本组成或完整报告，无法确认覆盖了全部评论、AI抱怨的具体含义、代表性或统计排名。0.12美元为作者自报的该次运行成本，不是普遍费用保证。材料缺署名，技能与展示只见短链，未读取代码、运行treg或独立重算；按具体的AI辅助产品反馈研究收录，不将样本结论推成全体Notion用户意见。",
+    "sources": [{"label": "作者介绍/REA-reviews并报告Notion跨站评论样本与成本，2026-12-08 06:58北京时间", "url": "https://x.com/i/status/2130074373847695683"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存2赞、230浏览、0转发、1回复；1809评论、10站、0.12美元均为作者报告。"],
+    "en": {
+      "title": "/REA-reviews studies Notion: an author reports 1,809 reviews across 10 sites for $0.12",
+      "summary": "An author demonstrates an agent review-research skill on Notion, reporting 1,809 reviews from 10 sites for $0.12, with AI as the top complaint. Sampling, methods and full results are absent.",
+      "description": "At 06:58 Beijing time on December 8, 2026, an author introduces /REA-reviews, a skill said to have an AI agent read company reviews, and gives Notion as an actual example: 1,809 reviews across 10 sites for $0.12, with AI as the number-one complaint. It runs on treg, reportedly without accounts or API keys. The target is inferring product pain points from public user feedback, not decompiling the Notion client; REA in the name does not establish use of local binary-reversing tools.\n\nThe material supplies no list of the 10 sites, review period, deduplication method, samples, topic counts, model, cost breakdown or full report. Exhaustive review coverage, the specific meaning of AI complaints, representativeness and statistical ranking are unconfirmed. The $0.12 figure is the author's reported cost for this run, not a general pricing guarantee. Attribution is absent. The skill and demonstration appear only as short links. No code was read, treg run or statistics independently recomputed here. Included as concrete AI-assisted product-feedback research, not a conclusion about all Notion users.",
+      "metadata": ["December 8, 2026 sealed snapshot: 2 likes, 230 views, 0 reposts, 1 reply. The 1,809 reviews, 10 sites and $0.12 are author reports."],
+      "source_labels": ["Author introduces /REA-reviews and reports a cross-site Notion review sample and cost, December 8, 2026 at 06:58 Beijing time"]
+    }
+  },
+  {
+    "id": "paper-mac-custom-components-shaders-mcp-extension",
+    "title": "逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作",
+    "category": "apps", "rea": "unknown", "status": "related-project",
+    "summary": "作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。",
+    "description": "2026年12月8日07:30:02（北京时间），作者称逆向Paper的Mac应用，为它增加由原生属性控件驱动的自定义组件与着色器，并称完全兼容Paper MCP server，因此可由AI创建和更新这些对象。目标是扩展既有设计应用的组件与视觉呈现能力，再把扩展接入AI可调用的操作接口；MCP是供Agent连接工具的协议。\n\n帖子明确建立逆向扩展与AI使用的联系，但没有说逆向阶段本身使用了AI，也没有具名模型，因此rea保留unknown，按related-project收录，不写成Claude已经完成逆向。未提供Paper版本、扩展实现、代码、安装步骤、兼容测试矩阵或完整演示，完全兼容是作者主张，不表示已核验所有MCP操作或未来版本。材料缺署名；未读取所链演示、运行Paper或安装扩展，不判断项目授权或原作者认可。",
+    "sources": [{"label": "作者报告Paper Mac逆向、自定义组件与着色器和MCP兼容，2026-12-08 07:30:02北京时间", "url": "https://x.com/i/status/2130082434549260314"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存103赞、7739浏览、1转发、10回复；热度不证明兼容性，逆向阶段AI归因未确认。"],
+    "en": {
+      "title": "Reversing Paper's Mac app for custom components and shaders: an author reports AI access through MCP",
+      "summary": "The author reports reversing Paper's Mac app for custom components and shaders with native property controls, compatible with Paper MCP for AI creation and updates. AI use during reversing is unspecified.",
+      "description": "At 07:30:02 Beijing time on December 8, 2026, an author says they reverse-engineered Paper's Mac app to add custom components and shaders powered by native property controls. They claim full compatibility with the Paper MCP server, allowing AI to create and update those objects. The target is extending an existing design application's components and visual presentation, then exposing the extension through an AI-callable interface. MCP is a protocol connecting agents to tools.\n\nThe post explicitly connects the reversed extension to AI use, but does not say AI assisted the reversing itself or name a model. Accordingly rea remains unknown and the entry is a related-project, not a claim that Claude performed the reverse engineering. No Paper revision, extension implementation, code, installation instructions, compatibility matrix or full demonstration is provided. Fully compatible is the author's claim, not validation of every MCP operation or future revision. Attribution is absent. The linked demonstration was not inspected, Paper was not run and no extension was installed here. Authorization or approval by Paper's creators is not inferred.",
+      "metadata": ["December 8, 2026 sealed snapshot: 103 likes, 7,739 views, 1 repost, 10 replies. Engagement does not prove compatibility; AI attribution for the reversing stage is unconfirmed."],
+      "source_labels": ["Author reports Paper Mac reversing, custom components/shaders and MCP compatibility, December 8, 2026 at 07:30:02 Beijing time"]
+    }
+  },
+  {
     "id": "claude-skills-reference-song-suno-ableton-workflow",
     "title": "参考歌曲到Suno再到Ableton：作者以Claude skills拆声音、迭代提示与修音轨",
     "category": "algorithms", "rea": "other-ai", "status": "in-progress",
@@ -48063,8 +48175,8 @@
     "category": "apps",
     "status": "in-progress",
     "rea": "REA",
-    "summary": "早期REA差异研究未报发现，读者另提Grok开源平替；Jon Brown新称曾做有bug的OpenClaw桌面应用，考虑借REA重试，尚未实施验证。",
-    "description": "较早的一则个人自述称，作者在其两个Codex账号被封后想到自己曾尝试用REA逆向Codex Desktop，目的是理解它为何比Codex CLI工作得更好。该帖没有说明封禁原因，也没有分析发现、重建或验证；账号事件不建立逆向导致封禁的因果。\n\n2026年10月31日03:36:40（北京时间），另一读者以Codex App不开源为背景，直接向@grok提出为何没人尝试反编译并构建开源平替。它是同一桌面应用目标的替代品idea，不把两人视为同一作者或同一实施项目。该请求未提REA，也未说已经调用Grok完成分析。\n\n2026年11月1日05:38:37，Jon Brown（@jb510）又称约六个月前曾为OpenClaw做过类似Codex Desktop的应用，能工作但有bug，如今考虑因REA出现而重试。他没有说早期应用采用逆向，也未报告已用REA研究Codex；这里补充以Codex桌面体验为参考的OpenClaw客户端idea，不冒充前两项工作的进展。\n\n没有具体Codex版本、所需功能、平台、样本、仓库、规格或测试，不能认定取得源码、重建完整客户端或能复用OpenAI私有服务能力。原有进行中状态只表示早期尝试无结果，新的开源平替和OpenClaw方向仍是未验证建议。未下载、反编译或运行Codex App，也未验证旧应用或账号事件。",
+    "summary": "早期REA差异研究未报发现，另有Grok平替与OpenClaw桌面idea；12月8日读者再提用REA理解Codex表现，仍无实施或发现。",
+    "description": "较早的一则个人自述称，作者在其两个Codex账号被封后想到自己曾尝试用REA逆向Codex Desktop，目的是理解它为何比Codex CLI工作得更好。该帖没有说明封禁原因，也没有分析发现、重建或验证；账号事件不建立逆向导致封禁的因果。\n\n2026年10月31日03:36:40（北京时间），另一读者以Codex App不开源为背景，直接向@grok提出为何没人尝试反编译并构建开源平替。它是同一桌面应用目标的替代品idea，不把两人视为同一作者或同一实施项目。该请求未提REA，也未说已经调用Grok完成分析。\n\n2026年11月1日05:38:37，Jon Brown（@jb510）又称约六个月前曾为OpenClaw做过类似Codex Desktop的应用，能工作但有bug，如今考虑因REA出现而重试。他没有说早期应用采用逆向，也未报告已用REA研究Codex；这里补充以Codex桌面体验为参考的OpenClaw客户端idea，不冒充前两项工作的进展。\n\n2026年12月8日05:30:23（北京时间），另一位读者在回复中认为Codex仍是最好的，询问能否用REA弄清他们做了什么。这是理解Codex表现的独立研究建议，未指定Desktop、CLI、版本或待分析组件；仅作为相近行为差异研究方向的补充，不认定与早期作者同一项目，也不据此确认Codex优于其他工具。候选材料未提供该读者署名，没有实施、发现或对照。\n\n没有具体Codex版本、所需功能、平台、样本、仓库、规格或测试，不能认定取得源码、重建完整客户端或能复用OpenAI私有服务能力。原有进行中状态只表示早期尝试无结果，新的开源平替、OpenClaw与行为研究方向仍是未验证建议。未下载、反编译或运行Codex App，也未验证旧应用或账号事件。",
     "sources": [
       {
         "label": "作者自述尝试用 REA 研究 Codex desktop",
@@ -48077,27 +48189,34 @@
       {
         "label": "Jon Brown考虑借REA重试OpenClaw的Codex式桌面应用，2026-11-01",
         "url": "https://x.com/i/status/2116646046835331401"
+      },
+      {
+        "label": "另一读者提出用REA理解Codex表现，未指定客户端，2026-12-08 05:30:23北京时间",
+        "url": "https://x.com/i/status/2130052324693516555"
       }
     ],
-    "snapshot_date": "2026-11-01",
+    "snapshot_date": "2026-12-08",
     "metadata": [
       "早期证据为作者自述：尝试比较Codex Desktop与CLI，未报告发现；账号封禁因果未确认。",
       "10月31日候选快照0赞、36浏览、0转发；另一读者仅提出开源平替idea。",
-      "11月1日Jon Brown候选快照0赞、16浏览、0转发；约六个月前应用有bug，REA重试仍只是考虑。"
+      "11月1日Jon Brown候选快照0赞、16浏览、0转发；约六个月前应用有bug，REA重试仍只是考虑。",
+      "12月8日候选快照0赞、229浏览、0转发、0回复；新的REA研究建议无实施或比较结果。"
     ],
     "en": {
       "title": "Codex Desktop: REA comparison research, an open-source alternative and an OpenClaw desktop idea",
-      "summary": "Earlier REA comparison research has no findings, and a reader proposes a Grok-assisted alternative. Jon Brown now reports a buggy earlier OpenClaw desktop app and considers retrying with REA, without implementation evidence.",
-      "description": "In an earlier personal account, an author says that after two Codex accounts were banned, they remembered attempting to reverse-engineer Codex Desktop with REA to understand why it worked better than Codex CLI. No ban reason, analysis finding, reconstruction or validation is provided. The account event does not establish that reversing caused the bans.\n\nAt 03:36:40 Beijing time on October 31, 2026, another reader, noting that Codex App is not open source, asks @grok why nobody tries decompiling it to build an open-source alternative. This is an alternative-client idea for the same desktop target, not one author or implementation shared by both writers. That request does not mention REA or claim Grok completed analysis.\n\nAt 05:38:37 on November 1, 2026, Jon Brown (@jb510) says he built a Codex Desktop-like app for OpenClaw about six months earlier; it worked but was buggy, and he is considering trying again now that REA exists. He does not say the earlier app used reversing or that REA has now investigated Codex. This adds an OpenClaw-client idea referencing the Codex desktop experience, not progress on either earlier effort.\n\nThere is no specific Codex revision, desired feature set, platform, sample, repository, specification or test. Source recovery, a complete rebuilt client and access to OpenAI private services are not established. The retained in-progress status denotes the earlier attempt with no results; the new open-source and OpenClaw directions remain unverified suggestions. No Codex App download, decompilation or execution, earlier-app validation or account-event verification occurred here.",
+      "summary": "Earlier REA comparison research has no findings, alongside Grok-alternative and OpenClaw desktop ideas. On December 8 a reader again proposes using REA to understand Codex's performance, without implementation or findings.",
+      "description": "In an earlier personal account, an author says that after two Codex accounts were banned, they remembered attempting to reverse-engineer Codex Desktop with REA to understand why it worked better than Codex CLI. No ban reason, analysis finding, reconstruction or validation is provided. The account event does not establish that reversing caused the bans.\n\nAt 03:36:40 Beijing time on October 31, 2026, another reader, noting that Codex App is not open source, asks @grok why nobody tries decompiling it to build an open-source alternative. This is an alternative-client idea for the same desktop target, not one author or implementation shared by both writers. That request does not mention REA or claim Grok completed analysis.\n\nAt 05:38:37 on November 1, 2026, Jon Brown (@jb510) says he built a Codex Desktop-like app for OpenClaw about six months earlier; it worked but was buggy, and he is considering trying again now that REA exists. He does not say the earlier app used reversing or that REA has now investigated Codex. This adds an OpenClaw-client idea referencing the Codex desktop experience, not progress on either earlier effort.\n\nAt 05:30:23 Beijing time on December 8, 2026, another reply author says Codex is still the best and wonders whether REA could reveal what they do. This is an independent suggestion to study Codex's performance, without specifying Desktop, CLI, a revision or a component to analyze. It supplements the related behavior-comparison research direction, not evidence of the same project as the earlier author's or confirmation that Codex outperforms other tools. The candidate material supplies no attribution for this reader, implementation, finding or comparison.\n\nThere is no specific Codex revision, desired feature set, platform, sample, repository, specification or test. Source recovery, a complete rebuilt client and access to OpenAI private services are not established. The retained in-progress status denotes the earlier attempt with no results; the new open-source, OpenClaw and behavior-research directions remain unverified suggestions. No Codex App download, decompilation or execution, earlier-app validation or account-event verification occurred here.",
       "metadata": [
         "Earlier evidence is an author report of a Codex Desktop/CLI comparison attempt with no findings; account-ban causation is unconfirmed.",
         "October 31 candidate snapshot: 0 likes, 36 views, 0 reposts; another reader proposes an open-source alternative only.",
-        "November 1 Jon Brown candidate snapshot: 0 likes, 16 views, 0 reposts. The app from about six months earlier was buggy; retrying with REA remains a consideration."
+        "November 1 Jon Brown candidate snapshot: 0 likes, 16 views, 0 reposts. The app from about six months earlier was buggy; retrying with REA remains a consideration.",
+        "December 8 candidate snapshot: 0 likes, 229 views, 0 reposts, 0 replies. The new REA research suggestion has no implementation or comparison results."
       ],
       "source_labels": [
         "Author reports attempting to study Codex desktop with REA",
         "Another reader asks Grok about decompiling an open-source Codex App alternative, October 31, 2026 at 03:36:40",
-        "Jon Brown considers retrying an OpenClaw Codex-style desktop app with REA, November 1, 2026"
+        "Jon Brown considers retrying an OpenClaw Codex-style desktop app with REA, November 1, 2026",
+        "Another reader proposes REA research into Codex's performance without specifying a client, December 8, 2026 at 05:30:23 Beijing time"
       ]
     }
   },

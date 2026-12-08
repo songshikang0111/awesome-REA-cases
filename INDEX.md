@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3485 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3492 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（662）
+- [游戏与游戏保存](categories/games.md)（663）
 - [硬件与设备互通](categories/hardware.md)（896）
-- [应用与客户端](categories/apps.md)（1423）
-- [算法与功能重建](categories/algorithms.md)（504）
+- [应用与客户端](categories/apps.md)（1425）
+- [算法与功能重建](categories/algorithms.md)（508）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [童年冷门游戏放上网页：作者称Claude寻找、反编译并恢复可玩](cases/claude-obscure-childhood-games-web-replay.md) — 作者称让Claude寻找并反编译一批童年冷门游戏，放到网站供自己重玩和朋友分享；游戏、网站与实现未公开。 **[其他 AI 逆向 · 待验证]**
 - [Risky Woods Amiga到Godot：作者称Gemini 4 Neon high研究savestate、保留原物理](cases/risky-woods-amiga-savestate-gemini-godot-physics.md) — 作者报告逆向Risky Woods Amiga版的存档状态，以Gemini 4 Neon high在Godot中重建并称保留原物理；未给参数或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [端到端逆向Agent基准idea：24小时研究简化netherite，优化Minecraft末影龙速通](cases/agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea.md) — 作者拟用端到端逆向、非常规CUDA等任务取代旧基准，具体设想给Agent简化netherite和24小时，在Minecraft1.7.10未知种子追求末影龙策略；尚无得分。 **[其他 AI 逆向 · 待验证]**
 - [Hookshot时之笛重制版移植转述：AI反编译、Windows／Linux及DLSS均待核实](cases/hookshot-ocarina-remake-native-port-report.md) — 帖子称Hookshot在重制版发售两天后完成Windows／Linux原生移植，并支持高帧率、分辨率和DLSS；没有仓库、构建或演示验证，不与同目标的模拟器混计。 **[其他 AI 逆向 · 待验证]**
@@ -1590,6 +1591,8 @@
 
 ### 应用与客户端
 
+- [同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟](cases/agent-parallel-android-apk-decompile-desktop-freeze.md) — 作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。 **[其他 AI 逆向 · 分析测试]**
+- [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
 - [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。 **[其他 AI 逆向 · 分析测试]**
@@ -2901,7 +2904,7 @@
 - [Ledger Reborn：研究 QuickBooks 后制作独立记账应用](cases/ledger-reborn-accounting-app.md) — 第三方报告称REA／Ghidra研究QuickBooks后制作Python／SQLite记账应用；11月1日新增Mac2024版、逐账户到分对照三张报表的说法，仍无独立审计。 **[REA · 相关项目]**
 - [红果短剧：用 REA 逆向并去除广告与悬浮窗](cases/hongguo-short-drama-ad-removal.md) — 发帖者自述用 REA 逆向红果短剧应用，实现去广告和去悬浮窗功能；连续观看一天未见广告的结果尚未独立核验。 **[REA · 待验证]**
 - [Profound：用 REA 研究并重建 SaaS 工作台](cases/profound-rea-reconstruction.md) — 作者称用 REA 逆向 Profound 的官网、工作台与管理后台并开源重建项目；所述数据为虚构示例，功能尚未独立核验。 **[REA · 待验证]**
-- [Codex Desktop：REA差异研究、开源平替与OpenClaw桌面idea](cases/codex-desktop-rea-attempt.md) — 早期REA差异研究未报发现，读者另提Grok开源平替；Jon Brown新称曾做有bug的OpenClaw桌面应用，考虑借REA重试，尚未实施验证。 **[REA · 进行中]**
+- [Codex Desktop：REA差异研究、开源平替与OpenClaw桌面idea](cases/codex-desktop-rea-attempt.md) — 早期REA差异研究未报发现，另有Grok平替与OpenClaw桌面idea；12月8日读者再提用REA理解Codex表现，仍无实施或发现。 **[REA · 进行中]**
 - [Mac 桌面软件：用 REA 制作分析文档与 UI 参考手册](cases/mac-app-rea-analysis-workflow.md) — 作者称用 WorkBuddy、DeepSeek 与 REA 分析 Mac 软件，并生成技术/UI 文档及采集工具。 **[REA · 待验证]**
 - [Apple Weather：作者自述用 REA 重建天气应用](cases/apple-weather-rea-rebuild.md) — 发帖者称用 REA 制作 Apple Weather 克隆；其评分比较未说明方法或独立验证。 **[REA · 待验证]**
 - [Linux cal：从无符号程序追出 1752 年日历切换](cases/linux-cal-1752-switch.md) — 用 REA 分析无符号 calendar 二进制，定位 1752 年缺失日期规则并作选项测试。 **[REA]**
@@ -3016,6 +3019,10 @@
 
 ### 算法与功能重建
 
+- [福利服务买家问AI该找谁：作者称Claude Code反查引用网站后推进内容与外联](cases/benefits-buyers-ai-citations-claude-marketing-research.md) — 作者报告Grok写简报、Claude Code研究AI给福利服务买家的引用来源、Neon写三篇文章并向来源站点外联；没有推荐效果对照。 **[其他 AI 逆向 · 待验证]**
+- [拆解三条视频的Instagram账号：作者把格式做成Claude代码动画技能](cases/instagram-three-video-format-claude-coded-animation-skill.md) — 作者称逆向一个三条视频获1970万浏览的账号格式，再让Claude写代码生成自己的动画；自报新视频两小时6.2万浏览，未独立核验。 **[其他 AI 逆向 · 待验证]**
+- [AI重建交易EA的视频批评：评论者指出M1测试缺真实tick数据](cases/ai-trading-ea-reconstruction-m1-tick-data-critique.md) — 评论者讨论从历史与创建者描述重建交易算法的视频，认为M1测试在缺真实tick数据时不可靠；未给EA身份、原始测试数据或独立重跑。 **[其他 AI 逆向 · 分析测试]**
+- [/REA-reviews研究Notion：作者称跨10站读1809条评论、成本0.12美元](cases/rea-reviews-notion-treg-cross-site-feedback.md) — 作者以Notion演示Agent评论研究技能，自报10站1809条评论、0.12美元并称AI是首要抱怨；采样、统计方法与完整结果未公开。 **[其他 AI 逆向 · 待验证]**
 - [参考歌曲到Suno再到Ableton：作者以Claude skills拆声音、迭代提示与修音轨](cases/claude-skills-reference-song-suno-ableton-workflow.md) — 法语作者自述让Claude技能拆参考歌的声乐、乐器与效果，转换为Suno指令，再手动导出分轨交Claude操作Ableton；仍在初期混音。 **[其他 AI 逆向 · 进行中]**
 - [逐帧拆广告再换角色：作者用Claude写Seedance 2.5提示、交Higgsfield生成](cases/claude-frame-ad-seedance25-higgsfield-recreation.md) — 作者称上传广告给Claude，要求逐帧观察并写重建提示，再换入自己的角色生成；没有原广告身份、完整提示或相似度对照。 **[其他 AI 逆向 · 待验证]**
 - [Gemini 4 Neon拆爆款内容：把钩子、欲望、证据与节奏转为JSON模板](cases/gemini-neon-viral-content-mechanics-json-template.md) — 作者提出把高传播帖、广告或视频交Neon，拆主题之外的传播结构并转成产品可用模板；60秒与百万浏览为宣传范围，未给实例。 **[其他 AI 逆向 · 待验证]**

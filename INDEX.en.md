@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3485 entries**, organized by use case, without a Top-N or popularity threshold.
+**3492 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (662)
+- [Games and preservation](categories/en/games.md) (663)
 - [Hardware and interoperability](categories/en/hardware.md) (896)
-- [Applications and clients](categories/en/apps.md) (1423)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (504)
+- [Applications and clients](categories/en/apps.md) (1425)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (508)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Obscure childhood games on the web: an author credits Claude with finding, decompiling and making them playable](cases/en/claude-obscure-childhood-games-web-replay.md) — The author says Claude found and decompiled obscure childhood games and made them work on a website for replay and sharing. The games, website and implementation are undisclosed. **[Other AI-assisted work · Needs verification]**
 - [Risky Woods Amiga to Godot: an author credits Gemini 4 Neon high with savestate analysis and original physics](cases/en/risky-woods-amiga-savestate-gemini-godot-physics.md) — The author reports reversing Risky Woods Amiga savestates with Gemini 4 Neon high and rebuilding in Godot with claimed original physics. Parameters and execution comparisons are absent. **[Other AI-assisted work · Needs verification]**
 - [An end-to-end reversing agent benchmark idea: 24 hours with stripped-down netherite for Minecraft Ender Dragon speedruns](cases/en/agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea.md) — The author proposes replacing an older benchmark with end-to-end reversing, unusual CUDA tasks and more. A concrete idea gives agents stripped-down netherite and 24 hours to develop Minecraft 1.7.10 Ender Dragon policies for unseen seeds; no scores exist. **[Other AI-assisted work · Needs verification]**
 - [Hookshot Ocarina remake port report: AI decompilation, Windows/Linux and DLSS remain unverified](cases/en/hookshot-ocarina-remake-native-port-report.md) — A post claims Hookshot made a native Windows/Linux port two days after the remake's release, with higher frame rates, resolution and DLSS. No repository, build or demonstration was checked; separate emulator projects are not combined. **[Other AI-assisted work · Needs verification]**
@@ -1592,6 +1593,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Two Android APKs decompiled at once: an author reports an agent task freezing the desktop for almost a minute](cases/en/agent-parallel-android-apk-decompile-desktop-freeze.md) — An author says simultaneous APK decompilation overloaded the CPU and another agent diagnosed the desktop freeze. APK identities, tools, root cause and remediation are undisclosed. **[Other AI-assisted work · Analysis test]**
+- [Reversing Paper's Mac app for custom components and shaders: an author reports AI access through MCP](cases/en/paper-mac-custom-components-shaders-mcp-extension.md) — The author reports reversing Paper's Mac app for custom components and shaders with native property controls, compatible with Paper MCP for AI creation and updates. AI use during reversing is unspecified. **[REA use unconfirmed · Related project]**
 - [A clean Baidu Netdisk client idea: a reader offers to write one after seeing AI reversing progress](cases/en/baidu-netdisk-ai-clean-client-idea.md) — The author asks when a clean Baidu Netdisk version will exist and offers to write it. This records a client idea, not inferred speed gains, subscription bypasses or implemented features. **[Other AI-assisted work · Needs verification]**
 - [Hyperliquid node and matching server: an author reports launching DeepSeek v4 flash agents for decompilation](cases/en/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — The author says a fleet of agents has begun studying the Hyperliquid node and matching server to fork it, remove fees and target 5 ms finality. These are goals, not measured outcomes. **[Other AI-assisted work · In progress]**
 - [Zword lets agents trace answers to original bytes: a Rust engine, paged MCP and bounded replay benchmarks](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword exposes functions, pseudocode, cross-references and build diffs over MCP. The project reports eight binaries in 61 seconds and 1,203 passes across 1,600 sampled replays; partial outputs count as decompiled, not full equivalence or tests rerun here. **[Other AI-assisted work · Analysis test]**
@@ -2903,7 +2906,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Ledger Reborn: An Independent Accounting App Informed by QuickBooks Study](cases/en/ledger-reborn-accounting-app.md) — Third-party accounts describe a Python/SQLite accounting app informed by REA/Ghidra study of QuickBooks. A November 1 post adds Mac 2024 and cent-level per-account comparisons of three reports, still without an independent audit. **[REA · Related project]**
 - [Hongguo Short Drama: REA-assisted reverse engineering to remove ads and overlays](cases/en/hongguo-short-drama-ad-removal.md) — The poster says they used REA to reverse-engineer the Hongguo short-drama app and implement ad and overlay removal; the reported day-long ad-free result is unverified. **[REA · Needs verification]**
 - [Profound: a reported REA-assisted SaaS reconstruction](cases/en/profound-rea-reconstruction.md) — The poster says REA was used to study and recreate Profound’s website, workspace and admin pages, then open-source the project; the demo data is fictional and functionality is not independently verified. **[REA · Needs verification]**
-- [Codex Desktop: REA comparison research, an open-source alternative and an OpenClaw desktop idea](cases/en/codex-desktop-rea-attempt.md) — Earlier REA comparison research has no findings, and a reader proposes a Grok-assisted alternative. Jon Brown now reports a buggy earlier OpenClaw desktop app and considers retrying with REA, without implementation evidence. **[REA · In progress]**
+- [Codex Desktop: REA comparison research, an open-source alternative and an OpenClaw desktop idea](cases/en/codex-desktop-rea-attempt.md) — Earlier REA comparison research has no findings, alongside Grok-alternative and OpenClaw desktop ideas. On December 8 a reader again proposes using REA to understand Codex's performance, without implementation or findings. **[REA · In progress]**
 - [Mac desktop app: REA-assisted analysis and reference materials](cases/en/mac-app-rea-analysis-workflow.md) — A post reports using WorkBuddy, DeepSeek and REA to analyze an unnamed Mac app and produce UI/technical documents plus a capture tool; claims are not independently verified. **[REA · Needs verification]**
 - [Apple Weather: reported REA-assisted rebuild](cases/en/apple-weather-rea-rebuild.md) — A poster says they made an Apple Weather clone with REA; the reported scores lack methods and independent verification. **[REA · Needs verification]**
 - [Linux cal: tracing the 1752 calendar switch](cases/en/linux-cal-1752-switch.md) — A post reports using REA on a stripped calendar binary to locate the 1752 date-switch rule and test country/calendar options; results are not independently reproduced. **[REA]**
@@ -3018,6 +3021,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Who should benefits buyers hire? An author reports Claude Code citation research leading to content and outreach](cases/en/benefits-buyers-ai-citations-claude-marketing-research.md) — The author reports a Grok brief, Claude Code analysis of sites AI cites for benefits buyers, three Neon-written articles and outreach to cited sites. No recommendation-effect comparison is supplied. **[Other AI-assisted work · Needs verification]**
+- [An Instagram account with three videos: turning its format into a Claude-coded animation skill](cases/en/instagram-three-video-format-claude-coded-animation-skill.md) — The author says they analyzed an account format with 19.7 million views from three videos, then used Claude-written animation code for their own video, reportedly reaching 62,000 views in two hours. Not independently verified. **[Other AI-assisted work · Needs verification]**
+- [Critiquing an AI trading-EA reconstruction video: a commenter flags M1 testing without real tick data](cases/en/ai-trading-ea-reconstruction-m1-tick-data-critique.md) — A commenter discusses reconstructing trading algorithms from history and creator descriptions, warning that M1 tests without real tick data are unreliable. EA identity, original test data and an independent rerun are absent. **[Other AI-assisted work · Analysis test]**
+- [/REA-reviews studies Notion: an author reports 1,809 reviews across 10 sites for $0.12](cases/en/rea-reviews-notion-treg-cross-site-feedback.md) — An author demonstrates an agent review-research skill on Notion, reporting 1,809 reviews from 10 sites for $0.12, with AI as the top complaint. Sampling, methods and full results are absent. **[Other AI-assisted work · Needs verification]**
 - [Reference songs to Suno to Ableton: an author uses Claude skills to analyze sound, iterate prompts and repair tracks](cases/en/claude-skills-reference-song-suno-ableton-workflow.md) — A French-language author describes Claude skills extracting voices, instruments and effects from reference songs for Suno instructions, then manually exporting stems for Claude-controlled Ableton work. Mixing is at an early stage. **[Other AI-assisted work · In progress]**
 - [Analyze an ad frame by frame, then swap characters: Claude writes a Seedance 2.5 prompt for Higgsfield](cases/en/claude-frame-ad-seedance25-higgsfield-recreation.md) — The author reports uploading an ad to Claude for frame-by-frame recreation instructions, replacing the characters and generating in Higgsfield. The original ad, full prompt and similarity comparison are absent. **[Other AI-assisted work · Needs verification]**
 - [Gemini 4 Neon analyzes viral content: hooks, desire, proof and pacing become JSON templates](cases/en/gemini-neon-viral-content-mechanics-json-template.md) — The author proposes stripping high-reach posts, ads or videos into reusable product templates with Neon. Sixty seconds and a million views describe promotional scope, not demonstrated examples. **[Other AI-assisted work · Needs verification]**

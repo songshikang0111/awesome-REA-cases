@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3485 cases & projects
+# 3492 cases & projects
 
-**Latest case source update:** December 8, 2026, 03:56 · **Last maintained:** December 8, 2026, 16:34 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 8, 2026, 07:30 · **Last maintained:** December 8, 2026, 20:05 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover a compiler, give agents byte-grounded binary answers, preserve a synthesizer's sounds—or replace a sprinkler's cloud module. Human corrections and failed first attempts belong in these stories too. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover a compiler, ground an agent's binary answers in bytes, preserve a synthesizer's sounds—or replace a sprinkler's cloud module. These picks retain the human corrections, failed first attempts and limits of each comparison. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08` reports; `2026-12-07` pinned docs — A **Rust engine with paged MCP** exposes functions, callers and build diffs. The project reports **1,203/1,600 sampled replay passes**; its speed test counts partial pseudocode, and recorded-call proxies run no model. Methods read, no benchmarks rerun. `Analysis test`
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **662** |
+| [Games & preservation](categories/en/games.md) | **663** |
 | [Hardware & interoperability](categories/en/hardware.md) | **896** |
-| [Applications & clients](categories/en/apps.md) | **1423** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **504** |
+| [Applications & clients](categories/en/apps.md) | **1425** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **508** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

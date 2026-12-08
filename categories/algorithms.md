@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [福利服务买家问AI该找谁：作者称Claude Code反查引用网站后推进内容与外联](../cases/benefits-buyers-ai-citations-claude-marketing-research.md) — 作者报告Grok写简报、Claude Code研究AI给福利服务买家的引用来源、Neon写三篇文章并向来源站点外联；没有推荐效果对照。 **[其他 AI 逆向 · 待验证]**
+- [拆解三条视频的Instagram账号：作者把格式做成Claude代码动画技能](../cases/instagram-three-video-format-claude-coded-animation-skill.md) — 作者称逆向一个三条视频获1970万浏览的账号格式，再让Claude写代码生成自己的动画；自报新视频两小时6.2万浏览，未独立核验。 **[其他 AI 逆向 · 待验证]**
+- [AI重建交易EA的视频批评：评论者指出M1测试缺真实tick数据](../cases/ai-trading-ea-reconstruction-m1-tick-data-critique.md) — 评论者讨论从历史与创建者描述重建交易算法的视频，认为M1测试在缺真实tick数据时不可靠；未给EA身份、原始测试数据或独立重跑。 **[其他 AI 逆向 · 分析测试]**
+- [/REA-reviews研究Notion：作者称跨10站读1809条评论、成本0.12美元](../cases/rea-reviews-notion-treg-cross-site-feedback.md) — 作者以Notion演示Agent评论研究技能，自报10站1809条评论、0.12美元并称AI是首要抱怨；采样、统计方法与完整结果未公开。 **[其他 AI 逆向 · 待验证]**
 - [参考歌曲到Suno再到Ableton：作者以Claude skills拆声音、迭代提示与修音轨](../cases/claude-skills-reference-song-suno-ableton-workflow.md) — 法语作者自述让Claude技能拆参考歌的声乐、乐器与效果，转换为Suno指令，再手动导出分轨交Claude操作Ableton；仍在初期混音。 **[其他 AI 逆向 · 进行中]**
 - [逐帧拆广告再换角色：作者用Claude写Seedance 2.5提示、交Higgsfield生成](../cases/claude-frame-ad-seedance25-higgsfield-recreation.md) — 作者称上传广告给Claude，要求逐帧观察并写重建提示，再换入自己的角色生成；没有原广告身份、完整提示或相似度对照。 **[其他 AI 逆向 · 待验证]**
 - [Gemini 4 Neon拆爆款内容：把钩子、欲望、证据与节奏转为JSON模板](../cases/gemini-neon-viral-content-mechanics-json-template.md) — 作者提出把高传播帖、广告或视频交Neon，拆主题之外的传播结构并转成产品可用模板；60秒与百万浏览为宣传范围，未给实例。 **[其他 AI 逆向 · 待验证]**
