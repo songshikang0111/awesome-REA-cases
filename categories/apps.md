@@ -2,6 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工](../cases/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — 用户把一段混淆JavaScript交给Gemini，称关键逻辑与字符串已恢复，但反调试层仍需自己补两步；没有样本或对照。 **[其他 AI 逆向 · 待验证]**
+- [先列风险又提议本机执行：用户提醒逆向Agent应放进VM](../cases/agent-reversing-tool-laptop-vm-isolation-correction.md) — 用户回顾2026年10月Agent安装逆向工具的建议：虽列出风险，仍提议在笔记本运行，经人提醒才认可VM隔离。 **[未确认使用 REA · 待验证]**
+- [VPS一键脚本先读后跑：让AI按代码行追踪下载、混淆与持久化的idea](../cases/vps-installer-ai-readonly-static-audit-idea.md) — 教程建议ChatGPT、Claude或Gemini只读分析Shell安装器，列出二次下载、持久化、敏感文件访问及证据行；不是已查出后门。 **[其他 AI 逆向 · 待验证]**
+- [NERFAudit：从模型路由、工具记录与代码差异反查Agent实际做了什么](../cases/nerfaudit-agent-routing-transcript-git-forensic-audit.md) — 工具清单引出NERFAudit；公开README描述请求/响应模型ID对照、AST与工具日志审计和AI盲评，但观测性语料不证明厂商蓄意降级或破坏。 **[其他 AI 逆向 · 分析测试]**
+- [werg的网页源码恢复harness：LLM配结构求解器，并微调Athelas 26b](../cases/werg-llm-structural-solver-sourcemap-athelas-harness.md) — @werg在Shipmas项目回顾中称，专用harness用LLM与结构求解器恢复压缩编译混淆网页的可读代码，并为它微调Athelas 26b；无准确率数据。 **[其他 AI 逆向 · 进行中]**
+- [GhidrAssist：在Ghidra里用LLM解释代码，聚焦网络、文件与密码API](../cases/ghidrassist-local-llm-code-explanation-api-surfacing.md) — 介绍帖称GhidrAssist将LLM代码解释带进Ghidra、支持本地模型并提示安全相关API；是辅助研究插件，不是已验证样本分析结果。 **[其他 AI 逆向 · 相关项目]**
+- [Meta Muse功能研究到个人iPhone Agent：作者称三天完成，家中DGX与离线模型协作](../cases/meta-muse-personal-iphone-agent-dgx-local-fallback-report.md) — 作者称逆向Meta Muse后制作个人iPhone应用，用Developer Mode直接控制App、Tailscale连DGX Sparks，离线回退机内模型；未公开逆向方法。 **[未确认使用 REA · 待验证]**
 - [Antigravity旧会话卡死：作者称Codex解析Protobuf、剥离视频后恢复文本](../cases/antigravity-codex-protobuf-video-payload-chat-recovery.md) — 作者称五段录屏触发SQLite中MP4载荷重复、单条近300MB；Codex在隔离副本解析Protobuf并移除视频，恢复了文字交流。 **[其他 AI 逆向 · 待验证]**
 - [MarkZero Studio：区分本地AI修复、Gemini星标反向Alpha和元数据清理](../cases/markzero-studio-local-inpainting-gemini-alpha-recovery.md) — 作者介绍浏览器本地工具，将LaMa ONNX修复与Gemini可见星标的数学还原分开，并称可剥离EXIF／XMP／C2PA；无样本证明无损或隐水印已除。 **[其他 AI 逆向 · 相关项目]**
 - [更新翻译却调用REA：用户报告GPT的工具选择并担心账号风险](../cases/gpt-rea-translation-update-account-risk-report.md) — 用户称只是更新翻译，GPT却使用REA逆向；目标未具名，也没有翻译完成或实际封号证据。 **[REA · 待验证]**
@@ -1426,7 +1433,7 @@
 - [Open Scrantic：用 REA 与 Claude Code 重建 Johnny Castaway 屏保引擎](../cases/johnny-castaway-rust-rea.md) — 从 Windows 3.1 屏保反汇编恢复格式、脚本与引擎，Rust 实现支持三平台；需自备原资产，存在刻意偏差。 **[REA · 进行中]**
 - [REA Workspace Template：把原件、分析副本与证据分开的工作区](../cases/rea-workspace-template-gundy.md) — Gundy 的公开模板为 Claude Code / Codex 配置项目级 REA、证据笔记与样本校验；12 项测试和 JS / HAR 验收仅为项目记录。 **[REA · 相关项目]**
 - [Ableton研究：96小时尝试、复杂度评估与Flo的下一步计划](../cases/ableton-live12-agent-96h.md) — patrick__eff的96小时尝试无验收，taelo_kim的REA／Claude评估认为难以复制；11月6日Flo另计划用Opus5.5与REA研究Ableton，尚未报告实施。 **[REA · 进行中]**
-- [Decepticon Reverser：把 REA/Ghidra 静态证据接进授权安全调查](../cases/decepticon-reverser-rea-project.md) — 公开项目按需启动逆向工作负载并保留 Evidence；XBOW 102/104 是项目渗透基准，不是逆向正确率。 **[REA · 相关项目]**
+- [Decepticon Reverser：把 REA/Ghidra 静态证据接进授权安全调查](../cases/decepticon-reverser-rea-project.md) — 公开文档保留REA/Ghidra静态Evidence边界；12月新介绍补CLI本地服务栈、按需负载及未发布变更限制，不把Rust移植或桌面端写成已完成。 **[REA · 相关项目]**
 - [疫情救济网站：让 AI 调查旧系统后门的 idea](../cases/pandemic-relief-sites-ai-audit-idea.md) — mentaldischarge 提出用 AI 反编译州级救济网站；外包、后门与损失归因没有证据。 **[其他 AI 逆向 · 待验证]**
 - [fork pi 与双 Spark：用 GLM-5.3-flash 试 REA 的启动报告](../cases/pi-glm-two-sparks-rea-trial.md) — alexrudloff 在自己的 pi 分支中试用 REA，尚无具名目标与分析结果。 **[REA · 进行中]**
 - [Mac 视频下载器：重做下载与抽音频，再补转写的作者报告](../cases/mac-video-downloader-transcription-report.md) — riabcevv 自述替代订阅下载器，增加视频转文字并打包 39MB；五分钟与一下午的工时叙述不一致。 **[未确认使用 REA · 待验证]**

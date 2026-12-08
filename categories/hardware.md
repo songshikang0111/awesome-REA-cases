@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [升级失败的相机：作者把emergency mode故障交给Claude调查](../cases/claude-camera-failed-firmware-emergency-mode-investigation.md) — 相机固件升级失败后一直停在紧急模式，作者称让Claude持续修复；未报告明确恢复结果或逆向步骤。 **[其他 AI 逆向 · 进行中]**
+- [音箱改固件变砖后换模型：用户称Grok拒绝恢复，Claude接手救回](../cases/voice-assistant-speaker-grok-brick-claude-recovery-report.md) — 用户称Grok研究语音助手音箱固件、修改上传后设备变砖，随后拒绝还原；Claude接手恢复并装回修改版。品牌、代码和日志缺失。 **[其他 AI 逆向 · 待验证]**
 - [以Muse Charm为参照的自制钥匙扣：作者称Claude写固件、连接Mac上的Agent](../cases/muse-charm-inspired-claude-diy-agent-keychain.md) — 作者称用17.89美元自制类似AI钥匙扣，显示SaaS状态并按键派工给Mac Studio；是功能替代自述，非Meta设备协议逆向，经营数值仅演示。 **[其他 AI 逆向 · 相关项目]**
 - [未具名旧专有设备改装：作者称Claude逆向后已运行定制Linux](../cases/unnamed-proprietary-device-claude-custom-linux-firmware.md) — 作者称前一天让Claude研究一台旧专有设备，建立定制Linux，现已运行自己想要的开源固件；未披露型号、代码或测试，不能与已知设备项目强行合并。 **[其他 AI 逆向 · 待验证]**
 - [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](../cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
@@ -788,7 +790,7 @@
 - [母亲的智能电视：Claude 去臃肿软件尝试因固件下载费用搁置](../cases/lucas-mother-tv-claude-firmware-cost-blocker.md) — LucasFisura称尝试用Claude逆向家中Smart TV去臃肿软件，但看到固件下载需20k后停止；币种、型号与分析产物未给。 **[其他 AI 逆向 · 待验证]**
 - [热像仪：Mehdi 的 Claude 辅助 Mac App 与 Seek XR 扩展建议](../cases/mehdi-thermal-camera-claude-macos.md) — Mehdi借助论坛资料与Claude现场枚举做Mac端；读者进一步建议研究Seek Thermal XR的Android APK，尚未执行或确认兼容。 **[其他 AI 逆向 · 待验证]**
 - [住宅3D仪表盘：Clinton Mills 用 AI 接入家居系统并研究难连的产品](../cases/house-3d-ai-integration-dashboard.md) — 作者报告两天建成双层住宅与室外3D模型及统一家居面板，集成难点是逆向不易连接的产品；同串列十种已连接服务。 **[其他 AI 逆向 · 待验证]**
-- [Zectrix Note4：为中文设备询问 Claude，考虑社区固件](../cases/zectrix-note4-claude-community-firmware-idea.md) — 购买者因Note4全中文而求助，转述Claude建议从TRMNL一类社区固件起步；尚无逆向分析或刷写。 **[其他 AI 逆向 · 待验证]**
+- [Zectrix Note4：从社区固件询问到Claude辅助ESPHome深睡看板自述](../cases/zectrix-note4-claude-community-firmware-idea.md) — 保留原买家的TRMNL疑问；新用户称Claude备份原厂flash、复用社区显示驱动写ESPHome，每15分钟取Home Assistant数据后深睡。未独立验证。 **[其他 AI 逆向 · 待验证]**
 - [Samsung Smart TV：向三模型询问定制固件，收到风险回答](../cases/samsung-tv-three-model-firmware-question.md) — 用户称Grok、Gemini、Claude均警告其三星电视改固件会变砖，最多可能加App；这是模型回答转述，不是实测结论。 **[其他 AI 逆向 · 待验证]**
 - [HUE Bridge：Claude固件排障回答被安全限制撤回的用户自述](../cases/hue-bridge-claude-firmware-refusal.md) — 用户因HUE桥固件问题求助Claude，称先生成半页排障再删除；无原日志，不推断具体限制原因或修复成功。 **[其他 AI 逆向 · 待验证]**
 - [LG UltraFine：Codex 修补 Screen Manager 更新器的内存错误](../cases/lg-ultrafine-codex-updater-patch.md) — Hirbod公开Codex辅助的单构建补丁与验证说明，报告UltraFine更新从20%崩溃到100%及CRC通过；仅一套设备。 **[其他 AI 逆向]**

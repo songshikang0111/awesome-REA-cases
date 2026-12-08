@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [19秒10镜头拆成施工图：用户报告rea-video在Win11隔离环境96秒完成分析](../cases/rea-video-win11-nineteen-second-ten-shot-reconstruction.md) — 用户称rea-video提取9步叙事与毫秒切镜，把10.7万token压成1462 token地图、5个人物镜头合并为2次调用；并未展示最终复刻一致性。 **[其他 AI 逆向 · 待验证]**
+- [PHerc.1667碳化卷轴：综述转述断层扫描、计算展开与机器学习识墨恢复文本](../cases/pherc1667-ml-virtual-unwrapping-secondary-report.md) — 考古综述称研究者不物理打开卷轴，用X射线断层、计算展开与ML识墨恢复约1.4米22栏希腊文，九位学者复核；原研究未核。 **[其他 AI 逆向 · 待验证]**
 - [TikTok图集格式到变体：Postiz教程转述Grok Bot团队的研究与制作闭环](../cases/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥转述Nevo David与Pedro Pérez的做法：机器人拆钩子、构图和App露出，先做一版再扩变体，人审核后排期，以收入反馈而不只看播放。 **[其他 AI 逆向 · 相关项目]**
 - [Nick Saraev动态图形库：Claude拆自己的参考视频，再重建可编辑SVG](../cases/nick-saraev-claude-reference-video-svg-motion-library.md) — 课程译介称Claude Code拆帧测位置、字体、颜色和时长，从作者自己的视频重建图形，再并行出风格变体；54图形及提速均为课程自述。 **[其他 AI 逆向 · 待验证]**
 - [Gemini隐式路由的黑盒测试idea：Model ID不变时比较外在行为](../cases/gemini-neon-krypton-hidden-routing-black-box-test-idea.md) — 评论者用Neon到Krypton的假设解释为何抓包不能总确认模型，提出同提示与采样下比较延迟、速度、计费和输出指纹，未验证真实灰度。 **[未确认使用 REA · 待验证]**

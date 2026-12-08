@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3519 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3531 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（666）
-- [硬件与设备互通](categories/hardware.md)（901）
-- [应用与客户端](categories/apps.md)（1431）
-- [算法与功能重建](categories/algorithms.md)（521）
+- [游戏与游戏保存](categories/games.md)（667）
+- [硬件与设备互通](categories/hardware.md)（903）
+- [应用与客户端](categories/apps.md)（1438）
+- [算法与功能重建](categories/algorithms.md)（523）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [应对AI扒游戏包：剥离符号、外置Ed25519私钥与逐构建种子的防护idea](cases/game-build-antireversing-symbol-strip-ed25519-seed-idea.md) — 转述一个未具名开源防护项目，用不随包的信息、随机种子和服务端逻辑降低一键复用；未证明抵御AI或延缓多少时间。 **[未确认使用 REA · 待验证]**
 - [Populous 3原生重建进行中：spawn里的Crypt追踪函数并实时画出关系网](cases/populous3-spawn-crypt-native-rebuild.md) — 作者称Savi与逆向Agent Crypt在spawn中追踪、反编译Populous 3 The Beginning，为原生重建准备函数图；约30秒做出的是可视化，不是游戏移植。 **[其他 AI 逆向 · 进行中]**
 - [Civil War Generals 2：作者称已逆向，正用Claude改善现代可玩性](cases/civil-war-generals2-claude-modernization-report.md) — 作者把Civil War Generals 2列为已逆向的游戏之一，称正在用Claude让其更现代、可玩；没有源码、版本、功能变化或运行演示。 **[其他 AI 逆向 · 进行中]**
 - [Urban Assault：作者称已逆向，Claude辅助的现代化仍在进行](cases/urban-assault-claude-modernization-report.md) — 同一作者另列Urban Assault，称已逆向并正用Claude改善可玩性；未披露与既有社区实现的关系或具体结果。 **[其他 AI 逆向 · 进行中]**
@@ -695,6 +696,8 @@
 
 ### 硬件与设备互通
 
+- [升级失败的相机：作者把emergency mode故障交给Claude调查](cases/claude-camera-failed-firmware-emergency-mode-investigation.md) — 相机固件升级失败后一直停在紧急模式，作者称让Claude持续修复；未报告明确恢复结果或逆向步骤。 **[其他 AI 逆向 · 进行中]**
+- [音箱改固件变砖后换模型：用户称Grok拒绝恢复，Claude接手救回](cases/voice-assistant-speaker-grok-brick-claude-recovery-report.md) — 用户称Grok研究语音助手音箱固件、修改上传后设备变砖，随后拒绝还原；Claude接手恢复并装回修改版。品牌、代码和日志缺失。 **[其他 AI 逆向 · 待验证]**
 - [以Muse Charm为参照的自制钥匙扣：作者称Claude写固件、连接Mac上的Agent](cases/muse-charm-inspired-claude-diy-agent-keychain.md) — 作者称用17.89美元自制类似AI钥匙扣，显示SaaS状态并按键派工给Mac Studio；是功能替代自述，非Meta设备协议逆向，经营数值仅演示。 **[其他 AI 逆向 · 相关项目]**
 - [未具名旧专有设备改装：作者称Claude逆向后已运行定制Linux](cases/unnamed-proprietary-device-claude-custom-linux-firmware.md) — 作者称前一天让Claude研究一台旧专有设备，建立定制Linux，现已运行自己想要的开源固件；未披露型号、代码或测试，不能与已知设备项目强行合并。 **[其他 AI 逆向 · 待验证]**
 - [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
@@ -1481,7 +1484,7 @@
 - [母亲的智能电视：Claude 去臃肿软件尝试因固件下载费用搁置](cases/lucas-mother-tv-claude-firmware-cost-blocker.md) — LucasFisura称尝试用Claude逆向家中Smart TV去臃肿软件，但看到固件下载需20k后停止；币种、型号与分析产物未给。 **[其他 AI 逆向 · 待验证]**
 - [热像仪：Mehdi 的 Claude 辅助 Mac App 与 Seek XR 扩展建议](cases/mehdi-thermal-camera-claude-macos.md) — Mehdi借助论坛资料与Claude现场枚举做Mac端；读者进一步建议研究Seek Thermal XR的Android APK，尚未执行或确认兼容。 **[其他 AI 逆向 · 待验证]**
 - [住宅3D仪表盘：Clinton Mills 用 AI 接入家居系统并研究难连的产品](cases/house-3d-ai-integration-dashboard.md) — 作者报告两天建成双层住宅与室外3D模型及统一家居面板，集成难点是逆向不易连接的产品；同串列十种已连接服务。 **[其他 AI 逆向 · 待验证]**
-- [Zectrix Note4：为中文设备询问 Claude，考虑社区固件](cases/zectrix-note4-claude-community-firmware-idea.md) — 购买者因Note4全中文而求助，转述Claude建议从TRMNL一类社区固件起步；尚无逆向分析或刷写。 **[其他 AI 逆向 · 待验证]**
+- [Zectrix Note4：从社区固件询问到Claude辅助ESPHome深睡看板自述](cases/zectrix-note4-claude-community-firmware-idea.md) — 保留原买家的TRMNL疑问；新用户称Claude备份原厂flash、复用社区显示驱动写ESPHome，每15分钟取Home Assistant数据后深睡。未独立验证。 **[其他 AI 逆向 · 待验证]**
 - [Samsung Smart TV：向三模型询问定制固件，收到风险回答](cases/samsung-tv-three-model-firmware-question.md) — 用户称Grok、Gemini、Claude均警告其三星电视改固件会变砖，最多可能加App；这是模型回答转述，不是实测结论。 **[其他 AI 逆向 · 待验证]**
 - [HUE Bridge：Claude固件排障回答被安全限制撤回的用户自述](cases/hue-bridge-claude-firmware-refusal.md) — 用户因HUE桥固件问题求助Claude，称先生成半页排障再删除；无原日志，不推断具体限制原因或修复成功。 **[其他 AI 逆向 · 待验证]**
 - [LG UltraFine：Codex 修补 Screen Manager 更新器的内存错误](cases/lg-ultrafine-codex-updater-patch.md) — Hirbod公开Codex辅助的单构建补丁与验证说明，报告UltraFine更新从20%崩溃到100%及CRC通过；仅一套设备。 **[其他 AI 逆向]**
@@ -1599,6 +1602,13 @@
 
 ### 应用与客户端
 
+- [混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工](cases/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — 用户把一段混淆JavaScript交给Gemini，称关键逻辑与字符串已恢复，但反调试层仍需自己补两步；没有样本或对照。 **[其他 AI 逆向 · 待验证]**
+- [先列风险又提议本机执行：用户提醒逆向Agent应放进VM](cases/agent-reversing-tool-laptop-vm-isolation-correction.md) — 用户回顾2026年10月Agent安装逆向工具的建议：虽列出风险，仍提议在笔记本运行，经人提醒才认可VM隔离。 **[未确认使用 REA · 待验证]**
+- [VPS一键脚本先读后跑：让AI按代码行追踪下载、混淆与持久化的idea](cases/vps-installer-ai-readonly-static-audit-idea.md) — 教程建议ChatGPT、Claude或Gemini只读分析Shell安装器，列出二次下载、持久化、敏感文件访问及证据行；不是已查出后门。 **[其他 AI 逆向 · 待验证]**
+- [NERFAudit：从模型路由、工具记录与代码差异反查Agent实际做了什么](cases/nerfaudit-agent-routing-transcript-git-forensic-audit.md) — 工具清单引出NERFAudit；公开README描述请求/响应模型ID对照、AST与工具日志审计和AI盲评，但观测性语料不证明厂商蓄意降级或破坏。 **[其他 AI 逆向 · 分析测试]**
+- [werg的网页源码恢复harness：LLM配结构求解器，并微调Athelas 26b](cases/werg-llm-structural-solver-sourcemap-athelas-harness.md) — @werg在Shipmas项目回顾中称，专用harness用LLM与结构求解器恢复压缩编译混淆网页的可读代码，并为它微调Athelas 26b；无准确率数据。 **[其他 AI 逆向 · 进行中]**
+- [GhidrAssist：在Ghidra里用LLM解释代码，聚焦网络、文件与密码API](cases/ghidrassist-local-llm-code-explanation-api-surfacing.md) — 介绍帖称GhidrAssist将LLM代码解释带进Ghidra、支持本地模型并提示安全相关API；是辅助研究插件，不是已验证样本分析结果。 **[其他 AI 逆向 · 相关项目]**
+- [Meta Muse功能研究到个人iPhone Agent：作者称三天完成，家中DGX与离线模型协作](cases/meta-muse-personal-iphone-agent-dgx-local-fallback-report.md) — 作者称逆向Meta Muse后制作个人iPhone应用，用Developer Mode直接控制App、Tailscale连DGX Sparks，离线回退机内模型；未公开逆向方法。 **[未确认使用 REA · 待验证]**
 - [Antigravity旧会话卡死：作者称Codex解析Protobuf、剥离视频后恢复文本](cases/antigravity-codex-protobuf-video-payload-chat-recovery.md) — 作者称五段录屏触发SQLite中MP4载荷重复、单条近300MB；Codex在隔离副本解析Protobuf并移除视频，恢复了文字交流。 **[其他 AI 逆向 · 待验证]**
 - [MarkZero Studio：区分本地AI修复、Gemini星标反向Alpha和元数据清理](cases/markzero-studio-local-inpainting-gemini-alpha-recovery.md) — 作者介绍浏览器本地工具，将LaMa ONNX修复与Gemini可见星标的数学还原分开，并称可剥离EXIF／XMP／C2PA；无样本证明无损或隐水印已除。 **[其他 AI 逆向 · 相关项目]**
 - [更新翻译却调用REA：用户报告GPT的工具选择并担心账号风险](cases/gpt-rea-translation-update-account-risk-report.md) — 用户称只是更新翻译，GPT却使用REA逆向；目标未具名，也没有翻译完成或实际封号证据。 **[REA · 待验证]**
@@ -3023,7 +3033,7 @@
 - [Open Scrantic：用 REA 与 Claude Code 重建 Johnny Castaway 屏保引擎](cases/johnny-castaway-rust-rea.md) — 从 Windows 3.1 屏保反汇编恢复格式、脚本与引擎，Rust 实现支持三平台；需自备原资产，存在刻意偏差。 **[REA · 进行中]**
 - [REA Workspace Template：把原件、分析副本与证据分开的工作区](cases/rea-workspace-template-gundy.md) — Gundy 的公开模板为 Claude Code / Codex 配置项目级 REA、证据笔记与样本校验；12 项测试和 JS / HAR 验收仅为项目记录。 **[REA · 相关项目]**
 - [Ableton研究：96小时尝试、复杂度评估与Flo的下一步计划](cases/ableton-live12-agent-96h.md) — patrick__eff的96小时尝试无验收，taelo_kim的REA／Claude评估认为难以复制；11月6日Flo另计划用Opus5.5与REA研究Ableton，尚未报告实施。 **[REA · 进行中]**
-- [Decepticon Reverser：把 REA/Ghidra 静态证据接进授权安全调查](cases/decepticon-reverser-rea-project.md) — 公开项目按需启动逆向工作负载并保留 Evidence；XBOW 102/104 是项目渗透基准，不是逆向正确率。 **[REA · 相关项目]**
+- [Decepticon Reverser：把 REA/Ghidra 静态证据接进授权安全调查](cases/decepticon-reverser-rea-project.md) — 公开文档保留REA/Ghidra静态Evidence边界；12月新介绍补CLI本地服务栈、按需负载及未发布变更限制，不把Rust移植或桌面端写成已完成。 **[REA · 相关项目]**
 - [疫情救济网站：让 AI 调查旧系统后门的 idea](cases/pandemic-relief-sites-ai-audit-idea.md) — mentaldischarge 提出用 AI 反编译州级救济网站；外包、后门与损失归因没有证据。 **[其他 AI 逆向 · 待验证]**
 - [fork pi 与双 Spark：用 GLM-5.3-flash 试 REA 的启动报告](cases/pi-glm-two-sparks-rea-trial.md) — alexrudloff 在自己的 pi 分支中试用 REA，尚无具名目标与分析结果。 **[REA · 进行中]**
 - [Mac 视频下载器：重做下载与抽音频，再补转写的作者报告](cases/mac-video-downloader-transcription-report.md) — riabcevv 自述替代订阅下载器，增加视频转文字并打包 39MB；五分钟与一下午的工时叙述不一致。 **[未确认使用 REA · 待验证]**
@@ -3033,6 +3043,8 @@
 
 ### 算法与功能重建
 
+- [19秒10镜头拆成施工图：用户报告rea-video在Win11隔离环境96秒完成分析](cases/rea-video-win11-nineteen-second-ten-shot-reconstruction.md) — 用户称rea-video提取9步叙事与毫秒切镜，把10.7万token压成1462 token地图、5个人物镜头合并为2次调用；并未展示最终复刻一致性。 **[其他 AI 逆向 · 待验证]**
+- [PHerc.1667碳化卷轴：综述转述断层扫描、计算展开与机器学习识墨恢复文本](cases/pherc1667-ml-virtual-unwrapping-secondary-report.md) — 考古综述称研究者不物理打开卷轴，用X射线断层、计算展开与ML识墨恢复约1.4米22栏希腊文，九位学者复核；原研究未核。 **[其他 AI 逆向 · 待验证]**
 - [TikTok图集格式到变体：Postiz教程转述Grok Bot团队的研究与制作闭环](cases/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥转述Nevo David与Pedro Pérez的做法：机器人拆钩子、构图和App露出，先做一版再扩变体，人审核后排期，以收入反馈而不只看播放。 **[其他 AI 逆向 · 相关项目]**
 - [Nick Saraev动态图形库：Claude拆自己的参考视频，再重建可编辑SVG](cases/nick-saraev-claude-reference-video-svg-motion-library.md) — 课程译介称Claude Code拆帧测位置、字体、颜色和时长，从作者自己的视频重建图形，再并行出风格变体；54图形及提速均为课程自述。 **[其他 AI 逆向 · 待验证]**
 - [Gemini隐式路由的黑盒测试idea：Model ID不变时比较外在行为](cases/gemini-neon-krypton-hidden-routing-black-box-test-idea.md) — 评论者用Neon到Krypton的假设解释为何抓包不能总确认模型，提出同提示与采样下比较延迟、速度、计费和输出指纹，未验证真实灰度。 **[未确认使用 REA · 待验证]**
