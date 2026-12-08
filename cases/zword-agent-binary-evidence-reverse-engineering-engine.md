@@ -14,6 +14,7 @@ README称8个真实二进制导出总计61秒，相比Ghidra12.2约40分钟、Bo
 
 2026-12-08三候选依次封存0赞/26浏览/0转发/1回复、0/19/0/1、0/25/0/0；未将推广当独立验证。
 61秒、1203/1600和47个单调用问题均为项目指标；未重跑，Agent-route proxy无模型。
+2026-12-08 11:37:21使用者称clone后编译4分半，剥符号python3.13全量12486函数6秒、0失败，默认22工具描述先占75KB上下文。未给提交、机器、命令、输出文件或语义对照；不可与固定README的Python3.12、12247函数、6.71秒混成一次实验。22工具默认行为也不同于旧固定README的compact core加按需发现，版本与配置未知，不据此覆盖项目文档。新帖封存1赞、111浏览、1转发、1回复；另一本窗推广帖封存472赞、22994浏览、59转发、17回复，只作传播背景，不是基准复现。
 
 ## 来源
 
@@ -23,5 +24,6 @@ README称8个真实二进制导出总计61秒，相比Ghidra12.2约40分钟、Bo
 - [补充固定README，提交2026-12-07 22:08:51北京时间，早于窗口](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/README.md)
 - [同提交Ghidra/Borer对照结果：单核、采样与partial口径](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/results/ghidra-compare-3/summary.md)
 - [同提交scorecard方法：词法指标、回放与无模型调用代理](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/scorecard/README.md)
+- [使用者报告Python3.13导出与MCP上下文开销，2026-12-08 11:37:21北京时间](https://x.com/i/status/2130144675277251057)
 
 [English](en/zword-agent-binary-evidence-reverse-engineering-engine.md) | [返回目录](../README.zh-CN.md)

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Civil War Generals 2：作者称已逆向，正用Claude改善现代可玩性](../cases/civil-war-generals2-claude-modernization-report.md) — 作者把Civil War Generals 2列为已逆向的游戏之一，称正在用Claude让其更现代、可玩；没有源码、版本、功能变化或运行演示。 **[其他 AI 逆向 · 进行中]**
+- [Urban Assault：作者称已逆向，Claude辅助的现代化仍在进行](../cases/urban-assault-claude-modernization-report.md) — 同一作者另列Urban Assault，称已逆向并正用Claude改善可玩性；未披露与既有社区实现的关系或具体结果。 **[其他 AI 逆向 · 进行中]**
 - [童年冷门游戏放上网页：作者称Claude寻找、反编译并恢复可玩](../cases/claude-obscure-childhood-games-web-replay.md) — 作者称让Claude寻找并反编译一批童年冷门游戏，放到网站供自己重玩和朋友分享；游戏、网站与实现未公开。 **[其他 AI 逆向 · 待验证]**
 - [Risky Woods Amiga到Godot：作者称Gemini 4 Neon high研究savestate、保留原物理](../cases/risky-woods-amiga-savestate-gemini-godot-physics.md) — 作者报告逆向Risky Woods Amiga版的存档状态，以Gemini 4 Neon high在Godot中重建并称保留原物理；未给参数或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [端到端逆向Agent基准idea：24小时研究简化netherite，优化Minecraft末影龙速通](../cases/agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea.md) — 作者拟用端到端逆向、非常规CUDA等任务取代旧基准，具体设想给Agent简化netherite和24小时，在Minecraft1.7.10未知种子追求末影龙策略；尚无得分。 **[其他 AI 逆向 · 待验证]**

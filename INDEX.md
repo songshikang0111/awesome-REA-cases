@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3492 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3502 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（663）
-- [硬件与设备互通](categories/hardware.md)（896）
-- [应用与客户端](categories/apps.md)（1425）
-- [算法与功能重建](categories/algorithms.md)（508）
+- [游戏与游戏保存](categories/games.md)（665）
+- [硬件与设备互通](categories/hardware.md)（899）
+- [应用与客户端](categories/apps.md)（1427）
+- [算法与功能重建](categories/algorithms.md)（511）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Civil War Generals 2：作者称已逆向，正用Claude改善现代可玩性](cases/civil-war-generals2-claude-modernization-report.md) — 作者把Civil War Generals 2列为已逆向的游戏之一，称正在用Claude让其更现代、可玩；没有源码、版本、功能变化或运行演示。 **[其他 AI 逆向 · 进行中]**
+- [Urban Assault：作者称已逆向，Claude辅助的现代化仍在进行](cases/urban-assault-claude-modernization-report.md) — 同一作者另列Urban Assault，称已逆向并正用Claude改善可玩性；未披露与既有社区实现的关系或具体结果。 **[其他 AI 逆向 · 进行中]**
 - [童年冷门游戏放上网页：作者称Claude寻找、反编译并恢复可玩](cases/claude-obscure-childhood-games-web-replay.md) — 作者称让Claude寻找并反编译一批童年冷门游戏，放到网站供自己重玩和朋友分享；游戏、网站与实现未公开。 **[其他 AI 逆向 · 待验证]**
 - [Risky Woods Amiga到Godot：作者称Gemini 4 Neon high研究savestate、保留原物理](cases/risky-woods-amiga-savestate-gemini-godot-physics.md) — 作者报告逆向Risky Woods Amiga版的存档状态，以Gemini 4 Neon high在Godot中重建并称保留原物理；未给参数或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [端到端逆向Agent基准idea：24小时研究简化netherite，优化Minecraft末影龙速通](cases/agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea.md) — 作者拟用端到端逆向、非常规CUDA等任务取代旧基准，具体设想给Agent简化netherite和24小时，在Minecraft1.7.10未知种子追求末影龙策略；尚无得分。 **[其他 AI 逆向 · 待验证]**
@@ -692,6 +694,9 @@
 
 ### 硬件与设备互通
 
+- [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
+- [Radio Foundry改版固件谱系：评论者推测洁净室逆向可能用了LLM](cases/radio-foundry-derived-firmware-clean-room-llm-speculation.md) — 评论者称所见几乎所有无线电改版固件都起于Radio Foundry，并推测其洁净室逆向可能由LLM完成；没有固件清单、提交或AI归因证据。 **[未确认使用 REA · 待验证]**
+- [Samsung Galaxy待机联网调查：转述AI逆向后一夜观察400余连接](cases/samsung-galaxy-ai-standby-network-investigation-report.md) — 分享者称有人用AI研究自己的Samsung Galaxy，待机一夜出现400余连接；手机型号、连接定义、抓包与分析视频内容未核验。 **[其他 AI 逆向 · 待验证]**
 - [GeForce Windows开源替代驱动：新闻帖称AI辅助逆向项目正在开发](cases/geforce-windows-ai-open-driver-project-report.md) — 转述明确称正在用AI逆向Nvidia GeForce驱动并面向Windows开发开源替代；未定位项目身份、模型、显卡支持或测试。 **[其他 AI 逆向 · 进行中]**
 - [Zoox LiDAR调试回忆引出的idea：让Agent找出坏固件并替换](cases/zoox-lidar-agent-firmware-debug-replacement-idea.md) — 作者回忆在Zoox做合同工作时反复调试LiDAR，设想用Codex、Claude或Perplexity找问题并写入新固件；不是已经运行的自动修复。 **[其他 AI 逆向 · 待验证]**
 - [机器人逆向物理映射自述：Gemini 4 Neon从固件表提质量，再算惯性与步态](cases/gemini-neon-firmware-mass-inertia-robot-mapping.md) — 回复称Gemini从固件数据表取得舵机和电池质量，按壳体填充率重算惯性张量并迭代12自由度质心；无模型、数据表或实机证据。 **[其他 AI 逆向 · 待验证]**
@@ -1591,11 +1596,13 @@
 
 ### 应用与客户端
 
+- [防止服务关闭后失用：用户称已用AI研究IamLation的服务以便本地重建](cases/iamlation-service-ai-local-continuity-reconstruction.md) — 用户回复@IamLation称已使用数周，并用AI逆向，准备在服务关闭时本地重建；具体产品、实现与可运行替代品未公开。 **[其他 AI 逆向 · 待验证]**
+- [停止支持后的专有协议：作者称Claude中途受限，换Opus 4.8完成解密](cases/discontinued-proprietary-protocol-claude-model-switch-report.md) — 作者报告为声称有合法请求权的客户解密停止支持后的专有协议，Fable模型中途标记，最后一段使用Opus 4.8；协议与验证材料未公开。 **[其他 AI 逆向 · 待验证]**
 - [同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟](cases/agent-parallel-android-apk-decompile-desktop-freeze.md) — 作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。 **[其他 AI 逆向 · 分析测试]**
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过；新使用者称Python3.13的12486函数6秒导出，也指出22工具描述占75KB。均未在本合集重跑，不等于语义正确。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3019,6 +3026,9 @@
 
 ### 算法与功能重建
 
+- [把小黄鱼广告的感官与场景格式拆出来：作者准备制作自己的AI广告](cases/yellow-croaker-ai-ad-format-reconstruction.md) — 作者观察面向美国的油炸小黄鱼YouTube广告，明确称正在逆向视频格式并制作自己的版本；感官、生活场景和优惠是分析重点，未展示成片或效果。 **[其他 AI 逆向 · 进行中]**
+- [30个买家问题追引用：作者对照ChatGPT、Perplexity与Gemini如何推荐品牌](cases/ai-brand-recommendation-thirty-buyer-prompts-citation-audit.md) — 作者称逐一查看三种AI对30个买家问题的推荐与引用，观察到问题解答、公开价格、受众专页、榜单和链接方式差异；未提供完整样本或因果验证。 **[其他 AI 逆向 · 待验证]**
+- [Saidox AI的五条Shorts工作流：从频道格式与播放分布推到Claude批量代码动画](cases/saidox-claude-five-shorts-reference-format-batch-workflow.md) — S1哥转述12月5日教程：从故事类频道播放分布研究可复用格式，Claude批量做五条代码动画，保留选题核查、人工审批和镜头纠错；未检查技能或成片。 **[其他 AI 逆向 · 待验证]**
 - [福利服务买家问AI该找谁：作者称Claude Code反查引用网站后推进内容与外联](cases/benefits-buyers-ai-citations-claude-marketing-research.md) — 作者报告Grok写简报、Claude Code研究AI给福利服务买家的引用来源、Neon写三篇文章并向来源站点外联；没有推荐效果对照。 **[其他 AI 逆向 · 待验证]**
 - [拆解三条视频的Instagram账号：作者把格式做成Claude代码动画技能](cases/instagram-three-video-format-claude-coded-animation-skill.md) — 作者称逆向一个三条视频获1970万浏览的账号格式，再让Claude写代码生成自己的动画；自报新视频两小时6.2万浏览，未独立核验。 **[其他 AI 逆向 · 待验证]**
 - [AI重建交易EA的视频批评：评论者指出M1测试缺真实tick数据](cases/ai-trading-ea-reconstruction-m1-tick-data-critique.md) — 评论者讨论从历史与创建者描述重建交易算法的视频，认为M1测试在缺真实tick数据时不可靠；未给EA身份、原始测试数据或独立重跑。 **[其他 AI 逆向 · 分析测试]**

@@ -2,11 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [防止服务关闭后失用：用户称已用AI研究IamLation的服务以便本地重建](../cases/iamlation-service-ai-local-continuity-reconstruction.md) — 用户回复@IamLation称已使用数周，并用AI逆向，准备在服务关闭时本地重建；具体产品、实现与可运行替代品未公开。 **[其他 AI 逆向 · 待验证]**
+- [停止支持后的专有协议：作者称Claude中途受限，换Opus 4.8完成解密](../cases/discontinued-proprietary-protocol-claude-model-switch-report.md) — 作者报告为声称有合法请求权的客户解密停止支持后的专有协议，Fable模型中途标记，最后一段使用Opus 4.8；协议与验证材料未公开。 **[其他 AI 逆向 · 待验证]**
 - [同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟](../cases/agent-parallel-android-apk-decompile-desktop-freeze.md) — 作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。 **[其他 AI 逆向 · 分析测试]**
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过；新使用者称Python3.13的12486函数6秒导出，也指出22工具描述占75KB。均未在本合集重跑，不等于语义正确。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**

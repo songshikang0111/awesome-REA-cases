@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [把小黄鱼广告的感官与场景格式拆出来：作者准备制作自己的AI广告](../cases/yellow-croaker-ai-ad-format-reconstruction.md) — 作者观察面向美国的油炸小黄鱼YouTube广告，明确称正在逆向视频格式并制作自己的版本；感官、生活场景和优惠是分析重点，未展示成片或效果。 **[其他 AI 逆向 · 进行中]**
+- [30个买家问题追引用：作者对照ChatGPT、Perplexity与Gemini如何推荐品牌](../cases/ai-brand-recommendation-thirty-buyer-prompts-citation-audit.md) — 作者称逐一查看三种AI对30个买家问题的推荐与引用，观察到问题解答、公开价格、受众专页、榜单和链接方式差异；未提供完整样本或因果验证。 **[其他 AI 逆向 · 待验证]**
+- [Saidox AI的五条Shorts工作流：从频道格式与播放分布推到Claude批量代码动画](../cases/saidox-claude-five-shorts-reference-format-batch-workflow.md) — S1哥转述12月5日教程：从故事类频道播放分布研究可复用格式，Claude批量做五条代码动画，保留选题核查、人工审批和镜头纠错；未检查技能或成片。 **[其他 AI 逆向 · 待验证]**
 - [福利服务买家问AI该找谁：作者称Claude Code反查引用网站后推进内容与外联](../cases/benefits-buyers-ai-citations-claude-marketing-research.md) — 作者报告Grok写简报、Claude Code研究AI给福利服务买家的引用来源、Neon写三篇文章并向来源站点外联；没有推荐效果对照。 **[其他 AI 逆向 · 待验证]**
 - [拆解三条视频的Instagram账号：作者把格式做成Claude代码动画技能](../cases/instagram-three-video-format-claude-coded-animation-skill.md) — 作者称逆向一个三条视频获1970万浏览的账号格式，再让Claude写代码生成自己的动画；自报新视频两小时6.2万浏览，未独立核验。 **[其他 AI 逆向 · 待验证]**
 - [AI重建交易EA的视频批评：评论者指出M1测试缺真实tick数据](../cases/ai-trading-ea-reconstruction-m1-tick-data-critique.md) — 评论者讨论从历史与创建者描述重建交易算法的视频，认为M1测试在缺真实tick数据时不可靠；未给EA身份、原始测试数据或独立重跑。 **[其他 AI 逆向 · 分析测试]**

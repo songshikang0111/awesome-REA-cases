@@ -14,6 +14,7 @@ The native-replay table samples 100 entries for each of eight binaries under eac
 
 December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 reply; 0/19/0/1; 0/25/0/0. Promotion is not independent validation.
 61 seconds, 1,203/1,600 and 47 single-call questions are project metrics, not rerun here. The agent-route proxy uses no model.
+At 11:37:21 Beijing time on December 8, 2026, a user reports a four-and-a-half-minute build after cloning, then all 12,486 functions in stripped python3.13 exported in six seconds with zero failures. They say descriptions for the default 22 tools consume 75 KB of context before analysis. No commit, hardware, command, exported files or semantic comparison is supplied. This is separate from the pinned README's Python 3.12 with 12,247 functions in 6.71 seconds. The claimed 22-tool default also differs from the older pinned README's compact core with on-demand discovery; version and configuration are unknown, so project documentation is not overwritten. The new post's snapshot is 1 like, 111 views, 1 repost and 1 reply. Another promotion in this window has 472 likes, 22,994 views, 59 reposts and 17 replies; that is circulation context, not benchmark reproduction.
 
 ## Sources
 
@@ -23,5 +24,6 @@ December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 re
 - [Supplementary pinned README, committed December 7, 2026 at 22:08:51 Beijing time, before the window](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/README.md)
 - [Same-revision Ghidra/Borer results: single-core conditions, sampling and partial-output counting](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/results/ghidra-compare-3/summary.md)
 - [Same-revision scorecard method: lexical metrics, replay and a model-free call proxy](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/scorecard/README.md)
+- [User reports Python 3.13 exports and MCP context overhead, December 8, 2026 at 11:37:21 Beijing time](https://x.com/i/status/2130144675277251057)
 
 [中文](../zword-agent-binary-evidence-reverse-engineering-engine.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

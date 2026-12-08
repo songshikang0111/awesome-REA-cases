@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](../cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
+- [Radio Foundry改版固件谱系：评论者推测洁净室逆向可能用了LLM](../cases/radio-foundry-derived-firmware-clean-room-llm-speculation.md) — 评论者称所见几乎所有无线电改版固件都起于Radio Foundry，并推测其洁净室逆向可能由LLM完成；没有固件清单、提交或AI归因证据。 **[未确认使用 REA · 待验证]**
+- [Samsung Galaxy待机联网调查：转述AI逆向后一夜观察400余连接](../cases/samsung-galaxy-ai-standby-network-investigation-report.md) — 分享者称有人用AI研究自己的Samsung Galaxy，待机一夜出现400余连接；手机型号、连接定义、抓包与分析视频内容未核验。 **[其他 AI 逆向 · 待验证]**
 - [GeForce Windows开源替代驱动：新闻帖称AI辅助逆向项目正在开发](../cases/geforce-windows-ai-open-driver-project-report.md) — 转述明确称正在用AI逆向Nvidia GeForce驱动并面向Windows开发开源替代；未定位项目身份、模型、显卡支持或测试。 **[其他 AI 逆向 · 进行中]**
 - [Zoox LiDAR调试回忆引出的idea：让Agent找出坏固件并替换](../cases/zoox-lidar-agent-firmware-debug-replacement-idea.md) — 作者回忆在Zoox做合同工作时反复调试LiDAR，设想用Codex、Claude或Perplexity找问题并写入新固件；不是已经运行的自动修复。 **[其他 AI 逆向 · 待验证]**
 - [机器人逆向物理映射自述：Gemini 4 Neon从固件表提质量，再算惯性与步态](../cases/gemini-neon-firmware-mass-inertia-robot-mapping.md) — 回复称Gemini从固件数据表取得舵机和电池质量，按壳体填充率重算惯性张量并迭代12自由度质心；无模型、数据表或实机证据。 **[其他 AI 逆向 · 待验证]**
