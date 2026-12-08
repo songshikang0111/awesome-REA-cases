@@ -1,0 +1,27 @@
+# Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测
+
+分类：应用与客户端 · 其他 AI 逆向
+记录日期：2026-12-08
+阶段：分析测试
+
+2026年12月8日03:01:21（北京时间）的节目摘要介绍Zword为Agent提供追到字节的逆向；03:03:38推广帖称它可研究EXE、DLL、APK、固件，检查函数、引用和版本差异；03:03:55回复补充MCP集成与安全研究用途。补查定位sai2fast/zword，读取13399e63690f8a15fdede1657a841b2aa420dcf6的README、ghidra-compare-3结果表与scorecard说明。该提交为12月7日22:08:51北京时间，早于候选窗口；文档是补充背景，不是本窗新实验或独立复现。
+
+项目把逆向做成Rust CLI zword与zword-mcp，面向Claude Code等Agent返回函数、调用者、带类型C伪代码及证据。它区分文件直读和推断、complete和partial，用原始指令、名称来源和坐标保留归因，分页回复附next_call；文档还描述共享服务、构建差异以及容器内目标分析。列出ELF/PE/Mach-O、Android DEX与Apple/主机包等范围是支持声明，不证明任意样本成功，也不等于恢复唯一原始源码。
+
+README称8个真实二进制导出总计61秒，相比Ghidra12.2约40分钟、Borer约5分钟。结果表注明Ryzen9 9950X3D、WSL2、同bubblewrap沙盒且各固定单核，Ghidra取若干配置中的最快一次，相关行每配置仅一次；各工具函数发现规则不同，Zword将partial计为已反编译，所以速度不是等质量源码恢复的39倍保证。独立五目标scorecard在32CPU主机并行，不能和单核比较拼成同一实验。
+
+原生回放表按两种种子、8个二进制各抽100项，列606与597项通过，README合称1203/1600，对照Ghidra974、Borer918。通过指测试输入均相符，不是所有可能输入或整应用等价；两个种子的抽样也不证明1600个互异函数。scorecard所谓Agent-route proxy重放记录调用，不运行模型，不能当端到端Agent胜率；README的53胜33负18平可读性是105函数中104可评分项的词法指标，不是盲评准确率。另称311项回编执行通过，属于不同门禁范围，不混加。未构建目标、安装依赖、运行二进制或重跑任何基准；按已读方法的项目自报分析测试收录。
+
+2026-12-08三候选依次封存0赞/26浏览/0转发/1回复、0/19/0/1、0/25/0/0；未将推广当独立验证。
+61秒、1203/1600和47个单调用问题均为项目指标；未重跑，Agent-route proxy无模型。
+
+## 来源
+
+- [节目摘要中的Zword字节证据逆向介绍，2026-12-08 03:01:21北京时间](https://x.com/i/status/2130014819856056622)
+- [Zword格式、函数与差异分析推广，2026-12-08 03:03:38北京时间](https://x.com/i/status/2130015395566473400)
+- [MCP集成与安全研究用途回复，2026-12-08 03:03:55北京时间](https://x.com/i/status/2130015464437026829)
+- [补充固定README，提交2026-12-07 22:08:51北京时间，早于窗口](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/README.md)
+- [同提交Ghidra/Borer对照结果：单核、采样与partial口径](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/results/ghidra-compare-3/summary.md)
+- [同提交scorecard方法：词法指标、回放与无模型调用代理](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/scorecard/README.md)
+
+[English](en/zword-agent-binary-evidence-reverse-engineering-engine.md) | [返回目录](../README.zh-CN.md)

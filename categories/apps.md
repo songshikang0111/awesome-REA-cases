@@ -2,11 +2,15 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
-- [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — 安全事件帖转述CrowdStrike调查，称第三次入侵中人引导LLM Agent逆向专有加密类；模型、类名、样本和原始日志缺失，不把入侵速度当受控评测。 **[其他 AI 逆向 · 待验证]**
+- [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
+- [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。 **[其他 AI 逆向 · 分析测试]**
+- [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
+- [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
 - [Oxo Synth2保留Synth1音色：Claude测绘音频响应，按参数重建现代插件](../cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md) — chab的项目称仅测原版声音、不反汇编，Claude Opus 5.5辅助逐参数建模；固定文档列4270录音、3.4GB参考数据与.sy1兼容，未独立比较声音。 **[其他 AI 逆向 · 进行中]**
 - [Browser Workbench：把浏览器、抓包与录像装进Docker供Agent研究网页](../cases/browser-workbench-docker-agent-reversing-environment.md) — 汇总帖介绍ChatGPT／Codex爬虫逆向环境：浏览器、抓包、录像一次配好，可在本机或SSH服务器运行；未核源码、目标站或隔离保证。 **[未确认使用 REA · 相关项目]**
-- [nanolize从零压缩重写仓库：让现有Agent保留选定行为，再与原版检查](../cases/nanolize-agent-behavior-preserving-repository-rewrite.md) — 项目发布者称nanolize把仓库重写成约半token的版本，举React、llama.cpp、detectron2并称行为检查全过；所选行为不等于完整功能等价。 **[其他 AI 逆向 · 待验证]**
+- [nanolize从零压缩重写仓库：让现有Agent保留选定行为，再与原版检查](../cases/nanolize-agent-behavior-preserving-repository-rewrite.md) — 项目发布者称nanolize把仓库重写成约半token的版本；新帖报23个仓库并举React、llama.cpp、detectron2。所选行为检查全过不等于完整功能等价。 **[其他 AI 逆向 · 待验证]**
 - [Gemini桌面MCP反复确认：作者称DeepSeek扫二进制区分沙盒权限与工具声明](../cases/deepseek-gemini-desktop-mcp-destructivehint-analysis.md) — 作者称DeepSeek以strings定位Gemini桌面App的MCP确认逻辑，随后改成通用终端与后台任务；未给版本或工件，终端标非破坏性并不保证安全。 **[其他 AI 逆向 · 待验证]**
 - [鹈鹕艺术史网页改WebAssembly：作者称AI约20分钟重建、资源约减半](../cases/pelican-art-history-ai-webassembly-rebuild.md) — 作者不满AI网页体积与内存，称让AI把鹈鹕艺术史转为WebAssembly，效果不变且文件、内存和GPU占用约减半；无代码或测量方法，不能视为通用Wasm收益。 **[其他 AI 逆向 · 待验证]**
 - [未具名iOS应用逆向自述：作者称能看源码，AI工具与恢复范围未说明](../cases/unnamed-ios-app-ai-reversing-report-dec7.md) — 作者称刚逆向iOS应用，随后讨论AI降低软件门槛；没有目标名、工具或输出，不把源码随便看升级为原始源码恢复。 **[其他 AI 逆向 · 待验证]**

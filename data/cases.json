@@ -1,18 +1,249 @@
 [
   {
+    "id": "claude-skills-reference-song-suno-ableton-workflow",
+    "title": "参考歌曲到Suno再到Ableton：作者以Claude skills拆声音、迭代提示与修音轨",
+    "category": "algorithms", "rea": "other-ai", "status": "in-progress",
+    "summary": "法语作者自述让Claude技能拆参考歌的声乐、乐器与效果，转换为Suno指令，再手动导出分轨交Claude操作Ableton；仍在初期混音。",
+    "description": "2026年12月8日00:22:39（北京时间），一位法语作者描述在Mac上串联Claude skills、文档与数据库做歌曲的个人流程。歌词先生成并由人修改，再由独立技能调用未具名专用工具，拆解想参考的歌曲，提取人声、和声、乐器和效果，转换为音乐AI可用的具体指令。另一技能结合Suno论坛及文档中的做法，生成歌词、引导标签、风格与排除项；作者将它们交给Suno，听后用自然语言反馈给Claude反复修改。\n\n作者称流程仍粗糙，自己没有Suno Pro，工具可取得的结果有限。成歌后手动导出Suno stems的ZIP，再交Claude操作Ableton，当前刚开始混音与音轨修正。具体例子是在合成人声某个词结尾纠正一个音符：作者描述问题，Claude分析并建议处理工具，生成短片段处理前后文件供人试听确认。没有具名参考歌、工具清单、提示全文、仓库、授权或音频对照；不认定恢复原曲源工程、准确分离所有声部或完成高保真复刻。署名在材料中缺失，未听音频、运行技能或软件；按进行中、有人试听纠正的分析—生成工作流收录。",
+    "sources": [{"label": "法语作者介绍参考歌曲分析、Suno与Ableton技能链，2026-12-08 00:22:39北京时间", "url": "https://x.com/i/status/2129974883358572886"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存6赞、363浏览、0转发、2回复；无独立声音匹配测试。"],
+    "en": {
+      "title": "Reference songs to Suno to Ableton: an author uses Claude skills to analyze sound, iterate prompts and repair tracks",
+      "summary": "A French-language author describes Claude skills extracting voices, instruments and effects from reference songs for Suno instructions, then manually exporting stems for Claude-controlled Ableton work. Mixing is at an early stage.",
+      "description": "At 00:22:39 Beijing time on December 8, 2026, a French-language author describes a personal Mac workflow chaining Claude skills, documentation and databases to make songs. Lyrics are generated and manually corrected first. A separate skill then calls unnamed specialist tools to analyze reference songs, extracting lead and backing vocals, instruments and effects into instructions for music AI. Another skill combines Suno forum advice and documentation into lyrics, guidance tags, style instructions and exclusions. The author sends these to Suno, listens and gives Claude natural-language feedback for another iteration.\n\nThe author calls the workflow rudimentary, has no Suno Pro subscription and says the tool limits what can be obtained. After generation they manually export Suno stems as a ZIP and give them to Claude to operate Ableton; mixing and track repair have only just begun. One example concerns a note at the end of a synthetic vocal word: the author describes the issue, Claude analyzes it and proposes processing tools, then creates short before/after files for human listening and approval. No named reference song, tool inventory, complete prompt, repository, rights information or audio comparison is supplied. This is not established recovery of an original song project, accurate separation of every part or a completed high-fidelity replica. Attribution is absent from the material. No audio was heard and no skill or application run here. Included as an in-progress analysis-to-generation workflow with human listening and corrections.",
+      "metadata": ["December 8, 2026 sealed snapshot: 6 likes, 363 views, 0 reposts, 2 replies. No independent sound-matching test."],
+      "source_labels": ["French-language author describes reference-song analysis and a Suno/Ableton skill chain, December 8, 2026 at 00:22:39 Beijing time"]
+    }
+  },
+  {
+    "id": "claude-frame-ad-seedance25-higgsfield-recreation",
+    "title": "逐帧拆广告再换角色：作者用Claude写Seedance 2.5提示、交Higgsfield生成",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称上传广告给Claude，要求逐帧观察并写重建提示，再换入自己的角色生成；没有原广告身份、完整提示或相似度对照。",
+    "description": "2026年12月8日00:33:49（北京时间），作者称用AI逆向了一条广告：将视频上传Claude，要求逐帧看并写Seedance 2.5重建提示，然后替换为自己的角色，在Higgsfield中生成。目标是把参考广告的可观察结构转为可复用生成指令，而不是恢复广告平台或视频模型源码。\n\n帖子邀请回复PROMPT索取提示，材料本身没有完整提示、原广告名、镜头表、视频长度、成本或生成对照。不能由一句逐帧要求认定工具实际读遍所有帧，也不能确认广告效果、镜头忠实度或角色一致性。署名缺失，未索取私信、观看链接视频或运行生成；保留为具体但未核验的创作流程自述。",
+    "sources": [{"label": "作者自述Claude逐帧分析广告与Higgsfield重做，2026-12-08 00:33:49北京时间", "url": "https://x.com/i/status/2129977693202755595"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存1赞、44浏览、1转发、0回复；传播量不证明复刻效果。"],
+    "en": {
+      "title": "Analyze an ad frame by frame, then swap characters: Claude writes a Seedance 2.5 prompt for Higgsfield",
+      "summary": "The author reports uploading an ad to Claude for frame-by-frame recreation instructions, replacing the characters and generating in Higgsfield. The original ad, full prompt and similarity comparison are absent.",
+      "description": "At 00:33:49 Beijing time on December 8, 2026, the author says they reverse-engineered an ad with AI: upload the video to Claude, ask it to watch frame by frame and write a Seedance 2.5 recreation prompt, replace the cast with their own characters, then generate in Higgsfield. The target is turning an ad's observable structure into reusable generation instructions, not recovering an advertising platform's or video model's source code.\n\nThe post invites replies saying PROMPT, but the supplied material contains no complete prompt, original ad name, shot list, duration, cost or generated comparison. A frame-by-frame instruction alone does not establish that every frame was actually inspected, nor does it establish advertising effectiveness, shot fidelity or character consistency. Attribution is absent. No private message was requested, linked video watched or generation run here. Retained as a concrete but unverified creative-workflow report.",
+      "metadata": ["December 8, 2026 sealed snapshot: 1 like, 44 views, 1 repost, 0 replies. Engagement does not establish recreation quality."],
+      "source_labels": ["Author reports Claude frame-by-frame ad analysis and Higgsfield recreation, December 8, 2026 at 00:33:49 Beijing time"]
+    }
+  },
+  {
+    "id": "risky-woods-amiga-savestate-gemini-godot-physics",
+    "title": "Risky Woods Amiga到Godot：作者称Gemini 4 Neon high研究savestate、保留原物理",
+    "category": "games", "rea": "other-ai", "status": "unverified",
+    "summary": "作者报告逆向Risky Woods Amiga版的存档状态，以Gemini 4 Neon high在Godot中重建并称保留原物理；未给参数或运行对照。",
+    "description": "2026年12月8日00:38（北京时间），作者称借Gemini 4 Neon high逆向Risky Woods的Amiga版savestates，并把它搬到Godot，声称保留original physics。目标是从游戏状态材料研究旧游戏行为，再在现代引擎中重建；帖子没有声称字节匹配反编译，也不能将savestate自动等同于原始源码。\n\n材料未披露存档来源、内存布局、抽取的运动参数、Godot版本、具体关卡、代码或与原版逐帧对照。原物理是作者定性主张，未说明是原样逻辑、测得近似还是部分机制。署名缺失；未观看链接演示、运行游戏或取得受版权保护的素材。按游戏行为重建自述保留unverified，不称已通关、完整移植或独立复现。",
+    "sources": [{"label": "作者报告Risky Woods Amiga savestate与Gemini/Godot重建，2026-12-08 00:38北京时间", "url": "https://x.com/i/status/2129978744404398350"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存3赞、122浏览、0转发、0回复；original physics未独立核验。"],
+    "en": {
+      "title": "Risky Woods Amiga to Godot: an author credits Gemini 4 Neon high with savestate analysis and original physics",
+      "summary": "The author reports reversing Risky Woods Amiga savestates with Gemini 4 Neon high and rebuilding in Godot with claimed original physics. Parameters and execution comparisons are absent.",
+      "description": "At 00:38 Beijing time on December 8, 2026, the author says Gemini 4 Neon high helped reverse-engineer Risky Woods Amiga savestates and bring the game to Godot with original physics. The target is studying an older game's behavior from saved-state material and reconstructing it in a modern engine. The post does not claim byte-matching decompilation, and a savestate is not automatically original source code.\n\nThe material supplies no state provenance, memory layout, extracted movement parameters, Godot revision, particular levels, code or frame-by-frame comparison with the original. Original physics is the author's qualitative claim; it is unclear whether this means unchanged logic, measured approximation or selected mechanics. Attribution is absent. No linked demonstration was watched, game run or copyrighted asset obtained. Retained as an unverified game-behavior reconstruction report, not a completed playthrough, full port or independent reproduction.",
+      "metadata": ["December 8, 2026 sealed snapshot: 3 likes, 122 views, 0 reposts, 0 replies. Original physics was not independently checked."],
+      "source_labels": ["Author reports Risky Woods Amiga savestate analysis and Gemini/Godot reconstruction, December 8, 2026 at 00:38 Beijing time"]
+    }
+  },
+  {
+    "id": "baidu-netdisk-ai-clean-client-idea",
+    "title": "百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。",
+    "description": "2026年12月8日01:01:49（北京时间），作者说AI逆向已经很强，询问何时有人做绿色版百度网盘，没有的话愿意自己写。目标是百度网盘客户端的替代使用体验；绿色版在帖中没有定义，不能擅自写成去广告、免安装、跨平台、提速或绕过会员。\n\n没有模型、协议、版本、实现、仓库或测试，仅为具体重建idea。已有百度网盘摇一摇No Shake条目研究的是广告触发机制，本帖没有同作者、同实现或相同目标的证据，不强行归并。署名缺失，未访问网盘账号、下载目标或研究鉴权；不称已开始或成功。",
+    "sources": [{"label": "作者提出AI逆向制作绿色版百度网盘，2026-12-08 01:01:49北京时间", "url": "https://x.com/i/status/2129984739553730940"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存3赞、1082浏览、0转发、4回复；仅idea。"],
+    "en": {
+      "title": "A clean Baidu Netdisk client idea: a reader offers to write one after seeing AI reversing progress",
+      "summary": "The author asks when a clean Baidu Netdisk version will exist and offers to write it. This records a client idea, not inferred speed gains, subscription bypasses or implemented features.",
+      "description": "At 01:01:49 Beijing time on December 8, 2026, the author says AI reversing has become powerful and asks when someone will make a green/clean Baidu Netdisk version, offering to write it if none exists. The target is an alternative experience for the Baidu Netdisk client. The post does not define green version, so ad removal, portable installation, cross-platform support, faster downloads and subscription bypasses are not inferred.\n\nThere is no model, protocol, revision, implementation, repository or test; this is a concrete rebuilding idea only. An existing Baidu Netdisk No Shake case concerns an ad-trigger mechanism. Shared authorship, implementation or target is not established, so they are not forcibly merged. Attribution is absent. No Netdisk account was accessed, target downloaded or authentication investigated. Work is not presented as started or successful.",
+      "metadata": ["December 8, 2026 sealed snapshot: 3 likes, 1,082 views, 0 reposts, 4 replies. Idea only."],
+      "source_labels": ["Author proposes an AI-reversed clean Baidu Netdisk client, December 8, 2026 at 01:01:49 Beijing time"]
+    }
+  },
+  {
+    "id": "geforce-windows-ai-open-driver-project-report",
+    "title": "GeForce Windows开源替代驱动：新闻帖称AI辅助逆向项目正在开发",
+    "category": "hardware", "rea": "other-ai", "status": "in-progress",
+    "summary": "转述明确称正在用AI逆向Nvidia GeForce驱动并面向Windows开发开源替代；未定位项目身份、模型、显卡支持或测试。",
+    "description": "2026年12月8日01:32:38（北京时间），新闻式帖子称用AI逆向Nvidia GeForce驱动已经成为项目，正在面向Windows开发开源替代驱动。目标明确为既有显卡驱动的替代实现，而不是泛谈AI生成固件或CUDA性能优化。\n\n材料只有标题式介绍与短链，项目名称、作者、AI模型、驱动层次、支持显卡、接口、代码与启动或渲染测试均未给出。未读到链接文章或可靠定位项目仓库，不将其他Nvidia项目猜作此目标。只能按二手的进行中报告收录，不能推断能替代官方驱动、支持游戏或绕过签名。署名缺失，未读取驱动实现或运行内核代码。",
+    "sources": [{"label": "GeForce AI逆向与Windows开源驱动开发转述，2026-12-08 01:32:38北京时间", "url": "https://x.com/i/status/2129992495140393007"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存5赞、338浏览、1转发、0回复；项目身份与功能未核实。"],
+    "en": {
+      "title": "An open Windows GeForce driver: a news post reports an AI-assisted reversing project in development",
+      "summary": "The post explicitly describes AI reversing of Nvidia's GeForce driver for an open-source Windows alternative. Project identity, model, GPU support and tests remain unconfirmed.",
+      "description": "At 01:32:38 Beijing time on December 8, 2026, a news-style post says AI reverse-engineering of Nvidia's GeForce driver has become a project and an open-source Windows alternative is in development. The stated target is replacement of an existing GPU driver, not general AI firmware creation or CUDA performance tuning.\n\nThe material contains only headline-style text and short links. Project name, author, AI model, driver layer, supported GPUs, interfaces, code and boot or rendering tests are absent. The linked article was not read and a project repository was not reliably located; unrelated Nvidia projects are not guessed to be the target. Included only as a secondary in-progress report, not evidence of a usable official-driver replacement, game support or signature bypass. Attribution is absent. No implementation was reviewed and no kernel code run.",
+      "metadata": ["December 8, 2026 sealed snapshot: 5 likes, 338 views, 1 repost, 0 replies. Project identity and functionality unconfirmed."],
+      "source_labels": ["Report of GeForce AI reversing and an open Windows driver in development, December 8, 2026 at 01:32:38 Beijing time"]
+    }
+  },
+  {
+    "id": "zoox-lidar-agent-firmware-debug-replacement-idea",
+    "title": "Zoox LiDAR调试回忆引出的idea：让Agent找出坏固件并替换",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "作者回忆在Zoox做合同工作时反复调试LiDAR，设想用Codex、Claude或Perplexity找问题并写入新固件；不是已经运行的自动修复。",
+    "description": "2026年12月8日01:56（北京时间），回复作者回忆在Zoox做合同工作、测试前反复调试LiDAR，称当时没有Codex、Claude或Perplexity等Agent工具，继而希望现在的工具能检测问题并直接用新固件覆盖坏固件。LiDAR是激光雷达；这里具体问题是既有设备固件故障的分析和替换，不是已报告的传感器协议恢复。\n\n帖子没有雷达型号、故障、固件版本、分析方法、代码、写入流程或安全测试。作者用hopefully表达愿望，不能将其升级为Zoox采用AI修固件、已完成逆向或无人干预修复。反复次数是修辞而非计时数据。署名缺失；没有连接设备、获取企业材料、写入固件或核验安全，按未实现的故障分析idea保留。",
+    "sources": [{"label": "作者谈Zoox LiDAR调试并设想Agent替换坏固件，2026-12-08 01:56北京时间", "url": "https://x.com/i/status/2129998375563235560"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存0赞、26浏览、0转发、0回复；设想而非企业实践。"],
+    "en": {
+      "title": "A Zoox LiDAR debugging recollection prompts an idea: have agents identify and replace bad firmware",
+      "summary": "The author recalls repeated LiDAR debugging as a Zoox contractor and hopes Codex, Claude or Perplexity can diagnose faults and replace firmware. This is not an operating automatic repair system.",
+      "description": "At 01:56 Beijing time on December 8, 2026, a reply author recalls contract work at Zoox and repeatedly debugging LiDAR before tests, without agentic tools such as Codex, Claude or Perplexity. They hope today's tools could detect the problem and directly overwrite bad firmware with fresh firmware. LiDAR is a laser-ranging sensor. The concrete idea concerns diagnosis and replacement of existing device firmware, not reported recovery of a sensor protocol.\n\nNo sensor model, fault, firmware revision, analysis method, code, flashing procedure or safety test is supplied. The author's hopefully expresses a wish; it is not evidence that Zoox uses AI firmware repair, that reversing is complete or that unattended repair works. The repetition count is rhetoric, not measured work. Attribution is absent. No device was connected, company material obtained, firmware written or safety validated here. Retained as an unimplemented fault-analysis idea.",
+      "metadata": ["December 8, 2026 sealed snapshot: 0 likes, 26 views, 0 reposts, 0 replies. A proposal, not company practice."],
+      "source_labels": ["Author recalls Zoox LiDAR debugging and proposes agent replacement of bad firmware, December 8, 2026 at 01:56 Beijing time"]
+    }
+  },
+  {
+    "id": "gemini-neon-firmware-mass-inertia-robot-mapping",
+    "title": "机器人逆向物理映射自述：Gemini 4 Neon从固件表提质量，再算惯性与步态",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "回复称Gemini从固件数据表取得舵机和电池质量，按壳体填充率重算惯性张量并迭代12自由度质心；无模型、数据表或实机证据。",
+    "description": "2026年12月8日02:12:18（北京时间），一个标1/的回复称Gemini 4 Neon引入逆向物理映射：直接从固件数据表取得舵机与电池的真实质量，按壳体填充率重算惯性张量，12个自由度的质心在虚拟步态中实时迭代，期望在打印前减少结构冗余。这里的目标是由已有机器人数据与结构反推物理模型，辅助后续结构设计。\n\n没有机器人名称、表格样例、质量单位、坐标定义、仿真器、提示、代码、前后结构或实机测试，无法确认所谓真实质量来自数据表测量、估算还是生成内容。回复将能力归到Gemini，不足以证明模型正式引入该功能或算法正确；打印前优化的效果也没有指标。署名缺失，未检查固件或运行仿真；作为具体但未核验的逆向建模自述保留，不称已减重或步态稳定。",
+    "sources": [{"label": "Gemini固件数据表、惯性张量与12自由度虚拟步态自述，2026-12-08 02:12:18北京时间", "url": "https://x.com/i/status/2130002476187406428"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存0赞、23浏览、0转发、1回复；12自由度与优化效果均未验证。"],
+    "en": {
+      "title": "A robot inverse-physics mapping report: Gemini 4 Neon reads firmware mass tables and recalculates inertia and gait",
+      "summary": "A reply says Gemini obtains servo and battery masses from firmware tables, recalculates inertia from shell infill and iterates a 12-DOF center of mass. No model, tables or hardware evidence is supplied.",
+      "description": "At 02:12:18 Beijing time on December 8, 2026, a reply marked 1/ says Gemini 4 Neon introduces inverse physical mapping: obtain actual servo and battery masses directly from firmware tables, recalculate inertia tensors from shell infill and iterate the center of mass of a twelve-degree-of-freedom design during virtual gait, aiming to remove structural redundancy before printing. The target is inferring a physical model from existing robot data and structure to inform later structural design.\n\nThere is no robot name, example table, mass unit, coordinate definition, simulator, prompt, code, before/after structure or hardware test. It is unclear whether actual mass means measured table entries, estimates or generated content. Attributing this to Gemini does not establish an officially introduced model feature or a correct algorithm. Pre-print optimization has no reported metric. Attribution is absent. No firmware was inspected and no simulation run here. Retained as a concrete but unverified inverse-modeling report, not demonstrated weight reduction or stable gait.",
+      "metadata": ["December 8, 2026 sealed snapshot: 0 likes, 23 views, 0 reposts, 1 reply. Twelve DOF and optimization benefits unverified."],
+      "source_labels": ["Report of Gemini firmware tables, inertia tensors and twelve-DOF virtual gait, December 8, 2026 at 02:12:18 Beijing time"]
+    }
+  },
+  {
+    "id": "hyperliquid-deepseek-agent-node-matching-server-decompile",
+    "title": "Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译",
+    "category": "apps", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。",
+    "description": "2026年12月8日02:41:53（北京时间），作者称刚派出一组DeepSeek v4 flash Agent，反编译Hyperliquid node和matching server，目的是fork该交易基础设施、移除费用并将区块终局降低到5ms。节点与撮合服务器是同一fork计划的两个组件，不因提及两者而虚增独立案例。\n\n没有二进制版本、样本来源、Agent数量、反编译工具、代码、部署或性能数据。5ms是期望，不是已经实现的延迟或共识安全保证；也没有证据说明作者能取得所有服务器组件。已有Hyperliquid llms.txt协议公开idea讨论减少重复逆向，本帖没有共同作者或实现证据，保留为不同计划。署名缺失，未获取目标代码、运行节点或连接交易系统；按刚启动的自述记录，未独立核验。",
+    "sources": [{"label": "作者称启动DeepSeek Agent群反编译Hyperliquid，2026-12-08 02:41:53北京时间", "url": "https://x.com/i/status/2130009922532159804"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存3赞、171浏览、0转发、0回复；5ms是目标，无测量。"],
+    "en": {
+      "title": "Hyperliquid node and matching server: an author reports launching DeepSeek v4 flash agents for decompilation",
+      "summary": "The author says a fleet of agents has begun studying the Hyperliquid node and matching server to fork it, remove fees and target 5 ms finality. These are goals, not measured outcomes.",
+      "description": "At 02:41:53 Beijing time on December 8, 2026, the author says they have just launched a fleet of DeepSeek v4 flash agents to decompile the Hyperliquid node and matching server, intending to fork the trading infrastructure, remove fees and lower block finality to 5 ms. The node and matching server are two components of one fork plan, not separately counted independent cases.\n\nNo binary revision, sample provenance, agent count, decompiler, code, deployment or performance data is supplied. Five milliseconds is an ambition, not an achieved latency or consensus-safety guarantee. Access to all server components is also unestablished. An existing Hyperliquid llms.txt protocol-publication idea concerns avoiding repeated reversing; common authorship or implementation is not established, so this remains a distinct plan. Attribution is absent. No target code was obtained, node run or trading system contacted here. Recorded as an author-reported newly started project, not independently verified.",
+      "metadata": ["December 8, 2026 sealed snapshot: 3 likes, 171 views, 0 reposts, 0 replies. Five milliseconds is a goal without measurement."],
+      "source_labels": ["Author reports launching DeepSeek agents to decompile Hyperliquid, December 8, 2026 at 02:41:53 Beijing time"]
+    }
+  },
+  {
+    "id": "zword-agent-binary-evidence-reverse-engineering-engine",
+    "title": "Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测",
+    "category": "apps", "rea": "other-ai", "status": "analysis-test",
+    "summary": "Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。",
+    "description": "2026年12月8日03:01:21（北京时间）的节目摘要介绍Zword为Agent提供追到字节的逆向；03:03:38推广帖称它可研究EXE、DLL、APK、固件，检查函数、引用和版本差异；03:03:55回复补充MCP集成与安全研究用途。补查定位sai2fast/zword，读取13399e63690f8a15fdede1657a841b2aa420dcf6的README、ghidra-compare-3结果表与scorecard说明。该提交为12月7日22:08:51北京时间，早于候选窗口；文档是补充背景，不是本窗新实验或独立复现。\n\n项目把逆向做成Rust CLI zword与zword-mcp，面向Claude Code等Agent返回函数、调用者、带类型C伪代码及证据。它区分文件直读和推断、complete和partial，用原始指令、名称来源和坐标保留归因，分页回复附next_call；文档还描述共享服务、构建差异以及容器内目标分析。列出ELF/PE/Mach-O、Android DEX与Apple/主机包等范围是支持声明，不证明任意样本成功，也不等于恢复唯一原始源码。\n\nREADME称8个真实二进制导出总计61秒，相比Ghidra12.2约40分钟、Borer约5分钟。结果表注明Ryzen9 9950X3D、WSL2、同bubblewrap沙盒且各固定单核，Ghidra取若干配置中的最快一次，相关行每配置仅一次；各工具函数发现规则不同，Zword将partial计为已反编译，所以速度不是等质量源码恢复的39倍保证。独立五目标scorecard在32CPU主机并行，不能和单核比较拼成同一实验。\n\n原生回放表按两种种子、8个二进制各抽100项，列606与597项通过，README合称1203/1600，对照Ghidra974、Borer918。通过指测试输入均相符，不是所有可能输入或整应用等价；两个种子的抽样也不证明1600个互异函数。scorecard所谓Agent-route proxy重放记录调用，不运行模型，不能当端到端Agent胜率；README的53胜33负18平可读性是105函数中104可评分项的词法指标，不是盲评准确率。另称311项回编执行通过，属于不同门禁范围，不混加。未构建目标、安装依赖、运行二进制或重跑任何基准；按已读方法的项目自报分析测试收录。",
+    "sources": [
+      {"label": "节目摘要中的Zword字节证据逆向介绍，2026-12-08 03:01:21北京时间", "url": "https://x.com/i/status/2130014819856056622"},
+      {"label": "Zword格式、函数与差异分析推广，2026-12-08 03:03:38北京时间", "url": "https://x.com/i/status/2130015395566473400"},
+      {"label": "MCP集成与安全研究用途回复，2026-12-08 03:03:55北京时间", "url": "https://x.com/i/status/2130015464437026829"},
+      {"label": "补充固定README，提交2026-12-07 22:08:51北京时间，早于窗口", "url": "https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/README.md"},
+      {"label": "同提交Ghidra/Borer对照结果：单核、采样与partial口径", "url": "https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/results/ghidra-compare-3/summary.md"},
+      {"label": "同提交scorecard方法：词法指标、回放与无模型调用代理", "url": "https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/scorecard/README.md"}
+    ],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08三候选依次封存0赞/26浏览/0转发/1回复、0/19/0/1、0/25/0/0；未将推广当独立验证。", "61秒、1203/1600和47个单调用问题均为项目指标；未重跑，Agent-route proxy无模型。"],
+    "en": {
+      "title": "Zword lets agents trace answers to original bytes: a Rust engine, paged MCP and bounded replay benchmarks",
+      "summary": "Zword exposes functions, pseudocode, cross-references and build diffs over MCP. The project reports eight binaries in 61 seconds and 1,203 passes across 1,600 sampled replays; partial outputs count as decompiled, not full equivalence or tests rerun here.",
+      "description": "A program digest at 03:01:21 Beijing time on December 8, 2026 introduces Zword as agent-driven reversing tied to bytes. A promotional post at 03:03:38 lists EXE, DLL, APK and firmware analysis, functions, references and build comparisons; a reply at 03:03:55 adds MCP integration and security-research uses. Supplementary research locates sai2fast/zword and reads the README, ghidra-compare-3 results and scorecard documentation at 13399e63690f8a15fdede1657a841b2aa420dcf6. That commit is dated December 7 at 22:08:51 Beijing time, before the candidate window. These documents are supporting background, not a new experiment in this window or an independent reproduction.\n\nThe project packages reversing as the Rust CLI zword and zword-mcp, returning functions, callers, typed C pseudocode and evidence to agents such as Claude Code. It distinguishes direct file observations from inference and complete from partial outputs, retaining original instructions, name provenance and coordinates. Paged replies include next_call. Documentation also describes shared servers, build differences and analysis inside containers. ELF/PE/Mach-O, Android DEX and Apple/console packages are claimed support areas, not proof of success on arbitrary samples or uniquely recovered original source.\n\nThe README reports eight real binaries exported in 61 seconds, versus about 40 minutes for Ghidra 12.2 and five minutes for Borer. The results specify a Ryzen 9 9950X3D under WSL2, the same bubblewrap sandbox and each process pinned to one core. Ghidra uses the fastest of several configurations, with relevant rows based on one run per configuration. Function discovery differs across tools, and Zword counts partial results as decompiled. Speed is therefore not a guaranteed 39-fold improvement in equal-quality source recovery. A separate five-target scorecard runs in parallel on a 32-CPU host and is not the same single-core experiment.\n\nThe native-replay table samples 100 entries for each of eight binaries under each of two seeds, with 606 and 597 passes. The README combines these as 1,203/1,600, versus Ghidra's 974 and Borer's 918. A pass means agreement on tested inputs, not all possible inputs or whole-application equivalence; two seeded samples also do not establish 1,600 distinct functions. The scorecard's agent-route proxy replays recorded calls without running a model, so it is not an end-to-end agent success rate. The README's readability result of 53 wins, 33 losses and 18 ties uses lexical metrics on 104 scorable entries from 105 functions, not blinded accuracy judgments. A separate claim of 311 successful recompiled executions belongs to a different gate and is not added to these totals. No target was built, dependency installed, binary run or benchmark repeated. Included as a project-reported analysis test whose methods were read here.",
+      "metadata": ["December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 reply; 0/19/0/1; 0/25/0/0. Promotion is not independent validation.", "61 seconds, 1,203/1,600 and 47 single-call questions are project metrics, not rerun here. The agent-route proxy uses no model."],
+      "source_labels": ["Program digest introduces Zword's byte-grounded reversing, December 8, 2026 at 03:01:21 Beijing time", "Zword formats, functions and diff-analysis promotion, December 8, 2026 at 03:03:38 Beijing time", "Reply on MCP integration and security-research uses, December 8, 2026 at 03:03:55 Beijing time", "Supplementary pinned README, committed December 7, 2026 at 22:08:51 Beijing time, before the window", "Same-revision Ghidra/Borer results: single-core conditions, sampling and partial-output counting", "Same-revision scorecard method: lexical metrics, replay and a model-free call proxy"]
+    }
+  },
+  {
+    "id": "gemini-neon-viral-content-mechanics-json-template",
+    "title": "Gemini 4 Neon拆爆款内容：把钩子、欲望、证据与节奏转为JSON模板",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者提出把高传播帖、广告或视频交Neon，拆主题之外的传播结构并转成产品可用模板；60秒与百万浏览为宣传范围，未给实例。",
+    "description": "2026年12月8日03:13:02（北京时间），作者介绍用Gemini 4 Neon分析viral帖子、广告或视频，将主题剥离成hook、desire、proof、pacing、save trigger，再转换为可应用于自家产品的JSON模板。帖子称可在60秒把任何百万浏览内容变成模板，末尾预告提示词，但所提供正文没有随后的提示全文。\n\n具体对象是可观察的内容结构，不是平台推荐算法、私有数据或原创模型源码。没有被拆内容、JSON例子、运行记录、计时或新产品传播结果；百万浏览描述输入范围，不是本流程造成的流量，60秒未独立测量。署名缺失；未运行Neon或继续索取提示。按具体方法idea保留unverified，不把结构提取当成可保证复现爆款。",
+    "sources": [{"label": "Gemini Neon拆内容机制为JSON模板的方法介绍，2026-12-08 03:13:02北京时间", "url": "https://x.com/i/status/2130017760138989927"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存84赞、4434浏览、4转发、5回复；60秒及百万浏览为作者描述。"],
+    "en": {
+      "title": "Gemini 4 Neon analyzes viral content: hooks, desire, proof and pacing become JSON templates",
+      "summary": "The author proposes stripping high-reach posts, ads or videos into reusable product templates with Neon. Sixty seconds and a million views describe promotional scope, not demonstrated examples.",
+      "description": "At 03:13:02 Beijing time on December 8, 2026, the author presents a Gemini 4 Neon workflow for analyzing viral posts, ads or videos. It removes the topic to extract hook, desire, proof, pacing and save trigger, then turns these into a JSON template for one's own product. The post says any million-view hit can become a template in sixty seconds and announces a prompt, but the supplied text contains no subsequent complete prompt.\n\nThe concrete target is observable content structure, not a platform's recommendation algorithm, private data or original model source. There is no analyzed example, JSON sample, execution record, timing or resulting product engagement. A million views describes the proposed input, not traffic caused by this workflow; sixty seconds was not independently timed. Attribution is absent. Neon was not run and the prompt was not requested. Retained as an unverified method idea, not a promise that extracting structure reproduces viral success.",
+      "metadata": ["December 8, 2026 sealed snapshot: 84 likes, 4,434 views, 4 reposts, 5 replies. Sixty seconds and a million views are author descriptions."],
+      "source_labels": ["Gemini Neon content-mechanics-to-JSON workflow introduction, December 8, 2026 at 03:13:02 Beijing time"]
+    }
+  },
+  {
+    "id": "voicemeeter-mac-ai-rea-rebuild-request",
+    "title": "等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。",
+    "description": "2026年12月8日03:13:39（北京时间），一位用户回复VB_Audio，问Mac版Voicemeeter在哪里，称等了六年，并说现在已有AI和REA可用。Voicemeeter在此是希望搬到Mac的音频工具；具体方向是借AI逆向工具帮助重建跨平台版本，而非已确认的官方移植计划。\n\n六年是该用户的等待自述，不是项目工期。帖子没说自己已开始、没有版本、音频路由/驱动方案、代码或延迟测试，也不证明官方接受建议；不把愿望写成可运行Mac替代品。REA被明确提出，因此标REA，但使用仅为idea。署名缺失，未运行软件或核验兼容性。",
+    "sources": [{"label": "向VB_Audio请求AI/REA帮助Mac版Voicemeeter，2026-12-08 03:13:39北京时间", "url": "https://x.com/i/status/2130017915663433955"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存0赞、65浏览、0转发、1回复；六年是用户等待主张，仅idea。"],
+    "en": {
+      "title": "Six years waiting for Voicemeeter on Mac: a user asks VB_Audio about AI and REA rebuilding",
+      "summary": "A user names Voicemeeter, Mac, AI and REA in a request for a cross-platform audio tool. No development start, compatibility or implementation is established.",
+      "description": "At 03:13:39 Beijing time on December 8, 2026, a user replies to VB_Audio asking where Voicemeeter for Mac is, saying they have waited six years and that AI and REA are now available. Voicemeeter is the audio tool they want on Mac. The concrete direction is using AI reversing tools to assist a cross-platform reconstruction, not an established official porting plan.\n\nSix years is the user's claimed wait, not development time. The post does not say the user has started and supplies no revision, audio-routing or driver approach, code or latency test. Official acceptance is not established; a wish is not a runnable Mac replacement. REA is explicitly proposed, hence the REA classification, but use remains an idea. Attribution is absent. No software was run and no compatibility checked.",
+      "metadata": ["December 8, 2026 sealed snapshot: 0 likes, 65 views, 0 reposts, 1 reply. Six years is a claimed personal wait; idea only."],
+      "source_labels": ["Request to VB_Audio for AI/REA-assisted Voicemeeter on Mac, December 8, 2026 at 03:13:39 Beijing time"]
+    }
+  },
+  {
+    "id": "amazfit-bip-u-pro-zepp-alexa-hermes-bridge",
+    "title": "五年旧Amazfit Bip U Pro接Hermes：作者逆向Zepp Alexa协议管理cron",
+    "category": "hardware", "rea": "unknown", "status": "unverified",
+    "summary": "作者称研究自己手表的Zepp Alexa协议并接入Hermes Agent，能随时管理定时任务；AI处于接入端，未证明参与逆向本身。",
+    "description": "2026年12月8日03:49:29（北京时间），作者以拥有硬件就要继续用为动机，称改造一只五年旧手表：逆向Amazfit Bip U Pro上的Zepp Alexa协议，并连接到自己的Hermes Agent，现可随时管理crons。具体用途是把旧手表已有的助手通信能力接到自己的AI Agent，延续设备使用，而非改造所有Amazfit型号。\n\n帖子称有完整文章，但材料中仅短链，尚未读到实现、协议字段、认证、音频路径、应用或固件版本、代码与任务执行日志。能管理cron为作者自报，不推断离线语音、摆脱手机/云或可控全部家居。AI明确在接入目标端，是否辅助协议逆向没有说明，因此rea为unknown，不凭Hermes名称推断使用REA。署名缺失，未连接手表、操作定时任务或访问凭据；按未验证的设备互通报告收录。",
+    "sources": [{"label": "作者报告Bip U Pro的Zepp Alexa协议接Hermes，2026-12-08 03:49:29北京时间", "url": "https://x.com/i/status/2130026934021300240"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存2赞、144浏览、0转发、0回复；五年为作者设备年龄描述，无独立硬件测试。"],
+    "en": {
+      "title": "A five-year-old Amazfit Bip U Pro meets Hermes: an author reverses Zepp Alexa to manage cron jobs",
+      "summary": "The author reports reversing their watch's Zepp Alexa protocol and connecting it to Hermes Agent for on-the-go cron management. AI is the integration endpoint; participation in reversing itself is not established.",
+      "description": "At 03:49:29 Beijing time on December 8, 2026, the author says owning hardware is a reason to keep using it and describes retrofitting a five-year-old watch: reverse-engineer the Amazfit Zepp Alexa protocol on their Bip U Pro, connect it to their Hermes Agent and manage crons on the fly. The concrete use is redirecting an older watch's assistant communications to a personal AI agent to extend device use, not support for every Amazfit model.\n\nThe post advertises a full write-up, but the material has only short links. Implementation, protocol fields, authentication, audio path, app or firmware revisions, code and job-execution logs have not been read. Cron management is author-reported; offline speech, independence from phones/clouds and control of all home devices are not inferred. AI is explicitly the integration endpoint, but assistance with protocol reversing is unspecified. REA classification stays unknown rather than inferred from the Hermes name. Attribution is absent. No watch was connected, scheduled job manipulated or credential accessed. Included as an unverified device-interoperability report.",
+      "metadata": ["December 8, 2026 sealed snapshot: 2 likes, 144 views, 0 reposts, 0 replies. Five years is the author's device-age description; no independent hardware test."],
+      "source_labels": ["Author reports connecting Bip U Pro Zepp Alexa protocol to Hermes, December 8, 2026 at 03:49:29 Beijing time"]
+    }
+  },
+  {
+    "id": "claude-source-comment-anti-reversing-prompt-idea",
+    "title": "把禁止逆向写进源码注释：读者建议Claude生成阻碍他人Agent的提示",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "阿拉伯语回复建议在代码文件放AI禁逆向/复制注释，期待读代码的Claude拒绝；没有测试，不把提示当访问控制或有效防护。",
+    "description": "2026年12月8日03:51:54（北京时间），一条阿拉伯语回复建议让Claude生成提示，作为任何代码文件里的comments，告诉AI不允许reverse engineering或copy，以增加他人分析代码的阻力。作者认为别人会让AI代读文件，模型就会拒绝，尤其影响新手vibe coder。\n\n这是一种针对AI辅助逆向的输入层干扰idea，不是软件授权、加密或真正的访问控制。没有具名项目、注释原文、模型版本、拒绝率或对照实验；既不证明Claude会服从第三方注释，也不证明无法绕过，更不能认定原代码已有合法复制限制。署名缺失；未制作或部署该提示，仅记录具体防逆向设想及证据边界。",
+    "sources": [{"label": "阿拉伯语回复建议Claude生成禁止逆向的源码注释，2026-12-08 03:51:54北京时间", "url": "https://x.com/i/status/2130027540982988899"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存3赞、207浏览、0转发、0回复；没有有效性测试。"],
+    "en": {
+      "title": "Put no-reversing instructions in source comments: a reader suggests Claude prompts to obstruct other agents",
+      "summary": "An Arabic reply proposes AI no-reversing/no-copying comments so Claude will refuse when reading code. No test establishes effectiveness; prompts are not access control.",
+      "description": "At 03:51:54 Beijing time on December 8, 2026, an Arabic reply suggests having Claude write a prompt as comments in code files, telling AI that reverse engineering or copying is prohibited, to make others' analysis harder. The writer expects people to have AI read files for them and the model to refuse, especially inconveniencing novice vibe coders.\n\nThis is an input-layer interference idea directed at AI-assisted reversing, not software licensing, encryption or actual access control. There is no named project, verbatim comment, model revision, refusal rate or controlled experiment. It establishes neither that Claude follows third-party comments nor that the approach resists bypass, and it does not establish legal copying restrictions on the original code. Attribution is absent. No prompt was created or deployed here; this records the concrete anti-reversing proposal and its evidence limits only.",
+      "metadata": ["December 8, 2026 sealed snapshot: 3 likes, 207 views, 0 reposts, 0 replies. No effectiveness test."],
+      "source_labels": ["Arabic reply proposes Claude-generated no-reversing source comments, December 8, 2026 at 03:51:54 Beijing time"]
+    }
+  },
+  {
+    "id": "agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea",
+    "title": "端到端逆向Agent基准idea：24小时研究简化netherite，优化Minecraft末影龙速通",
+    "category": "games", "rea": "other-ai", "status": "unverified",
+    "summary": "作者拟用端到端逆向、非常规CUDA等任务取代旧基准，具体设想给Agent简化netherite和24小时，在Minecraft1.7.10未知种子追求末影龙策略；尚无得分。",
+    "description": "2026年12月8日03:56（北京时间），作者考虑停用旧基准，设计更能代表模型能力的新测试，列出端到端逆向、非常规CUDA kernel、子Agent效率、GPU/CPU重叠、训练方案与自主优化等方向。具体演示设想是每次模型发布，让它挑战Minecraft1.7.10击败末影龙的最佳速通记录；给一个简化版netherite与24小时预算，希望产出能在未知种子上最快到达末影龙的策略，并用这些测量计分。\n\n帖子说正在整理基准和提示，尚未公开任务包、netherite的含义与版本、逆向对象、执行环境、计分公式、种子划分、模型结果或成本。不得把通用任务清单拆成多个已完成项目，也不把24小时写成已测工时或把旧纪录写成已打破；端到端逆向与速通任务如何衔接仍待定义。署名缺失，未运行游戏、Agent或CUDA代码，按具体评测idea保留unverified。",
+    "sources": [{"label": "作者构思端到端逆向与Minecraft速通Agent基准，2026-12-08 03:56北京时间", "url": "https://x.com/i/status/2130028575046898029"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-08封存29赞、1801浏览、0转发、7回复；24小时是拟定预算，不是结果。"],
+    "en": {
+      "title": "An end-to-end reversing agent benchmark idea: 24 hours with stripped-down netherite for Minecraft Ender Dragon speedruns",
+      "summary": "The author proposes replacing an older benchmark with end-to-end reversing, unusual CUDA tasks and more. A concrete idea gives agents stripped-down netherite and 24 hours to develop Minecraft 1.7.10 Ender Dragon policies for unseen seeds; no scores exist.",
+      "description": "At 03:56 Beijing time on December 8, 2026, the author considers retiring an older benchmark for one more representative of model capability, listing end-to-end reversing, unconventional CUDA kernels, subagent efficiency, GPU/CPU overlap, training recipes and autonomous optimization. The concrete demonstration idea is to have each new model challenge the best Minecraft 1.7.10 Ender Dragon speedrun record: give it a stripped-down netherite and a 24-hour budget, aiming for a policy reaching the dragon quickly on unseen seeds, with scoring based on those measurements.\n\nThe writer is still assembling the benchmark and prompts. No task package, definition or version of netherite, reversing target, execution environment, scoring formula, seed split, model result or cost is published in the post. The broad task list is not split into multiple completed projects. Twenty-four hours is a proposed budget, not measured work, and no prior record is shown broken. The connection between end-to-end reversing and the speedrun task remains undefined. Attribution is absent. No game, agent or CUDA code was run. Retained as an unverified concrete evaluation idea.",
+      "metadata": ["December 8, 2026 sealed snapshot: 29 likes, 1,801 views, 0 reposts, 7 replies. Twenty-four hours is a proposed budget, not a result."],
+      "source_labels": ["Author proposes an end-to-end reversing and Minecraft speedrun agent benchmark, December 8, 2026 at 03:56 Beijing time"]
+    }
+  },
+  {
     "id": "apereo-cas-agent-proprietary-encryption-class-incident",
     "title": "Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟",
     "category": "apps", "rea": "other-ai", "status": "unverified",
-    "summary": "安全事件帖转述CrowdStrike调查，称第三次入侵中人引导LLM Agent逆向专有加密类；模型、类名、样本和原始日志缺失，不把入侵速度当受控评测。",
-    "description": "2026年12月7日23:03:09（北京时间），一篇标DFIR_Radar的事件帖转述CrowdStrike对2026年10月4至9日三次Apereo CAS SSO服务器入侵的调查。CAS是单点登录系统；据帖攻击者使用人类引导的LLM Agent，命令作为Java CAS进程的子进程出现。初始漏洞没有被直接观察，帖子仅认为与CAS主题解析中的未认证SpEL注入相符，不能将推测入口升级为已核根因。\n\n与逆向直接相关的是第三起事件：目标为负载均衡的三节点集群，转述称攻击者只用已在主机上的工具，在不足六分钟内逆向一个专有加密类。该类的名称、所属组件、算法、输入输出、反编译或分析工具、恢复的具体逻辑和成功用途均未披露；不把专有加密实现分析写成攻破密码学算法，也不根据周边SSO操作补造该类的功能。前两次入侵只是事件背景，不拆成两个缺少逆向证据的案例。\n\n帖称命令的亚秒级簇、人类复核间隔、失败后的工具调试等支持Agent判断，但没有模型身份或原始会话；语言与时区线索未能指向具名团伙。事件发生在10月，12月7日才是本轮提供的转述发布日期，不混作本窗口的新攻击或实验。未补读CrowdStrike原报告、获取样本或日志，六分钟和Agent归因均为二手报告；没有运行代码、访问受害者或重现入侵。按安全事件中的AI辅助逆向报告保留unverified，不视为授权研究示范。",
-    "sources": [{"label": "Apereo CAS三次入侵调查转述，含第三次专有加密类逆向，2026-12-07 23:03:09北京时间", "url": "https://x.com/i/status/2129954876667101502"}],
-    "snapshot_date": "2026-12-07", "metadata": ["2026-12-07封存0赞、251浏览、1转发、1回复；10月4至9日是事件时段，不足六分钟是转述时长，未独立计时。"],
+    "summary": "CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。",
+    "description": "2026年12月7日23:03:09（北京时间），一篇标DFIR_Radar的事件帖转述CrowdStrike对2026年10月4至9日三次Apereo CAS SSO服务器入侵的调查。CAS是单点登录系统；据帖攻击者使用人类引导的LLM Agent，命令作为Java CAS进程的子进程出现。初始漏洞没有被直接观察，帖子仅认为与CAS主题解析中的未认证SpEL注入相符，不能将推测入口升级为已核根因。\n\n与逆向直接相关的是第三起事件：目标为负载均衡的三节点集群，转述称攻击者只用已在主机上的工具，在不足六分钟内逆向一个专有加密类。12月8日02:15:17的新转述明确说研究该类是为了decrypt credentials，补充了用途，但未提供对应操作或成功对照。类名、所属组件、算法、输入输出、反编译或分析工具和恢复的具体逻辑仍未披露；不把实现分析写成攻破密码学算法。前两次入侵只是背景，不拆成两个缺少逆向证据的案例。\n\n12月8日03:03:20较长转述重复六分钟主张，称活动簇之间有8至21分钟暂停，调查将其读作人在关键阶段引导；同时把dealignai/MiMo-V2.6-Flash-RL-UNCENSORED或Zhipu AI的GLM-5.3写为因命令复杂和无拒绝行为而产生的猜测，不是模型鉴定。没有原始会话，语言和时区也未能确认具名团伙。帖中约9000个TOTP种子及SSO签名材料是三起事件周边失窃转述，不能把全部归因于这个未具名加密类，更不认定六分钟内完成了所有窃取。\n\n事件发生在10月，12月7日和8日是公开转述日期，不混作本窗口新攻击或受控实验。未补读CrowdStrike原报告、获取样本或日志，六分钟、解密用途及Agent归因均为二手说法；没有运行代码、访问受害者或重现入侵。保留unverified，不视为授权研究示范或独立复现。",
+    "sources": [{"label": "Apereo CAS三次入侵调查转述，含第三次专有加密类逆向，2026-12-07 23:03:09北京时间", "url": "https://x.com/i/status/2129954876667101502"}, {"label": "新转述称加密类用于解密凭据，2026-12-08 02:15:17北京时间", "url": "https://x.com/i/status/2130003227890307541"}, {"label": "较长事件转述，含暂停时段与未确认模型猜测，2026-12-08 03:03:20北京时间", "url": "https://x.com/i/status/2130015320467468774"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-07封存0赞、251浏览、1转发、1回复；10月4至9日是事件时段，不足六分钟是转述时长，未独立计时。", "2026-12-08两新候选依次封存0赞/12浏览/0转发/0回复、1/247/0/1；8至21分钟暂停和约9000种子均为二手报告，非模型身份证据。"],
     "en": {
       "title": "Encryption-class reversing during an Apereo CAS intrusion: a report credits an agent using host tools in under six minutes",
-      "summary": "An incident post relays a CrowdStrike investigation in which a human-guided LLM agent reportedly reversed a proprietary encryption class during the third intrusion. Model, class, sample and raw logs are absent; incident speed is not a controlled benchmark.",
-      "description": "At 23:03:09 Beijing time on December 7, 2026, an incident post tagged DFIR_Radar relays a CrowdStrike investigation of three Apereo CAS SSO server intrusions on October 4–9, 2026. CAS is a single-sign-on system. The post describes a human-guided LLM agent and commands spawned as children of the Java CAS process. Initial exploitation was not directly observed; the writer only considers it consistent with unauthenticated SpEL injection in CAS theme resolution, not an independently confirmed root cause.\n\nThe direct reversing evidence concerns the third incident, against a load-balanced three-node cluster. The attacker reportedly reverse-engineered a proprietary encryption class in under six minutes using only tools already on the host. The class name, component, algorithm, inputs/outputs, decompiler or analysis tools, recovered logic and successful use are unspecified. Analysis of a proprietary encryption implementation is not presented as breaking a cryptographic algorithm, nor are class functions invented from surrounding SSO activity. The first two intrusions are context, not separate cases without reversing evidence.\n\nThe post cites sub-second command clusters, human-review pauses and tool debugging after failures as evidence of agency, but supplies no model identity or raw conversation. Language and time-zone clues do not identify a named group. The events occurred in October; December 7 is the current candidate's report date, not a new attack or experiment within this window. The original CrowdStrike report, samples and logs were not reviewed. Under six minutes and agent attribution remain secondary claims. No code was executed, victims accessed or intrusion reproduced. Retained as an unverified AI-assisted reversing report within a security incident, not a demonstration of authorized research.",
-      "metadata": ["December 7, 2026 sealed snapshot: 0 likes, 251 views, 1 repost, 1 reply. October 4–9 is the incident period; under six minutes is a relayed duration, not independently timed."],
-      "source_labels": ["Account of three Apereo CAS intrusions, including a proprietary encryption class reversed in the third, December 7, 2026 at 23:03:09 Beijing time"]
+      "summary": "Accounts of a CrowdStrike investigation credit a human-guided LLM agent with studying a proprietary encryption class in under six minutes. Later posts say it was for decrypting credentials and clarify that model identity is speculative. Original investigation and samples were not read; incident speed is not a benchmark.",
+      "description": "At 23:03:09 Beijing time on December 7, 2026, an incident post tagged DFIR_Radar relays a CrowdStrike investigation of three Apereo CAS SSO server intrusions on October 4–9, 2026. CAS is a single-sign-on system. The post describes a human-guided LLM agent and commands spawned as children of the Java CAS process. Initial exploitation was not directly observed; the writer only considers it consistent with unauthenticated SpEL injection in CAS theme resolution, not an independently confirmed root cause.\n\nThe direct reversing evidence concerns the third incident, against a load-balanced three-node cluster. The attacker reportedly reverse-engineered a proprietary encryption class in under six minutes using only tools already on the host. A new account at 02:15:17 on December 8 explicitly says the purpose was to decrypt credentials, adding a stated use but no corresponding operation or successful comparison. Class name, component, algorithm, inputs/outputs, decompiler or analysis tools and recovered logic remain unspecified. Implementation analysis is not presented as breaking a cryptographic algorithm. The first two intrusions are context, not separate cases without reversing evidence.\n\nA longer account at 03:03:20 on December 8 repeats the six-minute claim, describes activity bursts separated by eight-to-twenty-one-minute pauses and says investigators interpret these as human steering at key stages. It presents dealignai/MiMo-V2.6-Flash-RL-UNCENSORED or Zhipu AI's GLM-5.3 as guesses based on command complexity and lack of refusal behavior, not identified models. No raw conversation is supplied; language and time-zone clues do not confirm a named group. About 9,000 TOTP seeds and SSO signing material are reported surrounding thefts across the three incidents. They cannot all be attributed to this unnamed encryption class, nor is all theft established to have occurred within six minutes.\n\nThe events occurred in October; December 7 and 8 are public retelling dates, not new attacks or controlled experiments in this window. The original CrowdStrike report, samples and logs were not reviewed. Six minutes, decryption purpose and agent attribution remain secondary claims. No code was executed, victims accessed or intrusion reproduced. Status remains unverified, not a demonstration of authorized research or independent reproduction.",
+      "metadata": ["December 7, 2026 sealed snapshot: 0 likes, 251 views, 1 repost, 1 reply. October 4–9 is the incident period; under six minutes is a relayed duration, not independently timed.", "December 8, 2026 new candidates respectively: 0 likes/12 views/0 reposts/0 replies and 1/247/0/1. Eight-to-twenty-one-minute pauses and about 9,000 seeds are secondary reports, not model-identification evidence."],
+      "source_labels": ["Account of three Apereo CAS intrusions, including a proprietary encryption class reversed in the third, December 7, 2026 at 23:03:09 Beijing time", "New account says the encryption class was used to decrypt credentials, December 8, 2026 at 02:15:17 Beijing time", "Longer incident account with pauses and unconfirmed model speculation, December 8, 2026 at 03:03:20 Beijing time"]
     }
   },
   {
@@ -153,16 +384,16 @@
     "id": "nanolize-agent-behavior-preserving-repository-rewrite",
     "title": "nanolize从零压缩重写仓库：让现有Agent保留选定行为，再与原版检查",
     "category": "apps", "rea": "other-ai", "status": "unverified",
-    "summary": "项目发布者称nanolize把仓库重写成约半token的版本，举React、llama.cpp、detectron2并称行为检查全过；所选行为不等于完整功能等价。",
-    "description": "2026年12月7日22:49:46（北京时间），发布者宣布开源nanolize，针对Agent写代码快于人阅读、仓库膨胀导致每次读取耗费token的问题，提出不是删减代码，而是从零重写成nano版本，再在交付前与原版逐行为检查。用户指定仓库，由已使用的Claude Code、Codex或Antigravity等coding agent执行；约一半token且完全保留用户选择的行为是项目主张。\n\n帖子举React、llama.cpp和detectron2为同一工具已重写的示例，称每项行为检查仍通过；并列Python、C、C++、Rust、Go、JavaScript、TypeScript与推理、训练、视频生成、3D、网页等场景，声称Apache 2.0开源。它是对既有实现研究与重建的通用项目，不将三个无单独结果细节的例子拆成三个独立复现。\n\n未提供确切仓库URL、固定提交、各示例保留行为、测试集、token计算方式、绝对规模、运行日志或产物；不能把所选检查通过升级为完整API兼容、所有输入等价或性能不变。未读取实现、重写任何仓库或重跑测试；发布者身份在材料中缺失，保留unverified。",
-    "sources": [{"label": "nanolize发布帖：Agent重写、约半token与行为检查自报，2026-12-07 22:49:46北京时间", "url": "https://x.com/i/status/2129951507969892583"}],
-    "snapshot_date": "2026-12-07", "metadata": ["2026-12-07封存74赞、27085浏览、12转发、17回复；约半token和检查全过未经独立核验。"],
+    "summary": "项目发布者称nanolize把仓库重写成约半token的版本；新帖报23个仓库并举React、llama.cpp、detectron2。所选行为检查全过不等于完整功能等价。",
+    "description": "2026年12月7日22:49:46（北京时间），发布者宣布开源nanolize，针对Agent写代码快于人阅读、仓库膨胀导致每次读取耗费token的问题，提出不是删减代码，而是从零重写成nano版本，再在交付前与原版逐行为检查。用户指定仓库，由已使用的Claude Code、Codex或Antigravity等coding agent执行；约一半token且完全保留用户选择的行为是项目主张。\n\n帖子举React、llama.cpp和detectron2为同一工具已重写的示例，称每项行为检查仍通过；并列Python、C、C++、Rust、Go、JavaScript、TypeScript与推理、训练、视频生成、3D、网页等场景，声称Apache 2.0开源。12月8日00:36:12新帖补称已经nanolized 23个仓库，原来通过的行为检查仍全通过，继续邀请提名仓库。23是发布者报告的规模，不是23个独立复现，也没有逐仓库检查清单。它是对既有实现研究与重建的通用项目，不将三个无单独结果细节的例子拆成三个独立案例。\n\n未提供确切仓库URL、固定提交、各示例保留行为、测试集、token计算方式、绝对代码规模、运行日志或产物；不能把所选检查通过升级为完整API兼容、所有输入等价或性能不变。未读取实现、重写任何仓库或重跑测试；发布者身份在材料中缺失，保留unverified。",
+    "sources": [{"label": "nanolize发布帖：Agent重写、约半token与行为检查自报，2026-12-07 22:49:46北京时间", "url": "https://x.com/i/status/2129951507969892583"}, {"label": "新帖补充23个仓库的规模自报，2026-12-08 00:36:12北京时间", "url": "https://x.com/i/status/2129978290257699069"}],
+    "snapshot_date": "2026-12-08", "metadata": ["2026-12-07封存74赞、27085浏览、12转发、17回复；约半token和检查全过未经独立核验。", "2026-12-08新帖封存6赞、271浏览、1转发、7回复；23仓库为项目自报，未读取完整列表。"],
     "en": {
       "title": "nanolize rewrites repositories from scratch: existing agents preserve selected behavior and check it against the original",
-      "summary": "The publisher says nanolize produces roughly half-token rewrites and cites React, llama.cpp and detectron2 with all behavior checks passing. Selected behavior is not complete functional equivalence.",
-      "description": "At 22:49:46 Beijing time on December 7, 2026, the publisher announces open-source nanolize, addressing agents writing code faster than people can read it and growing repositories consuming tokens on every read. Instead of trimming code, it reportedly rewrites a repository from scratch into a nano version and checks behavior against the original before delivery. Users name a repository and an existing coding agent such as Claude Code, Codex or Antigravity performs the rewrite. Roughly half the tokens with complete preservation of user-selected behavior is a project claim.\n\nReact, llama.cpp and detectron2 are cited as examples already rewritten with every behavior check passing. The post lists Python, C, C++, Rust, Go, JavaScript and TypeScript across inference, training, video generation, 3D and web applications, and claims Apache 2.0 licensing. This is a general project for studying and reconstructing existing implementations; three examples without separate result details are not counted as independent reproductions.\n\nNo exact repository URL, pinned revision, preserved-behavior inventory per example, test suite, token-counting method, absolute size, execution logs or artifacts is supplied. Passing selected checks does not establish complete API compatibility, all-input equivalence or unchanged performance. The implementation was not read, no repository rewritten and no test rerun. Publisher identity is absent in the supplied material; status remains unverified.",
-      "metadata": ["December 7, 2026 sealed snapshot: 74 likes, 27,085 views, 12 reposts, 17 replies. Roughly half the tokens and all checks passing were not independently verified."],
-      "source_labels": ["nanolize announcement: agent rewrites, roughly half the tokens and behavior-check claims, December 7, 2026 at 22:49:46 Beijing time"]
+      "summary": "The publisher says nanolize produces roughly half-token rewrites; a new post reports 23 repositories including React, llama.cpp and detectron2. Passing all selected behavior checks is not complete functional equivalence.",
+      "description": "At 22:49:46 Beijing time on December 7, 2026, the publisher announces open-source nanolize, addressing agents writing code faster than people can read it and growing repositories consuming tokens on every read. Instead of trimming code, it reportedly rewrites a repository from scratch into a nano version and checks behavior against the original before delivery. Users name a repository and an existing coding agent such as Claude Code, Codex or Antigravity performs the rewrite. Roughly half the tokens with complete preservation of user-selected behavior is a project claim.\n\nReact, llama.cpp and detectron2 are cited as examples already rewritten with every behavior check passing. The post lists Python, C, C++, Rust, Go, JavaScript and TypeScript across inference, training, video generation, 3D and web applications, and claims Apache 2.0 licensing. A new post at 00:36:12 on December 8 adds that 23 repositories have been nanolized, with every behavior check that passed on the originals still passing, and invites more nominations. Twenty-three is publisher-reported scope, not 23 independent reproductions; no per-repository check inventory is supplied. This is a general project for studying and reconstructing existing implementations, not three separate cases for examples without individual result details.\n\nNo exact repository URL, pinned revision, preserved-behavior inventory per example, test suite, token-counting method, absolute code size, execution logs or artifacts is supplied. Passing selected checks does not establish complete API compatibility, all-input equivalence or unchanged performance. The implementation was not read, no repository rewritten and no test rerun. Publisher identity is absent in the supplied material; status remains unverified.",
+      "metadata": ["December 7, 2026 sealed snapshot: 74 likes, 27,085 views, 12 reposts, 17 replies. Roughly half the tokens and all checks passing were not independently verified.", "December 8, 2026 new post: 6 likes, 271 views, 1 repost, 7 replies. Twenty-three repositories is project-reported; the complete list was not read."],
+      "source_labels": ["nanolize announcement: agent rewrites, roughly half the tokens and behavior-check claims, December 7, 2026 at 22:49:46 Beijing time", "New post reports a scope of 23 repositories, December 8, 2026 at 00:36:12 Beijing time"]
     }
   },
   {

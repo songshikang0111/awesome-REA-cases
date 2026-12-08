@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [参考歌曲到Suno再到Ableton：作者以Claude skills拆声音、迭代提示与修音轨](../cases/claude-skills-reference-song-suno-ableton-workflow.md) — 法语作者自述让Claude技能拆参考歌的声乐、乐器与效果，转换为Suno指令，再手动导出分轨交Claude操作Ableton；仍在初期混音。 **[其他 AI 逆向 · 进行中]**
+- [逐帧拆广告再换角色：作者用Claude写Seedance 2.5提示、交Higgsfield生成](../cases/claude-frame-ad-seedance25-higgsfield-recreation.md) — 作者称上传广告给Claude，要求逐帧观察并写重建提示，再换入自己的角色生成；没有原广告身份、完整提示或相似度对照。 **[其他 AI 逆向 · 待验证]**
+- [Gemini 4 Neon拆爆款内容：把钩子、欲望、证据与节奏转为JSON模板](../cases/gemini-neon-viral-content-mechanics-json-template.md) — 作者提出把高传播帖、广告或视频交Neon，拆主题之外的传播结构并转成产品可用模板；60秒与百万浏览为宣传范围，未给实例。 **[其他 AI 逆向 · 待验证]**
+- [把禁止逆向写进源码注释：读者建议Claude生成阻碍他人Agent的提示](../cases/claude-source-comment-anti-reversing-prompt-idea.md) — 阿拉伯语回复建议在代码文件放AI禁逆向/复制注释，期待读代码的Claude拒绝；没有测试，不把提示当访问控制或有效防护。 **[其他 AI 逆向 · 待验证]**
 - [Grok bot帖子格式反馈环：分析自己与他人内容，再把有效格式交回生成器](../cases/grok-bot-own-other-post-format-feedback.md) — 作者将Grok bot、X API、帖子反向分析和格式提炼接成循环，称AI更适合数据分析；未公开语料、筛选标准或效果。 **[其他 AI 逆向 · 待验证]**
 - [AI UGC广告工作流重建：作者称从角色、九机位到1美元视频整理成工具包](../cases/ai-ugc-ad-nine-angle-reconstruction-kit.md) — 作者自称逆向热门AI用户生成风格广告系统，发布角色创建、九个机位与写实视频工作流；1美元为自报，未核完整成本或效果。 **[其他 AI 逆向 · 待验证]**
 - [Inverse VFX：从描述与参考视频反推可执行特效树，而非只生成像素](../cases/inverse-vfx-text-video-executable-effect-trees.md) — 论文提出语法约束LLM生成特效树，再由确定执行器编译到游戏引擎；摘要报告UE全部输出可编译渲染，但小模型仍明显落后前沿Agent。 **[其他 AI 逆向 · 分析测试]**

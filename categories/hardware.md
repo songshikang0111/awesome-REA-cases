@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [GeForce Windows开源替代驱动：新闻帖称AI辅助逆向项目正在开发](../cases/geforce-windows-ai-open-driver-project-report.md) — 转述明确称正在用AI逆向Nvidia GeForce驱动并面向Windows开发开源替代；未定位项目身份、模型、显卡支持或测试。 **[其他 AI 逆向 · 进行中]**
+- [Zoox LiDAR调试回忆引出的idea：让Agent找出坏固件并替换](../cases/zoox-lidar-agent-firmware-debug-replacement-idea.md) — 作者回忆在Zoox做合同工作时反复调试LiDAR，设想用Codex、Claude或Perplexity找问题并写入新固件；不是已经运行的自动修复。 **[其他 AI 逆向 · 待验证]**
+- [机器人逆向物理映射自述：Gemini 4 Neon从固件表提质量，再算惯性与步态](../cases/gemini-neon-firmware-mass-inertia-robot-mapping.md) — 回复称Gemini从固件数据表取得舵机和电池质量，按壳体填充率重算惯性张量并迭代12自由度质心；无模型、数据表或实机证据。 **[其他 AI 逆向 · 待验证]**
+- [五年旧Amazfit Bip U Pro接Hermes：作者逆向Zepp Alexa协议管理cron](../cases/amazfit-bip-u-pro-zepp-alexa-hermes-bridge.md) — 作者称研究自己手表的Zepp Alexa协议并接入Hermes Agent，能随时管理定时任务；AI处于接入端，未证明参与逆向本身。 **[未确认使用 REA · 待验证]**
 - [Grokbot研究滑板车固件：作者称为管理App逆向自己的车](../cases/grokbot-scooter-firmware-management-app.md) — 作者在赞赏Grokbot编程时报告逆向自有滑板车固件以制作管理App；未给车型、固件、协议或运行验证。 **[其他 AI 逆向 · 待验证]**
 - [CYZ-2概念图研究idea：向Grok索要五面向参数评估与示意剖面](../cases/grok-cyz2-mini-starship-concept-image-study-idea.md) — 用户要求Grok从Interstellor CYZ-2公开概念图反推布局、参数与任务设想，明确仅虚构／示意；未提供模型回答或真实工程证据。 **[其他 AI 逆向 · 进行中]**
 - [REA与Monid接进3D家居Mac应用：先研究灯和空调App，再用天气与空气API联动](../cases/rea-monid-threejs-mac-home-control.md) — 作者称Claude Code Desktop的Opus 5.5配REA研究控制App、Monid接API，在three.js环境控制真实家居；未给设备型号、代码或调用验证。 **[REA · 待验证]**

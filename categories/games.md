@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Risky Woods Amiga到Godot：作者称Gemini 4 Neon high研究savestate、保留原物理](../cases/risky-woods-amiga-savestate-gemini-godot-physics.md) — 作者报告逆向Risky Woods Amiga版的存档状态，以Gemini 4 Neon high在Godot中重建并称保留原物理；未给参数或运行对照。 **[其他 AI 逆向 · 待验证]**
+- [端到端逆向Agent基准idea：24小时研究简化netherite，优化Minecraft末影龙速通](../cases/agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea.md) — 作者拟用端到端逆向、非常规CUDA等任务取代旧基准，具体设想给Agent简化netherite和24小时，在Minecraft1.7.10未知种子追求末影龙策略；尚无得分。 **[其他 AI 逆向 · 待验证]**
 - [Hookshot时之笛重制版移植转述：AI反编译、Windows／Linux及DLSS均待核实](../cases/hookshot-ocarina-remake-native-port-report.md) — 帖子称Hookshot在重制版发售两天后完成Windows／Linux原生移植，并支持高帧率、分辨率和DLSS；没有仓库、构建或演示验证，不与同目标的模拟器混计。 **[其他 AI 逆向 · 待验证]**
 - [旧Windows游戏临时搬到Mac：作者称Claude Code配Wine或逆向原生移植，未公开成果](../cases/claude-code-ad-hoc-windows-games-mac-port-workflow.md) — 作者为自己玩旧游戏，让Claude Code临时做Wine路径，有时逆向成Mac原生移植；称尚无失败但不打算发布，缺游戏名、工件和兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [AI Passport上重做Chrome恐龙：作者称Claude首试在公开固件设备上运行](../cases/ai-passport-claude-chrome-dino-device-remake.md) — AI小设备评测者让Claude做Chrome恐龙游戏，称首次真机成功；设备固件公开，属于功能重建报告，不是破解硬件，SaaS仪表盘仍是计划。 **[其他 AI 逆向 · 待验证]**

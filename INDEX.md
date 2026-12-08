@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3471 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3485 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（660）
-- [硬件与设备互通](categories/hardware.md)（892）
-- [应用与客户端](categories/apps.md)（1419）
-- [算法与功能重建](categories/algorithms.md)（500）
+- [游戏与游戏保存](categories/games.md)（662）
+- [硬件与设备互通](categories/hardware.md)（896）
+- [应用与客户端](categories/apps.md)（1423）
+- [算法与功能重建](categories/algorithms.md)（504）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Risky Woods Amiga到Godot：作者称Gemini 4 Neon high研究savestate、保留原物理](cases/risky-woods-amiga-savestate-gemini-godot-physics.md) — 作者报告逆向Risky Woods Amiga版的存档状态，以Gemini 4 Neon high在Godot中重建并称保留原物理；未给参数或运行对照。 **[其他 AI 逆向 · 待验证]**
+- [端到端逆向Agent基准idea：24小时研究简化netherite，优化Minecraft末影龙速通](cases/agent-end-to-end-reversing-minecraft-speedrun-benchmark-idea.md) — 作者拟用端到端逆向、非常规CUDA等任务取代旧基准，具体设想给Agent简化netherite和24小时，在Minecraft1.7.10未知种子追求末影龙策略；尚无得分。 **[其他 AI 逆向 · 待验证]**
 - [Hookshot时之笛重制版移植转述：AI反编译、Windows／Linux及DLSS均待核实](cases/hookshot-ocarina-remake-native-port-report.md) — 帖子称Hookshot在重制版发售两天后完成Windows／Linux原生移植，并支持高帧率、分辨率和DLSS；没有仓库、构建或演示验证，不与同目标的模拟器混计。 **[其他 AI 逆向 · 待验证]**
 - [旧Windows游戏临时搬到Mac：作者称Claude Code配Wine或逆向原生移植，未公开成果](cases/claude-code-ad-hoc-windows-games-mac-port-workflow.md) — 作者为自己玩旧游戏，让Claude Code临时做Wine路径，有时逆向成Mac原生移植；称尚无失败但不打算发布，缺游戏名、工件和兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [AI Passport上重做Chrome恐龙：作者称Claude首试在公开固件设备上运行](cases/ai-passport-claude-chrome-dino-device-remake.md) — AI小设备评测者让Claude做Chrome恐龙游戏，称首次真机成功；设备固件公开，属于功能重建报告，不是破解硬件，SaaS仪表盘仍是计划。 **[其他 AI 逆向 · 待验证]**
@@ -689,6 +691,10 @@
 
 ### 硬件与设备互通
 
+- [GeForce Windows开源替代驱动：新闻帖称AI辅助逆向项目正在开发](cases/geforce-windows-ai-open-driver-project-report.md) — 转述明确称正在用AI逆向Nvidia GeForce驱动并面向Windows开发开源替代；未定位项目身份、模型、显卡支持或测试。 **[其他 AI 逆向 · 进行中]**
+- [Zoox LiDAR调试回忆引出的idea：让Agent找出坏固件并替换](cases/zoox-lidar-agent-firmware-debug-replacement-idea.md) — 作者回忆在Zoox做合同工作时反复调试LiDAR，设想用Codex、Claude或Perplexity找问题并写入新固件；不是已经运行的自动修复。 **[其他 AI 逆向 · 待验证]**
+- [机器人逆向物理映射自述：Gemini 4 Neon从固件表提质量，再算惯性与步态](cases/gemini-neon-firmware-mass-inertia-robot-mapping.md) — 回复称Gemini从固件数据表取得舵机和电池质量，按壳体填充率重算惯性张量并迭代12自由度质心；无模型、数据表或实机证据。 **[其他 AI 逆向 · 待验证]**
+- [五年旧Amazfit Bip U Pro接Hermes：作者逆向Zepp Alexa协议管理cron](cases/amazfit-bip-u-pro-zepp-alexa-hermes-bridge.md) — 作者称研究自己手表的Zepp Alexa协议并接入Hermes Agent，能随时管理定时任务；AI处于接入端，未证明参与逆向本身。 **[未确认使用 REA · 待验证]**
 - [Grokbot研究滑板车固件：作者称为管理App逆向自己的车](cases/grokbot-scooter-firmware-management-app.md) — 作者在赞赏Grokbot编程时报告逆向自有滑板车固件以制作管理App；未给车型、固件、协议或运行验证。 **[其他 AI 逆向 · 待验证]**
 - [CYZ-2概念图研究idea：向Grok索要五面向参数评估与示意剖面](cases/grok-cyz2-mini-starship-concept-image-study-idea.md) — 用户要求Grok从Interstellor CYZ-2公开概念图反推布局、参数与任务设想，明确仅虚构／示意；未提供模型回答或真实工程证据。 **[其他 AI 逆向 · 进行中]**
 - [REA与Monid接进3D家居Mac应用：先研究灯和空调App，再用天气与空气API联动](cases/rea-monid-threejs-mac-home-control.md) — 作者称Claude Code Desktop的Opus 5.5配REA研究控制App、Monid接API，在three.js环境控制真实家居；未给设备型号、代码或调用验证。 **[REA · 待验证]**
@@ -1584,11 +1590,15 @@
 
 ### 应用与客户端
 
-- [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — 安全事件帖转述CrowdStrike调查，称第三次入侵中人引导LLM Agent逆向专有加密类；模型、类名、样本和原始日志缺失，不把入侵速度当受控评测。 **[其他 AI 逆向 · 待验证]**
+- [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
+- [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword提供函数、伪代码、交叉引用与版本差异的MCP接口，项目报告8个二进制61秒及1600项抽样回放1203项通过；partial也计导出，不是完整等价或本合集复测。 **[其他 AI 逆向 · 分析测试]**
+- [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
+- [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
 - [Oxo Synth2保留Synth1音色：Claude测绘音频响应，按参数重建现代插件](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md) — chab的项目称仅测原版声音、不反汇编，Claude Opus 5.5辅助逐参数建模；固定文档列4270录音、3.4GB参考数据与.sy1兼容，未独立比较声音。 **[其他 AI 逆向 · 进行中]**
 - [Browser Workbench：把浏览器、抓包与录像装进Docker供Agent研究网页](cases/browser-workbench-docker-agent-reversing-environment.md) — 汇总帖介绍ChatGPT／Codex爬虫逆向环境：浏览器、抓包、录像一次配好，可在本机或SSH服务器运行；未核源码、目标站或隔离保证。 **[未确认使用 REA · 相关项目]**
-- [nanolize从零压缩重写仓库：让现有Agent保留选定行为，再与原版检查](cases/nanolize-agent-behavior-preserving-repository-rewrite.md) — 项目发布者称nanolize把仓库重写成约半token的版本，举React、llama.cpp、detectron2并称行为检查全过；所选行为不等于完整功能等价。 **[其他 AI 逆向 · 待验证]**
+- [nanolize从零压缩重写仓库：让现有Agent保留选定行为，再与原版检查](cases/nanolize-agent-behavior-preserving-repository-rewrite.md) — 项目发布者称nanolize把仓库重写成约半token的版本；新帖报23个仓库并举React、llama.cpp、detectron2。所选行为检查全过不等于完整功能等价。 **[其他 AI 逆向 · 待验证]**
 - [Gemini桌面MCP反复确认：作者称DeepSeek扫二进制区分沙盒权限与工具声明](cases/deepseek-gemini-desktop-mcp-destructivehint-analysis.md) — 作者称DeepSeek以strings定位Gemini桌面App的MCP确认逻辑，随后改成通用终端与后台任务；未给版本或工件，终端标非破坏性并不保证安全。 **[其他 AI 逆向 · 待验证]**
 - [鹈鹕艺术史网页改WebAssembly：作者称AI约20分钟重建、资源约减半](cases/pelican-art-history-ai-webassembly-rebuild.md) — 作者不满AI网页体积与内存，称让AI把鹈鹕艺术史转为WebAssembly，效果不变且文件、内存和GPU占用约减半；无代码或测量方法，不能视为通用Wasm收益。 **[其他 AI 逆向 · 待验证]**
 - [未具名iOS应用逆向自述：作者称能看源码，AI工具与恢复范围未说明](cases/unnamed-ios-app-ai-reversing-report-dec7.md) — 作者称刚逆向iOS应用，随后讨论AI降低软件门槛；没有目标名、工具或输出，不把源码随便看升级为原始源码恢复。 **[其他 AI 逆向 · 待验证]**
@@ -3006,6 +3016,10 @@
 
 ### 算法与功能重建
 
+- [参考歌曲到Suno再到Ableton：作者以Claude skills拆声音、迭代提示与修音轨](cases/claude-skills-reference-song-suno-ableton-workflow.md) — 法语作者自述让Claude技能拆参考歌的声乐、乐器与效果，转换为Suno指令，再手动导出分轨交Claude操作Ableton；仍在初期混音。 **[其他 AI 逆向 · 进行中]**
+- [逐帧拆广告再换角色：作者用Claude写Seedance 2.5提示、交Higgsfield生成](cases/claude-frame-ad-seedance25-higgsfield-recreation.md) — 作者称上传广告给Claude，要求逐帧观察并写重建提示，再换入自己的角色生成；没有原广告身份、完整提示或相似度对照。 **[其他 AI 逆向 · 待验证]**
+- [Gemini 4 Neon拆爆款内容：把钩子、欲望、证据与节奏转为JSON模板](cases/gemini-neon-viral-content-mechanics-json-template.md) — 作者提出把高传播帖、广告或视频交Neon，拆主题之外的传播结构并转成产品可用模板；60秒与百万浏览为宣传范围，未给实例。 **[其他 AI 逆向 · 待验证]**
+- [把禁止逆向写进源码注释：读者建议Claude生成阻碍他人Agent的提示](cases/claude-source-comment-anti-reversing-prompt-idea.md) — 阿拉伯语回复建议在代码文件放AI禁逆向/复制注释，期待读代码的Claude拒绝；没有测试，不把提示当访问控制或有效防护。 **[其他 AI 逆向 · 待验证]**
 - [Grok bot帖子格式反馈环：分析自己与他人内容，再把有效格式交回生成器](cases/grok-bot-own-other-post-format-feedback.md) — 作者将Grok bot、X API、帖子反向分析和格式提炼接成循环，称AI更适合数据分析；未公开语料、筛选标准或效果。 **[其他 AI 逆向 · 待验证]**
 - [AI UGC广告工作流重建：作者称从角色、九机位到1美元视频整理成工具包](cases/ai-ugc-ad-nine-angle-reconstruction-kit.md) — 作者自称逆向热门AI用户生成风格广告系统，发布角色创建、九个机位与写实视频工作流；1美元为自报，未核完整成本或效果。 **[其他 AI 逆向 · 待验证]**
 - [Inverse VFX：从描述与参考视频反推可执行特效树，而非只生成像素](cases/inverse-vfx-text-video-executable-effect-trees.md) — 论文提出语法约束LLM生成特效树，再由确定执行器编译到游戏引擎；摘要报告UE全部输出可编译渲染，但小模型仍明显落后前沿Agent。 **[其他 AI 逆向 · 分析测试]**
