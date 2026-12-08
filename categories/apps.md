@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Antigravity旧会话卡死：作者称Codex解析Protobuf、剥离视频后恢复文本](../cases/antigravity-codex-protobuf-video-payload-chat-recovery.md) — 作者称五段录屏触发SQLite中MP4载荷重复、单条近300MB；Codex在隔离副本解析Protobuf并移除视频，恢复了文字交流。 **[其他 AI 逆向 · 待验证]**
+- [MarkZero Studio：区分本地AI修复、Gemini星标反向Alpha和元数据清理](../cases/markzero-studio-local-inpainting-gemini-alpha-recovery.md) — 作者介绍浏览器本地工具，将LaMa ONNX修复与Gemini可见星标的数学还原分开，并称可剥离EXIF／XMP／C2PA；无样本证明无损或隐水印已除。 **[其他 AI 逆向 · 相关项目]**
+- [更新翻译却调用REA：用户报告GPT的工具选择并担心账号风险](../cases/gpt-rea-translation-update-account-risk-report.md) — 用户称只是更新翻译，GPT却使用REA逆向；目标未具名，也没有翻译完成或实际封号证据。 **[REA · 待验证]**
+- [参考网站截图交给Lovable：本地商家五页样站的重建idea](../cases/kelly-stratton-lovable-reference-screenshot-site-idea.md) — S1哥编译指南建议用参考站截图指导Lovable的视觉，先建无登录和数据库的样站，再逐处预览、测试手机布局和按钮；未给成品。 **[其他 AI 逆向 · 待验证]**
 - [防止服务关闭后失用：用户称已用AI研究IamLation的服务以便本地重建](../cases/iamlation-service-ai-local-continuity-reconstruction.md) — 用户回复@IamLation称已使用数周，并用AI逆向，准备在服务关闭时本地重建；具体产品、实现与可运行替代品未公开。 **[其他 AI 逆向 · 待验证]**
 - [停止支持后的专有协议：作者称Claude中途受限，换Opus 4.8完成解密](../cases/discontinued-proprietary-protocol-claude-model-switch-report.md) — 作者报告为声称有合法请求权的客户解密停止支持后的专有协议，Fable模型中途标记，最后一段使用Opus 4.8；协议与验证材料未公开。 **[其他 AI 逆向 · 待验证]**
 - [同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟](../cases/agent-parallel-android-apk-decompile-desktop-freeze.md) — 作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。 **[其他 AI 逆向 · 分析测试]**

@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3509 entries**, organized by use case, without a Top-N or popularity threshold.
+**3519 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (666)
-- [Hardware and interoperability](categories/en/hardware.md) (900)
-- [Applications and clients](categories/en/apps.md) (1427)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (516)
+- [Hardware and interoperability](categories/en/hardware.md) (901)
+- [Applications and clients](categories/en/apps.md) (1431)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (521)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -697,6 +697,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [A Muse Charm-inspired DIY keychain: author credits Claude with firmware linking to agents on a Mac](cases/en/muse-charm-inspired-claude-diy-agent-keychain.md) — An author reports a $17.89 AI keychain showing SaaS status and delegating work to a Mac Studio by button. This is a functional-alternative account, not Meta-protocol reversing; business figures are demo-only. **[Other AI-assisted work · Related project]**
 - [An unnamed proprietary-device conversion: an author says Claude reversing led to a running custom Linux system](cases/en/unnamed-proprietary-device-claude-custom-linux-firmware.md) — An author says Claude studied an old proprietary device the previous day and built custom Linux, now running the desired open-source firmware. Model, code and tests are undisclosed, preventing a confident merge with a named device project. **[Other AI-assisted work · Needs verification]**
 - [SmartTune: inferring dynamics from flight logs and explaining tuning changes through read-only MCP](cases/en/smarttune-flight-log-ai-system-identification.md) — An introduction says smarttune-cli lets agents analyze ArduPilot, Betaflight and PX4 logs with PID, spectral and ARX identification tools, checking firmware parameter tables. It does not write to flight controllers; flight outcomes are unverified. **[Other AI-assisted work · Related project]**
 - [Radio Foundry firmware lineage: a commenter speculates that clean-room reversing may have used an LLM](cases/en/radio-foundry-derived-firmware-clean-room-llm-speculation.md) — A commenter says nearly every modified radio firmware they found derives from Radio Foundry and speculates about LLM-assisted clean-room reversing. No firmware inventory, commits or AI-attribution evidence is supplied. **[REA use unconfirmed · Needs verification]**
@@ -1600,6 +1601,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [An Antigravity chat freezes: author credits Codex with Protobuf parsing and video-payload removal to recover text](cases/en/antigravity-codex-protobuf-video-payload-chat-recovery.md) — An author attributes a frozen chat to repeated MP4 payloads in SQLite, with one record near 300 MB after five screen recordings. Codex reportedly parsed Protobuf in an isolated copy and removed video payloads to restore text. **[Other AI-assisted work · Needs verification]**
+- [MarkZero Studio: distinguish local AI inpainting, inverse-alpha Gemini-logo recovery and metadata cleanup](cases/en/markzero-studio-local-inpainting-gemini-alpha-recovery.md) — An author describes a browser-local tool separating LaMa ONNX inpainting from mathematical inversion of Gemini's visible star, plus claimed EXIF/XMP/C2PA removal. No sample establishes losslessness or removal of invisible watermarks. **[Other AI-assisted work · Related project]**
+- [A translation update triggers REA: a user questions GPT's tool choice and worries about account risk](cases/en/gpt-rea-translation-update-account-risk-report.md) — A user says GPT used REA for what was meant to be a translation update. The target is unnamed, with no evidence of a completed translation or an actual account ban. **[REA · Needs verification]**
+- [Give Lovable a reference-site screenshot: an idea for rebuilding a five-page local-business demo](cases/en/kelly-stratton-lovable-reference-screenshot-site-idea.md) — A translated guide proposes visual references for Lovable, starting without login or a database, previewing incremental changes and testing mobile layout and buttons. No finished site is supplied. **[Other AI-assisted work · Needs verification]**
 - [Preparing for a service shutdown: a user says AI helped study IamLation's service for local reconstruction](cases/en/iamlation-service-ai-local-continuity-reconstruction.md) — A user tells @IamLation they have used the service for weeks and reverse-engineered it with AI in case it closes. The product, implementation and a working local replacement are undisclosed. **[Other AI-assisted work · Needs verification]**
 - [A proprietary protocol after support ended: an author says Claude flagged it midway and Opus 4.8 finished decryption](cases/en/discontinued-proprietary-protocol-claude-model-switch-report.md) — An author reports decrypting a proprietary protocol for a client said to have a valid legal claim after support stopped. Fable flagged the work midway and Opus 4.8 handled the final part; protocol and verification material are absent. **[Other AI-assisted work · Needs verification]**
 - [Two Android APKs decompiled at once: an author reports an agent task freezing the desktop for almost a minute](cases/en/agent-parallel-android-apk-decompile-desktop-freeze.md) — An author says simultaneous APK decompilation overloaded the CPU and another agent diagnosed the desktop freeze. APK identities, tools, root cause and remediation are undisclosed. **[Other AI-assisted work · Analysis test]**
@@ -3030,6 +3035,11 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [From TikTok slideshow formats to variants: a Postiz tutorial describes a Grok Bot research-and-production loop](cases/en/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥 relays Nevo David and Pedro Pérez's workflow: bots study hooks, composition and app placement, test one version before variants, obtain human approval for scheduling and use revenue feedback rather than views alone. **[Other AI-assisted work · Related project]**
+- [Nick Saraev's motion-graphics library: Claude studies his reference video and rebuilds editable SVG](cases/en/nick-saraev-claude-reference-video-svg-motion-library.md) — A course translation says Claude Code extracts frames and measures position, typography, color and timing from the author's own video, then produces style variants in parallel. Fifty-four graphics and speedups are course claims. **[Other AI-assisted work · Needs verification]**
+- [Black-box testing idea for hidden Gemini routing: compare behavior when the Model ID stays unchanged](cases/en/gemini-neon-krypton-hidden-routing-black-box-test-idea.md) — A commenter uses hypothetical Neon-to-Krypton routing to explain why packet inspection may not identify a backend, proposing matched-prompt comparisons of latency, speed, billing and output fingerprints. No rollout is verified. **[REA use unconfirmed · Needs verification]**
+- [Shot-by-shot ad practice: Kelly Stratton's guide proposes AI remakes using your own product](cases/en/kelly-stratton-ai-ad-shot-reference-remake-idea.md) — S1哥's translation suggests studying reference-ad shots, generating from real product photos and asking ChatGPT or Claude how to describe shots. This is a learning idea, not measured revenue. **[Other AI-assisted work · Needs verification]**
+- [Five businesses, five questions each: an AI local-recommendation audit idea with a one-month retest](cases/en/kelly-stratton-local-business-ai-recommendation-audit-idea.md) — A translation of Kelly Stratton's guide proposes comparing identical buyer questions across ChatGPT, Gemini and Google AI, correcting public business information and testing again. Recommendations are not guaranteed. **[Other AI-assisted work · Needs verification]**
 - [RUGME's contract onion puzzle: a secondary report credits thechandog and Claude Mythos with about 102.5 ETH](cases/en/rugme-claude-mythos-onion-puzzle-secondary-report.md) — A bounty roundup says thechandog used Claude Mythos on December 5 to unravel the 2023 RUGME contract puzzle. Its claimed payout has not been checked against the contract, transactions or solving records. **[Other AI-assisted work · Needs verification]**
 - [GSMG layered-puzzle research: AI reconstructs solved stages and rejected paths before proposing the next hypothesis](cases/en/gsmg-ai-layered-bitcoin-puzzle-investigation.md) — An author says GSMG is their active project, following a 14-by-14 color grid, web pages and cryptographic clues. AI organizes known paths and hypotheses for local human checks; no final solution or payout is reported. **[Other AI-assisted work · In progress]**
 - [Ballet public-wallet challenge idea: use AI for card-image OCR and format analysis, not instant private-key recovery](cases/en/ballet-cold-wallet-ai-ocr-format-analysis-idea.md) — A bounty roundup proposes AI OCR and format exploration for Ballet's public challenge cards, claiming two unsolved cards worth about 2 BTC. It is an idea, not a reported attempt or successful decryption. **[Other AI-assisted work · Needs verification]**

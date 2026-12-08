@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3509 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3519 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（666）
-- [硬件与设备互通](categories/hardware.md)（900）
-- [应用与客户端](categories/apps.md)（1427）
-- [算法与功能重建](categories/algorithms.md)（516）
+- [硬件与设备互通](categories/hardware.md)（901）
+- [应用与客户端](categories/apps.md)（1431）
+- [算法与功能重建](categories/algorithms.md)（521）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -695,6 +695,7 @@
 
 ### 硬件与设备互通
 
+- [以Muse Charm为参照的自制钥匙扣：作者称Claude写固件、连接Mac上的Agent](cases/muse-charm-inspired-claude-diy-agent-keychain.md) — 作者称用17.89美元自制类似AI钥匙扣，显示SaaS状态并按键派工给Mac Studio；是功能替代自述，非Meta设备协议逆向，经营数值仅演示。 **[其他 AI 逆向 · 相关项目]**
 - [未具名旧专有设备改装：作者称Claude逆向后已运行定制Linux](cases/unnamed-proprietary-device-claude-custom-linux-firmware.md) — 作者称前一天让Claude研究一台旧专有设备，建立定制Linux，现已运行自己想要的开源固件；未披露型号、代码或测试，不能与已知设备项目强行合并。 **[其他 AI 逆向 · 待验证]**
 - [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
 - [Radio Foundry改版固件谱系：评论者推测洁净室逆向可能用了LLM](cases/radio-foundry-derived-firmware-clean-room-llm-speculation.md) — 评论者称所见几乎所有无线电改版固件都起于Radio Foundry，并推测其洁净室逆向可能由LLM完成；没有固件清单、提交或AI归因证据。 **[未确认使用 REA · 待验证]**
@@ -1598,6 +1599,10 @@
 
 ### 应用与客户端
 
+- [Antigravity旧会话卡死：作者称Codex解析Protobuf、剥离视频后恢复文本](cases/antigravity-codex-protobuf-video-payload-chat-recovery.md) — 作者称五段录屏触发SQLite中MP4载荷重复、单条近300MB；Codex在隔离副本解析Protobuf并移除视频，恢复了文字交流。 **[其他 AI 逆向 · 待验证]**
+- [MarkZero Studio：区分本地AI修复、Gemini星标反向Alpha和元数据清理](cases/markzero-studio-local-inpainting-gemini-alpha-recovery.md) — 作者介绍浏览器本地工具，将LaMa ONNX修复与Gemini可见星标的数学还原分开，并称可剥离EXIF／XMP／C2PA；无样本证明无损或隐水印已除。 **[其他 AI 逆向 · 相关项目]**
+- [更新翻译却调用REA：用户报告GPT的工具选择并担心账号风险](cases/gpt-rea-translation-update-account-risk-report.md) — 用户称只是更新翻译，GPT却使用REA逆向；目标未具名，也没有翻译完成或实际封号证据。 **[REA · 待验证]**
+- [参考网站截图交给Lovable：本地商家五页样站的重建idea](cases/kelly-stratton-lovable-reference-screenshot-site-idea.md) — S1哥编译指南建议用参考站截图指导Lovable的视觉，先建无登录和数据库的样站，再逐处预览、测试手机布局和按钮；未给成品。 **[其他 AI 逆向 · 待验证]**
 - [防止服务关闭后失用：用户称已用AI研究IamLation的服务以便本地重建](cases/iamlation-service-ai-local-continuity-reconstruction.md) — 用户回复@IamLation称已使用数周，并用AI逆向，准备在服务关闭时本地重建；具体产品、实现与可运行替代品未公开。 **[其他 AI 逆向 · 待验证]**
 - [停止支持后的专有协议：作者称Claude中途受限，换Opus 4.8完成解密](cases/discontinued-proprietary-protocol-claude-model-switch-report.md) — 作者报告为声称有合法请求权的客户解密停止支持后的专有协议，Fable模型中途标记，最后一段使用Opus 4.8；协议与验证材料未公开。 **[其他 AI 逆向 · 待验证]**
 - [同时反编译两个Android APK：作者报告Agent任务让桌面冻结近一分钟](cases/agent-parallel-android-apk-decompile-desktop-freeze.md) — 作者称研究时Agent同时反编译两个APK压垮CPU，另一Agent诊断了桌面冻结原因；未公开APK、工具、根因或修复。 **[其他 AI 逆向 · 分析测试]**
@@ -3028,6 +3033,11 @@
 
 ### 算法与功能重建
 
+- [TikTok图集格式到变体：Postiz教程转述Grok Bot团队的研究与制作闭环](cases/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥转述Nevo David与Pedro Pérez的做法：机器人拆钩子、构图和App露出，先做一版再扩变体，人审核后排期，以收入反馈而不只看播放。 **[其他 AI 逆向 · 相关项目]**
+- [Nick Saraev动态图形库：Claude拆自己的参考视频，再重建可编辑SVG](cases/nick-saraev-claude-reference-video-svg-motion-library.md) — 课程译介称Claude Code拆帧测位置、字体、颜色和时长，从作者自己的视频重建图形，再并行出风格变体；54图形及提速均为课程自述。 **[其他 AI 逆向 · 待验证]**
+- [Gemini隐式路由的黑盒测试idea：Model ID不变时比较外在行为](cases/gemini-neon-krypton-hidden-routing-black-box-test-idea.md) — 评论者用Neon到Krypton的假设解释为何抓包不能总确认模型，提出同提示与采样下比较延迟、速度、计费和输出指纹，未验证真实灰度。 **[未确认使用 REA · 待验证]**
+- [大牌广告逐镜练习：Kelly Stratton指南建议用自己的产品AI重做](cases/kelly-stratton-ai-ad-shot-reference-remake-idea.md) — S1哥编译的副业指南建议拆参考广告镜头、从真实产品照片生成，再让ChatGPT或Claude教写镜头描述；这是学习idea，不是实测营收。 **[其他 AI 逆向 · 待验证]**
+- [五家商家各五问：指南建议跨AI记录本地推荐，再隔月复测](cases/kelly-stratton-local-business-ai-recommendation-audit-idea.md) — Kelly Stratton指南译文建议用相同顾客问题比较ChatGPT、Gemini和Google AI回答，修正商家公开信息后复测；不能保证进入推荐。 **[其他 AI 逆向 · 待验证]**
 - [RUGME合约洋葱谜题：转述thechandog用Claude Mythos取得约102.5 ETH](cases/rugme-claude-mythos-onion-puzzle-secondary-report.md) — 赏金题盘点称thechandog于12月5日用Claude Mythos拆开2023年RUGME合约的多层谜题；奖金已领取为帖文说法，未核合约、交易或解题记录。 **[其他 AI 逆向 · 待验证]**
 - [GSMG分层谜题研究：让AI复述已解层、整理否定路径，再提出下一跳假设](cases/gsmg-ai-layered-bitcoin-puzzle-investigation.md) — 作者称正在跑GSMG，从14×14色格、网页和密码线索逐层分析；AI负责整理已知路径与假设，人本地验证，未报告解出终局或领到奖金。 **[其他 AI 逆向 · 进行中]**
 - [Ballet公开冷钱包题idea：让AI读卡面密文与格式，不承诺一键找到私钥](cases/ballet-cold-wallet-ai-ocr-format-analysis-idea.md) — 同一赏金盘点建议对Ballet公开挑战卡面用AI做OCR与格式试探，称两张卡约2 BTC未解；只是具体idea，未报告尝试或有效解密。 **[其他 AI 逆向 · 待验证]**

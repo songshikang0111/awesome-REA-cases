@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [TikTok图集格式到变体：Postiz教程转述Grok Bot团队的研究与制作闭环](../cases/postiz-grok-bot-tiktok-slideshow-reference-format-workflow.md) — S1哥转述Nevo David与Pedro Pérez的做法：机器人拆钩子、构图和App露出，先做一版再扩变体，人审核后排期，以收入反馈而不只看播放。 **[其他 AI 逆向 · 相关项目]**
+- [Nick Saraev动态图形库：Claude拆自己的参考视频，再重建可编辑SVG](../cases/nick-saraev-claude-reference-video-svg-motion-library.md) — 课程译介称Claude Code拆帧测位置、字体、颜色和时长，从作者自己的视频重建图形，再并行出风格变体；54图形及提速均为课程自述。 **[其他 AI 逆向 · 待验证]**
+- [Gemini隐式路由的黑盒测试idea：Model ID不变时比较外在行为](../cases/gemini-neon-krypton-hidden-routing-black-box-test-idea.md) — 评论者用Neon到Krypton的假设解释为何抓包不能总确认模型，提出同提示与采样下比较延迟、速度、计费和输出指纹，未验证真实灰度。 **[未确认使用 REA · 待验证]**
+- [大牌广告逐镜练习：Kelly Stratton指南建议用自己的产品AI重做](../cases/kelly-stratton-ai-ad-shot-reference-remake-idea.md) — S1哥编译的副业指南建议拆参考广告镜头、从真实产品照片生成，再让ChatGPT或Claude教写镜头描述；这是学习idea，不是实测营收。 **[其他 AI 逆向 · 待验证]**
+- [五家商家各五问：指南建议跨AI记录本地推荐，再隔月复测](../cases/kelly-stratton-local-business-ai-recommendation-audit-idea.md) — Kelly Stratton指南译文建议用相同顾客问题比较ChatGPT、Gemini和Google AI回答，修正商家公开信息后复测；不能保证进入推荐。 **[其他 AI 逆向 · 待验证]**
 - [RUGME合约洋葱谜题：转述thechandog用Claude Mythos取得约102.5 ETH](../cases/rugme-claude-mythos-onion-puzzle-secondary-report.md) — 赏金题盘点称thechandog于12月5日用Claude Mythos拆开2023年RUGME合约的多层谜题；奖金已领取为帖文说法，未核合约、交易或解题记录。 **[其他 AI 逆向 · 待验证]**
 - [GSMG分层谜题研究：让AI复述已解层、整理否定路径，再提出下一跳假设](../cases/gsmg-ai-layered-bitcoin-puzzle-investigation.md) — 作者称正在跑GSMG，从14×14色格、网页和密码线索逐层分析；AI负责整理已知路径与假设，人本地验证，未报告解出终局或领到奖金。 **[其他 AI 逆向 · 进行中]**
 - [Ballet公开冷钱包题idea：让AI读卡面密文与格式，不承诺一键找到私钥](../cases/ballet-cold-wallet-ai-ocr-format-analysis-idea.md) — 同一赏金盘点建议对Ballet公开挑战卡面用AI做OCR与格式试探，称两张卡约2 BTC未解；只是具体idea，未报告尝试或有效解密。 **[其他 AI 逆向 · 待验证]**
