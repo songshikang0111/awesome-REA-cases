@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Grokbot研究滑板车固件：作者称为管理App逆向自己的车](../cases/grokbot-scooter-firmware-management-app.md) — 作者在赞赏Grokbot编程时报告逆向自有滑板车固件以制作管理App；未给车型、固件、协议或运行验证。 **[其他 AI 逆向 · 待验证]**
+- [CYZ-2概念图研究idea：向Grok索要五面向参数评估与示意剖面](../cases/grok-cyz2-mini-starship-concept-image-study-idea.md) — 用户要求Grok从Interstellor CYZ-2公开概念图反推布局、参数与任务设想，明确仅虚构／示意；未提供模型回答或真实工程证据。 **[其他 AI 逆向 · 进行中]**
+- [REA与Monid接进3D家居Mac应用：先研究灯和空调App，再用天气与空气API联动](../cases/rea-monid-threejs-mac-home-control.md) — 作者称Claude Code Desktop的Opus 5.5配REA研究控制App、Monid接API，在three.js环境控制真实家居；未给设备型号、代码或调用验证。 **[REA · 待验证]**
+- [SC64 Link让N64卡带接Wi-Fi：Claude辅助ESP32固件，成就与联机有不同验证边界](../cases/sc64-link-claude-esp32-n64-network-firmware.md) — 作者称Claude帮助为SummerCart64外接ESP32写固件；固定文档报告真实主机存档与两次Mario Kart成就，联机仅实验性试过Mario Kart、未测双真机。 **[其他 AI 逆向 · 进行中]**
 - [两款USB Blaster的CPLD溯源：Doug Brown与Claude迭代Quartus，报告30682熔丝全匹配](../cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md) — Brown让Claude用Quartus试设计、反推EPM3064A熔丝图；首次差90位，提供既有ixo-jtag来源并持续提示后，两款出厂设计自报全匹配，非独立复现或GPL判决。 **[其他 AI 逆向 · 分析测试]**
 - [UltimateVibeController：转述MiraBox原始HID逆向后，用LCD键管理六个Claude会话](../cases/ultimate-vibe-controller-mirabox-claude-hid.md) — 介绍称Kajamaz反汇编传输库，研究40美元MiraBox／VSD N1的HID与显示槽位，再做Claude状态、审批、语音和旋钮控制；未核仓库或确认AI参与逆向。 **[未确认使用 REA · 相关项目]**
 - [本地Qwen 3.8分析固件安全特征：作者称找到私钥，目标与有效性未披露](../cases/local-qwen38-firmware-security-key-report.md) — 作者称Claude与Gippty拒绝后，本地Qwen 3.8仍在分析固件并找到私钥；未给设备、固件版本、样本或验证，不能当成密码算法被攻破。 **[其他 AI 逆向 · 待验证]**
@@ -542,7 +546,7 @@
 - [Kindle：justin06lee称自建LLM逆向harness并刷入自定义固件](../cases/justin06lee-kindle-llm-harness-firmware-report.md) — justin06lee用Claude Code搭建逆向/安全研究harness，并称已反编译自己的Kindle和刷写自定义固件；没有型号、刷写记录或功能测试。 **[其他 AI 逆向 · 待验证]**
 - [Meta眼镜：Nikkie询问用REA研究自购设备的控制权](../cases/nikkie-meta-glasses-rea-ownership-idea.md) — Nikkie询问是否有人用REA研究Meta眼镜，动机是购买后仍缺乏控制权；没有型号、协议或实际分析。 **[REA · 待验证]**
 - [PitchCom棒球通信：AI降低逆向门槛的条件式猜想](../cases/pitchcom-ai-reversing-baseball-hypothesis.md) — 一条回复猜测AI可能让PitchCom逆向更容易，另设想用比赛状态预测投球；没有攻击、作弊或预测准确率证据。 **[其他 AI 逆向 · 待验证]**
-- [小米360摄像头：Danilo Dorgam拆机寻找固件，准备交给REA研究](../cases/xiaomi-360-rea-firmware-chip-extraction-project.md) — Danilo Dorgam为摆脱摄像头云服务依赖拆机，未找到在线固件；计划用编程器读芯片并以REA修改，尚未报告提取或刷写成功。 **[REA · 进行中]**
+- [小米摄像头离线化：Danilo Dorgam从拆机找固件，进展到报告完全离线](../cases/xiaomi-360-rea-firmware-chip-extraction-project.md) — Danilo Dorgam在10月拆机准备REA研究后，12月称逆向小米摄像头固件已完全离线；LLM目标检测与Alexa联动仍是下一步，未给固件或验证记录。 **[REA · 进行中]**
 - [自购5G Wi-Fi路由器：Onur Solmaz报告DeepSeek发现空密码与API注入](../cases/deepseek-opencode-5g-router-security-report.md) — Onur Solmaz称opencode go订阅中的普通DeepSeek检查自购路由器，发现SSH空密码和管理API命令注入；型号与零日属性未核实。 **[其他 AI 逆向 · 待验证]**
 - [scapectl：Claude Code辅助恢复Fractal Scape耳机USB协议与跨平台控制器](../cases/scapectl-fractal-scape-claude-usb-hid.md) — Jamie Dubs介绍scapectl更新；公开Go项目致谢Claude Code帮助恢复USB HID协议，提供托盘、CLI和设备事件，文档只称macOS/Windows已测，Linux未测。 **[其他 AI 逆向 · 进行中]**
 - [V-gate与Car Scanner：Marcin建议用Claude Code研究受限车辆诊断](../cases/mjurczuk-vgate-car-scanner-claude-idea.md) — 在Car Scanner Pro/V-gate诊断与2024款Superb III部分控制器功能受限的讨论中，Marcin提出接电脑后用Claude Code逆向；仅为建议。 **[其他 AI 逆向 · 待验证]**

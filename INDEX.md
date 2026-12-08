@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3458 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3471 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（660）
-- [硬件与设备互通](categories/hardware.md)（888）
-- [应用与客户端](categories/apps.md)（1414）
-- [算法与功能重建](categories/algorithms.md)（496）
+- [硬件与设备互通](categories/hardware.md)（892）
+- [应用与客户端](categories/apps.md)（1419）
+- [算法与功能重建](categories/algorithms.md)（500）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -689,6 +689,10 @@
 
 ### 硬件与设备互通
 
+- [Grokbot研究滑板车固件：作者称为管理App逆向自己的车](cases/grokbot-scooter-firmware-management-app.md) — 作者在赞赏Grokbot编程时报告逆向自有滑板车固件以制作管理App；未给车型、固件、协议或运行验证。 **[其他 AI 逆向 · 待验证]**
+- [CYZ-2概念图研究idea：向Grok索要五面向参数评估与示意剖面](cases/grok-cyz2-mini-starship-concept-image-study-idea.md) — 用户要求Grok从Interstellor CYZ-2公开概念图反推布局、参数与任务设想，明确仅虚构／示意；未提供模型回答或真实工程证据。 **[其他 AI 逆向 · 进行中]**
+- [REA与Monid接进3D家居Mac应用：先研究灯和空调App，再用天气与空气API联动](cases/rea-monid-threejs-mac-home-control.md) — 作者称Claude Code Desktop的Opus 5.5配REA研究控制App、Monid接API，在three.js环境控制真实家居；未给设备型号、代码或调用验证。 **[REA · 待验证]**
+- [SC64 Link让N64卡带接Wi-Fi：Claude辅助ESP32固件，成就与联机有不同验证边界](cases/sc64-link-claude-esp32-n64-network-firmware.md) — 作者称Claude帮助为SummerCart64外接ESP32写固件；固定文档报告真实主机存档与两次Mario Kart成就，联机仅实验性试过Mario Kart、未测双真机。 **[其他 AI 逆向 · 进行中]**
 - [两款USB Blaster的CPLD溯源：Doug Brown与Claude迭代Quartus，报告30682熔丝全匹配](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md) — Brown让Claude用Quartus试设计、反推EPM3064A熔丝图；首次差90位，提供既有ixo-jtag来源并持续提示后，两款出厂设计自报全匹配，非独立复现或GPL判决。 **[其他 AI 逆向 · 分析测试]**
 - [UltimateVibeController：转述MiraBox原始HID逆向后，用LCD键管理六个Claude会话](cases/ultimate-vibe-controller-mirabox-claude-hid.md) — 介绍称Kajamaz反汇编传输库，研究40美元MiraBox／VSD N1的HID与显示槽位，再做Claude状态、审批、语音和旋钮控制；未核仓库或确认AI参与逆向。 **[未确认使用 REA · 相关项目]**
 - [本地Qwen 3.8分析固件安全特征：作者称找到私钥，目标与有效性未披露](cases/local-qwen38-firmware-security-key-report.md) — 作者称Claude与Gippty拒绝后，本地Qwen 3.8仍在分析固件并找到私钥；未给设备、固件版本、样本或验证，不能当成密码算法被攻破。 **[其他 AI 逆向 · 待验证]**
@@ -1229,7 +1233,7 @@
 - [Kindle：justin06lee称自建LLM逆向harness并刷入自定义固件](cases/justin06lee-kindle-llm-harness-firmware-report.md) — justin06lee用Claude Code搭建逆向/安全研究harness，并称已反编译自己的Kindle和刷写自定义固件；没有型号、刷写记录或功能测试。 **[其他 AI 逆向 · 待验证]**
 - [Meta眼镜：Nikkie询问用REA研究自购设备的控制权](cases/nikkie-meta-glasses-rea-ownership-idea.md) — Nikkie询问是否有人用REA研究Meta眼镜，动机是购买后仍缺乏控制权；没有型号、协议或实际分析。 **[REA · 待验证]**
 - [PitchCom棒球通信：AI降低逆向门槛的条件式猜想](cases/pitchcom-ai-reversing-baseball-hypothesis.md) — 一条回复猜测AI可能让PitchCom逆向更容易，另设想用比赛状态预测投球；没有攻击、作弊或预测准确率证据。 **[其他 AI 逆向 · 待验证]**
-- [小米360摄像头：Danilo Dorgam拆机寻找固件，准备交给REA研究](cases/xiaomi-360-rea-firmware-chip-extraction-project.md) — Danilo Dorgam为摆脱摄像头云服务依赖拆机，未找到在线固件；计划用编程器读芯片并以REA修改，尚未报告提取或刷写成功。 **[REA · 进行中]**
+- [小米摄像头离线化：Danilo Dorgam从拆机找固件，进展到报告完全离线](cases/xiaomi-360-rea-firmware-chip-extraction-project.md) — Danilo Dorgam在10月拆机准备REA研究后，12月称逆向小米摄像头固件已完全离线；LLM目标检测与Alexa联动仍是下一步，未给固件或验证记录。 **[REA · 进行中]**
 - [自购5G Wi-Fi路由器：Onur Solmaz报告DeepSeek发现空密码与API注入](cases/deepseek-opencode-5g-router-security-report.md) — Onur Solmaz称opencode go订阅中的普通DeepSeek检查自购路由器，发现SSH空密码和管理API命令注入；型号与零日属性未核实。 **[其他 AI 逆向 · 待验证]**
 - [scapectl：Claude Code辅助恢复Fractal Scape耳机USB协议与跨平台控制器](cases/scapectl-fractal-scape-claude-usb-hid.md) — Jamie Dubs介绍scapectl更新；公开Go项目致谢Claude Code帮助恢复USB HID协议，提供托盘、CLI和设备事件，文档只称macOS/Windows已测，Linux未测。 **[其他 AI 逆向 · 进行中]**
 - [V-gate与Car Scanner：Marcin建议用Claude Code研究受限车辆诊断](cases/mjurczuk-vgate-car-scanner-claude-idea.md) — 在Car Scanner Pro/V-gate诊断与2024款Superb III部分控制器功能受限的讨论中，Marcin提出接电脑后用Claude Code逆向；仅为建议。 **[其他 AI 逆向 · 待验证]**
@@ -1580,6 +1584,11 @@
 
 ### 应用与客户端
 
+- [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — 安全事件帖转述CrowdStrike调查，称第三次入侵中人引导LLM Agent逆向专有加密类；模型、类名、样本和原始日志缺失，不把入侵速度当受控评测。 **[其他 AI 逆向 · 待验证]**
+- [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
+- [Oxo Synth2保留Synth1音色：Claude测绘音频响应，按参数重建现代插件](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md) — chab的项目称仅测原版声音、不反汇编，Claude Opus 5.5辅助逐参数建模；固定文档列4270录音、3.4GB参考数据与.sy1兼容，未独立比较声音。 **[其他 AI 逆向 · 进行中]**
+- [Browser Workbench：把浏览器、抓包与录像装进Docker供Agent研究网页](cases/browser-workbench-docker-agent-reversing-environment.md) — 汇总帖介绍ChatGPT／Codex爬虫逆向环境：浏览器、抓包、录像一次配好，可在本机或SSH服务器运行；未核源码、目标站或隔离保证。 **[未确认使用 REA · 相关项目]**
+- [nanolize从零压缩重写仓库：让现有Agent保留选定行为，再与原版检查](cases/nanolize-agent-behavior-preserving-repository-rewrite.md) — 项目发布者称nanolize把仓库重写成约半token的版本，举React、llama.cpp、detectron2并称行为检查全过；所选行为不等于完整功能等价。 **[其他 AI 逆向 · 待验证]**
 - [Gemini桌面MCP反复确认：作者称DeepSeek扫二进制区分沙盒权限与工具声明](cases/deepseek-gemini-desktop-mcp-destructivehint-analysis.md) — 作者称DeepSeek以strings定位Gemini桌面App的MCP确认逻辑，随后改成通用终端与后台任务；未给版本或工件，终端标非破坏性并不保证安全。 **[其他 AI 逆向 · 待验证]**
 - [鹈鹕艺术史网页改WebAssembly：作者称AI约20分钟重建、资源约减半](cases/pelican-art-history-ai-webassembly-rebuild.md) — 作者不满AI网页体积与内存，称让AI把鹈鹕艺术史转为WebAssembly，效果不变且文件、内存和GPU占用约减半；无代码或测量方法，不能视为通用Wasm收益。 **[其他 AI 逆向 · 待验证]**
 - [未具名iOS应用逆向自述：作者称能看源码，AI工具与恢复范围未说明](cases/unnamed-ios-app-ai-reversing-report-dec7.md) — 作者称刚逆向iOS应用，随后讨论AI降低软件门槛；没有目标名、工具或输出，不把源码随便看升级为原始源码恢复。 **[其他 AI 逆向 · 待验证]**
@@ -1593,7 +1602,7 @@
 - [REA接INK Studio的idea：用固定视觉风格重建逆向对象](cases/rea-ink-studio-gaussian-splat-style-integration-idea.md) — zVooDooMedic询问REA能否对接JungleSilicon的INK Studio，把逆向对象重建为固定视觉风格；Gaussian splat能力是提问者描述，无接口或实现证据。 **[REA · 待验证]**
 - [截图到方块角色Shorts：Claude与Masonry的风格研究及分镜生成教程](cases/masonry-claude-blocky-shorts-screenshot-workflow.md) — 中文编译帖转述Gaurav Bisen教程：从YouTube搜索页截图提炼冲突、表情与反转，再用Claude和Masonry制作原创45至60秒短片；成本、产出与政策均为教程说法。 **[其他 AI 逆向 · 待验证]**
 - [个人财务App到重建提示词：Vivek整理交易导出，用AI替代多年表格流程](cases/vivek-personal-finance-app-reconstruction-prompt.md) — Vivek kodira称AI辅助制作财务App，再分享反推的重建提示词而非私人代码；作者报告Chrome导出方案笨拙，最终选Google与Amazon数据下载。 **[其他 AI 逆向 · 待验证]**
-- [网易易盾脱壳自述：awe0称Gemini 4Neon配MCP与模拟器30分钟完成](cases/awe0-gemini4neon-netease-yidun-unpacking-report.md) — awe0_io称仅提供MCP逆向工具和模拟器，Gemini在30分钟内处理易盾主业务及第三方SDK；没有目标App版本、脚本或校验记录。 **[其他 AI 逆向 · 待验证]**
+- [网易易盾脱壳自述：awe0称Gemini 4Neon配MCP与模拟器30分钟完成](cases/awe0-gemini4neon-netease-yidun-unpacking-report.md) — 既有awe0_io自述称Gemini配MCP及模拟器30分钟脱易盾壳；12月7日回复另称无越狱、模型修改汇编，但风控层仍未突破。均无产物核验。 **[其他 AI 逆向 · 待验证]**
 - [ZCode Link：AI辅助研究本地数据层，把桌面任务接到安卓控制台](cases/zcode-link-ai-sqlite-android-console.md) — vgcil7称用AI初建手机控制台；项目文档说明SQLite只读会话、SSE增量、CLI接续和定时库写入，不是远程桌面，也不是所有功能均已真机验证。 **[其他 AI 逆向 · 进行中]**
 - [参考风格修照片：Agent Flow配Wispr Flow的作者使用报告](cases/agent-flow-reference-style-photo-edit-report.md) — 作者说把风格参考与待修图片交Agent Flow，用Wispr Flow口述要求；有具体参考重建用途，但没有参数、质量对照或实际费用。 **[其他 AI 逆向 · 待验证]**
 - [AGY周额度约100美元？xiaochi用本地token字段与GPT反推计费行为](cases/xiaochi-agy-weekly-token-budget-gpt-inference.md) — xiaochi2称四组数据接近100美元，据此推断Google AI Pro的AGY Gemini周额度；作者承认字段解析有误差，谷歌没有确认。 **[其他 AI 逆向 · 待验证]**
@@ -1833,7 +1842,7 @@
 - [让Claude对clacky做REA并取提示词：André的玩笑式idea](cases/andre-clacky-claude-rea-prompt-extraction-idea.md) — André Felipe Souza回复称如今可以让Claude对clacky做REA并拉出所有prompts；只是具体目标的玩笑式建议，没有实施或提取结果。 **[未确认使用 REA · 待验证]**
 - [办公室自建CRM替代企业产品：Kyriakos在AI软件讨论中的逆向自述](cases/kyriakos-office-enterprise-crm-ai-reconstruction-report.md) — Kyriakos Attouni称办公室已用自己逆向重建的CRM替代企业级CRM，质量相近、成本大降；没有产品名、AI工具、金额或迁移验证。 **[未确认使用 REA · 待验证]**
 - [小豆APK静态分析：AskClaw展示Devin提取与jadx准备阶段](cases/askclaw-devin-xiaodou-apk-static-analysis.md) — AskClaw展示Devin SWE-2.1提取小豆APK后准备Java／jadx的待办记录，拟检查权限、组件、native库与混淆；未报告完成反编译。 **[其他 AI 逆向 · 进行中]**
-- [gflow-cli接AI助手使用Flow积分：私有接口研究与真实浏览器限制](cases/gflow-cli-flow-private-api-agent-integration.md) — Leonard.AI介绍ffroliva/gflow-cli的CLI／MCP生成媒体路线；补读README纠正纯接口直调印象：默认真实Chrome加Playwright，纯HTTP视频仍受验证码阻碍。 **[未确认使用 REA · 相关项目]**
+- [gflow-cli接AI助手使用Flow积分：私有接口研究与真实浏览器限制](cases/gflow-cli-flow-private-api-agent-integration.md) — gflow-cli以真实Chrome／Playwright接AI助手使用Flow；12月7日回复追加Google条款和账号风险提醒，官方API与会员积分不同，不把纯HTTP路线当已可用。 **[未确认使用 REA · 相关项目]**
 - [AI逆向系统架构受阻：sin遇到Nacos与生产数据库配置权限](cases/sin-ai-architecture-nacos-db-config-boundary.md) — sin报告用AI研究系统架构时，配置在Nacos与生产数据库中、权限难取得；没有系统名、模型或恢复成果，保留配置不可见的实际边界。 **[其他 AI 逆向 · 进行中]**
 - [MS-DOS的65xxx交叉汇编器到Go：koitsu称Claude移植时发现旧bug](cases/koitsu-dos-65xxx-assembler-claude-go-port.md) — koitsu称用Claude Code、常用Opus 5.5研究90年代软件，把旧MS-DOS 65xxx交叉汇编器移植Go并发现原版很多bug；没有汇编器名称或输出对照。 **[其他 AI 逆向 · 待验证]**
 - [重读约1993年自己的代码：koitsu用Claude逆向demogroup旧作](cases/koitsu-1993-demogroup-code-claude-recovery.md) — koitsu称让Claude逆向自己约1993年的代码，还能从反汇编辨出自己与搭档Brian的段落；未给程序名称或恢复结果。 **[其他 AI 逆向 · 待验证]**
@@ -2997,6 +3006,10 @@
 
 ### 算法与功能重建
 
+- [Grok bot帖子格式反馈环：分析自己与他人内容，再把有效格式交回生成器](cases/grok-bot-own-other-post-format-feedback.md) — 作者将Grok bot、X API、帖子反向分析和格式提炼接成循环，称AI更适合数据分析；未公开语料、筛选标准或效果。 **[其他 AI 逆向 · 待验证]**
+- [AI UGC广告工作流重建：作者称从角色、九机位到1美元视频整理成工具包](cases/ai-ugc-ad-nine-angle-reconstruction-kit.md) — 作者自称逆向热门AI用户生成风格广告系统，发布角色创建、九个机位与写实视频工作流；1美元为自报，未核完整成本或效果。 **[其他 AI 逆向 · 待验证]**
+- [Inverse VFX：从描述与参考视频反推可执行特效树，而非只生成像素](cases/inverse-vfx-text-video-executable-effect-trees.md) — 论文提出语法约束LLM生成特效树，再由确定执行器编译到游戏引擎；摘要报告UE全部输出可编译渲染，但小模型仍明显落后前沿Agent。 **[其他 AI 逆向 · 分析测试]**
+- [以Anthropic发布片为参考：作者用rea-video拆解，再用代码制作两条品牌视频](cases/rea-video-anthropic-reference-two-brand-films.md) — 作者的分时教程列rea-video拆片、VIDEO.md、公司片与客户广告两版迭代，自称免费代码制作；未观看视频或核对生成片与参考片。 **[其他 AI 逆向 · 待验证]**
 - [先拆成功频道再选题：Claude从标题、浏览量与格式提取内容规律的转述](cases/claude-winning-channel-content-pattern-workflow.md) — 介绍称创作者先将已有高浏览频道接给Claude，分析标题、主题、格式和反复模式，再找空缺；没有命名频道、接入方式或实际增长结果。 **[其他 AI 逆向 · 待验证]**
 - [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
 - [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**

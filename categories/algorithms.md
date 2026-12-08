@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Grok bot帖子格式反馈环：分析自己与他人内容，再把有效格式交回生成器](../cases/grok-bot-own-other-post-format-feedback.md) — 作者将Grok bot、X API、帖子反向分析和格式提炼接成循环，称AI更适合数据分析；未公开语料、筛选标准或效果。 **[其他 AI 逆向 · 待验证]**
+- [AI UGC广告工作流重建：作者称从角色、九机位到1美元视频整理成工具包](../cases/ai-ugc-ad-nine-angle-reconstruction-kit.md) — 作者自称逆向热门AI用户生成风格广告系统，发布角色创建、九个机位与写实视频工作流；1美元为自报，未核完整成本或效果。 **[其他 AI 逆向 · 待验证]**
+- [Inverse VFX：从描述与参考视频反推可执行特效树，而非只生成像素](../cases/inverse-vfx-text-video-executable-effect-trees.md) — 论文提出语法约束LLM生成特效树，再由确定执行器编译到游戏引擎；摘要报告UE全部输出可编译渲染，但小模型仍明显落后前沿Agent。 **[其他 AI 逆向 · 分析测试]**
+- [以Anthropic发布片为参考：作者用rea-video拆解，再用代码制作两条品牌视频](../cases/rea-video-anthropic-reference-two-brand-films.md) — 作者的分时教程列rea-video拆片、VIDEO.md、公司片与客户广告两版迭代，自称免费代码制作；未观看视频或核对生成片与参考片。 **[其他 AI 逆向 · 待验证]**
 - [先拆成功频道再选题：Claude从标题、浏览量与格式提取内容规律的转述](../cases/claude-winning-channel-content-pattern-workflow.md) — 介绍称创作者先将已有高浏览频道接给Claude，分析标题、主题、格式和反复模式，再找空缺；没有命名频道、接入方式或实际增长结果。 **[其他 AI 逆向 · 待验证]**
 - [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](../cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
 - [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](../cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**

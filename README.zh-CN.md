@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3458 个案例与项目
+# 3471 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 7 日 19:57 · **最近维护：**2026 年 12 月 7 日 20:16 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 7 日 23:53 · **最近维护：**2026 年 12 月 8 日 16:19 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,12 +22,12 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、追溯编程器CPLD来源、让二进制库可测试，也替换喷灌云模块。人的纠错与首次失败同样值得保留。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复编译器、追溯编程器CPLD来源、保留合成器音色，也替换喷灌云模块。人的纠错与首次失败同样值得保留。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[fast-decomp：为Agent造反编译器](cases/fast-decomp-claude-rust-x86-64-decompiler-benchmark.md)** · `2026-11-30`作者介绍与固定文档 — Dimitri Fourny称让**Claude数周构建Rust x86-64反编译器**。项目报告OpenTTD导出**6.4秒对27分钟**，但Ghidra受8GB上限且该项仅一个反编译线程，Godot未完成。伪代码不是可重编译源码；已读方法，未重跑。`分析测试`
 3. **[USB Blaster克隆：追溯CPLD来自哪里](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06`作者文章；`2026-12-07`转述 — Doug Brown让**Claude迭代Quartus设计**，首次差90个熔丝，再由人提供ixo-jtag背景。作者报告**两款克隆各30682熔丝全匹配**，不等于唯一原始源码或GPL判决。已读文章，未重跑对照。`分析测试`
-4. **[nvdriver：不只比性能，也对照报告](cases/quixiai-nvdriver-v100-rea-rust-driver-research.md)** · `2026-12-02`发布、`2026-12-05`审阅 — **Eric Hartford将Rust驱动重建归功REA**。v0.2分列离线与单V100检查，未完成账本早于发布。新审阅质疑**同频解码与Ada模拟测试**，本合集未独立核验其日志；升频收益不是纯软件收益，发布与批评均不能代替全功能裁决。本合集未加载。`进行中`
+4. **[Oxo Synth2：让Synth1音色继续可用](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07`介绍；`2026-12-03`固定文档 — chab将现代插件重建归功**Claude辅助音频测绘，而非反编译**，支持.sy1导入。文档列**4270份参考录音**与跨平台格式，不证明所有音色声音完全一致。MIT代码不含名称与图标授权；已读文档，未运行音频对照。`进行中`
 5. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 6. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
 7. **[IRIS Engine：恢复Beyond Good & Evil脚本](cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md)** · `2026-12-06`介绍；`2026-12-05`固定文档 — ka87将**后期脚本恢复归功agentic AI**，此前已有多年人工引擎逆向。项目报告64位Windows／Linux运行时，不是AI从零造引擎。**只支持GOG原版**；Beta可能崩溃，尚无手柄或按键重映射。已读文档，未运行游戏。`进行中`
@@ -52,9 +52,9 @@
 | 分类 | 数量 |
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **660** |
-| [硬件与设备互通](categories/hardware.md) | **888** |
-| [应用与客户端](categories/apps.md) | **1414** |
-| [算法与功能重建](categories/algorithms.md) | **496** |
+| [硬件与设备互通](categories/hardware.md) | **892** |
+| [应用与客户端](categories/apps.md) | **1419** |
+| [算法与功能重建](categories/algorithms.md) | **500** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
