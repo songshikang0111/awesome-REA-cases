@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3502 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3509 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（665）
-- [硬件与设备互通](categories/hardware.md)（899）
+- [游戏与游戏保存](categories/games.md)（666）
+- [硬件与设备互通](categories/hardware.md)（900）
 - [应用与客户端](categories/apps.md)（1427）
-- [算法与功能重建](categories/algorithms.md)（511）
+- [算法与功能重建](categories/algorithms.md)（516）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Populous 3原生重建进行中：spawn里的Crypt追踪函数并实时画出关系网](cases/populous3-spawn-crypt-native-rebuild.md) — 作者称Savi与逆向Agent Crypt在spawn中追踪、反编译Populous 3 The Beginning，为原生重建准备函数图；约30秒做出的是可视化，不是游戏移植。 **[其他 AI 逆向 · 进行中]**
 - [Civil War Generals 2：作者称已逆向，正用Claude改善现代可玩性](cases/civil-war-generals2-claude-modernization-report.md) — 作者把Civil War Generals 2列为已逆向的游戏之一，称正在用Claude让其更现代、可玩；没有源码、版本、功能变化或运行演示。 **[其他 AI 逆向 · 进行中]**
 - [Urban Assault：作者称已逆向，Claude辅助的现代化仍在进行](cases/urban-assault-claude-modernization-report.md) — 同一作者另列Urban Assault，称已逆向并正用Claude改善可玩性；未披露与既有社区实现的关系或具体结果。 **[其他 AI 逆向 · 进行中]**
 - [童年冷门游戏放上网页：作者称Claude寻找、反编译并恢复可玩](cases/claude-obscure-childhood-games-web-replay.md) — 作者称让Claude寻找并反编译一批童年冷门游戏，放到网站供自己重玩和朋友分享；游戏、网站与实现未公开。 **[其他 AI 逆向 · 待验证]**
@@ -546,7 +547,7 @@
 - [两份 NES ROM：用 AI 逆向来学习汇编的个人实验自述](cases/nes-two-rom-ai-assembly-learning.md) — EnoughOfAllThat 把逆向两份 NES ROM 学汇编列为三个月 AI 用途之一；没有游戏名、模型或反汇编笔记。 **[其他 AI 逆向 · 待验证]**
 - [Oblivion 浏览器引擎：REA 笔记到 TypeScript／Three.js 的自述](cases/oblivion-rea-threejs-browser-engine.md) — 作者称让 Claude 反编译《上古卷轴IV》并记笔记，再据此写浏览器引擎；需用户自有游戏资产，完整性未验证。 **[REA · 待验证]**
 - [青鬼：REA／KaniVolcano 分析后用自制引擎重现的作者介绍](cases/ao-oni-rea-kanivolcano-recreation.md) — Otinpan 分享 AI Agent 分析《青鬼》并在自制引擎重现的文章；目前依据标题与作者帖子，未取得实现或测试。 **[REA · 待验证]**
-- [Oblivion Remastered Performance Fix：Claude 辅助引擎补丁与开发者基准转述](cases/oblivion-remastered-claude-performance-fix.md) — 帖子转述约40项引擎补丁，称 Claude 参与逆向、编写与基准；4K 开帧生成测试从72到102 FPS，未独立核定。 **[其他 AI 逆向 · 待验证]**
+- [Oblivion Remastered Performance Fix：Claude 辅助引擎补丁与开发者基准转述](cases/oblivion-remastered-claude-performance-fix.md) — LTSharpe文档明确Claude Code参与性能分析、逆向与修复，人决定并逐版试玩；2.0单机4K无帧生成测试报告平均51到64、1%低帧18到46，未独立复现。 **[其他 AI 逆向 · 待验证]**
 - [Helldivers：AI 反编译、跨服务 Mod 与银河战争服务器的移植 idea](cases/helldivers-ai-mod-port-idea.md) — 读者认为可用 AI 反编译 Helldivers、用 Mod 移到其他服务，但明确银河战争服务器仍是问题；没有实际移植。 **[其他 AI 逆向 · 待验证]**
 - [Xbox Labs：探索游戏反编译、重编译与 AI 开发的团队转述](cases/xbox-labs-ai-decompilation-report.md) — 帖子称微软成立 Xbox Labs 内部团队探索游戏反编译、重编译和 AI 辅助开发；未取得备忘录或具体游戏成果。 **[其他 AI 逆向 · 待验证]**
 - [Unreal 99：用 LLM 研究二进制并修改 AI 逻辑的请求](cases/unreal99-llm-ai-logic-idea.md) — 读者询问能否合法用 LLM 反编译其所称 Unreal 99，以修改 AI 等基础行为；没有实施或完成报告。 **[其他 AI 逆向 · 待验证]**
@@ -694,6 +695,7 @@
 
 ### 硬件与设备互通
 
+- [未具名旧专有设备改装：作者称Claude逆向后已运行定制Linux](cases/unnamed-proprietary-device-claude-custom-linux-firmware.md) — 作者称前一天让Claude研究一台旧专有设备，建立定制Linux，现已运行自己想要的开源固件；未披露型号、代码或测试，不能与已知设备项目强行合并。 **[其他 AI 逆向 · 待验证]**
 - [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
 - [Radio Foundry改版固件谱系：评论者推测洁净室逆向可能用了LLM](cases/radio-foundry-derived-firmware-clean-room-llm-speculation.md) — 评论者称所见几乎所有无线电改版固件都起于Radio Foundry，并推测其洁净室逆向可能由LLM完成；没有固件清单、提交或AI归因证据。 **[未确认使用 REA · 待验证]**
 - [Samsung Galaxy待机联网调查：转述AI逆向后一夜观察400余连接](cases/samsung-galaxy-ai-standby-network-investigation-report.md) — 分享者称有人用AI研究自己的Samsung Galaxy，待机一夜出现400余连接；手机型号、连接定义、抓包与分析视频内容未核验。 **[其他 AI 逆向 · 待验证]**
@@ -2374,7 +2376,7 @@
 - [EngineerAnything：把网站观察整理为Agent可读Markdown与API的转述](cases/engineeranything-rea-website-markdown-api-report.md) — Alpha_Ninja称EngineerAnything基于REA，扫描DOM、脚本、依赖、路由、网络与存储，输出单一Markdown；公开源码与API是帖文宣称，未取得对应文档或执行扫描。 **[REA · 相关项目]**
 - [iPhone主机侧AI防御idea：从MVT线索到REA辅助审计的推测方案](cases/iphone-host-local-llm-forensics-hardening-idea.md) — 三条回复设想在外部Mac/Linux主机用本地LLM、MVT与REA做iPhone取证和闭环防御；没有可运行项目、设备测试或SEP访问证据，不是可用清除方案。 **[REA · 待验证]**
 - [Phison自有代码分析：转述新版Opus拒绝、旧版继续的受阻对照](cases/phison-own-code-opus-refusal-secondary-report.md) — ZHU YAJUN转述Phison工程师研究自家代码遭Opus 5.5拒绝，切回4.8继续；没有工程师原帖、提示或二进制，不能证明具体政策因果或版本优劣。 **[其他 AI 逆向 · 待验证]**
-- [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO逐镜研究制作方法，新增Windows安装自述与五类样例计数；固定文档仍有转码下降。使用者测试、竞争方质疑与项目自评分开，不当鉴伪证明或原Prompt恢复。 **[其他 AI 逆向 · 相关项目]**
+- [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO逐镜研究制作方法；12月8日使用者补充Win11隔离环境的dual_role.mp4拆解与复核命令、OpenCV headless替换及首次模型下载。未重跑，不把可安装或7秒复核当准确率。 **[其他 AI 逆向 · 相关项目]**
 - [chameleon：Oracle自称在做oracle7驱动的REA卫星模型](cases/chameleon-oracle7-rea-satellite-report.md) — Oracle把chameleon列为自己的satellite models之一，并称其为oracle7版REA；没有架构、代码、目标测试或可用接口。 **[REA · 进行中]**
 - [搜狗输入法：用AI研究断网、禁更新与禁广告脚本的转述idea](cases/sogou-input-ai-offline-adblock-script-idea.md) — 三项AI话题清单点名研究搜狗输入法并制作一键脚本，发布者自承未核实功能；没有脚本、版本或测试，不宣称隐私与离线能力已实现。 **[其他 AI 逆向 · 待验证]**
 - [上海AI算力中转刑案：转述AI脚本与签名滥用的法律风险](cases/shanghai-ai-api-signature-abuse-court-report.md) — 帖文转述宗某某借AI研究未公开接口、批量账号与伪造签名转售算力，被判三年缓刑；未取得判决或原始技术记录，只作风险案例，不提供绕过方法。 **[其他 AI 逆向 · 待验证]**
@@ -3026,6 +3028,11 @@
 
 ### 算法与功能重建
 
+- [RUGME合约洋葱谜题：转述thechandog用Claude Mythos取得约102.5 ETH](cases/rugme-claude-mythos-onion-puzzle-secondary-report.md) — 赏金题盘点称thechandog于12月5日用Claude Mythos拆开2023年RUGME合约的多层谜题；奖金已领取为帖文说法，未核合约、交易或解题记录。 **[其他 AI 逆向 · 待验证]**
+- [GSMG分层谜题研究：让AI复述已解层、整理否定路径，再提出下一跳假设](cases/gsmg-ai-layered-bitcoin-puzzle-investigation.md) — 作者称正在跑GSMG，从14×14色格、网页和密码线索逐层分析；AI负责整理已知路径与假设，人本地验证，未报告解出终局或领到奖金。 **[其他 AI 逆向 · 进行中]**
+- [Ballet公开冷钱包题idea：让AI读卡面密文与格式，不承诺一键找到私钥](cases/ballet-cold-wallet-ai-ocr-format-analysis-idea.md) — 同一赏金盘点建议对Ballet公开挑战卡面用AI做OCR与格式试探，称两张卡约2 BTC未解；只是具体idea，未报告尝试或有效解密。 **[其他 AI 逆向 · 待验证]**
+- [Flashloop短视频工作流：拆参考频道的钩子与角色，再交AI出点子和分镜](cases/flashloop-reference-shorts-pattern-ai-storyboard-workflow.md) — S1哥译介Flashloop团队教程：整理3至5个参考频道各10条Shorts的可见格式，把模式交给Agent、ChatGPT或Claude扩写；没有频道实测或收入证据。 **[其他 AI 逆向 · 相关项目]**
+- [DECAP链上电路挑战：周报称人类与AI竞解锁定芯片，由链核对答案](cases/decap-tapeout-human-ai-locked-circuit-challenges.md) — TapeOut生态周报介绍Maveriq_的DECAP，在DeWEB上组织人类与AI破解锁定芯片；称4颗已解、其中1颗由人完成，未核电路、提交或付款。 **[其他 AI 逆向 · 待验证]**
 - [把小黄鱼广告的感官与场景格式拆出来：作者准备制作自己的AI广告](cases/yellow-croaker-ai-ad-format-reconstruction.md) — 作者观察面向美国的油炸小黄鱼YouTube广告，明确称正在逆向视频格式并制作自己的版本；感官、生活场景和优惠是分析重点，未展示成片或效果。 **[其他 AI 逆向 · 进行中]**
 - [30个买家问题追引用：作者对照ChatGPT、Perplexity与Gemini如何推荐品牌](cases/ai-brand-recommendation-thirty-buyer-prompts-citation-audit.md) — 作者称逐一查看三种AI对30个买家问题的推荐与引用，观察到问题解答、公开价格、受众专页、榜单和链接方式差异；未提供完整样本或因果验证。 **[其他 AI 逆向 · 待验证]**
 - [Saidox AI的五条Shorts工作流：从频道格式与播放分布推到Claude批量代码动画](cases/saidox-claude-five-shorts-reference-format-batch-workflow.md) — S1哥转述12月5日教程：从故事类频道播放分布研究可复用格式，Claude批量做五条代码动画，保留选题核查、人工审批和镜头纠错；未检查技能或成片。 **[其他 AI 逆向 · 待验证]**
@@ -3042,7 +3049,7 @@
 - [Inverse VFX：从描述与参考视频反推可执行特效树，而非只生成像素](cases/inverse-vfx-text-video-executable-effect-trees.md) — 论文提出语法约束LLM生成特效树，再由确定执行器编译到游戏引擎；摘要报告UE全部输出可编译渲染，但小模型仍明显落后前沿Agent。 **[其他 AI 逆向 · 分析测试]**
 - [以Anthropic发布片为参考：作者用rea-video拆解，再用代码制作两条品牌视频](cases/rea-video-anthropic-reference-two-brand-films.md) — 作者的分时教程列rea-video拆片、VIDEO.md、公司片与客户广告两版迭代，自称免费代码制作；未观看视频或核对生成片与参考片。 **[其他 AI 逆向 · 待验证]**
 - [先拆成功频道再选题：Claude从标题、浏览量与格式提取内容规律的转述](cases/claude-winning-channel-content-pattern-workflow.md) — 介绍称创作者先将已有高浏览频道接给Claude，分析标题、主题、格式和反复模式，再找空缺；没有命名频道、接入方式或实际增长结果。 **[其他 AI 逆向 · 待验证]**
-- [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
+- [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](cases/wirebench-real-world-black-box-app-agent-benchmark.md) — WiREBench以22协议／61子任务评测Agent黑箱逆向；12月8日补读论文区分主基准15美元／180分钟与批量扫描10美元／90分钟，63漏洞涉及56应用为研究者报告，未复现。 **[其他 AI 逆向 · 分析测试]**
 - [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**
 - [Colab T4上的binary_auditor.py：Yeadon称Qwen4生成ELF／Mach-O静态审计脚本](cases/yeadon-colab-qwen4-binary-auditor-generation.md) — 作者将生成二进制静态检查脚本作为Qwen4部署测试，报告1分33秒输出2897 token；未给脚本全文、真实样本执行或检测正确性。 **[其他 AI 逆向 · 待验证]**
 - [dartc的来由：shiweidu为缩小Dart转Node模块而AI辅助重建编译器](cases/shiweidu-dartc-ai-compiler-napi-rebuild.md) — 作者由napi加法例子6.2MiB出发，先改官方SDK裁剪，再做dartc；称历时两月并逐行审AI代码，没有可核对体积或语义回归结果。 **[其他 AI 逆向 · 进行中]**

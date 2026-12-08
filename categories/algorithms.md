@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [RUGME合约洋葱谜题：转述thechandog用Claude Mythos取得约102.5 ETH](../cases/rugme-claude-mythos-onion-puzzle-secondary-report.md) — 赏金题盘点称thechandog于12月5日用Claude Mythos拆开2023年RUGME合约的多层谜题；奖金已领取为帖文说法，未核合约、交易或解题记录。 **[其他 AI 逆向 · 待验证]**
+- [GSMG分层谜题研究：让AI复述已解层、整理否定路径，再提出下一跳假设](../cases/gsmg-ai-layered-bitcoin-puzzle-investigation.md) — 作者称正在跑GSMG，从14×14色格、网页和密码线索逐层分析；AI负责整理已知路径与假设，人本地验证，未报告解出终局或领到奖金。 **[其他 AI 逆向 · 进行中]**
+- [Ballet公开冷钱包题idea：让AI读卡面密文与格式，不承诺一键找到私钥](../cases/ballet-cold-wallet-ai-ocr-format-analysis-idea.md) — 同一赏金盘点建议对Ballet公开挑战卡面用AI做OCR与格式试探，称两张卡约2 BTC未解；只是具体idea，未报告尝试或有效解密。 **[其他 AI 逆向 · 待验证]**
+- [Flashloop短视频工作流：拆参考频道的钩子与角色，再交AI出点子和分镜](../cases/flashloop-reference-shorts-pattern-ai-storyboard-workflow.md) — S1哥译介Flashloop团队教程：整理3至5个参考频道各10条Shorts的可见格式，把模式交给Agent、ChatGPT或Claude扩写；没有频道实测或收入证据。 **[其他 AI 逆向 · 相关项目]**
+- [DECAP链上电路挑战：周报称人类与AI竞解锁定芯片，由链核对答案](../cases/decap-tapeout-human-ai-locked-circuit-challenges.md) — TapeOut生态周报介绍Maveriq_的DECAP，在DeWEB上组织人类与AI破解锁定芯片；称4颗已解、其中1颗由人完成，未核电路、提交或付款。 **[其他 AI 逆向 · 待验证]**
 - [把小黄鱼广告的感官与场景格式拆出来：作者准备制作自己的AI广告](../cases/yellow-croaker-ai-ad-format-reconstruction.md) — 作者观察面向美国的油炸小黄鱼YouTube广告，明确称正在逆向视频格式并制作自己的版本；感官、生活场景和优惠是分析重点，未展示成片或效果。 **[其他 AI 逆向 · 进行中]**
 - [30个买家问题追引用：作者对照ChatGPT、Perplexity与Gemini如何推荐品牌](../cases/ai-brand-recommendation-thirty-buyer-prompts-citation-audit.md) — 作者称逐一查看三种AI对30个买家问题的推荐与引用，观察到问题解答、公开价格、受众专页、榜单和链接方式差异；未提供完整样本或因果验证。 **[其他 AI 逆向 · 待验证]**
 - [Saidox AI的五条Shorts工作流：从频道格式与播放分布推到Claude批量代码动画](../cases/saidox-claude-five-shorts-reference-format-batch-workflow.md) — S1哥转述12月5日教程：从故事类频道播放分布研究可复用格式，Claude批量做五条代码动画，保留选题核查、人工审批和镜头纠错；未检查技能或成片。 **[其他 AI 逆向 · 待验证]**
@@ -18,7 +23,7 @@
 - [Inverse VFX：从描述与参考视频反推可执行特效树，而非只生成像素](../cases/inverse-vfx-text-video-executable-effect-trees.md) — 论文提出语法约束LLM生成特效树，再由确定执行器编译到游戏引擎；摘要报告UE全部输出可编译渲染，但小模型仍明显落后前沿Agent。 **[其他 AI 逆向 · 分析测试]**
 - [以Anthropic发布片为参考：作者用rea-video拆解，再用代码制作两条品牌视频](../cases/rea-video-anthropic-reference-two-brand-films.md) — 作者的分时教程列rea-video拆片、VIDEO.md、公司片与客户广告两版迭代，自称免费代码制作；未观看视频或核对生成片与参考片。 **[其他 AI 逆向 · 待验证]**
 - [先拆成功频道再选题：Claude从标题、浏览量与格式提取内容规律的转述](../cases/claude-winning-channel-content-pattern-workflow.md) — 介绍称创作者先将已有高浏览频道接给Claude，分析标题、主题、格式和反复模式，再找空缺；没有命名频道、接入方式或实际增长结果。 **[其他 AI 逆向 · 待验证]**
-- [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](../cases/wirebench-real-world-black-box-app-agent-benchmark.md) — 12月7日分享指向Maxwell等12月2日论文；摘要列22协议、61子任务，另报告228协议／628应用中确认63个协议漏洞，未在本合集核查任务、漏洞或重跑。 **[其他 AI 逆向 · 分析测试]**
+- [WiREBench：用移动应用私有网络加密协议评测Agent的黑箱逆向](../cases/wirebench-real-world-black-box-app-agent-benchmark.md) — WiREBench以22协议／61子任务评测Agent黑箱逆向；12月8日补读论文区分主基准15美元／180分钟与批量扫描10美元／90分钟，63漏洞涉及56应用为研究者报告，未复现。 **[其他 AI 逆向 · 分析测试]**
 - [给反编译模型搜集C函数：gl00m称约5000个仍远未进入训练](../cases/c-function-corpus-decompiler-model-training-project.md) — gl00m为训练反编译模型寻找约5000个C函数，借此感叹数据准备量；模型、配对方式与结果未给，尚未开始训练。 **[其他 AI 逆向 · 进行中]**
 - [Colab T4上的binary_auditor.py：Yeadon称Qwen4生成ELF／Mach-O静态审计脚本](../cases/yeadon-colab-qwen4-binary-auditor-generation.md) — 作者将生成二进制静态检查脚本作为Qwen4部署测试，报告1分33秒输出2897 token；未给脚本全文、真实样本执行或检测正确性。 **[其他 AI 逆向 · 待验证]**
 - [dartc的来由：shiweidu为缩小Dart转Node模块而AI辅助重建编译器](../cases/shiweidu-dartc-ai-compiler-napi-rebuild.md) — 作者由napi加法例子6.2MiB出发，先改官方SDK裁剪，再做dartc；称历时两月并逐行审AI代码，没有可核对体积或语义回归结果。 **[其他 AI 逆向 · 进行中]**

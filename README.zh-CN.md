@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3502 个案例与项目
+# 3509 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 8 日 11:37 · **最近维护：**2026 年 12 月 8 日 20:18 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 8 日 15:45 · **最近维护：**2026 年 12 月 8 日 20:36 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,18 +22,18 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复编译器、让二进制答案追到字节、保留合成器音色，也替换喷灌云模块。导出再快仍须核对正确性，MCP工具也有上下文成本。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复编译器、让二进制答案追到字节、让设备继续可用，也修复游戏引擎。协议评测还说明了预处理、预算和运行方差为何重要。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08`使用者报告；`2026-12-07`固定文档 — **Rust与分页MCP**把函数接回证据。项目报告**1600项回放1203项通过**；使用者称Python3.13六秒导出，也指出**22工具描述占75KB**。导出成功不等于语义正确，版本与配置口径不同；本合集未重跑。`分析测试`
 3. **[USB Blaster克隆：追溯CPLD来自哪里](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06`作者文章；`2026-12-07`转述 — Doug Brown让**Claude迭代Quartus设计**，首次差90个熔丝，再由人提供ixo-jtag背景。作者报告**两款克隆各30682熔丝全匹配**，不等于唯一原始源码或GPL判决。已读文章，未重跑对照。`分析测试`
 4. **[Oxo Synth2：让Synth1音色继续可用](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07`介绍；`2026-12-03`固定文档 — chab将现代插件重建归功**Claude辅助音频测绘，而非反编译**，支持.sy1导入。文档列**4270份参考录音**与跨平台格式，不证明所有音色声音完全一致。MIT代码不含名称与图标授权；已读文档，未运行音频对照。`进行中`
 5. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
-6. **[DC2000磁带：驱动器拒读，也能取出磁通](cases/dmitry-brant-dc2000-claude-flux-recovery.md)** · `2026-11-28`作者文章、`2026-11-29`更新；`2026-12-01`转述 — Dmitry Brant将**ROM分析与陌生磁通解码归功Claude**，用**5美元分析仪**配合磁头扫描。他报告完整恢复自己这批磁带，不是所有损坏带；只测Colorado250。已读文章，未运行脚本或接设备。`未独立核验`
+6. **[Oblivion Remastered：修引擎，再量实际效果](cases/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06`发布与固定文档；`2026-12-08`转述 — LTSharpe将**性能分析与逆向归功Claude Code**，人决定并逐版试玩。单次4K无帧生成录制报告**平均51→64 FPS、1%低帧18→46**；隐藏运行仍有长帧，可选项可能改变画面。已读文档，未运行。`未独立核验`
 7. **[IRIS Engine：恢复Beyond Good & Evil脚本](cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md)** · `2026-12-06`介绍；`2026-12-05`固定文档 — ka87将**后期脚本恢复归功agentic AI**，此前已有多年人工引擎逆向。项目报告64位Windows／Linux运行时，不是AI从零造引擎。**只支持GOG原版**；Beta可能崩溃，尚无手柄或按键重映射。已读文档，未运行游戏。`进行中`
 8. **[Xenogears PC：原始逻辑接上四平台](cases/xenogears-claude-native-port-report.md)** · `2026-12-07`介绍与固定文档 — EtherAura明确**Claude辅助原生代码**，沿用匹配反编译，报告**双碟从开局到字幕可玩**。Android、FreeBSD加入Linux／Windows，但安装启动不等于完整通关；25模块／100%主张未在本合集复核。须自备光盘镜像，未运行。`进行中`
-9. **[STITCH Rehost：让三星二进制库能做fuzz](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01`方法文章；`2026-12-03`团队报告 — **Ghidra、GPT-5、指令提升与人工修复**重建JPEG路径，交x86-64 ASan测试。项目报告**4059项输出一致、143个已知崩溃回放**，不是所有输入等价；143函数未触达。4零日尚未披露，文档计数有差异。已读方法，未重跑。`分析测试`
-10. **[Sayo O3C：三键、旋钮与纠正过的校验和](cases/storagebits-three-key-macropad-usb-rea-checksum.md)** · `2026-12-07`作者串与固定文档 — Francois Lesage用**WebHID抓取配usb-rea**，再将查表误判纠正为**16位校验和，116捕获帧吻合**。RAM改OLED和键位，接上Claude生成应用；压力遥测仍未解码。已读文档，未测硬件。`进行中`
+9. **[WiREBench：逆向移动应用网络加密](cases/wirebench-real-world-black-box-app-agent-benchmark.md)** · `2026-12-02 UTC`论文；`2026-12-08`转述 — **22协议、61子任务**串联二进制分析与动态插桩。主基准是**15美元／180分钟**，不是另批扫描的10美元／90分钟；Opus与Codex差异在运行方差内，标准任务有预处理。研究者报告早先扫描发现56应用63漏洞。已读论文相关段，未重跑。`分析测试`
+10. **[STITCH Rehost：让三星二进制库能做fuzz](cases/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01`方法文章；`2026-12-03`团队报告 — **Ghidra、GPT-5、指令提升与人工修复**重建JPEG路径，交x86-64 ASan测试。项目报告**4059项输出一致、143个已知崩溃回放**，不是所有输入等价；143函数未触达。4零日尚未披露，文档计数有差异。已读方法，未重跑。`分析测试`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **665** |
-| [硬件与设备互通](categories/hardware.md) | **899** |
+| [游戏与游戏保存](categories/games.md) | **666** |
+| [硬件与设备互通](categories/hardware.md) | **900** |
 | [应用与客户端](categories/apps.md) | **1427** |
-| [算法与功能重建](categories/algorithms.md) | **511** |
+| [算法与功能重建](categories/algorithms.md) | **516** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

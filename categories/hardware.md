@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [未具名旧专有设备改装：作者称Claude逆向后已运行定制Linux](../cases/unnamed-proprietary-device-claude-custom-linux-firmware.md) — 作者称前一天让Claude研究一台旧专有设备，建立定制Linux，现已运行自己想要的开源固件；未披露型号、代码或测试，不能与已知设备项目强行合并。 **[其他 AI 逆向 · 待验证]**
 - [SmartTune：从飞行日志反推动态特征，交给只读MCP解释调参差异](../cases/smarttune-flight-log-ai-system-identification.md) — 介绍帖称smarttune-cli让Agent从ArduPilot、Betaflight与PX4日志做PID、频谱和ARX系统辨识，按固件参数表给建议；不写飞控，未验证飞行效果。 **[其他 AI 逆向 · 相关项目]**
 - [Radio Foundry改版固件谱系：评论者推测洁净室逆向可能用了LLM](../cases/radio-foundry-derived-firmware-clean-room-llm-speculation.md) — 评论者称所见几乎所有无线电改版固件都起于Radio Foundry，并推测其洁净室逆向可能由LLM完成；没有固件清单、提交或AI归因证据。 **[未确认使用 REA · 待验证]**
 - [Samsung Galaxy待机联网调查：转述AI逆向后一夜观察400余连接](../cases/samsung-galaxy-ai-standby-network-investigation-report.md) — 分享者称有人用AI研究自己的Samsung Galaxy，待机一夜出现400余连接；手机型号、连接定义、抓包与分析视频内容未核验。 **[其他 AI 逆向 · 待验证]**

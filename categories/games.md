@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Populous 3原生重建进行中：spawn里的Crypt追踪函数并实时画出关系网](../cases/populous3-spawn-crypt-native-rebuild.md) — 作者称Savi与逆向Agent Crypt在spawn中追踪、反编译Populous 3 The Beginning，为原生重建准备函数图；约30秒做出的是可视化，不是游戏移植。 **[其他 AI 逆向 · 进行中]**
 - [Civil War Generals 2：作者称已逆向，正用Claude改善现代可玩性](../cases/civil-war-generals2-claude-modernization-report.md) — 作者把Civil War Generals 2列为已逆向的游戏之一，称正在用Claude让其更现代、可玩；没有源码、版本、功能变化或运行演示。 **[其他 AI 逆向 · 进行中]**
 - [Urban Assault：作者称已逆向，Claude辅助的现代化仍在进行](../cases/urban-assault-claude-modernization-report.md) — 同一作者另列Urban Assault，称已逆向并正用Claude改善可玩性；未披露与既有社区实现的关系或具体结果。 **[其他 AI 逆向 · 进行中]**
 - [童年冷门游戏放上网页：作者称Claude寻找、反编译并恢复可玩](../cases/claude-obscure-childhood-games-web-replay.md) — 作者称让Claude寻找并反编译一批童年冷门游戏，放到网站供自己重玩和朋友分享；游戏、网站与实现未公开。 **[其他 AI 逆向 · 待验证]**
@@ -522,7 +523,7 @@
 - [两份 NES ROM：用 AI 逆向来学习汇编的个人实验自述](../cases/nes-two-rom-ai-assembly-learning.md) — EnoughOfAllThat 把逆向两份 NES ROM 学汇编列为三个月 AI 用途之一；没有游戏名、模型或反汇编笔记。 **[其他 AI 逆向 · 待验证]**
 - [Oblivion 浏览器引擎：REA 笔记到 TypeScript／Three.js 的自述](../cases/oblivion-rea-threejs-browser-engine.md) — 作者称让 Claude 反编译《上古卷轴IV》并记笔记，再据此写浏览器引擎；需用户自有游戏资产，完整性未验证。 **[REA · 待验证]**
 - [青鬼：REA／KaniVolcano 分析后用自制引擎重现的作者介绍](../cases/ao-oni-rea-kanivolcano-recreation.md) — Otinpan 分享 AI Agent 分析《青鬼》并在自制引擎重现的文章；目前依据标题与作者帖子，未取得实现或测试。 **[REA · 待验证]**
-- [Oblivion Remastered Performance Fix：Claude 辅助引擎补丁与开发者基准转述](../cases/oblivion-remastered-claude-performance-fix.md) — 帖子转述约40项引擎补丁，称 Claude 参与逆向、编写与基准；4K 开帧生成测试从72到102 FPS，未独立核定。 **[其他 AI 逆向 · 待验证]**
+- [Oblivion Remastered Performance Fix：Claude 辅助引擎补丁与开发者基准转述](../cases/oblivion-remastered-claude-performance-fix.md) — LTSharpe文档明确Claude Code参与性能分析、逆向与修复，人决定并逐版试玩；2.0单机4K无帧生成测试报告平均51到64、1%低帧18到46，未独立复现。 **[其他 AI 逆向 · 待验证]**
 - [Helldivers：AI 反编译、跨服务 Mod 与银河战争服务器的移植 idea](../cases/helldivers-ai-mod-port-idea.md) — 读者认为可用 AI 反编译 Helldivers、用 Mod 移到其他服务，但明确银河战争服务器仍是问题；没有实际移植。 **[其他 AI 逆向 · 待验证]**
 - [Xbox Labs：探索游戏反编译、重编译与 AI 开发的团队转述](../cases/xbox-labs-ai-decompilation-report.md) — 帖子称微软成立 Xbox Labs 内部团队探索游戏反编译、重编译和 AI 辅助开发；未取得备忘录或具体游戏成果。 **[其他 AI 逆向 · 待验证]**
 - [Unreal 99：用 LLM 研究二进制并修改 AI 逻辑的请求](../cases/unreal99-llm-ai-logic-idea.md) — 读者询问能否合法用 LLM 反编译其所称 Unreal 99，以修改 AI 等基础行为；没有实施或完成报告。 **[其他 AI 逆向 · 待验证]**
