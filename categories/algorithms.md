@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [TrustMRR到Skillry拆解表：Karl转述Claude Code反推25门生意的需求与获客](../cases/trustmrr-claude-skillry-business-teardown-workflow.md) — Karl转述Claude Code分析TrustMRR的25个生意，以Skillry拆需求、报价与渠道；云端四分钟写两项到Excel并发Slack为自述，不是收入或可复制盈利验证。 **[其他 AI 逆向 · 待验证]**
+- [Pick／Study／Edit三Agent：解析双足机器人控制器权重的跨构型迁移转述](../cases/pick-study-edit-agents-biped-controller-weight-transfer.md) — VedaAI00转述多Agent定位、逆向与改写神经网络权重，再做Sim-to-Real验证以迁移双足控制器；研究名、模型、代码和指标未核，不采信零训练为实测。 **[其他 AI 逆向 · 待验证]**
+- [武侠宣传片从失败重拍：lapaaa用首尾帧和HyperFrames约束复刻，仍承认差距](../cases/wuxia-promo-hyperframes-constrained-video-reconstruction.md) — lapaaa称用一晚复刻AI武侠片，首版错眼、笑场、穿栏杆与汉字变形；改首尾帧、平地短镜，用HyperFrames控HUD和16张水墨卡，仍有明显差距。 **[其他 AI 逆向 · 进行中]**
+- [避世类视频能否拆解：冒险家向Gemini 4 Neon提出的视觉逆向idea](../cases/gemini-neon-secluded-life-video-breakdown-idea.md) — 冒险家问能否让Gemini 4 Neon逆向拆避世类视频；仅有内容类型与模型，没有参考片、提示或试跑，不声称已重建。 **[其他 AI 逆向 · 待验证]**
+- [17个图层不等于Live2D可直播：Nano Banana 3拆图与绑定阶段的边界讨论](../cases/nano-banana3-live2d-seventeen-layer-rigging-boundary.md) — symphonyice把Nano Banana 3拆层与Live2D绑定分阶段讨论，转述17层难以支撑直播；没有rig、模型或实测，不是AI已替代Live2D的证据。 **[其他 AI 逆向 · 待验证]**
 - [Ocean Facts示范：Claude从异常播放角度提选题，再存成有人工关卡的Skill](../cases/ocean-facts-claude-vidiq-outlier-angle-content-workflow.md) — S1哥转述AI Master教程，以vidIQ找至少两视频重复的异常播放角度，再让Claude研究、分镜与拼片；Ocean Facts为虚构示范，无播放或收入成果。 **[其他 AI 逆向 · 待验证]**
 - [从竞品互动、差评与广告反推市场：一套Claude持续情报工作流idea](../cases/claude-competitor-market-intelligence-workflow-idea.md) — 作者建议Traxy MCP接Claude筛互动意向，以差评提未满足需求、Meta广告拆hook与offer，再做渠道地图和持续监测；无具名客户或执行数据。 **[其他 AI 逆向 · 待验证]**
 - [迪士尼动画机制到大模型代码：多层相机与双骨骼反向动力学引出的idea](../cases/disney-animation-multiplane-ik-ai-code-reconstruction-idea.md) — 读者转述一位女性用代码研究迪士尼动画，提多层相机与双骨骼反向动力学，进而设想大模型生成同级动画；未确认原项目用AI、目标影片或质量。 **[其他 AI 逆向 · 待验证]**
@@ -16,7 +21,7 @@
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](../cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
 - [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](../cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**
 - [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](../cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
-- [海报截图拆回可编辑图层：Nano Banana 3背景补全与文字恢复的idea](../cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提出把海报截图交给Nano Banana 3，反拆背景、人物、商品及文字，补遮挡并恢复可编辑文字；未给实际文件或对照，不确认PSD源文件恢复。 **[其他 AI 逆向 · 待验证]**
+- [海报拆回图层：Nano Banana 3的重建idea与21次API测试自述](../cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提海报背景补全与可编辑文字idea；后续转译称3至6层，Stanley称21次API测试含四层拆图、Python验边和漂移检测。未读图层、脚本或对照，不确认PSD恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](../cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
 - [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](../cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](../cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**

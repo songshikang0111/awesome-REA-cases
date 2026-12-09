@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [双端弹窗定位：lightSky称Gemini Neon对比反编译逻辑并触发聊天取协议](../cases/gemini-neon-ios-android-popup-protocol-debugging.md) — lightSky称Gemini 4 Neon凭截图与一句描述，对比iOS/Android逻辑并抓弹窗协议，修两项线上问题；应用未具名、代码与修复未核。 **[其他 AI 逆向 · 待验证]**
+- [codex-ppt的图片到pptx：三水回复称有逆向能力，尚未证明文本可编辑](../cases/codex-ppt-image-to-pptx-reconstruction-report.md) — 三水介绍codex-ppt skill后，回复称除整页图幻灯片外还提供图片转pptx逆向；未读实现或输出，不推断能恢复文本框、图层与数值。 **[其他 AI 逆向 · 待验证]**
+- [ClickHouse不再年付168欧元：Javier称REA与Opus5.5自建Supabase风格数据库客户端](../cases/javier-rea-opus-clickhouse-supabase-style-db-client.md) — Javier Alarcón称REA skill和Opus5.5辅助自建ClickHouse客户端，采用Supabase界面并加Postgres、MySQL、SQLite、MongoDB；无代码或兼容测试，不是Beekeeper完整克隆。 **[REA · 待验证]**
 - [Icon Composer搬上网页：Claude辅助重建Liquid Glass图标编辑器的使用转述](../cases/claude-icon-composer-web-liquid-glass-rebuild.md) — 0xAzr介绍Claude辅助的非官方Icon Composer网页版，可调玻璃图层、导出PNG和.icon包；作者未在Xcode验包，本合集未看代码或测试。 **[其他 AI 逆向 · 待验证]**
 - [先循环配置Wine，再反编译：给Agent的Windows程序兼容idea](../cases/agent-wine-loop-windows-binary-decompile-fallback-idea.md) — 回复建议Agent先循环配置Wine，若仍不行再让模型反编译Windows二进制；未具名程序、目标系统或模型，也未报告运行。 **[其他 AI 逆向 · 待验证]**
 - [把Tinder变成MCP：让Agent摆脱Android界面的逆向接口idea](../cases/tinder-app-to-agent-mcp-server-idea.md) — 回复morluto的用户设想把Tinder等App逆向成MCP服务器，供Agent调用；没有接口、实现或测试，不能推断已自动化账号操作。 **[未确认使用 REA · 待验证]**

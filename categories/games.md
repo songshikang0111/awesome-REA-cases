@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Sonic 2的AI反编译视频转存：Coderot Woody指向Scott作品，方法与完成度未核](../cases/sonic2-scott-ai-decompile-video-reupload-report.md) — Coderot Woody重传两段视频，称是Scott的Sonic 2 AI反编译作品；没有模型、代码或测试，不确认原版逻辑恢复、可玩性或完成度。 **[其他 AI 逆向 · 待验证]**
+- [Rygar接上Atari STE：Djamé称ChatGPT与Claude辅助引擎重建，沿用Amiga先行逆向](../cases/rygar-atari-ste-chatgpt-claude-engine-rebuild.md) — Djamé称ChatGPT设计测试引擎、Claude接手修复，93次主要迭代与近300提示；明确沿用Amiga团队逆向及既有图形声音库，不是Agent从零独立完成。 **[其他 AI 逆向 · 进行中]**
+- [GRG防AI游戏复制：Bobopig发布代码层防护，录屏视觉防御仍是研究idea](../cases/bobopig-grg-ai-game-cloning-defense-project.md) — Bobopig称开源GRG阻止AI代码层逆向复制，回复区承认录屏重建是另一条路线，拟研究让AI看不清画面；未核代码或防护效果。 **[未确认使用 REA · 相关项目]**
 - [Samsung电视Xbox App搬到PC：用户建议Claude反编译串流客户端](../cases/samsung-tv-xbox-app-claude-pc-streaming-idea.md) — 用户称Samsung电视Xbox App可串流GTA 6，提议Claude下载反编译并移植至PC等平台；没有执行记录，游戏可用性、协议与授权均未核。 **[其他 AI 逆向 · 待验证]**
 - [Mizzurna动画生成异常短评：反编译未完成，Claude已开始制作动画](../cases/mizzurna-claude-animation-before-decompilation-report.md) — 回复者称Claude在Mizzurna反编译尚未完成时创建动画，形容结果令人不安；只见短评，未确定版本、作者分工或实际动画错误。 **[其他 AI 逆向 · 进行中]**
 - [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](../cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**

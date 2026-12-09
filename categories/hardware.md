@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [旧路由器接修好的打印机：Geek称Neon完成固件下载、刷写与设置测试](../cases/neon-old-router-printer-firmware-interoperability.md) — Geek先照YouTube人工修打印机，再接闲置旧路由器，称Neon一条龙处理固件与测试；未给型号、固件或日志，不声称AI修理硬件或逆向闭源固件。 **[其他 AI 逆向 · 待验证]**
 - [Home Assistant Voice PE本地全双工：作者称Codex做定制固件连接Sophon与Qwen](../cases/home-assistant-voice-pe-codex-local-full-duplex-firmware.md) — 作者称Codex为Home Assistant Voice PE制作定制固件，接本地Sophon-4B-Flash与Qwen4-35B-A3B，含HA、识别、记忆和浏览；无代码与实机验证。 **[其他 AI 逆向 · 待验证]**
 - [BaratiLab工程Skills：把草图与照片重建成CAD，并用专业程序校核](../cases/baratilab-mechanical-skills-sketch-cad-inverse-design.md) — 介绍帖与固定README给出33工程Skills、其中19源于论文；具体含草图/照片/视频帧转CAD、机械拆解与晶格逆向设计。只读文档，未运行仿真或制造。 **[其他 AI 逆向 · 相关项目]**
 - [旧骁龙865跑MoE：盘点转述Claude Code优化Vulkan内核的速度提升](../cases/snapdragon865-claude-vulkan-moe-kernel-report.md) — 硬件盘点称开发者用Claude Code优化骁龙865的Vulkan内核，让8B MoE GPU解码从1.83到20.9 tok/s；未给代码、配置或逆向路径，不认定新驱动已恢复。 **[其他 AI 逆向 · 待验证]**
