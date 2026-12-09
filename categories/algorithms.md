@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](../cases/rosetta-llm-decompiler-differential-execution-rl.md) — 研究摘要称Rosetta用四阶段强化学习把Ghidra伪代码改成C，同时检查行为与Crash Parity；85.37%及修复后90.48%是不同评测口径，未复跑。 **[其他 AI 逆向 · 分析测试]**
+- [参考视频到3D合成Skill：作者用Agent串起Blender、抠图与道路跟踪](../cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md) — 作者称研究KhimairaStudio参考帖后，用Agent与开源无头工具添加3D特效；道路平面跟踪比Depth Anything更合适，48小时内改完并封装Skill，未看成片或项目。 **[其他 AI 逆向 · 待验证]**
+- [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](../cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
+- [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](../cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**
 - [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](../cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
 - [海报截图拆回可编辑图层：Nano Banana 3背景补全与文字恢复的idea](../cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提出把海报截图交给Nano Banana 3，反拆背景、人物、商品及文字，补遮挡并恢复可编辑文字；未给实际文件或对照，不确认PSD源文件恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](../cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**

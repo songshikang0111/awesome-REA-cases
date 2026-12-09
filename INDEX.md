@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3547 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3557 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（670）
-- [硬件与设备互通](categories/hardware.md)（906）
-- [应用与客户端](categories/apps.md)（1443）
-- [算法与功能重建](categories/algorithms.md)（528）
+- [游戏与游戏保存](categories/games.md)（671）
+- [硬件与设备互通](categories/hardware.md)（909）
+- [应用与客户端](categories/apps.md)（1445）
+- [算法与功能重建](categories/algorithms.md)（532）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Mizzurna动画生成异常短评：反编译未完成，Claude已开始制作动画](cases/mizzurna-claude-animation-before-decompilation-report.md) — 回复者称Claude在Mizzurna反编译尚未完成时创建动画，形容结果令人不安；只见短评，未确定版本、作者分工或实际动画错误。 **[其他 AI 逆向 · 进行中]**
 - [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**
 - [Game Release Guard：用AI Skill与本地MCP审计五引擎游戏的逆向暴露面](cases/game-release-guard-ai-five-engine-exposure-audit.md) — 候选介绍grg v0.8.2；固定v0.8.5文档给五引擎AI审计与加固流程，报告Unity／Cocos／Godot结果，但UE真实打包未验证，GameMaker部分仅合成测试。 **[其他 AI 逆向 · 相关项目]**
 - [Doodle Jump clean-room重建推广：50输入对照从49到50通过的未核报告](cases/doodle-jump-opus-rea-fifty-input-clean-room-report.md) — 推广帖称Opus 5.5一晚重建Doodle Jump，REA分离观察、推断、规格与实现，50输入最终全匹配；无代码或测试记录，不视为独立核验。 **[REA · 待验证]**
@@ -699,6 +700,9 @@
 
 ### 硬件与设备互通
 
+- [BaratiLab工程Skills：把草图与照片重建成CAD，并用专业程序校核](cases/baratilab-mechanical-skills-sketch-cad-inverse-design.md) — 介绍帖与固定README给出33工程Skills、其中19源于论文；具体含草图/照片/视频帧转CAD、机械拆解与晶格逆向设计。只读文档，未运行仿真或制造。 **[其他 AI 逆向 · 相关项目]**
+- [旧骁龙865跑MoE：盘点转述Claude Code优化Vulkan内核的速度提升](cases/snapdragon865-claude-vulkan-moe-kernel-report.md) — 硬件盘点称开发者用Claude Code优化骁龙865的Vulkan内核，让8B MoE GPU解码从1.83到20.9 tok/s；未给代码、配置或逆向路径，不认定新驱动已恢复。 **[其他 AI 逆向 · 待验证]**
+- [旅行路由器固件安全演示：转述称Brockman让GPT取固件、找漏洞并修补](cases/brockman-travel-router-gpt-cyber-firmware-report.md) — 候选转述12月8日Brockman演讲，称模型无线连接其旅行路由器、无认证获取固件并找洞修补；未核演讲、设备或补丁，不认定扫描服务已经上线。 **[其他 AI 逆向 · 待验证]**
 - [重写旧机器人固件：Marc Andreessen引语称Claude接手处理故障](cases/andreessen-claude-unitary-robot-firmware-report.md) — 帖子引用Andreessen称有人让Claude进入unitary robot并重写固件，遇问题继续改；无具名操作者、型号或测试，不将unitary自行改成品牌名。 **[其他 AI 逆向 · 待验证]**
 - [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
 - [照片往返修音频放大器：用户称Claude帮自己完成维修](cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**
@@ -1608,7 +1612,9 @@
 
 ### 应用与客户端
 
-- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham Saboo称在Antigravity用REA与Gemini 4 Neon重做OpenAI capture插件，数小时后开源供其他coding agent使用；未核源码或功能等价。 **[REA · 待验证]**
+- [自有App上线前只给APK：让Claude检查反编译暴露与签名安全的idea](cases/own-apk-claude-release-exposure-signature-audit-idea.md) — 用户拟保留自有App源码与APK，另开会话只给Claude看APK，研究能恢复哪些内容及签名风险；是在询问方案与拒答边界，未报告执行。 **[其他 AI 逆向 · 待验证]**
+- [自制Ghidra逆向RLM harness：多Agent与动态模型切换仍在试验](cases/ghidra-diy-rlm-dynamic-model-reversing-harness.md) — 作者称继续试验自主、自改进的Ghidra逆向RLM脚手架，采用多Agent与动态切模，主要用abliterated GLM-5.3及DeepSeek v4.1 Flash；未给样本或性能。 **[其他 AI 逆向 · 进行中]**
+- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture供其他Agent使用；新源码阅读转述补Node22、隐私脱敏、JSON剪辑与107测试，未在本合集读代码或复跑。 **[REA · 待验证]**
 - [Antigravity给自己打补丁：Dall称七Agent拆2.39.0并并行升级工具](cases/dall-antigravity239-rea-seven-agent-patching.md) — Dall报告Antigravity与REA 7.0.0分工研究234MB language_server和app.asar，修更新防护／Doctor并做13旗标开关；未读工具源码或验证隐藏服务。 **[REA · 进行中]**
 - [NemesIIS：Codex分析Exchange与SharePoint二进制，区分认证前提并测试临时防护](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI与Searchlight报告Codex／Daybreak辅助发现并追踪.NET逻辑缺陷；受控自有系统上Exchange无需登录、SharePoint需编辑站点权限，不能外推所有版本。 **[其他 AI 逆向 · 分析测试]**
 - [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
@@ -1965,7 +1971,7 @@
 - [RhinoAI：让Claude／Codex研究已有几何并编辑Grasshopper定义的转述](cases/rhinoai-mcp-existing-geometry-grasshopper-report.md) — Marko称RhinoAI通过MCP让Agent操作几何、插件与Grasshopper图，演示含草图到参数模型和已有几何逆向；未核发布版本或几何准确率。 **[其他 AI 逆向 · 相关项目]**
 - [人在园艺，Claude做反编译：Markov的低细节进行中自述](cases/markov-claude-decompilation-optimization-gardening-report.md) — Markov说当天自己园艺时让Claude Code做反编译和优化；未指明软件、结果或测试，不与其他项目合并。 **[其他 AI 逆向 · 进行中]**
 - [三层视差动态壁纸：Claude提示重建Android倾斜效果，而非APK破解](cases/android-parallax-wallpaper-claude-behavior-recreation-idea.md) — 帖子给Claude写Kotlin WallpaperService的具体提示，三图层按倾斜反向移动、低通平滑与呼吸光效；只是公开API的行为复建方向，未展示运行。 **[其他 AI 逆向 · 待验证]**
-- [CLI-Anything：从源码生成Agent命令行层，补充运行与遥测边界](cases/cli-anything-source-analysis-agent-cli-pipeline.md) — HKUDS CLI-Anything用AI分析源码、为真实后端造CLI；新介绍转述约79个registry CLI与30套harness的2464项测试，保留源码、模型、refine与本机执行风险。 **[其他 AI 逆向 · 相关项目]**
+- [CLI-Anything：从源码生成Agent命令行层，补充运行与遥测边界](cases/cli-anything-source-analysis-agent-cli-pipeline.md) — HKUDS CLI-Anything用AI读源码生成真实软件CLI；12月9日转述强调任务完成率benchmark尚在路线图，测试通过数不能替代Agent任务胜率，并补Windows cygpath边界。 **[其他 AI 逆向 · 相关项目]**
 - [六种Ghidra MCP比较：whyamas按连接、安装与许可选择Agent入口](cases/six-ghidra-mcp-servers-comparison-guide.md) — whyamas称比较六种Ghidra MCP服务，建议GhidraMCP快速接Claude Code、pyghidra-mcp或ReVa做无头分析、REA处理非原生目标；未读完整对照文或安装验证。 **[未确认使用 REA · 相关项目]**
 - [Bridge Anything：用REA映射无API旧软件的数据，再做REST／MCP／CLI桥接](cases/bridge-anything-rea-legacy-data-adapters.md) — Viho.AI介绍Artesiana的bridge-anything技能：授权安装副本上找数据、单次操作差分并对照界面，再建薄适配层；公开README支持流程设计，未验证实际客户桥接。 **[REA · 相关项目]**
 - [DeepSeek Flash绕圈四小时：梦报告逆向仍需人工纠偏](cases/deepseek-flash-four-hour-reversing-loop-report.md) — 梦称DeepSeek Flash逆向时绕圈四小时，随后自己纠偏；没有给目标名或纠偏后成功结果，保留受阻实验。 **[其他 AI 逆向 · 分析测试]**
@@ -3054,6 +3060,10 @@
 
 ### 算法与功能重建
 
+- [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](cases/rosetta-llm-decompiler-differential-execution-rl.md) — 研究摘要称Rosetta用四阶段强化学习把Ghidra伪代码改成C，同时检查行为与Crash Parity；85.37%及修复后90.48%是不同评测口径，未复跑。 **[其他 AI 逆向 · 分析测试]**
+- [参考视频到3D合成Skill：作者用Agent串起Blender、抠图与道路跟踪](cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md) — 作者称研究KhimairaStudio参考帖后，用Agent与开源无头工具添加3D特效；道路平面跟踪比Depth Anything更合适，48小时内改完并封装Skill，未看成片或项目。 **[其他 AI 逆向 · 待验证]**
+- [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
+- [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**
 - [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
 - [海报截图拆回可编辑图层：Nano Banana 3背景补全与文字恢复的idea](cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提出把海报截图交给Nano Banana 3，反拆背景、人物、商品及文字，补遮挡并恢复可编辑文字；未给实际文件或对照，不确认PSD源文件恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**

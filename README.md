@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3547 cases & projects
+# 3557 cases & projects
 
-**Latest case source update:** December 9, 2026, 07:45 · **Last maintained:** December 9, 2026, 08:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 9, 2026, 11:54 · **Last maintained:** December 9, 2026, 12:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and distinguish security exposure across products. Inspectable methods and bounded results matter more than sweeping claims. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and reconstruct a visual workflow from a reference. Concrete methods and bounded results matter more than sweeping claims. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08` user report; `2026-12-07` pinned docs — **Rust and paged MCP** connect functions to evidence. The project reports **1,203/1,600 replay passes**; a user reports six-second Python 3.13 exports but **75 KB for 22 tool descriptions**. Export success is not semantic correctness; versions and settings differ. Not rerun here. `Analysis test`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[IRIS Engine: recover Beyond Good & Evil's scripts](cases/en/iris-engine-beyond-good-evil-ai-script-reconstruction.md)** · `2026-12-06` report; `2026-12-05` pinned docs — ka87 credits **agentic AI for later script recovery**, after years of manual engine reversing. The project reports a 64-bit Windows/Linux runtime, not an AI-built engine from scratch. **Original GOG edition only**; beta crashes, no gamepad or remapping. Docs read, game not run here. `In progress`
 8. **[Xenogears PC: original logic on four platforms](cases/en/xenogears-claude-native-port-report.md)** · `2026-12-07` report and pinned docs — EtherAura credits **Claude-assisted native code** over matching decompilation and reports **both discs playable to the credits**. Android and FreeBSD join Linux/Windows, but install/launch tests are not full playthroughs; the 25-module/100% claim was not rechecked here. Own disc images required. Not run here. `In progress`
 9. **[NemesIIS: one shared flaw, different access requirements](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08` researcher and OpenAI articles; `2026-12-09` report — **Codex analyzes Exchange and SharePoint binaries**, then the team checks its own systems: the tested Exchange needed no login; SharePoint required site-editing permission. Codex also helped test temporary protections. Not a complete version matrix or a reproduction here; detailed exploit research remains withheld. `Analysis test`
-10. **[WiREBench: reverse mobile network cryptography](cases/en/wirebench-real-world-black-box-app-agent-benchmark.md)** · `2026-12-02 UTC` paper; `2026-12-08` report — **22 protocols and 61 subtasks** connect binary analysis with dynamic instrumentation. The main benchmark uses **$15/180 minutes**, not the separate scan's $10/90 minutes; Opus/Codex score differences are within run variance and standard tasks have preprocessing. Researchers report 63 flaws across 56 apps from an earlier scan. Paper sections read, not rerun. `Analysis test`
+10. **[Reference video to a reusable 3D-effects workflow](cases/en/khimaira-reference-video-agent-headless-3d-vfx-workflow.md)** · `2026-12-09` author report — An agent-assisted rebuild of a KhimairaStudio reference connects **Blender, background masks and camera tracking**. For this shot, a simple road plane replaced an overcomplicated Depth Anything attempt. The author reports edits in **under 48 hours**, not professional-grade VFX; video and skill code were not inspected here. `Unverified here`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **670** |
-| [Hardware & interoperability](categories/en/hardware.md) | **906** |
-| [Applications & clients](categories/en/apps.md) | **1443** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **528** |
+| [Games & preservation](categories/en/games.md) | **671** |
+| [Hardware & interoperability](categories/en/hardware.md) | **909** |
+| [Applications & clients](categories/en/apps.md) | **1445** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **532** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

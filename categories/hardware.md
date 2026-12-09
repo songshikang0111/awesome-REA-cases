@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [BaratiLab工程Skills：把草图与照片重建成CAD，并用专业程序校核](../cases/baratilab-mechanical-skills-sketch-cad-inverse-design.md) — 介绍帖与固定README给出33工程Skills、其中19源于论文；具体含草图/照片/视频帧转CAD、机械拆解与晶格逆向设计。只读文档，未运行仿真或制造。 **[其他 AI 逆向 · 相关项目]**
+- [旧骁龙865跑MoE：盘点转述Claude Code优化Vulkan内核的速度提升](../cases/snapdragon865-claude-vulkan-moe-kernel-report.md) — 硬件盘点称开发者用Claude Code优化骁龙865的Vulkan内核，让8B MoE GPU解码从1.83到20.9 tok/s；未给代码、配置或逆向路径，不认定新驱动已恢复。 **[其他 AI 逆向 · 待验证]**
+- [旅行路由器固件安全演示：转述称Brockman让GPT取固件、找漏洞并修补](../cases/brockman-travel-router-gpt-cyber-firmware-report.md) — 候选转述12月8日Brockman演讲，称模型无线连接其旅行路由器、无认证获取固件并找洞修补；未核演讲、设备或补丁，不认定扫描服务已经上线。 **[其他 AI 逆向 · 待验证]**
 - [重写旧机器人固件：Marc Andreessen引语称Claude接手处理故障](../cases/andreessen-claude-unitary-robot-firmware-report.md) — 帖子引用Andreessen称有人让Claude进入unitary robot并重写固件，遇问题继续改；无具名操作者、型号或测试，不将unitary自行改成品牌名。 **[其他 AI 逆向 · 待验证]**
 - [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](../cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
 - [照片往返修音频放大器：用户称Claude帮自己完成维修](../cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**

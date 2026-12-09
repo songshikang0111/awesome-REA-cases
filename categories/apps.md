@@ -2,7 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
-- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](../cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham Saboo称在Antigravity用REA与Gemini 4 Neon重做OpenAI capture插件，数小时后开源供其他coding agent使用；未核源码或功能等价。 **[REA · 待验证]**
+- [自有App上线前只给APK：让Claude检查反编译暴露与签名安全的idea](../cases/own-apk-claude-release-exposure-signature-audit-idea.md) — 用户拟保留自有App源码与APK，另开会话只给Claude看APK，研究能恢复哪些内容及签名风险；是在询问方案与拒答边界，未报告执行。 **[其他 AI 逆向 · 待验证]**
+- [自制Ghidra逆向RLM harness：多Agent与动态模型切换仍在试验](../cases/ghidra-diy-rlm-dynamic-model-reversing-harness.md) — 作者称继续试验自主、自改进的Ghidra逆向RLM脚手架，采用多Agent与动态切模，主要用abliterated GLM-5.3及DeepSeek v4.1 Flash；未给样本或性能。 **[其他 AI 逆向 · 进行中]**
+- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](../cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture供其他Agent使用；新源码阅读转述补Node22、隐私脱敏、JSON剪辑与107测试，未在本合集读代码或复跑。 **[REA · 待验证]**
 - [Antigravity给自己打补丁：Dall称七Agent拆2.39.0并并行升级工具](../cases/dall-antigravity239-rea-seven-agent-patching.md) — Dall报告Antigravity与REA 7.0.0分工研究234MB language_server和app.asar，修更新防护／Doctor并做13旗标开关；未读工具源码或验证隐藏服务。 **[REA · 进行中]**
 - [NemesIIS：Codex分析Exchange与SharePoint二进制，区分认证前提并测试临时防护](../cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI与Searchlight报告Codex／Daybreak辅助发现并追踪.NET逻辑缺陷；受控自有系统上Exchange无需登录、SharePoint需编辑站点权限，不能外推所有版本。 **[其他 AI 逆向 · 分析测试]**
 - [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](../cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
@@ -359,7 +361,7 @@
 - [RhinoAI：让Claude／Codex研究已有几何并编辑Grasshopper定义的转述](../cases/rhinoai-mcp-existing-geometry-grasshopper-report.md) — Marko称RhinoAI通过MCP让Agent操作几何、插件与Grasshopper图，演示含草图到参数模型和已有几何逆向；未核发布版本或几何准确率。 **[其他 AI 逆向 · 相关项目]**
 - [人在园艺，Claude做反编译：Markov的低细节进行中自述](../cases/markov-claude-decompilation-optimization-gardening-report.md) — Markov说当天自己园艺时让Claude Code做反编译和优化；未指明软件、结果或测试，不与其他项目合并。 **[其他 AI 逆向 · 进行中]**
 - [三层视差动态壁纸：Claude提示重建Android倾斜效果，而非APK破解](../cases/android-parallax-wallpaper-claude-behavior-recreation-idea.md) — 帖子给Claude写Kotlin WallpaperService的具体提示，三图层按倾斜反向移动、低通平滑与呼吸光效；只是公开API的行为复建方向，未展示运行。 **[其他 AI 逆向 · 待验证]**
-- [CLI-Anything：从源码生成Agent命令行层，补充运行与遥测边界](../cases/cli-anything-source-analysis-agent-cli-pipeline.md) — HKUDS CLI-Anything用AI分析源码、为真实后端造CLI；新介绍转述约79个registry CLI与30套harness的2464项测试，保留源码、模型、refine与本机执行风险。 **[其他 AI 逆向 · 相关项目]**
+- [CLI-Anything：从源码生成Agent命令行层，补充运行与遥测边界](../cases/cli-anything-source-analysis-agent-cli-pipeline.md) — HKUDS CLI-Anything用AI读源码生成真实软件CLI；12月9日转述强调任务完成率benchmark尚在路线图，测试通过数不能替代Agent任务胜率，并补Windows cygpath边界。 **[其他 AI 逆向 · 相关项目]**
 - [六种Ghidra MCP比较：whyamas按连接、安装与许可选择Agent入口](../cases/six-ghidra-mcp-servers-comparison-guide.md) — whyamas称比较六种Ghidra MCP服务，建议GhidraMCP快速接Claude Code、pyghidra-mcp或ReVa做无头分析、REA处理非原生目标；未读完整对照文或安装验证。 **[未确认使用 REA · 相关项目]**
 - [Bridge Anything：用REA映射无API旧软件的数据，再做REST／MCP／CLI桥接](../cases/bridge-anything-rea-legacy-data-adapters.md) — Viho.AI介绍Artesiana的bridge-anything技能：授权安装副本上找数据、单次操作差分并对照界面，再建薄适配层；公开README支持流程设计，未验证实际客户桥接。 **[REA · 相关项目]**
 - [DeepSeek Flash绕圈四小时：梦报告逆向仍需人工纠偏](../cases/deepseek-flash-four-hour-reversing-loop-report.md) — 梦称DeepSeek Flash逆向时绕圈四小时，随后自己纠偏；没有给目标名或纠偏后成功结果，保留受阻实验。 **[其他 AI 逆向 · 分析测试]**

@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3547 个案例与项目
+# 3557 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 9 日 07:45 · **最近维护：**2026 年 12 月 9 日 08:13 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 9 日 11:54 · **最近维护：**2026 年 12 月 9 日 12:13 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复旧程序、让答案追到字节、让设备继续可用，也分清不同产品的安全暴露。比起笼统的成功宣言，更看重可追溯的方法与有边界的结果。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复旧程序、让答案追到字节、让设备继续可用，也从参考成片反推制作流程。比起笼统的成功宣言，更看重具体方法与有边界的结果。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08`使用者报告；`2026-12-07`固定文档 — **Rust与分页MCP**把函数接回证据。项目报告**1600项回放1203项通过**；使用者称Python3.13六秒导出，也指出**22工具描述占75KB**。导出成功不等于语义正确，版本与配置口径不同；本合集未重跑。`分析测试`
@@ -33,7 +33,7 @@
 7. **[IRIS Engine：恢复Beyond Good & Evil脚本](cases/iris-engine-beyond-good-evil-ai-script-reconstruction.md)** · `2026-12-06`介绍；`2026-12-05`固定文档 — ka87将**后期脚本恢复归功agentic AI**，此前已有多年人工引擎逆向。项目报告64位Windows／Linux运行时，不是AI从零造引擎。**只支持GOG原版**；Beta可能崩溃，尚无手柄或按键重映射。已读文档，未运行游戏。`进行中`
 8. **[Xenogears PC：原始逻辑接上四平台](cases/xenogears-claude-native-port-report.md)** · `2026-12-07`介绍与固定文档 — EtherAura明确**Claude辅助原生代码**，沿用匹配反编译，报告**双碟从开局到字幕可玩**。Android、FreeBSD加入Linux／Windows，但安装启动不等于完整通关；25模块／100%主张未在本合集复核。须自备光盘镜像，未运行。`进行中`
 9. **[NemesIIS：同一缺陷，不同认证前提](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08`研究者与OpenAI文章；`2026-12-09`转述 — **Codex分析Exchange与SharePoint二进制**，团队再在自有系统验证：测试的Exchange无需登录，SharePoint需编辑站点权限。Codex也辅助测试临时防护。不是完整版本矩阵或本合集复现；详细利用研究仍暂缓公开。`分析测试`
-10. **[WiREBench：逆向移动应用网络加密](cases/wirebench-real-world-black-box-app-agent-benchmark.md)** · `2026-12-02 UTC`论文；`2026-12-08`转述 — **22协议、61子任务**串联二进制分析与动态插桩。主基准是**15美元／180分钟**，不是另批扫描的10美元／90分钟；Opus与Codex差异在运行方差内，标准任务有预处理。研究者报告早先扫描发现56应用63漏洞。已读论文相关段，未重跑。`分析测试`
+10. **[参考视频到可复用3D特效流程](cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md)** · `2026-12-09`作者报告 — 从KhimairaStudio参考帖反推制作方法，用Agent串起**Blender、背景蒙版与相机跟踪**。这段镜头中，简单道路平面替代了过度复杂的Depth Anything尝试。作者称**48小时内改完**，坦言不是专业级VFX；本合集未看成片或Skill代码。`未独立核验`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **670** |
-| [硬件与设备互通](categories/hardware.md) | **906** |
-| [应用与客户端](categories/apps.md) | **1443** |
-| [算法与功能重建](categories/algorithms.md) | **528** |
+| [游戏与游戏保存](categories/games.md) | **671** |
+| [硬件与设备互通](categories/hardware.md) | **909** |
+| [应用与客户端](categories/apps.md) | **1445** |
+| [算法与功能重建](categories/algorithms.md) | **532** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
