@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Icon Composer搬上网页：Claude辅助重建Liquid Glass图标编辑器的使用转述](../cases/claude-icon-composer-web-liquid-glass-rebuild.md) — 0xAzr介绍Claude辅助的非官方Icon Composer网页版，可调玻璃图层、导出PNG和.icon包；作者未在Xcode验包，本合集未看代码或测试。 **[其他 AI 逆向 · 待验证]**
+- [先循环配置Wine，再反编译：给Agent的Windows程序兼容idea](../cases/agent-wine-loop-windows-binary-decompile-fallback-idea.md) — 回复建议Agent先循环配置Wine，若仍不行再让模型反编译Windows二进制；未具名程序、目标系统或模型，也未报告运行。 **[其他 AI 逆向 · 待验证]**
+- [把Tinder变成MCP：让Agent摆脱Android界面的逆向接口idea](../cases/tinder-app-to-agent-mcp-server-idea.md) — 回复morluto的用户设想把Tinder等App逆向成MCP服务器，供Agent调用；没有接口、实现或测试，不能推断已自动化账号操作。 **[未确认使用 REA · 待验证]**
+- [Bioanalyzer文件到查看器：Jonas Kubilius称Claude逆向微流控数据格式](../cases/bioanalyzer-claude-file-format-viewer.md) — Jonas Kubilius称Bioanalyzer数据精度高但分析软件难用，让Claude逆向其文件格式并制作viewer；未读代码或样本，未核数值、单位和仪器兼容。 **[其他 AI 逆向 · 待验证]**
+- [现用剪辑软件变内部工具：团队称AI逆向改协作流程，一天实现七八成需求](../cases/team-video-editor-ai-management-platform-rebuild.md) — 团队作者称逆向正在用的外部剪辑软件，以vibe coding改界面与功能并接AI管理中台，一天达到所需70%至80%；不是功能覆盖或质量测试。 **[其他 AI 逆向 · 进行中]**
 - [自有App上线前只给APK：让Claude检查反编译暴露与签名安全的idea](../cases/own-apk-claude-release-exposure-signature-audit-idea.md) — 用户拟保留自有App源码与APK，另开会话只给Claude看APK，研究能恢复哪些内容及签名风险；是在询问方案与拒答边界，未报告执行。 **[其他 AI 逆向 · 待验证]**
 - [自制Ghidra逆向RLM harness：多Agent与动态模型切换仍在试验](../cases/ghidra-diy-rlm-dynamic-model-reversing-harness.md) — 作者称继续试验自主、自改进的Ghidra逆向RLM脚手架，采用多Agent与动态切模，主要用abliterated GLM-5.3及DeepSeek v4.1 Flash；未给样本或性能。 **[其他 AI 逆向 · 进行中]**
 - [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](../cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture供其他Agent使用；新源码阅读转述补Node22、隐私脱敏、JSON剪辑与107测试，未在本合集读代码或复跑。 **[REA · 待验证]**

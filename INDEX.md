@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3557 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3573 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（671）
-- [硬件与设备互通](categories/hardware.md)（909）
-- [应用与客户端](categories/apps.md)（1445）
-- [算法与功能重建](categories/algorithms.md)（532）
+- [游戏与游戏保存](categories/games.md)（672）
+- [硬件与设备互通](categories/hardware.md)（910）
+- [应用与客户端](categories/apps.md)（1450）
+- [算法与功能重建](categories/algorithms.md)（541）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Samsung电视Xbox App搬到PC：用户建议Claude反编译串流客户端](cases/samsung-tv-xbox-app-claude-pc-streaming-idea.md) — 用户称Samsung电视Xbox App可串流GTA 6，提议Claude下载反编译并移植至PC等平台；没有执行记录，游戏可用性、协议与授权均未核。 **[其他 AI 逆向 · 待验证]**
 - [Mizzurna动画生成异常短评：反编译未完成，Claude已开始制作动画](cases/mizzurna-claude-animation-before-decompilation-report.md) — 回复者称Claude在Mizzurna反编译尚未完成时创建动画，形容结果令人不安；只见短评，未确定版本、作者分工或实际动画错误。 **[其他 AI 逆向 · 进行中]**
 - [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**
 - [Game Release Guard：用AI Skill与本地MCP审计五引擎游戏的逆向暴露面](cases/game-release-guard-ai-five-engine-exposure-audit.md) — 候选介绍grg v0.8.2；固定v0.8.5文档给五引擎AI审计与加固流程，报告Unity／Cocos／Godot结果，但UE真实打包未验证，GameMaker部分仅合成测试。 **[其他 AI 逆向 · 相关项目]**
@@ -700,9 +701,10 @@
 
 ### 硬件与设备互通
 
+- [Home Assistant Voice PE本地全双工：作者称Codex做定制固件连接Sophon与Qwen](cases/home-assistant-voice-pe-codex-local-full-duplex-firmware.md) — 作者称Codex为Home Assistant Voice PE制作定制固件，接本地Sophon-4B-Flash与Qwen4-35B-A3B，含HA、识别、记忆和浏览；无代码与实机验证。 **[其他 AI 逆向 · 待验证]**
 - [BaratiLab工程Skills：把草图与照片重建成CAD，并用专业程序校核](cases/baratilab-mechanical-skills-sketch-cad-inverse-design.md) — 介绍帖与固定README给出33工程Skills、其中19源于论文；具体含草图/照片/视频帧转CAD、机械拆解与晶格逆向设计。只读文档，未运行仿真或制造。 **[其他 AI 逆向 · 相关项目]**
 - [旧骁龙865跑MoE：盘点转述Claude Code优化Vulkan内核的速度提升](cases/snapdragon865-claude-vulkan-moe-kernel-report.md) — 硬件盘点称开发者用Claude Code优化骁龙865的Vulkan内核，让8B MoE GPU解码从1.83到20.9 tok/s；未给代码、配置或逆向路径，不认定新驱动已恢复。 **[其他 AI 逆向 · 待验证]**
-- [旅行路由器固件安全演示：转述称Brockman让GPT取固件、找漏洞并修补](cases/brockman-travel-router-gpt-cyber-firmware-report.md) — 候选转述12月8日Brockman演讲，称模型无线连接其旅行路由器、无认证获取固件并找洞修补；未核演讲、设备或补丁，不认定扫描服务已经上线。 **[其他 AI 逆向 · 待验证]**
+- [旅行路由器固件安全演示：转述称Brockman让GPT取固件、找漏洞并修补](cases/brockman-travel-router-gpt-cyber-firmware-report.md) — 两则转述称12月8日Brockman演示GPT研究旅行路由器固件；新帖称数小时内无密码取root并回写补丁，均未核演讲、设备或diff，扫描服务仍是计划。 **[其他 AI 逆向 · 待验证]**
 - [重写旧机器人固件：Marc Andreessen引语称Claude接手处理故障](cases/andreessen-claude-unitary-robot-firmware-report.md) — 帖子引用Andreessen称有人让Claude进入unitary robot并重写固件，遇问题继续改；无具名操作者、型号或测试，不将unitary自行改成品牌名。 **[其他 AI 逆向 · 待验证]**
 - [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
 - [照片往返修音频放大器：用户称Claude帮自己完成维修](cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**
@@ -1612,6 +1614,11 @@
 
 ### 应用与客户端
 
+- [Icon Composer搬上网页：Claude辅助重建Liquid Glass图标编辑器的使用转述](cases/claude-icon-composer-web-liquid-glass-rebuild.md) — 0xAzr介绍Claude辅助的非官方Icon Composer网页版，可调玻璃图层、导出PNG和.icon包；作者未在Xcode验包，本合集未看代码或测试。 **[其他 AI 逆向 · 待验证]**
+- [先循环配置Wine，再反编译：给Agent的Windows程序兼容idea](cases/agent-wine-loop-windows-binary-decompile-fallback-idea.md) — 回复建议Agent先循环配置Wine，若仍不行再让模型反编译Windows二进制；未具名程序、目标系统或模型，也未报告运行。 **[其他 AI 逆向 · 待验证]**
+- [把Tinder变成MCP：让Agent摆脱Android界面的逆向接口idea](cases/tinder-app-to-agent-mcp-server-idea.md) — 回复morluto的用户设想把Tinder等App逆向成MCP服务器，供Agent调用；没有接口、实现或测试，不能推断已自动化账号操作。 **[未确认使用 REA · 待验证]**
+- [Bioanalyzer文件到查看器：Jonas Kubilius称Claude逆向微流控数据格式](cases/bioanalyzer-claude-file-format-viewer.md) — Jonas Kubilius称Bioanalyzer数据精度高但分析软件难用，让Claude逆向其文件格式并制作viewer；未读代码或样本，未核数值、单位和仪器兼容。 **[其他 AI 逆向 · 待验证]**
+- [现用剪辑软件变内部工具：团队称AI逆向改协作流程，一天实现七八成需求](cases/team-video-editor-ai-management-platform-rebuild.md) — 团队作者称逆向正在用的外部剪辑软件，以vibe coding改界面与功能并接AI管理中台，一天达到所需70%至80%；不是功能覆盖或质量测试。 **[其他 AI 逆向 · 进行中]**
 - [自有App上线前只给APK：让Claude检查反编译暴露与签名安全的idea](cases/own-apk-claude-release-exposure-signature-audit-idea.md) — 用户拟保留自有App源码与APK，另开会话只给Claude看APK，研究能恢复哪些内容及签名风险；是在询问方案与拒答边界，未报告执行。 **[其他 AI 逆向 · 待验证]**
 - [自制Ghidra逆向RLM harness：多Agent与动态模型切换仍在试验](cases/ghidra-diy-rlm-dynamic-model-reversing-harness.md) — 作者称继续试验自主、自改进的Ghidra逆向RLM脚手架，采用多Agent与动态切模，主要用abliterated GLM-5.3及DeepSeek v4.1 Flash；未给样本或性能。 **[其他 AI 逆向 · 进行中]**
 - [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture供其他Agent使用；新源码阅读转述补Node22、隐私脱敏、JSON剪辑与107测试，未在本合集读代码或复跑。 **[REA · 待验证]**
@@ -3060,6 +3067,15 @@
 
 ### 算法与功能重建
 
+- [Ocean Facts示范：Claude从异常播放角度提选题，再存成有人工关卡的Skill](cases/ocean-facts-claude-vidiq-outlier-angle-content-workflow.md) — S1哥转述AI Master教程，以vidIQ找至少两视频重复的异常播放角度，再让Claude研究、分镜与拼片；Ocean Facts为虚构示范，无播放或收入成果。 **[其他 AI 逆向 · 待验证]**
+- [从竞品互动、差评与广告反推市场：一套Claude持续情报工作流idea](cases/claude-competitor-market-intelligence-workflow-idea.md) — 作者建议Traxy MCP接Claude筛互动意向，以差评提未满足需求、Meta广告拆hook与offer，再做渠道地图和持续监测；无具名客户或执行数据。 **[其他 AI 逆向 · 待验证]**
+- [迪士尼动画机制到大模型代码：多层相机与双骨骼反向动力学引出的idea](cases/disney-animation-multiplane-ik-ai-code-reconstruction-idea.md) — 读者转述一位女性用代码研究迪士尼动画，提多层相机与双骨骼反向动力学，进而设想大模型生成同级动画；未确认原项目用AI、目标影片或质量。 **[其他 AI 逆向 · 待验证]**
+- [公开PnL加帖文时间线：Grok检索、Claude关联推交易策略的idea](cases/grok-claude-public-pnl-posts-strategy-inference-idea.md) — 用户提出Grok搜公开帖子与回复，再让Claude结合PnL和同期信息反推交易策略；没有交易员、样本、恢复规则或测试，不认定可以复制收益。 **[其他 AI 逆向 · 待验证]**
+- [ImageToPrompt：为Nano Banana与Gemini反推参考图长描述的工具转述](cases/imagetoprompt-nano-banana-gemini-reference-description.md) — 工具清单称ImageToPrompt内置Nano Banana/Gemini长句描述优化，把参考图转提示；未测试图像或查产品，不能视为恢复原始提示。 **[其他 AI 逆向 · 待验证]**
+- [ImagePrompt：多图批量反推与JSON结构化提示的工具转述](cases/imageprompt-batch-reference-json-reconstruction.md) — 清单称ImagePrompt支持多图批量反推并输出JSON；未给字段、样本或验证，不将结构化描述当作找回原工程。 **[其他 AI 逆向 · 待验证]**
+- [Picsart Image to Prompt：参考图细节提取与Nano Banana适配的未核介绍](cases/picsart-image-to-prompt-reference-detail-extraction.md) — 清单称Picsart Image to Prompt有双模式、可高精度提细节并适配Nano Banana；未命名两模式、给样本或测误差，精度仅为宣传。 **[其他 AI 逆向 · 待验证]**
+- [Reprompt：临时拆参考图要素的图片反推工具线索](cases/reprompt-reference-image-element-teardown.md) — 作者推荐Reprompt用于临时快速拆参考图要素；没有要素类别、输出或速度测量，按未核验工具用途记录。 **[其他 AI 逆向 · 待验证]**
+- [偷师PixPix：从商业海报反推排版与字体结构的未核工具转述](cases/pixpix-poster-layout-font-reference-analysis.md) — 清单推荐偷师PixPix识别商业海报排版和字体结构；未给案例图、字体匹配或准确率，不将非常准当测量。 **[其他 AI 逆向 · 待验证]**
 - [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](cases/rosetta-llm-decompiler-differential-execution-rl.md) — 研究摘要称Rosetta用四阶段强化学习把Ghidra伪代码改成C，同时检查行为与Crash Parity；85.37%及修复后90.48%是不同评测口径，未复跑。 **[其他 AI 逆向 · 分析测试]**
 - [参考视频到3D合成Skill：作者用Agent串起Blender、抠图与道路跟踪](cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md) — 作者称研究KhimairaStudio参考帖后，用Agent与开源无头工具添加3D特效；道路平面跟踪比Depth Anything更合适，48小时内改完并封装Skill，未看成片或项目。 **[其他 AI 逆向 · 待验证]**
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**

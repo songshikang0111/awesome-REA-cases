@@ -2,6 +2,15 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Ocean Facts示范：Claude从异常播放角度提选题，再存成有人工关卡的Skill](../cases/ocean-facts-claude-vidiq-outlier-angle-content-workflow.md) — S1哥转述AI Master教程，以vidIQ找至少两视频重复的异常播放角度，再让Claude研究、分镜与拼片；Ocean Facts为虚构示范，无播放或收入成果。 **[其他 AI 逆向 · 待验证]**
+- [从竞品互动、差评与广告反推市场：一套Claude持续情报工作流idea](../cases/claude-competitor-market-intelligence-workflow-idea.md) — 作者建议Traxy MCP接Claude筛互动意向，以差评提未满足需求、Meta广告拆hook与offer，再做渠道地图和持续监测；无具名客户或执行数据。 **[其他 AI 逆向 · 待验证]**
+- [迪士尼动画机制到大模型代码：多层相机与双骨骼反向动力学引出的idea](../cases/disney-animation-multiplane-ik-ai-code-reconstruction-idea.md) — 读者转述一位女性用代码研究迪士尼动画，提多层相机与双骨骼反向动力学，进而设想大模型生成同级动画；未确认原项目用AI、目标影片或质量。 **[其他 AI 逆向 · 待验证]**
+- [公开PnL加帖文时间线：Grok检索、Claude关联推交易策略的idea](../cases/grok-claude-public-pnl-posts-strategy-inference-idea.md) — 用户提出Grok搜公开帖子与回复，再让Claude结合PnL和同期信息反推交易策略；没有交易员、样本、恢复规则或测试，不认定可以复制收益。 **[其他 AI 逆向 · 待验证]**
+- [ImageToPrompt：为Nano Banana与Gemini反推参考图长描述的工具转述](../cases/imagetoprompt-nano-banana-gemini-reference-description.md) — 工具清单称ImageToPrompt内置Nano Banana/Gemini长句描述优化，把参考图转提示；未测试图像或查产品，不能视为恢复原始提示。 **[其他 AI 逆向 · 待验证]**
+- [ImagePrompt：多图批量反推与JSON结构化提示的工具转述](../cases/imageprompt-batch-reference-json-reconstruction.md) — 清单称ImagePrompt支持多图批量反推并输出JSON；未给字段、样本或验证，不将结构化描述当作找回原工程。 **[其他 AI 逆向 · 待验证]**
+- [Picsart Image to Prompt：参考图细节提取与Nano Banana适配的未核介绍](../cases/picsart-image-to-prompt-reference-detail-extraction.md) — 清单称Picsart Image to Prompt有双模式、可高精度提细节并适配Nano Banana；未命名两模式、给样本或测误差，精度仅为宣传。 **[其他 AI 逆向 · 待验证]**
+- [Reprompt：临时拆参考图要素的图片反推工具线索](../cases/reprompt-reference-image-element-teardown.md) — 作者推荐Reprompt用于临时快速拆参考图要素；没有要素类别、输出或速度测量，按未核验工具用途记录。 **[其他 AI 逆向 · 待验证]**
+- [偷师PixPix：从商业海报反推排版与字体结构的未核工具转述](../cases/pixpix-poster-layout-font-reference-analysis.md) — 清单推荐偷师PixPix识别商业海报排版和字体结构；未给案例图、字体匹配或准确率，不将非常准当测量。 **[其他 AI 逆向 · 待验证]**
 - [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](../cases/rosetta-llm-decompiler-differential-execution-rl.md) — 研究摘要称Rosetta用四阶段强化学习把Ghidra伪代码改成C，同时检查行为与Crash Parity；85.37%及修复后90.48%是不同评测口径，未复跑。 **[其他 AI 逆向 · 分析测试]**
 - [参考视频到3D合成Skill：作者用Agent串起Blender、抠图与道路跟踪](../cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md) — 作者称研究KhimairaStudio参考帖后，用Agent与开源无头工具添加3D特效；道路平面跟踪比Depth Anything更合适，48小时内改完并封装Skill，未看成片或项目。 **[其他 AI 逆向 · 待验证]**
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](../cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**

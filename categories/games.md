@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Samsung电视Xbox App搬到PC：用户建议Claude反编译串流客户端](../cases/samsung-tv-xbox-app-claude-pc-streaming-idea.md) — 用户称Samsung电视Xbox App可串流GTA 6，提议Claude下载反编译并移植至PC等平台；没有执行记录，游戏可用性、协议与授权均未核。 **[其他 AI 逆向 · 待验证]**
 - [Mizzurna动画生成异常短评：反编译未完成，Claude已开始制作动画](../cases/mizzurna-claude-animation-before-decompilation-report.md) — 回复者称Claude在Mizzurna反编译尚未完成时创建动画，形容结果令人不安；只见短评，未确定版本、作者分工或实际动画错误。 **[其他 AI 逆向 · 进行中]**
 - [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](../cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**
 - [Game Release Guard：用AI Skill与本地MCP审计五引擎游戏的逆向暴露面](../cases/game-release-guard-ai-five-engine-exposure-audit.md) — 候选介绍grg v0.8.2；固定v0.8.5文档给五引擎AI审计与加固流程，报告Unity／Cocos／Godot结果，但UE真实打包未验证，GameMaker部分仅合成测试。 **[其他 AI 逆向 · 相关项目]**
