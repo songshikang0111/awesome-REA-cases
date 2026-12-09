@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](../cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
+- [海报截图拆回可编辑图层：Nano Banana 3背景补全与文字恢复的idea](../cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提出把海报截图交给Nano Banana 3，反拆背景、人物、商品及文字，补遮挡并恢复可编辑文字；未给实际文件或对照，不确认PSD源文件恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](../cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
 - [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](../cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](../cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**

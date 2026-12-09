@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](../cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**
+- [Game Release Guard：用AI Skill与本地MCP审计五引擎游戏的逆向暴露面](../cases/game-release-guard-ai-five-engine-exposure-audit.md) — 候选介绍grg v0.8.2；固定v0.8.5文档给五引擎AI审计与加固流程，报告Unity／Cocos／Godot结果，但UE真实打包未验证，GameMaker部分仅合成测试。 **[其他 AI 逆向 · 相关项目]**
 - [Doodle Jump clean-room重建推广：50输入对照从49到50通过的未核报告](../cases/doodle-jump-opus-rea-fifty-input-clean-room-report.md) — 推广帖称Opus 5.5一晚重建Doodle Jump，REA分离观察、推断、规格与实现，50输入最终全匹配；无代码或测试记录，不视为独立核验。 **[REA · 待验证]**
 - [应对AI扒游戏包：剥离符号、外置Ed25519私钥与逐构建种子的防护idea](../cases/game-build-antireversing-symbol-strip-ed25519-seed-idea.md) — 转述一个未具名开源防护项目，用不随包的信息、随机种子和服务端逻辑降低一键复用；未证明抵御AI或延缓多少时间。 **[未确认使用 REA · 待验证]**
 - [Populous 3原生重建进行中：spawn里的Crypt追踪函数并实时画出关系网](../cases/populous3-spawn-crypt-native-rebuild.md) — 作者称Savi与逆向Agent Crypt在spawn中追踪、反编译Populous 3 The Beginning，为原生重建准备函数图；约30秒做出的是可视化，不是游戏移植。 **[其他 AI 逆向 · 进行中]**

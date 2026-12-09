@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [重写旧机器人固件：Marc Andreessen引语称Claude接手处理故障](../cases/andreessen-claude-unitary-robot-firmware-report.md) — 帖子引用Andreessen称有人让Claude进入unitary robot并重写固件，遇问题继续改；无具名操作者、型号或测试，不将unitary自行改成品牌名。 **[其他 AI 逆向 · 待验证]**
 - [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](../cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
 - [照片往返修音频放大器：用户称Claude帮自己完成维修](../cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**
 - [升级失败的相机：作者把emergency mode故障交给Claude调查](../cases/claude-camera-failed-firmware-emergency-mode-investigation.md) — 相机固件升级失败后一直停在紧急模式，作者称让Claude持续修复；未报告明确恢复结果或逆向步骤。 **[其他 AI 逆向 · 进行中]**

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](../cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham Saboo称在Antigravity用REA与Gemini 4 Neon重做OpenAI capture插件，数小时后开源供其他coding agent使用；未核源码或功能等价。 **[REA · 待验证]**
+- [Antigravity给自己打补丁：Dall称七Agent拆2.39.0并并行升级工具](../cases/dall-antigravity239-rea-seven-agent-patching.md) — Dall报告Antigravity与REA 7.0.0分工研究234MB language_server和app.asar，修更新防护／Doctor并做13旗标开关；未读工具源码或验证隐藏服务。 **[REA · 进行中]**
+- [NemesIIS：Codex分析Exchange与SharePoint二进制，区分认证前提并测试临时防护](../cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI与Searchlight报告Codex／Daybreak辅助发现并追踪.NET逻辑缺陷；受控自有系统上Exchange无需登录、SharePoint需编辑站点权限，不能外推所有版本。 **[其他 AI 逆向 · 分析测试]**
 - [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](../cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
 - [笔记本尝试REA遇到LM Studio卡住：用户报告工具接入失败](../cases/rea-laptop-lm-studio-stall-user-report.md) — 法语用户抱怨在笔记本下载Reverse Engineer Anything后LM Studio卡住，并认为没有Claude Code不值得尝试；没有配置或日志，不将个人失败当官方依赖。 **[REA · 待验证]**
 - [混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工](../cases/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — 用户把一段混淆JavaScript交给Gemini，称关键逻辑与字符串已恢复，但反调试层仍需自己补两步；没有样本或对照。 **[其他 AI 逆向 · 待验证]**

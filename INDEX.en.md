@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3539 entries**, organized by use case, without a Top-N or popularity threshold.
+**3547 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (668)
-- [Hardware and interoperability](categories/en/hardware.md) (905)
-- [Applications and clients](categories/en/apps.md) (1440)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (526)
+- [Games and preservation](categories/en/games.md) (670)
+- [Hardware and interoperability](categories/en/hardware.md) (906)
+- [Applications and clients](categories/en/apps.md) (1443)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (528)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Euphoria's encrypted localization patch: after over six hours of manual/AI reversing, the author turns to retranslating the Japanese edition](cases/en/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng says layered protection blocked more than six hours of manual and AI-assisted patch reversing, prompting a plan to translate the Japanese edition and fix perceived errors. No successful decryption or completed translation is reported. **[Other AI-assisted work · Needs verification]**
+- [Game Release Guard: AI skills and local MCP audit reverse-engineering exposure across five engines](cases/en/game-release-guard-ai-five-engine-exposure-audit.md) — The candidate introduces grg v0.8.2. Pinned v0.8.5 docs describe five-engine AI auditing and hardening with Unity/Cocos/Godot results, but real Unreal packaging is unverified and some GameMaker checks are synthetic. **[Other AI-assisted work · Related project]**
 - [Doodle Jump clean-room promotion: an unverified report of moving from 49 to 50 matching inputs](cases/en/doodle-jump-opus-rea-fifty-input-clean-room-report.md) — A promotion credits Opus 5.5 with an evening Doodle Jump rebuild, using REA to separate observations, inferences, specification and implementation, with 50 final matches. No code or test records establish independent verification. **[REA · Needs verification]**
 - [Against AI game-package analysis: an idea using stripped symbols, external Ed25519 keys and per-build seeds](cases/en/game-build-antireversing-symbol-strip-ed25519-seed-idea.md) — A retelling describes an unnamed open-source defense project using undistributed information, random seeds and server-side logic to reduce one-click reuse. Resistance to AI and delay duration are unproven. **[REA use unconfirmed · Needs verification]**
 - [Populous 3 native rebuilding in progress: Crypt traces functions inside spawn with a live relationship graph](cases/en/populous3-spawn-crypt-native-rebuild.md) — An author says Savi and reversing agent Crypt trace and decompile Populous 3 The Beginning inside spawn for native rebuilding. Roughly 30 seconds refers to making the visualization, not porting the game. **[Other AI-assisted work · In progress]**
@@ -699,6 +701,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Rewriting an existing robot's firmware: an Andreessen quotation credits Claude with fixing faults](cases/en/andreessen-claude-unitary-robot-firmware-report.md) — A post quotes Andreessen saying someone had Claude enter a 'unitary robot' and rewrite its firmware, then keep fixing issues. No operator, model or tests are identified; the spelling is not silently changed to a brand. **[Other AI-assisted work · Needs verification]**
 - [A Cardputer ADV emulator: author credits AI with firmware-bin JIT execution, with display data loss unresolved](cases/en/cardputer-adv-ai-emulator-jit-display-loss.md) — An author reports an AI-assisted Cardputer ADV emulator running less-complex firmware at roughly 0.9× with JIT. High display frequency loses data; display and 3D visual work still need improvement. **[Other AI-assisted work · In progress]**
 - [Repairing an audio amplifier through photo exchanges: a user credits Claude with a DIY fix](cases/en/claude-photo-guided-audio-amplifier-repair-report.md) — A Spanish-language user says back-and-forth photos with Claude helped repair an audio amplifier without hiring a repairer. No model, fault or measurements are supplied; this is a limited AI-assisted device-diagnosis account. **[Other AI-assisted work · Needs verification]**
 - [A camera after a failed update: author asks Claude to investigate emergency mode](cases/en/claude-camera-failed-firmware-emergency-mode-investigation.md) — A camera remains in emergency mode after a failed firmware update. Its owner asks Claude to keep working on a repair, without reporting a clear recovery result or reversing steps. **[Other AI-assisted work · In progress]**
@@ -1607,6 +1610,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Recreating an OpenAI capture plugin: Shubham credits REA and Gemini Neon with an open alternative in hours](cases/en/shubham-openai-capture-rea-neon-recreation.md) — Shubham Saboo says REA and Gemini 4 Neon inside Antigravity recreated an OpenAI capture plugin in hours and released it for other coding agents. Source and behavioral equivalence were not checked. **[REA · Needs verification]**
+- [Antigravity patches itself: Dall reports seven agents dissecting 2.39.0 while upgrading a toolkit](cases/en/dall-antigravity239-rea-seven-agent-patching.md) — Dall reports Antigravity and REA 7.0.0 analyzing a 234MB language_server and app.asar, repairing update protection/Doctor and adding 13 flag switches. Toolkit source and hidden services were not verified. **[REA · In progress]**
+- [NemesIIS: Codex analyzes Exchange and SharePoint binaries, distinguishes access requirements and tests temporary protections](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI and Searchlight credit Codex/Daybreak with discovering and tracing .NET logic flaws. On their controlled systems Exchange needed no login, while SharePoint required site-editing permission; this does not establish every version's exposure. **[Other AI-assisted work · Analysis test]**
 - [A fake quote sent to customer service as .js: author investigates the chain with Claude in an isolated sandbox](cases/en/customer-service-quote-js-claude-sandbox-investigation.md) — An author says filters blocked a JavaScript attachment disguised as another store's quote and is using Claude Mythos in an isolated sandbox to understand the chain and improve defenses. Analysis is not yet published. **[Other AI-assisted work · In progress]**
 - [A laptop REA attempt stalls in LM Studio: a user's tool-integration failure report](cases/en/rea-laptop-lm-studio-stall-user-report.md) — A French-language user complains that LM Studio stalls after a laptop attempt with Reverse Engineer Anything and considers trying without Claude Code pointless. No settings or logs establish an official dependency. **[REA · Needs verification]**
 - [An obfuscated-JavaScript experiment: user credits Gemini 4Neon with logic recovery, but handles anti-debugging manually](cases/en/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — A user says Gemini recovered key logic and strings from one obfuscated JavaScript fragment, with two manual steps still needed for anti-debugging. No sample or comparison is supplied. **[Other AI-assisted work · Needs verification]**
@@ -3050,6 +3056,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [One character reference, two 3D visual rebuilds: a reported five-stage Opus/Astra comparison](cases/en/opus-astra-character-reference-3d-pipeline-report.md) — A post says Opus 5.6 and GPT-6.2 Astra rebuild the same reference with the same prompt, favoring fidelity and stylization respectively. Five stages, 21 seconds and cost claims lack project files or timing evidence. **[Other AI-assisted work · Needs verification]**
+- [From a poster screenshot to editable layers: a Nano Banana 3 background-completion and text-recovery idea](cases/en/nano-banana3-poster-editable-layer-reconstruction-idea.md) — @mikyyz1 proposes giving Nano Banana 3 a poster screenshot to separate background, people, product and text, fill occlusion and recover editable text. No files or comparisons establish PSD-source recovery. **[Other AI-assisted work · Needs verification]**
 - [A three-second clip breakdown: user reports rea-video completion, but pixel-only analysis without a VLM](cases/en/rea-video-three-second-smoke-test-no-vlm.md) — A user reports decompose completed a three-second clip in 138 seconds, producing reports, JSON and storyboard images. A 100% code-rendered classification is not accuracy; AI/live-action separation without a VLM remains limited. **[Other AI-assisted work · Analysis test]**
 - [An A Better Tomorrow reference remake: Codex controls rea-video, then hands off to tela](cases/en/better-tomorrow-codex-rea-video-tela-remake.md) — A user reports Codex-controlled rea-video analysis followed by generation in tela, tagged A Better Tomorrow. No shot comparison is supplied; paying only for Codex is a personal cost claim. **[Other AI-assisted work · Needs verification]**
 - [Automated wallets on Hyperliquid and other DEXs: an idea to use AI to find consistent earners and infer strategies](cases/en/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — A user proposes AI-assisted strategy research on consistently profitable automated wallets across Hyperliquid and other DEXs and claims months of personal work. No wallets, input/output records or returns comparison establish a copied trading system. **[Other AI-assisted work · Needs verification]**

@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3539 cases & projects
+# 3547 cases & projects
 
-**Latest case source update:** December 9, 2026, 03:24 · **Last maintained:** December 9, 2026, 04:09 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 9, 2026, 07:45 · **Last maintained:** December 9, 2026, 08:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes and keep devices useful. Inspectable methods and bounded results matter more here than a newer all-matching headline. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and distinguish security exposure across products. Inspectable methods and bounded results matter more than sweeping claims. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08` user report; `2026-12-07` pinned docs — **Rust and paged MCP** connect functions to evidence. The project reports **1,203/1,600 replay passes**; a user reports six-second Python 3.13 exports but **75 KB for 22 tool descriptions**. Export success is not semantic correctness; versions and settings differ. Not rerun here. `Analysis test`
@@ -32,8 +32,8 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[Oblivion Remastered: repair the engine, then measure it](cases/en/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06` release and pinned docs; `2026-12-08` report — LTSharpe credits **Claude Code for profiling and reversing**, with human decisions and playtests. One 4K recording without frame generation reports **51→64 average FPS, 18→46 at the 1% low**; hidden runs still show a long frame, and optional tweaks can change visuals. Docs read, not run here. `Unverified here`
 7. **[IRIS Engine: recover Beyond Good & Evil's scripts](cases/en/iris-engine-beyond-good-evil-ai-script-reconstruction.md)** · `2026-12-06` report; `2026-12-05` pinned docs — ka87 credits **agentic AI for later script recovery**, after years of manual engine reversing. The project reports a 64-bit Windows/Linux runtime, not an AI-built engine from scratch. **Original GOG edition only**; beta crashes, no gamepad or remapping. Docs read, game not run here. `In progress`
 8. **[Xenogears PC: original logic on four platforms](cases/en/xenogears-claude-native-port-report.md)** · `2026-12-07` report and pinned docs — EtherAura credits **Claude-assisted native code** over matching decompilation and reports **both discs playable to the credits**. Android and FreeBSD join Linux/Windows, but install/launch tests are not full playthroughs; the 25-module/100% claim was not rechecked here. Own disc images required. Not run here. `In progress`
-9. **[WiREBench: reverse mobile network cryptography](cases/en/wirebench-real-world-black-box-app-agent-benchmark.md)** · `2026-12-02 UTC` paper; `2026-12-08` report — **22 protocols and 61 subtasks** connect binary analysis with dynamic instrumentation. The main benchmark uses **$15/180 minutes**, not the separate scan's $10/90 minutes; Opus/Codex score differences are within run variance and standard tasks have preprocessing. Researchers report 63 flaws across 56 apps from an earlier scan. Paper sections read, not rerun. `Analysis test`
-10. **[STITCH Rehost: make Samsung's binary libraries fuzzable](cases/en/stitch-rehost-samsung-media-libraries-llm-fuzzing.md)** · `2026-12-01` method article; `2026-12-03` team report — **Ghidra, GPT-5, instruction lifting and manual fixes** reconstruct a JPEG path for x86-64 ASan. The project reports **4,059 matching outputs and 143 known-crash replays**, not all-input equivalence; 143 functions remain unreached. Four zero-days are undisclosed and document counts differ. Methods read, tests not rerun. `Analysis test`
+9. **[NemesIIS: one shared flaw, different access requirements](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08` researcher and OpenAI articles; `2026-12-09` report — **Codex analyzes Exchange and SharePoint binaries**, then the team checks its own systems: the tested Exchange needed no login; SharePoint required site-editing permission. Codex also helped test temporary protections. Not a complete version matrix or a reproduction here; detailed exploit research remains withheld. `Analysis test`
+10. **[WiREBench: reverse mobile network cryptography](cases/en/wirebench-real-world-black-box-app-agent-benchmark.md)** · `2026-12-02 UTC` paper; `2026-12-08` report — **22 protocols and 61 subtasks** connect binary analysis with dynamic instrumentation. The main benchmark uses **$15/180 minutes**, not the separate scan's $10/90 minutes; Opus/Codex score differences are within run variance and standard tasks have preprocessing. Researchers report 63 flaws across 56 apps from an earlier scan. Paper sections read, not rerun. `Analysis test`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **668** |
-| [Hardware & interoperability](categories/en/hardware.md) | **905** |
-| [Applications & clients](categories/en/apps.md) | **1440** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **526** |
+| [Games & preservation](categories/en/games.md) | **670** |
+| [Hardware & interoperability](categories/en/hardware.md) | **906** |
+| [Applications & clients](categories/en/apps.md) | **1443** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **528** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 
@@ -62,7 +62,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 <summary><strong>Update & evidence notes</strong></summary>
 
 - **Continuous resolved-material cutoff:** October 15, 2026, 16:00, Beijing time. Older unresolved sources can hold this cutoff back while newer entries are added; it is not a verification date for every project.
-- Searches run six times daily with keyword and pagination limits; coverage is bounded, not exhaustive, and some linked evidence remains unresolved. Source dates, evidence boundaries, and engagement snapshots are recorded in case details.
+- Searches run six times daily with keyword and pagination limits; coverage is bounded, not exhaustive, and some linked evidence remains unresolved. Newer reports do not resolve older pending evidence or advance the cutoff above. Source dates and engagement snapshots are recorded in case details.
 - Full descriptions, sources, and language switching are available on every case page.
 
 </details>

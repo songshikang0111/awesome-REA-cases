@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3539 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3547 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（668）
-- [硬件与设备互通](categories/hardware.md)（905）
-- [应用与客户端](categories/apps.md)（1440）
-- [算法与功能重建](categories/algorithms.md)（526）
+- [游戏与游戏保存](categories/games.md)（670）
+- [硬件与设备互通](categories/hardware.md)（906）
+- [应用与客户端](categories/apps.md)（1443）
+- [算法与功能重建](categories/algorithms.md)（528）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**
+- [Game Release Guard：用AI Skill与本地MCP审计五引擎游戏的逆向暴露面](cases/game-release-guard-ai-five-engine-exposure-audit.md) — 候选介绍grg v0.8.2；固定v0.8.5文档给五引擎AI审计与加固流程，报告Unity／Cocos／Godot结果，但UE真实打包未验证，GameMaker部分仅合成测试。 **[其他 AI 逆向 · 相关项目]**
 - [Doodle Jump clean-room重建推广：50输入对照从49到50通过的未核报告](cases/doodle-jump-opus-rea-fifty-input-clean-room-report.md) — 推广帖称Opus 5.5一晚重建Doodle Jump，REA分离观察、推断、规格与实现，50输入最终全匹配；无代码或测试记录，不视为独立核验。 **[REA · 待验证]**
 - [应对AI扒游戏包：剥离符号、外置Ed25519私钥与逐构建种子的防护idea](cases/game-build-antireversing-symbol-strip-ed25519-seed-idea.md) — 转述一个未具名开源防护项目，用不随包的信息、随机种子和服务端逻辑降低一键复用；未证明抵御AI或延缓多少时间。 **[未确认使用 REA · 待验证]**
 - [Populous 3原生重建进行中：spawn里的Crypt追踪函数并实时画出关系网](cases/populous3-spawn-crypt-native-rebuild.md) — 作者称Savi与逆向Agent Crypt在spawn中追踪、反编译Populous 3 The Beginning，为原生重建准备函数图；约30秒做出的是可视化，不是游戏移植。 **[其他 AI 逆向 · 进行中]**
@@ -697,6 +699,7 @@
 
 ### 硬件与设备互通
 
+- [重写旧机器人固件：Marc Andreessen引语称Claude接手处理故障](cases/andreessen-claude-unitary-robot-firmware-report.md) — 帖子引用Andreessen称有人让Claude进入unitary robot并重写固件，遇问题继续改；无具名操作者、型号或测试，不将unitary自行改成品牌名。 **[其他 AI 逆向 · 待验证]**
 - [Cardputer ADV模拟器：作者称AI做出可跑固件bin的JIT，显示仍丢数据](cases/cardputer-adv-ai-emulator-jit-display-loss.md) — 作者称AI辅助做出Cardputer ADV模拟器，不太复杂的固件JIT约0.9x；内置屏幕高频时容易丢数据，显示和3D视觉仍需优化。 **[其他 AI 逆向 · 进行中]**
 - [照片往返修音频放大器：用户称Claude帮自己完成维修](cases/claude-photo-guided-audio-amplifier-repair-report.md) — 用户用西班牙语称以照片往返让Claude帮忙修好音频放大器，不用请人维修；未给型号、故障或测量，属于AI辅助设备诊断的有限自述。 **[其他 AI 逆向 · 待验证]**
 - [升级失败的相机：作者把emergency mode故障交给Claude调查](cases/claude-camera-failed-firmware-emergency-mode-investigation.md) — 相机固件升级失败后一直停在紧急模式，作者称让Claude持续修复；未报告明确恢复结果或逆向步骤。 **[其他 AI 逆向 · 进行中]**
@@ -1605,6 +1608,9 @@
 
 ### 应用与客户端
 
+- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham Saboo称在Antigravity用REA与Gemini 4 Neon重做OpenAI capture插件，数小时后开源供其他coding agent使用；未核源码或功能等价。 **[REA · 待验证]**
+- [Antigravity给自己打补丁：Dall称七Agent拆2.39.0并并行升级工具](cases/dall-antigravity239-rea-seven-agent-patching.md) — Dall报告Antigravity与REA 7.0.0分工研究234MB language_server和app.asar，修更新防护／Doctor并做13旗标开关；未读工具源码或验证隐藏服务。 **[REA · 进行中]**
+- [NemesIIS：Codex分析Exchange与SharePoint二进制，区分认证前提并测试临时防护](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI与Searchlight报告Codex／Daybreak辅助发现并追踪.NET逻辑缺陷；受控自有系统上Exchange无需登录、SharePoint需编辑站点权限，不能外推所有版本。 **[其他 AI 逆向 · 分析测试]**
 - [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
 - [笔记本尝试REA遇到LM Studio卡住：用户报告工具接入失败](cases/rea-laptop-lm-studio-stall-user-report.md) — 法语用户抱怨在笔记本下载Reverse Engineer Anything后LM Studio卡住，并认为没有Claude Code不值得尝试；没有配置或日志，不将个人失败当官方依赖。 **[REA · 待验证]**
 - [混淆JS小实验：用户称Gemini 4Neon恢复逻辑，反调试仍需人工](cases/gemini-neon-obfuscated-js-antidebug-manual-steps.md) — 用户把一段混淆JavaScript交给Gemini，称关键逻辑与字符串已恢复，但反调试层仍需自己补两步；没有样本或对照。 **[其他 AI 逆向 · 待验证]**
@@ -3048,6 +3054,8 @@
 
 ### 算法与功能重建
 
+- [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
+- [海报截图拆回可编辑图层：Nano Banana 3背景补全与文字恢复的idea](cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提出把海报截图交给Nano Banana 3，反拆背景、人物、商品及文字，补遮挡并恢复可编辑文字；未给实际文件或对照，不确认PSD源文件恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
 - [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**
