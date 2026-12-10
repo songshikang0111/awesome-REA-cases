@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Tom Ballard的iPhone 6换系统：Kxians转述AI辅助，双摄像头成果未核](../cases/tom-ballard-iphone6-ai-os-camera-report.md) — Kxians称Tom Ballard给12年前iPhone 6换系统并处理前后摄像头；补查Tom本人确认旧iPhone 6可运行，但驱动、AI分工与双摄功能没有验证记录。 **[其他 AI 逆向 · 待验证]**
+- [iPad mini 4跑Omarchy：Tom称Neon修GPU休眠与电池轮询，仍需继续完善](../cases/tom-ballard-ipad-mini4-ai-linux-report.md) — Kxians转述旧iPad变Linux电脑；补读Tom 11月28日UTC原帖，称Antigravity Neon一轮修GPU休眠、重复启动与电池轮询，明确仍有工作，未核驱动和稳定性。 **[其他 AI 逆向 · 进行中]**
+- [Dell XPS接入iPhone AirDrop：Tom明确沿用t4t5先行工作，非从零独立恢复协议](../cases/tom-ballard-dell-airdrop-ai-interoperability-report.md) — Kxians转述Dell接苹果隔空投送；Tom早期帖称XPS与iPhone原生AirDrop互通，沿用t4t5工作并提Agent社区，未核协议、认证或双向测试。 **[其他 AI 逆向 · 待验证]**
+- [Apple TV跑Omarchy：Tom报告火车上完成、15.6秒启动，AI分工未细述](../cases/tom-ballard-apple-tv-ai-os-boot-report.md) — Kxians把Tom的Apple TV改系统列为AI逆向例子；Tom较早原帖称不到12小时跑起Omarchy、启动15.6秒，未给型号、驱动、计时或AI执行记录。 **[其他 AI 逆向 · 待验证]**
+- [ZTE F50到私人5G网络：Gemini辅助OpenWRT与dtcpay eSIM改装的转述](../cases/zte-f50-gemini-openwrt-dtcpay-interoperability-report.md) — 越南语帖称使用者以低于400元的ZTE F50、OpenWRT、dtcpay eSIM自建网络，Gemini辅助安装配置；硬件固件兼容未核，不保证平台接受新IP。 **[其他 AI 逆向 · 待验证]**
+- [ZecTrix固件适配idea：Richard称Codex估计一天可做，不是开发实绩](../cases/zectrix-codex-third-party-firmware-adaptation-idea.md) — Richard回应第三方固件刷入ZecTrix设备的建议，称Codex据wiki估计一天可做；补串确认语境，但固件名、设备型号、补丁与测试未明。 **[其他 AI 逆向 · 进行中]**
 - [旧路由器接修好的打印机：Geek称Neon完成固件下载、刷写与设置测试](../cases/neon-old-router-printer-firmware-interoperability.md) — Geek先照YouTube人工修打印机，再接闲置旧路由器，称Neon一条龙处理固件与测试；未给型号、固件或日志，不声称AI修理硬件或逆向闭源固件。 **[其他 AI 逆向 · 待验证]**
 - [Home Assistant Voice PE本地全双工：作者称Codex做定制固件连接Sophon与Qwen](../cases/home-assistant-voice-pe-codex-local-full-duplex-firmware.md) — 作者称Codex为Home Assistant Voice PE制作定制固件，接本地Sophon-4B-Flash与Qwen4-35B-A3B，含HA、识别、记忆和浏览；无代码与实机验证。 **[其他 AI 逆向 · 待验证]**
 - [BaratiLab工程Skills：把草图与照片重建成CAD，并用专业程序校核](../cases/baratilab-mechanical-skills-sketch-cad-inverse-design.md) — 介绍帖与固定README给出33工程Skills、其中19源于论文；具体含草图/照片/视频帧转CAD、机械拆解与晶格逆向设计。只读文档，未运行仿真或制造。 **[其他 AI 逆向 · 相关项目]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3585 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3602 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（675）
-- [硬件与设备互通](categories/hardware.md)（911）
-- [应用与客户端](categories/apps.md)（1453）
-- [算法与功能重建](categories/algorithms.md)（546）
+- [游戏与游戏保存](categories/games.md)（676）
+- [硬件与设备互通](categories/hardware.md)（917）
+- [应用与客户端](categories/apps.md)（1455）
+- [算法与功能重建](categories/algorithms.md)（554）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [3AGameFactory：从参考视频反推可编辑特效树的框架转述](cases/3agamefactory-reference-video-editable-vfx-pipeline.md) — 喵总研究所介绍3AGameFactory接Codex/Claude Code，把视频特效拆树并编译回引擎；1.7K stars、Apache-2.0及多引擎支持均为未核转述。 **[其他 AI 逆向 · 待验证]**
 - [Sonic 2的AI反编译视频转存：Coderot Woody指向Scott作品，方法与完成度未核](cases/sonic2-scott-ai-decompile-video-reupload-report.md) — Coderot Woody重传两段视频，称是Scott的Sonic 2 AI反编译作品；没有模型、代码或测试，不确认原版逻辑恢复、可玩性或完成度。 **[其他 AI 逆向 · 待验证]**
 - [Rygar接上Atari STE：Djamé称ChatGPT与Claude辅助引擎重建，沿用Amiga先行逆向](cases/rygar-atari-ste-chatgpt-claude-engine-rebuild.md) — Djamé称ChatGPT设计测试引擎、Claude接手修复，93次主要迭代与近300提示；明确沿用Amiga团队逆向及既有图形声音库，不是Agent从零独立完成。 **[其他 AI 逆向 · 进行中]**
 - [GRG防AI游戏复制：Bobopig发布代码层防护，录屏视觉防御仍是研究idea](cases/bobopig-grg-ai-game-cloning-defense-project.md) — Bobopig称开源GRG阻止AI代码层逆向复制，回复区承认录屏重建是另一条路线，拟研究让AI看不清画面；未核代码或防护效果。 **[未确认使用 REA · 相关项目]**
@@ -704,6 +705,12 @@
 
 ### 硬件与设备互通
 
+- [Tom Ballard的iPhone 6换系统：Kxians转述AI辅助，双摄像头成果未核](cases/tom-ballard-iphone6-ai-os-camera-report.md) — Kxians称Tom Ballard给12年前iPhone 6换系统并处理前后摄像头；补查Tom本人确认旧iPhone 6可运行，但驱动、AI分工与双摄功能没有验证记录。 **[其他 AI 逆向 · 待验证]**
+- [iPad mini 4跑Omarchy：Tom称Neon修GPU休眠与电池轮询，仍需继续完善](cases/tom-ballard-ipad-mini4-ai-linux-report.md) — Kxians转述旧iPad变Linux电脑；补读Tom 11月28日UTC原帖，称Antigravity Neon一轮修GPU休眠、重复启动与电池轮询，明确仍有工作，未核驱动和稳定性。 **[其他 AI 逆向 · 进行中]**
+- [Dell XPS接入iPhone AirDrop：Tom明确沿用t4t5先行工作，非从零独立恢复协议](cases/tom-ballard-dell-airdrop-ai-interoperability-report.md) — Kxians转述Dell接苹果隔空投送；Tom早期帖称XPS与iPhone原生AirDrop互通，沿用t4t5工作并提Agent社区，未核协议、认证或双向测试。 **[其他 AI 逆向 · 待验证]**
+- [Apple TV跑Omarchy：Tom报告火车上完成、15.6秒启动，AI分工未细述](cases/tom-ballard-apple-tv-ai-os-boot-report.md) — Kxians把Tom的Apple TV改系统列为AI逆向例子；Tom较早原帖称不到12小时跑起Omarchy、启动15.6秒，未给型号、驱动、计时或AI执行记录。 **[其他 AI 逆向 · 待验证]**
+- [ZTE F50到私人5G网络：Gemini辅助OpenWRT与dtcpay eSIM改装的转述](cases/zte-f50-gemini-openwrt-dtcpay-interoperability-report.md) — 越南语帖称使用者以低于400元的ZTE F50、OpenWRT、dtcpay eSIM自建网络，Gemini辅助安装配置；硬件固件兼容未核，不保证平台接受新IP。 **[其他 AI 逆向 · 待验证]**
+- [ZecTrix固件适配idea：Richard称Codex估计一天可做，不是开发实绩](cases/zectrix-codex-third-party-firmware-adaptation-idea.md) — Richard回应第三方固件刷入ZecTrix设备的建议，称Codex据wiki估计一天可做；补串确认语境，但固件名、设备型号、补丁与测试未明。 **[其他 AI 逆向 · 进行中]**
 - [旧路由器接修好的打印机：Geek称Neon完成固件下载、刷写与设置测试](cases/neon-old-router-printer-firmware-interoperability.md) — Geek先照YouTube人工修打印机，再接闲置旧路由器，称Neon一条龙处理固件与测试；未给型号、固件或日志，不声称AI修理硬件或逆向闭源固件。 **[其他 AI 逆向 · 待验证]**
 - [Home Assistant Voice PE本地全双工：作者称Codex做定制固件连接Sophon与Qwen](cases/home-assistant-voice-pe-codex-local-full-duplex-firmware.md) — 作者称Codex为Home Assistant Voice PE制作定制固件，接本地Sophon-4B-Flash与Qwen4-35B-A3B，含HA、识别、记忆和浏览；无代码与实机验证。 **[其他 AI 逆向 · 待验证]**
 - [BaratiLab工程Skills：把草图与照片重建成CAD，并用专业程序校核](cases/baratilab-mechanical-skills-sketch-cad-inverse-design.md) — 介绍帖与固定README给出33工程Skills、其中19源于论文；具体含草图/照片/视频帧转CAD、机械拆解与晶格逆向设计。只读文档，未运行仿真或制造。 **[其他 AI 逆向 · 相关项目]**
@@ -1618,6 +1625,8 @@
 
 ### 应用与客户端
 
+- [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
+- [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
 - [双端弹窗定位：lightSky称Gemini Neon对比反编译逻辑并触发聊天取协议](cases/gemini-neon-ios-android-popup-protocol-debugging.md) — lightSky称Gemini 4 Neon凭截图与一句描述，对比iOS/Android逻辑并抓弹窗协议，修两项线上问题；应用未具名、代码与修复未核。 **[其他 AI 逆向 · 待验证]**
 - [codex-ppt的图片到pptx：三水回复称有逆向能力，尚未证明文本可编辑](cases/codex-ppt-image-to-pptx-reconstruction-report.md) — 三水介绍codex-ppt skill后，回复称除整页图幻灯片外还提供图片转pptx逆向；未读实现或输出，不推断能恢复文本框、图层与数值。 **[其他 AI 逆向 · 待验证]**
 - [ClickHouse不再年付168欧元：Javier称REA与Opus5.5自建Supabase风格数据库客户端](cases/javier-rea-opus-clickhouse-supabase-style-db-client.md) — Javier Alarcón称REA skill和Opus5.5辅助自建ClickHouse客户端，采用Supabase界面并加Postgres、MySQL、SQLite、MongoDB；无代码或兼容测试，不是Beekeeper完整克隆。 **[REA · 待验证]**
@@ -3074,6 +3083,14 @@
 
 ### 算法与功能重建
 
+- [lean-us-law重建法律规则：1516项逻辑故障没有一项由Lean证明的边界核查](cases/lexifina-lean-us-law-semantic-proof-boundary.md) — 候选长文区分法律文本结构与语义证明；固定12月8日提交的README、Norm.lean和结果摘要确认1516项logic中1514为reading、2为mechanical、0为proved，未执行构建或确认AI判读过程。 **[未确认使用 REA · 分析测试]**
+- [法国法律异常扫描：长文转述democrateinconu报3318项，非Lexifina复现](cases/french-law-democrateinconu-anomaly-scan-report.md) — lean-us-law评论长文另称democrateinconu对法国法扫出3318项异常；未读原串、规则表示或样本，AI参与、覆盖及准确性未核。 **[未确认使用 REA · 待验证]**
+- [意大利法形式规则idea：长文称dom_gag_96计划启动，尚非扫描成果](cases/italian-law-dom-gag96-formalization-idea.md) — 候选长文称dom_gag_96计划做意大利版本法律形式化；没有原帖全文、模型、实现或结果，保留具体国家目标和计划阶段，不当美国项目复现。 **[未确认使用 REA · 进行中]**
+- [西班牙法形式化招募：长文称borjitaea找人启动，成果与AI作用未明](cases/spanish-law-borjitaea-formalization-recruitment.md) — 候选长文另述borjitaea招募人手做西班牙法律版本；只记录具体研究方向，未见规则、代码、模型或验证，不将招募当实现。 **[未确认使用 REA · 进行中]**
+- [10秒抖音参考片换装：Leaf Yeah用Mira编排Gemini拆节拍与Omni编辑](cases/leaf-mira-douyin-ten-second-omni-video-reconstruction.md) — Leaf Yeah称Mira串起Codex、Gemini 4、Nano Banana 3和Omni，拆10秒单镜头为5个节拍再换装拼屏；Flow拒绝人脸、会话掉线与重复工作仍需人工处理。 **[其他 AI 逆向 · 进行中]**
+- [参考人像到JSON：MAX为Nano Banana 3网红生成提供视觉反推模板](cases/nano-banana3-influencer-reference-json-prompt.md) — MAX给出完整图片分析提示词，把人物、服饰、构图、环境、光线拆为JSON并合成正负提示词；未核图像配对或生成质量，不是找回唯一原提示词。 **[其他 AI 逆向 · 待验证]**
+- [火柴人格式变12秒HTML：Claude按Postiz视觉套路做板球动画的教程](cases/claude-stick-figure-postiz-format-html-reconstruction.md) — S1哥转述教程提取Postiz黑底白人、短标签与结尾爆点的格式，用Claude做canvas/SVG板球片；不是逐帧还原，流量与输出效果未核。 **[其他 AI 逆向 · 待验证]**
+- [Polymarket末段赢家规则：钱包成交反推后交Claude跑模拟盘的报告](cases/claude-polymarket-wallet-late-window-paper-reconstruction.md) — 作者称从15分钟Up/Down赢家钱包反推末段55至90美分买领先侧，再交Claude拆角色；150到3214.60美元在末尾明确为模拟盘，不是实盘收益。 **[其他 AI 逆向 · 待验证]**
 - [TrustMRR到Skillry拆解表：Karl转述Claude Code反推25门生意的需求与获客](cases/trustmrr-claude-skillry-business-teardown-workflow.md) — Karl转述Claude Code分析TrustMRR的25个生意，以Skillry拆需求、报价与渠道；云端四分钟写两项到Excel并发Slack为自述，不是收入或可复制盈利验证。 **[其他 AI 逆向 · 待验证]**
 - [Pick／Study／Edit三Agent：解析双足机器人控制器权重的跨构型迁移转述](cases/pick-study-edit-agents-biped-controller-weight-transfer.md) — VedaAI00转述多Agent定位、逆向与改写神经网络权重，再做Sim-to-Real验证以迁移双足控制器；研究名、模型、代码和指标未核，不采信零训练为实测。 **[其他 AI 逆向 · 待验证]**
 - [武侠宣传片从失败重拍：lapaaa用首尾帧和HyperFrames约束复刻，仍承认差距](cases/wuxia-promo-hyperframes-constrained-video-reconstruction.md) — lapaaa称用一晚复刻AI武侠片，首版错眼、笑场、穿栏杆与汉字变形；改首尾帧、平地短镜，用HyperFrames控HUD和16张水墨卡，仍有明显差距。 **[其他 AI 逆向 · 进行中]**

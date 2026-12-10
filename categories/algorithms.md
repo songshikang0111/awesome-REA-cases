@@ -2,6 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [lean-us-law重建法律规则：1516项逻辑故障没有一项由Lean证明的边界核查](../cases/lexifina-lean-us-law-semantic-proof-boundary.md) — 候选长文区分法律文本结构与语义证明；固定12月8日提交的README、Norm.lean和结果摘要确认1516项logic中1514为reading、2为mechanical、0为proved，未执行构建或确认AI判读过程。 **[未确认使用 REA · 分析测试]**
+- [法国法律异常扫描：长文转述democrateinconu报3318项，非Lexifina复现](../cases/french-law-democrateinconu-anomaly-scan-report.md) — lean-us-law评论长文另称democrateinconu对法国法扫出3318项异常；未读原串、规则表示或样本，AI参与、覆盖及准确性未核。 **[未确认使用 REA · 待验证]**
+- [意大利法形式规则idea：长文称dom_gag_96计划启动，尚非扫描成果](../cases/italian-law-dom-gag96-formalization-idea.md) — 候选长文称dom_gag_96计划做意大利版本法律形式化；没有原帖全文、模型、实现或结果，保留具体国家目标和计划阶段，不当美国项目复现。 **[未确认使用 REA · 进行中]**
+- [西班牙法形式化招募：长文称borjitaea找人启动，成果与AI作用未明](../cases/spanish-law-borjitaea-formalization-recruitment.md) — 候选长文另述borjitaea招募人手做西班牙法律版本；只记录具体研究方向，未见规则、代码、模型或验证，不将招募当实现。 **[未确认使用 REA · 进行中]**
+- [10秒抖音参考片换装：Leaf Yeah用Mira编排Gemini拆节拍与Omni编辑](../cases/leaf-mira-douyin-ten-second-omni-video-reconstruction.md) — Leaf Yeah称Mira串起Codex、Gemini 4、Nano Banana 3和Omni，拆10秒单镜头为5个节拍再换装拼屏；Flow拒绝人脸、会话掉线与重复工作仍需人工处理。 **[其他 AI 逆向 · 进行中]**
+- [参考人像到JSON：MAX为Nano Banana 3网红生成提供视觉反推模板](../cases/nano-banana3-influencer-reference-json-prompt.md) — MAX给出完整图片分析提示词，把人物、服饰、构图、环境、光线拆为JSON并合成正负提示词；未核图像配对或生成质量，不是找回唯一原提示词。 **[其他 AI 逆向 · 待验证]**
+- [火柴人格式变12秒HTML：Claude按Postiz视觉套路做板球动画的教程](../cases/claude-stick-figure-postiz-format-html-reconstruction.md) — S1哥转述教程提取Postiz黑底白人、短标签与结尾爆点的格式，用Claude做canvas/SVG板球片；不是逐帧还原，流量与输出效果未核。 **[其他 AI 逆向 · 待验证]**
+- [Polymarket末段赢家规则：钱包成交反推后交Claude跑模拟盘的报告](../cases/claude-polymarket-wallet-late-window-paper-reconstruction.md) — 作者称从15分钟Up/Down赢家钱包反推末段55至90美分买领先侧，再交Claude拆角色；150到3214.60美元在末尾明确为模拟盘，不是实盘收益。 **[其他 AI 逆向 · 待验证]**
 - [TrustMRR到Skillry拆解表：Karl转述Claude Code反推25门生意的需求与获客](../cases/trustmrr-claude-skillry-business-teardown-workflow.md) — Karl转述Claude Code分析TrustMRR的25个生意，以Skillry拆需求、报价与渠道；云端四分钟写两项到Excel并发Slack为自述，不是收入或可复制盈利验证。 **[其他 AI 逆向 · 待验证]**
 - [Pick／Study／Edit三Agent：解析双足机器人控制器权重的跨构型迁移转述](../cases/pick-study-edit-agents-biped-controller-weight-transfer.md) — VedaAI00转述多Agent定位、逆向与改写神经网络权重，再做Sim-to-Real验证以迁移双足控制器；研究名、模型、代码和指标未核，不采信零训练为实测。 **[其他 AI 逆向 · 待验证]**
 - [武侠宣传片从失败重拍：lapaaa用首尾帧和HyperFrames约束复刻，仍承认差距](../cases/wuxia-promo-hyperframes-constrained-video-reconstruction.md) — lapaaa称用一晚复刻AI武侠片，首版错眼、笑场、穿栏杆与汉字变形；改首尾帧、平地短镜，用HyperFrames控HUD和16张水墨卡，仍有明显差距。 **[其他 AI 逆向 · 进行中]**

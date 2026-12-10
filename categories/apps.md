@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](../cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
+- [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](../cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
 - [双端弹窗定位：lightSky称Gemini Neon对比反编译逻辑并触发聊天取协议](../cases/gemini-neon-ios-android-popup-protocol-debugging.md) — lightSky称Gemini 4 Neon凭截图与一句描述，对比iOS/Android逻辑并抓弹窗协议，修两项线上问题；应用未具名、代码与修复未核。 **[其他 AI 逆向 · 待验证]**
 - [codex-ppt的图片到pptx：三水回复称有逆向能力，尚未证明文本可编辑](../cases/codex-ppt-image-to-pptx-reconstruction-report.md) — 三水介绍codex-ppt skill后，回复称除整页图幻灯片外还提供图片转pptx逆向；未读实现或输出，不推断能恢复文本框、图层与数值。 **[其他 AI 逆向 · 待验证]**
 - [ClickHouse不再年付168欧元：Javier称REA与Opus5.5自建Supabase风格数据库客户端](../cases/javier-rea-opus-clickhouse-supabase-style-db-client.md) — Javier Alarcón称REA skill和Opus5.5辅助自建ClickHouse客户端，采用Supabase界面并加Postgres、MySQL、SQLite、MongoDB；无代码或兼容测试，不是Beekeeper完整克隆。 **[REA · 待验证]**

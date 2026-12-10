@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [3AGameFactory：从参考视频反推可编辑特效树的框架转述](../cases/3agamefactory-reference-video-editable-vfx-pipeline.md) — 喵总研究所介绍3AGameFactory接Codex/Claude Code，把视频特效拆树并编译回引擎；1.7K stars、Apache-2.0及多引擎支持均为未核转述。 **[其他 AI 逆向 · 待验证]**
 - [Sonic 2的AI反编译视频转存：Coderot Woody指向Scott作品，方法与完成度未核](../cases/sonic2-scott-ai-decompile-video-reupload-report.md) — Coderot Woody重传两段视频，称是Scott的Sonic 2 AI反编译作品；没有模型、代码或测试，不确认原版逻辑恢复、可玩性或完成度。 **[其他 AI 逆向 · 待验证]**
 - [Rygar接上Atari STE：Djamé称ChatGPT与Claude辅助引擎重建，沿用Amiga先行逆向](../cases/rygar-atari-ste-chatgpt-claude-engine-rebuild.md) — Djamé称ChatGPT设计测试引擎、Claude接手修复，93次主要迭代与近300提示；明确沿用Amiga团队逆向及既有图形声音库，不是Agent从零独立完成。 **[其他 AI 逆向 · 进行中]**
 - [GRG防AI游戏复制：Bobopig发布代码层防护，录屏视觉防御仍是研究idea](../cases/bobopig-grg-ai-game-cloning-defense-project.md) — Bobopig称开源GRG阻止AI代码层逆向复制，回复区承认录屏重建是另一条路线，拟研究让AI看不清画面；未核代码或防护效果。 **[未确认使用 REA · 相关项目]**
