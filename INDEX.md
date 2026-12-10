@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3657 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3660 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（685）
+- [游戏与游戏保存](categories/games.md)（686）
 - [硬件与设备互通](categories/hardware.md)（930）
-- [应用与客户端](categories/apps.md)（1472）
-- [算法与功能重建](categories/algorithms.md)（570）
+- [应用与客户端](categories/apps.md)（1473）
+- [算法与功能重建](categories/algorithms.md)（571）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [REA不只复制：morluto称重混喜欢的作品做出小游戏并加入彩蛋](cases/morluto-rea-remixed-favourites-small-game-report.md) — morluto报告团队用REA研究喜欢的东西并重混成一个可玩小游戏，作者串补充彩蛋；未命名参考作品或给出分析与行为对照，不据此声称忠实移植。 **[REA · 待验证]**
 - [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**
 - [Cricket07反编译与UE5重制：Dhaiwat列入100美元Claude订阅产物](cases/cricket07-claude-decompilation-ue5-remaster-report.md) — Dhaiwat将cricket07 decompilation与UE5 remaster列入Claude项目清单；未给重建覆盖、可玩性或预算拆分，不把其他网站的数百万玩家算给它。 **[其他 AI 逆向 · 待验证]**
 - [Frog Heroes自测克隆风险：Yeonse先写规则，再让Codex与REA研究自己的游戏](cases/yeonse-frog-heroes-rea-codex-preregistered-clone-experiment.md) — Yeonse让Codex在空虚拟机里只拿demo及公开宣传研究未发行Frog Heroes；不给源码、开发文档或人工帮助，预写停止与不发布规则，尚无克隆成绩。 **[REA · 进行中]**
@@ -1603,7 +1604,7 @@
 - [WHOOP / Zhoop：保留手环，用自己的 iPhone 应用读数据](cases/whoop-noop-zhoop-ios.md) — 转述 Guru 沿用 NOOP 蓝牙逆向实现，制作健康 Agent 的 iPhone 数据入口。 **[未确认使用 REA · 待验证]**
 - [Ricoh GXR：把现代 GR recipe 带进旧相机固件的 idea](cases/ricoh-gxr-modern-gr-recipes-idea.md) — 作者受 REA 热潮启发，希望为旧相机加入现代成像配方。 **[未确认使用 REA · 进行中]**
 - [Watch5 Pro：用 Claude + REA 添加健康传感器应用的报告](cases/watch5-pro-rea-health-app.md) — 作者称研究手表后安装自有应用，使用 Samsung Health 所用传感器。 **[REA · 待验证]**
-- [QUICKSURFACE AI：从扫描恢复参数CAD，新增Pro 2027已提供的说法](cases/quicksurface-ai-scan-parametric-cad.md) — 旧公告预定11月17日上线，11月26日德语通讯称Pro 2027自该日起已提供AI；从扫描到参数CAD的效果仍无样本或精度验证。 **[其他 AI 逆向 · 相关项目]**
+- [QUICKSURFACE AI：从扫描恢复参数CAD，厂商报告1分36秒重建](cases/quicksurface-ai-scan-parametric-cad.md) — 在Pro 2027提供AI的旧说法之外，QUICKSURFACE新帖报告AI重建1分36秒，对照估计手工3小时20分；未给样本或误差，不能认证精度、设计意图或普遍提速。 **[其他 AI 逆向 · 相关项目]**
 - [湿度读数：Agent 逆向蓝牙协议后制作个人 App](cases/bluetooth-humidity-agent-app.md) — 作者用读数比较加湿方式，并称应用完全由 Agent 研究蓝牙协议制作。 **[其他 AI 逆向 · 待验证]**
 - [Roborock：Agent 研究固件与 App 后重建家庭云的简报](cases/roborock-agent-local-cloud-report.md) — 回复称Agent研究石头设备固件和应用，以在家运行云端替代服务。 **[其他 AI 逆向 · 待验证]**
 - [读板仪滤光轮：Claude 研究设备通信与固件重置的报告](cases/plate-reader-filter-wheel-claude-repair.md) — 机械与光学检查正常却自检失败，作者称Claude通信、重置固件并建立监测脚本。 **[其他 AI 逆向 · 待验证]**
@@ -1647,6 +1648,7 @@
 
 ### 应用与客户端
 
+- [Vyro剪辑平台接Claude：Kev称逆向为API与MCP，串起找活动、剪片和提交](cases/creator-os-vyro-claude-api-mcp-clipping-report.md) — Kev Builds Apps报告Creator OS把Vyro逆向为API／MCP，让Claude查活动、剪视频并提交；6亿浏览与160万美元奖池是产品宣传快照，不是新集成收入或独立验收。 **[其他 AI 逆向 · 待验证]**
 - [iDroid原生运行iOS：兼容层有文档，AI数周完成仍是转述者推测](cases/idroid-ios-android-ai-attribution-speculation.md) — 中文候选以iDroid为AI辅助兼容工程例子；固定README说明ikernel接XNU调用、Metal转Vulkan和进行中限制，但未支持AI归因或数周工时。 **[未确认使用 REA · 待验证]**
 - [GenOffice功能替代：AI直接改Office文件，不等于逆向微软源码](cases/genoffice-ai-office-alternative-report.md) — 候选把GenOffice称为逆向终极替代；项目文档支持本地Office文件编辑、CLI与MCP，但AI参与是编辑能力，未证明该套件由AI逆向Office构建。 **[未确认使用 REA · 相关项目]**
 - [逆向1DesignTool：Khoa Nguyen为改善AI设计继续做研究系列](cases/1designtool-ai-design-reverse-series.md) — Khoa Nguyen预告逆向1DesignTool系列下一篇，问题是怎样让AI设计得更好；目标明确，但没有公开本条所用方法、模型或成果。 **[其他 AI 逆向 · 进行中]**
@@ -1698,7 +1700,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过。12月10日新帖称8个单核沙箱目标首次回答90ms，对比Ghidra12.2的6.3秒；另有使用者报告上下文开销。不同基准不混合，均未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月11日impulsive宣布0.2.1，报告DecBench非LLM排名及对Kuna速度、内存和回编行为优势。新基准与旧1203/1600回放、90ms首次回答分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3122,6 +3124,7 @@
 
 ### 算法与功能重建
 
+- [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**
 - [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
 - [Ricks Clips风格到自己的Shorts：Esha教程用Claude量截图并锁角色](cases/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — S1哥编译Esha教程：从参考截图拆线条、颜色和比例，再用Claude／HyperFrames逐场景做20至30秒短片；1200万播放属于参考频道，不是重建成果。 **[其他 AI 逆向 · 待验证]**
 - [竞品差评变还债表功能：Kamil Sattar的Claude／ChatGPT产品与广告重建转述](cases/kamil-sattar-claude-debt-sheet-competitor-reconstruction.md) — S1哥编译教程从Etsy、广告与差评反推还债表需求，再让Claude做表、参照竞品片写Seedance广告；20分钟与218974美元均是教程转述，非核验业绩。 **[其他 AI 逆向 · 待验证]**

@@ -1,7 +1,7 @@
 # Zword lets agents trace answers to original bytes: a Rust engine, paged MCP and bounded replay benchmarks
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-10
+Record date: 2026-12-11
 Stage: Analysis test
 
 A program digest at 03:01:21 Beijing time on December 8, 2026 introduces Zword as agent-driven reversing tied to bytes. A promotional post at 03:03:38 lists EXE, DLL, APK and firmware analysis, functions, references and build comparisons; a reply at 03:03:55 adds MCP integration and security-research uses. Supplementary research locates sai2fast/zword and reads the README, ghidra-compare-3 results and scorecard documentation at 13399e63690f8a15fdede1657a841b2aa420dcf6. That commit is dated December 7 at 22:08:51 Beijing time, before the then-current candidate window. These documents are supporting background, not independent reproduction.
@@ -16,6 +16,9 @@ At 11:37:21 on December 8, a user reports a four-and-a-half-minute build after c
 
 At 23:23:18 on December 10, Brixton Pham (@brixtonpham) claims a 90 ms first answer for Zword across eight sandboxed single-core binaries versus 6.3 seconds for headless Ghidra 12.2. The post also says each gate run recompiles and executes more than 300 decompiled functions against originals. It describes two standalone Rust binaries without JVM/Python requirements, paged one-call tools for finding, decompilation, callers, strings and diffs, and ELF, PE, Mach-O, dyld cache, APK and Wasm support across six architectures. These are the poster's claims, not execution results from this collection. The chart, revision and timing method were not inspected. First-answer latency is not complete export time, and the 300-plus gate functions are not added to the older 1,600 sampled replays. No target was built, dependency installed, binary run or benchmark repeated here; this remains a project-reported analysis test.
 
+At 02:45:59 Beijing time on December 11, impulsive (@weezerOSINT) announces 0.2.1 as released and claims first place among non-LLM decompilers on all three DecBench sets, including 8.9 percentage points above IDA Pro on unoptimized code. The post separately claims per-function comparisons on eight real binaries against Kuna: 6–21 times faster, 9.8 times less memory, and 54% more functions that recompile and behave like the original. These are the poster's release and benchmark reports, not an independently confirmed ranking or general equivalence guarantee. The attached charts, latest revision, set definitions, denominators, memory measure and test inputs were not checked. This is not merged with the earlier Ghidra/Borer replay or first-answer latency experiments, nor evidence that installation problems were fixed.
+
+December 11, 2026 new candidate: 22 likes, 568 views, 2 reposts, 2 replies. DecBench and Kuna numbers are the poster's reports, not independent rankings.
 December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 reply; 0/19/0/1; 0/25/0/0. Promotion is not independent validation.
 61 seconds, 1,203/1,600 and 47 single-call questions are project metrics, not rerun here. The agent-route proxy uses no model.
 At 11:37:21 Beijing time on December 8, 2026, a user reports a four-and-a-half-minute build after cloning, then all 12,486 functions in stripped python3.13 exported in six seconds with zero failures. They say descriptions for the default 22 tools consume 75 KB of context before analysis. No commit, hardware, command, exported files or semantic comparison is supplied. This is separate from the pinned README's Python 3.12 with 12,247 functions in 6.71 seconds. The claimed 22-tool default also differs from the older pinned README's compact core with on-demand discovery; version and configuration are unknown, so project documentation is not overwritten. The new post's snapshot is 1 like, 111 views, 1 repost and 1 reply. Another promotion in this window has 472 likes, 22,994 views, 59 reposts and 17 replies; that is circulation context, not benchmark reproduction.
@@ -32,5 +35,6 @@ At 16:14:45 Beijing time on December 10, 2026, impulsive (@weezerOSINT) responds
 - [User reports Python 3.13 exports and MCP context overhead, December 8, 2026 at 11:37:21 Beijing time](https://x.com/i/status/2130144675277251057)
 - [impulsive explains standalone CLI versus MCP configuration; 0.2.1 is still forthcoming, December 10, 2026 at 16:14:45 Beijing time](https://x.com/i/status/2130939261172224102)
 - [Brixton Pham reports first-answer latency and a 300-plus-function recompile/execute gate, December 10, 2026 at 23:23:18 Beijing time](https://x.com/i/status/2131047109755588663)
+- [impulsive announces 0.2.1 and DecBench/Kuna comparisons, December 11, 2026 at 02:45:59 Beijing time; charts not checked or benchmarks rerun](https://x.com/i/status/2131098115877036216)
 
 [中文](../zword-agent-binary-evidence-reverse-engineering-engine.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

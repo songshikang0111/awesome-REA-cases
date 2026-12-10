@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [REA不只复制：morluto称重混喜欢的作品做出小游戏并加入彩蛋](../cases/morluto-rea-remixed-favourites-small-game-report.md) — morluto报告团队用REA研究喜欢的东西并重混成一个可玩小游戏，作者串补充彩蛋；未命名参考作品或给出分析与行为对照，不据此声称忠实移植。 **[REA · 待验证]**
 - [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](../cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**
 - [Cricket07反编译与UE5重制：Dhaiwat列入100美元Claude订阅产物](../cases/cricket07-claude-decompilation-ue5-remaster-report.md) — Dhaiwat将cricket07 decompilation与UE5 remaster列入Claude项目清单；未给重建覆盖、可玩性或预算拆分，不把其他网站的数百万玩家算给它。 **[其他 AI 逆向 · 待验证]**
 - [Frog Heroes自测克隆风险：Yeonse先写规则，再让Codex与REA研究自己的游戏](../cases/yeonse-frog-heroes-rea-codex-preregistered-clone-experiment.md) — Yeonse让Codex在空虚拟机里只拿demo及公开宣传研究未发行Frog Heroes；不给源码、开发文档或人工帮助，预写停止与不发布规则，尚无克隆成绩。 **[REA · 进行中]**

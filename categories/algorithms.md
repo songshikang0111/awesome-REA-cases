@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](../cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**
 - [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](../cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
 - [Ricks Clips风格到自己的Shorts：Esha教程用Claude量截图并锁角色](../cases/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — S1哥编译Esha教程：从参考截图拆线条、颜色和比例，再用Claude／HyperFrames逐场景做20至30秒短片；1200万播放属于参考频道，不是重建成果。 **[其他 AI 逆向 · 待验证]**
 - [竞品差评变还债表功能：Kamil Sattar的Claude／ChatGPT产品与广告重建转述](../cases/kamil-sattar-claude-debt-sheet-competitor-reconstruction.md) — S1哥编译教程从Etsy、广告与差评反推还债表需求，再让Claude做表、参照竞品片写Seedance广告；20分钟与218974美元均是教程转述，非核验业绩。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Vyro剪辑平台接Claude：Kev称逆向为API与MCP，串起找活动、剪片和提交](../cases/creator-os-vyro-claude-api-mcp-clipping-report.md) — Kev Builds Apps报告Creator OS把Vyro逆向为API／MCP，让Claude查活动、剪视频并提交；6亿浏览与160万美元奖池是产品宣传快照，不是新集成收入或独立验收。 **[其他 AI 逆向 · 待验证]**
 - [iDroid原生运行iOS：兼容层有文档，AI数周完成仍是转述者推测](../cases/idroid-ios-android-ai-attribution-speculation.md) — 中文候选以iDroid为AI辅助兼容工程例子；固定README说明ikernel接XNU调用、Metal转Vulkan和进行中限制，但未支持AI归因或数周工时。 **[未确认使用 REA · 待验证]**
 - [GenOffice功能替代：AI直接改Office文件，不等于逆向微软源码](../cases/genoffice-ai-office-alternative-report.md) — 候选把GenOffice称为逆向终极替代；项目文档支持本地Office文件编辑、CLI与MCP，但AI参与是编辑能力，未证明该套件由AI逆向Office构建。 **[未确认使用 REA · 相关项目]**
 - [逆向1DesignTool：Khoa Nguyen为改善AI设计继续做研究系列](../cases/1designtool-ai-design-reverse-series.md) — Khoa Nguyen预告逆向1DesignTool系列下一篇，问题是怎样让AI设计得更好；目标明确，但没有公开本条所用方法、模型或成果。 **[其他 AI 逆向 · 进行中]**
@@ -53,7 +54,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过。12月10日新帖称8个单核沙箱目标首次回答90ms，对比Ghidra12.2的6.3秒；另有使用者报告上下文开销。不同基准不混合，均未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月11日impulsive宣布0.2.1，报告DecBench非LLM排名及对Kuna速度、内存和回编行为优势。新基准与旧1203/1600回放、90ms首次回答分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**

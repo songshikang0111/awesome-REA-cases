@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3657 cases & projects
+# 3660 cases & projects
 
-**Latest case source update:** December 10, 2026, 23:56 · **Last maintained:** December 11, 2026, 04:09 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 11, 2026, 03:33 · **Last maintained:** December 11, 2026, 04:20 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,10 +22,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and turn a reference edit into a personal video intro. These picks favor concrete uses, comparisons and explicit limits. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and adapt a reference edit. Concrete uses and bounded comparisons matter more than promises of universal reconstruction. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
-2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-10` latency report — **Rust and paged MCP** connect functions to evidence. Brixton Pham claims a **90 ms first answer versus Ghidra 12.2's 6.3 seconds** across eight sandboxed single-core binaries. This is not full-export time or the older **1,203/1,600 replay result**; a user also reports tool-description overhead. Chart not checked, benchmarks not rerun. `Analysis test`
+2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1 report — **Rust and paged MCP** connect functions to evidence. impulsive claims a lead on all three non-LLM DecBench sets and **54% more recompiled, behavior-matching functions than Kuna** on eight real binaries. These are distinct from the older replay and latency tests; charts and new benchmarks not checked here. `Analysis test`
 3. **[USB Blaster clones: trace the CPLD's origin](cases/en/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06` author article; `2026-12-07` retelling — Doug Brown has **Claude iterate Quartus designs**, then supplies ixo-jtag context after a first result misses 90 fuses. He reports **all 30,682 fuses matching on each of two clones**; not unique source recovery or a GPL ruling. Article read, comparison not rerun. `Analysis test`
 4. **[Oxo Synth2: keep Synth1 patches playable](cases/en/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07` report; `2026-12-03` pinned docs — chab credits **Claude-assisted audio measurement, not decompilation**, for a modern plugin with .sy1 imports. Docs list **4,270 reference renders** and cross-platform formats, not proof of identical sound for every patch. MIT code excludes names and icons. Docs read, audio comparisons not run. `In progress`
 5. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **685** |
+| [Games & preservation](categories/en/games.md) | **686** |
 | [Hardware & interoperability](categories/en/hardware.md) | **930** |
-| [Applications & clients](categories/en/apps.md) | **1472** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **570** |
+| [Applications & clients](categories/en/apps.md) | **1473** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **571** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 
