@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3645 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3657 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（683）
-- [硬件与设备互通](categories/hardware.md)（926）
-- [应用与客户端](categories/apps.md)（1469）
-- [算法与功能重建](categories/algorithms.md)（567）
+- [游戏与游戏保存](categories/games.md)（685）
+- [硬件与设备互通](categories/hardware.md)（930）
+- [应用与客户端](categories/apps.md)（1472）
+- [算法与功能重建](categories/algorithms.md)（570）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**
+- [Cricket07反编译与UE5重制：Dhaiwat列入100美元Claude订阅产物](cases/cricket07-claude-decompilation-ue5-remaster-report.md) — Dhaiwat将cricket07 decompilation与UE5 remaster列入Claude项目清单；未给重建覆盖、可玩性或预算拆分，不把其他网站的数百万玩家算给它。 **[其他 AI 逆向 · 待验证]**
 - [Frog Heroes自测克隆风险：Yeonse先写规则，再让Codex与REA研究自己的游戏](cases/yeonse-frog-heroes-rea-codex-preregistered-clone-experiment.md) — Yeonse让Codex在空虚拟机里只拿demo及公开宣传研究未发行Frog Heroes；不给源码、开发文档或人工帮助，预写停止与不发布规则，尚无克隆成绩。 **[REA · 进行中]**
 - [REA预告游戏拆客户端：Matt Van Horn报告从manifest读出彩蛋与模型线索](cases/rea-teaser-game-client-manifest-easter-eggs.md) — Matt称用curl和Python读取REA浏览器游戏的130资产、112对话文件与49个JS块；Reef和低拒绝模型是线索解读，未取得模型或服务端。 **[未确认使用 REA · 相关项目]**
 - [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**
@@ -712,6 +714,10 @@
 
 ### 硬件与设备互通
 
+- [Deskeys旧键盘接QMK：Sabatino称Claude研究PCB后约两小时完成](cases/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala称Claude研究Deskeys键盘PCB并为芯片编译QMK，使旧固件键盘获得现代固件支持；约两小时为作者自报，未给型号或测试矩阵。 **[其他 AI 逆向 · 待验证]**
+- [HP Envy在Omarchy更新BIOS：Gemini找到签名capsule与固件行为差异](cases/hp-envy-gemini-omarchy-signed-uefi-capsule-report.md) — Optional Rule称Gemini Neon找到Microsoft Update的HP签名UEFI capsule，绕开Windows安装器并排查BootNext与额外capsule问题；是Linux互通自述，不是破解签名。 **[其他 AI 逆向 · 待验证]**
+- [Google WiFi紫灯循环：Claude判路不通后，人工找到写保护螺丝与缺失工具](cases/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys转述六台Gale装OpenWrt，一台成功、五台紫灯循环；SuzyQ跟踪与主板检查指向写保护螺丝和固件缺flashrom，保留Claude受阻而非AI独立修复。 **[其他 AI 逆向 · 待验证]**
+- [车机装Android Auto：Claude Code研究固件与调试设置的未具名转述](cases/claude-car-firmware-android-auto-secondary-report.md) — 候选称看到用户用Claude Code研究车机固件、打开USB调试和开发者选项后直接安装Android Auto；车型、固件与实际验证缺失。 **[其他 AI 逆向 · 待验证]**
 - [HybridLink替代调试器固件：转述Claude从USB流量重建，项目仍提醒刷写风险](cases/stm32world-hybridlink-claude-usb-stlink-firmware.md) — Embedded Systems转述STM32World用Claude Code从USB抓包做出ST-Link兼容初版；固定README列多模式与真机测试，但仍标进行中、不随量产探针出货，四小时不是成熟固件总工时。 **[其他 AI 逆向 · 进行中]**
 - [40元大金空气传感器接双家庭平台：Tinn报告AI辅助刷固件](cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称二手大金空气传感器经AI按说明刷新固件后接入米家和Apple Home，报告温湿度、CO2、PM2.5和挥发物，甲醛能力不确定。 **[其他 AI 逆向 · 待验证]**
 - [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**
@@ -1641,6 +1647,9 @@
 
 ### 应用与客户端
 
+- [iDroid原生运行iOS：兼容层有文档，AI数周完成仍是转述者推测](cases/idroid-ios-android-ai-attribution-speculation.md) — 中文候选以iDroid为AI辅助兼容工程例子；固定README说明ikernel接XNU调用、Metal转Vulkan和进行中限制，但未支持AI归因或数周工时。 **[未确认使用 REA · 待验证]**
+- [GenOffice功能替代：AI直接改Office文件，不等于逆向微软源码](cases/genoffice-ai-office-alternative-report.md) — 候选把GenOffice称为逆向终极替代；项目文档支持本地Office文件编辑、CLI与MCP，但AI参与是编辑能力，未证明该套件由AI逆向Office构建。 **[未确认使用 REA · 相关项目]**
+- [逆向1DesignTool：Khoa Nguyen为改善AI设计继续做研究系列](cases/1designtool-ai-design-reverse-series.md) — Khoa Nguyen预告逆向1DesignTool系列下一篇，问题是怎样让AI设计得更好；目标明确，但没有公开本条所用方法、模型或成果。 **[其他 AI 逆向 · 进行中]**
 - [OmniREA两级逆向：先CLI初筛，再按需接REA与差分检查](cases/omnirea-two-tier-cli-mcp-triage-parity.md) — YASH以213工具3.39MB的MCP初始化开销为背景做两级框架；项目报告JS初筛70.2ms与400次VM检查，但任务不等价，差分样本不是形式化证明，隔离未独立审计。 **[REA · 分析测试]**
 - [Qwen4研究付费AI破甲软件：网上邻居报告开始逆向，尚无破解成果](cases/ai20777-qwen4-paid-ai-jailbreak-tool-reversing.md) — 网上邻居称Qwen4-35B-A3B 6-bit已破甲，正在让它研究一个收费的AI破甲软件；没有软件名、方法或结果，不把模型破甲成功写成目标已破解。 **[其他 AI 逆向 · 进行中]**
 - [全球贸易瓶颈图集重建：陶人称Codex读取DOM并接Three.js地图skill](cases/huastyle-codex-threejs-trade-chokepoint-atlas-rebuild.md) — 陶人报告用Codex/GPT-6、可读DOM与样式的MCP和Three.js地图skill重建交互式3D图集；45小时、554提示、162视觉审查属于所引原作，不是其复刻工时。 **[其他 AI 逆向 · 待验证]**
@@ -1689,7 +1698,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过；使用者称Python3.13六秒导出但22工具描述占75KB。12月10日回复区分独立CLI与AI配置，0.2.1仍待发布；基准未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过。12月10日新帖称8个单核沙箱目标首次回答90ms，对比Ghidra12.2的6.3秒；另有使用者报告上下文开销。不同基准不混合，均未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -2934,7 +2943,7 @@
 - [网站重建订单：作者自述的交付报告](cases/website-rebuild-report.md) — 作者称以 REA 辅助网站重建，缺少具体项目与验证。 **[REA · 待验证]**
 - [TradingView：复刻流程与免费 Premium 下载风险的证据边界](cases/tradingview-workflow.md) — TradingView重建与安装风险分开保留；FideEtFortitudine称不公开自用版本，建议Codex／REA和多类行情源。仍无代码与对照，免费数据、付费功能及年省32400美元未核。 **[REA · 待验证]**
 - [WHOOP：分析健康追踪设备的 Android App](cases/whoop-apk.md) — APK 分析线索新增 Zhoop / NOOP 替代客户端的二手报告，尚未独立验证。 **[未确认使用 REA · 待验证]**
-- [ArtCraft：不要把从零开发写成逆向 Adobe](cases/artcraft-boundary.md) — ArtCraft为从零重建的早期创作/Office套件；峰会转述称24小时得到Photoshop近似、约10倍启动速度，同时明确未100%等价，非反编译完成证明。 **[其他 AI 逆向 · 相关项目]**
+- [ArtCraft：不要把从零开发写成逆向 Adobe](cases/artcraft-boundary.md) — ArtCraft是从零重建的早期创作／Office套件。12月10日用户称PhotoCraft、FilmCraft可用；固定文档区分PSD渲染保持与字节一致，FilmCraft仍缺原生prproj与插件，非Adobe全面等价或反编译证明。 **[其他 AI 逆向 · 相关项目]**
 - [Obsidian：真实桌面包的大规模分析测试](cases/obsidian-asar.md) — 用户确认原 ASAR 包可完成分析，但没有具体功能重建。 **[REA · 分析测试]**
 - [大型 Android APK：真实生产包的分析需求](cases/large-android-apk.md) — 133MB、11 DEX 的安装包；原目标未见修复后复测。 **[REA · 进行中]**
 - [.NET NativeAOT：从原生二进制恢复 C# 信息的诉求](cases/nativeaot.md) — 已有部分元数据恢复，不是原 C# 工程恢复。 **[REA · 进行中]**
@@ -3113,6 +3122,9 @@
 
 ### 算法与功能重建
 
+- [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
+- [Ricks Clips风格到自己的Shorts：Esha教程用Claude量截图并锁角色](cases/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — S1哥编译Esha教程：从参考截图拆线条、颜色和比例，再用Claude／HyperFrames逐场景做20至30秒短片；1200万播放属于参考频道，不是重建成果。 **[其他 AI 逆向 · 待验证]**
+- [竞品差评变还债表功能：Kamil Sattar的Claude／ChatGPT产品与广告重建转述](cases/kamil-sattar-claude-debt-sheet-competitor-reconstruction.md) — S1哥编译教程从Etsy、广告与差评反推还债表需求，再让Claude做表、参照竞品片写Seedance广告；20分钟与218974美元均是教程转述，非核验业绩。 **[其他 AI 逆向 · 待验证]**
 - [20个爆款标题反推频道观众：Hugh Lee Johnson教程的Claude选题idea](cases/hugh-johnson-claude-twenty-outlier-titles-channel-idea.md) — S1哥编译教程建议选5个同领域频道，把20个异常高播放标题交Claude拆观众与问题，再结合从业经验出10个选题；没有指定频道或增长测试。 **[其他 AI 逆向 · 待验证]**
 - [NotebookLM拆YouTube频道：Solhawk用参考视频反推钩子、脚本与内容计划的idea](cases/solhawk-notebooklm-gemini-youtube-channel-pattern-workflow.md) — Solhawk提出导入10至15条高表现视频，拆前15至30秒钩子、选题与脚本，再做30天计划；根帖写六种方法，串实际编号至七，没有增长或变现实测。 **[其他 AI 逆向 · 待验证]**
 - [80年代3D代码与新AI汇编对照：Christophe de Dinechin的AI分析报告](cases/dinechin-ai-eighties-3d-commodore64-assembly-comparison.md) — Christophe de Dinechin称让AI分析1980年代末3D代码，再与现代AI为Commodore64生成的汇编比较；本帖没有目标程序名、算法结论或性能数字。 **[其他 AI 逆向 · 待验证]**

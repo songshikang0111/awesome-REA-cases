@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Deskeys旧键盘接QMK：Sabatino称Claude研究PCB后约两小时完成](../cases/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala称Claude研究Deskeys键盘PCB并为芯片编译QMK，使旧固件键盘获得现代固件支持；约两小时为作者自报，未给型号或测试矩阵。 **[其他 AI 逆向 · 待验证]**
+- [HP Envy在Omarchy更新BIOS：Gemini找到签名capsule与固件行为差异](../cases/hp-envy-gemini-omarchy-signed-uefi-capsule-report.md) — Optional Rule称Gemini Neon找到Microsoft Update的HP签名UEFI capsule，绕开Windows安装器并排查BootNext与额外capsule问题；是Linux互通自述，不是破解签名。 **[其他 AI 逆向 · 待验证]**
+- [Google WiFi紫灯循环：Claude判路不通后，人工找到写保护螺丝与缺失工具](../cases/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys转述六台Gale装OpenWrt，一台成功、五台紫灯循环；SuzyQ跟踪与主板检查指向写保护螺丝和固件缺flashrom，保留Claude受阻而非AI独立修复。 **[其他 AI 逆向 · 待验证]**
+- [车机装Android Auto：Claude Code研究固件与调试设置的未具名转述](../cases/claude-car-firmware-android-auto-secondary-report.md) — 候选称看到用户用Claude Code研究车机固件、打开USB调试和开发者选项后直接安装Android Auto；车型、固件与实际验证缺失。 **[其他 AI 逆向 · 待验证]**
 - [HybridLink替代调试器固件：转述Claude从USB流量重建，项目仍提醒刷写风险](../cases/stm32world-hybridlink-claude-usb-stlink-firmware.md) — Embedded Systems转述STM32World用Claude Code从USB抓包做出ST-Link兼容初版；固定README列多模式与真机测试，但仍标进行中、不随量产探针出货，四小时不是成熟固件总工时。 **[其他 AI 逆向 · 进行中]**
 - [40元大金空气传感器接双家庭平台：Tinn报告AI辅助刷固件](../cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称二手大金空气传感器经AI按说明刷新固件后接入米家和Apple Home，报告温湿度、CO2、PM2.5和挥发物，甲醛能力不确定。 **[其他 AI 逆向 · 待验证]**
 - [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](../cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**

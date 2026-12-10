@@ -1,7 +1,7 @@
 # ArtCraft：不要把从零开发写成逆向 Adobe
 
 分类：应用与客户端 · 其他 AI 逆向
-记录日期：2026-11-18
+记录日期：2026-12-10
 阶段：相关项目
 
 ArtCraft官网描述用Rust从零编写创作软件，多款仍早期测试或开发，不能把传播帖当“已完整逆向Adobe”。WordCraft、GridCraft、DeckCraft分别重建Word式文字处理、Excel式表格和PowerPoint式幻灯片，提供相应Office格式与MCP，README仍标alpha。10月12日PhotoCraft材料称PSD基于Adobe公开规范，UI、CLI、JSON、MCP共用500多命令，309个psd-tools样本中307个打开再保存后渲染一致，不是所有文件字节相同；不构成专业日用Photoshop替代或Adobe反编译证明。
@@ -12,7 +12,15 @@ ArtCraft官网描述用Rust从零编写创作软件，多款仍早期测试或�
 
 11月18日08:27:33，候选转述Brandon Thomas在AI Engineer CODE Summit 2026的“Let's Open Source the World”演讲。其路线是给模型照片编辑器的基本形状，再用大提示分离界面与功能、要求MCP和命令行接口；称约24小时得到熟悉、像样的Photoshop近似，启动约快10倍，但立即承认尚无100%对等。这是讲者经转述的开发和性能说法，没有计时、版本、设备或功能验收，不是独立复现。
 
-转述还列进行中的InDesign、Premiere、Office核心、Figma式协作与CAD方向，并称讲者认为PDFCraft已可用；这些不证明套件全面替代。作为同一套件生产流程的背景，帖子介绍内部Autocraft接issue、分类、Agent实现与决定反馈评估/训练；讲者说即将开源，转述者说今天可见仓库，两种时间状态不能混成峰会正式发布。人负责后端数据结构和接口、桌面应用更多交Agent，CI承压而自建也仅为演讲转述。本轮未观看演讲、读取所链Autocraft仓库或验证这些发布与能力，继续保留related-project及早期重建边界。
+转述还列进行中的InDesign、Premiere、Office核心、Figma式协作与CAD方向，并称讲者认为PDFCraft已可用；这些不证明套件全面替代。作为同一套件生产流程的背景，帖子介绍内部Autocraft接issue、分类、Agent实现与决定反馈评估/训练；讲者说即将开源，转述者说今天可见仓库，两种时间状态不能混成峰会正式发布。人负责后端数据结构和接口、桌面应用更多交Agent，CI承压而自建也仅为演讲转述。本合集未观看演讲、读取所链Autocraft仓库或验证这些发布与能力。
+
+12月10日23:19:30（北京时间），@Kuifjesdream称安装PhotoCraft和FilmCraft后免费可用、每周更新，并将它们归为AI逆向软件；这是用户体验而非开发者确认。补读PhotoCraft固定README（1e4efdde8cf13feac2ef81a7a303feaead228358，12月6日18:28:47北京时间）和FilmCraft固定README（22521ab4e01768cc5ccb681430754f53c904be3f，12月9日10:25:04北京时间），均早于本窗，只作背景补证。
+
+PhotoCraft文档称纯Rust从公开规范和观察行为重建图层、遮罩、调整、文字、矢量和笔刷，UI／CLI／JSON／MCP共用引擎，仍early alpha。自报psd-tools语料307/309、混合语料169/170重新保存后保持渲染；应用会重写资源、图层和composite，并非文件字节一致。只有独立craft-psd库对可解析语料声称字节往返一致；116/116形状图层像素匹配也不证明任意PSD或全部Photoshop行为等价。
+
+FilmCraft是纯Rust非线性剪辑、调色、音频、字幕和导出项目，也有共用UI／CLI／JSON／MCP引擎，仍alpha。文档标2026年10月10日重测的86%功能广度与56%实际工作成熟度是项目估计，不是本窗跑分或独立成功率。尚不能打开原生.prproj，须经FCP7 XML／AAF／OTIO；不支持VST3、Audio Units、OpenFX宿主，且列出大素材性能、部分CPU处理、硬件编码与相机素材测试不足，Windows／Linux测试少于macOS。
+
+MIT／Apache-2.0不授权Adobe软件或资产，Agent可操作不证明AI独立开发。未安装、导入工程、重跑PSD／像素或编码测试；保留既有ArtCraft ID、related-project及早期边界，新用户好评不覆盖旧负面体验。
 
 Office 补充发帖：2026-10-12T14:33:01+08:00（北京时间）
 Office 补充帖热度快照（2026-10-12）：0 赞｜19 浏览｜0 转发
@@ -25,6 +33,7 @@ PhotoCraft 补充帖热度快照（2026-10-12）：2 赞｜69 浏览｜0 转发
 10月15日16:00–20:00窗口补充：新传播帖将公开PSD/Office规范、观察按钮行为、与Photoshop渲染逐像素比较列为重建路线，并声称自行实现视频编解码器。公开规范与从零实现不等于反编译Adobe；像素验证和编解码范围仍为该帖转述，不将其扩大为全部套件兼容、法律保证或本合集测试。其星数宣传不作为新热度快照。
 11月3日Filmcraft候选快照0赞、16浏览、0转发；“像Premiere”仅为用户体验，没有功能对照。
 11月18日演讲转述封存1赞、619浏览、1转发、12回复；24小时、约10倍和PDFCraft可用均为转述，未核原演讲或产物。
+2026-12-10候选封存1赞、33浏览、0转发、0回复。307/309、169/170、116/116与86%／56%为不同项目自测或估计，不混加；未重跑。
 
 ## 来源
 
@@ -43,5 +52,8 @@ PhotoCraft 补充帖热度快照（2026-10-12）：2 赞｜69 浏览｜0 转发
 - [10月15日20:48：Ubuntu安装体验与非反编译边界转述](https://x.com/i/status/2110714534591713611)
 - [11月3日Filmcraft第三方体验与套件宣传，未验证等价](https://x.com/i/status/2117644109037085025)
 - [ArtCraft峰会演讲转述：24小时近似、非完整替代与生产流程，2026-11-18 08:27:33北京时间](https://x.com/i/status/2122849152648528045)
+- [Kuifjesdream的PhotoCraft与FilmCraft安装反馈，2026-12-10 23:19:30北京时间](https://x.com/i/status/2131046151906283672)
+- [补充PhotoCraft固定README：PSD渲染与字节往返的区别，提交2026-12-06，早于窗口](https://github.com/storytold/photocraft/blob/1e4efdde8cf13feac2ef81a7a303feaead228358/README.md)
+- [补充FilmCraft固定README：alpha、prproj及插件限制，提交2026-12-09，早于窗口](https://github.com/storytold/filmcraft/blob/22521ab4e01768cc5ccb681430754f53c904be3f/README.md)
 
 [English](en/artcraft-boundary.md) | [返回目录](../README.zh-CN.md)

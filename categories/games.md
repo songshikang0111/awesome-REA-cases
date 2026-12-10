@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](../cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**
+- [Cricket07反编译与UE5重制：Dhaiwat列入100美元Claude订阅产物](../cases/cricket07-claude-decompilation-ue5-remaster-report.md) — Dhaiwat将cricket07 decompilation与UE5 remaster列入Claude项目清单；未给重建覆盖、可玩性或预算拆分，不把其他网站的数百万玩家算给它。 **[其他 AI 逆向 · 待验证]**
 - [Frog Heroes自测克隆风险：Yeonse先写规则，再让Codex与REA研究自己的游戏](../cases/yeonse-frog-heroes-rea-codex-preregistered-clone-experiment.md) — Yeonse让Codex在空虚拟机里只拿demo及公开宣传研究未发行Frog Heroes；不给源码、开发文档或人工帮助，预写停止与不发布规则，尚无克隆成绩。 **[REA · 进行中]**
 - [REA预告游戏拆客户端：Matt Van Horn报告从manifest读出彩蛋与模型线索](../cases/rea-teaser-game-client-manifest-easter-eggs.md) — Matt称用curl和Python读取REA浏览器游戏的130资产、112对话文件与49个JS块；Reef和低拒绝模型是线索解读，未取得模型或服务端。 **[未确认使用 REA · 相关项目]**
 - [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](../cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**

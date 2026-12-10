@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](../cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
+- [Ricks Clips风格到自己的Shorts：Esha教程用Claude量截图并锁角色](../cases/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — S1哥编译Esha教程：从参考截图拆线条、颜色和比例，再用Claude／HyperFrames逐场景做20至30秒短片；1200万播放属于参考频道，不是重建成果。 **[其他 AI 逆向 · 待验证]**
+- [竞品差评变还债表功能：Kamil Sattar的Claude／ChatGPT产品与广告重建转述](../cases/kamil-sattar-claude-debt-sheet-competitor-reconstruction.md) — S1哥编译教程从Etsy、广告与差评反推还债表需求，再让Claude做表、参照竞品片写Seedance广告；20分钟与218974美元均是教程转述，非核验业绩。 **[其他 AI 逆向 · 待验证]**
 - [20个爆款标题反推频道观众：Hugh Lee Johnson教程的Claude选题idea](../cases/hugh-johnson-claude-twenty-outlier-titles-channel-idea.md) — S1哥编译教程建议选5个同领域频道，把20个异常高播放标题交Claude拆观众与问题，再结合从业经验出10个选题；没有指定频道或增长测试。 **[其他 AI 逆向 · 待验证]**
 - [NotebookLM拆YouTube频道：Solhawk用参考视频反推钩子、脚本与内容计划的idea](../cases/solhawk-notebooklm-gemini-youtube-channel-pattern-workflow.md) — Solhawk提出导入10至15条高表现视频，拆前15至30秒钩子、选题与脚本，再做30天计划；根帖写六种方法，串实际编号至七，没有增长或变现实测。 **[其他 AI 逆向 · 待验证]**
 - [80年代3D代码与新AI汇编对照：Christophe de Dinechin的AI分析报告](../cases/dinechin-ai-eighties-3d-commodore64-assembly-comparison.md) — Christophe de Dinechin称让AI分析1980年代末3D代码，再与现代AI为Commodore64生成的汇编比较；本帖没有目标程序名、算法结论或性能数字。 **[其他 AI 逆向 · 待验证]**

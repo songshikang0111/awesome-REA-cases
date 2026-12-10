@@ -1,7 +1,7 @@
 # ArtCraft: not proven Adobe or Office reverse engineering
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-11-18
+Record date: 2026-12-10
 Stage: Related project
 
 ArtCraft's website describes creative software written from scratch in Rust, with several products in early testing/development. Circulating posts do not establish complete Adobe reverse engineering. WordCraft, GridCraft and DeckCraft rebuild Word-style word processing, Excel-style spreadsheets and PowerPoint-style slides with corresponding Office formats and MCP; READMEs still label them alpha. October 12 PhotoCraft materials describe PSD support from Adobe's public specification and over 500 commands shared by UI, CLI, JSON and MCP. The reported 307 of 309 psd-tools samples render identically after open/save, not byte-identically in all cases. This is neither a professional everyday Photoshop replacement nor evidence of Adobe decompilation.
@@ -12,7 +12,15 @@ A candidate at 23:44:34 Beijing time on November 3, 2026, says the poster tried 
 
 At 08:27:33 Beijing time on November 18, a candidate relays Brandon Thomas's 'Let's Open Source the World' talk at AI Engineer CODE Summit 2026. The described approach gives the model a photo editor's basic shape, then uses a large prompt separating interface from functionality and requiring MCP and command-line interfaces. The speaker reportedly saw a familiar, decent Photoshop approximation after roughly 24 hours, starting about ten times faster, but immediately acknowledged less than 100% parity. These are relayed development and performance claims without timing records, versions, devices or feature acceptance, not independent reproduction.
 
-The account also lists ongoing InDesign, Premiere, core Office, Figma-like collaboration and CAD directions and says the speaker considers PDFCraft usable; this does not establish suite-wide replacement. As background on the same suite's production workflow, it describes internal Autocraft handling issues, triage, agent implementation and decision feedback for evaluation/training. The speaker calls open-sourcing imminent; the relayer says a repository is visible today. Those time-specific states must not be merged into a formal summit release. Human ownership of backend data structures/interfaces, greater desktop-agent autonomy and overloaded CI being replaced internally are likewise relayed claims. The talk was not watched and the linked Autocraft repository, releases and capabilities were not checked in this review. Status stays related-project with the early-reconstruction boundary intact.
+The account also lists ongoing InDesign, Premiere, core Office, Figma-like collaboration and CAD directions and says the speaker considers PDFCraft usable; this does not establish suite-wide replacement. As background on the same suite's production workflow, it describes internal Autocraft handling issues, triage, agent implementation and decision feedback for evaluation/training. The speaker calls open-sourcing imminent; the relayer says a repository is visible today. Those time-specific states must not be merged into a formal summit release. Human ownership of backend data structures/interfaces, greater desktop-agent autonomy and overloaded CI being replaced internally are likewise relayed claims. The talk and linked Autocraft repository, releases and capabilities were not checked here.
+
+At 23:19:30 Beijing time on December 10, @Kuifjesdream says they installed PhotoCraft and FilmCraft, found both usable and free with weekly updates, and attributes them to AI reverse engineering. This is user feedback rather than developer confirmation. Supplementary pinned READMEs were read: PhotoCraft revision 1e4efdde8cf13feac2ef81a7a303feaead228358, committed December 6 at 18:28:47 Beijing time, and FilmCraft revision 22521ab4e01768cc5ccb681430754f53c904be3f, committed December 9 at 10:25:04 Beijing time. Both predate this window and supply background only.
+
+PhotoCraft docs describe pure-Rust layers, masks, adjustments, type, vectors and brushes rebuilt from public specs and observed behavior, with a shared UI/CLI/JSON/MCP engine; it remains early alpha. The project reports preserved renders after re-saving 307/309 psd-tools files and 169/170 mixed-corpus files. The application rewrites resources, layers and the composite, so files are not byte-identical. Only the standalone craft-psd crate claims byte-identical round trips for parseable corpus files. A further 116/116 shape-layer pixel match does not establish arbitrary PSD or complete Photoshop behavior equivalence.
+
+FilmCraft provides pure-Rust nonlinear editing, grading, audio, captions and export through a shared UI/CLI/JSON/MCP engine and remains alpha. Its 86% feature breadth and 56% real-work readiness estimates, labeled re-measured October 10, 2026, are project assessments, not new window benchmarks or independent success rates. Native .prproj import is absent; sequences must use FCP7 XML/AAF/OTIO. VST3, Audio Units and OpenFX hosting are absent. Docs list large-footage performance, some CPU processing, hardware-encoding limits and insufficient real-camera testing; Windows/Linux receive less testing than macOS.
+
+MIT/Apache-2.0 licensing does not authorize Adobe software or assets, and agent-operable interfaces do not prove autonomous AI development. No installation, project import, PSD/pixel comparison or codec test was run here. The existing ArtCraft ID, related-project status and early-stage boundaries are retained; positive user feedback does not erase earlier negative experiences.
 
 Office follow-up posted: 2026-10-12T14:33:01+08:00 (Beijing time)
 Office follow-up engagement snapshot (2026-10-12): 0 likes | 19 views | 0 reposts
@@ -25,6 +33,7 @@ New usage report at 20:48 on October 15: the poster says all 13 apps from the we
 October 15, 16:00–20:00 follow-up: a new circulating post describes public PSD/Office specifications, observed button behavior and pixel-by-pixel comparison with Photoshop renders as the reconstruction approach, and claims independently implemented video codecs. Public specifications and implementation from scratch do not mean Adobe decompilation. Pixel validation and codec scope remain that post's account, not proof of suite-wide compatibility, a legal guarantee or tests by this collection. Its star-count promotion is not a new engagement snapshot.
 November 3 Filmcraft candidate snapshot: 0 likes, 16 views, 0 reposts. The Premiere comparison is only a user impression without feature tests.
 November 18 summit-retelling snapshot: 1 like, 619 views, 1 repost, 12 replies. Twenty-four hours, roughly ten times and usable PDFCraft are relayed claims without the original talk or outputs checked.
+December 10, 2026 sealed candidate: 1 like, 33 views, 0 reposts, 0 replies. 307/309, 169/170, 116/116 and 86%/56% are distinct project tests or estimates, not combined or rerun here.
 
 ## Sources
 
@@ -43,5 +52,8 @@ November 18 summit-retelling snapshot: 1 like, 619 views, 1 repost, 12 replies. 
 - [October 15, 20:48: Ubuntu installation experience and secondhand non-decompilation boundary](https://x.com/i/status/2110714534591713611)
 - [November 3: third-party Filmcraft experience and suite promotion, parity unverified](https://x.com/i/status/2117644109037085025)
 - [ArtCraft summit retelling: a 24-hour approximation, incomplete replacement and production workflow, November 18, 2026 at 08:27:33 Beijing time](https://x.com/i/status/2122849152648528045)
+- [Kuifjesdream's PhotoCraft and FilmCraft installation feedback, December 10, 2026 at 23:19:30 Beijing time](https://x.com/i/status/2131046151906283672)
+- [Supplementary pinned PhotoCraft README: preserved PSD renders versus byte round trips; committed December 6, 2026 before the window](https://github.com/storytold/photocraft/blob/1e4efdde8cf13feac2ef81a7a303feaead228358/README.md)
+- [Supplementary pinned FilmCraft README: alpha, prproj and plugin limitations; committed December 9, 2026 before the window](https://github.com/storytold/filmcraft/blob/22521ab4e01768cc5ccb681430754f53c904be3f/README.md)
 
 [中文](../artcraft-boundary.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)
