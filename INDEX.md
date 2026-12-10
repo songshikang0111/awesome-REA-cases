@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3602 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3611 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（676）
-- [硬件与设备互通](categories/hardware.md)（917）
-- [应用与客户端](categories/apps.md)（1455）
-- [算法与功能重建](categories/algorithms.md)（554）
+- [游戏与游戏保存](categories/games.md)（678）
+- [硬件与设备互通](categories/hardware.md)（920）
+- [应用与客户端](categories/apps.md)（1456）
+- [算法与功能重建](categories/algorithms.md)（557）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [PPSSPP 2.0：Henrik称Claude加速固件与模拟器工作，仍逐行人工审核](cases/ppsspp20-claude-reviewed-firmware-emulation-release.md) — sysxplore介绍PSP模拟器2.0；补读Henrik的12月9日发布文，确认固件/XMB、LLE与CPU一致性等项目报告，作者明确Claude非包办且人工逐行审核，未运行核验。 **[其他 AI 逆向 · 待验证]**
+- [Bounce Ball重回浏览器：Chris称Gemini从归档JS与Flash音频恢复地图和循环点](cases/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md) — Chris Stanchak称用Antigravity/Gemini 4 Carbon逆向Wayback归档JS和sound.swf，把1734列地图和12个MP3循环迁到现代JS/Web Audio，未运行或核对原版物理。 **[其他 AI 逆向 · 待验证]**
 - [3AGameFactory：从参考视频反推可编辑特效树的框架转述](cases/3agamefactory-reference-video-editable-vfx-pipeline.md) — 喵总研究所介绍3AGameFactory接Codex/Claude Code，把视频特效拆树并编译回引擎；1.7K stars、Apache-2.0及多引擎支持均为未核转述。 **[其他 AI 逆向 · 待验证]**
 - [Sonic 2的AI反编译视频转存：Coderot Woody指向Scott作品，方法与完成度未核](cases/sonic2-scott-ai-decompile-video-reupload-report.md) — Coderot Woody重传两段视频，称是Scott的Sonic 2 AI反编译作品；没有模型、代码或测试，不确认原版逻辑恢复、可玩性或完成度。 **[其他 AI 逆向 · 待验证]**
 - [Rygar接上Atari STE：Djamé称ChatGPT与Claude辅助引擎重建，沿用Amiga先行逆向](cases/rygar-atari-ste-chatgpt-claude-engine-rebuild.md) — Djamé称ChatGPT设计测试引擎、Claude接手修复，93次主要迭代与近300提示；明确沿用Amiga团队逆向及既有图形声音库，不是Agent从零独立完成。 **[其他 AI 逆向 · 进行中]**
@@ -125,7 +127,7 @@
 - [Marathon Recompiled：Sonic 2006静态重编译与AI提交署名转述](cases/marathon-sonic2006-static-recompilation-ai-credit-report.md) — yibie称Sonic 2006项目近期30提交有17处AI相关trailer；固定文档确认Xbox 360到三平台的重编译路线，但未披露AI分工。 **[未确认使用 REA · 相关项目]**
 - [Cosmic Supremacy重连服务器：GenAI辅助解码旧客户端，项目仍为多人beta](cases/cosmic-supremacy-resurgence-genai-server-reconstruction.md) — rsfutch77披露GenAI协助理解失落服务端命令并编写替代服务器；文档称多人仅一座沙盒星系、玩家消息未通，对手为规则AI而非强化学习。 **[其他 AI 逆向 · 进行中]**
 - [Xenosaga Trilogy Port：Claude辅助整合PS2反编译到Linux，第三部仍未开放](cases/xenosaga-trilogy-linux-claude-opokxeno-port.md) — 作者将Linux移植、启动器与工具归功Claude Code和OpokXeno反编译；自报第一部可玩、第二部测试中，第三部coming soon，许可仍有边界。 **[其他 AI 逆向 · 进行中]**
-- [bouncemarket弹珠预测：Claude机器人报告146／181局出手全中，并非开局预知](cases/bouncemarket-claude-physics-prediction-report.md) — 二手帖称Claude逆向弹珠物理146局全中；HN作者原评论实际为181局中选146局、算不及时跳过，随机种子恢复仍是未解决尝试。 **[其他 AI 逆向 · 待验证]**
+- [bouncemarket弹珠预测：Claude机器人报告146／181局出手全中，并非开局预知](cases/bouncemarket-claude-physics-prediction-report.md) — HN玩家自报181局选146局全中，非开局预知；12月10日转述再描述SSE、报价延迟与机器人拥挤成交，但未核代码/日志，不推进随机种子恢复或获利结论。 **[其他 AI 逆向 · 待验证]**
 - [Open Ultima 8 v0.5.8：Claude辅助Rust重建《创世纪VIII》引擎的转述](cases/open-ultima8-rust-claude-engine-v058.md) — The Gaming Emporium转述fswolf的Claude辅助Rust引擎；固定README明确复用Pentagram／ScummVM知识、读取U8.EXE武器表及存档sidecar，未验证全流程可玩。 **[其他 AI 逆向 · 待验证]**
 - [冷启动退全屏：Gemini分析metadata与汉化DLL的修复转述](cases/gemini-unity-versiondll-fullscreen-localization-fix.md) — JJBond转述Gemini解析global-metadata.dat，定位汉化插件version.dll并补丁后重启验证；游戏未具名，没有可核补丁或独立回归。 **[其他 AI 逆向 · 待验证]**
 - [Network Quest：以逆向Sierra代码为灵感，用AI循环制作网络分层冒险游戏](cases/capobianco-network-quest-sierra-code-ai-project.md) — John Capobianco称以逆向Sierra代码为灵感，用Astra GPT 6.2等制作Network Quest；当前聚焦物理层，七层关卡与开源仍属计划。 **[其他 AI 逆向 · 进行中]**
@@ -705,6 +707,9 @@
 
 ### 硬件与设备互通
 
+- [Devialet Phantom连接问题：iam4x提用Claude Code做固件并研究蓝牙协议](cases/iam4x-devialet-phantom-claude-bluetooth-firmware-idea.md) — 针对THISMA的Phantom长期连接与AirPlay抱怨，iam4x提出Claude Code固件和蓝牙逆向idea；没有代码、刷机或连接测试，也不把蓝牙自动等同AirPlay。 **[其他 AI 逆向 · 进行中]**
+- [Dell AW2725Q固件idea：Vash建议Claude逆向，背景是Windows更新限制与HDR抱怨](cases/vash-dell-aw2725q-claude-firmware-idea.md) — Vash向vaxry建议Claude逆向显示器固件；父链明确AW2725Q、暗部HDR与需Windows更新的抱怨，尚无固件分析、Linux更新工具或画质修复。 **[其他 AI 逆向 · 进行中]**
+- [物理开关选启动系统：Peter Kuhar建议Claude写USB HID固件接GRUB](cases/pkuhar-claude-usb-hid-grub-boot-switch-idea.md) — 针对Linux/Windows物理启动选择愿望，Peter给出D0/D1/D2接线、Claude生成USB HID固件、GRUB配置的互通idea；没给板卡与代码，未证明开机阶段可用。 **[其他 AI 逆向 · 进行中]**
 - [Tom Ballard的iPhone 6换系统：Kxians转述AI辅助，双摄像头成果未核](cases/tom-ballard-iphone6-ai-os-camera-report.md) — Kxians称Tom Ballard给12年前iPhone 6换系统并处理前后摄像头；补查Tom本人确认旧iPhone 6可运行，但驱动、AI分工与双摄功能没有验证记录。 **[其他 AI 逆向 · 待验证]**
 - [iPad mini 4跑Omarchy：Tom称Neon修GPU休眠与电池轮询，仍需继续完善](cases/tom-ballard-ipad-mini4-ai-linux-report.md) — Kxians转述旧iPad变Linux电脑；补读Tom 11月28日UTC原帖，称Antigravity Neon一轮修GPU休眠、重复启动与电池轮询，明确仍有工作，未核驱动和稳定性。 **[其他 AI 逆向 · 进行中]**
 - [Dell XPS接入iPhone AirDrop：Tom明确沿用t4t5先行工作，非从零独立恢复协议](cases/tom-ballard-dell-airdrop-ai-interoperability-report.md) — Kxians转述Dell接苹果隔空投送；Tom早期帖称XPS与iPhone原生AirDrop互通，沿用t4t5工作并提Agent社区，未核协议、认证或双向测试。 **[其他 AI 逆向 · 待验证]**
@@ -1625,6 +1630,7 @@
 
 ### 应用与客户端
 
+- [romtopsy：Tomasz称Claude在指导下把旧查看器做成浏览器ROM分析工具](cases/romtopsy-tomasz-slanina-claude-browser-binary-viewer.md) — Tomasz Slanina报告基于旧C++/Java数据查看器、由Claude主要编写romtopsy，用于模拟器、ROM、固件和恶意软件分析；本地文件不上传与解码范围均未实测。 **[其他 AI 逆向 · 相关项目]**
 - [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
 - [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
 - [双端弹窗定位：lightSky称Gemini Neon对比反编译逻辑并触发聊天取协议](cases/gemini-neon-ios-android-popup-protocol-debugging.md) — lightSky称Gemini 4 Neon凭截图与一句描述，对比iOS/Android逻辑并抓弹窗协议，修两项线上问题；应用未具名、代码与修复未核。 **[其他 AI 逆向 · 待验证]**
@@ -3083,6 +3089,9 @@
 
 ### 算法与功能重建
 
+- [从净值曲线反推投资策略：yummypyrus把曲线交AI的许愿式idea](cases/yummypyrus-nav-curve-ai-strategy-reconstruction-idea.md) — 作者称把某产品净值曲线交AI并要求逆向策略；没有产品名、模型、返回结果或验证，记录为输入明确的反推idea，不暗示能唯一恢复持仓或获得收益。 **[其他 AI 逆向 · 待验证]**
+- [商业片资产管线idea：Stanley提Nano Banana 3拆层，再用代码合成](cases/nano-banana3-layered-ad-assets-code-compositing-idea.md) — Stanley把透明通道、拆层、HEX锁色与深度图用于广告资产中台，建议只让20%高动态镜头用视频算力，再代码合成；70%降本缺基线与账单，未读方案全文。 **[其他 AI 逆向 · 待验证]**
+- [参考视频变审美技能：PracticalyAI剪辑流程的中文编译与人工反馈边界](cases/practicalyai-claude-reference-editing-style-skills-report.md) — 编译帖转述Kushank用Claude Opus拆3至6条参考片的节奏、字幕与调色，存规则和剪辑技能；称88秒毛坯约11分钟渲染，未看原教程或成片，不当相似度验证。 **[其他 AI 逆向 · 待验证]**
 - [lean-us-law重建法律规则：1516项逻辑故障没有一项由Lean证明的边界核查](cases/lexifina-lean-us-law-semantic-proof-boundary.md) — 候选长文区分法律文本结构与语义证明；固定12月8日提交的README、Norm.lean和结果摘要确认1516项logic中1514为reading、2为mechanical、0为proved，未执行构建或确认AI判读过程。 **[未确认使用 REA · 分析测试]**
 - [法国法律异常扫描：长文转述democrateinconu报3318项，非Lexifina复现](cases/french-law-democrateinconu-anomaly-scan-report.md) — lean-us-law评论长文另称democrateinconu对法国法扫出3318项异常；未读原串、规则表示或样本，AI参与、覆盖及准确性未核。 **[未确认使用 REA · 待验证]**
 - [意大利法形式规则idea：长文称dom_gag_96计划启动，尚非扫描成果](cases/italian-law-dom-gag96-formalization-idea.md) — 候选长文称dom_gag_96计划做意大利版本法律形式化；没有原帖全文、模型、实现或结果，保留具体国家目标和计划阶段，不当美国项目复现。 **[未确认使用 REA · 进行中]**

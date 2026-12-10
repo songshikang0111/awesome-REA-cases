@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从净值曲线反推投资策略：yummypyrus把曲线交AI的许愿式idea](../cases/yummypyrus-nav-curve-ai-strategy-reconstruction-idea.md) — 作者称把某产品净值曲线交AI并要求逆向策略；没有产品名、模型、返回结果或验证，记录为输入明确的反推idea，不暗示能唯一恢复持仓或获得收益。 **[其他 AI 逆向 · 待验证]**
+- [商业片资产管线idea：Stanley提Nano Banana 3拆层，再用代码合成](../cases/nano-banana3-layered-ad-assets-code-compositing-idea.md) — Stanley把透明通道、拆层、HEX锁色与深度图用于广告资产中台，建议只让20%高动态镜头用视频算力，再代码合成；70%降本缺基线与账单，未读方案全文。 **[其他 AI 逆向 · 待验证]**
+- [参考视频变审美技能：PracticalyAI剪辑流程的中文编译与人工反馈边界](../cases/practicalyai-claude-reference-editing-style-skills-report.md) — 编译帖转述Kushank用Claude Opus拆3至6条参考片的节奏、字幕与调色，存规则和剪辑技能；称88秒毛坯约11分钟渲染，未看原教程或成片，不当相似度验证。 **[其他 AI 逆向 · 待验证]**
 - [lean-us-law重建法律规则：1516项逻辑故障没有一项由Lean证明的边界核查](../cases/lexifina-lean-us-law-semantic-proof-boundary.md) — 候选长文区分法律文本结构与语义证明；固定12月8日提交的README、Norm.lean和结果摘要确认1516项logic中1514为reading、2为mechanical、0为proved，未执行构建或确认AI判读过程。 **[未确认使用 REA · 分析测试]**
 - [法国法律异常扫描：长文转述democrateinconu报3318项，非Lexifina复现](../cases/french-law-democrateinconu-anomaly-scan-report.md) — lean-us-law评论长文另称democrateinconu对法国法扫出3318项异常；未读原串、规则表示或样本，AI参与、覆盖及准确性未核。 **[未确认使用 REA · 待验证]**
 - [意大利法形式规则idea：长文称dom_gag_96计划启动，尚非扫描成果](../cases/italian-law-dom-gag96-formalization-idea.md) — 候选长文称dom_gag_96计划做意大利版本法律形式化；没有原帖全文、模型、实现或结果，保留具体国家目标和计划阶段，不当美国项目复现。 **[未确认使用 REA · 进行中]**

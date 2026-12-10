@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [romtopsy：Tomasz称Claude在指导下把旧查看器做成浏览器ROM分析工具](../cases/romtopsy-tomasz-slanina-claude-browser-binary-viewer.md) — Tomasz Slanina报告基于旧C++/Java数据查看器、由Claude主要编写romtopsy，用于模拟器、ROM、固件和恶意软件分析；本地文件不上传与解码范围均未实测。 **[其他 AI 逆向 · 相关项目]**
 - [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](../cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
 - [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](../cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
 - [双端弹窗定位：lightSky称Gemini Neon对比反编译逻辑并触发聊天取协议](../cases/gemini-neon-ios-android-popup-protocol-debugging.md) — lightSky称Gemini 4 Neon凭截图与一句描述，对比iOS/Android逻辑并抓弹窗协议，修两项线上问题；应用未具名、代码与修复未核。 **[其他 AI 逆向 · 待验证]**

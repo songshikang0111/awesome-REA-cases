@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Devialet Phantom连接问题：iam4x提用Claude Code做固件并研究蓝牙协议](../cases/iam4x-devialet-phantom-claude-bluetooth-firmware-idea.md) — 针对THISMA的Phantom长期连接与AirPlay抱怨，iam4x提出Claude Code固件和蓝牙逆向idea；没有代码、刷机或连接测试，也不把蓝牙自动等同AirPlay。 **[其他 AI 逆向 · 进行中]**
+- [Dell AW2725Q固件idea：Vash建议Claude逆向，背景是Windows更新限制与HDR抱怨](../cases/vash-dell-aw2725q-claude-firmware-idea.md) — Vash向vaxry建议Claude逆向显示器固件；父链明确AW2725Q、暗部HDR与需Windows更新的抱怨，尚无固件分析、Linux更新工具或画质修复。 **[其他 AI 逆向 · 进行中]**
+- [物理开关选启动系统：Peter Kuhar建议Claude写USB HID固件接GRUB](../cases/pkuhar-claude-usb-hid-grub-boot-switch-idea.md) — 针对Linux/Windows物理启动选择愿望，Peter给出D0/D1/D2接线、Claude生成USB HID固件、GRUB配置的互通idea；没给板卡与代码，未证明开机阶段可用。 **[其他 AI 逆向 · 进行中]**
 - [Tom Ballard的iPhone 6换系统：Kxians转述AI辅助，双摄像头成果未核](../cases/tom-ballard-iphone6-ai-os-camera-report.md) — Kxians称Tom Ballard给12年前iPhone 6换系统并处理前后摄像头；补查Tom本人确认旧iPhone 6可运行，但驱动、AI分工与双摄功能没有验证记录。 **[其他 AI 逆向 · 待验证]**
 - [iPad mini 4跑Omarchy：Tom称Neon修GPU休眠与电池轮询，仍需继续完善](../cases/tom-ballard-ipad-mini4-ai-linux-report.md) — Kxians转述旧iPad变Linux电脑；补读Tom 11月28日UTC原帖，称Antigravity Neon一轮修GPU休眠、重复启动与电池轮询，明确仍有工作，未核驱动和稳定性。 **[其他 AI 逆向 · 进行中]**
 - [Dell XPS接入iPhone AirDrop：Tom明确沿用t4t5先行工作，非从零独立恢复协议](../cases/tom-ballard-dell-airdrop-ai-interoperability-report.md) — Kxians转述Dell接苹果隔空投送；Tom早期帖称XPS与iPhone原生AirDrop互通，沿用t4t5工作并提Agent社区，未核协议、认证或双向测试。 **[其他 AI 逆向 · 待验证]**

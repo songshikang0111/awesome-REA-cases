@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [PPSSPP 2.0：Henrik称Claude加速固件与模拟器工作，仍逐行人工审核](../cases/ppsspp20-claude-reviewed-firmware-emulation-release.md) — sysxplore介绍PSP模拟器2.0；补读Henrik的12月9日发布文，确认固件/XMB、LLE与CPU一致性等项目报告，作者明确Claude非包办且人工逐行审核，未运行核验。 **[其他 AI 逆向 · 待验证]**
+- [Bounce Ball重回浏览器：Chris称Gemini从归档JS与Flash音频恢复地图和循环点](../cases/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md) — Chris Stanchak称用Antigravity/Gemini 4 Carbon逆向Wayback归档JS和sound.swf，把1734列地图和12个MP3循环迁到现代JS/Web Audio，未运行或核对原版物理。 **[其他 AI 逆向 · 待验证]**
 - [3AGameFactory：从参考视频反推可编辑特效树的框架转述](../cases/3agamefactory-reference-video-editable-vfx-pipeline.md) — 喵总研究所介绍3AGameFactory接Codex/Claude Code，把视频特效拆树并编译回引擎；1.7K stars、Apache-2.0及多引擎支持均为未核转述。 **[其他 AI 逆向 · 待验证]**
 - [Sonic 2的AI反编译视频转存：Coderot Woody指向Scott作品，方法与完成度未核](../cases/sonic2-scott-ai-decompile-video-reupload-report.md) — Coderot Woody重传两段视频，称是Scott的Sonic 2 AI反编译作品；没有模型、代码或测试，不确认原版逻辑恢复、可玩性或完成度。 **[其他 AI 逆向 · 待验证]**
 - [Rygar接上Atari STE：Djamé称ChatGPT与Claude辅助引擎重建，沿用Amiga先行逆向](../cases/rygar-atari-ste-chatgpt-claude-engine-rebuild.md) — Djamé称ChatGPT设计测试引擎、Claude接手修复，93次主要迭代与近300提示；明确沿用Amiga团队逆向及既有图形声音库，不是Agent从零独立完成。 **[其他 AI 逆向 · 进行中]**
@@ -101,7 +103,7 @@
 - [Marathon Recompiled：Sonic 2006静态重编译与AI提交署名转述](../cases/marathon-sonic2006-static-recompilation-ai-credit-report.md) — yibie称Sonic 2006项目近期30提交有17处AI相关trailer；固定文档确认Xbox 360到三平台的重编译路线，但未披露AI分工。 **[未确认使用 REA · 相关项目]**
 - [Cosmic Supremacy重连服务器：GenAI辅助解码旧客户端，项目仍为多人beta](../cases/cosmic-supremacy-resurgence-genai-server-reconstruction.md) — rsfutch77披露GenAI协助理解失落服务端命令并编写替代服务器；文档称多人仅一座沙盒星系、玩家消息未通，对手为规则AI而非强化学习。 **[其他 AI 逆向 · 进行中]**
 - [Xenosaga Trilogy Port：Claude辅助整合PS2反编译到Linux，第三部仍未开放](../cases/xenosaga-trilogy-linux-claude-opokxeno-port.md) — 作者将Linux移植、启动器与工具归功Claude Code和OpokXeno反编译；自报第一部可玩、第二部测试中，第三部coming soon，许可仍有边界。 **[其他 AI 逆向 · 进行中]**
-- [bouncemarket弹珠预测：Claude机器人报告146／181局出手全中，并非开局预知](../cases/bouncemarket-claude-physics-prediction-report.md) — 二手帖称Claude逆向弹珠物理146局全中；HN作者原评论实际为181局中选146局、算不及时跳过，随机种子恢复仍是未解决尝试。 **[其他 AI 逆向 · 待验证]**
+- [bouncemarket弹珠预测：Claude机器人报告146／181局出手全中，并非开局预知](../cases/bouncemarket-claude-physics-prediction-report.md) — HN玩家自报181局选146局全中，非开局预知；12月10日转述再描述SSE、报价延迟与机器人拥挤成交，但未核代码/日志，不推进随机种子恢复或获利结论。 **[其他 AI 逆向 · 待验证]**
 - [Open Ultima 8 v0.5.8：Claude辅助Rust重建《创世纪VIII》引擎的转述](../cases/open-ultima8-rust-claude-engine-v058.md) — The Gaming Emporium转述fswolf的Claude辅助Rust引擎；固定README明确复用Pentagram／ScummVM知识、读取U8.EXE武器表及存档sidecar，未验证全流程可玩。 **[其他 AI 逆向 · 待验证]**
 - [冷启动退全屏：Gemini分析metadata与汉化DLL的修复转述](../cases/gemini-unity-versiondll-fullscreen-localization-fix.md) — JJBond转述Gemini解析global-metadata.dat，定位汉化插件version.dll并补丁后重启验证；游戏未具名，没有可核补丁或独立回归。 **[其他 AI 逆向 · 待验证]**
 - [Network Quest：以逆向Sierra代码为灵感，用AI循环制作网络分层冒险游戏](../cases/capobianco-network-quest-sierra-code-ai-project.md) — John Capobianco称以逆向Sierra代码为灵感，用Astra GPT 6.2等制作Network Quest；当前聚焦物理层，七层关卡与开源仍属计划。 **[其他 AI 逆向 · 进行中]**
