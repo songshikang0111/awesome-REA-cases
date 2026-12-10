@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [REA预告游戏拆客户端：Matt Van Horn报告从manifest读出彩蛋与模型线索](../cases/rea-teaser-game-client-manifest-easter-eggs.md) — Matt称用curl和Python读取REA浏览器游戏的130资产、112对话文件与49个JS块；Reef和低拒绝模型是线索解读，未取得模型或服务端。 **[未确认使用 REA · 相关项目]**
 - [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](../cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**
 - [Tombi-Decomp v0.8.0：转述称AI辅助的PS1原生移植覆盖3DS与Android](../cases/tombi-decomp-ai-disclosed-native-port-report.md) — The Gaming Emporium介绍afsenovilla的Tombi/Tomba移植，称三地区100%函数匹配、144FPS及恢复删减内容，披露AI辅助；未读源码或复跑匹配。 **[其他 AI 逆向 · 待验证]**
 - [Mario 64到Atari Jaguar：Retro Gaming Boss预告AI辅助反编译保存游戏的视频](../cases/mario64-atari-jaguar-ai-decompilation-video-preview.md) — Retro Gaming Boss称新视频将讲AI辅助反编译让Mario 64进入Atari Jaguar；未指明移植作者、代码、完成度或AI分工，仅按目标明确的视频预告收录。 **[其他 AI 逆向 · 待验证]**

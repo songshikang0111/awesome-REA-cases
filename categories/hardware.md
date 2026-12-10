@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](../cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**
+- [Muse Charm安装Claude Code：Jackson Schwaick的设备逆向尝试](../cases/muse-charm-claude-code-device-reversing.md) — Jackson称正在逆向Muse Charm以安装Claude Code；未给固件、调试步骤或安装结果，不能推断Claude参与逆向过程。 **[未确认使用 REA · 进行中]**
+- [Nate直播键盘固件hacking：计划用Codex mini动手研究](../cases/nate-codex-mini-keyboard-firmware-live.md) — Nate的直播安排列Codex mini键盘固件hacking；未给型号、修改功能或成功刷写记录，不把同场Kimi算力配置归为逆向成果。 **[其他 AI 逆向 · 进行中]**
 - [Logic Boole 16：Michael称用skill与MCP让Claude采集并解码硬件总线](../cases/logic-boole16-agent-bus-capture-mcp-report.md) — Michael W.称114美元的Logic Boole 16开放板卡、FPGA、固件和软件，并提供skill/MCP供Claude Code抓信号与解码；未见具体协议恢复或采集测试。 **[其他 AI 逆向 · 相关项目]**
 - [Devialet Phantom连接问题：iam4x提用Claude Code做固件并研究蓝牙协议](../cases/iam4x-devialet-phantom-claude-bluetooth-firmware-idea.md) — 针对THISMA的Phantom长期连接与AirPlay抱怨，iam4x提出Claude Code固件和蓝牙逆向idea；没有代码、刷机或连接测试，也不把蓝牙自动等同AirPlay。 **[其他 AI 逆向 · 进行中]**
 - [Dell AW2725Q固件idea：Vash建议Claude逆向，背景是Windows更新限制与HDR抱怨](../cases/vash-dell-aw2725q-claude-firmware-idea.md) — Vash向vaxry建议Claude逆向显示器固件；父链明确AW2725Q、暗部HDR与需Windows更新的抱怨，尚无固件分析、Linux更新工具或画质修复。 **[其他 AI 逆向 · 进行中]**

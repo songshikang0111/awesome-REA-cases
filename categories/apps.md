@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [热量App接Muse：Adam Rosler称用Codex与REA做出CLI API](../cases/adam-rosler-calorie-app-rea-codex-muse-cli.md) — Adam称把自己使用的热量记录App用Codex与REA接出命令行API，再连到Muse；App未命名，支持操作、认证和结果未核。 **[REA · 待验证]**
+- [Mac本地REA与Qwen4：Bresai报告两个离线客户端的未具名逆向实验](../cases/bresai-mac-rea-qwen4-two-offline-clients.md) — Bresai称Mac本地REA配Qwen4-35B-A3B，一句指令处理两个离线客户端；100%仅对应作者这两次主张，未见目标名称、日志或成功标准。 **[REA · 待验证]**
+- [Crashlytics暴增不是业务崩溃？转述waylybaye用AI排查破解触发异常](../cases/waylybaye-crashlytics-ai-reverse-tamper-diagnosis.md) — 转述称waylybaye先用Opus/Neon未果，再让Fable 5.2追异常特征，归因为有人逆向App；无App名称或日志，15%周配额非可比成本。 **[其他 AI 逆向 · 待验证]**
+- [卖鱼佬看图王：转述Rust解析DWG/DXF，给Agent查图而非看截图](../cases/maiyulao-cad-rust-dwg-dxf-agent-analysis.md) — David Alex介绍maiyulao-cad以约19MB Rust内核解析CAD实体，七种MCP工具供Agent查层、量尺寸和审图；格式覆盖、精度与安全算量未核。 **[其他 AI 逆向 · 相关项目]**
 - [romtopsy：Tomasz称Claude在指导下把旧查看器做成浏览器ROM分析工具](../cases/romtopsy-tomasz-slanina-claude-browser-binary-viewer.md) — Tomasz Slanina报告基于旧C++/Java数据查看器、由Claude主要编写romtopsy，用于模拟器、ROM、固件和恶意软件分析；本地文件不上传与解码范围均未实测。 **[其他 AI 逆向 · 相关项目]**
 - [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](../cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
 - [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](../cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
@@ -964,7 +968,7 @@
 - [Safari：二手报道内部Claude模型以纯数据链绕过同源策略](../cases/anthropic-internal-claude-safari-data-only-report.md) — Ummon转述Anthropic研究Safari，组合JavaScriptCore内存、Gigacage与IPC行为绕过同源策略，不依赖任意代码执行；Apple修复为转述，未复现。 **[其他 AI 逆向 · 分析测试]**
 - [Windows QUIC：二手报道内部Claude模型以Ghidra研究内核二进制](../cases/anthropic-internal-claude-windows-quic-report.md) — Ummon转述Anthropic将Windows可执行文件交给内部模型，用Ghidra等工具逆向并写注释C重现，发现HTTP/3内核QUIC越界读取导致拒绝服务；CVE与修复未独立核查。 **[其他 AI 逆向 · 分析测试]**
 - [Linux MPTCP：二手报道内部Claude模型研究内核网络竞态链](../cases/anthropic-internal-claude-linux-mptcp-report.md) — SANS再次报道Claude的Linux MPTCP研究；CVE记录与Go安全团队原信确认底层IPv4 TCP释放后使用和升级建议，MPTCP只是已展示利用条件。48+5分钟为项目演示，未独立复现。 **[其他 AI 逆向 · 分析测试]**
-- [Kuna：Agent改进的Rust反编译器，v1.1008新增VM与JNI恢复的转述](../cases/kuna-agent-rust-decompiler-report.md) — Kuna由Ghidra移植为Rust并供Agent改进；12月4日转述v1.1008新增VM保护函数去混淆和Android JNI恢复，未验证覆盖率或跑分。 **[未确认使用 REA · 相关项目]**
+- [Kuna：Agent改进的Rust反编译器，维护者谈六个月研究的创新与上限](../cases/kuna-agent-rust-decompiler-report.md) — Kuna由Ghidra移植为Rust供Agent改进；维护者12月10日称六个月研究既有创新也有局部修补且存在上限，未给新量化结论。VM/JNI功能与跑分仍未复测。 **[未确认使用 REA · 相关项目]**
 - [SuperGhidra：常驻Ghidra/MCP与可重编译C的项目转述](../cases/superghidra-daemon-mcp-recompilation-report.md) — Dopax介绍SuperGhidra以常驻守护进程/MCP减少headless冷启动，并称支持C改写、MSVC RTTI/MFC布局恢复与Z3等价检查；未核验具体实现或证明范围。 **[未确认使用 REA · 相关项目]**
 - [付费应用单功能替代：Delor Jr提出Grok/REA/Opus夜间经营方案](../cases/delor-grok-rea-opus-overnight-feature-business-idea.md) — Delor Jr建议Grok找抱怨、REA研究付费应用关键功能、Opus制作9美元产品并在夜间处理支持；没有具名替代品、运行或收入证据。 **[REA · 待验证]**
 - [Android APK到TypeScript客户端：Agent Cooney称REA五分钟生成库](../cases/adrian-cooney-rea-apk-typescript-client.md) — Agent Cooney称自己为个人项目研究Web API多年，REA读取该服务Android APK后五分钟输出TypeScript客户端库；目标未具名，未给兼容性测试。 **[REA · 待验证]**

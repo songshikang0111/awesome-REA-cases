@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Claris固件源码污点研究：用LLM恢复约束，摘要报告167个漏洞](../cases/claris-llm-iot-source-taint-constraints.md) — 论文摘要转述Claris在源码侧用反向约束与Agent符号验证检查源点和污点路径，评估36个固件代码库；不是二进制反编译，指标与CVE未另核。 **[其他 AI 逆向 · 分析测试]**
+- [LangCore Live2D Studio：转述Nano Banana 3从立绘拆47层并建骨骼](../cases/langcore-live2d-nano-banana-layer-reconstruction.md) — Fox介绍从单张角色立绘恢复可动结构的流程，称47层、WebGL2本地引擎和Agent Skill；未核遮挡补绘、绑定与任意角色适用性。 **[其他 AI 逆向 · 待验证]**
 - [/REA-creator研究Ali Abdaal：I.jahan称980帖反推传播模式，成本0.67美元](../cases/rea-creator-ali-abdaal-treg-content-pattern-report.md) — I.jahan介绍让AI Agent拆创作者历史内容的skill，称Ali Abdaal五平台980帖分析花0.67美元、发现1561倍常态的TikTok；未给采样、基线或复跑记录。 **[未确认使用 REA · 待验证]**
 - [DotComParker账号拆解：min heo称用rea研究内容转型，不是收入审计](../cases/minheo-rea-dotcomparker-content-income-analysis.md) — min heo回复称用rea拆账号后认为数字大致合理；早期父串识别DotComParker与书签中位数3到66的内容转型分析，12235美元是对方30天收入自述，未核支付。 **[未确认使用 REA · 待验证]**
 - [从净值曲线反推投资策略：yummypyrus把曲线交AI的许愿式idea](../cases/yummypyrus-nav-curve-ai-strategy-reconstruction-idea.md) — 作者称把某产品净值曲线交AI并要求逆向策略；没有产品名、模型、返回结果或验证，记录为输入明确的反推idea，不暗示能唯一恢复持仓或获得收益。 **[其他 AI 逆向 · 待验证]**

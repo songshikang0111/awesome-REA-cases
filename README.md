@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3617 cases & projects
+# 3627 cases & projects
 
-**Latest case source update:** December 10, 2026, 06:38 · **Last maintained:** December 10, 2026, 16:01 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 10, 2026, 11:45 · **Last maintained:** December 10, 2026, 16:15 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and replace a lost game's Flash audio. These picks favor documented methods and bounded results over release claims alone. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and replace a lost game's Flash audio. Documented comparisons and explicit limits take priority over one-prompt success claims. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08` user report; `2026-12-07` pinned docs — **Rust and paged MCP** connect functions to evidence. The project reports **1,203/1,600 replay passes**; a user reports six-second Python 3.13 exports but **75 KB for 22 tool descriptions**. Export success is not semantic correctness; versions and settings differ. Not rerun here. `Analysis test`
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **681** |
-| [Hardware & interoperability](categories/en/hardware.md) | **921** |
-| [Applications & clients](categories/en/apps.md) | **1456** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **559** |
+| [Games & preservation](categories/en/games.md) | **682** |
+| [Hardware & interoperability](categories/en/hardware.md) | **924** |
+| [Applications & clients](categories/en/apps.md) | **1460** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **561** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

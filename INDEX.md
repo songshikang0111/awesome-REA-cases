@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3617 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3627 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（681）
-- [硬件与设备互通](categories/hardware.md)（921）
-- [应用与客户端](categories/apps.md)（1456）
-- [算法与功能重建](categories/algorithms.md)（559）
+- [游戏与游戏保存](categories/games.md)（682）
+- [硬件与设备互通](categories/hardware.md)（924）
+- [应用与客户端](categories/apps.md)（1460）
+- [算法与功能重建](categories/algorithms.md)（561）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [REA预告游戏拆客户端：Matt Van Horn报告从manifest读出彩蛋与模型线索](cases/rea-teaser-game-client-manifest-easter-eggs.md) — Matt称用curl和Python读取REA浏览器游戏的130资产、112对话文件与49个JS块；Reef和低拒绝模型是线索解读，未取得模型或服务端。 **[未确认使用 REA · 相关项目]**
 - [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**
 - [Tombi-Decomp v0.8.0：转述称AI辅助的PS1原生移植覆盖3DS与Android](cases/tombi-decomp-ai-disclosed-native-port-report.md) — The Gaming Emporium介绍afsenovilla的Tombi/Tomba移植，称三地区100%函数匹配、144FPS及恢复删减内容，披露AI辅助；未读源码或复跑匹配。 **[其他 AI 逆向 · 待验证]**
 - [Mario 64到Atari Jaguar：Retro Gaming Boss预告AI辅助反编译保存游戏的视频](cases/mario64-atari-jaguar-ai-decompilation-video-preview.md) — Retro Gaming Boss称新视频将讲AI辅助反编译让Mario 64进入Atari Jaguar；未指明移植作者、代码、完成度或AI分工，仅按目标明确的视频预告收录。 **[其他 AI 逆向 · 待验证]**
@@ -710,6 +711,9 @@
 
 ### 硬件与设备互通
 
+- [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**
+- [Muse Charm安装Claude Code：Jackson Schwaick的设备逆向尝试](cases/muse-charm-claude-code-device-reversing.md) — Jackson称正在逆向Muse Charm以安装Claude Code；未给固件、调试步骤或安装结果，不能推断Claude参与逆向过程。 **[未确认使用 REA · 进行中]**
+- [Nate直播键盘固件hacking：计划用Codex mini动手研究](cases/nate-codex-mini-keyboard-firmware-live.md) — Nate的直播安排列Codex mini键盘固件hacking；未给型号、修改功能或成功刷写记录，不把同场Kimi算力配置归为逆向成果。 **[其他 AI 逆向 · 进行中]**
 - [Logic Boole 16：Michael称用skill与MCP让Claude采集并解码硬件总线](cases/logic-boole16-agent-bus-capture-mcp-report.md) — Michael W.称114美元的Logic Boole 16开放板卡、FPGA、固件和软件，并提供skill/MCP供Claude Code抓信号与解码；未见具体协议恢复或采集测试。 **[其他 AI 逆向 · 相关项目]**
 - [Devialet Phantom连接问题：iam4x提用Claude Code做固件并研究蓝牙协议](cases/iam4x-devialet-phantom-claude-bluetooth-firmware-idea.md) — 针对THISMA的Phantom长期连接与AirPlay抱怨，iam4x提出Claude Code固件和蓝牙逆向idea；没有代码、刷机或连接测试，也不把蓝牙自动等同AirPlay。 **[其他 AI 逆向 · 进行中]**
 - [Dell AW2725Q固件idea：Vash建议Claude逆向，背景是Windows更新限制与HDR抱怨](cases/vash-dell-aw2725q-claude-firmware-idea.md) — Vash向vaxry建议Claude逆向显示器固件；父链明确AW2725Q、暗部HDR与需Windows更新的抱怨，尚无固件分析、Linux更新工具或画质修复。 **[其他 AI 逆向 · 进行中]**
@@ -1634,6 +1638,10 @@
 
 ### 应用与客户端
 
+- [热量App接Muse：Adam Rosler称用Codex与REA做出CLI API](cases/adam-rosler-calorie-app-rea-codex-muse-cli.md) — Adam称把自己使用的热量记录App用Codex与REA接出命令行API，再连到Muse；App未命名，支持操作、认证和结果未核。 **[REA · 待验证]**
+- [Mac本地REA与Qwen4：Bresai报告两个离线客户端的未具名逆向实验](cases/bresai-mac-rea-qwen4-two-offline-clients.md) — Bresai称Mac本地REA配Qwen4-35B-A3B，一句指令处理两个离线客户端；100%仅对应作者这两次主张，未见目标名称、日志或成功标准。 **[REA · 待验证]**
+- [Crashlytics暴增不是业务崩溃？转述waylybaye用AI排查破解触发异常](cases/waylybaye-crashlytics-ai-reverse-tamper-diagnosis.md) — 转述称waylybaye先用Opus/Neon未果，再让Fable 5.2追异常特征，归因为有人逆向App；无App名称或日志，15%周配额非可比成本。 **[其他 AI 逆向 · 待验证]**
+- [卖鱼佬看图王：转述Rust解析DWG/DXF，给Agent查图而非看截图](cases/maiyulao-cad-rust-dwg-dxf-agent-analysis.md) — David Alex介绍maiyulao-cad以约19MB Rust内核解析CAD实体，七种MCP工具供Agent查层、量尺寸和审图；格式覆盖、精度与安全算量未核。 **[其他 AI 逆向 · 相关项目]**
 - [romtopsy：Tomasz称Claude在指导下把旧查看器做成浏览器ROM分析工具](cases/romtopsy-tomasz-slanina-claude-browser-binary-viewer.md) — Tomasz Slanina报告基于旧C++/Java数据查看器、由Claude主要编写romtopsy，用于模拟器、ROM、固件和恶意软件分析；本地文件不上传与解码范围均未实测。 **[其他 AI 逆向 · 相关项目]**
 - [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
 - [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
@@ -2596,7 +2604,7 @@
 - [Safari：二手报道内部Claude模型以纯数据链绕过同源策略](cases/anthropic-internal-claude-safari-data-only-report.md) — Ummon转述Anthropic研究Safari，组合JavaScriptCore内存、Gigacage与IPC行为绕过同源策略，不依赖任意代码执行；Apple修复为转述，未复现。 **[其他 AI 逆向 · 分析测试]**
 - [Windows QUIC：二手报道内部Claude模型以Ghidra研究内核二进制](cases/anthropic-internal-claude-windows-quic-report.md) — Ummon转述Anthropic将Windows可执行文件交给内部模型，用Ghidra等工具逆向并写注释C重现，发现HTTP/3内核QUIC越界读取导致拒绝服务；CVE与修复未独立核查。 **[其他 AI 逆向 · 分析测试]**
 - [Linux MPTCP：二手报道内部Claude模型研究内核网络竞态链](cases/anthropic-internal-claude-linux-mptcp-report.md) — SANS再次报道Claude的Linux MPTCP研究；CVE记录与Go安全团队原信确认底层IPv4 TCP释放后使用和升级建议，MPTCP只是已展示利用条件。48+5分钟为项目演示，未独立复现。 **[其他 AI 逆向 · 分析测试]**
-- [Kuna：Agent改进的Rust反编译器，v1.1008新增VM与JNI恢复的转述](cases/kuna-agent-rust-decompiler-report.md) — Kuna由Ghidra移植为Rust并供Agent改进；12月4日转述v1.1008新增VM保护函数去混淆和Android JNI恢复，未验证覆盖率或跑分。 **[未确认使用 REA · 相关项目]**
+- [Kuna：Agent改进的Rust反编译器，维护者谈六个月研究的创新与上限](cases/kuna-agent-rust-decompiler-report.md) — Kuna由Ghidra移植为Rust供Agent改进；维护者12月10日称六个月研究既有创新也有局部修补且存在上限，未给新量化结论。VM/JNI功能与跑分仍未复测。 **[未确认使用 REA · 相关项目]**
 - [SuperGhidra：常驻Ghidra/MCP与可重编译C的项目转述](cases/superghidra-daemon-mcp-recompilation-report.md) — Dopax介绍SuperGhidra以常驻守护进程/MCP减少headless冷启动，并称支持C改写、MSVC RTTI/MFC布局恢复与Z3等价检查；未核验具体实现或证明范围。 **[未确认使用 REA · 相关项目]**
 - [付费应用单功能替代：Delor Jr提出Grok/REA/Opus夜间经营方案](cases/delor-grok-rea-opus-overnight-feature-business-idea.md) — Delor Jr建议Grok找抱怨、REA研究付费应用关键功能、Opus制作9美元产品并在夜间处理支持；没有具名替代品、运行或收入证据。 **[REA · 待验证]**
 - [Android APK到TypeScript客户端：Agent Cooney称REA五分钟生成库](cases/adrian-cooney-rea-apk-typescript-client.md) — Agent Cooney称自己为个人项目研究Web API多年，REA读取该服务Android APK后五分钟输出TypeScript客户端库；目标未具名，未给兼容性测试。 **[REA · 待验证]**
@@ -3093,6 +3101,8 @@
 
 ### 算法与功能重建
 
+- [Claris固件源码污点研究：用LLM恢复约束，摘要报告167个漏洞](cases/claris-llm-iot-source-taint-constraints.md) — 论文摘要转述Claris在源码侧用反向约束与Agent符号验证检查源点和污点路径，评估36个固件代码库；不是二进制反编译，指标与CVE未另核。 **[其他 AI 逆向 · 分析测试]**
+- [LangCore Live2D Studio：转述Nano Banana 3从立绘拆47层并建骨骼](cases/langcore-live2d-nano-banana-layer-reconstruction.md) — Fox介绍从单张角色立绘恢复可动结构的流程，称47层、WebGL2本地引擎和Agent Skill；未核遮挡补绘、绑定与任意角色适用性。 **[其他 AI 逆向 · 待验证]**
 - [/REA-creator研究Ali Abdaal：I.jahan称980帖反推传播模式，成本0.67美元](cases/rea-creator-ali-abdaal-treg-content-pattern-report.md) — I.jahan介绍让AI Agent拆创作者历史内容的skill，称Ali Abdaal五平台980帖分析花0.67美元、发现1561倍常态的TikTok；未给采样、基线或复跑记录。 **[未确认使用 REA · 待验证]**
 - [DotComParker账号拆解：min heo称用rea研究内容转型，不是收入审计](cases/minheo-rea-dotcomparker-content-income-analysis.md) — min heo回复称用rea拆账号后认为数字大致合理；早期父串识别DotComParker与书签中位数3到66的内容转型分析，12235美元是对方30天收入自述，未核支付。 **[未确认使用 REA · 待验证]**
 - [从净值曲线反推投资策略：yummypyrus把曲线交AI的许愿式idea](cases/yummypyrus-nav-curve-ai-strategy-reconstruction-idea.md) — 作者称把某产品净值曲线交AI并要求逆向策略；没有产品名、模型、返回结果或验证，记录为输入明确的反推idea，不暗示能唯一恢复持仓或获得收益。 **[其他 AI 逆向 · 待验证]**
