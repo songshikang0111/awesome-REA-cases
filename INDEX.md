@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3611 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3617 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（678）
-- [硬件与设备互通](categories/hardware.md)（920）
+- [游戏与游戏保存](categories/games.md)（681）
+- [硬件与设备互通](categories/hardware.md)（921）
 - [应用与客户端](categories/apps.md)（1456）
-- [算法与功能重建](categories/algorithms.md)（557）
+- [算法与功能重建](categories/algorithms.md)（559）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**
+- [Tombi-Decomp v0.8.0：转述称AI辅助的PS1原生移植覆盖3DS与Android](cases/tombi-decomp-ai-disclosed-native-port-report.md) — The Gaming Emporium介绍afsenovilla的Tombi/Tomba移植，称三地区100%函数匹配、144FPS及恢复删减内容，披露AI辅助；未读源码或复跑匹配。 **[其他 AI 逆向 · 待验证]**
+- [Mario 64到Atari Jaguar：Retro Gaming Boss预告AI辅助反编译保存游戏的视频](cases/mario64-atari-jaguar-ai-decompilation-video-preview.md) — Retro Gaming Boss称新视频将讲AI辅助反编译让Mario 64进入Atari Jaguar；未指明移植作者、代码、完成度或AI分工，仅按目标明确的视频预告收录。 **[其他 AI 逆向 · 待验证]**
 - [PPSSPP 2.0：Henrik称Claude加速固件与模拟器工作，仍逐行人工审核](cases/ppsspp20-claude-reviewed-firmware-emulation-release.md) — sysxplore介绍PSP模拟器2.0；补读Henrik的12月9日发布文，确认固件/XMB、LLE与CPU一致性等项目报告，作者明确Claude非包办且人工逐行审核，未运行核验。 **[其他 AI 逆向 · 待验证]**
 - [Bounce Ball重回浏览器：Chris称Gemini从归档JS与Flash音频恢复地图和循环点](cases/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md) — Chris Stanchak称用Antigravity/Gemini 4 Carbon逆向Wayback归档JS和sound.swf，把1734列地图和12个MP3循环迁到现代JS/Web Audio，未运行或核对原版物理。 **[其他 AI 逆向 · 待验证]**
 - [3AGameFactory：从参考视频反推可编辑特效树的框架转述](cases/3agamefactory-reference-video-editable-vfx-pipeline.md) — 喵总研究所介绍3AGameFactory接Codex/Claude Code，把视频特效拆树并编译回引擎；1.7K stars、Apache-2.0及多引擎支持均为未核转述。 **[其他 AI 逆向 · 待验证]**
@@ -707,6 +710,7 @@
 
 ### 硬件与设备互通
 
+- [Logic Boole 16：Michael称用skill与MCP让Claude采集并解码硬件总线](cases/logic-boole16-agent-bus-capture-mcp-report.md) — Michael W.称114美元的Logic Boole 16开放板卡、FPGA、固件和软件，并提供skill/MCP供Claude Code抓信号与解码；未见具体协议恢复或采集测试。 **[其他 AI 逆向 · 相关项目]**
 - [Devialet Phantom连接问题：iam4x提用Claude Code做固件并研究蓝牙协议](cases/iam4x-devialet-phantom-claude-bluetooth-firmware-idea.md) — 针对THISMA的Phantom长期连接与AirPlay抱怨，iam4x提出Claude Code固件和蓝牙逆向idea；没有代码、刷机或连接测试，也不把蓝牙自动等同AirPlay。 **[其他 AI 逆向 · 进行中]**
 - [Dell AW2725Q固件idea：Vash建议Claude逆向，背景是Windows更新限制与HDR抱怨](cases/vash-dell-aw2725q-claude-firmware-idea.md) — Vash向vaxry建议Claude逆向显示器固件；父链明确AW2725Q、暗部HDR与需Windows更新的抱怨，尚无固件分析、Linux更新工具或画质修复。 **[其他 AI 逆向 · 进行中]**
 - [物理开关选启动系统：Peter Kuhar建议Claude写USB HID固件接GRUB](cases/pkuhar-claude-usb-hid-grub-boot-switch-idea.md) — 针对Linux/Windows物理启动选择愿望，Peter给出D0/D1/D2接线、Claude生成USB HID固件、GRUB配置的互通idea；没给板卡与代码，未证明开机阶段可用。 **[其他 AI 逆向 · 进行中]**
@@ -1643,7 +1647,7 @@
 - [现用剪辑软件变内部工具：团队称AI逆向改协作流程，一天实现七八成需求](cases/team-video-editor-ai-management-platform-rebuild.md) — 团队作者称逆向正在用的外部剪辑软件，以vibe coding改界面与功能并接AI管理中台，一天达到所需70%至80%；不是功能覆盖或质量测试。 **[其他 AI 逆向 · 进行中]**
 - [自有App上线前只给APK：让Claude检查反编译暴露与签名安全的idea](cases/own-apk-claude-release-exposure-signature-audit-idea.md) — 用户拟保留自有App源码与APK，另开会话只给Claude看APK，研究能恢复哪些内容及签名风险；是在询问方案与拒答边界，未报告执行。 **[其他 AI 逆向 · 待验证]**
 - [自制Ghidra逆向RLM harness：多Agent与动态模型切换仍在试验](cases/ghidra-diy-rlm-dynamic-model-reversing-harness.md) — 作者称继续试验自主、自改进的Ghidra逆向RLM脚手架，采用多Agent与动态切模，主要用abliterated GLM-5.3及DeepSeek v4.1 Flash；未给样本或性能。 **[其他 AI 逆向 · 进行中]**
-- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture供其他Agent使用；新源码阅读转述补Node22、隐私脱敏、JSON剪辑与107测试，未在本合集读代码或复跑。 **[REA · 待验证]**
+- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture；Abhishek另称只给Opus5.5链接、不用REA，已在t3codes使用。两条实现路径均未复现，原源码阅读转述也未复跑。 **[REA · 待验证]**
 - [Antigravity给自己打补丁：Dall称七Agent拆2.39.0并并行升级工具](cases/dall-antigravity239-rea-seven-agent-patching.md) — Dall报告Antigravity与REA 7.0.0分工研究234MB language_server和app.asar，修更新防护／Doctor并做13旗标开关；未读工具源码或验证隐藏服务。 **[REA · 进行中]**
 - [NemesIIS：Codex分析Exchange与SharePoint二进制，区分认证前提并测试临时防护](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI与Searchlight报告Codex／Daybreak辅助发现并追踪.NET逻辑缺陷；受控自有系统上Exchange无需登录、SharePoint需编辑站点权限，不能外推所有版本。 **[其他 AI 逆向 · 分析测试]**
 - [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**
@@ -3089,6 +3093,8 @@
 
 ### 算法与功能重建
 
+- [/REA-creator研究Ali Abdaal：I.jahan称980帖反推传播模式，成本0.67美元](cases/rea-creator-ali-abdaal-treg-content-pattern-report.md) — I.jahan介绍让AI Agent拆创作者历史内容的skill，称Ali Abdaal五平台980帖分析花0.67美元、发现1561倍常态的TikTok；未给采样、基线或复跑记录。 **[未确认使用 REA · 待验证]**
+- [DotComParker账号拆解：min heo称用rea研究内容转型，不是收入审计](cases/minheo-rea-dotcomparker-content-income-analysis.md) — min heo回复称用rea拆账号后认为数字大致合理；早期父串识别DotComParker与书签中位数3到66的内容转型分析，12235美元是对方30天收入自述，未核支付。 **[未确认使用 REA · 待验证]**
 - [从净值曲线反推投资策略：yummypyrus把曲线交AI的许愿式idea](cases/yummypyrus-nav-curve-ai-strategy-reconstruction-idea.md) — 作者称把某产品净值曲线交AI并要求逆向策略；没有产品名、模型、返回结果或验证，记录为输入明确的反推idea，不暗示能唯一恢复持仓或获得收益。 **[其他 AI 逆向 · 待验证]**
 - [商业片资产管线idea：Stanley提Nano Banana 3拆层，再用代码合成](cases/nano-banana3-layered-ad-assets-code-compositing-idea.md) — Stanley把透明通道、拆层、HEX锁色与深度图用于广告资产中台，建议只让20%高动态镜头用视频算力，再代码合成；70%降本缺基线与账单，未读方案全文。 **[其他 AI 逆向 · 待验证]**
 - [参考视频变审美技能：PracticalyAI剪辑流程的中文编译与人工反馈边界](cases/practicalyai-claude-reference-editing-style-skills-report.md) — 编译帖转述Kushank用Claude Opus拆3至6条参考片的节奏、字幕与调色，存规则和剪辑技能；称88秒毛坯约11分钟渲染，未看原教程或成片，不当相似度验证。 **[其他 AI 逆向 · 待验证]**

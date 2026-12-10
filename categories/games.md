@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](../cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**
+- [Tombi-Decomp v0.8.0：转述称AI辅助的PS1原生移植覆盖3DS与Android](../cases/tombi-decomp-ai-disclosed-native-port-report.md) — The Gaming Emporium介绍afsenovilla的Tombi/Tomba移植，称三地区100%函数匹配、144FPS及恢复删减内容，披露AI辅助；未读源码或复跑匹配。 **[其他 AI 逆向 · 待验证]**
+- [Mario 64到Atari Jaguar：Retro Gaming Boss预告AI辅助反编译保存游戏的视频](../cases/mario64-atari-jaguar-ai-decompilation-video-preview.md) — Retro Gaming Boss称新视频将讲AI辅助反编译让Mario 64进入Atari Jaguar；未指明移植作者、代码、完成度或AI分工，仅按目标明确的视频预告收录。 **[其他 AI 逆向 · 待验证]**
 - [PPSSPP 2.0：Henrik称Claude加速固件与模拟器工作，仍逐行人工审核](../cases/ppsspp20-claude-reviewed-firmware-emulation-release.md) — sysxplore介绍PSP模拟器2.0；补读Henrik的12月9日发布文，确认固件/XMB、LLE与CPU一致性等项目报告，作者明确Claude非包办且人工逐行审核，未运行核验。 **[其他 AI 逆向 · 待验证]**
 - [Bounce Ball重回浏览器：Chris称Gemini从归档JS与Flash音频恢复地图和循环点](../cases/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md) — Chris Stanchak称用Antigravity/Gemini 4 Carbon逆向Wayback归档JS和sound.swf，把1734列地图和12个MP3循环迁到现代JS/Web Audio，未运行或核对原版物理。 **[其他 AI 逆向 · 待验证]**
 - [3AGameFactory：从参考视频反推可编辑特效树的框架转述](../cases/3agamefactory-reference-video-editable-vfx-pipeline.md) — 喵总研究所介绍3AGameFactory接Codex/Claude Code，把视频特效拆树并编译回引擎；1.7K stars、Apache-2.0及多引擎支持均为未核转述。 **[其他 AI 逆向 · 待验证]**

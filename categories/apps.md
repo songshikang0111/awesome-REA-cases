@@ -15,7 +15,7 @@
 - [现用剪辑软件变内部工具：团队称AI逆向改协作流程，一天实现七八成需求](../cases/team-video-editor-ai-management-platform-rebuild.md) — 团队作者称逆向正在用的外部剪辑软件，以vibe coding改界面与功能并接AI管理中台，一天达到所需70%至80%；不是功能覆盖或质量测试。 **[其他 AI 逆向 · 进行中]**
 - [自有App上线前只给APK：让Claude检查反编译暴露与签名安全的idea](../cases/own-apk-claude-release-exposure-signature-audit-idea.md) — 用户拟保留自有App源码与APK，另开会话只给Claude看APK，研究能恢复哪些内容及签名风险；是在询问方案与拒答边界，未报告执行。 **[其他 AI 逆向 · 待验证]**
 - [自制Ghidra逆向RLM harness：多Agent与动态模型切换仍在试验](../cases/ghidra-diy-rlm-dynamic-model-reversing-harness.md) — 作者称继续试验自主、自改进的Ghidra逆向RLM脚手架，采用多Agent与动态切模，主要用abliterated GLM-5.3及DeepSeek v4.1 Flash；未给样本或性能。 **[其他 AI 逆向 · 进行中]**
-- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](../cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture供其他Agent使用；新源码阅读转述补Node22、隐私脱敏、JSON剪辑与107测试，未在本合集读代码或复跑。 **[REA · 待验证]**
+- [OpenAI capture插件重做：Shubham称REA与Gemini Neon数小时完成开放替代](../cases/shubham-openai-capture-rea-neon-recreation.md) — Shubham称REA与Gemini Neon数小时重做capture；Abhishek另称只给Opus5.5链接、不用REA，已在t3codes使用。两条实现路径均未复现，原源码阅读转述也未复跑。 **[REA · 待验证]**
 - [Antigravity给自己打补丁：Dall称七Agent拆2.39.0并并行升级工具](../cases/dall-antigravity239-rea-seven-agent-patching.md) — Dall报告Antigravity与REA 7.0.0分工研究234MB language_server和app.asar，修更新防护／Doctor并做13旗标开关；未读工具源码或验证隐藏服务。 **[REA · 进行中]**
 - [NemesIIS：Codex分析Exchange与SharePoint二进制，区分认证前提并测试临时防护](../cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md) — OpenAI与Searchlight报告Codex／Daybreak辅助发现并追踪.NET逻辑缺陷；受控自有系统上Exchange无需登录、SharePoint需编辑站点权限，不能外推所有版本。 **[其他 AI 逆向 · 分析测试]**
 - [客服收到伪装报价的.js：作者正用Claude在隔离沙盒研究攻击链](../cases/customer-service-quote-js-claude-sandbox-investigation.md) — 作者称过滤器拦下伪装其他商店报价的JavaScript附件，正在隔离沙盒用Claude Mythos逆向，以理解完整链条并改进防御；尚未发布分析。 **[其他 AI 逆向 · 进行中]**

@@ -15,6 +15,7 @@ Original-plugin version, full evidence-gathering process, expanded source-code d
 December 9, 2026 sealed candidate: 441 likes, 25,452 views, 28 reposts, 30 replies. Engagement is not functional verification.
 Supplementary replies establish attribution and a usability disagreement, not additional candidates or uniform account behavior.
 New 08:39:30 candidate: 2 likes, 332 views, 0 reposts, 4 replies. 19,870 lines and 107 tests are a source reader's account, not independently checked.
+At 06:38:37 Beijing time on December 10, 2026, Abhishek Kumar (@AbhisheKumarA7) replies to Shubham that he did not use REA: giving Opus 5.5 the capture-plugin link reportedly produced a rebuild he has since used in t3codes with Opus and Neon. This is another user's account of the same target, not a replay of Shubham's implementation. No code, timing, version or behavior comparison is supplied; equivalence remains unverified. Candidate snapshot: 0 likes, 9 views, 0 reposts, 0 replies.
 
 ## Sources
 
@@ -23,5 +24,6 @@ New 08:39:30 candidate: 2 likes, 332 views, 0 reposts, 4 replies. 19,870 lines a
 - [Author says he used the consumer application, December 9, 2026 at 06:14:31 Beijing time](https://x.com/i/status/2130425820892312012)
 - [Author reiterates open-source availability and usability, December 9, 2026 at 07:21:29 Beijing time](https://x.com/i/status/2130442670644560185)
 - [Source-reader account: Node 22, two-stage redaction, JSON editing and 107 tests, December 9, 2026 at 08:39:30 Beijing time](https://x.com/i/status/2130462306073256194)
+- [Abhishek's Opus 5.5 link-based rebuild and t3codes-use report, December 10, 2026 at 06:38:37 Beijing time](https://x.com/i/status/2130794272312246627)
 
 [中文](../shubham-openai-capture-rea-neon-recreation.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)
