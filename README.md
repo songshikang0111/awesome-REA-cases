@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3634 cases & projects
+# 3645 cases & projects
 
-**Latest case source update:** December 10, 2026, 15:36 · **Last maintained:** December 10, 2026, 16:30 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 10, 2026, 19:41 · **Last maintained:** December 10, 2026, 20:14 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,15 +22,15 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and replace a lost game's Flash audio. These picks favor concrete comparisons and explicit limits; newer ideas and early reports remain in the full index. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover old programs, trace answers to bytes, replace closed probe firmware and keep devices useful. These picks favor concrete comparisons and explicit limits; early experiments and workflow ideas remain in the full index. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
-2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-08` user report; `2026-12-07` pinned docs — **Rust and paged MCP** connect functions to evidence. The project reports **1,203/1,600 replay passes**; a user reports six-second Python 3.13 exports but **75 KB for 22 tool descriptions**. Export success is not semantic correctness; versions and settings differ. Not rerun here. `Analysis test`
+2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-10` setup reply; `2026-12-08` user report — **Rust and paged MCP** connect functions to evidence. The project reports **1,203/1,600 replay passes**; a user reports six-second Python exports but **75 KB for 22 tool descriptions**. A new reply distinguishes standalone CLI from AI/MCP setup; it does not confirm 0.2.1 shipped. Benchmarks not rerun. `Analysis test`
 3. **[USB Blaster clones: trace the CPLD's origin](cases/en/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06` author article; `2026-12-07` retelling — Doug Brown has **Claude iterate Quartus designs**, then supplies ixo-jtag context after a first result misses 90 fuses. He reports **all 30,682 fuses matching on each of two clones**; not unique source recovery or a GPL ruling. Article read, comparison not rerun. `Analysis test`
 4. **[Oxo Synth2: keep Synth1 patches playable](cases/en/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07` report; `2026-12-03` pinned docs — chab credits **Claude-assisted audio measurement, not decompilation**, for a modern plugin with .sy1 imports. Docs list **4,270 reference renders** and cross-platform formats, not proof of identical sound for every patch. MIT code excludes names and icons. Docs read, audio comparisons not run. `In progress`
 5. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 6. **[Oblivion Remastered: repair the engine, then measure it](cases/en/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06` release and pinned docs; `2026-12-08` report — LTSharpe credits **Claude Code for profiling and reversing**, with human decisions and playtests. One 4K recording without frame generation reports **51→64 average FPS, 18→46 at the 1% low**; hidden runs still show a long frame, and optional tweaks can change visuals. Docs read, not run here. `Unverified here`
-7. **[IRIS Engine: recover Beyond Good & Evil's scripts](cases/en/iris-engine-beyond-good-evil-ai-script-reconstruction.md)** · `2026-12-06` report; `2026-12-05` pinned docs — ka87 credits **agentic AI for later script recovery**, after years of manual engine reversing. The project reports a 64-bit Windows/Linux runtime, not an AI-built engine from scratch. **Original GOG edition only**; beta crashes, no gamepad or remapping. Docs read, game not run here. `In progress`
+7. **[HybridLink: replace closed debug-probe firmware](cases/en/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10` retelling and pinned docs — STM32World reportedly used **Claude Code and USB captures** for an initial ST-Link-compatible version in four hours, not all subsequent work. Project docs record **CubeIDE debugging and runtime CMSIS-DAP switching**, but warn of insufficient testing and possible SWD recovery after failed flashing. Not shipping on production probes yet. Docs read, hardware not tested here. `In progress`
 8. **[PPSSPP 2.0: emulate the firmware, keep the human reviewer](cases/en/ppsspp20-claude-reviewed-firmware-emulation-release.md)** · `2026-12-09` official release; `2026-12-10` report — Henrik Rydgård credits **Claude-assisted work with every generated line reviewed**, not an AI-built emulator. The project reports **XMB and PS1 playback through installed PSP firmware**, plus CPU and graphics fixes; some work remained entirely manual. Announcement read, games not run here. `Unverified here`
 9. **[NemesIIS: one shared flaw, different access requirements](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08` researcher and OpenAI articles; `2026-12-09` report — **Codex analyzes Exchange and SharePoint binaries**, then the team checks its own systems: the tested Exchange needed no login; SharePoint required site-editing permission. Codex also helped test temporary protections. Not a complete version matrix or a reproduction here; detailed exploit research remains withheld. `Analysis test`
 10. **[Bounce Ball: recover the map and Flash loop points](cases/en/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md)** · `2026-12-10` author thread — Chris Stanchak credits **Antigravity/Gemini 4 Carbon** with reversing archived JS and sound.swf, rebuilding a **1,734-column map and 12 MP3s in Web Audio**, and fixing a framerate bug. Browser play and a perfect Auto-Play run are author reports, not physics or audio equivalence checked here. `Unverified here`
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **682** |
-| [Hardware & interoperability](categories/en/hardware.md) | **925** |
-| [Applications & clients](categories/en/apps.md) | **1463** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **564** |
+| [Games & preservation](categories/en/games.md) | **683** |
+| [Hardware & interoperability](categories/en/hardware.md) | **926** |
+| [Applications & clients](categories/en/apps.md) | **1469** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **567** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [HybridLink替代调试器固件：转述Claude从USB流量重建，项目仍提醒刷写风险](../cases/stm32world-hybridlink-claude-usb-stlink-firmware.md) — Embedded Systems转述STM32World用Claude Code从USB抓包做出ST-Link兼容初版；固定README列多模式与真机测试，但仍标进行中、不随量产探针出货，四小时不是成熟固件总工时。 **[其他 AI 逆向 · 进行中]**
 - [40元大金空气传感器接双家庭平台：Tinn报告AI辅助刷固件](../cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称二手大金空气传感器经AI按说明刷新固件后接入米家和Apple Home，报告温湿度、CO2、PM2.5和挥发物，甲醛能力不确定。 **[其他 AI 逆向 · 待验证]**
 - [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](../cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**
 - [Muse Charm安装Claude Code：Jackson Schwaick的设备逆向尝试](../cases/muse-charm-claude-code-device-reversing.md) — Jackson称正在逆向Muse Charm以安装Claude Code；未给固件、调试步骤或安装结果，不能推断Claude参与逆向过程。 **[未确认使用 REA · 进行中]**

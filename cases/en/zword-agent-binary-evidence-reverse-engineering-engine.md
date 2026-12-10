@@ -1,7 +1,7 @@
 # Zword lets agents trace answers to original bytes: a Rust engine, paged MCP and bounded replay benchmarks
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-08
+Record date: 2026-12-10
 Stage: Analysis test
 
 A program digest at 03:01:21 Beijing time on December 8, 2026 introduces Zword as agent-driven reversing tied to bytes. A promotional post at 03:03:38 lists EXE, DLL, APK and firmware analysis, functions, references and build comparisons; a reply at 03:03:55 adds MCP integration and security-research uses. Supplementary research locates sai2fast/zword and reads the README, ghidra-compare-3 results and scorecard documentation at 13399e63690f8a15fdede1657a841b2aa420dcf6. That commit is dated December 7 at 22:08:51 Beijing time, before the candidate window. These documents are supporting background, not a new experiment in this window or an independent reproduction.
@@ -15,6 +15,7 @@ The native-replay table samples 100 entries for each of eight binaries under eac
 December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 reply; 0/19/0/1; 0/25/0/0. Promotion is not independent validation.
 61 seconds, 1,203/1,600 and 47 single-call questions are project metrics, not rerun here. The agent-route proxy uses no model.
 At 11:37:21 Beijing time on December 8, 2026, a user reports a four-and-a-half-minute build after cloning, then all 12,486 functions in stripped python3.13 exported in six seconds with zero failures. They say descriptions for the default 22 tools consume 75 KB of context before analysis. No commit, hardware, command, exported files or semantic comparison is supplied. This is separate from the pinned README's Python 3.12 with 12,247 functions in 6.71 seconds. The claimed 22-tool default also differs from the older pinned README's compact core with on-demand discovery; version and configuration are unknown, so project documentation is not overwritten. The new post's snapshot is 1 like, 111 views, 1 repost and 1 reply. Another promotion in this window has 472 likes, 22,994 views, 59 reposts and 17 replies; that is circulation context, not benchmark reproduction.
+At 16:14:45 Beijing time on December 10, 2026, impulsive (@weezerOSINT) responds to installation trouble: the prebuilt package can run zword decompile app.exe <function> without any AI setup; zword-mcp setup is only for connecting Claude or Cursor. They say 0.2.1 is about to ship and source is public, not that this version has shipped or the user's problem is fixed, and request OS, file type, errors and zword --version. This is the responder's explanation; maintainer identity, command execution and fixes were not independently confirmed. The candidate's sealed snapshot is 0 likes, 16 views, 0 reposts and 0 replies. Earlier benchmarks and engagement snapshots are not refreshed.
 
 ## Sources
 
@@ -25,5 +26,6 @@ At 11:37:21 Beijing time on December 8, 2026, a user reports a four-and-a-half-m
 - [Same-revision Ghidra/Borer results: single-core conditions, sampling and partial-output counting](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/results/ghidra-compare-3/summary.md)
 - [Same-revision scorecard method: lexical metrics, replay and a model-free call proxy](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/scorecard/README.md)
 - [User reports Python 3.13 exports and MCP context overhead, December 8, 2026 at 11:37:21 Beijing time](https://x.com/i/status/2130144675277251057)
+- [impulsive explains standalone CLI versus MCP configuration; 0.2.1 is still forthcoming, December 10, 2026 at 16:14:45 Beijing time](https://x.com/i/status/2130939261172224102)
 
 [中文](../zword-agent-binary-evidence-reverse-engineering-engine.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

@@ -1,7 +1,7 @@
 # Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测
 
 分类：应用与客户端 · 其他 AI 逆向
-记录日期：2026-12-08
+记录日期：2026-12-10
 阶段：分析测试
 
 2026年12月8日03:01:21（北京时间）的节目摘要介绍Zword为Agent提供追到字节的逆向；03:03:38推广帖称它可研究EXE、DLL、APK、固件，检查函数、引用和版本差异；03:03:55回复补充MCP集成与安全研究用途。补查定位sai2fast/zword，读取13399e63690f8a15fdede1657a841b2aa420dcf6的README、ghidra-compare-3结果表与scorecard说明。该提交为12月7日22:08:51北京时间，早于候选窗口；文档是补充背景，不是本窗新实验或独立复现。
@@ -15,6 +15,7 @@ README称8个真实二进制导出总计61秒，相比Ghidra12.2约40分钟、Bo
 2026-12-08三候选依次封存0赞/26浏览/0转发/1回复、0/19/0/1、0/25/0/0；未将推广当独立验证。
 61秒、1203/1600和47个单调用问题均为项目指标；未重跑，Agent-route proxy无模型。
 2026-12-08 11:37:21使用者称clone后编译4分半，剥符号python3.13全量12486函数6秒、0失败，默认22工具描述先占75KB上下文。未给提交、机器、命令、输出文件或语义对照；不可与固定README的Python3.12、12247函数、6.71秒混成一次实验。22工具默认行为也不同于旧固定README的compact core加按需发现，版本与配置未知，不据此覆盖项目文档。新帖封存1赞、111浏览、1转发、1回复；另一本窗推广帖封存472赞、22994浏览、59转发、17回复，只作传播背景，不是基准复现。
+2026-12-10 16:14:45北京时间，impulsive（@weezerOSINT）回复安装困难：预编译包可直接运行zword decompile app.exe <function>，无需任何AI配置；只有连接Claude或Cursor才需配置zword-mcp。他说0.2.1即将发布、源码已经公开，但未确认此版发布或用户问题解决，并请对方提供OS、文件类型、错误与zword --version。此处只是回复者说明，未独立确认其维护者身份、命令执行或修复效果。该候选封存0赞、16浏览、0转发、0回复；不刷新旧基准与旧热度口径。
 
 ## 来源
 
@@ -25,5 +26,6 @@ README称8个真实二进制导出总计61秒，相比Ghidra12.2约40分钟、Bo
 - [同提交Ghidra/Borer对照结果：单核、采样与partial口径](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/results/ghidra-compare-3/summary.md)
 - [同提交scorecard方法：词法指标、回放与无模型调用代理](https://github.com/sai2fast/zword/blob/13399e63690f8a15fdede1657a841b2aa420dcf6/benchmarks/scorecard/README.md)
 - [使用者报告Python3.13导出与MCP上下文开销，2026-12-08 11:37:21北京时间](https://x.com/i/status/2130144675277251057)
+- [impulsive解释独立CLI与MCP配置，0.2.1尚待发布，2026-12-10 16:14:45北京时间](https://x.com/i/status/2130939261172224102)
 
 [English](en/zword-agent-binary-evidence-reverse-engineering-engine.md) | [返回目录](../README.zh-CN.md)

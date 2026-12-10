@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Frog Heroes自测克隆风险：Yeonse先写规则，再让Codex与REA研究自己的游戏](../cases/yeonse-frog-heroes-rea-codex-preregistered-clone-experiment.md) — Yeonse让Codex在空虚拟机里只拿demo及公开宣传研究未发行Frog Heroes；不给源码、开发文档或人工帮助，预写停止与不发布规则，尚无克隆成绩。 **[REA · 进行中]**
 - [REA预告游戏拆客户端：Matt Van Horn报告从manifest读出彩蛋与模型线索](../cases/rea-teaser-game-client-manifest-easter-eggs.md) — Matt称用curl和Python读取REA浏览器游戏的130资产、112对话文件与49个JS块；Reef和低拒绝模型是线索解读，未取得模型或服务端。 **[未确认使用 REA · 相关项目]**
 - [Wind Waker HD v0.6.0：介绍帖称AI辅助开发，新增实验性原生反编译构建](../cases/zeldawwhdrecomp-ai-native-decompilation-v060-report.md) — 介绍帖称ZeldaWWHDRecomp以22705个重建C++函数提供原生构建与60/120FPS逻辑，明确披露AI辅助；沿用既有反编译，未核函数匹配、发布包或真机。 **[其他 AI 逆向 · 待验证]**
 - [Tombi-Decomp v0.8.0：转述称AI辅助的PS1原生移植覆盖3DS与Android](../cases/tombi-decomp-ai-disclosed-native-port-report.md) — The Gaming Emporium介绍afsenovilla的Tombi/Tomba移植，称三地区100%函数匹配、144FPS及恢复删减内容，披露AI辅助；未读源码或复跑匹配。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [OmniREA两级逆向：先CLI初筛，再按需接REA与差分检查](../cases/omnirea-two-tier-cli-mcp-triage-parity.md) — YASH以213工具3.39MB的MCP初始化开销为背景做两级框架；项目报告JS初筛70.2ms与400次VM检查，但任务不等价，差分样本不是形式化证明，隔离未独立审计。 **[REA · 分析测试]**
+- [Qwen4研究付费AI破甲软件：网上邻居报告开始逆向，尚无破解成果](../cases/ai20777-qwen4-paid-ai-jailbreak-tool-reversing.md) — 网上邻居称Qwen4-35B-A3B 6-bit已破甲，正在让它研究一个收费的AI破甲软件；没有软件名、方法或结果，不把模型破甲成功写成目标已破解。 **[其他 AI 逆向 · 进行中]**
+- [全球贸易瓶颈图集重建：陶人称Codex读取DOM并接Three.js地图skill](../cases/huastyle-codex-threejs-trade-chokepoint-atlas-rebuild.md) — 陶人报告用Codex/GPT-6、可读DOM与样式的MCP和Three.js地图skill重建交互式3D图集；45小时、554提示、162视觉审查属于所引原作，不是其复刻工时。 **[其他 AI 逆向 · 待验证]**
+- [逆向教材变11张方法卡：seanxin6报告仓颉skill给Agent整理步骤](../cases/seanxin6-cangjie-reverse-engineering-eleven-method-cards.md) — seanxin6称把《逆向工程》电子书交仓颉skill，得到11张含步骤与书中案例的方法卡供Agent调用；未展示卡片或实战破解结果。 **[其他 AI 逆向 · 相关项目]**
+- [从客户端反推服务端：Z.He预告Muse／Today类似AI应用的重建教学](../cases/zhe-client-to-server-muse-today-app-rebuild-plan.md) — Z.He计划未来两个月分享App、桌面客户端及服务端还原，目标是Muse/Today类似AI应用；未指定原App、模型或成果，AI辅助逆向的具体分工仍未知。 **[未确认使用 REA · 进行中]**
+- [XMGO隐藏领取时长被打开：星球谈IPA二改与AI门槛，账号风险未消除](../cases/xmgo-ipa-hidden-duration-claim-ai-retelling.md) — 星球称他人逆向XMGO IPA打开原先因喜马拉雅账号风险而隐藏的领取时长功能，并将二改门槛降低联系AI；未给操作者、模型或领取验证。 **[未确认使用 REA · 待验证]**
 - [随手草图到3D小院：CF长风转述Aprilzz插件用Three.js重建可交互场景](../cases/aprilzz-sketch-threejs-handdrawn-courtyard-plugin.md) — 转述称Aprilzz423的插件将一句话与草图重建为手绘风Three.js小院HTML，两分钟和小于2MB为宣传口径，未查看成品或几何对照。 **[其他 AI 逆向 · 待验证]**
 - [半年打磨的App体验被复刻：Flyto对AI逆向竞争的未具名报告](../cases/unnamed-six-month-app-ai-ux-copy-author-report.md) — Flyto称自己投入半年测试优化的应用被他人用AI逆向、复刻友好体验；未给应用、竞品或对照，不能判断代码恢复及功能等价。 **[其他 AI 逆向 · 待验证]**
 - [Abbott抱怨串里的APK idea：Ali建议Claude研究遥测与地区限制](../cases/ali-claude-abbott-context-apk-telemetry-region-idea.md) — Ali建议把APK交Claude反编译、移除遥测和地区锁再使用；补读父帖只确认Abbott背景，没有App或设备型号，也没有执行或安全验证。 **[其他 AI 逆向 · 待验证]**
@@ -44,7 +50,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过；新使用者称Python3.13的12486函数6秒导出，也指出22工具描述占75KB。均未在本合集重跑，不等于语义正确。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据，项目报告1203/1600抽样回放通过；使用者称Python3.13六秒导出但22工具描述占75KB。12月10日回复区分独立CLI与AI配置，0.2.1仍待发布；基准未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
