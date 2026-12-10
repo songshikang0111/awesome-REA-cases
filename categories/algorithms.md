@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [SAG-Wiki源码与Agent消融：zhangsheng报告把文档约束改成静态检查](../cases/sag-wiki-agent-doc-ablation-source-behavior-study.md) — zhangsheng拆解SAG-Wiki检索实现，报告九个编码Agent在445KB、3.2KB与449字节文档条件下的修复实验；分数、耗时和安全问题均未复测。 **[其他 AI 逆向 · 分析测试]**
+- [AV1视频里的模型记忆：Strata压缩KV Cache与Qwen4状态恢复挑战的转述](../cases/strata-qwen4-kv-cache-av1-state-recovery-challenge.md) — Jack转述Strata把Qwen4 KV Cache压成JPEG/AV1，并邀请从16MB视频恢复模型状态找赏金码；压缩率和小题集答对不证明通用无损推理。 **[其他 AI 逆向 · 待验证]**
+- [从LLM反向挖物理规则：NoaX提出SAE解读激活的研究idea](../cases/noax-sae-llm-hidden-physics-rules-idea.md) — NoaX设想用稀疏自编码器从LLM激活提取公式、定理与专家规则，讨论是否能得到物理基础模型；没有模型、数据或已发现规律。 **[其他 AI 逆向 · 待验证]**
 - [Claris固件源码污点研究：用LLM恢复约束，摘要报告167个漏洞](../cases/claris-llm-iot-source-taint-constraints.md) — 论文摘要转述Claris在源码侧用反向约束与Agent符号验证检查源点和污点路径，评估36个固件代码库；不是二进制反编译，指标与CVE未另核。 **[其他 AI 逆向 · 分析测试]**
 - [LangCore Live2D Studio：转述Nano Banana 3从立绘拆47层并建骨骼](../cases/langcore-live2d-nano-banana-layer-reconstruction.md) — Fox介绍从单张角色立绘恢复可动结构的流程，称47层、WebGL2本地引擎和Agent Skill；未核遮挡补绘、绑定与任意角色适用性。 **[其他 AI 逆向 · 待验证]**
 - [/REA-creator研究Ali Abdaal：I.jahan称980帖反推传播模式，成本0.67美元](../cases/rea-creator-ali-abdaal-treg-content-pattern-report.md) — I.jahan介绍让AI Agent拆创作者历史内容的skill，称Ali Abdaal五平台980帖分析花0.67美元、发现1561倍常态的TikTok；未给采样、基线或复跑记录。 **[未确认使用 REA · 待验证]**

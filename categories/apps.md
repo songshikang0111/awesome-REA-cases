@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [随手草图到3D小院：CF长风转述Aprilzz插件用Three.js重建可交互场景](../cases/aprilzz-sketch-threejs-handdrawn-courtyard-plugin.md) — 转述称Aprilzz423的插件将一句话与草图重建为手绘风Three.js小院HTML，两分钟和小于2MB为宣传口径，未查看成品或几何对照。 **[其他 AI 逆向 · 待验证]**
+- [半年打磨的App体验被复刻：Flyto对AI逆向竞争的未具名报告](../cases/unnamed-six-month-app-ai-ux-copy-author-report.md) — Flyto称自己投入半年测试优化的应用被他人用AI逆向、复刻友好体验；未给应用、竞品或对照，不能判断代码恢复及功能等价。 **[其他 AI 逆向 · 待验证]**
+- [Abbott抱怨串里的APK idea：Ali建议Claude研究遥测与地区限制](../cases/ali-claude-abbott-context-apk-telemetry-region-idea.md) — Ali建议把APK交Claude反编译、移除遥测和地区锁再使用；补读父帖只确认Abbott背景，没有App或设备型号，也没有执行或安全验证。 **[其他 AI 逆向 · 待验证]**
 - [热量App接Muse：Adam Rosler称用Codex与REA做出CLI API](../cases/adam-rosler-calorie-app-rea-codex-muse-cli.md) — Adam称把自己使用的热量记录App用Codex与REA接出命令行API，再连到Muse；App未命名，支持操作、认证和结果未核。 **[REA · 待验证]**
 - [Mac本地REA与Qwen4：Bresai报告两个离线客户端的未具名逆向实验](../cases/bresai-mac-rea-qwen4-two-offline-clients.md) — Bresai称Mac本地REA配Qwen4-35B-A3B，一句指令处理两个离线客户端；100%仅对应作者这两次主张，未见目标名称、日志或成功标准。 **[REA · 待验证]**
 - [Crashlytics暴增不是业务崩溃？转述waylybaye用AI排查破解触发异常](../cases/waylybaye-crashlytics-ai-reverse-tamper-diagnosis.md) — 转述称waylybaye先用Opus/Neon未果，再让Fable 5.2追异常特征，归因为有人逆向App；无App名称或日志，15%周配额非可比成本。 **[其他 AI 逆向 · 待验证]**
@@ -128,7 +131,7 @@
 - [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](../cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
 - [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](../cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
 - [复活2011小罗贝尔词典：Claude Code逆向.DAT，恢复macOS词条与发音](../cases/marcarea-petit-robert-2011-claude-dat-recovery.md) — MarcArea作者报告从已不能运行的PowerPC/i386版Le Petit Robert提取二进制数据，恢复原生词典和音频；数天完成为自述，未提供转换器或完整性测试。 **[其他 AI 逆向 · 待验证]**
-- [Forma：为Agent重建无头Blender建模工作流，95.5%是多次尝试口径](../cases/forma-rust-headless-blender-agent-modeling.md) — Forma用Rust与声明式管道替代部分bpy建模、布尔和预览工作流；固定文档报告67对照试验Pass@3为95.5%，首次67.2%，不是全套Blender替代或独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [Sculta（原Forma）：为Agent重建无头Blender工作流，保留多次尝试评测边界](../cases/forma-rust-headless-blender-agent-modeling.md) — 原Forma现为Sculta；Rust管道重建部分bpy工作流。旧67对照首次67.2%、三次95.5%；新固定文档增解析B-rep STEP与100场景检查，均为项目报告而非全Blender等价。 **[其他 AI 逆向 · 分析测试]**
 - [Oil Slide：把AI整页设计图量测重建为可编辑HTML和原生PPTX](../cases/oil-slide-image-editable-html-pptx-reconstruction.md) — 作者报告本机从设计图量配色与坐标，编译出11个原生文本框和独立插图；固定文档确认图到可编辑幻灯片工作流，时延与95项单测仍未在此重跑。 **[其他 AI 逆向 · 分析测试]**
 - [摆脱冥想计时器广告：Wired文章译文中的AI自制iOS替代品](../cases/wired-ai-meditation-timer-reimplementation-report.md) — 一篇Wired文章的中文转贴称，原文作者不懂Swift却借AI重做常用冥想计时器；仅为个人替代品自述，没有应用名或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [细化网络访问拦截：Wired译文作者称让AI另起SelfControl版本](../cases/wired-ai-selfcontrol-network-filter-fork-report.md) — Wired中文转贴中的原文作者称机器基于SelfControl代码另做版本，以更细地控制网络访问；未取得分支、规则或测试。 **[其他 AI 逆向 · 待验证]**
@@ -1380,7 +1383,7 @@
 - [永久授权压缩软件：用 AI 做个人逆向学习的 idea](../cases/compression-app-ai-learning-idea.md) — 用户提出学习已购买的压缩软件，尚在讨论个人研究与公开分享的边界。 **[其他 AI 逆向 · 待验证]**
 - [Arkham到ChainScope：Grok Bot／REA研究工作台与实数据验收边界](../cases/arkham-grok-rea-research-workbench.md) — monokern早期明确真实数据待测；fleyta新增ChainScope功能与五角色提示词，要求live／fixture分离，但仍无provider验收记录，不是免费取得Arkham专有数据。 **[REA · 进行中]**
 - [Grok Build：用 REA + Claude Code 阅读开源实现](../cases/grok-build-rea-code-study.md) — 作者称用REA浏览开源项目，当前出于好奇研究Grok Build。 **[REA · 进行中]**
-- [Grok Bot 到 Hermes：让 Alan + REA 研究交互的 idea](../cases/grok-bot-hermes-rea-idea.md) — 用户想用Hermes内的Agent研究Grok Bot，尚未报告实施。 **[REA · 待验证]**
+- [Grok Bot 到 Hermes：REA交互研究与GPT/nene主题插件idea](../cases/grok-bot-hermes-rea-idea.md) — 旧帖想让Hermes内Alan用REA研究Grok Bot；G1n新增用GPT或nene反推并做主题插件的建议。两条都没有实施或成品证据。 **[REA · 待验证]**
 - [Codex CLI：检查模型身份提示词与路由字段](../cases/codex-cli-model-identity-inspection.md) — 帖子检查0.162.1本地二进制，讨论具体模型名为何未进入Agent提示词。 **[未确认使用 REA · 分析测试]**
 - [PDF 二进制最小修改：AI 文档结构操作的 idea](../cases/pdf-binary-minimal-edit-ai-idea.md) — 帖子建议拆解PDF后最小修改文字，未给样本或结构保持测试。 **[其他 AI 逆向 · 待验证]**
 - [Supabase：用 REA 研究欧盟取向兼容版本的 idea](../cases/supabase-eu-rea-idea.md) — 回复建议研究Supabase并制作面向欧盟的版本，没有实现或GDPR验收。 **[REA · 待验证]**
