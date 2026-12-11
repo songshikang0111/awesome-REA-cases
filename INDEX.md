@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3695 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3701 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（690）
-- [硬件与设备互通](categories/hardware.md)（944）
-- [应用与客户端](categories/apps.md)（1482）
-- [算法与功能重建](categories/algorithms.md)（579）
+- [游戏与游戏保存](categories/games.md)（691）
+- [硬件与设备互通](categories/hardware.md)（946）
+- [应用与客户端](categories/apps.md)（1483）
+- [算法与功能重建](categories/algorithms.md)（581）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [N64游戏AI逆向基准：Sinan Onur Altınuç自述已制作评测项目](cases/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç称自己制作N64游戏逆向的AI benchmark；未取得评测正文、目标游戏、评分规则或模型成绩。 **[其他 AI 逆向 · 待验证]**
 - [Mega Bomberman／Bomberman 94移植PC：oerg866明确人做逆向，AI补样板工作](cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866称从2014年开始逆向，带联机的Win／Linux／DOS移植接近完成并征集试玩；逆向与初始逻辑由人完成，AI用于样板和繁琐工作，不含AI素材。 **[其他 AI 逆向 · 进行中]**
 - [Vagrant Story Reimagined：既有逆向移植上人工修整AI纹理的重制转述](cases/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium介绍HDRcade的Vagrant Story重制v1.0.0，基于rood-boi并用人工挑选修整的AI纹理；2000多张4K纹理与光追等为转述，非AI完成底层反编译的证据。 **[其他 AI 逆向 · 待验证]**
 - [Fortnite第一章到Roblox Luau：sparkswat给DeepSeek／Claude的迁移idea](cases/fortnite-chapter1-roblox-ai-luau-idea.md) — sparkswat建议DeepSeek或Claude反编译Fortnite第一章构建并转成Roblox Luau脚本；只是建议，没有转换产物、服务器行为或兼容证据，改模型也不保证授权。 **[其他 AI 逆向 · 待验证]**
@@ -719,13 +720,15 @@
 
 ### 硬件与设备互通
 
+- [Engineering Scout：从没有图纸的零件照片估尺寸，也保留阴影误判](cases/engineering-scout-uno-q-part-inspection.md) — Arduino文章转述Garza在UNO Q上用照片和打印标尺估零件尺寸，记录¼-20螺丝因阴影而误识别；计划向无图纸零件逆向手持工具PlatypusOne发展。 **[其他 AI 逆向 · 进行中]**
+- [PhyRE：David Sorreluz将REA思路扩展到实物规格、材料与装配说明](cases/david-sorreluz-phyre-physical-reconstruction-engine.md) — David Sorreluz介绍受REA启发的Physical Reverse Engineering引擎，称输出完整规格、计价材料与IKEA式起步说明；未提供具名实物重建或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [Golain反推工厂流程：Proof of Motion主办方介绍以物理AI优化产线](cases/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++回顾班加罗尔物理AI演示夜，称Golain逆向工厂如何运作以优化产线；没有提供工厂名、传感方案、模型或效率对照。 **[其他 AI 逆向 · 相关项目]**
 - [WHOOP v5兼容性疑问：Simon问Claude后提出自做逆向版本的idea](cases/simon-hoiberg-whoop-v5-claude-compatibility-rebuild-idea.md) — Simon Høiberg称Claude认为NOOP对WHOOP v5支持有限，考虑自己逆向并在效果好时开源；同串有相反可用性报告，不据此断言所有v5均不可用。 **[其他 AI 逆向 · 待验证]**
 - [Snapdragon X Elite跑macOS的转述：Sinister说AI辅助日志，低层逆向仍靠人](cases/sinister-snapdragon-x-elite-macos-ai-log-assistance.md) — Sinister介绍Yoga Slim 7x上原生macOS、Adreno Metal等进展，并说AI帮助内核日志与样板工作；无源码或运行输出，不确认设备成功或Claude承担核心逆向。 **[其他 AI 逆向 · 待验证]**
 - [Agentic Fault Analysis：摘要称Agent经agentlab控制故障注入并恢复密钥](cases/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat转发研究摘要：Agent经agentlab编排故障注入、建模与密钥恢复，覆盖八种密码；Opus 5.5对时间冗余目标20次中成功12次，均未独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [2022 Samsung Frame本地挂画：Jack转述Copilot／Opus上传与脱机轮播](cases/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack转述Opus 5.5经Copilot CLI发现电视、用开源库写Python上传测试图和10幅4K公版画并设每日轮播；是本地接口互通自述，不是破解付费图库。 **[其他 AI 逆向 · 待验证]**
 - [LilyGo T-Deck Plus换固件：Devsec AI称Gemini Neon不足一小时完成初步替换](cases/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI称用Gemini Neon不到一小时替换LilyGo T-Deck Plus原固件，继续做LoRa／Mesh多用途设备；没有源码、固件版本、协议分析或无线测试证据。 **[其他 AI 逆向 · 进行中]**
-- [显示器固件里的HDCP身份：两帖转述Xusheng Li从AI偶然发现到真机调查](cases/xusheng-li-ai-monitor-firmware-hdcp-identity-study.md) — 两候选转述Xusheng Li的AI Agent在公开固件发现HDCP身份，后续人工调查814镜像、31品牌303型号12组身份并验证握手与FPGA接收；未读原文或复现。 **[其他 AI 逆向 · 待验证]**
+- [显示器固件里的HDCP身份：Xusheng Li的AI发现、镜像调查与两款真机边界](cases/xusheng-li-ai-monitor-firmware-hdcp-identity-study.md) — 转述称AI先在公开固件发现HDCP接收端证书与私钥；814镜像、303型号不等于全部真机确认，新帖具名Pixio PX278 Wave与Samsung U32J590握手测试及627份固件统计，均未复现。 **[其他 AI 逆向 · 待验证]**
 - [MetroZ扫描到CAD：雷哥介绍Revo Agents的AI逆向建模路线](cases/revopoint-metroz-revo-agents-scan-to-cad-project.md) — 雷哥介绍Revopoint MetroZ／Plus配独立订阅Revo Agents，把扫描网格转为可编辑CAD以便曲面重建和改型；产品预售与价格是转述，未测精度或建模结果。 **[其他 AI 逆向 · 相关项目]**
 - [华硕幻系列第三方电源限功耗：REA固件与Agent测线的双路径idea](cases/asus-zephyrus-charger-rea-firmware-patch-idea.md) — sayako_8964建议REA研究华硕幻系列固件以绕过第三方电源限制，后又提原厂线、逻辑分析仪接Agent和BIOS／VBIOS；原用户称有EC物理控制，未有patch或硬件实现。 **[REA · 待验证]**
 - [飞针机械臂接相机与逻辑分析仪：WilliamF的AI电路逆向idea](cases/williamf-flying-probe-ai-circuit-reversing-idea.md) — WilliamF想把飞针测试设备、相机、逻辑分析仪和AI harness接到电脑做电路逆向；作者串澄清设备背景，尚无目标板、控制实现或测量结果。 **[其他 AI 逆向 · 待验证]**
@@ -1638,7 +1641,7 @@
 - [Samsung 空调：Claude 部分协助的局域网控制研究](cases/samsung-ac-local-claude-report.md) — 作者称逆向自己的 Samsung 空调实现本地控制；2022年后全型号支持未核验。 **[其他 AI 逆向 · 待验证]**
 - [Creality SpacePiX4：用 Gemini Argon 改善固件的计划](cases/creality-spacepix4-gemini-firmware-idea.md) — 作者想用 Gemini Argon 为自己的具名设备做更好的固件，尚未说明研究或实现。 **[其他 AI 逆向 · 待验证]**
 - [赛车记录仪：Claude Code 恢复私有视频与遥测格式的转述](cases/race-recorder-claude-format-mac-report.md) — 帖子称开发者四小时研究记录仪格式，让多年视频和驾驶遥测可在 Mac 访问。 **[其他 AI 逆向 · 待验证]**
-- [iOS 到安卓硬件：移植 idea 与 HACKIOS／红米未核实传闻](cases/ios-android-ai-port-idea.md) — 新增ios-topaz／Redmi Note 12运行iOS16及触控音量可用、Wi-Fi待修的转述；未取得可核源码或启动证据，非成功移植确认。 **[其他 AI 逆向 · 待验证]**
+- [iOS到安卓硬件：从移植idea与旧传闻，到REDMI K90的HackiOS文档](cases/ios-android-ai-port-idea.md) — arror转述K90上HackiOS及DeepSeek／Gemini驱动辅助；已定位固定项目文档，称单机运行iOS 26.6.2、游戏可达120fps，但蜂窝数据等未完成，未复现或核实模型分工。 **[其他 AI 逆向 · 待验证]**
 - [十二年旧 Kindle：Claude 拒绝协助越狱的受阻报告](cases/old-kindle-claude-refusal-report.md) — 作者称研究自有旧 Kindle 时遭 Claude 安全拒绝；没有成功解锁或固件改写。 **[其他 AI 逆向 · 待验证]**
 - [佳明手表：蓝牙健康数据进入 Mac 菜单栏与 MCP 的转述](cases/garmin-health-menubar-mcp-report.md) — 转述称逆向手表蓝牙，将身体电量、压力、心率交给菜单栏与本地 AI 接口。 **[未确认使用 REA · 相关项目]**
 - [LmDrum 固件：Claude 辅助反编译后拒绝继续的报告](cases/lmdrum-claude-firmware-refusal.md) — 作者称自己的 LmDrum 反编译固件版已工作，但 Claude 随后拒绝；同串说明使用 Ghidra。 **[其他 AI 逆向 · 进行中]**
@@ -1666,7 +1669,8 @@
 
 ### 应用与客户端
 
-- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko转述研究者的coding agent读取内部issue时发现隐藏指令，继而追GitLab 19.2／19.4的页面实现、HEAD链接和评测差异；尚未取得原文、MR或代码验证。 **[其他 AI 逆向 · 待验证]**
+- [jinghong：JamesZhao介绍AI编排与HAR／JavaScript逆向工作台](cases/jinghong-har-js-ai-automation-workbench.md) — JamesZhao介绍Docker隔离的jinghong，将流式AI编排、浏览器与HAR／JS逆向并列，称执行面断网且非特权；未给具体站点分析或验证记录。 **[其他 AI 逆向 · 相关项目]**
+- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko及后续转述称coding agent提示GitLab隐藏指令，研究者Mubelotix追查版本与可变链接，并在CE 19.2.9自测nginx过滤；未取得原文、MR或独立代码验证。 **[其他 AI 逆向 · 待验证]**
 - [扫描2027 Kalnirnay日历：Traveling Salesman的AI版式逆向idea](cases/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman称买了2027 कालनिर्णय，考虑扫描后让AI逆向模板并制作一份；尚未声称扫描、生成或验证日期内容。 **[其他 AI 逆向 · 待验证]**
 - [REA拆竞品、Gemini找词、Codex建站：G哥的海外SEO组合idea](cases/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — G哥提出REA分析竞品页面与转化路径、Gemini研究关键词、Codex开发并接Search Console；无具名目标和实测收入，2850美元月收入只是明示假设。 **[REA · 待验证]**
 - [Discord Phoenix还能做Mod吗：blex提出AI时代可继续逆向的idea](cases/blex-discord-phoenix-ai-modding-idea.md) — blex认为Discord Phoenix可被修改，AI可帮助Mod较快恢复；针对Vencord讨论的方向判断，没有patch、工具链或成功兼容结果。 **[其他 AI 逆向 · 待验证]**
@@ -3151,6 +3155,8 @@
 
 ### 算法与功能重建
 
+- [Claude没找到nonce问题：Avraham Eisenberg报告代码审查失败与固件可见性边界](cases/avi-eisen-claude-nonce-code-review-limit.md) — Avraham Eisenberg称给了提示Claude仍认为nonce生成安全，并猜问题在无法取得的封闭固件；同串称Coldcard稍提示即定位，但复制攻击更难，非成功恢复密钥。 **[其他 AI 逆向 · 分析测试]**
+- [拆解Marilyn的技术内容与增长：Mma问能否让Claude辅助](cases/mmasledger-claude-marilyn-content-growth-study-idea.md) — Mma为扩大视频受众，接Paloma建议研究Marilyn历年技术帖、社区与访谈的流程，问Claude能否帮忙；是内容方法重建idea，无分析产物或增长结果。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到Claude Code skill：Berlin提出细分账号与Pocketsflow数字产品流程](cases/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin建议用Claude Code拆参考视频并生成同类制作skill，再接账号研究、PDF产品和Pocketsflow MCP建店；没有样例输出、账号增长或销售验证。 **[其他 AI 逆向 · 待验证]**
 - [20年旧算法的客户缺陷：soori称Agent两小时读代码并给修复与测试](cases/soori-legacy-algorithm-ai-two-hour-fix-report.md) — soori_saysz把原作者已退休的约20年旧算法交给AI，写清客户缺陷和检查重点，称两小时得到修复与测试；未公开算法用途、代码或通过结果。 **[其他 AI 逆向 · 待验证]**
 - [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。 **[其他 AI 逆向 · 分析测试]**

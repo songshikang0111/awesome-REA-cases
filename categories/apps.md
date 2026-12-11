@@ -2,7 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
-- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](../cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko转述研究者的coding agent读取内部issue时发现隐藏指令，继而追GitLab 19.2／19.4的页面实现、HEAD链接和评测差异；尚未取得原文、MR或代码验证。 **[其他 AI 逆向 · 待验证]**
+- [jinghong：JamesZhao介绍AI编排与HAR／JavaScript逆向工作台](../cases/jinghong-har-js-ai-automation-workbench.md) — JamesZhao介绍Docker隔离的jinghong，将流式AI编排、浏览器与HAR／JS逆向并列，称执行面断网且非特权；未给具体站点分析或验证记录。 **[其他 AI 逆向 · 相关项目]**
+- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](../cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko及后续转述称coding agent提示GitLab隐藏指令，研究者Mubelotix追查版本与可变链接，并在CE 19.2.9自测nginx过滤；未取得原文、MR或独立代码验证。 **[其他 AI 逆向 · 待验证]**
 - [扫描2027 Kalnirnay日历：Traveling Salesman的AI版式逆向idea](../cases/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman称买了2027 कालनिर्णय，考虑扫描后让AI逆向模板并制作一份；尚未声称扫描、生成或验证日期内容。 **[其他 AI 逆向 · 待验证]**
 - [REA拆竞品、Gemini找词、Codex建站：G哥的海外SEO组合idea](../cases/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — G哥提出REA分析竞品页面与转化路径、Gemini研究关键词、Codex开发并接Search Console；无具名目标和实测收入，2850美元月收入只是明示假设。 **[REA · 待验证]**
 - [Discord Phoenix还能做Mod吗：blex提出AI时代可继续逆向的idea](../cases/blex-discord-phoenix-ai-modding-idea.md) — blex认为Discord Phoenix可被修改，AI可帮助Mod较快恢复；针对Vencord讨论的方向判断，没有patch、工具链或成功兼容结果。 **[其他 AI 逆向 · 待验证]**
