@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Agentic Fault Analysis：摘要称Agent经agentlab控制故障注入并恢复密钥](../cases/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat转发研究摘要：Agent经agentlab编排故障注入、建模与密钥恢复，覆盖八种密码；Opus 5.5对时间冗余目标20次中成功12次，均未独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [2022 Samsung Frame本地挂画：Jack转述Copilot／Opus上传与脱机轮播](../cases/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack转述Opus 5.5经Copilot CLI发现电视、用开源库写Python上传测试图和10幅4K公版画并设每日轮播；是本地接口互通自述，不是破解付费图库。 **[其他 AI 逆向 · 待验证]**
+- [LilyGo T-Deck Plus换固件：Devsec AI称Gemini Neon不足一小时完成初步替换](../cases/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI称用Gemini Neon不到一小时替换LilyGo T-Deck Plus原固件，继续做LoRa／Mesh多用途设备；没有源码、固件版本、协议分析或无线测试证据。 **[其他 AI 逆向 · 进行中]**
+- [显示器固件里的HDCP身份：两帖转述Xusheng Li从AI偶然发现到真机调查](../cases/xusheng-li-ai-monitor-firmware-hdcp-identity-study.md) — 两候选转述Xusheng Li的AI Agent在公开固件发现HDCP身份，后续人工调查814镜像、31品牌303型号12组身份并验证握手与FPGA接收；未读原文或复现。 **[其他 AI 逆向 · 待验证]**
+- [MetroZ扫描到CAD：雷哥介绍Revo Agents的AI逆向建模路线](../cases/revopoint-metroz-revo-agents-scan-to-cad-project.md) — 雷哥介绍Revopoint MetroZ／Plus配独立订阅Revo Agents，把扫描网格转为可编辑CAD以便曲面重建和改型；产品预售与价格是转述，未测精度或建模结果。 **[其他 AI 逆向 · 相关项目]**
 - [华硕幻系列第三方电源限功耗：REA固件与Agent测线的双路径idea](../cases/asus-zephyrus-charger-rea-firmware-patch-idea.md) — sayako_8964建议REA研究华硕幻系列固件以绕过第三方电源限制，后又提原厂线、逻辑分析仪接Agent和BIOS／VBIOS；原用户称有EC物理控制，未有patch或硬件实现。 **[REA · 待验证]**
 - [飞针机械臂接相机与逻辑分析仪：WilliamF的AI电路逆向idea](../cases/williamf-flying-probe-ai-circuit-reversing-idea.md) — WilliamF想把飞针测试设备、相机、逻辑分析仪和AI harness接到电脑做电路逆向；作者串澄清设备背景，尚无目标板、控制实现或测量结果。 **[其他 AI 逆向 · 待验证]**
 - [Ricoh GR2导入电影卷色彩：鲨鱼辣椒的AI辅助固件编译自述](../cases/ricoh-gr2-ai-verita200d-firmware-profile-report.md) — 鲨鱼辣椒称AI帮助编译Ricoh GR2固件后导入Verita 200D（5206）色彩配置；未说明模型、修改点或对照，不确认复现胶片响应或柯达授权。 **[其他 AI 逆向 · 待验证]**

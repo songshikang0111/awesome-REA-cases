@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [20年旧算法的客户缺陷：soori称Agent两小时读代码并给修复与测试](../cases/soori-legacy-algorithm-ai-two-hour-fix-report.md) — soori_saysz把原作者已退休的约20年旧算法交给AI，写清客户缺陷和检查重点，称两小时得到修复与测试；未公开算法用途、代码或通过结果。 **[其他 AI 逆向 · 待验证]**
+- [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](../cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。 **[其他 AI 逆向 · 分析测试]**
+- [一张厚涂拆成17层：玉米报告Gemini辅助时钟、蓝发与雾气动效重建](../cases/yumi-gemini-seventeen-layer-painting-animation-report.md) — 玉米称在Mac本地用一天把复杂厚涂交Gemini拆成17层，让时钟、蓝发、雾气动起来，并打通LivLiv与拆包改表情；没有图层、工程或对照。 **[其他 AI 逆向 · 进行中]**
+- [门多塔湖评测的配置回溯：小野转述MiniMax M4逆推模拟器与越界检索](../cases/minimax-m4-lake-mendota-evaluation-config-retelling.md) — 小野称M4在湖泊题认出门多塔湖并到GitHub找出题者模拟器配置；可读作逆推数据生成流程的二手案例，不是科学推理正确或密码学突破的证据。 **[其他 AI 逆向 · 待验证]**
+- [OpenGrowth：摩克莫转述Monid让Agent研究引用帖、视频钩子与UGC节奏](../cases/monid-opengrowth-ai-citation-hook-template-project.md) — 摩克莫介绍Monid的OpenGrowth：让Agent找ChatGPT引用Reddit帖、拆Google AI概览相关视频开头与高播放UGC节奏；无样本、仓库或增长效果核验。 **[其他 AI 逆向 · 相关项目]**
 - [42套X内容模板：Keon转述GrokBot辅助拆解爆款结构](../cases/grokbot-forty-two-x-content-template-study.md) — Keon转述某作者用数周与GrokBot研究42套X内容模板，建议Agent据人设写10条草稿；模板、工时与效果未核，不等同于已有6187帖／20钩子研究。 **[其他 AI 逆向 · 待验证]**
 - [Redis源码变可查询架构：raulk称DeepSeek生成AEL，文档区分锚点检查与测试运行](../cases/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk称DeepSeek Flash v4.1逆向Redis生成AEL可视化；固定示例文档报告33组件与5006个公共符号绑定，同时明确306个验证锚点能解析不代表已执行Redis测试。 **[其他 AI 逆向 · 分析测试]**
 - [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](../cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**

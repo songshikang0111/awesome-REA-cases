@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3676 cases & projects
+# 3689 cases & projects
 
-**Latest case source update:** December 11, 2026, 11:46 · **Last maintained:** December 11, 2026, 12:10 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 11, 2026, 15:04 · **Last maintained:** December 11, 2026, 16:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes, triage desktop packages, keep devices useful and turn source into edit contracts. Concrete uses and bounded comparisons matter more than promises of universal reconstruction. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: rebuild an old compiler, trace answers to bytes, inspect desktop packages, keep devices useful and map source into edit contracts. These picks favor concrete targets and checkable comparisons over one-click reconstruction claims. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1 report — **Rust and paged MCP** connect functions to evidence. impulsive claims a lead on all three non-LLM DecBench sets and **54% more recompiled, behavior-matching functions than Kuna** on eight real binaries. These are distinct from the older replay and latency tests; charts and new benchmarks not checked here. `Analysis test`
@@ -52,9 +52,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | Category | Entries |
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **689** |
-| [Hardware & interoperability](categories/en/hardware.md) | **936** |
-| [Applications & clients](categories/en/apps.md) | **1478** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **573** |
+| [Hardware & interoperability](categories/en/hardware.md) | **941** |
+| [Applications & clients](categories/en/apps.md) | **1481** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **578** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

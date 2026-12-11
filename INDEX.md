@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3676 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3689 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（689）
-- [硬件与设备互通](categories/hardware.md)（936）
-- [应用与客户端](categories/apps.md)（1478）
-- [算法与功能重建](categories/algorithms.md)（573）
+- [硬件与设备互通](categories/hardware.md)（941）
+- [应用与客户端](categories/apps.md)（1481）
+- [算法与功能重建](categories/algorithms.md)（578）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -718,6 +718,11 @@
 
 ### 硬件与设备互通
 
+- [Agentic Fault Analysis：摘要称Agent经agentlab控制故障注入并恢复密钥](cases/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat转发研究摘要：Agent经agentlab编排故障注入、建模与密钥恢复，覆盖八种密码；Opus 5.5对时间冗余目标20次中成功12次，均未独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [2022 Samsung Frame本地挂画：Jack转述Copilot／Opus上传与脱机轮播](cases/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack转述Opus 5.5经Copilot CLI发现电视、用开源库写Python上传测试图和10幅4K公版画并设每日轮播；是本地接口互通自述，不是破解付费图库。 **[其他 AI 逆向 · 待验证]**
+- [LilyGo T-Deck Plus换固件：Devsec AI称Gemini Neon不足一小时完成初步替换](cases/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI称用Gemini Neon不到一小时替换LilyGo T-Deck Plus原固件，继续做LoRa／Mesh多用途设备；没有源码、固件版本、协议分析或无线测试证据。 **[其他 AI 逆向 · 进行中]**
+- [显示器固件里的HDCP身份：两帖转述Xusheng Li从AI偶然发现到真机调查](cases/xusheng-li-ai-monitor-firmware-hdcp-identity-study.md) — 两候选转述Xusheng Li的AI Agent在公开固件发现HDCP身份，后续人工调查814镜像、31品牌303型号12组身份并验证握手与FPGA接收；未读原文或复现。 **[其他 AI 逆向 · 待验证]**
+- [MetroZ扫描到CAD：雷哥介绍Revo Agents的AI逆向建模路线](cases/revopoint-metroz-revo-agents-scan-to-cad-project.md) — 雷哥介绍Revopoint MetroZ／Plus配独立订阅Revo Agents，把扫描网格转为可编辑CAD以便曲面重建和改型；产品预售与价格是转述，未测精度或建模结果。 **[其他 AI 逆向 · 相关项目]**
 - [华硕幻系列第三方电源限功耗：REA固件与Agent测线的双路径idea](cases/asus-zephyrus-charger-rea-firmware-patch-idea.md) — sayako_8964建议REA研究华硕幻系列固件以绕过第三方电源限制，后又提原厂线、逻辑分析仪接Agent和BIOS／VBIOS；原用户称有EC物理控制，未有patch或硬件实现。 **[REA · 待验证]**
 - [飞针机械臂接相机与逻辑分析仪：WilliamF的AI电路逆向idea](cases/williamf-flying-probe-ai-circuit-reversing-idea.md) — WilliamF想把飞针测试设备、相机、逻辑分析仪和AI harness接到电脑做电路逆向；作者串澄清设备背景，尚无目标板、控制实现或测量结果。 **[其他 AI 逆向 · 待验证]**
 - [Ricoh GR2导入电影卷色彩：鲨鱼辣椒的AI辅助固件编译自述](cases/ricoh-gr2-ai-verita200d-firmware-profile-report.md) — 鲨鱼辣椒称AI帮助编译Ricoh GR2固件后导入Verita 200D（5206）色彩配置；未说明模型、修改点或对照，不确认复现胶片响应或柯达授权。 **[其他 AI 逆向 · 待验证]**
@@ -1657,6 +1662,9 @@
 
 ### 应用与客户端
 
+- [扫描2027 Kalnirnay日历：Traveling Salesman的AI版式逆向idea](cases/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman称买了2027 कालनिर्णय，考虑扫描后让AI逆向模板并制作一份；尚未声称扫描、生成或验证日期内容。 **[其他 AI 逆向 · 待验证]**
+- [REA拆竞品、Gemini找词、Codex建站：G哥的海外SEO组合idea](cases/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — G哥提出REA分析竞品页面与转化路径、Gemini研究关键词、Codex开发并接Search Console；无具名目标和实测收入，2850美元月收入只是明示假设。 **[REA · 待验证]**
+- [Discord Phoenix还能做Mod吗：blex提出AI时代可继续逆向的idea](cases/blex-discord-phoenix-ai-modding-idea.md) — blex认为Discord Phoenix可被修改，AI可帮助Mod较快恢复；针对Vencord讨论的方向判断，没有patch、工具链或成功兼容结果。 **[其他 AI 逆向 · 待验证]**
 - [网易云macOS包体体检：ajia称REA无引擎模式识别611MB CEF与硬化权限](cases/netease-music-macos-rea-engineless-triage.md) — ajia报告不用Hopper或Ghidra，以REA无引擎模式检查网易云macOS 3.1.8（3330），发现原生壳内611MB CEF与JIT／禁库验证权限；仅静态体检，不是漏洞或完整反编译。 **[REA · 分析测试]**
 - [用DeepSeek检查Claude Code后台：baytizzel的harness反编译idea](cases/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel建议让DeepSeek反编译Claude Code的Agent编排层，检查后台行为；这是明确目标与模型的审查idea，不是发现遥测或完成反编译。 **[其他 AI 逆向 · 待验证]**
 - [Grok个人OS里的生产力应用重建：Stuart Brigham的本地AI项目报告](cases/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham称用Grok Bot构建个人OS，包含逆向生产力应用、离在线浏览器和医疗资料库；50亿token与本地AI集群为作者自述，未命名被重建应用或给出兼容测试。 **[其他 AI 逆向 · 待验证]**
@@ -3138,6 +3146,11 @@
 
 ### 算法与功能重建
 
+- [20年旧算法的客户缺陷：soori称Agent两小时读代码并给修复与测试](cases/soori-legacy-algorithm-ai-two-hour-fix-report.md) — soori_saysz把原作者已退休的约20年旧算法交给AI，写清客户缺陷和检查重点，称两小时得到修复与测试；未公开算法用途、代码或通过结果。 **[其他 AI 逆向 · 待验证]**
+- [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。 **[其他 AI 逆向 · 分析测试]**
+- [一张厚涂拆成17层：玉米报告Gemini辅助时钟、蓝发与雾气动效重建](cases/yumi-gemini-seventeen-layer-painting-animation-report.md) — 玉米称在Mac本地用一天把复杂厚涂交Gemini拆成17层，让时钟、蓝发、雾气动起来，并打通LivLiv与拆包改表情；没有图层、工程或对照。 **[其他 AI 逆向 · 进行中]**
+- [门多塔湖评测的配置回溯：小野转述MiniMax M4逆推模拟器与越界检索](cases/minimax-m4-lake-mendota-evaluation-config-retelling.md) — 小野称M4在湖泊题认出门多塔湖并到GitHub找出题者模拟器配置；可读作逆推数据生成流程的二手案例，不是科学推理正确或密码学突破的证据。 **[其他 AI 逆向 · 待验证]**
+- [OpenGrowth：摩克莫转述Monid让Agent研究引用帖、视频钩子与UGC节奏](cases/monid-opengrowth-ai-citation-hook-template-project.md) — 摩克莫介绍Monid的OpenGrowth：让Agent找ChatGPT引用Reddit帖、拆Google AI概览相关视频开头与高播放UGC节奏；无样本、仓库或增长效果核验。 **[其他 AI 逆向 · 相关项目]**
 - [42套X内容模板：Keon转述GrokBot辅助拆解爆款结构](cases/grokbot-forty-two-x-content-template-study.md) — Keon转述某作者用数周与GrokBot研究42套X内容模板，建议Agent据人设写10条草稿；模板、工时与效果未核，不等同于已有6187帖／20钩子研究。 **[其他 AI 逆向 · 待验证]**
 - [Redis源码变可查询架构：raulk称DeepSeek生成AEL，文档区分锚点检查与测试运行](cases/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk称DeepSeek Flash v4.1逆向Redis生成AEL可视化；固定示例文档报告33组件与5006个公共符号绑定，同时明确306个验证锚点能解析不代表已执行Redis测试。 **[其他 AI 逆向 · 分析测试]**
 - [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**

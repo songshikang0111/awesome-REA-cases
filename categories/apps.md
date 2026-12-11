@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [扫描2027 Kalnirnay日历：Traveling Salesman的AI版式逆向idea](../cases/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman称买了2027 कालनिर्णय，考虑扫描后让AI逆向模板并制作一份；尚未声称扫描、生成或验证日期内容。 **[其他 AI 逆向 · 待验证]**
+- [REA拆竞品、Gemini找词、Codex建站：G哥的海外SEO组合idea](../cases/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — G哥提出REA分析竞品页面与转化路径、Gemini研究关键词、Codex开发并接Search Console；无具名目标和实测收入，2850美元月收入只是明示假设。 **[REA · 待验证]**
+- [Discord Phoenix还能做Mod吗：blex提出AI时代可继续逆向的idea](../cases/blex-discord-phoenix-ai-modding-idea.md) — blex认为Discord Phoenix可被修改，AI可帮助Mod较快恢复；针对Vencord讨论的方向判断，没有patch、工具链或成功兼容结果。 **[其他 AI 逆向 · 待验证]**
 - [网易云macOS包体体检：ajia称REA无引擎模式识别611MB CEF与硬化权限](../cases/netease-music-macos-rea-engineless-triage.md) — ajia报告不用Hopper或Ghidra，以REA无引擎模式检查网易云macOS 3.1.8（3330），发现原生壳内611MB CEF与JIT／禁库验证权限；仅静态体检，不是漏洞或完整反编译。 **[REA · 分析测试]**
 - [用DeepSeek检查Claude Code后台：baytizzel的harness反编译idea](../cases/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel建议让DeepSeek反编译Claude Code的Agent编排层，检查后台行为；这是明确目标与模型的审查idea，不是发现遥测或完成反编译。 **[其他 AI 逆向 · 待验证]**
 - [Grok个人OS里的生产力应用重建：Stuart Brigham的本地AI项目报告](../cases/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham称用Grok Bot构建个人OS，包含逆向生产力应用、离在线浏览器和医疗资料库；50亿token与本地AI集群为作者自述，未命名被重建应用或给出兼容测试。 **[其他 AI 逆向 · 待验证]**
