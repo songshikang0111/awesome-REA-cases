@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Golain反推工厂流程：Proof of Motion主办方介绍以物理AI优化产线](../cases/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++回顾班加罗尔物理AI演示夜，称Golain逆向工厂如何运作以优化产线；没有提供工厂名、传感方案、模型或效率对照。 **[其他 AI 逆向 · 相关项目]**
+- [WHOOP v5兼容性疑问：Simon问Claude后提出自做逆向版本的idea](../cases/simon-hoiberg-whoop-v5-claude-compatibility-rebuild-idea.md) — Simon Høiberg称Claude认为NOOP对WHOOP v5支持有限，考虑自己逆向并在效果好时开源；同串有相反可用性报告，不据此断言所有v5均不可用。 **[其他 AI 逆向 · 待验证]**
+- [Snapdragon X Elite跑macOS的转述：Sinister说AI辅助日志，低层逆向仍靠人](../cases/sinister-snapdragon-x-elite-macos-ai-log-assistance.md) — Sinister介绍Yoga Slim 7x上原生macOS、Adreno Metal等进展，并说AI帮助内核日志与样板工作；无源码或运行输出，不确认设备成功或Claude承担核心逆向。 **[其他 AI 逆向 · 待验证]**
 - [Agentic Fault Analysis：摘要称Agent经agentlab控制故障注入并恢复密钥](../cases/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat转发研究摘要：Agent经agentlab编排故障注入、建模与密钥恢复，覆盖八种密码；Opus 5.5对时间冗余目标20次中成功12次，均未独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [2022 Samsung Frame本地挂画：Jack转述Copilot／Opus上传与脱机轮播](../cases/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack转述Opus 5.5经Copilot CLI发现电视、用开源库写Python上传测试图和10幅4K公版画并设每日轮播；是本地接口互通自述，不是破解付费图库。 **[其他 AI 逆向 · 待验证]**
 - [LilyGo T-Deck Plus换固件：Devsec AI称Gemini Neon不足一小时完成初步替换](../cases/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI称用Gemini Neon不到一小时替换LilyGo T-Deck Plus原固件，继续做LoRa／Mesh多用途设备；没有源码、固件版本、协议分析或无线测试证据。 **[其他 AI 逆向 · 进行中]**

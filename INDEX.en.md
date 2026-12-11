@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3689 entries**, organized by use case, without a Top-N or popularity threshold.
+**3695 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (689)
-- [Hardware and interoperability](categories/en/hardware.md) (941)
-- [Applications and clients](categories/en/apps.md) (1481)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (578)
+- [Games and preservation](categories/en/games.md) (690)
+- [Hardware and interoperability](categories/en/hardware.md) (944)
+- [Applications and clients](categories/en/apps.md) (1482)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (579)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Mega Bomberman/Bomberman 94 on PC: oerg866 separates human reversing from AI boilerplate](cases/en/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866 reports a near-complete Windows/Linux/DOS port with online play, seeking testers after reversing that began in 2014. Reversing and initial logic were handmade; AI assisted boilerplate and grind work, not assets. **[Other AI-assisted work · In progress]**
 - [Vagrant Story Reimagined: a remaster report credits manually refined AI textures on an existing reverse-engineered port](cases/en/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium introduces HDRcade's Vagrant Story remaster v1.0.0, built on rood-boi with curated and refined AI textures. Over 2,000 4K textures and path tracing are reported, not evidence AI performed the underlying decompilation. **[Other AI-assisted work · Needs verification]**
 - [Fortnite Chapter 1 to Roblox Luau: sparkswat's DeepSeek/Claude migration idea](cases/en/fortnite-chapter1-roblox-ai-luau-idea.md) — sparkswat suggests DeepSeek or Claude decompile a Fortnite Chapter 1 build into Roblox Luau scripts. A proposal only, without converted code, server behavior or compatibility evidence; remodeling assets does not establish permission. **[Other AI-assisted work · Needs verification]**
 - [Can a large world make AI reconstruction harder? Lynn Cole's retro-adventure and Zig idea](cases/en/lynn-open-world-zig-ai-reconstruction-resistance-idea.md) — Lynn Cole proposes a huge retro open-world adventure as an AI-cloning resistance experiment, speculating from months of AI app teardowns that scale and Zig raise the difficulty. No implementation, scale measurement or controlled reversing comparison is supplied. **[Other AI-assisted work · Needs verification]**
@@ -720,6 +721,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Golain reconstructs factory processes: Proof of Motion organizers describe physical-AI production-line optimization](cases/en/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++ recaps a Bengaluru physical-AI demo night, describing Golain as reverse-engineering factory operation to optimize production lines. No factory, sensing setup, model or efficiency comparison is supplied. **[Other AI-assisted work · Related project]**
+- [A WHOOP v5 compatibility question: Simon consults Claude and proposes a reverse-engineered version](cases/en/simon-hoiberg-whoop-v5-claude-compatibility-rebuild-idea.md) — Simon Høiberg says Claude considers NOOP's WHOOP v5 support limited and contemplates reversing a version of his own, open-sourcing it if successful. Conflicting replies do not establish that every v5 is unsupported. **[Other AI-assisted work · Needs verification]**
+- [A Snapdragon X Elite macOS report: Sinister credits AI with log assistance, not all low-level reversing](cases/en/sinister-snapdragon-x-elite-macos-ai-log-assistance.md) — Sinister describes native macOS and Adreno Metal on a Yoga Slim 7x and says AI helps with kernel logs and boilerplate. No source or execution output confirms device success or Claude's responsibility for core reversing. **[Other AI-assisted work · Needs verification]**
 - [Agentic Fault Analysis: an abstract reports agentlab-controlled fault injection and key recovery](cases/en/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat shares a study abstract describing agentlab-orchestrated fault injection, modeling and key recovery across eight ciphers. Opus 5.5 reportedly succeeds in 12 of 20 attempts against temporal redundancy; no experiments were independently rerun. **[Other AI-assisted work · Analysis test]**
 - [Local art on a 2022 Samsung Frame: Jack relays Copilot/Opus uploads and offline rotation](cases/en/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack says Opus 5.5 in Copilot CLI discovers a TV, uses an open-source library and Python to upload a test and ten 4K public-domain paintings, and configures daily rotation. A local-interface report, not unlocking a paid catalog. **[Other AI-assisted work · Needs verification]**
 - [Replacing LilyGo T-Deck Plus firmware: Devsec AI reports an initial Gemini Neon result in under an hour](cases/en/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI reports replacing bundled LilyGo T-Deck Plus firmware with Gemini Neon in under an hour, continuing toward a multipurpose LoRa/Mesh device. No source, revision, protocol analysis or radio tests are supplied. **[Other AI-assisted work · In progress]**
@@ -1664,6 +1668,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Hidden GitLab agent instructions: Niko relays a coding-agent alert and investigation of pages, versions and mutable links](cases/en/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko says a researcher's coding agent flagged hidden instructions while reading an internal issue, prompting investigation of GitLab 19.2/19.4 page behavior, HEAD links and evaluation differences. The original article, MR and code checks were not obtained. **[Other AI-assisted work · Needs verification]**
 - [Scanning a 2027 Kalnirnay calendar: Traveling Salesman's AI template-recovery idea](cases/en/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman bought a 2027 कालनिर्णय and considers scanning it for AI to reverse-engineer its template and make another. No scan, generated calendar or date validation is claimed. **[Other AI-assisted work · Needs verification]**
 - [REA for competitors, Gemini for keywords, Codex for sites: Govin's overseas SEO workflow idea](cases/en/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — Govin proposes REA competitor-page and conversion-path analysis, Gemini keyword research, and Codex development with Search Console tracking. No named target or measured income is provided; $2,850/month is explicitly hypothetical. **[REA · Needs verification]**
 - [Can Discord Phoenix still be modded? Blex proposes continued reversing in the AI era](cases/en/blex-discord-phoenix-ai-modding-idea.md) — Blex argues Discord Phoenix modifications are feasible and AI could help mods recover quickly. A direction proposed in a Vencord discussion, without a patch, toolchain or demonstrated compatibility. **[Other AI-assisted work · Needs verification]**
@@ -3148,6 +3153,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Reference video to Claude Code skill: Berlin proposes a niche-content and Pocketsflow product workflow](cases/en/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin suggests analyzing reference videos with Claude Code to create a reusable production skill, then connecting account research, PDF products and Pocketsflow MCP storefront setup. No generated output, audience growth or sales are verified. **[Other AI-assisted work · Needs verification]**
 - [A customer bug in a twenty-year-old algorithm: soori reports a two-hour agent analysis with a fix and tests](cases/en/soori-legacy-algorithm-ai-two-hour-fix-report.md) — @soori_saysz gives an AI agent a roughly twenty-year-old algorithm whose author has retired, specifying the customer bug and inspection priorities. A fix and tests reportedly arrive after two hours; the algorithm, patch and passing results are not public. **[Other AI-assisted work · Needs verification]**
 - [Ghidra functions to MITRE tactics: an abstract on LLM static malware attribution](cases/en/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat shares a study extracting Windows PE functions with Ghidra and comparing zero-/few-shot LLM ATT&CK tactic inference using Jaccard agreement and intelligence reports. The abstract provides no accuracy figures. **[Other AI-assisted work · Analysis test]**
 - [A painting in seventeen layers: Yumi reports Gemini-assisted clock, blue-hair and mist animation](cases/en/yumi-gemini-seventeen-layer-painting-animation-report.md) — Yumi reports a day of local Mac work using Gemini to separate a complex painting into seventeen layers and animate its clock, blue hair and mist, alongside LivLiv integration and expression edits. No layers, project or comparison were obtained. **[Other AI-assisted work · In progress]**

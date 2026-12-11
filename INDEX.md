@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3689 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3695 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（689）
-- [硬件与设备互通](categories/hardware.md)（941）
-- [应用与客户端](categories/apps.md)（1481）
-- [算法与功能重建](categories/algorithms.md)（578）
+- [游戏与游戏保存](categories/games.md)（690）
+- [硬件与设备互通](categories/hardware.md)（944）
+- [应用与客户端](categories/apps.md)（1482）
+- [算法与功能重建](categories/algorithms.md)（579）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Mega Bomberman／Bomberman 94移植PC：oerg866明确人做逆向，AI补样板工作](cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866称从2014年开始逆向，带联机的Win／Linux／DOS移植接近完成并征集试玩；逆向与初始逻辑由人完成，AI用于样板和繁琐工作，不含AI素材。 **[其他 AI 逆向 · 进行中]**
 - [Vagrant Story Reimagined：既有逆向移植上人工修整AI纹理的重制转述](cases/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium介绍HDRcade的Vagrant Story重制v1.0.0，基于rood-boi并用人工挑选修整的AI纹理；2000多张4K纹理与光追等为转述，非AI完成底层反编译的证据。 **[其他 AI 逆向 · 待验证]**
 - [Fortnite第一章到Roblox Luau：sparkswat给DeepSeek／Claude的迁移idea](cases/fortnite-chapter1-roblox-ai-luau-idea.md) — sparkswat建议DeepSeek或Claude反编译Fortnite第一章构建并转成Roblox Luau脚本；只是建议，没有转换产物、服务器行为或兼容证据，改模型也不保证授权。 **[其他 AI 逆向 · 待验证]**
 - [大世界能否增加AI重建成本：Lynn Cole的复古冒险游戏与Zig设想](cases/lynn-open-world-zig-ai-reconstruction-resistance-idea.md) — Lynn Cole想用巨大复古开放世界冒险游戏测试AI克隆阻力，以数月AI拆应用经验推测规模和Zig会增加难度；尚无游戏实现、规模测量或抗逆向对照。 **[其他 AI 逆向 · 待验证]**
@@ -718,6 +719,9 @@
 
 ### 硬件与设备互通
 
+- [Golain反推工厂流程：Proof of Motion主办方介绍以物理AI优化产线](cases/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++回顾班加罗尔物理AI演示夜，称Golain逆向工厂如何运作以优化产线；没有提供工厂名、传感方案、模型或效率对照。 **[其他 AI 逆向 · 相关项目]**
+- [WHOOP v5兼容性疑问：Simon问Claude后提出自做逆向版本的idea](cases/simon-hoiberg-whoop-v5-claude-compatibility-rebuild-idea.md) — Simon Høiberg称Claude认为NOOP对WHOOP v5支持有限，考虑自己逆向并在效果好时开源；同串有相反可用性报告，不据此断言所有v5均不可用。 **[其他 AI 逆向 · 待验证]**
+- [Snapdragon X Elite跑macOS的转述：Sinister说AI辅助日志，低层逆向仍靠人](cases/sinister-snapdragon-x-elite-macos-ai-log-assistance.md) — Sinister介绍Yoga Slim 7x上原生macOS、Adreno Metal等进展，并说AI帮助内核日志与样板工作；无源码或运行输出，不确认设备成功或Claude承担核心逆向。 **[其他 AI 逆向 · 待验证]**
 - [Agentic Fault Analysis：摘要称Agent经agentlab控制故障注入并恢复密钥](cases/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat转发研究摘要：Agent经agentlab编排故障注入、建模与密钥恢复，覆盖八种密码；Opus 5.5对时间冗余目标20次中成功12次，均未独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [2022 Samsung Frame本地挂画：Jack转述Copilot／Opus上传与脱机轮播](cases/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack转述Opus 5.5经Copilot CLI发现电视、用开源库写Python上传测试图和10幅4K公版画并设每日轮播；是本地接口互通自述，不是破解付费图库。 **[其他 AI 逆向 · 待验证]**
 - [LilyGo T-Deck Plus换固件：Devsec AI称Gemini Neon不足一小时完成初步替换](cases/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI称用Gemini Neon不到一小时替换LilyGo T-Deck Plus原固件，继续做LoRa／Mesh多用途设备；没有源码、固件版本、协议分析或无线测试证据。 **[其他 AI 逆向 · 进行中]**
@@ -1662,6 +1666,7 @@
 
 ### 应用与客户端
 
+- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko转述研究者的coding agent读取内部issue时发现隐藏指令，继而追GitLab 19.2／19.4的页面实现、HEAD链接和评测差异；尚未取得原文、MR或代码验证。 **[其他 AI 逆向 · 待验证]**
 - [扫描2027 Kalnirnay日历：Traveling Salesman的AI版式逆向idea](cases/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman称买了2027 कालनिर्णय，考虑扫描后让AI逆向模板并制作一份；尚未声称扫描、生成或验证日期内容。 **[其他 AI 逆向 · 待验证]**
 - [REA拆竞品、Gemini找词、Codex建站：G哥的海外SEO组合idea](cases/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — G哥提出REA分析竞品页面与转化路径、Gemini研究关键词、Codex开发并接Search Console；无具名目标和实测收入，2850美元月收入只是明示假设。 **[REA · 待验证]**
 - [Discord Phoenix还能做Mod吗：blex提出AI时代可继续逆向的idea](cases/blex-discord-phoenix-ai-modding-idea.md) — blex认为Discord Phoenix可被修改，AI可帮助Mod较快恢复；针对Vencord讨论的方向判断，没有patch、工具链或成功兼容结果。 **[其他 AI 逆向 · 待验证]**
@@ -3146,6 +3151,7 @@
 
 ### 算法与功能重建
 
+- [参考视频到Claude Code skill：Berlin提出细分账号与Pocketsflow数字产品流程](cases/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin建议用Claude Code拆参考视频并生成同类制作skill，再接账号研究、PDF产品和Pocketsflow MCP建店；没有样例输出、账号增长或销售验证。 **[其他 AI 逆向 · 待验证]**
 - [20年旧算法的客户缺陷：soori称Agent两小时读代码并给修复与测试](cases/soori-legacy-algorithm-ai-two-hour-fix-report.md) — soori_saysz把原作者已退休的约20年旧算法交给AI，写清客户缺陷和检查重点，称两小时得到修复与测试；未公开算法用途、代码或通过结果。 **[其他 AI 逆向 · 待验证]**
 - [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。 **[其他 AI 逆向 · 分析测试]**
 - [一张厚涂拆成17层：玉米报告Gemini辅助时钟、蓝发与雾气动效重建](cases/yumi-gemini-seventeen-layer-painting-animation-report.md) — 玉米称在Mac本地用一天把复杂厚涂交Gemini拆成17层，让时钟、蓝发、雾气动起来，并打通LivLiv与拆包改表情；没有图层、工程或对照。 **[其他 AI 逆向 · 进行中]**

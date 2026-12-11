@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3689 cases & projects
+# 3695 cases & projects
 
-**Latest case source update:** December 11, 2026, 15:04 · **Last maintained:** December 11, 2026, 16:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 11, 2026, 19:36 · **Last maintained:** December 12, 2026, 04:05 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: rebuild an old compiler, trace answers to bytes, inspect desktop packages, keep devices useful and map source into edit contracts. These picks favor concrete targets and checkable comparisons over one-click reconstruction claims. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: rebuild an old compiler, trace answers to bytes, keep devices useful and distinguish human reversing from AI-assisted porting. These picks favor concrete targets and checkable comparisons over one-click reconstruction claims. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1 report — **Rust and paged MCP** connect functions to evidence. impulsive claims a lead on all three non-LLM DecBench sets and **54% more recompiled, behavior-matching functions than Kuna** on eight real binaries. These are distinct from the older replay and latency tests; charts and new benchmarks not checked here. `Analysis test`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[HybridLink: replace closed debug-probe firmware](cases/en/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10` retelling and pinned docs — STM32World reportedly used **Claude Code and USB captures** for an initial ST-Link-compatible version in four hours, not all subsequent work. Project docs record **CubeIDE debugging and runtime CMSIS-DAP switching**, but warn of insufficient testing and possible SWD recovery after failed flashing. Not shipping on production probes yet. Docs read, hardware not tested here. `In progress`
 8. **[NetEase Music: triage a Mac app without a decompiler](cases/en/netease-music-macos-rea-engineless-triage.md)** · `2026-12-11` author report — ajia uses **REA's engineless mode** on version 3.1.8 (3330), reporting a native shell with **611 MB of CEF** and JIT/library-validation exemptions. A concrete read-only package check, not full source recovery or proof of a vulnerability; no commands or outputs checked here. `Analysis test`
 9. **[NemesIIS: one shared flaw, different access requirements](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08` researcher and OpenAI articles; `2026-12-09` report — **Codex analyzes Exchange and SharePoint binaries**, then the team checks its own systems: the tested Exchange needed no login; SharePoint required site-editing permission. Codex also helped test temporary protections. Not a complete version matrix or a reproduction here; detailed exploit research remains withheld. `Analysis test`
-10. **[Redis → AEL: give agents source-bound edit contracts](cases/en/raulk-ael-redis-deepseek-architecture-visualization.md)** · `2026-12-11` author report and pinned docs — raulk credits **DeepSeek Flash v4.1** with mapping Redis into queryable architecture. Docs report **5,006 public-symbol bindings**, but 306 resolvable verifier anchors do not mean Redis's tests were run. Docs read, checks not rerun here. `Analysis test`
+10. **[Mega Bomberman / Bomberman 94: port the game, name the human work](cases/en/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md)** · `2026-12-11` author thread — oerg866 reports a near-complete **Windows/Linux/DOS port with online play**, seeking testers. Reversing began in 2014 and was handmade; AI helped with boilerplate and grind work, not assets. No build or multiplayer tests checked here. `In progress`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **689** |
-| [Hardware & interoperability](categories/en/hardware.md) | **941** |
-| [Applications & clients](categories/en/apps.md) | **1481** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **578** |
+| [Games & preservation](categories/en/games.md) | **690** |
+| [Hardware & interoperability](categories/en/hardware.md) | **944** |
+| [Applications & clients](categories/en/apps.md) | **1482** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **579** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 
