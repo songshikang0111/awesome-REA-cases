@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [网易云macOS包体体检：ajia称REA无引擎模式识别611MB CEF与硬化权限](../cases/netease-music-macos-rea-engineless-triage.md) — ajia报告不用Hopper或Ghidra，以REA无引擎模式检查网易云macOS 3.1.8（3330），发现原生壳内611MB CEF与JIT／禁库验证权限；仅静态体检，不是漏洞或完整反编译。 **[REA · 分析测试]**
 - [用DeepSeek检查Claude Code后台：baytizzel的harness反编译idea](../cases/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel建议让DeepSeek反编译Claude Code的Agent编排层，检查后台行为；这是明确目标与模型的审查idea，不是发现遥测或完成反编译。 **[其他 AI 逆向 · 待验证]**
 - [Grok个人OS里的生产力应用重建：Stuart Brigham的本地AI项目报告](../cases/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham称用Grok Bot构建个人OS，包含逆向生产力应用、离在线浏览器和医疗资料库；50亿token与本地AI集群为作者自述，未命名被重建应用或给出兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [ARTEX转蓝队工具：Hugo Pinheiro给Claude与逆向skill的改造idea](../cases/claude-artex-blue-team-conversion-idea.md) — Hugo Pinheiro建议Claude克隆ARTEX，再用逆向skill改成防御工具；这是具名目标的方向设想，没有实现、威胁模型或检测效果证据。 **[其他 AI 逆向 · 待验证]**

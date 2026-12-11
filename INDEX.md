@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3668 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3676 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（687）
-- [硬件与设备互通](categories/hardware.md)（932）
-- [应用与客户端](categories/apps.md)（1477）
-- [算法与功能重建](categories/algorithms.md)（572）
+- [游戏与游戏保存](categories/games.md)（689）
+- [硬件与设备互通](categories/hardware.md)（936）
+- [应用与客户端](categories/apps.md)（1478）
+- [算法与功能重建](categories/algorithms.md)（573）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Vagrant Story Reimagined：既有逆向移植上人工修整AI纹理的重制转述](cases/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium介绍HDRcade的Vagrant Story重制v1.0.0，基于rood-boi并用人工挑选修整的AI纹理；2000多张4K纹理与光追等为转述，非AI完成底层反编译的证据。 **[其他 AI 逆向 · 待验证]**
+- [Fortnite第一章到Roblox Luau：sparkswat给DeepSeek／Claude的迁移idea](cases/fortnite-chapter1-roblox-ai-luau-idea.md) — sparkswat建议DeepSeek或Claude反编译Fortnite第一章构建并转成Roblox Luau脚本；只是建议，没有转换产物、服务器行为或兼容证据，改模型也不保证授权。 **[其他 AI 逆向 · 待验证]**
 - [大世界能否增加AI重建成本：Lynn Cole的复古冒险游戏与Zig设想](cases/lynn-open-world-zig-ai-reconstruction-resistance-idea.md) — Lynn Cole想用巨大复古开放世界冒险游戏测试AI克隆阻力，以数月AI拆应用经验推测规模和Zig会增加难度；尚无游戏实现、规模测量或抗逆向对照。 **[其他 AI 逆向 · 待验证]**
 - [REA不只复制：morluto称重混喜欢的作品做出小游戏并加入彩蛋](cases/morluto-rea-remixed-favourites-small-game-report.md) — morluto报告团队用REA研究喜欢的东西并重混成一个可玩小游戏，作者串补充彩蛋；未命名参考作品或给出分析与行为对照，不据此声称忠实移植。 **[REA · 待验证]**
 - [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**
@@ -716,6 +718,10 @@
 
 ### 硬件与设备互通
 
+- [华硕幻系列第三方电源限功耗：REA固件与Agent测线的双路径idea](cases/asus-zephyrus-charger-rea-firmware-patch-idea.md) — sayako_8964建议REA研究华硕幻系列固件以绕过第三方电源限制，后又提原厂线、逻辑分析仪接Agent和BIOS／VBIOS；原用户称有EC物理控制，未有patch或硬件实现。 **[REA · 待验证]**
+- [飞针机械臂接相机与逻辑分析仪：WilliamF的AI电路逆向idea](cases/williamf-flying-probe-ai-circuit-reversing-idea.md) — WilliamF想把飞针测试设备、相机、逻辑分析仪和AI harness接到电脑做电路逆向；作者串澄清设备背景，尚无目标板、控制实现或测量结果。 **[其他 AI 逆向 · 待验证]**
+- [Ricoh GR2导入电影卷色彩：鲨鱼辣椒的AI辅助固件编译自述](cases/ricoh-gr2-ai-verita200d-firmware-profile-report.md) — 鲨鱼辣椒称AI帮助编译Ricoh GR2固件后导入Verita 200D（5206）色彩配置；未说明模型、修改点或对照，不确认复现胶片响应或柯达授权。 **[其他 AI 逆向 · 待验证]**
+- [ALTRAD8UD-1L2T上测固件：Bex称让Claude刷写、接SOL并控制电源](cases/altrad8ud-claude-real-hardware-firmware-testing.md) — Bex C称教会Claude给ALTRAD8UD-1L2T刷固件、用web／SOL与电源控制，以便从QEMU走向真机测试；这是AI硬件验证工作流，不是已确认反编译或通过回归。 **[其他 AI 逆向 · 相关项目]**
 - [LG Smart Monitor摆脱慢遥控：Vijar Kohli的Gemini手机控制与定制界面idea](cases/lg-smart-monitor-gemini-antigravity-control-idea.md) — Vijar Kohli因LG Smart Monitor依赖遥控器、固件慢，想用Antigravity与Gemini做手机控制和个性化界面；尚未分析设备协议、替换固件或报告运行成果。 **[其他 AI 逆向 · 待验证]**
 - [让Claude审查自己的车：Bilal Hussein的反编译与隐私清理idea](cases/bilal-claude-car-privacy-decompilation-idea.md) — Bilal Hussein用玩笑式指令提出让Claude反编译自己的中国车并清除所谓间谍软件；没有车型、发现或执行记录，不确认存在恶意组件。 **[其他 AI 逆向 · 待验证]**
 - [Deskeys旧键盘接QMK：Sabatino称Claude研究PCB后约两小时完成](cases/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala称Claude研究Deskeys键盘PCB并为芯片编译QMK，使旧固件键盘获得现代固件支持；约两小时为作者自报，未给型号或测试矩阵。 **[其他 AI 逆向 · 待验证]**
@@ -1651,6 +1657,7 @@
 
 ### 应用与客户端
 
+- [网易云macOS包体体检：ajia称REA无引擎模式识别611MB CEF与硬化权限](cases/netease-music-macos-rea-engineless-triage.md) — ajia报告不用Hopper或Ghidra，以REA无引擎模式检查网易云macOS 3.1.8（3330），发现原生壳内611MB CEF与JIT／禁库验证权限；仅静态体检，不是漏洞或完整反编译。 **[REA · 分析测试]**
 - [用DeepSeek检查Claude Code后台：baytizzel的harness反编译idea](cases/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel建议让DeepSeek反编译Claude Code的Agent编排层，检查后台行为；这是明确目标与模型的审查idea，不是发现遥测或完成反编译。 **[其他 AI 逆向 · 待验证]**
 - [Grok个人OS里的生产力应用重建：Stuart Brigham的本地AI项目报告](cases/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham称用Grok Bot构建个人OS，包含逆向生产力应用、离在线浏览器和医疗资料库；50亿token与本地AI集群为作者自述，未命名被重建应用或给出兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [ARTEX转蓝队工具：Hugo Pinheiro给Claude与逆向skill的改造idea](cases/claude-artex-blue-team-conversion-idea.md) — Hugo Pinheiro建议Claude克隆ARTEX，再用逆向skill改成防御工具；这是具名目标的方向设想，没有实现、威胁模型或检测效果证据。 **[其他 AI 逆向 · 待验证]**
@@ -3131,6 +3138,7 @@
 
 ### 算法与功能重建
 
+- [42套X内容模板：Keon转述GrokBot辅助拆解爆款结构](cases/grokbot-forty-two-x-content-template-study.md) — Keon转述某作者用数周与GrokBot研究42套X内容模板，建议Agent据人设写10条草稿；模板、工时与效果未核，不等同于已有6187帖／20钩子研究。 **[其他 AI 逆向 · 待验证]**
 - [Redis源码变可查询架构：raulk称DeepSeek生成AEL，文档区分锚点检查与测试运行](cases/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk称DeepSeek Flash v4.1逆向Redis生成AEL可视化；固定示例文档报告33组件与5006个公共符号绑定，同时明确306个验证锚点能解析不代表已执行Redis测试。 **[其他 AI 逆向 · 分析测试]**
 - [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**
 - [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
@@ -3176,7 +3184,7 @@
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
 - [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**
 - [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
-- [海报拆回图层：Nano Banana 3的重建idea与21次API测试自述](cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提海报背景补全与可编辑文字idea；后续转译称3至6层，Stanley称21次API测试含四层拆图、Python验边和漂移检测。未读图层、脚本或对照，不确认PSD恢复。 **[其他 AI 逆向 · 待验证]**
+- [海报拆回图层：Nano Banana 3的重建idea、21次API测试与后续接力工作流](cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提海报背景补全与可编辑文字idea，Stanley称21次API测试含四层拆图与Python检查；12月11日用户再报遮挡字恢复和GPT Image 2接力。未读图层、脚本或视频，不确认PSD与原始像素恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
 - [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**

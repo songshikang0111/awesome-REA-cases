@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Vagrant Story Reimagined：既有逆向移植上人工修整AI纹理的重制转述](../cases/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium介绍HDRcade的Vagrant Story重制v1.0.0，基于rood-boi并用人工挑选修整的AI纹理；2000多张4K纹理与光追等为转述，非AI完成底层反编译的证据。 **[其他 AI 逆向 · 待验证]**
+- [Fortnite第一章到Roblox Luau：sparkswat给DeepSeek／Claude的迁移idea](../cases/fortnite-chapter1-roblox-ai-luau-idea.md) — sparkswat建议DeepSeek或Claude反编译Fortnite第一章构建并转成Roblox Luau脚本；只是建议，没有转换产物、服务器行为或兼容证据，改模型也不保证授权。 **[其他 AI 逆向 · 待验证]**
 - [大世界能否增加AI重建成本：Lynn Cole的复古冒险游戏与Zig设想](../cases/lynn-open-world-zig-ai-reconstruction-resistance-idea.md) — Lynn Cole想用巨大复古开放世界冒险游戏测试AI克隆阻力，以数月AI拆应用经验推测规模和Zig会增加难度；尚无游戏实现、规模测量或抗逆向对照。 **[其他 AI 逆向 · 待验证]**
 - [REA不只复制：morluto称重混喜欢的作品做出小游戏并加入彩蛋](../cases/morluto-rea-remixed-favourites-small-game-report.md) — morluto报告团队用REA研究喜欢的东西并重混成一个可玩小游戏，作者串补充彩蛋；未命名参考作品或给出分析与行为对照，不据此声称忠实移植。 **[REA · 待验证]**
 - [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](../cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [华硕幻系列第三方电源限功耗：REA固件与Agent测线的双路径idea](../cases/asus-zephyrus-charger-rea-firmware-patch-idea.md) — sayako_8964建议REA研究华硕幻系列固件以绕过第三方电源限制，后又提原厂线、逻辑分析仪接Agent和BIOS／VBIOS；原用户称有EC物理控制，未有patch或硬件实现。 **[REA · 待验证]**
+- [飞针机械臂接相机与逻辑分析仪：WilliamF的AI电路逆向idea](../cases/williamf-flying-probe-ai-circuit-reversing-idea.md) — WilliamF想把飞针测试设备、相机、逻辑分析仪和AI harness接到电脑做电路逆向；作者串澄清设备背景，尚无目标板、控制实现或测量结果。 **[其他 AI 逆向 · 待验证]**
+- [Ricoh GR2导入电影卷色彩：鲨鱼辣椒的AI辅助固件编译自述](../cases/ricoh-gr2-ai-verita200d-firmware-profile-report.md) — 鲨鱼辣椒称AI帮助编译Ricoh GR2固件后导入Verita 200D（5206）色彩配置；未说明模型、修改点或对照，不确认复现胶片响应或柯达授权。 **[其他 AI 逆向 · 待验证]**
+- [ALTRAD8UD-1L2T上测固件：Bex称让Claude刷写、接SOL并控制电源](../cases/altrad8ud-claude-real-hardware-firmware-testing.md) — Bex C称教会Claude给ALTRAD8UD-1L2T刷固件、用web／SOL与电源控制，以便从QEMU走向真机测试；这是AI硬件验证工作流，不是已确认反编译或通过回归。 **[其他 AI 逆向 · 相关项目]**
 - [LG Smart Monitor摆脱慢遥控：Vijar Kohli的Gemini手机控制与定制界面idea](../cases/lg-smart-monitor-gemini-antigravity-control-idea.md) — Vijar Kohli因LG Smart Monitor依赖遥控器、固件慢，想用Antigravity与Gemini做手机控制和个性化界面；尚未分析设备协议、替换固件或报告运行成果。 **[其他 AI 逆向 · 待验证]**
 - [让Claude审查自己的车：Bilal Hussein的反编译与隐私清理idea](../cases/bilal-claude-car-privacy-decompilation-idea.md) — Bilal Hussein用玩笑式指令提出让Claude反编译自己的中国车并清除所谓间谍软件；没有车型、发现或执行记录，不确认存在恶意组件。 **[其他 AI 逆向 · 待验证]**
 - [Deskeys旧键盘接QMK：Sabatino称Claude研究PCB后约两小时完成](../cases/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala称Claude研究Deskeys键盘PCB并为芯片编译QMK，使旧固件键盘获得现代固件支持；约两小时为作者自报，未给型号或测试矩阵。 **[其他 AI 逆向 · 待验证]**

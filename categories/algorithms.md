@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [42套X内容模板：Keon转述GrokBot辅助拆解爆款结构](../cases/grokbot-forty-two-x-content-template-study.md) — Keon转述某作者用数周与GrokBot研究42套X内容模板，建议Agent据人设写10条草稿；模板、工时与效果未核，不等同于已有6187帖／20钩子研究。 **[其他 AI 逆向 · 待验证]**
 - [Redis源码变可查询架构：raulk称DeepSeek生成AEL，文档区分锚点检查与测试运行](../cases/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk称DeepSeek Flash v4.1逆向Redis生成AEL可视化；固定示例文档报告33组件与5006个公共符号绑定，同时明确306个验证锚点能解析不代表已执行Redis测试。 **[其他 AI 逆向 · 分析测试]**
 - [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](../cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**
 - [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](../cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
@@ -47,7 +48,7 @@
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](../cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
 - [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](../cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**
 - [同一角色参考图到3D视觉：Opus与Astra五阶段重建的比较转述](../cases/opus-astra-character-reference-3d-pipeline-report.md) — 帖子称Opus 5.6与GPT-6.2 Astra同图同提示重建角色，分别偏还原与风格化；五阶段、21秒及成本宣传没有项目文件或计时支持。 **[其他 AI 逆向 · 待验证]**
-- [海报拆回图层：Nano Banana 3的重建idea与21次API测试自述](../cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提海报背景补全与可编辑文字idea；后续转译称3至6层，Stanley称21次API测试含四层拆图、Python验边和漂移检测。未读图层、脚本或对照，不确认PSD恢复。 **[其他 AI 逆向 · 待验证]**
+- [海报拆回图层：Nano Banana 3的重建idea、21次API测试与后续接力工作流](../cases/nano-banana3-poster-editable-layer-reconstruction-idea.md) — 尼克哥提海报背景补全与可编辑文字idea，Stanley称21次API测试含四层拆图与Python检查；12月11日用户再报遮挡字恢复和GPT Image 2接力。未读图层、脚本或视频，不确认PSD与原始像素恢复。 **[其他 AI 逆向 · 待验证]**
 - [3秒测试片拆解：用户称rea-video跑通，但无VLM时只靠像素统计](../cases/rea-video-three-second-smoke-test-no-vlm.md) — 用户报告3秒测试片138秒完成decompose，产出报告、JSON与分镜图；代码渲染100%是单镜头分类输出，不是准确率，无VLM的AI/实拍判断有限。 **[其他 AI 逆向 · 分析测试]**
 - [《英雄本色》参考片重做：Codex控制rea-video，再交tela生成](../cases/better-tomorrow-codex-rea-video-tela-remake.md) — 用户称用Codex控制rea-video分析原影片并交tela生成，附英雄本色标签；未给镜头对照，只有Codex花钱是个人成本自述。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid等DEX自动钱包：用户建议AI筛选持续盈利者，再反推策略](../cases/hyperliquid-dex-ai-wallet-strategy-reconstruction-idea.md) — 用户提出从Hyperliquid及其他DEX找持续盈利自动钱包并让AI研究策略，自称做过数月；无钱包、输入输出或收益对照，不是成功复制交易系统。 **[其他 AI 逆向 · 待验证]**
