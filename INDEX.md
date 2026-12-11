@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3701 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3705 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（691）
+- [游戏与游戏保存](categories/games.md)（692）
 - [硬件与设备互通](categories/hardware.md)（946）
-- [应用与客户端](categories/apps.md)（1483）
+- [应用与客户端](categories/apps.md)（1486）
 - [算法与功能重建](categories/algorithms.md)（581）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Atomic Bomberman进浏览器：Daniel Downes的反编译参考重建与Opus归因](cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — 转述称Daniel Downes用Claude Opus 5.5重建1997年Atomic Bomberman；固定README描述按反编译逻辑重写HTML5版、十人WebRTC与隐藏战役，未运行或独立验证。 **[其他 AI 逆向 · 待验证]**
 - [N64游戏AI逆向基准：Sinan Onur Altınuç自述已制作评测项目](cases/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç称自己制作N64游戏逆向的AI benchmark；未取得评测正文、目标游戏、评分规则或模型成绩。 **[其他 AI 逆向 · 待验证]**
 - [Mega Bomberman／Bomberman 94移植PC：oerg866明确人做逆向，AI补样板工作](cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866称从2014年开始逆向，带联机的Win／Linux／DOS移植接近完成并征集试玩；逆向与初始逻辑由人完成，AI用于样板和繁琐工作，不含AI素材。 **[其他 AI 逆向 · 进行中]**
 - [Vagrant Story Reimagined：既有逆向移植上人工修整AI纹理的重制转述](cases/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium介绍HDRcade的Vagrant Story重制v1.0.0，基于rood-boi并用人工挑选修整的AI纹理；2000多张4K纹理与光追等为转述，非AI完成底层反编译的证据。 **[其他 AI 逆向 · 待验证]**
@@ -1669,8 +1670,11 @@
 
 ### 应用与客户端
 
+- [Persona不是harness：Buzz报告Gemini 4 Neon逆向角色在工具调用处失败](cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz称把同一GitHub逆向persona用于Gemini 4 Neon，仍在工具调用处失败；是提示与执行编排的失败自述，未给仓库、工具、目标或日志。 **[其他 AI 逆向 · 分析测试]**
+- [Canvi：把Claude artifacts式协作画布带到自己的tailnet与任意Agent](cases/canvi-claude-artifacts-tailnet-agent-canvas.md) — 工具周报转述0xSero逆向Claude artifacts；Canvi文档描述单Go二进制发布HTML、人工编辑与评论回传Agent。公开文档可读，逆向过程与互通未独立验证。 **[其他 AI 逆向 · 进行中]**
+- [训练逆向辅助LLM：Nation of Nonsense的进行中项目自述](cases/local-llm-reverse-engineering-assistant-training-report.md) — Nation of Nonsense称正在训练用于逆向辅助的LLM；同帖提本地模型梦境与Plato key，但未证明它们是同一训练流程，没有数据集、模型或评测。 **[其他 AI 逆向 · 进行中]**
 - [jinghong：JamesZhao介绍AI编排与HAR／JavaScript逆向工作台](cases/jinghong-har-js-ai-automation-workbench.md) — JamesZhao介绍Docker隔离的jinghong，将流式AI编排、浏览器与HAR／JS逆向并列，称执行面断网且非特权；未给具体站点分析或验证记录。 **[其他 AI 逆向 · 相关项目]**
-- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko及后续转述称coding agent提示GitLab隐藏指令，研究者Mubelotix追查版本与可变链接，并在CE 19.2.9自测nginx过滤；未取得原文、MR或独立代码验证。 **[其他 AI 逆向 · 待验证]**
+- [GitLab隐藏Agent指令：Niko转述coding agent报警后追查页面、版本与可变链接](cases/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko及后续转述记录coding agent报警后的GitLab隐藏指令调查；12月12日新帖自称测了KDE、GNOME现网及当日上午合并补丁，但未给版本、diff或输出，不确认已修复。 **[其他 AI 逆向 · 待验证]**
 - [扫描2027 Kalnirnay日历：Traveling Salesman的AI版式逆向idea](cases/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman称买了2027 कालनिर्णय，考虑扫描后让AI逆向模板并制作一份；尚未声称扫描、生成或验证日期内容。 **[其他 AI 逆向 · 待验证]**
 - [REA拆竞品、Gemini找词、Codex建站：G哥的海外SEO组合idea](cases/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — G哥提出REA分析竞品页面与转化路径、Gemini研究关键词、Codex开发并接Search Console；无具名目标和实测收入，2850美元月收入只是明示假设。 **[REA · 待验证]**
 - [Discord Phoenix还能做Mod吗：blex提出AI时代可继续逆向的idea](cases/blex-discord-phoenix-ai-modding-idea.md) — blex认为Discord Phoenix可被修改，AI可帮助Mod较快恢复；针对Vencord讨论的方向判断，没有patch、工具链或成功兼容结果。 **[其他 AI 逆向 · 待验证]**

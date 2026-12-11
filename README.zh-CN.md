@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3701 个案例与项目
+# 3705 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 11 日 23:36 · **最近维护：**2026 年 12 月 12 日 04:24 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 12 日 03:42 · **最近维护：**2026 年 12 月 12 日 04:37 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器、让答案追到字节、让设备继续可用，也分清人做逆向与AI辅助移植的边界。这些推荐更看重具体目标与可对照的结果，而不是一键重建的承诺；日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器、让答案追到字节、让设备继续可用，也把多人游戏带到浏览器。这些推荐更看重具体目标与可核对的文档，而不是一键重建的承诺；日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1报告 — **Rust与分页MCP**把函数接回证据。impulsive称在DecBench三个非LLM集合领先，另在八个真实二进制上较Kuna**多54%能回编且行为相符的函数**；不同于旧回放与延迟实验，未核图表或重跑新基准。`分析测试`
@@ -33,7 +33,7 @@
 7. **[HybridLink：替换封闭的调试器固件](cases/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10`转述与固定文档 — 转述称STM32World用**Claude Code与USB抓包**四小时做出ST-Link兼容初版，不是全部后续功能工时。文档记录**CubeIDE调试与运行时切换CMSIS-DAP**，也警告测试不足、刷写失败可能需SWD恢复，尚未随量产探针出货。已读文档，未测硬件。`进行中`
 8. **[网易云音乐：不用反编译引擎也能做Mac包体体检](cases/netease-music-macos-rea-engineless-triage.md)** · `2026-12-11`作者报告 — ajia用**REA无引擎模式**检查3.1.8（3330），称原生壳内有**611MB CEF**及JIT／禁库验证权限。具体只读初筛，不是完整源码恢复或漏洞证明；本合集未核命令与输出。`分析测试`
 9. **[NemesIIS：同一缺陷，不同认证前提](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08`研究者与OpenAI文章；`2026-12-09`转述 — **Codex分析Exchange与SharePoint二进制**，团队再在自有系统验证：测试的Exchange无需登录，SharePoint需编辑站点权限。Codex也辅助测试临时防护。不是完整版本矩阵或本合集复现；详细利用研究仍暂缓公开。`分析测试`
-10. **[Mega Bomberman／Bomberman 94：移植游戏，也讲清人的工作](cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md)** · `2026-12-11`作者串 — oerg866报告带联机的**Windows／Linux／DOS移植接近完成**，正在征集试玩。逆向从2014年开始，由人完成；AI辅助样板和繁琐工作，不含AI素材。本合集未核构建或联机测试。`进行中`
+10. **[Atomic Bomberman：把1997年的游戏带到浏览器](cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md)** · `2026-12-12`转述；`2026-12-01`固定文档 — Daniel Downes的**HTML5重建按反编译游戏逻辑重写**，仓库简介归功Opus 5.5。文档列**十人WebRTC**与隐藏战役，联机需相同提交版本。已读文档，玩法与AI工作未独立验证；原素材权利仍属权利人。`未独立核验`
 
 ## 经典案例
 
@@ -51,9 +51,9 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **691** |
+| [游戏与游戏保存](categories/games.md) | **692** |
 | [硬件与设备互通](categories/hardware.md) | **946** |
-| [应用与客户端](categories/apps.md) | **1483** |
+| [应用与客户端](categories/apps.md) | **1486** |
 | [算法与功能重建](categories/algorithms.md) | **581** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)

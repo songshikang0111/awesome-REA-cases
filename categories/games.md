@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Atomic Bomberman进浏览器：Daniel Downes的反编译参考重建与Opus归因](../cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — 转述称Daniel Downes用Claude Opus 5.5重建1997年Atomic Bomberman；固定README描述按反编译逻辑重写HTML5版、十人WebRTC与隐藏战役，未运行或独立验证。 **[其他 AI 逆向 · 待验证]**
 - [N64游戏AI逆向基准：Sinan Onur Altınuç自述已制作评测项目](../cases/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç称自己制作N64游戏逆向的AI benchmark；未取得评测正文、目标游戏、评分规则或模型成绩。 **[其他 AI 逆向 · 待验证]**
 - [Mega Bomberman／Bomberman 94移植PC：oerg866明确人做逆向，AI补样板工作](../cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866称从2014年开始逆向，带联机的Win／Linux／DOS移植接近完成并征集试玩；逆向与初始逻辑由人完成，AI用于样板和繁琐工作，不含AI素材。 **[其他 AI 逆向 · 进行中]**
 - [Vagrant Story Reimagined：既有逆向移植上人工修整AI纹理的重制转述](../cases/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium介绍HDRcade的Vagrant Story重制v1.0.0，基于rood-boi并用人工挑选修整的AI纹理；2000多张4K纹理与光追等为转述，非AI完成底层反编译的证据。 **[其他 AI 逆向 · 待验证]**

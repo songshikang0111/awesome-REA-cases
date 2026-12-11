@@ -10,15 +10,15 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3701 entries**, organized by use case, without a Top-N or popularity threshold.
+**3705 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (691)
+- [Games and preservation](categories/en/games.md) (692)
 - [Hardware and interoperability](categories/en/hardware.md) (946)
-- [Applications and clients](categories/en/apps.md) (1483)
+- [Applications and clients](categories/en/apps.md) (1486)
 - [Algorithms and feature recovery](categories/en/algorithms.md) (581)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Atomic Bomberman in a browser: Daniel Downes' decompilation-guided recreation and Opus attribution](cases/en/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — A retelling credits Daniel Downes and Claude Opus 5.5 with recreating 1997's Atomic Bomberman. A pinned README describes an HTML5 rewrite following decompiled logic, ten-player WebRTC and a hidden campaign. Not run or independently verified here. **[Other AI-assisted work · Needs verification]**
 - [An N64-game AI reversing benchmark: Sinan Onur Altınuç reports building an evaluation project](cases/en/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç says he made an AI benchmark for reverse-engineering N64 games. The benchmark text, target games, scoring rules and model results were not obtained. **[Other AI-assisted work · Needs verification]**
 - [Mega Bomberman/Bomberman 94 on PC: oerg866 separates human reversing from AI boilerplate](cases/en/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866 reports a near-complete Windows/Linux/DOS port with online play, seeking testers after reversing that began in 2014. Reversing and initial logic were handmade; AI assisted boilerplate and grind work, not assets. **[Other AI-assisted work · In progress]**
 - [Vagrant Story Reimagined: a remaster report credits manually refined AI textures on an existing reverse-engineered port](cases/en/vagrant-story-reimagined-ai-texture-remaster.md) — The Gaming Emporium introduces HDRcade's Vagrant Story remaster v1.0.0, built on rood-boi with curated and refined AI textures. Over 2,000 4K textures and path tracing are reported, not evidence AI performed the underlying decompilation. **[Other AI-assisted work · Needs verification]**
@@ -1671,8 +1672,11 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Persona is not a harness: Buzz reports Gemini 4 Neon reversing prompts failing at tool calls](cases/en/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz says the same GitHub reversing persona still fails at tool calls on Gemini 4 Neon. This is a reported prompt/orchestration failure without a repository, tool, target or logs. **[Other AI-assisted work · Analysis test]**
+- [Canvi: bringing a Claude-artifacts-style collaborative canvas to a tailnet and any agent](cases/en/canvi-claude-artifacts-tailnet-agent-canvas.md) — A roundup credits 0xSero with reverse-engineering Claude artifacts. Canvi documents a single Go binary for publishing HTML, manual editing and comments returned to agents. Public docs were read; reversing and interoperability were not independently verified. **[Other AI-assisted work · In progress]**
+- [Training an LLM for reversing assistance: Nation of Nonsense reports an ongoing project](cases/en/local-llm-reverse-engineering-assistant-training-report.md) — Nation of Nonsense says an LLM is being trained for reverse-engineering assistance. Local-model dreams and Plato key are also mentioned, but not established as one training pipeline; no dataset, model or evaluation is supplied. **[Other AI-assisted work · In progress]**
 - [jinghong: JamesZhao introduces an AI-orchestrated HAR/JavaScript analysis workbench](cases/en/jinghong-har-js-ai-automation-workbench.md) — JamesZhao describes Docker-isolated jinghong, combining streaming AI orchestration, a browser and HAR/JS reverse engineering, claiming an offline unprivileged execution plane. No target-site analysis or validation record is supplied. **[Other AI-assisted work · Related project]**
-- [Hidden GitLab agent instructions: Niko relays a coding-agent alert and investigation of pages, versions and mutable links](cases/en/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko and a later account say a coding agent flagged hidden GitLab instructions, after which researcher Mubelotix investigated versions and mutable links and tested nginx filtering on CE 19.2.9. The original article, MR and independent code validation were not obtained. **[Other AI-assisted work · Needs verification]**
+- [Hidden GitLab agent instructions: Niko relays a coding-agent alert and investigation of pages, versions and mutable links](cases/en/gitlab-work-item-hidden-agent-instructions-audit-report.md) — Niko and later accounts record a coding-agent alert and investigation of hidden GitLab instructions. A December 12 post claims tests on live KDE/GNOME deployments and a patch merged that morning, without versions, diff or output; a fix is not confirmed. **[Other AI-assisted work · Needs verification]**
 - [Scanning a 2027 Kalnirnay calendar: Traveling Salesman's AI template-recovery idea](cases/en/kalnirnay-2027-ai-scanned-calendar-template-idea.md) — Traveling Salesman bought a 2027 कालनिर्णय and considers scanning it for AI to reverse-engineer its template and make another. No scan, generated calendar or date validation is claimed. **[Other AI-assisted work · Needs verification]**
 - [REA for competitors, Gemini for keywords, Codex for sites: Govin's overseas SEO workflow idea](cases/en/govin-rea-gemini-codex-overseas-seo-workflow-idea.md) — Govin proposes REA competitor-page and conversion-path analysis, Gemini keyword research, and Codex development with Search Console tracking. No named target or measured income is provided; $2,850/month is explicitly hypothetical. **[REA · Needs verification]**
 - [Can Discord Phoenix still be modded? Blex proposes continued reversing in the AI era](cases/en/blex-discord-phoenix-ai-modding-idea.md) — Blex argues Discord Phoenix modifications are feasible and AI could help mods recover quickly. A direction proposed in a Vencord discussion, without a patch, toolchain or demonstrated compatibility. **[Other AI-assisted work · Needs verification]**
