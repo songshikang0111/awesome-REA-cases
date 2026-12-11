@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3660 cases & projects
+# 3668 cases & projects
 
-**Latest case source update:** December 11, 2026, 03:33 · **Last maintained:** December 11, 2026, 04:20 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 11, 2026, 07:46 · **Last maintained:** December 11, 2026, 08:11 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and adapt a reference edit. Concrete uses and bounded comparisons matter more than promises of universal reconstruction. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover old programs, trace answers to bytes, keep devices useful and turn source into edit contracts. Concrete uses and bounded comparisons matter more than promises of universal reconstruction. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1 report — **Rust and paged MCP** connect functions to evidence. impulsive claims a lead on all three non-LLM DecBench sets and **54% more recompiled, behavior-matching functions than Kuna** on eight real binaries. These are distinct from the older replay and latency tests; charts and new benchmarks not checked here. `Analysis test`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[HybridLink: replace closed debug-probe firmware](cases/en/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10` retelling and pinned docs — STM32World reportedly used **Claude Code and USB captures** for an initial ST-Link-compatible version in four hours, not all subsequent work. Project docs record **CubeIDE debugging and runtime CMSIS-DAP switching**, but warn of insufficient testing and possible SWD recovery after failed flashing. Not shipping on production probes yet. Docs read, hardware not tested here. `In progress`
 8. **[rea-video + Fable: adapt a reference edit into a YouTube intro](cases/en/rea-video-fable-personal-youtube-intro-report.md)** · `2026-12-10` user report — Corey Ganim says he used **rea-video's reference-to-code workflow and Fable** for his own latest intro, adapting colors, fonts and animation without editing experience. One-shot completion is his report; rea-video supplies analysis/planning, not rendering. No before/after comparison checked here. `Unverified here`
 9. **[NemesIIS: one shared flaw, different access requirements](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08` researcher and OpenAI articles; `2026-12-09` report — **Codex analyzes Exchange and SharePoint binaries**, then the team checks its own systems: the tested Exchange needed no login; SharePoint required site-editing permission. Codex also helped test temporary protections. Not a complete version matrix or a reproduction here; detailed exploit research remains withheld. `Analysis test`
-10. **[Bounce Ball: recover the map and Flash loop points](cases/en/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md)** · `2026-12-10` author thread — Chris Stanchak credits **Antigravity/Gemini 4 Carbon** with reversing archived JS and sound.swf, rebuilding a **1,734-column map and 12 MP3s in Web Audio**, and fixing a framerate bug. Browser play and a perfect Auto-Play run are author reports, not physics or audio equivalence checked here. `Unverified here`
+10. **[Redis → AEL: give agents source-bound edit contracts](cases/en/raulk-ael-redis-deepseek-architecture-visualization.md)** · `2026-12-11` author report and pinned docs — raulk credits **DeepSeek Flash v4.1** with mapping Redis into queryable architecture. Docs report **5,006 public-symbol bindings**, but 306 resolvable verifier anchors do not mean Redis's tests were run. Docs read, checks not rerun here. `Analysis test`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **686** |
-| [Hardware & interoperability](categories/en/hardware.md) | **930** |
-| [Applications & clients](categories/en/apps.md) | **1473** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **571** |
+| [Games & preservation](categories/en/games.md) | **687** |
+| [Hardware & interoperability](categories/en/hardware.md) | **932** |
+| [Applications & clients](categories/en/apps.md) | **1477** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **572** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

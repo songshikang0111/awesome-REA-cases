@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3660 entries**, organized by use case, without a Top-N or popularity threshold.
+**3668 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (686)
-- [Hardware and interoperability](categories/en/hardware.md) (930)
-- [Applications and clients](categories/en/apps.md) (1473)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (571)
+- [Games and preservation](categories/en/games.md) (687)
+- [Hardware and interoperability](categories/en/hardware.md) (932)
+- [Applications and clients](categories/en/apps.md) (1477)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (572)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Can a large world make AI reconstruction harder? Lynn Cole's retro-adventure and Zig idea](cases/en/lynn-open-world-zig-ai-reconstruction-resistance-idea.md) — Lynn Cole proposes a huge retro open-world adventure as an AI-cloning resistance experiment, speculating from months of AI app teardowns that scale and Zig raise the difficulty. No implementation, scale measurement or controlled reversing comparison is supplied. **[Other AI-assisted work · Needs verification]**
 - [REA beyond copying: morluto reports a small game remixed from favorite things, with Easter eggs](cases/en/morluto-rea-remixed-favourites-small-game-report.md) — morluto says the team used REA on favorite things and remixed them into a playable small game; a follow-up adds Easter eggs. Reference works, analysis and behavioral comparisons are not supplied, so a faithful port is not established. **[REA · Needs verification]**
 - [From an owned Fighting Layer board to preservation tools: Old Man Rukus's AI-reversing hypothetical](cases/en/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus uses Fighting Layer on Namco System 12/KEYCUS to discuss owners researching boards with AI and publishing preservation tools. There is no implementation, and legal arguments remain the poster's views. **[Other AI-assisted work · Needs verification]**
 - [Cricket07 decompilation and a UE5 remaster: Dhaiwat lists them among $100-Claude-subscription projects](cases/en/cricket07-claude-decompilation-ue5-remaster-report.md) — Dhaiwat lists cricket07 decompilation and a UE5 remaster among Claude projects. Coverage, playability and a budget breakdown are absent; millions of players attributed to other links do not belong to this game. **[Other AI-assisted work · Needs verification]**
@@ -717,6 +718,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [A less cumbersome LG Smart Monitor: Vijar Kohli's Gemini phone-control and custom-interface idea](cases/en/lg-smart-monitor-gemini-antigravity-control-idea.md) — Frustrated by remote dependence and slow LG Smart Monitor firmware, Vijar Kohli proposes Antigravity/Gemini phone control and a personalized interface. Device protocols, replacement firmware and working results are not established. **[Other AI-assisted work · Needs verification]**
+- [Ask Claude to audit his car: Bilal Hussein's decompilation and privacy-cleanup idea](cases/en/bilal-claude-car-privacy-decompilation-idea.md) — Bilal Hussein jokingly asks Claude to decompile his Chinese car and remove alleged spyware. No model, findings or execution traces are supplied; malicious components are not established. **[Other AI-assisted work · Needs verification]**
 - [A legacy Deskeys keyboard gets QMK: Sabatino credits Claude with PCB research in about two hours](cases/en/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala says Claude investigated his Deskeys PCB and compiled QMK for its chipset, bringing modern firmware to an old keyboard. The roughly two hours are self-reported; model and test coverage are absent. **[Other AI-assisted work · Needs verification]**
 - [Updating an HP Envy BIOS on Omarchy: Gemini finds signed capsules and firmware-behavior differences](cases/en/hp-envy-gemini-omarchy-signed-uefi-capsule-report.md) — Optional Rule credits Gemini Neon with finding HP's signed UEFI capsule in Microsoft Update and diagnosing BootNext and extra-capsule issues. This is a Linux interoperability report, not defeated firmware signatures. **[Other AI-assisted work · Needs verification]**
 - [Google WiFi's purple boot loop: a physical write-protect screw corrects Claude's dead-end assessment](cases/en/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys retells an OpenWrt attempt on six Gale units: one worked, five looped. SuzyQ traces and board inspection reportedly exposed a write-protect screw and missing flashrom; this records Claude getting stuck, not an autonomous AI fix. **[Other AI-assisted work · Needs verification]**
@@ -1650,6 +1653,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Ask DeepSeek what Claude Code does in the background: baytizzel's harness-decompilation idea](cases/en/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel proposes using DeepSeek to decompile Claude Code's agent harness and inspect background behavior. This identifies a target and model, not a completed decompilation or telemetry finding. **[Other AI-assisted work · Needs verification]**
+- [Rebuilt productivity apps inside a Grok personal OS: Stuart Brigham's local-AI project report](cases/en/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham says his Grok Bot personal OS includes reverse-engineered productivity apps, offline/online browsing and a medical library. Five billion tokens and a local AI cluster are self-reported; target apps and compatibility tests are unspecified. **[Other AI-assisted work · Needs verification]**
+- [Turn ARTEX into a blue-team tool: Hugo Pinheiro's Claude and reversing-skill idea](cases/en/claude-artex-blue-team-conversion-idea.md) — Hugo Pinheiro suggests Claude clone ARTEX and use a reverse-engineering skill to turn it into a defensive tool. The named-target idea has no implementation, threat model or detection-efficacy evidence. **[Other AI-assisted work · Needs verification]**
+- [An agent-agnostic Claude Artifacts rebuild: 0xSero reports the same features after reversing](cases/en/0xsero-claude-artifacts-agent-agnostic-rebuild.md) — 0xSero reports reversing Claude Artifacts into an agent-agnostic alternative. This concerns reverse-engineered AI-workflow interoperability; feature parity is the author's claim, with source, demo and AI analysis tools unchecked. **[REA use unconfirmed · Needs verification]**
 - [Claude meets Vyro: Kev reports reverse-engineered API/MCP access for campaigns, clips and submissions](cases/en/creator-os-vyro-claude-api-mcp-clipping-report.md) — Kev Builds Apps says Creator OS exposes Vyro through a reverse-engineered API/MCP so Claude can find campaigns, cut clips and submit them. Six hundred million views and $1.6 million in pools are promotional snapshots, not this integration's earnings or independent acceptance. **[Other AI-assisted work · Needs verification]**
 - [iDroid runs iOS natively: the compatibility layer is documented, AI and weeks of work remain speculation](cases/en/idroid-ios-android-ai-attribution-speculation.md) — A Chinese candidate presents iDroid as an AI-assisted compatibility example. Pinned docs explain ikernel's XNU calls, Metal-to-Vulkan translation and unfinished status, but do not substantiate AI attribution or a weeks-long schedule. **[REA use unconfirmed · Needs verification]**
 - [GenOffice as a functional alternative: AI edits Office files, not proof of reversing Microsoft's source](cases/en/genoffice-ai-office-alternative-report.md) — A candidate calls GenOffice an ultimate reverse-engineering alternative. Docs support local Office editing, CLI and MCP, but AI-powered editing is not evidence that AI reverse-engineered Office to build the suite. **[REA use unconfirmed · Related project]**
@@ -3126,6 +3133,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Redis source becomes queryable architecture: raulk credits DeepSeek for AEL, with anchor checks distinct from test execution](cases/en/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk reports a Redis AEL visualization reverse-engineered by DeepSeek Flash v4.1. Pinned example docs report 33 components and 5,006 public-symbol bindings, explicitly distinguishing 306 resolvable verifier anchors from executing Redis tests. **[Other AI-assisted work · Analysis test]**
 - [Black-box MT5 trading research: EA Forex LAB credits ChatGPT with log reconstruction and a 58,912-tick experiment](cases/en/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB reports using ChatGPT and MetaTrader 5's built-in AI to recover pending-order, stop-loss and take-profit modifications from tester logs, with an identical sequence in one 58,912-tick experiment. Full strategy recovery is not established. **[Other AI-assisted work · In progress]**
 - [Rebuilding a reference edit as a YouTube intro: Corey credits rea-video and a one-shot Fable result](cases/en/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim says rea-video translated reference editing into code and Fable adapted colors, fonts and animation for his latest YouTube intro. One-shot completion and quality are the author's account. **[REA · Needs verification]**
 - [From Ricks Clips references to original Shorts: an Esha workflow has Claude measure screenshots and lock characters](cases/en/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — An S1哥 translation describes Esha's Claude/HyperFrames method: extract line, color and proportion from screenshots, then build 20–30-second cartoons scene by scene. Twelve million views belongs to the reference channel, not the reconstruction. **[Other AI-assisted work · Needs verification]**

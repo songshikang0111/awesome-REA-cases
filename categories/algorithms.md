@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Redis源码变可查询架构：raulk称DeepSeek生成AEL，文档区分锚点检查与测试运行](../cases/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk称DeepSeek Flash v4.1逆向Redis生成AEL可视化；固定示例文档报告33组件与5006个公共符号绑定，同时明确306个验证锚点能解析不代表已执行Redis测试。 **[其他 AI 逆向 · 分析测试]**
 - [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](../cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**
 - [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](../cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
 - [Ricks Clips风格到自己的Shorts：Esha教程用Claude量截图并锁角色](../cases/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — S1哥编译Esha教程：从参考截图拆线条、颜色和比例，再用Claude／HyperFrames逐场景做20至30秒短片；1200万播放属于参考频道，不是重建成果。 **[其他 AI 逆向 · 待验证]**

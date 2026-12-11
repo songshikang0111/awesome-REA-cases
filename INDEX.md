@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3660 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3668 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（686）
-- [硬件与设备互通](categories/hardware.md)（930）
-- [应用与客户端](categories/apps.md)（1473）
-- [算法与功能重建](categories/algorithms.md)（571）
+- [游戏与游戏保存](categories/games.md)（687）
+- [硬件与设备互通](categories/hardware.md)（932）
+- [应用与客户端](categories/apps.md)（1477）
+- [算法与功能重建](categories/algorithms.md)（572）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [大世界能否增加AI重建成本：Lynn Cole的复古冒险游戏与Zig设想](cases/lynn-open-world-zig-ai-reconstruction-resistance-idea.md) — Lynn Cole想用巨大复古开放世界冒险游戏测试AI克隆阻力，以数月AI拆应用经验推测规模和Zig会增加难度；尚无游戏实现、规模测量或抗逆向对照。 **[其他 AI 逆向 · 待验证]**
 - [REA不只复制：morluto称重混喜欢的作品做出小游戏并加入彩蛋](cases/morluto-rea-remixed-favourites-small-game-report.md) — morluto报告团队用REA研究喜欢的东西并重混成一个可玩小游戏，作者串补充彩蛋；未命名参考作品或给出分析与行为对照，不据此声称忠实移植。 **[REA · 待验证]**
 - [自有Fighting Layer街机板到保存工具：Old Man Rukus的AI逆向假设](cases/fighting-layer-system12-ai-board-preservation-idea.md) — Old Man Rukus以Namco System12／KEYCUS上的Fighting Layer为例，讨论持板者用AI研究并公开工具的保存idea；没有实际实现，法律判断只是发帖者观点。 **[其他 AI 逆向 · 待验证]**
 - [Cricket07反编译与UE5重制：Dhaiwat列入100美元Claude订阅产物](cases/cricket07-claude-decompilation-ue5-remaster-report.md) — Dhaiwat将cricket07 decompilation与UE5 remaster列入Claude项目清单；未给重建覆盖、可玩性或预算拆分，不把其他网站的数百万玩家算给它。 **[其他 AI 逆向 · 待验证]**
@@ -715,6 +716,8 @@
 
 ### 硬件与设备互通
 
+- [LG Smart Monitor摆脱慢遥控：Vijar Kohli的Gemini手机控制与定制界面idea](cases/lg-smart-monitor-gemini-antigravity-control-idea.md) — Vijar Kohli因LG Smart Monitor依赖遥控器、固件慢，想用Antigravity与Gemini做手机控制和个性化界面；尚未分析设备协议、替换固件或报告运行成果。 **[其他 AI 逆向 · 待验证]**
+- [让Claude审查自己的车：Bilal Hussein的反编译与隐私清理idea](cases/bilal-claude-car-privacy-decompilation-idea.md) — Bilal Hussein用玩笑式指令提出让Claude反编译自己的中国车并清除所谓间谍软件；没有车型、发现或执行记录，不确认存在恶意组件。 **[其他 AI 逆向 · 待验证]**
 - [Deskeys旧键盘接QMK：Sabatino称Claude研究PCB后约两小时完成](cases/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala称Claude研究Deskeys键盘PCB并为芯片编译QMK，使旧固件键盘获得现代固件支持；约两小时为作者自报，未给型号或测试矩阵。 **[其他 AI 逆向 · 待验证]**
 - [HP Envy在Omarchy更新BIOS：Gemini找到签名capsule与固件行为差异](cases/hp-envy-gemini-omarchy-signed-uefi-capsule-report.md) — Optional Rule称Gemini Neon找到Microsoft Update的HP签名UEFI capsule，绕开Windows安装器并排查BootNext与额外capsule问题；是Linux互通自述，不是破解签名。 **[其他 AI 逆向 · 待验证]**
 - [Google WiFi紫灯循环：Claude判路不通后，人工找到写保护螺丝与缺失工具](cases/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys转述六台Gale装OpenWrt，一台成功、五台紫灯循环；SuzyQ跟踪与主板检查指向写保护螺丝和固件缺flashrom，保留Claude受阻而非AI独立修复。 **[其他 AI 逆向 · 待验证]**
@@ -1648,6 +1651,10 @@
 
 ### 应用与客户端
 
+- [用DeepSeek检查Claude Code后台：baytizzel的harness反编译idea](cases/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel建议让DeepSeek反编译Claude Code的Agent编排层，检查后台行为；这是明确目标与模型的审查idea，不是发现遥测或完成反编译。 **[其他 AI 逆向 · 待验证]**
+- [Grok个人OS里的生产力应用重建：Stuart Brigham的本地AI项目报告](cases/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham称用Grok Bot构建个人OS，包含逆向生产力应用、离在线浏览器和医疗资料库；50亿token与本地AI集群为作者自述，未命名被重建应用或给出兼容测试。 **[其他 AI 逆向 · 待验证]**
+- [ARTEX转蓝队工具：Hugo Pinheiro给Claude与逆向skill的改造idea](cases/claude-artex-blue-team-conversion-idea.md) — Hugo Pinheiro建议Claude克隆ARTEX，再用逆向skill改成防御工具；这是具名目标的方向设想，没有实现、威胁模型或检测效果证据。 **[其他 AI 逆向 · 待验证]**
+- [Claude Artifacts跨Agent重建：0xSero称逆向后保留相同功能](cases/0xsero-claude-artifacts-agent-agnostic-rebuild.md) — 0xSero报告逆向Claude Artifacts并做成不绑定Agent的替代品；这是逆向接口与AI工作流互通的报告，功能全同只是作者说法，未核源码、演示或AI分析工具。 **[未确认使用 REA · 待验证]**
 - [Vyro剪辑平台接Claude：Kev称逆向为API与MCP，串起找活动、剪片和提交](cases/creator-os-vyro-claude-api-mcp-clipping-report.md) — Kev Builds Apps报告Creator OS把Vyro逆向为API／MCP，让Claude查活动、剪视频并提交；6亿浏览与160万美元奖池是产品宣传快照，不是新集成收入或独立验收。 **[其他 AI 逆向 · 待验证]**
 - [iDroid原生运行iOS：兼容层有文档，AI数周完成仍是转述者推测](cases/idroid-ios-android-ai-attribution-speculation.md) — 中文候选以iDroid为AI辅助兼容工程例子；固定README说明ikernel接XNU调用、Metal转Vulkan和进行中限制，但未支持AI归因或数周工时。 **[未确认使用 REA · 待验证]**
 - [GenOffice功能替代：AI直接改Office文件，不等于逆向微软源码](cases/genoffice-ai-office-alternative-report.md) — 候选把GenOffice称为逆向终极替代；项目文档支持本地Office文件编辑、CLI与MCP，但AI参与是编辑能力，未证明该套件由AI逆向Office构建。 **[未确认使用 REA · 相关项目]**
@@ -3124,6 +3131,7 @@
 
 ### 算法与功能重建
 
+- [Redis源码变可查询架构：raulk称DeepSeek生成AEL，文档区分锚点检查与测试运行](cases/raulk-ael-redis-deepseek-architecture-visualization.md) — raulk称DeepSeek Flash v4.1逆向Redis生成AEL可视化；固定示例文档报告33组件与5006个公共符号绑定，同时明确306个验证锚点能解析不代表已执行Redis测试。 **[其他 AI 逆向 · 分析测试]**
 - [MT5交易算法黑盒研究：EA Forex LAB称ChatGPT从日志还原订单修改并回放58912个tick](cases/mt5-ea-forex-lab-chatgpt-log-synthetic-tick-research.md) — EA Forex LAB报告用ChatGPT与MetaTrader 5内置AI研究无源码EA，从测试日志恢复挂单、止损与止盈修改序列，并在一次58912个自造tick实验中得到相同序列；尚非交易策略完整恢复。 **[其他 AI 逆向 · 进行中]**
 - [参考剪辑重做YouTube片头：Corey称rea-video拆解后Fable一次生成](cases/rea-video-fable-personal-youtube-intro-report.md) — Corey Ganim称用rea-video把参考剪辑转为代码，再让Fable调整品牌色、字体与动画，制作自己最新YouTube片头；一次完成和效果好均为作者自述。 **[REA · 待验证]**
 - [Ricks Clips风格到自己的Shorts：Esha教程用Claude量截图并锁角色](cases/esha-claude-ricks-clips-cartoon-style-shorts-workflow.md) — S1哥编译Esha教程：从参考截图拆线条、颜色和比例，再用Claude／HyperFrames逐场景做20至30秒短片；1200万播放属于参考频道，不是重建成果。 **[其他 AI 逆向 · 待验证]**

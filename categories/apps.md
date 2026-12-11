@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [用DeepSeek检查Claude Code后台：baytizzel的harness反编译idea](../cases/baytizzel-deepseek-claude-code-harness-audit-idea.md) — baytizzel建议让DeepSeek反编译Claude Code的Agent编排层，检查后台行为；这是明确目标与模型的审查idea，不是发现遥测或完成反编译。 **[其他 AI 逆向 · 待验证]**
+- [Grok个人OS里的生产力应用重建：Stuart Brigham的本地AI项目报告](../cases/brigham-grok-personal-os-productivity-rebuild.md) — Stuart Brigham称用Grok Bot构建个人OS，包含逆向生产力应用、离在线浏览器和医疗资料库；50亿token与本地AI集群为作者自述，未命名被重建应用或给出兼容测试。 **[其他 AI 逆向 · 待验证]**
+- [ARTEX转蓝队工具：Hugo Pinheiro给Claude与逆向skill的改造idea](../cases/claude-artex-blue-team-conversion-idea.md) — Hugo Pinheiro建议Claude克隆ARTEX，再用逆向skill改成防御工具；这是具名目标的方向设想，没有实现、威胁模型或检测效果证据。 **[其他 AI 逆向 · 待验证]**
+- [Claude Artifacts跨Agent重建：0xSero称逆向后保留相同功能](../cases/0xsero-claude-artifacts-agent-agnostic-rebuild.md) — 0xSero报告逆向Claude Artifacts并做成不绑定Agent的替代品；这是逆向接口与AI工作流互通的报告，功能全同只是作者说法，未核源码、演示或AI分析工具。 **[未确认使用 REA · 待验证]**
 - [Vyro剪辑平台接Claude：Kev称逆向为API与MCP，串起找活动、剪片和提交](../cases/creator-os-vyro-claude-api-mcp-clipping-report.md) — Kev Builds Apps报告Creator OS把Vyro逆向为API／MCP，让Claude查活动、剪视频并提交；6亿浏览与160万美元奖池是产品宣传快照，不是新集成收入或独立验收。 **[其他 AI 逆向 · 待验证]**
 - [iDroid原生运行iOS：兼容层有文档，AI数周完成仍是转述者推测](../cases/idroid-ios-android-ai-attribution-speculation.md) — 中文候选以iDroid为AI辅助兼容工程例子；固定README说明ikernel接XNU调用、Metal转Vulkan和进行中限制，但未支持AI归因或数周工时。 **[未确认使用 REA · 待验证]**
 - [GenOffice功能替代：AI直接改Office文件，不等于逆向微软源码](../cases/genoffice-ai-office-alternative-report.md) — 候选把GenOffice称为逆向终极替代；项目文档支持本地Office文件编辑、CLI与MCP，但AI参与是编辑能力，未证明该套件由AI逆向Office构建。 **[未确认使用 REA · 相关项目]**

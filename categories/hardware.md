@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [LG Smart Monitor摆脱慢遥控：Vijar Kohli的Gemini手机控制与定制界面idea](../cases/lg-smart-monitor-gemini-antigravity-control-idea.md) — Vijar Kohli因LG Smart Monitor依赖遥控器、固件慢，想用Antigravity与Gemini做手机控制和个性化界面；尚未分析设备协议、替换固件或报告运行成果。 **[其他 AI 逆向 · 待验证]**
+- [让Claude审查自己的车：Bilal Hussein的反编译与隐私清理idea](../cases/bilal-claude-car-privacy-decompilation-idea.md) — Bilal Hussein用玩笑式指令提出让Claude反编译自己的中国车并清除所谓间谍软件；没有车型、发现或执行记录，不确认存在恶意组件。 **[其他 AI 逆向 · 待验证]**
 - [Deskeys旧键盘接QMK：Sabatino称Claude研究PCB后约两小时完成](../cases/deskeys-keyboard-claude-pcb-qmk-two-hour-report.md) — Sabatino Masala称Claude研究Deskeys键盘PCB并为芯片编译QMK，使旧固件键盘获得现代固件支持；约两小时为作者自报，未给型号或测试矩阵。 **[其他 AI 逆向 · 待验证]**
 - [HP Envy在Omarchy更新BIOS：Gemini找到签名capsule与固件行为差异](../cases/hp-envy-gemini-omarchy-signed-uefi-capsule-report.md) — Optional Rule称Gemini Neon找到Microsoft Update的HP签名UEFI capsule，绕开Windows安装器并排查BootNext与额外capsule问题；是Linux互通自述，不是破解签名。 **[其他 AI 逆向 · 待验证]**
 - [Google WiFi紫灯循环：Claude判路不通后，人工找到写保护螺丝与缺失工具](../cases/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys转述六台Gale装OpenWrt，一台成功、五台紫灯循环；SuzyQ跟踪与主板检查指向写保护螺丝和固件缺flashrom，保留Claude受阻而非AI独立修复。 **[其他 AI 逆向 · 待验证]**

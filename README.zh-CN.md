@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3660 个案例与项目
+# 3668 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 11 日 03:33 · **最近维护：**2026 年 12 月 11 日 04:20 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 11 日 07:46 · **最近维护：**2026 年 12 月 11 日 08:11 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：恢复旧程序、让答案追到字节、让设备继续可用，也把参考剪辑变成自己的作品。具体用途与有边界的对照，比万能重建的承诺更重要；日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：恢复旧程序、让答案追到字节、让设备继续可用，也把源码变成修改前可读的契约。具体用途与有边界的对照，比万能重建的承诺更重要；日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1报告 — **Rust与分页MCP**把函数接回证据。impulsive称在DecBench三个非LLM集合领先，另在八个真实二进制上较Kuna**多54%能回编且行为相符的函数**；不同于旧回放与延迟实验，未核图表或重跑新基准。`分析测试`
@@ -33,7 +33,7 @@
 7. **[HybridLink：替换封闭的调试器固件](cases/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10`转述与固定文档 — 转述称STM32World用**Claude Code与USB抓包**四小时做出ST-Link兼容初版，不是全部后续功能工时。文档记录**CubeIDE调试与运行时切换CMSIS-DAP**，也警告测试不足、刷写失败可能需SWD恢复，尚未随量产探针出货。已读文档，未测硬件。`进行中`
 8. **[rea-video＋Fable：参考剪辑变自己的YouTube片头](cases/rea-video-fable-personal-youtube-intro-report.md)** · `2026-12-10`用户报告 — Corey Ganim称自己没有剪辑经验，用**rea-video的参考到代码流程与Fable**制作最新片头，再调整品牌色、字体与动画。一次完成是作者自述；rea-video负责分析／规划，不负责渲染。本合集未核看前后对照。`未独立核验`
 9. **[NemesIIS：同一缺陷，不同认证前提](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08`研究者与OpenAI文章；`2026-12-09`转述 — **Codex分析Exchange与SharePoint二进制**，团队再在自有系统验证：测试的Exchange无需登录，SharePoint需编辑站点权限。Codex也辅助测试临时防护。不是完整版本矩阵或本合集复现；详细利用研究仍暂缓公开。`分析测试`
-10. **[Bounce Ball：恢复地图与Flash循环点](cases/chris-stanchak-bounce-ball-gemini-web-audio-rebuild.md)** · `2026-12-10`作者串 — Chris Stanchak称用**Antigravity／Gemini 4 Carbon**研究归档JS与sound.swf，重建**1734列地图并将12个MP3迁到Web Audio**，另修帧率bug。浏览器可玩与完美自动通关均为作者报告，不是本合集核验的物理或音频等价。`未独立核验`
+10. **[Redis → AEL：给Agent绑定源码的修改契约](cases/raulk-ael-redis-deepseek-architecture-visualization.md)** · `2026-12-11`作者报告与固定文档 — raulk称**DeepSeek Flash v4.1**把Redis恢复成可查询架构。文档报告**5006个公共符号绑定**，但306个验证锚点可解析不等于运行过Redis测试。已读文档，未重跑检查。`分析测试`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **686** |
-| [硬件与设备互通](categories/hardware.md) | **930** |
-| [应用与客户端](categories/apps.md) | **1473** |
-| [算法与功能重建](categories/algorithms.md) | **571** |
+| [游戏与游戏保存](categories/games.md) | **687** |
+| [硬件与设备互通](categories/hardware.md) | **932** |
+| [应用与客户端](categories/apps.md) | **1477** |
+| [算法与功能重建](categories/algorithms.md) | **572** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
