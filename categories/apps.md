@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [用REA重建Telegram：anon_x向bot提出编排与子Agent的idea](../cases/anonx-rea-telegram-clone-orchestration-idea.md) — anon_x请求bot用REA仓库做Telegram克隆，再接另一仓库的工作流编排与子Agent；只有任务设想，没有实现、协议兼容或交付证据。 **[REA · 待验证]**
+- [Gemini逆向辅助破甲脚本：资讯club报告自用，也承认仍有阻断](../cases/zixunclub-gemini-reversing-helper-script.md) — 资讯club分享自用Gemini破甲脚本，称逆向使用暂时无大碍，但特定场景仍阻断、持续修改；作为相关工具报告，不是模型通用能力或安全绕过验证。 **[其他 AI 逆向 · 相关项目]**
 - [先读工作簿再重建公式：Griffin Chase给Claude的Excel格式复建idea](../cases/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase建议Claude先审目标Excel各工作表，再要求可用公式的地方保留公式并加来源引用；是反推工作簿结构的建议，无交付或正确率证据。 **[其他 AI 逆向 · 待验证]**
 - [Arthas接Agent：Kiro介绍通过MCP研究运行中JVM的类与调用](../cases/arthas-jvm-mcp-agent-runtime-analysis-report.md) — Kiro的Java逆向路线称Arthas已有MCP服务，可供Agent研究运行中JVM的加载类、调用与慢路径；未给接入实测，不把Java instrumentation agent与AI Agent混为一谈。 **[其他 AI 逆向 · 相关项目]**
 - [Persona不是harness：Buzz报告工具调用失败，并称普通编排在20次逆向比较中赢12次](../cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz先称Gemini 4 Neon逆向persona失败于工具调用，随后报告普通harness在20次同类请求中胜越狱版12次；未给任务、版本、胜负标准或日志，不是受控公开基准。 **[其他 AI 逆向 · 分析测试]**
@@ -69,7 +71,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月11日impulsive宣布0.2.1，报告DecBench非LLM排名及对Kuna速度、内存和回编行为优势。新基准与旧1203/1600回放、90ms首次回答分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月12日转述0.2.1八二进制单核78秒及旧sweep升级限制，另有用户称2.1万函数7.80秒、59.29MiB。与旧回放、DecBench和首次回答计时分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**

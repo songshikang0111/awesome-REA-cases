@@ -1,7 +1,7 @@
 # Zword lets agents trace answers to original bytes: a Rust engine, paged MCP and bounded replay benchmarks
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-11
+Record date: 2026-12-12
 Stage: Analysis test
 
 A program digest at 03:01:21 Beijing time on December 8, 2026 introduces Zword as agent-driven reversing tied to bytes. A promotional post at 03:03:38 lists EXE, DLL, APK and firmware analysis, functions, references and build comparisons; a reply at 03:03:55 adds MCP integration and security-research uses. Supplementary research locates sai2fast/zword and reads the README, ghidra-compare-3 results and scorecard documentation at 13399e63690f8a15fdede1657a841b2aa420dcf6. That commit is dated December 7 at 22:08:51 Beijing time, before the then-current candidate window. These documents are supporting background, not independent reproduction.
@@ -18,6 +18,11 @@ At 23:23:18 on December 10, Brixton Pham (@brixtonpham) claims a 90 ms first ans
 
 At 02:45:59 Beijing time on December 11, impulsive (@weezerOSINT) announces 0.2.1 as released and claims first place among non-LLM decompilers on all three DecBench sets, including 8.9 percentage points above IDA Pro on unoptimized code. The post separately claims per-function comparisons on eight real binaries against Kuna: 6–21 times faster, 9.8 times less memory, and 54% more functions that recompile and behave like the original. These are the poster's release and benchmark reports, not an independently confirmed ranking or general equivalence guarantee. The attached charts, latest revision, set definitions, denominators, memory measure and test inputs were not checked. This is not merged with the earlier Ghidra/Borer replay or first-answer latency experiments, nor evidence that installation problems were fixed.
 
+At 11:40:27 Beijing time on December 12, AI News | OHREN (@ohren_ai) relays the developers' claim that 0.2.1 decompiles every function of eight real binaries in 78 seconds on one CPU core, versus 39 minutes for Ghidra 12.2 and 62 minutes for Kuna. It lists Linux/macOS/Windows prebuilt archives, MCP registration with Claude Code, Claude Desktop, Cursor and Pi, and Apache 2.0. It also says sweeps begun in 0.1.0 or 0.2.0 cannot resume after upgrading: prepare again, while imported binaries carry over. This is a version-use limitation and new timing account, not a replacement for the older 61-second, Borer or 90 ms experiments. Release archives, licensing changes, sample lists, per-function quality and upgrade behavior were not checked.
+
+At 11:58:43, 老记号 (@LauLauzhihao) reports decompiling 21,000 functions in 7.80 seconds with zero failures and 59.29 MiB on one core. The post says building needs rustup to install 1.98+ and a 60 MiB limit calls for --workers 1. No binary name, commit, hardware, complete command, timing/memory measurement method or semantic comparison is supplied. Zero failures is retained as the reported export outcome, not correctness of every function. Original-post/thread retrieval confirms attribution. A follow-up comment at 12:01:57 is outside the window and contains only a short link to fuller records; its destination was not read and it is neither a new candidate nor checked logs. The post, charts and promised full records have not become a reproducible experiment here. Zword was not built, run or installed; this remains an analysis-test report.
+
+Sealed December 12, 2026 OHREN candidate: 0 likes, 4 views, 0 reposts, 1 reply; LauLauzhihao candidate: 0 likes, 1 view, 0 reposts, 0 replies. New timings and memory were not retested; sealed engagement is preserved.
 December 11, 2026 new candidate: 22 likes, 568 views, 2 reposts, 2 replies. DecBench and Kuna numbers are the poster's reports, not independent rankings.
 December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 reply; 0/19/0/1; 0/25/0/0. Promotion is not independent validation.
 61 seconds, 1,203/1,600 and 47 single-call questions are project metrics, not rerun here. The agent-route proxy uses no model.
@@ -36,5 +41,7 @@ At 16:14:45 Beijing time on December 10, 2026, impulsive (@weezerOSINT) responds
 - [impulsive explains standalone CLI versus MCP configuration; 0.2.1 is still forthcoming, December 10, 2026 at 16:14:45 Beijing time](https://x.com/i/status/2130939261172224102)
 - [Brixton Pham reports first-answer latency and a 300-plus-function recompile/execute gate, December 10, 2026 at 23:23:18 Beijing time](https://x.com/i/status/2131047109755588663)
 - [impulsive announces 0.2.1 and DecBench/Kuna comparisons, December 11, 2026 at 02:45:59 Beijing time; charts not checked or benchmarks rerun](https://x.com/i/status/2131098115877036216)
+- [OHREN relays 0.2.1's 78-second single-core claim and old-sweep upgrade limits, December 12, 2026 at 11:40:27 Beijing time](https://x.com/i/status/2131595005164957705)
+- [LauLauzhihao reports 7.80 seconds/59.29 MiB and build/worker constraints, December 12, 2026 at 11:58:43 Beijing time](https://x.com/i/status/2131599603065827644)
 
 [中文](../zword-agent-binary-evidence-reverse-engineering-engine.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3712 cases & projects
+# 3718 cases & projects
 
-**Latest case source update:** December 12, 2026, 06:50 · **Last maintained:** December 12, 2026, 08:10 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 12, 2026, 11:58 · **Last maintained:** December 12, 2026, 12:11 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -25,7 +25,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 **10 worth reading**: rebuild an old compiler, trace answers to bytes, keep devices useful and bring multiplayer games to a browser. These picks favor concrete targets and checkable documentation, with author claims kept distinct from tests run here. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
-2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1 report — **Rust and paged MCP** connect functions to evidence. impulsive claims a lead on all three non-LLM DecBench sets and **54% more recompiled, behavior-matching functions than Kuna** on eight real binaries. These are distinct from the older replay and latency tests; charts and new benchmarks not checked here. `Analysis test`
+2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-12` reports — **Rust and paged MCP** connect functions to evidence. A user reports **21,000 functions in 7.80 seconds at 59.29 MiB**, without naming the binary or supplying semantic checks. A separate 0.2.1 account warns that old sweeps need preparing again after upgrading. Neither export success nor speed proves correct recovered code; not rerun here. `Analysis test`
 3. **[USB Blaster clones: trace the CPLD's origin](cases/en/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06` author article; `2026-12-07` retelling — Doug Brown has **Claude iterate Quartus designs**, then supplies ixo-jtag context after a first result misses 90 fuses. He reports **all 30,682 fuses matching on each of two clones**; not unique source recovery or a GPL ruling. Article read, comparison not rerun. `Analysis test`
 4. **[Oxo Synth2: keep Synth1 patches playable](cases/en/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07` report; `2026-12-03` pinned docs — chab credits **Claude-assisted audio measurement, not decompilation**, for a modern plugin with .sy1 imports. Docs list **4,270 reference renders** and cross-platform formats, not proof of identical sound for every patch. MIT code excludes names and icons. Docs read, audio comparisons not run. `In progress`
 5. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
@@ -52,9 +52,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | Category | Entries |
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **694** |
-| [Hardware & interoperability](categories/en/hardware.md) | **947** |
-| [Applications & clients](categories/en/apps.md) | **1488** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **583** |
+| [Hardware & interoperability](categories/en/hardware.md) | **950** |
+| [Applications & clients](categories/en/apps.md) | **1490** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **584** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

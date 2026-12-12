@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [汽车odb接口与GPS：yuki回忆Codex辅助逆向](../cases/codex-car-odb-gps-interface-report.md) — yuki称此前研究汽车odb接口时Codex能读到GPS坐标；没有车型、协议、命令或定位对照，保留为具体但未验证的作者回忆。 **[其他 AI 逆向 · 待验证]**
+- [BMW E46变速箱调校：Lucien称从Alpina固件逆向并适配原厂硬件](../cases/lucien-bmw-e46-alpina-ai-transmission-tune.md) — Lucien称在20年车龄BMW E46上运行AI生成的变速箱调校，从罕见Alpina固件逆向混合适配，报告快17%及0.45—0.48秒换挡；无测量日志或安全验证。 **[其他 AI 逆向 · 待验证]**
+- [绕开Home Assistant重建雷达监控：跋锋寒的Claude Code与ESP32方案](../cases/ojhmpz-claude-esp32-ld2410-ha-replacement.md) — 跋锋寒称Claude Code半天写出ESP-IDF 5.3固件与云端控制台，替代自家ESPHome／Home Assistant雷达监控路径；HTTP离线、MQTT与OTA均为自报，直接灯控仍是下一步。 **[其他 AI 逆向 · 进行中]**
 - [逆向自己的键盘时坚持人工判断：J. Adly报告AI固执且容易放弃](../cases/j-adly-keyboard-ai-stubbornness-reversing-report.md) — J. Adly称逆向自己的键盘时，AI会固执并轻易放弃，因而坚持自己的判断；没有型号、模型、分歧细节或成功验收，是具体经历而非普遍能力结论。 **[其他 AI 逆向 · 分析测试]**
 - [Engineering Scout：从没有图纸的零件照片估尺寸，也保留阴影误判](../cases/engineering-scout-uno-q-part-inspection.md) — Arduino文章转述Garza在UNO Q上用照片和打印标尺估零件尺寸，记录¼-20螺丝因阴影而误识别；计划向无图纸零件逆向手持工具PlatypusOne发展。 **[其他 AI 逆向 · 进行中]**
 - [PhyRE：David Sorreluz将REA思路扩展到实物规格、材料与装配说明](../cases/david-sorreluz-phyre-physical-reconstruction-engine.md) — David Sorreluz介绍受REA启发的Physical Reverse Engineering引擎，称输出完整规格、计价材料与IKEA式起步说明；未提供具名实物重建或制造验证。 **[其他 AI 逆向 · 相关项目]**

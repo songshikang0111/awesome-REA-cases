@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3712 个案例与项目
+# 3718 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 12 日 06:50 · **最近维护：**2026 年 12 月 12 日 08:10 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 12 日 11:58 · **最近维护：**2026 年 12 月 12 日 12:11 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -25,7 +25,7 @@
 **10 个值得读的案例**：重建旧编译器、让答案追到字节、让设备继续可用，也把多人游戏带到浏览器。这些推荐更看重具体目标与可核对的文档，并区分作者声称和本合集实际检查；日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
-2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-11` 0.2.1报告 — **Rust与分页MCP**把函数接回证据。impulsive称在DecBench三个非LLM集合领先，另在八个真实二进制上较Kuna**多54%能回编且行为相符的函数**；不同于旧回放与延迟实验，未核图表或重跑新基准。`分析测试`
+2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-12`报告 — **Rust与分页MCP**把函数接回证据。用户称**2.1万函数7.80秒、59.29MiB**，但未提供二进制名或语义对照；另有0.2.1转述提醒升级后旧sweep需重新prepare。导出成功与速度不等于恢复代码正确，本合集未重跑。`分析测试`
 3. **[USB Blaster克隆：追溯CPLD来自哪里](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06`作者文章；`2026-12-07`转述 — Doug Brown让**Claude迭代Quartus设计**，首次差90个熔丝，再由人提供ixo-jtag背景。作者报告**两款克隆各30682熔丝全匹配**，不等于唯一原始源码或GPL判决。已读文章，未重跑对照。`分析测试`
 4. **[Oxo Synth2：让Synth1音色继续可用](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07`介绍；`2026-12-03`固定文档 — chab将现代插件重建归功**Claude辅助音频测绘，而非反编译**，支持.sy1导入。文档列**4270份参考录音**与跨平台格式，不证明所有音色声音完全一致。MIT代码不含名称与图标授权；已读文档，未运行音频对照。`进行中`
 5. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
@@ -52,9 +52,9 @@
 | 分类 | 数量 |
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **694** |
-| [硬件与设备互通](categories/hardware.md) | **947** |
-| [应用与客户端](categories/apps.md) | **1488** |
-| [算法与功能重建](categories/algorithms.md) | **583** |
+| [硬件与设备互通](categories/hardware.md) | **950** |
+| [应用与客户端](categories/apps.md) | **1490** |
+| [算法与功能重建](categories/algorithms.md) | **584** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

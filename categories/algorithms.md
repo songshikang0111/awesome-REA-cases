@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [50多个指标未必是独立信号：Kevin Rea报告AI复查ToS交易Study](../cases/kevin-rea-tos-ai-indicator-dependency-review.md) — Kevin Rea称多年编写的ToS超买超卖Study用了50多个指标，AI使其发现几乎共用价格变量；是既有算法依赖审视，没有代码、模型或回测证明。 **[其他 AI 逆向 · 待验证]**
 - [X Agent Skill：11项Claude技能研究传播内容与钩子的工具转述](../cases/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM列X Agent Skill为11项Claude技能，研究传播内容、钩子与分析；没有实际样本、运行结果或增长验收。 **[其他 AI 逆向 · 相关项目]**
 - [Social Media Skills：106项Agent技能中的竞品与传播模式逆向](../cases/social-media-skills-106-competitor-reverse-research.md) — 社媒工具合集称Social Media Skills提供106项Agent技能，含受众研究、竞品分析与viral reverse-engineering；是项目介绍，未给研究输出或成效测试。 **[其他 AI 逆向 · 相关项目]**
 - [Claude没找到nonce问题：Avraham Eisenberg报告代码审查失败与固件可见性边界](../cases/avi-eisen-claude-nonce-code-review-limit.md) — Avraham Eisenberg称给了提示Claude仍认为nonce生成安全，并猜问题在无法取得的封闭固件；同串称Coldcard稍提示即定位，但复制攻击更难，非成功恢复密钥。 **[其他 AI 逆向 · 分析测试]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3712 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3718 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（694）
-- [硬件与设备互通](categories/hardware.md)（947）
-- [应用与客户端](categories/apps.md)（1488）
-- [算法与功能重建](categories/algorithms.md)（583）
+- [硬件与设备互通](categories/hardware.md)（950）
+- [应用与客户端](categories/apps.md)（1490）
+- [算法与功能重建](categories/algorithms.md)（584）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -723,6 +723,9 @@
 
 ### 硬件与设备互通
 
+- [汽车odb接口与GPS：yuki回忆Codex辅助逆向](cases/codex-car-odb-gps-interface-report.md) — yuki称此前研究汽车odb接口时Codex能读到GPS坐标；没有车型、协议、命令或定位对照，保留为具体但未验证的作者回忆。 **[其他 AI 逆向 · 待验证]**
+- [BMW E46变速箱调校：Lucien称从Alpina固件逆向并适配原厂硬件](cases/lucien-bmw-e46-alpina-ai-transmission-tune.md) — Lucien称在20年车龄BMW E46上运行AI生成的变速箱调校，从罕见Alpina固件逆向混合适配，报告快17%及0.45—0.48秒换挡；无测量日志或安全验证。 **[其他 AI 逆向 · 待验证]**
+- [绕开Home Assistant重建雷达监控：跋锋寒的Claude Code与ESP32方案](cases/ojhmpz-claude-esp32-ld2410-ha-replacement.md) — 跋锋寒称Claude Code半天写出ESP-IDF 5.3固件与云端控制台，替代自家ESPHome／Home Assistant雷达监控路径；HTTP离线、MQTT与OTA均为自报，直接灯控仍是下一步。 **[其他 AI 逆向 · 进行中]**
 - [逆向自己的键盘时坚持人工判断：J. Adly报告AI固执且容易放弃](cases/j-adly-keyboard-ai-stubbornness-reversing-report.md) — J. Adly称逆向自己的键盘时，AI会固执并轻易放弃，因而坚持自己的判断；没有型号、模型、分歧细节或成功验收，是具体经历而非普遍能力结论。 **[其他 AI 逆向 · 分析测试]**
 - [Engineering Scout：从没有图纸的零件照片估尺寸，也保留阴影误判](cases/engineering-scout-uno-q-part-inspection.md) — Arduino文章转述Garza在UNO Q上用照片和打印标尺估零件尺寸，记录¼-20螺丝因阴影而误识别；计划向无图纸零件逆向手持工具PlatypusOne发展。 **[其他 AI 逆向 · 进行中]**
 - [PhyRE：David Sorreluz将REA思路扩展到实物规格、材料与装配说明](cases/david-sorreluz-phyre-physical-reconstruction-engine.md) — David Sorreluz介绍受REA启发的Physical Reverse Engineering引擎，称输出完整规格、计价材料与IKEA式起步说明；未提供具名实物重建或制造验证。 **[其他 AI 逆向 · 相关项目]**
@@ -1673,6 +1676,8 @@
 
 ### 应用与客户端
 
+- [用REA重建Telegram：anon_x向bot提出编排与子Agent的idea](cases/anonx-rea-telegram-clone-orchestration-idea.md) — anon_x请求bot用REA仓库做Telegram克隆，再接另一仓库的工作流编排与子Agent；只有任务设想，没有实现、协议兼容或交付证据。 **[REA · 待验证]**
+- [Gemini逆向辅助破甲脚本：资讯club报告自用，也承认仍有阻断](cases/zixunclub-gemini-reversing-helper-script.md) — 资讯club分享自用Gemini破甲脚本，称逆向使用暂时无大碍，但特定场景仍阻断、持续修改；作为相关工具报告，不是模型通用能力或安全绕过验证。 **[其他 AI 逆向 · 相关项目]**
 - [先读工作簿再重建公式：Griffin Chase给Claude的Excel格式复建idea](cases/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase建议Claude先审目标Excel各工作表，再要求可用公式的地方保留公式并加来源引用；是反推工作簿结构的建议，无交付或正确率证据。 **[其他 AI 逆向 · 待验证]**
 - [Arthas接Agent：Kiro介绍通过MCP研究运行中JVM的类与调用](cases/arthas-jvm-mcp-agent-runtime-analysis-report.md) — Kiro的Java逆向路线称Arthas已有MCP服务，可供Agent研究运行中JVM的加载类、调用与慢路径；未给接入实测，不把Java instrumentation agent与AI Agent混为一谈。 **[其他 AI 逆向 · 相关项目]**
 - [Persona不是harness：Buzz报告工具调用失败，并称普通编排在20次逆向比较中赢12次](cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz先称Gemini 4 Neon逆向persona失败于工具调用，随后报告普通harness在20次同类请求中胜越狱版12次；未给任务、版本、胜负标准或日志，不是受控公开基准。 **[其他 AI 逆向 · 分析测试]**
@@ -1740,7 +1745,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月11日impulsive宣布0.2.1，报告DecBench非LLM排名及对Kuna速度、内存和回编行为优势。新基准与旧1203/1600回放、90ms首次回答分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月12日转述0.2.1八二进制单核78秒及旧sweep升级限制，另有用户称2.1万函数7.80秒、59.29MiB。与旧回放、DecBench和首次回答计时分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3164,6 +3169,7 @@
 
 ### 算法与功能重建
 
+- [50多个指标未必是独立信号：Kevin Rea报告AI复查ToS交易Study](cases/kevin-rea-tos-ai-indicator-dependency-review.md) — Kevin Rea称多年编写的ToS超买超卖Study用了50多个指标，AI使其发现几乎共用价格变量；是既有算法依赖审视，没有代码、模型或回测证明。 **[其他 AI 逆向 · 待验证]**
 - [X Agent Skill：11项Claude技能研究传播内容与钩子的工具转述](cases/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM列X Agent Skill为11项Claude技能，研究传播内容、钩子与分析；没有实际样本、运行结果或增长验收。 **[其他 AI 逆向 · 相关项目]**
 - [Social Media Skills：106项Agent技能中的竞品与传播模式逆向](cases/social-media-skills-106-competitor-reverse-research.md) — 社媒工具合集称Social Media Skills提供106项Agent技能，含受众研究、竞品分析与viral reverse-engineering；是项目介绍，未给研究输出或成效测试。 **[其他 AI 逆向 · 相关项目]**
 - [Claude没找到nonce问题：Avraham Eisenberg报告代码审查失败与固件可见性边界](cases/avi-eisen-claude-nonce-code-review-limit.md) — Avraham Eisenberg称给了提示Claude仍认为nonce生成安全，并猜问题在无法取得的封闭固件；同串称Coldcard稍提示即定位，但复制攻击更难，非成功恢复密钥。 **[其他 AI 逆向 · 分析测试]**
