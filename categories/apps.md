@@ -2,7 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
-- [Persona不是harness：Buzz报告Gemini 4 Neon逆向角色在工具调用处失败](../cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz称把同一GitHub逆向persona用于Gemini 4 Neon，仍在工具调用处失败；是提示与执行编排的失败自述，未给仓库、工具、目标或日志。 **[其他 AI 逆向 · 分析测试]**
+- [先读工作簿再重建公式：Griffin Chase给Claude的Excel格式复建idea](../cases/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase建议Claude先审目标Excel各工作表，再要求可用公式的地方保留公式并加来源引用；是反推工作簿结构的建议，无交付或正确率证据。 **[其他 AI 逆向 · 待验证]**
+- [Arthas接Agent：Kiro介绍通过MCP研究运行中JVM的类与调用](../cases/arthas-jvm-mcp-agent-runtime-analysis-report.md) — Kiro的Java逆向路线称Arthas已有MCP服务，可供Agent研究运行中JVM的加载类、调用与慢路径；未给接入实测，不把Java instrumentation agent与AI Agent混为一谈。 **[其他 AI 逆向 · 相关项目]**
+- [Persona不是harness：Buzz报告工具调用失败，并称普通编排在20次逆向比较中赢12次](../cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz先称Gemini 4 Neon逆向persona失败于工具调用，随后报告普通harness在20次同类请求中胜越狱版12次；未给任务、版本、胜负标准或日志，不是受控公开基准。 **[其他 AI 逆向 · 分析测试]**
 - [Canvi：把Claude artifacts式协作画布带到自己的tailnet与任意Agent](../cases/canvi-claude-artifacts-tailnet-agent-canvas.md) — 工具周报转述0xSero逆向Claude artifacts；Canvi文档描述单Go二进制发布HTML、人工编辑与评论回传Agent。公开文档可读，逆向过程与互通未独立验证。 **[其他 AI 逆向 · 进行中]**
 - [训练逆向辅助LLM：Nation of Nonsense的进行中项目自述](../cases/local-llm-reverse-engineering-assistant-training-report.md) — Nation of Nonsense称正在训练用于逆向辅助的LLM；同帖提本地模型梦境与Plato key，但未证明它们是同一训练流程，没有数据集、模型或评测。 **[其他 AI 逆向 · 进行中]**
 - [jinghong：JamesZhao介绍AI编排与HAR／JavaScript逆向工作台](../cases/jinghong-har-js-ai-automation-workbench.md) — JamesZhao介绍Docker隔离的jinghong，将流式AI编排、浏览器与HAR／JS逆向并列，称执行面断网且非特权；未给具体站点分析或验证记录。 **[其他 AI 逆向 · 相关项目]**

@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3705 entries**, organized by use case, without a Top-N or popularity threshold.
+**3712 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (692)
-- [Hardware and interoperability](categories/en/hardware.md) (946)
-- [Applications and clients](categories/en/apps.md) (1486)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (581)
+- [Games and preservation](categories/en/games.md) (694)
+- [Hardware and interoperability](categories/en/hardware.md) (947)
+- [Applications and clients](categories/en/apps.md) (1488)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (583)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [SSX Tricky on GameCube: The Noble Simian reports three days of AI decompilation and a wrong compiler choice](cases/en/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian reports three days of AI-automated GameCube SSX Tricky decompilation, initially slowed by the wrong CodeWarrior version, with almost no permuter matching. No completion percentage or verified build is supplied. **[Other AI-assisted work · In progress]**
+- [SSX 3 on GameCube: The Noble Simian claims last week's completed decompilation without checked source or matching scope](cases/en/ssx3-gamecube-ai-decompilation-report.md) — In the same post reporting AI-automated SSX Tricky work, The Noble Simian says GameCube SSX 3 was decompiled last week. SSX 3-specific model roles, match rates and build records are absent. **[Other AI-assisted work · Needs verification]**
 - [Atomic Bomberman in a browser: Daniel Downes' decompilation-guided recreation and Opus attribution](cases/en/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — A retelling credits Daniel Downes and Claude Opus 5.5 with recreating 1997's Atomic Bomberman. A pinned README describes an HTML5 rewrite following decompiled logic, ten-player WebRTC and a hidden campaign. Not run or independently verified here. **[Other AI-assisted work · Needs verification]**
 - [An N64-game AI reversing benchmark: Sinan Onur Altınuç reports building an evaluation project](cases/en/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç says he made an AI benchmark for reverse-engineering N64 games. The benchmark text, target games, scoring rules and model results were not obtained. **[Other AI-assisted work · Needs verification]**
 - [Mega Bomberman/Bomberman 94 on PC: oerg866 separates human reversing from AI boilerplate](cases/en/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866 reports a near-complete Windows/Linux/DOS port with online play, seeking testers after reversing that began in 2014. Reversing and initial logic were handmade; AI assisted boilerplate and grind work, not assets. **[Other AI-assisted work · In progress]**
@@ -723,6 +725,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Trusting human judgment while reversing a keyboard: J. Adly reports stubborn AI that gives up](cases/en/j-adly-keyboard-ai-stubbornness-reversing-report.md) — J. Adly says AI was stubborn and gave up easily while reversing a personal keyboard, prompting trust in human judgment. No model, device, disagreement details or successful acceptance is supplied; this is an experience, not a general capability result. **[Other AI-assisted work · Analysis test]**
 - [Engineering Scout: estimating undocumented parts from photographs, including a shadow-induced error](cases/en/engineering-scout-uno-q-part-inspection.md) — An Arduino article describes Garza estimating part dimensions from photos and a printed scale on UNO Q, including misidentification of a ¼-20 screw caused by a shadow. PlatypusOne is the planned handheld continuation for parts without drawings. **[Other AI-assisted work · In progress]**
 - [PhyRE: David Sorreluz extends the REA idea to physical specifications, materials and assembly instructions](cases/en/david-sorreluz-phyre-physical-reconstruction-engine.md) — David Sorreluz introduces an REA-inspired Physical Reverse Engineering engine, claiming full specifications, priced materials and IKEA-style starter instructions. No named physical reconstruction or manufacturing validation is supplied. **[Other AI-assisted work · Related project]**
 - [Golain reconstructs factory processes: Proof of Motion organizers describe physical-AI production-line optimization](cases/en/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++ recaps a Bengaluru physical-AI demo night, describing Golain as reverse-engineering factory operation to optimize production lines. No factory, sensing setup, model or efficiency comparison is supplied. **[Other AI-assisted work · Related project]**
@@ -1672,7 +1675,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
-- [Persona is not a harness: Buzz reports Gemini 4 Neon reversing prompts failing at tool calls](cases/en/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz says the same GitHub reversing persona still fails at tool calls on Gemini 4 Neon. This is a reported prompt/orchestration failure without a repository, tool, target or logs. **[Other AI-assisted work · Analysis test]**
+- [Read the workbook before rebuilding its formulas: Griffin Chase's Claude Excel reconstruction idea](cases/en/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase suggests having Claude audit every target Excel tab, then requiring formulas wherever possible and source references. This is an idea for inferring workbook structure, without a delivered file or accuracy evidence. **[Other AI-assisted work · Needs verification]**
+- [Arthas for agents: Kiro describes MCP access to classes and calls inside a running JVM](cases/en/arthas-jvm-mcp-agent-runtime-analysis-report.md) — Kiro's Java reversing roadmap says Arthas ships MCP access for agents to inspect loaded JVM classes, calls and slow paths. No integration test is supplied; Java instrumentation agents are not conflated with AI agents. **[Other AI-assisted work · Related project]**
+- [Persona is not a harness: Buzz reports tool-call failure and twelve wins in twenty plain-harness reversing comparisons](cases/en/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz first reports Gemini 4 Neon reversing-persona tool-call failures, then claims a plain harness beat a jailbroken version on twelve of twenty similar requests. Tasks, versions, win criteria and logs are absent; this is not a controlled public benchmark. **[Other AI-assisted work · Analysis test]**
 - [Canvi: bringing a Claude-artifacts-style collaborative canvas to a tailnet and any agent](cases/en/canvi-claude-artifacts-tailnet-agent-canvas.md) — A roundup credits 0xSero with reverse-engineering Claude artifacts. Canvi documents a single Go binary for publishing HTML, manual editing and comments returned to agents. Public docs were read; reversing and interoperability were not independently verified. **[Other AI-assisted work · In progress]**
 - [Training an LLM for reversing assistance: Nation of Nonsense reports an ongoing project](cases/en/local-llm-reverse-engineering-assistant-training-report.md) — Nation of Nonsense says an LLM is being trained for reverse-engineering assistance. Local-model dreams and Plato key are also mentioned, but not established as one training pipeline; no dataset, model or evaluation is supplied. **[Other AI-assisted work · In progress]**
 - [jinghong: JamesZhao introduces an AI-orchestrated HAR/JavaScript analysis workbench](cases/en/jinghong-har-js-ai-automation-workbench.md) — JamesZhao describes Docker-isolated jinghong, combining streaming AI orchestration, a browser and HAR/JS reverse engineering, claiming an offline unprivileged execution plane. No target-site analysis or validation record is supplied. **[Other AI-assisted work · Related project]**
@@ -3161,6 +3166,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [X Agent Skill: a roundup describes eleven Claude skills for viral-content and hook research](cases/en/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM lists X Agent Skill as eleven Claude skills for viral research, hooks and analytics. No actual sample, execution output or growth validation is supplied. **[Other AI-assisted work · Related project]**
+- [Social Media Skills: competitor and viral-pattern reverse research among 106 reported agent skills](cases/en/social-media-skills-106-competitor-reverse-research.md) — A social-media roundup describes Social Media Skills as 106 agent skills including audience research, competitor analysis and viral reverse engineering. This is a project introduction, without research output or outcome tests. **[Other AI-assisted work · Related project]**
 - [Claude misses a nonce issue: Avraham Eisenberg reports a code-review failure and firmware-visibility limits](cases/en/avi-eisen-claude-nonce-code-review-limit.md) — Avraham Eisenberg says Claude still considered nonce generation secure despite hints and speculated about inaccessible closed firmware. He contrasts easy identification in Coldcard with harder replication, not successful key recovery. **[Other AI-assisted work · Analysis test]**
 - [Studying Marilyn's technical content and growth: Mma asks whether Claude can help](cases/en/mmasledger-claude-marilyn-content-growth-study-idea.md) — Seeking a wider video audience, Mma asks whether Claude could assist Paloma's suggestion to study Marilyn's technical posts, community activity and interviews. This is a content-workflow reconstruction idea, without analysis outputs or audience results. **[Other AI-assisted work · Needs verification]**
 - [Reference video to Claude Code skill: Berlin proposes a niche-content and Pocketsflow product workflow](cases/en/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin suggests analyzing reference videos with Claude Code to create a reusable production skill, then connecting account research, PDF products and Pocketsflow MCP storefront setup. No generated output, audience growth or sales are verified. **[Other AI-assisted work · Needs verification]**

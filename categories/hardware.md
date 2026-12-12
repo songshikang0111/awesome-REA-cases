@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [逆向自己的键盘时坚持人工判断：J. Adly报告AI固执且容易放弃](../cases/j-adly-keyboard-ai-stubbornness-reversing-report.md) — J. Adly称逆向自己的键盘时，AI会固执并轻易放弃，因而坚持自己的判断；没有型号、模型、分歧细节或成功验收，是具体经历而非普遍能力结论。 **[其他 AI 逆向 · 分析测试]**
 - [Engineering Scout：从没有图纸的零件照片估尺寸，也保留阴影误判](../cases/engineering-scout-uno-q-part-inspection.md) — Arduino文章转述Garza在UNO Q上用照片和打印标尺估零件尺寸，记录¼-20螺丝因阴影而误识别；计划向无图纸零件逆向手持工具PlatypusOne发展。 **[其他 AI 逆向 · 进行中]**
 - [PhyRE：David Sorreluz将REA思路扩展到实物规格、材料与装配说明](../cases/david-sorreluz-phyre-physical-reconstruction-engine.md) — David Sorreluz介绍受REA启发的Physical Reverse Engineering引擎，称输出完整规格、计价材料与IKEA式起步说明；未提供具名实物重建或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [Golain反推工厂流程：Proof of Motion主办方介绍以物理AI优化产线](../cases/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++回顾班加罗尔物理AI演示夜，称Golain逆向工厂如何运作以优化产线；没有提供工厂名、传感方案、模型或效率对照。 **[其他 AI 逆向 · 相关项目]**

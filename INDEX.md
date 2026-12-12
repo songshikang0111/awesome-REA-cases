@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3705 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3712 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（692）
-- [硬件与设备互通](categories/hardware.md)（946）
-- [应用与客户端](categories/apps.md)（1486）
-- [算法与功能重建](categories/algorithms.md)（581）
+- [游戏与游戏保存](categories/games.md)（694）
+- [硬件与设备互通](categories/hardware.md)（947）
+- [应用与客户端](categories/apps.md)（1488）
+- [算法与功能重建](categories/algorithms.md)（583）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [SSX Tricky的GameCube反编译：The Noble Simian报告三天AI自动化与编译器选错的代价](cases/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian称GameCube版SSX Tricky已做三天AI自动反编译，初期选错CodeWarrior版本拖慢进度，几乎不用permuter匹配；未给完成比例或构建验证。 **[其他 AI 逆向 · 进行中]**
+- [SSX 3的GameCube反编译：The Noble Simian称上周完成，源码与匹配范围未公开核验](cases/ssx3-gamecube-ai-decompilation-report.md) — 在报告AI自动反编译SSX Tricky的同帖，The Noble Simian称上周完成GameCube版SSX 3反编译；未给SSX 3的模型分工、匹配率或构建记录。 **[其他 AI 逆向 · 待验证]**
 - [Atomic Bomberman进浏览器：Daniel Downes的反编译参考重建与Opus归因](cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — 转述称Daniel Downes用Claude Opus 5.5重建1997年Atomic Bomberman；固定README描述按反编译逻辑重写HTML5版、十人WebRTC与隐藏战役，未运行或独立验证。 **[其他 AI 逆向 · 待验证]**
 - [N64游戏AI逆向基准：Sinan Onur Altınuç自述已制作评测项目](cases/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç称自己制作N64游戏逆向的AI benchmark；未取得评测正文、目标游戏、评分规则或模型成绩。 **[其他 AI 逆向 · 待验证]**
 - [Mega Bomberman／Bomberman 94移植PC：oerg866明确人做逆向，AI补样板工作](cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866称从2014年开始逆向，带联机的Win／Linux／DOS移植接近完成并征集试玩；逆向与初始逻辑由人完成，AI用于样板和繁琐工作，不含AI素材。 **[其他 AI 逆向 · 进行中]**
@@ -721,6 +723,7 @@
 
 ### 硬件与设备互通
 
+- [逆向自己的键盘时坚持人工判断：J. Adly报告AI固执且容易放弃](cases/j-adly-keyboard-ai-stubbornness-reversing-report.md) — J. Adly称逆向自己的键盘时，AI会固执并轻易放弃，因而坚持自己的判断；没有型号、模型、分歧细节或成功验收，是具体经历而非普遍能力结论。 **[其他 AI 逆向 · 分析测试]**
 - [Engineering Scout：从没有图纸的零件照片估尺寸，也保留阴影误判](cases/engineering-scout-uno-q-part-inspection.md) — Arduino文章转述Garza在UNO Q上用照片和打印标尺估零件尺寸，记录¼-20螺丝因阴影而误识别；计划向无图纸零件逆向手持工具PlatypusOne发展。 **[其他 AI 逆向 · 进行中]**
 - [PhyRE：David Sorreluz将REA思路扩展到实物规格、材料与装配说明](cases/david-sorreluz-phyre-physical-reconstruction-engine.md) — David Sorreluz介绍受REA启发的Physical Reverse Engineering引擎，称输出完整规格、计价材料与IKEA式起步说明；未提供具名实物重建或制造验证。 **[其他 AI 逆向 · 相关项目]**
 - [Golain反推工厂流程：Proof of Motion主办方介绍以物理AI优化产线](cases/golain-proof-of-motion-factory-process-reconstruction.md) — Venture Catalysts++回顾班加罗尔物理AI演示夜，称Golain逆向工厂如何运作以优化产线；没有提供工厂名、传感方案、模型或效率对照。 **[其他 AI 逆向 · 相关项目]**
@@ -1670,7 +1673,9 @@
 
 ### 应用与客户端
 
-- [Persona不是harness：Buzz报告Gemini 4 Neon逆向角色在工具调用处失败](cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz称把同一GitHub逆向persona用于Gemini 4 Neon，仍在工具调用处失败；是提示与执行编排的失败自述，未给仓库、工具、目标或日志。 **[其他 AI 逆向 · 分析测试]**
+- [先读工作簿再重建公式：Griffin Chase给Claude的Excel格式复建idea](cases/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase建议Claude先审目标Excel各工作表，再要求可用公式的地方保留公式并加来源引用；是反推工作簿结构的建议，无交付或正确率证据。 **[其他 AI 逆向 · 待验证]**
+- [Arthas接Agent：Kiro介绍通过MCP研究运行中JVM的类与调用](cases/arthas-jvm-mcp-agent-runtime-analysis-report.md) — Kiro的Java逆向路线称Arthas已有MCP服务，可供Agent研究运行中JVM的加载类、调用与慢路径；未给接入实测，不把Java instrumentation agent与AI Agent混为一谈。 **[其他 AI 逆向 · 相关项目]**
+- [Persona不是harness：Buzz报告工具调用失败，并称普通编排在20次逆向比较中赢12次](cases/gemini-neon-reverse-persona-tool-call-failure.md) — Buzz先称Gemini 4 Neon逆向persona失败于工具调用，随后报告普通harness在20次同类请求中胜越狱版12次；未给任务、版本、胜负标准或日志，不是受控公开基准。 **[其他 AI 逆向 · 分析测试]**
 - [Canvi：把Claude artifacts式协作画布带到自己的tailnet与任意Agent](cases/canvi-claude-artifacts-tailnet-agent-canvas.md) — 工具周报转述0xSero逆向Claude artifacts；Canvi文档描述单Go二进制发布HTML、人工编辑与评论回传Agent。公开文档可读，逆向过程与互通未独立验证。 **[其他 AI 逆向 · 进行中]**
 - [训练逆向辅助LLM：Nation of Nonsense的进行中项目自述](cases/local-llm-reverse-engineering-assistant-training-report.md) — Nation of Nonsense称正在训练用于逆向辅助的LLM；同帖提本地模型梦境与Plato key，但未证明它们是同一训练流程，没有数据集、模型或评测。 **[其他 AI 逆向 · 进行中]**
 - [jinghong：JamesZhao介绍AI编排与HAR／JavaScript逆向工作台](cases/jinghong-har-js-ai-automation-workbench.md) — JamesZhao介绍Docker隔离的jinghong，将流式AI编排、浏览器与HAR／JS逆向并列，称执行面断网且非特权；未给具体站点分析或验证记录。 **[其他 AI 逆向 · 相关项目]**
@@ -3159,6 +3164,8 @@
 
 ### 算法与功能重建
 
+- [X Agent Skill：11项Claude技能研究传播内容与钩子的工具转述](cases/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM列X Agent Skill为11项Claude技能，研究传播内容、钩子与分析；没有实际样本、运行结果或增长验收。 **[其他 AI 逆向 · 相关项目]**
+- [Social Media Skills：106项Agent技能中的竞品与传播模式逆向](cases/social-media-skills-106-competitor-reverse-research.md) — 社媒工具合集称Social Media Skills提供106项Agent技能，含受众研究、竞品分析与viral reverse-engineering；是项目介绍，未给研究输出或成效测试。 **[其他 AI 逆向 · 相关项目]**
 - [Claude没找到nonce问题：Avraham Eisenberg报告代码审查失败与固件可见性边界](cases/avi-eisen-claude-nonce-code-review-limit.md) — Avraham Eisenberg称给了提示Claude仍认为nonce生成安全，并猜问题在无法取得的封闭固件；同串称Coldcard稍提示即定位，但复制攻击更难，非成功恢复密钥。 **[其他 AI 逆向 · 分析测试]**
 - [拆解Marilyn的技术内容与增长：Mma问能否让Claude辅助](cases/mmasledger-claude-marilyn-content-growth-study-idea.md) — Mma为扩大视频受众，接Paloma建议研究Marilyn历年技术帖、社区与访谈的流程，问Claude能否帮忙；是内容方法重建idea，无分析产物或增长结果。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到Claude Code skill：Berlin提出细分账号与Pocketsflow数字产品流程](cases/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin建议用Claude Code拆参考视频并生成同类制作skill，再接账号研究、PDF产品和Pocketsflow MCP建店；没有样例输出、账号增长或销售验证。 **[其他 AI 逆向 · 待验证]**

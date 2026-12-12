@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [SSX Tricky的GameCube反编译：The Noble Simian报告三天AI自动化与编译器选错的代价](../cases/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian称GameCube版SSX Tricky已做三天AI自动反编译，初期选错CodeWarrior版本拖慢进度，几乎不用permuter匹配；未给完成比例或构建验证。 **[其他 AI 逆向 · 进行中]**
+- [SSX 3的GameCube反编译：The Noble Simian称上周完成，源码与匹配范围未公开核验](../cases/ssx3-gamecube-ai-decompilation-report.md) — 在报告AI自动反编译SSX Tricky的同帖，The Noble Simian称上周完成GameCube版SSX 3反编译；未给SSX 3的模型分工、匹配率或构建记录。 **[其他 AI 逆向 · 待验证]**
 - [Atomic Bomberman进浏览器：Daniel Downes的反编译参考重建与Opus归因](../cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — 转述称Daniel Downes用Claude Opus 5.5重建1997年Atomic Bomberman；固定README描述按反编译逻辑重写HTML5版、十人WebRTC与隐藏战役，未运行或独立验证。 **[其他 AI 逆向 · 待验证]**
 - [N64游戏AI逆向基准：Sinan Onur Altınuç自述已制作评测项目](../cases/sinanonur-n64-ai-reversing-benchmark.md) — Sinan Onur Altınuç称自己制作N64游戏逆向的AI benchmark；未取得评测正文、目标游戏、评分规则或模型成绩。 **[其他 AI 逆向 · 待验证]**
 - [Mega Bomberman／Bomberman 94移植PC：oerg866明确人做逆向，AI补样板工作](../cases/oerg866-mega-bomberman94-pc-port-ai-boilerplate.md) — oerg866称从2014年开始逆向，带联机的Win／Linux／DOS移植接近完成并征集试玩；逆向与初始逻辑由人完成，AI用于样板和繁琐工作，不含AI素材。 **[其他 AI 逆向 · 进行中]**

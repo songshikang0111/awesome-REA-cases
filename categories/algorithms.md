@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [X Agent Skill：11项Claude技能研究传播内容与钩子的工具转述](../cases/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM列X Agent Skill为11项Claude技能，研究传播内容、钩子与分析；没有实际样本、运行结果或增长验收。 **[其他 AI 逆向 · 相关项目]**
+- [Social Media Skills：106项Agent技能中的竞品与传播模式逆向](../cases/social-media-skills-106-competitor-reverse-research.md) — 社媒工具合集称Social Media Skills提供106项Agent技能，含受众研究、竞品分析与viral reverse-engineering；是项目介绍，未给研究输出或成效测试。 **[其他 AI 逆向 · 相关项目]**
 - [Claude没找到nonce问题：Avraham Eisenberg报告代码审查失败与固件可见性边界](../cases/avi-eisen-claude-nonce-code-review-limit.md) — Avraham Eisenberg称给了提示Claude仍认为nonce生成安全，并猜问题在无法取得的封闭固件；同串称Coldcard稍提示即定位，但复制攻击更难，非成功恢复密钥。 **[其他 AI 逆向 · 分析测试]**
 - [拆解Marilyn的技术内容与增长：Mma问能否让Claude辅助](../cases/mmasledger-claude-marilyn-content-growth-study-idea.md) — Mma为扩大视频受众，接Paloma建议研究Marilyn历年技术帖、社区与访谈的流程，问Claude能否帮忙；是内容方法重建idea，无分析产物或增长结果。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到Claude Code skill：Berlin提出细分账号与Pocketsflow数字产品流程](../cases/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin建议用Claude Code拆参考视频并生成同类制作skill，再接账号研究、PDF产品和Pocketsflow MCP建店；没有样例输出、账号增长或销售验证。 **[其他 AI 逆向 · 待验证]**
