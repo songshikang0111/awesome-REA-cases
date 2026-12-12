@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3718 cases & projects
+# 3728 cases & projects
 
-**Latest case source update:** December 12, 2026, 11:58 · **Last maintained:** December 12, 2026, 12:11 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 12, 2026, 15:59 · **Last maintained:** December 12, 2026, 16:17 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: rebuild an old compiler, trace answers to bytes, keep devices useful and bring multiplayer games to a browser. These picks favor concrete targets and checkable documentation, with author claims kept distinct from tests run here. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: rebuild an old compiler, trace answers to bytes, keep devices useful and port Saturn racing logic to a modern PC. These picks favor concrete targets and checkable documentation, with author claims kept distinct from tests run here. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-12` reports — **Rust and paged MCP** connect functions to evidence. A user reports **21,000 functions in 7.80 seconds at 59.29 MiB**, without naming the binary or supplying semantic checks. A separate 0.2.1 account warns that old sweeps need preparing again after upgrading. Neither export success nor speed proves correct recovered code; not rerun here. `Analysis test`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[HybridLink: replace closed debug-probe firmware](cases/en/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10` retelling and pinned docs — STM32World reportedly used **Claude Code and USB captures** for an initial ST-Link-compatible version in four hours, not all subsequent work. Project docs record **CubeIDE debugging and runtime CMSIS-DAP switching**, but warn of insufficient testing and possible SWD recovery after failed flashing. Not shipping on production probes yet. Docs read, hardware not tested here. `In progress`
 8. **[NetEase Music: triage a Mac app without a decompiler](cases/en/netease-music-macos-rea-engineless-triage.md)** · `2026-12-11` author report — ajia uses **REA's engineless mode** on version 3.1.8 (3330), reporting a native shell with **611 MB of CEF** and JIT/library-validation exemptions. A concrete read-only package check, not full source recovery or proof of a vulnerability; no commands or outputs checked here. `Analysis test`
 9. **[NemesIIS: one shared flaw, different access requirements](cases/en/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08` researcher and OpenAI articles; `2026-12-09` report — **Codex analyzes Exchange and SharePoint binaries**, then the team checks its own systems: the tested Exchange needed no login; SharePoint required site-editing permission. Codex also helped test temporary protections. Not a complete version matrix or a reproduction here; detailed exploit research remains withheld. `Analysis test`
-10. **[Atomic Bomberman: bring a 1997 game to the browser](cases/en/daniel-downes-atomic-bomberman-html5-claude-recreation.md)** · `2026-12-12` retelling; `2026-12-01` pinned docs — Daniel Downes' **HTML5 reimplementation follows decompiled game logic**, with Opus 5.5 credited in the repository description. Docs list **ten-player WebRTC** and the hidden campaign; same-commit clients are required. Docs read, gameplay and AI work not independently verified; original assets retain their owners' rights. `Unverified here`
+10. **[Stratos: bring Saturn Sega Rally to Windows](cases/en/stratos-sega-rally-saturn-claude-native-port.md)** · `2026-12-12` report and pinned docs — danisandoval credits **Claude, Ghidra and hand-porting SH-2 logic to C++**, with project-reported frame/memory comparisons. **60 Hz game logic is not frame interpolation**; sound effects are approximated and some transitions differ by one field. Requires an owned USA disc image. Docs read, not played here. `Unverified here`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **694** |
-| [Hardware & interoperability](categories/en/hardware.md) | **950** |
-| [Applications & clients](categories/en/apps.md) | **1490** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **584** |
+| [Games & preservation](categories/en/games.md) | **696** |
+| [Hardware & interoperability](categories/en/hardware.md) | **952** |
+| [Applications & clients](categories/en/apps.md) | **1492** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **588** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

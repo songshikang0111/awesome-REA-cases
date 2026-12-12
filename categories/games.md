@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Stratos重建土星Sega Rally：Claude辅助逐函数移植，保留时序差异边界](../cases/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium介绍Stratos v1.0.1；固定README确认danisandoval用Claude、Ghidra和BizHawk对照将SH-2逻辑移植到C++，报告60Hz原生Windows游戏，未独立运行。 **[其他 AI 逆向 · 待验证]**
+- [No Rest for the Wicked盾牌弹射与鞭子：Venompool解释AI辅助改动的边界](../cases/venompool-wicked-ai-shield-whip-mod.md) — Venompool报告用AI修改Wicked的盾牌轨迹、敌间弹射及鞭子物理与元素效果，明确投掷动画、符文和攻击动画已有；未核代码或可玩结果，不称AI原创全部素材。 **[其他 AI 逆向 · 进行中]**
 - [SSX Tricky的GameCube反编译：The Noble Simian报告三天AI自动化与编译器选错的代价](../cases/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian称GameCube版SSX Tricky已做三天AI自动反编译，初期选错CodeWarrior版本拖慢进度，几乎不用permuter匹配；未给完成比例或构建验证。 **[其他 AI 逆向 · 进行中]**
 - [SSX 3的GameCube反编译：The Noble Simian称上周完成，源码与匹配范围未公开核验](../cases/ssx3-gamecube-ai-decompilation-report.md) — 在报告AI自动反编译SSX Tricky的同帖，The Noble Simian称上周完成GameCube版SSX 3反编译；未给SSX 3的模型分工、匹配率或构建记录。 **[其他 AI 逆向 · 待验证]**
 - [Atomic Bomberman进浏览器：Daniel Downes的反编译参考重建与Opus归因](../cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — 转述称Daniel Downes用Claude Opus 5.5重建1997年Atomic Bomberman；固定README描述按反编译逻辑重写HTML5版、十人WebRTC与隐藏战役，未运行或独立验证。 **[其他 AI 逆向 · 待验证]**
@@ -146,7 +148,7 @@
 - [只给交互直播画面也能重建？Darkside提出REA式MCP游戏复建idea](../cases/darkside-streamed-game-ai-mcp-reconstruction-idea.md) — Darkside建议用AI从游戏流画面重建游戏，再用类似REA的MCP支持；作者承认可能消耗大量Token，没有实施。 **[REA · 待验证]**
 - [Astra指导Neon研究游戏：彳亍的未具名逆向比较自述](../cases/chichu-astra-neon-unnamed-game-reversing-report.md) — 彳亍称让模型逆向一个游戏，Astra看出问题并指导做完；父帖是Neon使用评价，未给游戏、代码或检查。 **[其他 AI 逆向 · 待验证]**
 - [用Claude梳理Cyberpunk工具链：Tepri的室内空间与C++模拟Mod](../cases/tepri-cyberpunk-red4ext-interior-simulation-mod.md) — Tepri说明redscript钩子、WolvenKit任务资源与RED4ext C++模拟，称AI帮助开放大部分室内空间；未披露Mod代码与性能测试。 **[其他 AI 逆向 · 进行中]**
-- [OpenMCM2：Claude辅助Rust重建Motocross Madness 2与免费替代素材](../cases/openmcm2-rust-claude-motocross-madness2-recreation.md) — The Gaming Emporium介绍OpenMCM2 v0.8.3；固定README确认Claude Code参与、逐次与原作试骑比较及38条新赛道素材包，未构建或实测。 **[其他 AI 逆向 · 进行中]**
+- [OpenMCM2：Claude辅助Rust重建Motocross Madness 2与免费替代素材](../cases/openmcm2-rust-claude-motocross-madness2-recreation.md) — OpenMCM2的旧固定README确认Claude Code参与与逐次试骑对照；12月12日转述进展至v0.9.10，新增初代素材导入与浏览器离线等描述，未核新版本代码或实测。 **[其他 AI 逆向 · 进行中]**
 - [Project Reclaimer：测试账号区分AI反编译辅助与人工开发测试](../cases/project-reclaimer-ai-human-decompilation-report.md) — Project Reclaimer Test Account称AI大量辅助编码和反编译，但开发者仍做人工开发、测试与修整；旧背景帖将项目描述为Halo 3独立启动器。 **[其他 AI 逆向 · 待验证]**
 - [牧场物语去限时：DarkJDL建议AI反编译再放回SNES烧录卡](../cases/darkjdl-harvest-moon-ai-remove-time-limit-idea.md) — 面对Harvest Moon限时带来的压力，DarkJDL提出AI反编译、去限时再编译并用SD2Snes玩的idea；没有补丁或实施。 **[其他 AI 逆向 · 待验证]**
 - [Fruit Ninja二进制到MCP：Kimi K3把实时挥砍移入auto_play的三局对照](../cases/aoqu-agent-native-fruit-ninja-binary-mcp-play.md) — 研究文档报告Kimi K3用REA建MCP，三局均分304.7对看屏67.7；去除终局奖励为225对6，auto_play每秒多次读内存挥砍，非模型逐刀决策。 **[REA · 分析测试]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Aurora Silicon Glass在M3 Pro跑Windows：AI与GPU驱动归因仍来自批评者](../cases/aurora-silicon-glass-m3-windows-ai-attribution-report.md) — Dodge_bullets将MacBook Windows方案称为AI辅助hypervisor与逆向GPU驱动；父串定位Tony的Aurora Silicon Glass展示。未读代码或视频，不确认原生架构、驱动覆盖、稳定性或性能比较。 **[其他 AI 逆向 · 待验证]**
+- [DM-32替代固件idea：E. L. Dothan问能否让Gemini重写](../cases/baofeng-dm32-gemini-replacement-firmware-idea.md) — E. L. Dothan在宝锋DM-32／DM-32UV固件安全讨论中提议让Gemini写替代固件；是具体设备idea，没有实现、协议恢复或漏洞复核。 **[其他 AI 逆向 · 待验证]**
 - [汽车odb接口与GPS：yuki回忆Codex辅助逆向](../cases/codex-car-odb-gps-interface-report.md) — yuki称此前研究汽车odb接口时Codex能读到GPS坐标；没有车型、协议、命令或定位对照，保留为具体但未验证的作者回忆。 **[其他 AI 逆向 · 待验证]**
 - [BMW E46变速箱调校：Lucien称从Alpina固件逆向并适配原厂硬件](../cases/lucien-bmw-e46-alpina-ai-transmission-tune.md) — Lucien称在20年车龄BMW E46上运行AI生成的变速箱调校，从罕见Alpina固件逆向混合适配，报告快17%及0.45—0.48秒换挡；无测量日志或安全验证。 **[其他 AI 逆向 · 待验证]**
 - [绕开Home Assistant重建雷达监控：跋锋寒的Claude Code与ESP32方案](../cases/ojhmpz-claude-esp32-ld2410-ha-replacement.md) — 跋锋寒称Claude Code半天写出ESP-IDF 5.3固件与云端控制台，替代自家ESPHome／Home Assistant雷达监控路径；HTTP离线、MQTT与OTA均为自报，直接灯控仍是下一步。 **[其他 AI 逆向 · 进行中]**

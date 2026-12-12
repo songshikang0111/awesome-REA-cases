@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [FPT的微软漏洞研究：李大歌转述DeepSeek／GLM分析Office与ASP.NET Core](../cases/fpt-deepseek-glm-microsoft-source-binary-security-report.md) — 李大歌称FPT在Token Factory上用DeepSeek与GLM审源码和二进制，发现Office的一个RCE及ASP.NET Core两个漏洞；12月8日修复和致谢均为转述，没有CVE或公告核对。 **[其他 AI 逆向 · 待验证]**
+- [把Ghidra接给Antigravity：Jonny的无头／本地桥接idea](../cases/jonny-antigravity-ghidra-headless-bridge-idea.md) — Jonny建议让Antigravity配置Ghidra无头模式或本地桥接，用于无源码程序与旧插件分析；没有样本或执行记录，不把伪代码当原源码，也不保证整个Agent链路离线。 **[其他 AI 逆向 · 相关项目]**
 - [用REA重建Telegram：anon_x向bot提出编排与子Agent的idea](../cases/anonx-rea-telegram-clone-orchestration-idea.md) — anon_x请求bot用REA仓库做Telegram克隆，再接另一仓库的工作流编排与子Agent；只有任务设想，没有实现、协议兼容或交付证据。 **[REA · 待验证]**
 - [Gemini逆向辅助破甲脚本：资讯club报告自用，也承认仍有阻断](../cases/zixunclub-gemini-reversing-helper-script.md) — 资讯club分享自用Gemini破甲脚本，称逆向使用暂时无大碍，但特定场景仍阻断、持续修改；作为相关工具报告，不是模型通用能力或安全绕过验证。 **[其他 AI 逆向 · 相关项目]**
 - [先读工作簿再重建公式：Griffin Chase给Claude的Excel格式复建idea](../cases/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase建议Claude先审目标Excel各工作表，再要求可用公式的地方保留公式并加来源引用；是反推工作簿结构的建议，无交付或正确率证据。 **[其他 AI 逆向 · 待验证]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3718 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3728 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（694）
-- [硬件与设备互通](categories/hardware.md)（950）
-- [应用与客户端](categories/apps.md)（1490）
-- [算法与功能重建](categories/algorithms.md)（584）
+- [游戏与游戏保存](categories/games.md)（696）
+- [硬件与设备互通](categories/hardware.md)（952）
+- [应用与客户端](categories/apps.md)（1492）
+- [算法与功能重建](categories/algorithms.md)（588）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Stratos重建土星Sega Rally：Claude辅助逐函数移植，保留时序差异边界](cases/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium介绍Stratos v1.0.1；固定README确认danisandoval用Claude、Ghidra和BizHawk对照将SH-2逻辑移植到C++，报告60Hz原生Windows游戏，未独立运行。 **[其他 AI 逆向 · 待验证]**
+- [No Rest for the Wicked盾牌弹射与鞭子：Venompool解释AI辅助改动的边界](cases/venompool-wicked-ai-shield-whip-mod.md) — Venompool报告用AI修改Wicked的盾牌轨迹、敌间弹射及鞭子物理与元素效果，明确投掷动画、符文和攻击动画已有；未核代码或可玩结果，不称AI原创全部素材。 **[其他 AI 逆向 · 进行中]**
 - [SSX Tricky的GameCube反编译：The Noble Simian报告三天AI自动化与编译器选错的代价](cases/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian称GameCube版SSX Tricky已做三天AI自动反编译，初期选错CodeWarrior版本拖慢进度，几乎不用permuter匹配；未给完成比例或构建验证。 **[其他 AI 逆向 · 进行中]**
 - [SSX 3的GameCube反编译：The Noble Simian称上周完成，源码与匹配范围未公开核验](cases/ssx3-gamecube-ai-decompilation-report.md) — 在报告AI自动反编译SSX Tricky的同帖，The Noble Simian称上周完成GameCube版SSX 3反编译；未给SSX 3的模型分工、匹配率或构建记录。 **[其他 AI 逆向 · 待验证]**
 - [Atomic Bomberman进浏览器：Daniel Downes的反编译参考重建与Opus归因](cases/daniel-downes-atomic-bomberman-html5-claude-recreation.md) — 转述称Daniel Downes用Claude Opus 5.5重建1997年Atomic Bomberman；固定README描述按反编译逻辑重写HTML5版、十人WebRTC与隐藏战役，未运行或独立验证。 **[其他 AI 逆向 · 待验证]**
@@ -170,7 +172,7 @@
 - [只给交互直播画面也能重建？Darkside提出REA式MCP游戏复建idea](cases/darkside-streamed-game-ai-mcp-reconstruction-idea.md) — Darkside建议用AI从游戏流画面重建游戏，再用类似REA的MCP支持；作者承认可能消耗大量Token，没有实施。 **[REA · 待验证]**
 - [Astra指导Neon研究游戏：彳亍的未具名逆向比较自述](cases/chichu-astra-neon-unnamed-game-reversing-report.md) — 彳亍称让模型逆向一个游戏，Astra看出问题并指导做完；父帖是Neon使用评价，未给游戏、代码或检查。 **[其他 AI 逆向 · 待验证]**
 - [用Claude梳理Cyberpunk工具链：Tepri的室内空间与C++模拟Mod](cases/tepri-cyberpunk-red4ext-interior-simulation-mod.md) — Tepri说明redscript钩子、WolvenKit任务资源与RED4ext C++模拟，称AI帮助开放大部分室内空间；未披露Mod代码与性能测试。 **[其他 AI 逆向 · 进行中]**
-- [OpenMCM2：Claude辅助Rust重建Motocross Madness 2与免费替代素材](cases/openmcm2-rust-claude-motocross-madness2-recreation.md) — The Gaming Emporium介绍OpenMCM2 v0.8.3；固定README确认Claude Code参与、逐次与原作试骑比较及38条新赛道素材包，未构建或实测。 **[其他 AI 逆向 · 进行中]**
+- [OpenMCM2：Claude辅助Rust重建Motocross Madness 2与免费替代素材](cases/openmcm2-rust-claude-motocross-madness2-recreation.md) — OpenMCM2的旧固定README确认Claude Code参与与逐次试骑对照；12月12日转述进展至v0.9.10，新增初代素材导入与浏览器离线等描述，未核新版本代码或实测。 **[其他 AI 逆向 · 进行中]**
 - [Project Reclaimer：测试账号区分AI反编译辅助与人工开发测试](cases/project-reclaimer-ai-human-decompilation-report.md) — Project Reclaimer Test Account称AI大量辅助编码和反编译，但开发者仍做人工开发、测试与修整；旧背景帖将项目描述为Halo 3独立启动器。 **[其他 AI 逆向 · 待验证]**
 - [牧场物语去限时：DarkJDL建议AI反编译再放回SNES烧录卡](cases/darkjdl-harvest-moon-ai-remove-time-limit-idea.md) — 面对Harvest Moon限时带来的压力，DarkJDL提出AI反编译、去限时再编译并用SD2Snes玩的idea；没有补丁或实施。 **[其他 AI 逆向 · 待验证]**
 - [Fruit Ninja二进制到MCP：Kimi K3把实时挥砍移入auto_play的三局对照](cases/aoqu-agent-native-fruit-ninja-binary-mcp-play.md) — 研究文档报告Kimi K3用REA建MCP，三局均分304.7对看屏67.7；去除终局奖励为225对6，auto_play每秒多次读内存挥砍，非模型逐刀决策。 **[REA · 分析测试]**
@@ -723,6 +725,8 @@
 
 ### 硬件与设备互通
 
+- [Aurora Silicon Glass在M3 Pro跑Windows：AI与GPU驱动归因仍来自批评者](cases/aurora-silicon-glass-m3-windows-ai-attribution-report.md) — Dodge_bullets将MacBook Windows方案称为AI辅助hypervisor与逆向GPU驱动；父串定位Tony的Aurora Silicon Glass展示。未读代码或视频，不确认原生架构、驱动覆盖、稳定性或性能比较。 **[其他 AI 逆向 · 待验证]**
+- [DM-32替代固件idea：E. L. Dothan问能否让Gemini重写](cases/baofeng-dm32-gemini-replacement-firmware-idea.md) — E. L. Dothan在宝锋DM-32／DM-32UV固件安全讨论中提议让Gemini写替代固件；是具体设备idea，没有实现、协议恢复或漏洞复核。 **[其他 AI 逆向 · 待验证]**
 - [汽车odb接口与GPS：yuki回忆Codex辅助逆向](cases/codex-car-odb-gps-interface-report.md) — yuki称此前研究汽车odb接口时Codex能读到GPS坐标；没有车型、协议、命令或定位对照，保留为具体但未验证的作者回忆。 **[其他 AI 逆向 · 待验证]**
 - [BMW E46变速箱调校：Lucien称从Alpina固件逆向并适配原厂硬件](cases/lucien-bmw-e46-alpina-ai-transmission-tune.md) — Lucien称在20年车龄BMW E46上运行AI生成的变速箱调校，从罕见Alpina固件逆向混合适配，报告快17%及0.45—0.48秒换挡；无测量日志或安全验证。 **[其他 AI 逆向 · 待验证]**
 - [绕开Home Assistant重建雷达监控：跋锋寒的Claude Code与ESP32方案](cases/ojhmpz-claude-esp32-ld2410-ha-replacement.md) — 跋锋寒称Claude Code半天写出ESP-IDF 5.3固件与云端控制台，替代自家ESPHome／Home Assistant雷达监控路径；HTTP离线、MQTT与OTA均为自报，直接灯控仍是下一步。 **[其他 AI 逆向 · 进行中]**
@@ -1676,6 +1680,8 @@
 
 ### 应用与客户端
 
+- [FPT的微软漏洞研究：李大歌转述DeepSeek／GLM分析Office与ASP.NET Core](cases/fpt-deepseek-glm-microsoft-source-binary-security-report.md) — 李大歌称FPT在Token Factory上用DeepSeek与GLM审源码和二进制，发现Office的一个RCE及ASP.NET Core两个漏洞；12月8日修复和致谢均为转述，没有CVE或公告核对。 **[其他 AI 逆向 · 待验证]**
+- [把Ghidra接给Antigravity：Jonny的无头／本地桥接idea](cases/jonny-antigravity-ghidra-headless-bridge-idea.md) — Jonny建议让Antigravity配置Ghidra无头模式或本地桥接，用于无源码程序与旧插件分析；没有样本或执行记录，不把伪代码当原源码，也不保证整个Agent链路离线。 **[其他 AI 逆向 · 相关项目]**
 - [用REA重建Telegram：anon_x向bot提出编排与子Agent的idea](cases/anonx-rea-telegram-clone-orchestration-idea.md) — anon_x请求bot用REA仓库做Telegram克隆，再接另一仓库的工作流编排与子Agent；只有任务设想，没有实现、协议兼容或交付证据。 **[REA · 待验证]**
 - [Gemini逆向辅助破甲脚本：资讯club报告自用，也承认仍有阻断](cases/zixunclub-gemini-reversing-helper-script.md) — 资讯club分享自用Gemini破甲脚本，称逆向使用暂时无大碍，但特定场景仍阻断、持续修改；作为相关工具报告，不是模型通用能力或安全绕过验证。 **[其他 AI 逆向 · 相关项目]**
 - [先读工作簿再重建公式：Griffin Chase给Claude的Excel格式复建idea](cases/claude-excel-workbook-formula-reference-rebuild-idea.md) — Griffin Chase建议Claude先审目标Excel各工作表，再要求可用公式的地方保留公式并加来源引用；是反推工作簿结构的建议，无交付或正确率证据。 **[其他 AI 逆向 · 待验证]**
@@ -3169,6 +3175,10 @@
 
 ### 算法与功能重建
 
+- [从Lean代码反推奇点消解论证：莱纳德转述LLM撰写解释论文](cases/lean-resolution-singularities-llm-proof-explanation-report.md) — 莱纳德转述匿名约450万行Lean证明交Kollár与Bhatt后，大模型从代码生成论文；按形式代码到高层论证的理解重建收录，没有核验代码、论文或定理。 **[其他 AI 逆向 · 待验证]**
+- [兰亭序的永字：nicekate称Astra从静态法帖反推落笔与压力](cases/lanting-yong-gpt-astra-stroke-pressure-reconstruction.md) — nicekate报告GPT-6.3 Astra xhigh去朱印、分墨、拆五次落笔并重绘，永字墨区重合度89.19%；是图像到书写过程的作者测试，不证明真实历史笔顺或压力已恢复。 **[其他 AI 逆向 · 分析测试]**
+- [Claude Code演示片到可编辑代码：Jimala的Astra动效重建报告](cases/jimala-astra-claude-code-demo-video-rebuild.md) — Jimala称给GPT-6.3 Astra输入Anthropic的Claude Code演示视频，得到可编辑代码，并列左右对照；skill开源仍是预告，未核时序或源码。 **[其他 AI 逆向 · 待验证]**
+- [Pi没传原生音频：小墨称Astra读WAV字节算出440Hz纯音](cases/xiaomo-pi-astra-wav-byte-tone-analysis.md) — 小墨同学报告Pi把WAV当二进制文本传入，GPT-6.3 Astra仍算出440Hz纯音，但未能原生听音看视频；无文件或计算日志，不确认仅凭头部即可恢复频率。 **[其他 AI 逆向 · 分析测试]**
 - [50多个指标未必是独立信号：Kevin Rea报告AI复查ToS交易Study](cases/kevin-rea-tos-ai-indicator-dependency-review.md) — Kevin Rea称多年编写的ToS超买超卖Study用了50多个指标，AI使其发现几乎共用价格变量；是既有算法依赖审视，没有代码、模型或回测证明。 **[其他 AI 逆向 · 待验证]**
 - [X Agent Skill：11项Claude技能研究传播内容与钩子的工具转述](cases/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM列X Agent Skill为11项Claude技能，研究传播内容、钩子与分析；没有实际样本、运行结果或增长验收。 **[其他 AI 逆向 · 相关项目]**
 - [Social Media Skills：106项Agent技能中的竞品与传播模式逆向](cases/social-media-skills-106-competitor-reverse-research.md) — 社媒工具合集称Social Media Skills提供106项Agent技能，含受众研究、竞品分析与viral reverse-engineering；是项目介绍，未给研究输出或成效测试。 **[其他 AI 逆向 · 相关项目]**

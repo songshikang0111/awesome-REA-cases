@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从Lean代码反推奇点消解论证：莱纳德转述LLM撰写解释论文](../cases/lean-resolution-singularities-llm-proof-explanation-report.md) — 莱纳德转述匿名约450万行Lean证明交Kollár与Bhatt后，大模型从代码生成论文；按形式代码到高层论证的理解重建收录，没有核验代码、论文或定理。 **[其他 AI 逆向 · 待验证]**
+- [兰亭序的永字：nicekate称Astra从静态法帖反推落笔与压力](../cases/lanting-yong-gpt-astra-stroke-pressure-reconstruction.md) — nicekate报告GPT-6.3 Astra xhigh去朱印、分墨、拆五次落笔并重绘，永字墨区重合度89.19%；是图像到书写过程的作者测试，不证明真实历史笔顺或压力已恢复。 **[其他 AI 逆向 · 分析测试]**
+- [Claude Code演示片到可编辑代码：Jimala的Astra动效重建报告](../cases/jimala-astra-claude-code-demo-video-rebuild.md) — Jimala称给GPT-6.3 Astra输入Anthropic的Claude Code演示视频，得到可编辑代码，并列左右对照；skill开源仍是预告，未核时序或源码。 **[其他 AI 逆向 · 待验证]**
+- [Pi没传原生音频：小墨称Astra读WAV字节算出440Hz纯音](../cases/xiaomo-pi-astra-wav-byte-tone-analysis.md) — 小墨同学报告Pi把WAV当二进制文本传入，GPT-6.3 Astra仍算出440Hz纯音，但未能原生听音看视频；无文件或计算日志，不确认仅凭头部即可恢复频率。 **[其他 AI 逆向 · 分析测试]**
 - [50多个指标未必是独立信号：Kevin Rea报告AI复查ToS交易Study](../cases/kevin-rea-tos-ai-indicator-dependency-review.md) — Kevin Rea称多年编写的ToS超买超卖Study用了50多个指标，AI使其发现几乎共用价格变量；是既有算法依赖审视，没有代码、模型或回测证明。 **[其他 AI 逆向 · 待验证]**
 - [X Agent Skill：11项Claude技能研究传播内容与钩子的工具转述](../cases/x-agent-skill-viral-research-hooks-project.md) — EL KHOMSSI ABDERRAHIM列X Agent Skill为11项Claude技能，研究传播内容、钩子与分析；没有实际样本、运行结果或增长验收。 **[其他 AI 逆向 · 相关项目]**
 - [Social Media Skills：106项Agent技能中的竞品与传播模式逆向](../cases/social-media-skills-106-competitor-reverse-research.md) — 社媒工具合集称Social Media Skills提供106项Agent技能，含受众研究、竞品分析与viral reverse-engineering；是项目介绍，未给研究输出或成效测试。 **[其他 AI 逆向 · 相关项目]**
