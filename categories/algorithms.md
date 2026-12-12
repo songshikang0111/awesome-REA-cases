@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从Opus级宣传片拆分镜：XiXi的Antigravity与Flow复刻工作流](../cases/antigravity-neon-flow-opus-promo-recreation.md) — XiXi称用Antigravity分析官方参考片，再以Neon、Flow和Nano Banana 3找素材、生图并合成；承认幻觉与审美仍需详细人工提示，未核成片。 **[其他 AI 逆向 · 待验证]**
+- [把fern的3D纪录片风格重做：F*ck Scales的Claude相关自述](../cases/fern-3d-documentary-style-claude-recreation-report.md) — 作者称逆向fern的3D纪录片风格并分享材料和视频，生成费为零但另付Claude订阅；没有观看视频、读材料或核验效果，作者的误报解释也未验证。 **[其他 AI 逆向 · 待验证]**
+- [一个提示词重做Kurzgesagt风格：F*ck Scales在新帖回顾旧尝试](../cases/kurzgesagt-one-prompt-style-recreation-recollection.md) — 在介绍fern项目时，作者回忆约一个月前用一个提示词做Kurzgesagt风格；未取得旧帖、提示和结果，不把夸张传播用语当真实热度或替代原频道。 **[其他 AI 逆向 · 待验证]**
+- [把自己的技术复盘拆成Skill：Noma的X长文写法重建](../cases/x-technical-writing-style-reconstruction-skill.md) — Noma将16坑复盘的表达规则整理成x-human-tech-article，供Claude Code等使用；明确短句、术语解释、归因与排版，也称缺素材先问而非补造，未核代码。 **[其他 AI 逆向 · 相关项目]**
 - [从Lean代码反推奇点消解论证：莱纳德转述LLM撰写解释论文](../cases/lean-resolution-singularities-llm-proof-explanation-report.md) — 莱纳德转述匿名约450万行Lean证明交Kollár与Bhatt后，大模型从代码生成论文；按形式代码到高层论证的理解重建收录，没有核验代码、论文或定理。 **[其他 AI 逆向 · 待验证]**
 - [兰亭序的永字：nicekate称Astra从静态法帖反推落笔与压力](../cases/lanting-yong-gpt-astra-stroke-pressure-reconstruction.md) — nicekate报告GPT-6.3 Astra xhigh去朱印、分墨、拆五次落笔并重绘，永字墨区重合度89.19%；是图像到书写过程的作者测试，不证明真实历史笔顺或压力已恢复。 **[其他 AI 逆向 · 分析测试]**
 - [Claude Code演示片到可编辑代码：Jimala的Astra动效重建报告](../cases/jimala-astra-claude-code-demo-video-rebuild.md) — Jimala称给GPT-6.3 Astra输入Anthropic的Claude Code演示视频，得到可编辑代码，并列左右对照；skill开源仍是预告，未核时序或源码。 **[其他 AI 逆向 · 待验证]**
@@ -552,7 +556,7 @@
 - [SoftProtect：从REA放弃自测，到本地源码泄漏与未开VM的重测纠错](../cases/softprotect-ai-adversarial-rea-test.md) — TokenRebate新增两轮用户演示：REA先循Debug路径读到本地源码，删源码后仍部分还原，但未启用VM；不能据此宣称保护通破或已证明VM有效。 **[REA · 分析测试]**
 - [二进制库：先分析原实现，再写替代代码](../cases/binary-library-rewrite.md) — 分析二进制库并重写；库名和评测细节未公开。 **[REA]**
 - [DownUnderCTF：从校验程序中找出正确输入](../cases/masked-squares-ctf.md) — 恢复校验约束，用 Z3 求出被原程序接受的输入。 **[REA]**
-- [Aegis：还原验证器 App 的一次性验证码计算](../cases/aegis-totp.md) — 从验证器 APK 提取验证码逻辑并做多实现对照。 **[REA]**
+- [Aegis：验证码逻辑对照，以及Muse沙箱拆包的独立报告](../cases/aegis-totp.md) — 原REA记录报告133组TOTP输入的三实现一致；12月12日Jegan实验室另称Muse在隔离环境拆Aegis：Apktool 15.4秒、JADX 76.1秒、3075个Java文件。两次工作不混同，未独立重跑。 **[REA · 分析测试]**
 - [Windows 计算器：还原百分号在不同运算中的规则](../cases/windows-calculator-percent.md) — 分析已安装计算器 DLL，解释并重建加法与乘法的百分号行为。 **[REA]**
 - [自制 JS / .NET 样本：对照有无 REA 的函数重建](../cases/codex-rea-controlled-samples.md) — 同模型六次运行、360 用例验收，研究 REA 的线索价值而非宣称提速。 **[REA · 分析测试]**
 - [DLSS：重实现计算着色器以在 AMD 显卡运行的报告](../cases/dlss-amd-compute-report.md) — 讨论明确提出 AI 辅助重实现 DLSS，具体开发归属仍待核验。 **[未确认使用 REA · 待验证]**

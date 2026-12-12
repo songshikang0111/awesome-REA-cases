@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [免费VPN扩展里找代理节点：一则AI辅助分析idea](../cases/ai-free-vpn-browser-extension-node-analysis-idea.md) — 作者提出用AI分析免费VPN浏览器扩展提取SOCKS5／HTTP代理节点；没有指定扩展、脚本或结果，仅作方法idea，不发布节点或凭据。 **[其他 AI 逆向 · 相关项目]**
+- [Muse-Canvas：用逆向接口组织多模态节点的非官方画布](../cases/muse-canvas-reversed-interface-agent-workbench.md) — 推荐者介绍Muse-Canvas把文本、图片、视频和音频做成节点，由Agent协助分镜流程；称MIT开源且依赖逆向接口，未核代码或AI参与逆向的方法。 **[未确认使用 REA · 相关项目]**
+- [Astra在公开Chrome漏洞上的评测：系统卡数字的未核转述](../cases/astra-63-chrome-public-vulnerability-evaluation-report.md) — 一则日报称Astra 6.3在近期公开Chrome漏洞测试的任意代码执行率由6.2的60%升到90%；未取得系统卡、样本和环境，不代表发现新漏洞或任意Chrome可利用。 **[其他 AI 逆向 · 待验证]**
 - [FPT的微软漏洞研究：李大歌转述DeepSeek／GLM分析Office与ASP.NET Core](../cases/fpt-deepseek-glm-microsoft-source-binary-security-report.md) — 李大歌称FPT在Token Factory上用DeepSeek与GLM审源码和二进制，发现Office的一个RCE及ASP.NET Core两个漏洞；12月8日修复和致谢均为转述，没有CVE或公告核对。 **[其他 AI 逆向 · 待验证]**
 - [把Ghidra接给Antigravity：Jonny的无头／本地桥接idea](../cases/jonny-antigravity-ghidra-headless-bridge-idea.md) — Jonny建议让Antigravity配置Ghidra无头模式或本地桥接，用于无源码程序与旧插件分析；没有样本或执行记录，不把伪代码当原源码，也不保证整个Agent链路离线。 **[其他 AI 逆向 · 相关项目]**
 - [用REA重建Telegram：anon_x向bot提出编排与子Agent的idea](../cases/anonx-rea-telegram-clone-orchestration-idea.md) — anon_x请求bot用REA仓库做Telegram克隆，再接另一仓库的工作流编排与子Agent；只有任务设想，没有实现、协议兼容或交付证据。 **[REA · 待验证]**

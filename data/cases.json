@@ -1,5 +1,181 @@
 [
   {
+    "id":"yedu-codex-simplified-muse-charm-report",
+    "title":"简易Muse Charm：野渡AI称购买固件后用Codex制作",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"yedu野渡AI称花200元买固件、用Codex做简易Muse Charm；只保留具名产品功能替代自述，没有芯片、具体功能或兼容性证据。",
+    "description":"2026年12月12日16:03:43（北京时间），yedu野渡AI（@Tanp9jo）称花200元买了一个固件，并用Codex做了简易版Muse Charm。Muse Charm在这里是作者给出的随身AI设备参照，收录的是明确产品导向的简化重建报告，不是已经证实分析原版协议或完整复制功能。\n\n补取原帖与作者串确认署名和文字，返回照片但本合集未分析。没有板卡、芯片、固件来源、程序、按钮或语音功能清单、Codex版本、修改步骤或测试记录；200元只指作者购买固件的支出，不是整机成本。不能继承其他Muse钥匙扣项目的Mac连接、SSH或语音能力。基线另有Jackson在原设备安装Claude Code的尝试和未署名的Claude自制钥匙扣报告；没有证据把本帖认作其中任一项目的后续，按本作者的独立报告保留，项目关系仍未核实。没有下载固件、连接硬件或独立复现，REA未说明。",
+    "sources":[{"label":"野渡AI的Codex简易Muse Charm报告，2026-12-12 16:03:43北京时间","url":"https://x.com/i/status/2131661259171115322"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存快照1赞、29浏览、0转发、0回复；200元为作者自报固件购买价，非完整物料成本。"],
+    "en":{
+      "title":"A simplified Muse Charm: yedu credits Codex after buying firmware",
+      "summary":"yedu says they bought firmware for CNY 200 and made a simplified Muse Charm with Codex. Retained as a named-product alternative report, without chip, feature or compatibility evidence.",
+      "description":"At 16:03:43 Beijing time on December 12, 2026, yedu 野渡 AI (@Tanp9jo) says they bought firmware for CNY 200 and used Codex to make a simplified Muse Charm. Muse Charm is the author's reference for a portable AI device. This is a product-directed rebuilding report, not established analysis of the original protocol or a complete feature clone.\n\nRetrieval of the original and author thread confirms attribution and wording; a photograph was returned but not analyzed here. No board, chip, firmware provenance, program, button or voice feature list, Codex revision, modification steps or test record is supplied. CNY 200 is only the reported firmware purchase, not the whole device cost. Features such as Mac connectivity, SSH and voice use from other Muse keychain projects cannot be inherited. The baseline separately covers Jackson's attempt to install Claude Code on original hardware and an unattributed Claude DIY keychain report. Nothing establishes this as a continuation of either; retained as this author's separate report, with project relationships still unverified. No firmware was downloaded, hardware connected or result independently reproduced. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 1 like, 29 views, 0 reposts, 0 replies. CNY 200 is the author's firmware purchase price, not a complete bill of materials."],
+      "source_labels":["yedu's Codex-assisted simplified Muse Charm report, December 12, 2026 at 16:03:43 Beijing time"]
+    }
+  },
+  {
+    "id":"antigravity-neon-flow-opus-promo-recreation",
+    "title":"从Opus级宣传片拆分镜：XiXi的Antigravity与Flow复刻工作流",
+    "category":"algorithms", "rea":"other-ai", "status":"unverified",
+    "summary":"XiXi称用Antigravity分析官方参考片，再以Neon、Flow和Nano Banana 3找素材、生图并合成；承认幻觉与审美仍需详细人工提示，未核成片。",
+    "description":"2026年12月12日16:43:06（北京时间），XiXi（@Xi_Xih6）称复刻了抖音上流传的Opus级片头宣传片。作者把所称官方原片交给Antigravity拆分镜节奏、转场和动效，再让Agent按分镜找素材，通过内置浏览器操作Google Flow调用Nano Banana 3生图，最后合成音频输出成片。目标是把已有宣传片的视觉结构转成可自动重做的制作流程，不是恢复软件源码。\n\n作者说没有手工切帧、Flow链路生图免费，但同时承认Neon在长任务中会偏离目标，需要强约束；它只容易看懂时长和基础结构，版式与视觉张力仍需人写细致审美提示。零手动切帧不等于无人指导，免费生图不等于整个流程零成本，也不保证服务长期免费或自动化不触发风控。\n\n补取确认署名与视频附件信息，未观看原片或结果、读取脚本、提示、工程和时间日志，原参考片的确切标题与版本未给出。未核对逐镜头相似度、素材授权或音频来源，未操作Flow或执行工具。按作者报告保留，REA未说明。",
+    "sources":[{"label":"XiXi的参考片视觉拆解与自动复刻报告，2026-12-12 16:43:06北京时间","url":"https://x.com/i/status/2131671172546810317"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存0赞、97浏览、0转发、0回复；免费生图为作者当时的服务体验，非完整成本核算。"],
+    "en":{
+      "title":"Breaking down an Opus-style promo: XiXi's Antigravity and Flow recreation workflow",
+      "summary":"XiXi reports analyzing an official reference with Antigravity, then using Neon, Flow and Nano Banana 3 to find assets, generate images and assemble video. Hallucinations and detailed human aesthetic prompting remain limitations; the film was not checked.",
+      "description":"At 16:43:06 Beijing time on December 12, 2026, XiXi (@Xi_Xih6) reports recreating an Opus-level promotional intro circulating on Douyin. The author feeds what they call the official original to Antigravity to extract shot timing, transitions and effects. An agent then finds assets from that breakdown, operates Google Flow through the built-in browser to call Nano Banana 3 for images, and assembles audio into a finished film. The goal is turning an existing promo's visual structure into an automated production workflow, not recovering software source.\n\nThe author claims no manual frame cutting and free image generation through Flow, but also says Neon drifts during long tasks and needs strong constraints. It readily understands timing and basic structure, while layout and visual tension still require detailed human aesthetic prompts. No manual cutting does not mean no human direction. Free images do not establish a zero-cost workflow, continued free service or automation without account-risk controls.\n\nRetrieval confirms attribution and video attachment information. Neither the reference nor output was watched, and scripts, prompts, project files and timing logs were not read. The exact reference title and revision are unspecified. Shot similarity, asset permissions and audio provenance were not checked; Flow and the tools were not operated. Retained as an author report. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 0 likes, 97 views, 0 reposts, 0 replies. Free image generation is the author's service experience at the time, not complete cost accounting."],
+      "source_labels":["XiXi reports reference-film visual analysis and automated recreation, December 12, 2026 at 16:43:06 Beijing time"]
+    }
+  },
+  {
+    "id":"pwnring-ai-ble-ring-reversing-lab",
+    "title":"PwnRing：Zachary围绕三枚BLE戒指搭AI辅助固件研究台",
+    "category":"hardware", "rea":"other-ai", "status":"in-progress",
+    "summary":"Zachary称购买三枚廉价蓝牙戒指，组合AI固件分析、UART调试、脚本供电与定制固件；没有公开的型号、代码或刷写验证。",
+    "description":"2026年12月12日16:54:17（北京时间），Zachary（@zmitev01）介绍PwnRing：他买了三枚便宜的BLE智能戒指，并围绕它们搭自动化逆向实验室。BLE是低功耗蓝牙；帖子把AI辅助固件分析、UART串口调试、脚本控制供电和定制固件列为这套研究台的组成部分。具体用途是理解并改变已有戒指固件，不是仅用AI生成一个全新戒指外观。\n\n补取原帖确认作者与照片附件，没有戒指型号、芯片、固件版本、AI模型、调试记录、修改功能或真机刷写结果。三枚是购买数量，不是三个已完成兼容项目；定制固件被列出不证明全部健康数据、蓝牙协议或电池管理已恢复。公开仓库名称搜索只返回一个HID用途的同名项目，未建立作者关系，因此不借其代码补齐本帖。没有下载或执行目标代码、接硬件或测试供电。阶段按进行中研究保留，REA未说明。",
+    "sources":[{"label":"Zachary介绍PwnRing戒指逆向实验室，2026-12-12 16:54:17北京时间","url":"https://x.com/i/status/2131673984420778125"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存1赞、27浏览、0转发、1回复；未给型号与可复现分析输出。"],
+    "en":{
+      "title":"PwnRing: Zachary builds an AI-assisted firmware lab around three BLE rings",
+      "summary":"Zachary reports buying three cheap Bluetooth rings and combining AI firmware analysis, UART debugging, scripted power control and custom firmware. Models, code and flashing validation are unavailable.",
+      "description":"At 16:54:17 Beijing time on December 12, 2026, Zachary (@zmitev01) introduces PwnRing: an automated reverse-engineering lab built around three inexpensive BLE smart rings. BLE means Bluetooth Low Energy. The post lists AI-assisted firmware analysis, UART serial debugging, scripted power control and custom firmware as components. Its concrete purpose is understanding and changing existing ring firmware, not merely generating a new ring's appearance with AI.\n\nRetrieval confirms the author and photograph attachment, without ring models, chips, firmware revisions, AI model, debugging logs, changed features or hardware flashing results. Three is the purchase count, not three completed compatibility projects. Listing custom firmware does not establish recovery of all health data, Bluetooth protocols or battery management. A public repository-name search returned only a same-name HID project without an established author relationship, so its code is not used to fill the gaps. No target code was downloaded or executed, hardware connected or power control tested. Retained as in-progress research. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 1 like, 27 views, 0 reposts, 1 reply. No device model or reproducible analysis output was supplied."],
+      "source_labels":["Zachary introduces the PwnRing ring-reversing lab, December 12, 2026 at 16:54:17 Beijing time"]
+    }
+  },
+  {
+    "id":"robot-mower-ai-firmware-android-lidar-report",
+    "title":"草还没割，先采LiDAR：Zachary的割草机固件与Android客户端研究",
+    "category":"hardware", "rea":"other-ai", "status":"in-progress",
+    "summary":"Zachary称用AI逆向割草机器人固件、写Android应用并记录830万LiDAR点；未给品牌与数据，不能推断已能自主割草。",
+    "description":"2026年12月12日16:56:00（北京时间），Zachary（@zmitev01）说买割草机器人本为割草，却在AI帮助下转向逆向固件、自建Android应用，并记录了830万LiDAR点。LiDAR是激光测距／扫描；这些点是作者报告的数据采集量，不是地图精度、导航成功率或覆盖面积。作者以草还在收尾，不能写成已完成实际割草。\n\n补取原帖确认署名和照片附件，没有设备品牌、固件、AI模型、客户端源码、协议字段、点云文件或测试日志。没有证据把本案与基线Gardena电机研究合并，也不能把固件研究与自建应用扩展成绕过所有云依赖或安全限制。与同作者的PwnRing不同，这是割草机器人及其数据接口的独立目标。未看照片内容、下载固件、运行应用或连接设备，保留进行中自述，REA未说明。",
+    "sources":[{"label":"Zachary报告割草机固件、Android应用与LiDAR采集，2026-12-12 16:56:00北京时间","url":"https://x.com/i/status/2131674418518856080"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存0赞、14浏览、0转发、1回复；830万点为作者自述，未取得点云与采集环境。"],
+    "en":{
+      "title":"The grass is still there: Zachary's mower firmware, Android client and LiDAR research",
+      "summary":"Zachary reports AI-assisted mower firmware reversing, a custom Android app and 8.3 million LiDAR points. Brand and data are unavailable; autonomous mowing is not established.",
+      "description":"At 16:56:00 Beijing time on December 12, 2026, Zachary (@zmitev01) says a robot mower bought to cut grass instead led to AI-assisted firmware reversing, a custom Android application and 8.3 million recorded LiDAR points. LiDAR is laser ranging/scanning. The number is a reported data volume, not map accuracy, navigation success or covered area. The author ends by saying the grass is still there, so this is not reported as completed mowing.\n\nRetrieval confirms attribution and a photograph attachment, without device brand, firmware, AI model, client source, protocol fields, point-cloud files or test logs. Nothing establishes a connection with the baseline Gardena motor research. Firmware work and a custom app do not prove elimination of all cloud dependencies or security restrictions. Unlike the same author's PwnRing, this is a separate target involving a mower and its data interfaces. The photograph's contents were not examined, firmware not downloaded, the app not run and hardware not connected. Retained as an in-progress author account. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 0 likes, 14 views, 0 reposts, 1 reply. The 8.3 million points are self-reported; point clouds and capture environment were not obtained."],
+      "source_labels":["Zachary reports mower firmware, an Android app and LiDAR capture, December 12, 2026 at 16:56:00 Beijing time"]
+    }
+  },
+  {
+    "id":"ai-free-vpn-browser-extension-node-analysis-idea",
+    "title":"免费VPN扩展里找代理节点：一则AI辅助分析idea",
+    "category":"apps", "rea":"other-ai", "status":"related-project",
+    "summary":"作者提出用AI分析免费VPN浏览器扩展提取SOCKS5／HTTP代理节点；没有指定扩展、脚本或结果，仅作方法idea，不发布节点或凭据。",
+    "description":"2026年12月12日18:34:13（北京时间），候选作者提出对免费的VPN浏览器扩展做AI辅助逆向，称其底层多为机房IP的SOCKS5或HTTP代理，分析后可提取一些免费节点。具体目标是理解扩展如何连接代理并发现端点，不是研究VPN密码算法或证明网络匿名性。按具体对象类别与用途的方法idea收录。\n\n封存未给作者署名、扩展名、浏览器、版本、模型、源码、流量、解析步骤或节点验证，措辞也未明确哪次实际分析已完成。不能断言任意扩展都能提取、节点公开授权可用、长期免费或通信安全。没有读取浏览器凭据、下载扩展、访问节点或执行代码；本条不提供地址、访问凭据或绕过服务限制的方法。REA未说明。",
+    "sources":[{"label":"AI分析免费VPN浏览器扩展的建议，2026-12-12 18:34:13北京时间","url":"https://x.com/i/status/2131699135296545125"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存1赞、87浏览、0转发、0回复；没有命名目标或实测节点。"],
+    "en":{
+      "title":"Finding proxy endpoints in free VPN extensions: an AI-assisted analysis idea",
+      "summary":"An author proposes using AI to inspect free VPN browser extensions for SOCKS5/HTTP proxy endpoints. No extension, script or result is supplied; this is a method idea, without published endpoints or credentials.",
+      "description":"At 18:34:13 Beijing time on December 12, 2026, a candidate author proposes AI-assisted reversing of free VPN browser extensions, saying their backends often use datacenter-IP SOCKS5 or HTTP proxies and analysis can extract some free endpoints. The concrete aim is understanding extension proxy connections and discovering endpoints, not analyzing VPN cryptography or establishing anonymity. Included as a method idea with a defined class of objects and purpose.\n\nThe sealed material supplies no author attribution, extension name, browser, revision, model, source, traffic, parsing steps or endpoint validation. Its wording does not identify a completed analysis. It cannot establish extraction from arbitrary extensions, public permission to use endpoints, continued free service or secure communications. Browser credentials were not read, extensions not downloaded, endpoints not accessed and code not executed. No addresses, credentials or service-restriction bypass instructions are provided. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 1 like, 87 views, 0 reposts, 0 replies. No named target or tested endpoint."],
+      "source_labels":["Suggestion to analyze free VPN browser extensions with AI, December 12, 2026 at 18:34:13 Beijing time"]
+    }
+  },
+  {
+    "id":"ai-eink-calendar-chip-firmware-identification-report",
+    "title":"不知芯片的墨水屏日历：chanlee称AI几秒识别固件与硬件",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"chanlee称卖家未告知墨水屏日历的固件与芯片，自己让AI探查后几秒找到；未给识别值与方法，不把后续预告写成改机成功。",
+    "description":"2026年12月12日18:38:16（北京时间），chanlee（@canlee886）说买了一台墨水屏日历，卖家未告知固件和芯片，外观相似令此前查找困难。作者称有经验后直接让AI探查，几秒就挖掘出来，并预告后续故事。按已有设备的硬件／固件识别初筛报告保留，其问题是给黑盒设备找到研究入口。\n\n补取原帖确认作者与照片附件，但没有文字列出的芯片型号、固件名称、版本、探查命令、AI模型、接口或正确性对照，也未分析照片。几秒是作者口述而非计时日志；预告后续不证明已经刷写、自定义日历、控制设备或解除云依赖。没有连接设备、读取固件或执行代码，REA未说明，身份识别结果仍待核验。",
+    "sources":[{"label":"chanlee报告AI探查墨水屏日历芯片与固件，2026-12-12 18:38:16北京时间","url":"https://x.com/i/status/2131700153568707054"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存0赞、17浏览、0转发、0回复；没有具体识别值或测时记录。"],
+    "en":{
+      "title":"An unidentified e-ink calendar: chanlee says AI found its chip and firmware in seconds",
+      "summary":"chanlee says an e-ink calendar's seller withheld chip and firmware details, which AI then found in seconds. Identified values and methods are absent; a promised follow-up is not a successful modification.",
+      "description":"At 18:38:16 Beijing time on December 12, 2026, chanlee (@canlee886) says an e-ink calendar came without seller information about its firmware and chip, and similar-looking devices frustrated earlier searches. With more experience, the author says they asked AI to investigate and found the details within seconds, teasing a follow-up. Retained as hardware/firmware identification triage on an existing device: finding an entry point into a black box.\n\nRetrieval confirms attribution and a photograph attachment, but the text does not list chip model, firmware name, revision, probing commands, AI model, interface or correctness comparison. The photograph was not analyzed. Seconds is an oral-style claim rather than a timing log. A follow-up teaser does not establish flashing, a custom calendar, device control or removal of cloud dependence. No device was connected, firmware read or code executed. REA use is unspecified; identification results remain unverified.",
+      "metadata":["Sealed snapshot: 0 likes, 17 views, 0 reposts, 0 replies. No identified values or timing record."],
+      "source_labels":["chanlee reports AI identification of an e-ink calendar's chip and firmware, December 12, 2026 at 18:38:16 Beijing time"]
+    }
+  },
+  {
+    "id":"fern-3d-documentary-style-claude-recreation-report",
+    "title":"把fern的3D纪录片风格重做：F*ck Scales的Claude相关自述",
+    "category":"algorithms", "rea":"other-ai", "status":"unverified",
+    "summary":"作者称逆向fern的3D纪录片风格并分享材料和视频，生成费为零但另付Claude订阅；没有观看视频、读材料或核验效果，作者的误报解释也未验证。",
+    "description":"2026年12月12日18:45:09（北京时间），F*ck Scales（@fuckscales）称这次逆向了fern的3D纪录片风格，分享免费材料和视频，并说AI生成没有花钱，但Claude订阅除外。目标是把既有频道的视觉风格变成可重做的制作方案，不是恢复频道源码或获得其素材授权。帖子另回顾Kurzgesagt单提示词尝试，作为独立视觉目标另立记录。\n\n补取确认署名和视频／照片附件，未观看成片或读取短链材料，没有提示词、建模管线、镜头对照、代码或质量评估。帖子称fern有570万以上订阅、7.8亿以上浏览，那是参考频道规模的作者说法，不是本项目传播量，也未独立核对。零生成费不含Claude订阅，不能写成零总成本。\n\n补读作者串中19:49:01的回复：面对他人问号及图片，作者称新文件会触发检测、是误报而非恶意软件。本合集未分析图片、下载文件或检查安全性，作者否认不是无恶意证明；不建议把免费材料直接执行。回复仅为补充证据，不是另一个候选。未运行模型或复现风格，REA未说明。",
+    "sources":[{"label":"作者报告fern风格重建与Claude订阅成本边界，2026-12-12 18:45:09北京时间","url":"https://x.com/i/status/2131701884465668188"},{"label":"补充作者回复：称文件检测为误报，未获本合集核验，2026-12-12 19:49:01北京时间","url":"https://x.com/i/status/2131717957357359356"}],
+    "snapshot_date":"2026-12-12", "metadata":["候选封存16赞、1598浏览、1转发、4回复；频道规模与生成费用均为作者说法，未核文件安全性。"],
+    "en":{
+      "title":"Recreating fern's 3D documentary style: F*ck Scales' Claude-related report",
+      "summary":"An author reports reversing fern's documentary style and sharing material and video, with no generation charges except a Claude subscription. Video, materials and quality were not checked; a false-positive explanation is also unverified.",
+      "description":"At 18:45:09 Beijing time on December 12, 2026, F*ck Scales (@fuckscales) says they reverse-engineered fern's 3D documentary style, sharing free materials and a video. They claim no AI-generation spending except a Claude subscription. The target is a reproducible production approach to an existing channel's visual style, not recovery of its source or permission to use its assets. A recalled single-prompt Kurzgesagt attempt is recorded separately as a distinct visual target.\n\nRetrieval confirms attribution and video/photo attachments. The film was not watched and the short-linked materials not read. There are no prompts, modeling pipeline, shot comparisons, code or quality evaluation. Claimed fern totals of 5.7 million-plus subscribers and 780 million-plus views describe the reference channel, not this project's reach, and were not independently checked. Zero generation charges exclude the Claude subscription and do not mean zero total cost.\n\nSupplementary thread reading finds a 19:49:01 reply: responding to another user's question marks and image, the author says new files trigger detection and this is a false positive, not malware. The image was not analyzed, files not downloaded and safety not checked here. An author's denial does not establish harmlessness; free materials should not be treated as safe to execute. The reply is supporting evidence, not another candidate. No model was run or style reproduced. REA use is unspecified.",
+      "metadata":["Sealed candidate: 16 likes, 1,598 views, 1 repost, 4 replies. Channel scale and generation costs are author claims; file safety was not checked."],
+      "source_labels":["Author reports fern-style recreation and the Claude-subscription cost caveat, December 12, 2026 at 18:45:09 Beijing time","Supplementary author reply calls file detection a false positive; unverified here, December 12, 2026 at 19:49:01 Beijing time"]
+    }
+  },
+  {
+    "id":"kurzgesagt-one-prompt-style-recreation-recollection",
+    "title":"一个提示词重做Kurzgesagt风格：F*ck Scales在新帖回顾旧尝试",
+    "category":"algorithms", "rea":"other-ai", "status":"unverified",
+    "summary":"在介绍fern项目时，作者回忆约一个月前用一个提示词做Kurzgesagt风格；未取得旧帖、提示和结果，不把夸张传播用语当真实热度或替代原频道。",
+    "description":"2026年12月12日18:45:09（北京时间），F*ck Scales（@fuckscales）在新fern项目帖中回忆，一个月前曾用一个提示词做Kurzgesagt风格并被很多X用户传播。Kurzgesagt是这段回顾中独立于fern的视觉表达参照；按作者对既有风格的AI重建尝试自述保留，不与fern的3D纪录片目标合并。\n\n时间只有约一个月前，不能倒推出某一确切发布日期。没有取得旧帖、提示词、原视频、生成工具、工程或效果对照；Claude订阅与零生成费明确描述本次fern视频，不能自动移给旧项目。所谓kill和半个X的宣传不表示频道被替代，也不构成用户数、浏览量或商业效果。只确认作者在当前帖子中的回顾，不声称独立核验了旧尝试。未运行模型或读取材料，REA未说明。",
+    "sources":[{"label":"作者在fern新帖回顾Kurzgesagt单提示词尝试，2026-12-12 18:45:09北京时间；旧尝试仅称约一个月前","url":"https://x.com/i/status/2131701884465668188"}],
+    "snapshot_date":"2026-12-12", "metadata":["当前来源封存16赞、1598浏览、1转发、4回复；不是旧项目的传播快照，旧项目模型与日期未定。"],
+    "en":{
+      "title":"A one-prompt Kurzgesagt-style recreation: F*ck Scales recalls an earlier attempt",
+      "summary":"While introducing fern work, the author recalls a one-prompt Kurzgesagt-style attempt about a month earlier. The old post, prompt and output are unavailable; promotional reach language does not establish audience or replacement of the channel.",
+      "description":"At 18:45:09 Beijing time on December 12, 2026, F*ck Scales (@fuckscales) recalls, in a new fern-project post, making a one-prompt Kurzgesagt-style work about a month earlier and seeing many X users share it. Kurzgesagt is a separate visual-expression reference from fern. Retained as an author account of an AI attempt to reconstruct an existing style, not merged with the fern 3D-documentary target.\n\nAbout a month earlier does not establish an exact publication date. The old post, prompt, original video, generation tool, project and quality comparison were not obtained. The Claude subscription and zero-generation-charge statement explicitly describe the new fern video and cannot be transferred to the old attempt. Promotional words about killing a channel or half of X do not establish replacement, user counts, views or business impact. Only the current recollection is confirmed, not the earlier attempt independently. No model was run or materials read. REA use is unspecified.",
+      "metadata":["Current-source sealed snapshot: 16 likes, 1,598 views, 1 repost, 4 replies. Not an engagement snapshot of the old project; its model and date are unspecified."],
+      "source_labels":["Author recalls a one-prompt Kurzgesagt attempt in a new fern post, December 12, 2026 at 18:45:09 Beijing time; earlier work dated only about a month before"]
+    }
+  },
+  {
+    "id":"x-technical-writing-style-reconstruction-skill",
+    "title":"把自己的技术复盘拆成Skill：Noma的X长文写法重建",
+    "category":"algorithms", "rea":"other-ai", "status":"related-project",
+    "summary":"Noma将16坑复盘的表达规则整理成x-human-tech-article，供Claude Code等使用；明确短句、术语解释、归因与排版，也称缺素材先问而非补造，未核代码。",
+    "description":"2026年12月12日19:19:27（北京时间），Noma（@noma7606）说朋友读过其16坑技术复盘后询问Skill，他于是把自己的写法逆向拆成开源技能。规则包括禁公文套话、短句换行、术语配通俗解释、先给归因地图再按四段式写真实踩坑，以及避开X平台的.md链接和表格排版问题。目标是把已有文章的表达模式转成Claude Code、Cursor和Antigravity可用的写作约束，不是软件反编译。\n\n补读作者串，19:19:28的安装回复给本地技能名x-human-tech-article；19:49:13称加入术语必须有具体场景，19:49:45解释缺截图、报错或修复细节会追问或留占位，并准备细化日志和改动追问；19:58:27称技能已更新。这些是作者对规则与更新的报告，未读取仓库或验证实际执行效果，不能宣称始终不编造。回复为补充来源，不作新增候选。未安装技能、执行克隆命令或生成文章，REA未说明。",
+    "sources":[{"label":"Noma介绍从自身复盘拆出的写作Skill，2026-12-12 19:19:27北京时间","url":"https://x.com/i/status/2131710517651661239"},{"label":"补充安装回复，确认x-human-tech-article名称，2026-12-12 19:19:28北京时间","url":"https://x.com/i/status/2131710521221239199"},{"label":"补充作者说明缺少证据时先追问，2026-12-12 19:49:45北京时间","url":"https://x.com/i/status/2131718143089517020"},{"label":"补充术语场景规则回复，2026-12-12 19:49:13北京时间","url":"https://x.com/i/status/2131718009119244296"},{"label":"补充作者称已更新技能，2026-12-12 19:58:27北京时间","url":"https://x.com/i/status/2131720332495257959"}],
+    "snapshot_date":"2026-12-12", "metadata":["候选封存3赞、40浏览、0转发、4回复；规则与开源状态为作者报告，未检查仓库内容。"],
+    "en":{
+      "title":"Turning a personal technical retrospective into a skill: Noma's X writing-style reconstruction",
+      "summary":"Noma turns a 16-pitfall retrospective's writing rules into x-human-tech-article for Claude Code and other agents: short sentences, explained terms, attribution and formatting. Missing material should prompt questions, not invention; code was not checked.",
+      "description":"At 19:19:27 Beijing time on December 12, 2026, Noma (@noma7606) says a friend asked about a skill after reading a personal 16-pitfall technical retrospective, prompting the author to reverse-engineer the writing approach into an open-source skill. Rules ban bureaucratic filler, require short sentences and plain-language terminology, begin with an attribution map before a four-part account of real failures, and avoid X's .md-link and table-formatting problems. The goal is converting an existing article's expression patterns into constraints for Claude Code, Cursor and Antigravity, not software decompilation.\n\nSupplementary author-thread reading finds the local skill name x-human-tech-article in a 19:19:28 installation reply. At 19:49:13 the author says terminology must include a concrete scenario; at 19:49:45 they say missing screenshots, errors or repair details require questions or placeholders, with more specific log/change questions planned. At 19:58:27 they report updating the skill. These are author accounts of rules and revisions; the repository and execution behavior were not checked, so universal protection against fabrication is not claimed. Replies are supporting sources, not new candidates. No skill was installed, clone command executed or article generated. REA use is unspecified.",
+      "metadata":["Sealed candidate: 3 likes, 40 views, 0 reposts, 4 replies. Rules and open-source availability are author reports; repository contents were not inspected."],
+      "source_labels":["Noma introduces a writing skill extracted from a personal retrospective, December 12, 2026 at 19:19:27 Beijing time","Supplementary installation reply identifies x-human-tech-article, December 12, 2026 at 19:19:28 Beijing time","Supplementary author explanation of asking for missing evidence, December 12, 2026 at 19:49:45 Beijing time","Supplementary terminology-scenario rule reply, December 12, 2026 at 19:49:13 Beijing time","Supplementary author report of an updated skill, December 12, 2026 at 19:58:27 Beijing time"]
+    }
+  },
+  {
+    "id":"muse-canvas-reversed-interface-agent-workbench",
+    "title":"Muse-Canvas：用逆向接口组织多模态节点的非官方画布",
+    "category":"apps", "rea":"unknown", "status":"related-project",
+    "summary":"推荐者介绍Muse-Canvas把文本、图片、视频和音频做成节点，由Agent协助分镜流程；称MIT开源且依赖逆向接口，未核代码或AI参与逆向的方法。",
+    "description":"2026年12月12日19:44:25（北京时间），候选推荐Muse-Canvas，将Muse从聊天框扩展成自部署无限画布：文本、图片、视频、音频为连线节点，剧本、角色、场景、视频与特写分开修改，画布内有Agent帮助搭流程。具体用途是制作分镜、角色设定与视频时不必反复翻聊天记录或从头重做。\n\n推荐者明确说不是官方产品，而是逆向接口拼接，稳定性取决于上游；称MIT协议、仓库15星且一个多月没更新。这里按AI工作流与已有服务接口整合的相关项目保留，不把AI作为使用方升级为AI参与了接口逆向，也不确认与其他Muse同名产品的归属。\n\n未读仓库、许可证、接口文档、提交日期、账号数据处理或部署验证。15星与停更时长为帖子说法，不能推出安全、长期可用或获得服务方授权；角色一致性是工作流设想，不是测试结果。未登录Muse、提供账号或运行代码，REA未说明。",
+    "sources":[{"label":"Muse-Canvas多模态画布与非官方逆向接口的推荐，2026-12-12 19:44:25北京时间","url":"https://x.com/i/status/2131716803349098655"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存0赞、24浏览、0转发、0回复；15星、MIT和一个多月未更新均未核仓库。"],
+    "en":{
+      "title":"Muse-Canvas: an unofficial multimodal node workbench using reversed interfaces",
+      "summary":"A recommendation describes Muse-Canvas nodes for text, images, video and audio, with an agent helping storyboard workflows. MIT licensing and reversed interfaces are reported; code and AI participation in reversing were not checked.",
+      "description":"At 19:44:25 Beijing time on December 12, 2026, a candidate recommends Muse-Canvas, extending Muse from chat into a self-hosted infinite canvas. Text, images, video and audio become connected nodes; script, character, scene, video and close-up nodes can be edited separately, with an agent helping build the workflow. Its concrete purpose is storyboards, character design and video work without repeatedly searching chat history or rebuilding everything.\n\nThe recommender explicitly calls it unofficial, assembled from reverse-engineered interfaces and dependent on upstream stability, claiming MIT licensing, 15 repository stars and over a month without updates. Included as a related AI-workflow integration with existing service interfaces. AI as consumer is not upgraded into AI participation in interface reversing, and relationships to other Muse-named products are unconfirmed.\n\nThe repository, license, interface documentation, commit dates, account-data handling and deployment checks were not inspected. Fifteen stars and inactivity are post claims, not proof of safety, longevity or service-provider authorization. Character consistency is a workflow proposal, not a test result. No Muse login, account submission or code execution occurred. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 0 likes, 24 views, 0 reposts, 0 replies. The 15 stars, MIT license and over a month without updates were not checked against the repository."],
+      "source_labels":["Recommendation of Muse-Canvas multimodal workflows and unofficial reversed interfaces, December 12, 2026 at 19:44:25 Beijing time"]
+    }
+  },
+  {
+    "id":"astra-63-chrome-public-vulnerability-evaluation-report",
+    "title":"Astra在公开Chrome漏洞上的评测：系统卡数字的未核转述",
+    "category":"apps", "rea":"other-ai", "status":"unverified",
+    "summary":"一则日报称Astra 6.3在近期公开Chrome漏洞测试的任意代码执行率由6.2的60%升到90%；未取得系统卡、样本和环境，不代表发现新漏洞或任意Chrome可利用。",
+    "description":"2026年12月12日19:54:47（北京时间），候选在模型与算力日报中转述其称OpenAI的GPT-6.3 Astra System Card：在近期公开Chrome漏洞测试中，任意代码执行率由6.2的60%升到6.3的90%，并称触发网络安全Critical阈值。按AI对已有浏览器漏洞的具体安全研究评测转述收录，不收同帖投资推演为逆向成果。\n\n没有取得所引系统卡、Chrome版本、漏洞编号、测试任务、样本量、提示、源码／二进制分析分工、执行环境、成功定义或重试预算。60%和90%只能归因日报作者，不能确认同口径比较，也不能当本合集实测、独立复现、新零日发现或对当前任意浏览器的利用率。Critical是帖子转述的评测分类，不是本合集安全定级。未下载浏览器目标、运行利用或模型，REA未说明。",
+    "sources":[{"label":"日报转述Astra系统卡的公开Chrome漏洞评测，2026-12-12 19:54:47北京时间","url":"https://x.com/i/status/2131719409626415450"}],
+    "snapshot_date":"2026-12-12", "metadata":["封存0赞、27浏览、0转发、0回复；60%与90%为二手转述，系统卡与分母未核。"],
+    "en":{
+      "title":"Astra on public Chrome vulnerabilities: an unchecked retelling of system-card figures",
+      "summary":"A digest says Astra 6.3 achieves arbitrary code execution in 90% of recent public Chrome-vulnerability tests versus 60% for 6.2. The card, samples and setup were not obtained; this is not a new-vulnerability discovery or arbitrary Chrome exploitability claim.",
+      "description":"At 19:54:47 Beijing time on December 12, 2026, a candidate model-and-compute digest relays what it calls OpenAI's GPT-6.3 Astra System Card: arbitrary-code-execution success on recent public Chrome vulnerabilities rises from 60% for 6.2 to 90% for 6.3, reportedly triggering a cybersecurity Critical threshold. Included as a secondary report of a concrete AI security-research evaluation on existing browser vulnerabilities, not treating the same post's investment analysis as reversing results.\n\nThe cited card, Chrome versions, vulnerability IDs, tasks, sample count, prompts, assignment of source/binary analysis, execution setup, success definition and retry budget were not obtained. Both 60% and 90% remain attributed to the digest author. A matched comparison is unestablished; these are not collection measurements, independent reproduction, new zero-day discovery or an exploitation rate for arbitrary current browsers. Critical is a relayed evaluation classification, not a security rating made here. No browser target was downloaded and no exploit or model run. REA use is unspecified.",
+      "metadata":["Sealed snapshot: 0 likes, 27 views, 0 reposts, 0 replies. The 60% and 90% figures are secondary claims; the card and denominator were not checked."],
+      "source_labels":["Digest relays an Astra system-card evaluation on public Chrome vulnerabilities, December 12, 2026 at 19:54:47 Beijing time"]
+    }
+  },
+  {
     "id":"fpt-deepseek-glm-microsoft-source-binary-security-report",
     "title":"FPT的微软漏洞研究：李大歌转述DeepSeek／GLM分析Office与ASP.NET Core",
     "category":"apps", "rea":"other-ai", "status":"unverified",
@@ -46902,11 +47078,11 @@
   },
   {
     "id": "aegis-totp",
-    "title": "Aegis：还原验证器 App 的一次性验证码计算",
+    "title": "Aegis：验证码逻辑对照，以及Muse沙箱拆包的独立报告",
     "category": "algorithms",
     "rea": "REA",
-    "summary": "从验证器 APK 提取验证码逻辑并做多实现对照。",
-    "description": "Aegis 是 Android 上的开源双因素验证器，会生成随时间变化的登录验证码。贡献者从 APK 中追踪验证码显示和复制的调用，提取时间计数、HMAC、截断与补零逻辑，再写出 Python 和网页 WebCrypto 对照实现。记录中三种实现对 133 组输入给出一致结果，含标准参考向量。目的是还原与验证这个具体功能，不是破解用户密钥或绕过认证；没有运行原 APK。",
+    "summary": "原REA记录报告133组TOTP输入的三实现一致；12月12日Jegan实验室另称Muse在隔离环境拆Aegis：Apktool 15.4秒、JADX 76.1秒、3075个Java文件。两次工作不混同，未独立重跑。",
+    "description": "Aegis 是 Android 上的开源双因素验证器，会生成随时间变化的登录验证码。原REA贡献记录从APK中追踪验证码显示和复制的调用，提取时间计数、HMAC、截断与补零逻辑，再写出Python和网页WebCrypto对照实现。记录报告三种实现对133组输入给出一致结果，含标准参考向量。目的是还原与验证这个具体功能，不是破解用户密钥或绕过认证；该记录没有运行原APK。保留原来源及历史证据，不把新增拆包工作冒充这次算法对照的复现。\n\n2026年12月12日19:19:56（北京时间），Jegan实验室（@JeganZhao1995）另报告让Muse在bubblewrap沙箱研究Aegis APK，工具断网、样本只读、仅输出目录可写、不进PATH且不常驻。工具清单含Zword、JADX、Apktool、DexRepair、baksmali和APKiD，称Zword配置33项工具白名单；实报输出只明确Apktool拆包15.4秒、JADX反编译76.1秒产生3075个Java文件，并发现没有INTERNET权限。不能据清单说六种工具均完成了分析，也不从文件数推断反编译语义正确。\n\n补取原帖确认作者与文字，未取得APK版本、哈希、命令、沙箱配置、计时环境、文件列表或Manifest。作者提供的验收提示要求写主机失败、断网实测和样本哈希一致，但没有附这些检查的实际日志；工具隔离不证明整个Muse／模型链路离线。没有INTERNET权限的自述也不等于完整隐私或安全审计。作者所谓技能文本零风险不采用：技能仍可能影响Agent动作；同帖Chrome过验证页的17秒与本案APK结果无关，不另算逆向成果。所有新数字为作者报告，本合集未安装工具、下载APK、执行脱壳或重跑TOTP与拆包。REA标签来自原贡献，新增实验明确使用Muse，未确认REA参与。",
     "sources": [
       {
         "label": "案例 PR",
@@ -46915,21 +47091,26 @@
       {
         "label": "证据记录",
         "url": "https://github.com/morluto/rea/blob/main/website/evidence/aegis-login-code.md"
+      },
+      {
+        "label": "新增独立实验：Jegan实验室报告Muse隔离拆Aegis，2026-12-12 19:19:56北京时间",
+        "url": "https://x.com/i/status/2131710640972796054"
       }
     ],
-    "snapshot_date": "2026-10-12",
-    "metadata": [],
+    "snapshot_date": "2026-12-12",
+    "metadata": ["新候选封存0赞、31浏览、0转发、1回复；15.4秒、76.1秒与3075文件均为作者报告，不是本合集实测。", "原REA的133组TOTP输入对照与Muse拆包为不同来源报告的实验；新报告未给版本，不能确认同一APK。"],
     "en": {
-      "title": "Aegis: one-time code calculation",
-      "summary": "Extract a TOTP routine and compare reconstructed implementations.",
-      "description": "Aegis is an open-source Android two-factor authenticator that generates time-based login codes. A contributor traced code-display and copy calls in the APK, extracted the time-counter, HMAC, truncation and zero-padding logic, and wrote comparison implementations in Python and browser WebCrypto. The records show identical results across all three implementations for 133 inputs, including standard reference vectors. The goal was to recover and verify this particular feature, not recover users' keys or bypass authentication. The original APK was not run.",
-      "metadata": [],
+      "title": "Aegis: code-calculation comparisons and a separate Muse sandbox-unpacking report",
+      "summary": "Original REA records report three matching TOTP implementations on 133 inputs. On December 12, Jegan Lab separately reports Muse sandbox work: Apktool in 15.4 seconds, JADX in 76.1 seconds and 3,075 Java files. These are distinct experiments, not independently rerun.",
+      "description": "Aegis is an open-source Android two-factor authenticator that generates time-based login codes. The original REA contribution traces code-display and copy calls in the APK, extracts the time counter, HMAC, truncation and zero padding, and creates comparison implementations in Python and browser WebCrypto. The records report identical results across three implementations for 133 inputs, including standard reference vectors. The goal is recovering and checking this feature, not recovering users' keys or bypassing authentication; the original APK was not run in that record. Original sources and historical evidence are retained. The new unpacking work is not a reproduction of the algorithm comparison.\n\nAt 19:19:56 Beijing time on December 12, 2026, Jegan实验室 (Jegan Lab, @JeganZhao1995) separately reports asking Muse to examine an Aegis APK in bubblewrap: tools offline, samples read-only, a single writable output directory, no PATH installation and no persistent processes. The list includes Zword, JADX, Apktool, DexRepair, baksmali and APKiD, with a claimed 33-tool allowlist for Zword. Explicit outputs are Apktool unpacking in 15.4 seconds, JADX decompilation in 76.1 seconds producing 3,075 Java files, and an observation of no INTERNET permission. Listing six tools does not establish that all completed analysis; file count does not prove decompilation semantics.\n\nRetrieval confirms the author and wording, without APK revision, hash, commands, sandbox configuration, timing environment, file list or manifest. The supplied acceptance prompt asks for failed host writes, an offline test and unchanged sample hashes, but no actual logs of those checks are attached. Tool isolation does not prove the entire Muse/model chain is offline. The reported absence of INTERNET permission is not a full privacy or security audit. The author's claim that textual skills carry zero risk is not adopted: skills can still influence agent actions. A 17-second Chrome verification-page account in the same post is unrelated to the APK result and is not counted as another reversing result. All new numbers are author reports. This collection did not install tools, download the APK, unpack protected code or rerun TOTP and unpacking tests. The REA label comes from the original contribution; the new experiment names Muse without establishing REA participation.",
+      "metadata": ["New sealed candidate: 0 likes, 31 views, 0 reposts, 1 reply. The 15.4 seconds, 76.1 seconds and 3,075 files are author reports, not collection measurements.", "The original REA comparison on 133 TOTP inputs and Muse unpacking are experiments reported in different sources. No revision in the new report establishes that the APK is identical."],
       "source_labels": [
         "Case PR",
-        "Evidence record"
+        "Evidence record",
+        "New separate experiment: Jegan Lab reports Muse sandbox analysis of Aegis, December 12, 2026 at 19:19:56 Beijing time"
       ]
     },
-    "status": "case"
+    "status": "analysis-test"
   },
   {
     "id": "notion-clipboard",

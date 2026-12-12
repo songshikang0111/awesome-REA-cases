@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [简易Muse Charm：野渡AI称购买固件后用Codex制作](../cases/yedu-codex-simplified-muse-charm-report.md) — yedu野渡AI称花200元买固件、用Codex做简易Muse Charm；只保留具名产品功能替代自述，没有芯片、具体功能或兼容性证据。 **[其他 AI 逆向 · 待验证]**
+- [PwnRing：Zachary围绕三枚BLE戒指搭AI辅助固件研究台](../cases/pwnring-ai-ble-ring-reversing-lab.md) — Zachary称购买三枚廉价蓝牙戒指，组合AI固件分析、UART调试、脚本供电与定制固件；没有公开的型号、代码或刷写验证。 **[其他 AI 逆向 · 进行中]**
+- [草还没割，先采LiDAR：Zachary的割草机固件与Android客户端研究](../cases/robot-mower-ai-firmware-android-lidar-report.md) — Zachary称用AI逆向割草机器人固件、写Android应用并记录830万LiDAR点；未给品牌与数据，不能推断已能自主割草。 **[其他 AI 逆向 · 进行中]**
+- [不知芯片的墨水屏日历：chanlee称AI几秒识别固件与硬件](../cases/ai-eink-calendar-chip-firmware-identification-report.md) — chanlee称卖家未告知墨水屏日历的固件与芯片，自己让AI探查后几秒找到；未给识别值与方法，不把后续预告写成改机成功。 **[其他 AI 逆向 · 待验证]**
 - [Aurora Silicon Glass在M3 Pro跑Windows：AI与GPU驱动归因仍来自批评者](../cases/aurora-silicon-glass-m3-windows-ai-attribution-report.md) — Dodge_bullets将MacBook Windows方案称为AI辅助hypervisor与逆向GPU驱动；父串定位Tony的Aurora Silicon Glass展示。未读代码或视频，不确认原生架构、驱动覆盖、稳定性或性能比较。 **[其他 AI 逆向 · 待验证]**
 - [DM-32替代固件idea：E. L. Dothan问能否让Gemini重写](../cases/baofeng-dm32-gemini-replacement-firmware-idea.md) — E. L. Dothan在宝锋DM-32／DM-32UV固件安全讨论中提议让Gemini写替代固件；是具体设备idea，没有实现、协议恢复或漏洞复核。 **[其他 AI 逆向 · 待验证]**
 - [汽车odb接口与GPS：yuki回忆Codex辅助逆向](../cases/codex-car-odb-gps-interface-report.md) — yuki称此前研究汽车odb接口时Codex能读到GPS坐标；没有车型、协议、命令或定位对照，保留为具体但未验证的作者回忆。 **[其他 AI 逆向 · 待验证]**

@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3728 个案例与项目
+# 3739 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 12 日 15:59 · **最近维护：**2026 年 12 月 12 日 16:17 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 12 日 19:58 · **最近维护：**2026 年 12 月 12 日 20:14 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器、让答案追到字节、让设备继续可用，也把土星赛车逻辑移植到现代电脑。这些推荐更看重具体目标与可核对的文档，并区分作者声称和本合集实际检查；日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器、让答案追到字节、让设备继续可用，也在沙箱里研究验证器。具体目标与可核对证据比宣传热度更重要；作者报告的输出不等于本合集实际运行。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-12`报告 — **Rust与分页MCP**把函数接回证据。用户称**2.1万函数7.80秒、59.29MiB**，但未提供二进制名或语义对照；另有0.2.1转述提醒升级后旧sweep需重新prepare。导出成功与速度不等于恢复代码正确，本合集未重跑。`分析测试`
@@ -31,7 +31,7 @@
 5. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 6. **[Oblivion Remastered：修引擎，再量实际效果](cases/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06`发布与固定文档；`2026-12-08`转述 — LTSharpe将**性能分析与逆向归功Claude Code**，人决定并逐版试玩。单次4K无帧生成录制报告**平均51→64 FPS、1%低帧18→46**；隐藏运行仍有长帧，可选项可能改变画面。已读文档，未运行。`未独立核验`
 7. **[HybridLink：替换封闭的调试器固件](cases/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10`转述与固定文档 — 转述称STM32World用**Claude Code与USB抓包**四小时做出ST-Link兼容初版，不是全部后续功能工时。文档记录**CubeIDE调试与运行时切换CMSIS-DAP**，也警告测试不足、刷写失败可能需SWD恢复，尚未随量产探针出货。已读文档，未测硬件。`进行中`
-8. **[网易云音乐：不用反编译引擎也能做Mac包体体检](cases/netease-music-macos-rea-engineless-triage.md)** · `2026-12-11`作者报告 — ajia用**REA无引擎模式**检查3.1.8（3330），称原生壳内有**611MB CEF**及JIT／禁库验证权限。具体只读初筛，不是完整源码恢复或漏洞证明；本合集未核命令与输出。`分析测试`
+8. **[Aegis：研究APK，也隔离研究工具](cases/aegis-totp.md)** · `2026-12-12`作者报告 — Jegan实验室称用**Muse与bubblewrap**拆验证器，**Apktool 15.4秒、JADX 76.1秒与3075个Java文件**。隔离检查是验收要求，尚无日志；没有INTERNET权限不等于完整安全审计。与早期REA的TOTP对照是两次工作，本合集均未重跑。`分析测试`
 9. **[NemesIIS：同一缺陷，不同认证前提](cases/nemesiis-codex-daybreak-exchange-sharepoint-analysis.md)** · `2026-12-08`研究者与OpenAI文章；`2026-12-09`转述 — **Codex分析Exchange与SharePoint二进制**，团队再在自有系统验证：测试的Exchange无需登录，SharePoint需编辑站点权限。Codex也辅助测试临时防护。不是完整版本矩阵或本合集复现；详细利用研究仍暂缓公开。`分析测试`
 10. **[Stratos：把土星Sega Rally带到Windows](cases/stratos-sega-rally-saturn-claude-native-port.md)** · `2026-12-12`转述与固定文档 — danisandoval归功**Claude、Ghidra与人工逐函数移植SH-2逻辑到C++**，逐帧／内存对照为项目报告。**60Hz游戏逻辑不是插帧**；音效为近似，部分转换差一个场，需自有美版光盘镜像。已读文档，未试玩。`未独立核验`
 
@@ -52,9 +52,9 @@
 | 分类 | 数量 |
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **696** |
-| [硬件与设备互通](categories/hardware.md) | **952** |
-| [应用与客户端](categories/apps.md) | **1492** |
-| [算法与功能重建](categories/algorithms.md) | **588** |
+| [硬件与设备互通](categories/hardware.md) | **956** |
+| [应用与客户端](categories/apps.md) | **1495** |
+| [算法与功能重建](categories/algorithms.md) | **592** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
