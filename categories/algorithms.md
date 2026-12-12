@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Codex学EnkaNetwork蓝图格式：先生成并导入，路由与压缩仍在研究](../cases/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro称Codex学习配方、布局与EnkaNetwork文件格式后生成蓝图并导入网站；仍在学逻辑和路由，未完成整理压缩。 **[其他 AI 逆向 · 进行中]**
+- [900笔交易仍没找到模式：SamKramerX用Claude反推SolTraderLS策略的失败报告](../cases/soltrader-claude-900-transactions-no-pattern-report.md) — SamKramerX称用Claude反推SolTraderLS策略，找到900笔交易却未识别真实模式；不能由一次失败证明策略不可复制。 **[其他 AI 逆向 · 分析测试]**
+- [从Astra发布片反推制作配方：参考动作库、真实UI与Agent自审的流程idea](../cases/astra-launch-video-motion-library-reconstruction-workflow.md) — 发帖者称反推GPT-6.3 Astra发布片流程，建议拆参考动作库、给真实UI资产并让Agent审渲染；52秒／3000万tokens为其转述的原片数字，不是本人重建计时。 **[其他 AI 逆向 · 待验证]**
 - [从Opus级宣传片拆分镜：XiXi的Antigravity与Flow复刻工作流](../cases/antigravity-neon-flow-opus-promo-recreation.md) — XiXi称用Antigravity分析官方参考片，再以Neon、Flow和Nano Banana 3找素材、生图并合成；承认幻觉与审美仍需详细人工提示，未核成片。 **[其他 AI 逆向 · 待验证]**
 - [把fern的3D纪录片风格重做：F*ck Scales的Claude相关自述](../cases/fern-3d-documentary-style-claude-recreation-report.md) — 作者称逆向fern的3D纪录片风格并分享材料和视频，生成费为零但另付Claude订阅；没有观看视频、读材料或核验效果，作者的误报解释也未验证。 **[其他 AI 逆向 · 待验证]**
 - [一个提示词重做Kurzgesagt风格：F*ck Scales在新帖回顾旧尝试](../cases/kurzgesagt-one-prompt-style-recreation-recollection.md) — 在介绍fern项目时，作者回忆约一个月前用一个提示词做Kurzgesagt风格；未取得旧帖、提示和结果，不把夸张传播用语当真实热度或替代原频道。 **[其他 AI 逆向 · 待验证]**

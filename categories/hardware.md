@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [SC64 Link：Claude研究SummerCart64，把ESP32-S3变成N64联网桥](../cases/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon称用Claude逆向SummerCart64并从零写ESP固件，让原机接Wi-Fi、成就与存档；网战只试Mario Kart 64，成就采样与默认无密码均有限制。 **[其他 AI 逆向 · 进行中]**
+- [天猫精灵当Mac麦克风：Codex没找到IN糖6固件，改走官方通话与音频桥](../cases/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk想取IN糖6麦克风，催Codex找固件未果；改用Mac安卓模拟器跑官方网络通话，再以Core Audio和BlackHole接入ChatGPT，仍需联网接听与挂断。 **[其他 AI 逆向 · 待验证]**
+- [不重写固件：Nikunj用Claude Code研究电视与摄像头运行时／应用层的方向](../cases/claude-tv-camera-runtime-app-layer-idea.md) — Nikunj Kothari回应家人设备维护风险，称能经Tailscale把Claude Code指向家中笔记本；电视与摄像头只改运行时和应用层，未给实现或验收。 **[其他 AI 逆向 · 待验证]**
 - [简易Muse Charm：野渡AI称购买固件后用Codex制作](../cases/yedu-codex-simplified-muse-charm-report.md) — yedu野渡AI称花200元买固件、用Codex做简易Muse Charm；只保留具名产品功能替代自述，没有芯片、具体功能或兼容性证据。 **[其他 AI 逆向 · 待验证]**
 - [PwnRing：Zachary围绕三枚BLE戒指搭AI辅助固件研究台](../cases/pwnring-ai-ble-ring-reversing-lab.md) — Zachary称购买三枚廉价蓝牙戒指，组合AI固件分析、UART调试、脚本供电与定制固件；没有公开的型号、代码或刷写验证。 **[其他 AI 逆向 · 进行中]**
 - [草还没割，先采LiDAR：Zachary的割草机固件与Android客户端研究](../cases/robot-mower-ai-firmware-android-lidar-report.md) — Zachary称用AI逆向割草机器人固件、写Android应用并记录830万LiDAR点；未给品牌与数据，不能推断已能自主割草。 **[其他 AI 逆向 · 进行中]**
@@ -714,7 +717,7 @@
 - [kindle-ai-usage：Codex辅助越狱旧Kindle，显示AI用量的API等价估价](../cases/codex-kindle-ai-spending-dashboard-report.md) — 社区转述旧Kindle用量屏；补读Kuberwastaken公开项目确认Codex越狱归因、Node服务与六小时刷新。显示的是API等价标价估算，不是订阅账单，未独立部署。 **[其他 AI 逆向 · 待验证]**
 - [Ricoh GR无线取景器：Codex协作的StickS3固件与分代协议](../cases/ricoh-gr-codex-sticks3-wireless-viewfinder-report.md) — 社区转述GR无线预览与快门；补读sky18Dragon公开固件确认Codex协作归因、StickS3、Wi-Fi图像与分代快门路径。热靴是安装配件，不是已证明的图像链路；未实机运行。 **[其他 AI 逆向 · 待验证]**
 - [裸眼3D屏：Megabits用AI研究官方程序，报告绕开官方App渲染](../cases/megabits-autostereoscopic-display-ai-rendering.md) — Megabits称AI辅助逆向此前购买的裸眼3D屏程序后，已不需官方App渲染；下一步是Blender模型预览插件，设备型号与代码尚未提供。 **[其他 AI 逆向 · 待验证]**
-- [GPU-Unlock-Ada：AI逆向报道与Ada张量吞吐解锁的公开研究](../cases/gpu-unlock-ada-ai-research-report.md) — HKEPC将JustAResearch的Ada算力研究归因为AI逆向；公开Linux项目复用上游载荷，在驱动绑定前修改speed-select状态。约两倍指令吞吐不等于推理应用翻倍或全系列通用。 **[其他 AI 逆向 · 待验证]**
+- [GPU-Unlock-Ada：AI逆向报道与Ada张量吞吐解锁的公开研究](../cases/gpu-unlock-ada-ai-research-report.md) — HKEPC将Ada解锁归因为AI逆向；12月12日4060Ti机主报告SDXL中位9.215→7.085秒／图，但Qwen3解码几乎不变。GPU Unlock 2.0.0与基线版本关系未核，均非本合集复测。 **[其他 AI 逆向 · 待验证]**
 - [Android modem文件：Dan Holzrichter比较GLM/DeepSeek与Claude/Muse的反编译协助](../cases/dholzric-android-modem-ai-decompilation-attempt.md) — Dan Holzrichter报告为朋友研究Android手机modem文件，Claude与Muse拒绝，而GLM与DeepSeek愿意协助；无文件/设备型号或恢复产物，不能据此断言基带已破解。 **[其他 AI 逆向 · 待验证]**
 - [小米大师82电视：WorkBuddy借CleanYourTV清包、读UI树并修屏保配置](../cases/wujizhuzhu-xiaomi82-workbuddy-adb-cleanup.md) — 朱无忌报告让WorkBuddy经ADB研究和清理自有小米电视：备份115包、禁用25包，截屏受阻后改读UI树，编译替代桌面并修屏保指向；不是root或固件重写。 **[其他 AI 逆向 · 待验证]**
 - [旧Hisense电视：Alireza称Claude清广告并重做Apple TV式界面](../cases/al3rez-hisense-claude-clean-interface-report.md) — Alireza Bashiri报告用Claude研究旧Hisense电视、移除预装软件与广告并重做界面，称RAM少约70%、界面快三倍；型号、基线和系统重建范围未证实。 **[其他 AI 逆向 · 待验证]**

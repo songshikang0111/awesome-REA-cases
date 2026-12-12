@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Wings of Fury：Lon Seidman称用Claude与ChatGPT反编译再重新构想Apple II游戏](../cases/lon-seidman-wings-of-fury-claude-chatgpt-reimagining.md) — Lon Seidman报告将经典Apple II游戏Wings of Fury交Claude与ChatGPT共同反编译并重新构想；没有可核的代码、完整度或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Stratos重建土星Sega Rally：Claude辅助逐函数移植，保留时序差异边界](../cases/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium介绍Stratos v1.0.1；固定README确认danisandoval用Claude、Ghidra和BizHawk对照将SH-2逻辑移植到C++，报告60Hz原生Windows游戏，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [No Rest for the Wicked盾牌弹射与鞭子：Venompool解释AI辅助改动的边界](../cases/venompool-wicked-ai-shield-whip-mod.md) — Venompool报告用AI修改Wicked的盾牌轨迹、敌间弹射及鞭子物理与元素效果，明确投掷动画、符文和攻击动画已有；未核代码或可玩结果，不称AI原创全部素材。 **[其他 AI 逆向 · 进行中]**
 - [SSX Tricky的GameCube反编译：The Noble Simian报告三天AI自动化与编译器选错的代价](../cases/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian称GameCube版SSX Tricky已做三天AI自动反编译，初期选错CodeWarrior版本拖慢进度，几乎不用permuter匹配；未给完成比例或构建验证。 **[其他 AI 逆向 · 进行中]**

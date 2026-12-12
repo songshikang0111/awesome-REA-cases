@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3739 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3748 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（696）
-- [硬件与设备互通](categories/hardware.md)（956）
-- [应用与客户端](categories/apps.md)（1495）
-- [算法与功能重建](categories/algorithms.md)（592）
+- [游戏与游戏保存](categories/games.md)（697）
+- [硬件与设备互通](categories/hardware.md)（959）
+- [应用与客户端](categories/apps.md)（1497）
+- [算法与功能重建](categories/algorithms.md)（595）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Wings of Fury：Lon Seidman称用Claude与ChatGPT反编译再重新构想Apple II游戏](cases/lon-seidman-wings-of-fury-claude-chatgpt-reimagining.md) — Lon Seidman报告将经典Apple II游戏Wings of Fury交Claude与ChatGPT共同反编译并重新构想；没有可核的代码、完整度或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Stratos重建土星Sega Rally：Claude辅助逐函数移植，保留时序差异边界](cases/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium介绍Stratos v1.0.1；固定README确认danisandoval用Claude、Ghidra和BizHawk对照将SH-2逻辑移植到C++，报告60Hz原生Windows游戏，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [No Rest for the Wicked盾牌弹射与鞭子：Venompool解释AI辅助改动的边界](cases/venompool-wicked-ai-shield-whip-mod.md) — Venompool报告用AI修改Wicked的盾牌轨迹、敌间弹射及鞭子物理与元素效果，明确投掷动画、符文和攻击动画已有；未核代码或可玩结果，不称AI原创全部素材。 **[其他 AI 逆向 · 进行中]**
 - [SSX Tricky的GameCube反编译：The Noble Simian报告三天AI自动化与编译器选错的代价](cases/ssx-tricky-gamecube-ai-decompilation-codewarrior.md) — The Noble Simian称GameCube版SSX Tricky已做三天AI自动反编译，初期选错CodeWarrior版本拖慢进度，几乎不用permuter匹配；未给完成比例或构建验证。 **[其他 AI 逆向 · 进行中]**
@@ -725,6 +726,9 @@
 
 ### 硬件与设备互通
 
+- [SC64 Link：Claude研究SummerCart64，把ESP32-S3变成N64联网桥](cases/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon称用Claude逆向SummerCart64并从零写ESP固件，让原机接Wi-Fi、成就与存档；网战只试Mario Kart 64，成就采样与默认无密码均有限制。 **[其他 AI 逆向 · 进行中]**
+- [天猫精灵当Mac麦克风：Codex没找到IN糖6固件，改走官方通话与音频桥](cases/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk想取IN糖6麦克风，催Codex找固件未果；改用Mac安卓模拟器跑官方网络通话，再以Core Audio和BlackHole接入ChatGPT，仍需联网接听与挂断。 **[其他 AI 逆向 · 待验证]**
+- [不重写固件：Nikunj用Claude Code研究电视与摄像头运行时／应用层的方向](cases/claude-tv-camera-runtime-app-layer-idea.md) — Nikunj Kothari回应家人设备维护风险，称能经Tailscale把Claude Code指向家中笔记本；电视与摄像头只改运行时和应用层，未给实现或验收。 **[其他 AI 逆向 · 待验证]**
 - [简易Muse Charm：野渡AI称购买固件后用Codex制作](cases/yedu-codex-simplified-muse-charm-report.md) — yedu野渡AI称花200元买固件、用Codex做简易Muse Charm；只保留具名产品功能替代自述，没有芯片、具体功能或兼容性证据。 **[其他 AI 逆向 · 待验证]**
 - [PwnRing：Zachary围绕三枚BLE戒指搭AI辅助固件研究台](cases/pwnring-ai-ble-ring-reversing-lab.md) — Zachary称购买三枚廉价蓝牙戒指，组合AI固件分析、UART调试、脚本供电与定制固件；没有公开的型号、代码或刷写验证。 **[其他 AI 逆向 · 进行中]**
 - [草还没割，先采LiDAR：Zachary的割草机固件与Android客户端研究](cases/robot-mower-ai-firmware-android-lidar-report.md) — Zachary称用AI逆向割草机器人固件、写Android应用并记录830万LiDAR点；未给品牌与数据，不能推断已能自主割草。 **[其他 AI 逆向 · 进行中]**
@@ -1437,7 +1441,7 @@
 - [kindle-ai-usage：Codex辅助越狱旧Kindle，显示AI用量的API等价估价](cases/codex-kindle-ai-spending-dashboard-report.md) — 社区转述旧Kindle用量屏；补读Kuberwastaken公开项目确认Codex越狱归因、Node服务与六小时刷新。显示的是API等价标价估算，不是订阅账单，未独立部署。 **[其他 AI 逆向 · 待验证]**
 - [Ricoh GR无线取景器：Codex协作的StickS3固件与分代协议](cases/ricoh-gr-codex-sticks3-wireless-viewfinder-report.md) — 社区转述GR无线预览与快门；补读sky18Dragon公开固件确认Codex协作归因、StickS3、Wi-Fi图像与分代快门路径。热靴是安装配件，不是已证明的图像链路；未实机运行。 **[其他 AI 逆向 · 待验证]**
 - [裸眼3D屏：Megabits用AI研究官方程序，报告绕开官方App渲染](cases/megabits-autostereoscopic-display-ai-rendering.md) — Megabits称AI辅助逆向此前购买的裸眼3D屏程序后，已不需官方App渲染；下一步是Blender模型预览插件，设备型号与代码尚未提供。 **[其他 AI 逆向 · 待验证]**
-- [GPU-Unlock-Ada：AI逆向报道与Ada张量吞吐解锁的公开研究](cases/gpu-unlock-ada-ai-research-report.md) — HKEPC将JustAResearch的Ada算力研究归因为AI逆向；公开Linux项目复用上游载荷，在驱动绑定前修改speed-select状态。约两倍指令吞吐不等于推理应用翻倍或全系列通用。 **[其他 AI 逆向 · 待验证]**
+- [GPU-Unlock-Ada：AI逆向报道与Ada张量吞吐解锁的公开研究](cases/gpu-unlock-ada-ai-research-report.md) — HKEPC将Ada解锁归因为AI逆向；12月12日4060Ti机主报告SDXL中位9.215→7.085秒／图，但Qwen3解码几乎不变。GPU Unlock 2.0.0与基线版本关系未核，均非本合集复测。 **[其他 AI 逆向 · 待验证]**
 - [Android modem文件：Dan Holzrichter比较GLM/DeepSeek与Claude/Muse的反编译协助](cases/dholzric-android-modem-ai-decompilation-attempt.md) — Dan Holzrichter报告为朋友研究Android手机modem文件，Claude与Muse拒绝，而GLM与DeepSeek愿意协助；无文件/设备型号或恢复产物，不能据此断言基带已破解。 **[其他 AI 逆向 · 待验证]**
 - [小米大师82电视：WorkBuddy借CleanYourTV清包、读UI树并修屏保配置](cases/wujizhuzhu-xiaomi82-workbuddy-adb-cleanup.md) — 朱无忌报告让WorkBuddy经ADB研究和清理自有小米电视：备份115包、禁用25包，截屏受阻后改读UI树，编译替代桌面并修屏保指向；不是root或固件重写。 **[其他 AI 逆向 · 待验证]**
 - [旧Hisense电视：Alireza称Claude清广告并重做Apple TV式界面](cases/al3rez-hisense-claude-clean-interface-report.md) — Alireza Bashiri报告用Claude研究旧Hisense电视、移除预装软件与广告并重做界面，称RAM少约70%、界面快三倍；型号、基线和系统重建范围未证实。 **[其他 AI 逆向 · 待验证]**
@@ -1684,6 +1688,8 @@
 
 ### 应用与客户端
 
+- [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
+- [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
 - [免费VPN扩展里找代理节点：一则AI辅助分析idea](cases/ai-free-vpn-browser-extension-node-analysis-idea.md) — 作者提出用AI分析免费VPN浏览器扩展提取SOCKS5／HTTP代理节点；没有指定扩展、脚本或结果，仅作方法idea，不发布节点或凭据。 **[其他 AI 逆向 · 相关项目]**
 - [Muse-Canvas：用逆向接口组织多模态节点的非官方画布](cases/muse-canvas-reversed-interface-agent-workbench.md) — 推荐者介绍Muse-Canvas把文本、图片、视频和音频做成节点，由Agent协助分镜流程；称MIT开源且依赖逆向接口，未核代码或AI参与逆向的方法。 **[未确认使用 REA · 相关项目]**
 - [Astra在公开Chrome漏洞上的评测：系统卡数字的未核转述](cases/astra-63-chrome-public-vulnerability-evaluation-report.md) — 一则日报称Astra 6.3在近期公开Chrome漏洞测试的任意代码执行率由6.2的60%升到90%；未取得系统卡、样本和环境，不代表发现新漏洞或任意Chrome可利用。 **[其他 AI 逆向 · 待验证]**
@@ -1758,7 +1764,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月12日转述0.2.1八二进制单核78秒及旧sweep升级限制，另有用户称2.1万函数7.80秒、59.29MiB。与旧回放、DecBench和首次回答计时分开，均未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月12日晚转述shell32.dll约3.4万函数21秒、DecBench项目自算58.0%及提示注入权限边界。78秒、内存与回放分母须分口径，均未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3182,6 +3188,9 @@
 
 ### 算法与功能重建
 
+- [Codex学EnkaNetwork蓝图格式：先生成并导入，路由与压缩仍在研究](cases/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro称Codex学习配方、布局与EnkaNetwork文件格式后生成蓝图并导入网站；仍在学逻辑和路由，未完成整理压缩。 **[其他 AI 逆向 · 进行中]**
+- [900笔交易仍没找到模式：SamKramerX用Claude反推SolTraderLS策略的失败报告](cases/soltrader-claude-900-transactions-no-pattern-report.md) — SamKramerX称用Claude反推SolTraderLS策略，找到900笔交易却未识别真实模式；不能由一次失败证明策略不可复制。 **[其他 AI 逆向 · 分析测试]**
+- [从Astra发布片反推制作配方：参考动作库、真实UI与Agent自审的流程idea](cases/astra-launch-video-motion-library-reconstruction-workflow.md) — 发帖者称反推GPT-6.3 Astra发布片流程，建议拆参考动作库、给真实UI资产并让Agent审渲染；52秒／3000万tokens为其转述的原片数字，不是本人重建计时。 **[其他 AI 逆向 · 待验证]**
 - [从Opus级宣传片拆分镜：XiXi的Antigravity与Flow复刻工作流](cases/antigravity-neon-flow-opus-promo-recreation.md) — XiXi称用Antigravity分析官方参考片，再以Neon、Flow和Nano Banana 3找素材、生图并合成；承认幻觉与审美仍需详细人工提示，未核成片。 **[其他 AI 逆向 · 待验证]**
 - [把fern的3D纪录片风格重做：F*ck Scales的Claude相关自述](cases/fern-3d-documentary-style-claude-recreation-report.md) — 作者称逆向fern的3D纪录片风格并分享材料和视频，生成费为零但另付Claude订阅；没有观看视频、读材料或核验效果，作者的误报解释也未验证。 **[其他 AI 逆向 · 待验证]**
 - [一个提示词重做Kurzgesagt风格：F*ck Scales在新帖回顾旧尝试](cases/kurzgesagt-one-prompt-style-recreation-recollection.md) — 在介绍fern项目时，作者回忆约一个月前用一个提示词做Kurzgesagt风格；未取得旧帖、提示和结果，不把夸张传播用语当真实热度或替代原频道。 **[其他 AI 逆向 · 待验证]**
