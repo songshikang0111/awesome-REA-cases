@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3748 entries**, organized by use case, without a Top-N or popularity threshold.
+**3754 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (697)
-- [Hardware and interoperability](categories/en/hardware.md) (959)
-- [Applications and clients](categories/en/apps.md) (1497)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (595)
+- [Hardware and interoperability](categories/en/hardware.md) (960)
+- [Applications and clients](categories/en/apps.md) (1500)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (597)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -728,6 +728,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Research toward macOS on an iPad Air 2: Celestial links Claude use to reversing projects in a cost discussion](cases/en/celestial-ipad-air2-macos-claude-research.md) — In an iPad Air 2 macOS cost thread, Celestial紗雪 says Claude Ultra supports Apple tools and reversing projects. This is an author-reported device-research direction without boot, driver or compatibility validation. **[Other AI-assisted work · In progress]**
 - [SC64 Link: Claude-assisted SummerCart64 research turns an ESP32-S3 into an N64 Wi-Fi bridge](cases/en/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon credits Claude with SummerCart64 reversing and new ESP firmware for Wi-Fi, achievements and saves on original hardware. Netplay was tried only with Mario Kart 64; achievement sampling and password-free defaults have limits. **[Other AI-assisted work · In progress]**
 - [A Tmall Genie as a Mac microphone: Codex fails to find IN Sugar 6 firmware, then bridges official calls](cases/en/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk could not obtain IN Sugar 6 firmware with Codex, then used the official calling app in a Mac Android emulator with Core Audio and BlackHole to feed ChatGPT. Internet access, answering and hanging up remain necessary. **[Other AI-assisted work · Needs verification]**
 - [Not new firmware: Nikunj's Claude Code direction for TV and camera runtime/app layers](cases/en/claude-tv-camera-runtime-app-layer-idea.md) — Responding to family-device support risks, Nikunj Kothari says Tailscale can point Claude Code at a home laptop. TV and camera changes concern runtime and app layers, not rewritten firmware; implementation and acceptance tests are absent. **[Other AI-assisted work · Needs verification]**
@@ -1690,6 +1691,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Goodreads internal endpoints through MCP: Samarth lets agents read and change personal shelves, ratings and reviews](cases/en/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth reports reversing Goodreads internal endpoints and releasing an MCP server for Claude and other agents. Pinned docs describe login and write side effects; no API call was tested here, and AI use during reversing is unspecified. **[Other AI-assisted work · Needs verification]**
+- [GPT-code-video-skills: a reported toolkit for shot analysis, prompt inference and code-based video reconstruction](cases/en/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik. describes extracting keyframes, shot rhythm and visual style to produce adaptation prompts and code-rendered videos. The 662 skills, free use and compatibility are promotional claims; the poster admits prompt inference is not guaranteed accurate. **[Other AI-assisted work · Related project]**
+- [REA workflow V4 versus V5: khaled asks Astra to reassess his process; 20% is only a model quote](cases/en/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled proposes an Astra 6.3 reassessment and competing REA workflow, then reports V4 beating V5. Projects, scoring and run records are missing; a quoted claim of 20% worse results with ordinary REA is not measured improvement. **[REA · Analysis test]**
 - [CleverGit: LLM-assisted Git rebuilding, then a three-model audit of benchmark equivalence](cases/en/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner says Astra, Claude and Neon helped inspect CleverGit source and data, finding less work in fsck, gc and archive. The reported 32,335 upstream tests do not establish a 16.5-fold same-semantics speedup. **[Other AI-assisted work · Analysis test]**
 - [A request to reverse AE with REA: SHEILAN's idea amid After Effects frustration](cases/en/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN asks REA to reverse AE after a friend's frustration with the application. This is only a request-style idea, without a particular feature, analysis or successful result. **[REA · Needs verification]**
 - [Finding proxy endpoints in free VPN extensions: an AI-assisted analysis idea](cases/en/ai-free-vpn-browser-extension-node-analysis-idea.md) — An author proposes using AI to inspect free VPN browser extensions for SOCKS5/HTTP proxy endpoints. No extension, script or result is supplied; this is a method idea, without published endpoints or credentials. **[Other AI-assisted work · Related project]**
@@ -3190,6 +3194,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [From one Reel to a new video in its style: Sabrina credits Claude with frame-by-frame study](cases/en/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov says Claude reverse-engineered a viral Reel frame by frame and produced a new video in the same style. Neither the reference nor the walkthrough is identified in the retrieved text; matching shots or production methods are not established. **[Other AI-assisted work · Needs verification]**
+- [From a landscape watercolor to a simulated iPad recording: reported Astra/C++ reconstruction of strokes from a finished image](cases/en/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱 describes Astra inferring hundreds of vector strokes from an ImageGen result, with C++ simulating 15 painting stages and iPad interactions across 1,092 frames. This is not Procreate internals research; parameters and final-frame identity were not checked. **[Other AI-assisted work · Needs verification]**
 - [Codex learns an EnkaNetwork blueprint format: generation and import first, routing and compaction still underway](cases/en/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro says Codex learned recipes, placement and EnkaNetwork's file format to generate and import blueprints. Logic and routing are still being learned; cleanup and compact layouts remain unfinished. **[Other AI-assisted work · In progress]**
 - [No pattern after 900 transactions: SamKramerX reports a failed Claude reconstruction of SolTraderLS's strategy](cases/en/soltrader-claude-900-transactions-no-pattern-report.md) — SamKramerX says Claude found 900 transactions while investigating SolTraderLS's strategy but no real pattern. One failed attempt does not prove the strategy cannot be copied. **[Other AI-assisted work · Analysis test]**
 - [Reconstructing an Astra launch-video recipe: reference motion libraries, real UI and agent self-review](cases/en/astra-launch-video-motion-library-reconstruction-workflow.md) — A poster proposes reconstructing GPT-6.3 Astra's launch-video workflow through reference motion libraries, real UI assets and agent render reviews. The 52-second/30-million-token figures concern their account of the original, not a timed rebuild. **[Other AI-assisted work · Needs verification]**

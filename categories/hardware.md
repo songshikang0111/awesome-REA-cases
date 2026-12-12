@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [iPad Air 2跑macOS的研究：Celestial在费用回复中说明Claude支持逆向项目](../cases/celestial-ipad-air2-macos-claude-research.md) — Celestial紗雪在iPad Air 2运行macOS的费用串中称需Claude Ultra维护Apple相关工具与逆向项目；是具名设备研究的作者自述，没有启动、驱动或兼容性验证。 **[其他 AI 逆向 · 进行中]**
 - [SC64 Link：Claude研究SummerCart64，把ESP32-S3变成N64联网桥](../cases/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon称用Claude逆向SummerCart64并从零写ESP固件，让原机接Wi-Fi、成就与存档；网战只试Mario Kart 64，成就采样与默认无密码均有限制。 **[其他 AI 逆向 · 进行中]**
 - [天猫精灵当Mac麦克风：Codex没找到IN糖6固件，改走官方通话与音频桥](../cases/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk想取IN糖6麦克风，催Codex找固件未果；改用Mac安卓模拟器跑官方网络通话，再以Core Audio和BlackHole接入ChatGPT，仍需联网接听与挂断。 **[其他 AI 逆向 · 待验证]**
 - [不重写固件：Nikunj用Claude Code研究电视与摄像头运行时／应用层的方向](../cases/claude-tv-camera-runtime-app-layer-idea.md) — Nikunj Kothari回应家人设备维护风险，称能经Tailscale把Claude Code指向家中笔记本；电视与摄像头只改运行时和应用层，未给实现或验收。 **[其他 AI 逆向 · 待验证]**

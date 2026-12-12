@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](../cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
+- [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik.介绍GPT-code-video-skills从视频提关键帧、镜头节奏与视觉风格，再给二创提示和代码出片；662技能、免费与兼容性为介绍者说法，且其承认提示恢复不保证准确。 **[其他 AI 逆向 · 相关项目]**
+- [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](../cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**
 - [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](../cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
 - [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](../cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
 - [免费VPN扩展里找代理节点：一则AI辅助分析idea](../cases/ai-free-vpn-browser-extension-node-analysis-idea.md) — 作者提出用AI分析免费VPN浏览器扩展提取SOCKS5／HTTP代理节点；没有指定扩展、脚本或结果，仅作方法idea，不发布节点或凭据。 **[其他 AI 逆向 · 相关项目]**

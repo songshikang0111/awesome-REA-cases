@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3748 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3754 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（697）
-- [硬件与设备互通](categories/hardware.md)（959）
-- [应用与客户端](categories/apps.md)（1497）
-- [算法与功能重建](categories/algorithms.md)（595）
+- [硬件与设备互通](categories/hardware.md)（960）
+- [应用与客户端](categories/apps.md)（1500）
+- [算法与功能重建](categories/algorithms.md)（597）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -726,6 +726,7 @@
 
 ### 硬件与设备互通
 
+- [iPad Air 2跑macOS的研究：Celestial在费用回复中说明Claude支持逆向项目](cases/celestial-ipad-air2-macos-claude-research.md) — Celestial紗雪在iPad Air 2运行macOS的费用串中称需Claude Ultra维护Apple相关工具与逆向项目；是具名设备研究的作者自述，没有启动、驱动或兼容性验证。 **[其他 AI 逆向 · 进行中]**
 - [SC64 Link：Claude研究SummerCart64，把ESP32-S3变成N64联网桥](cases/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon称用Claude逆向SummerCart64并从零写ESP固件，让原机接Wi-Fi、成就与存档；网战只试Mario Kart 64，成就采样与默认无密码均有限制。 **[其他 AI 逆向 · 进行中]**
 - [天猫精灵当Mac麦克风：Codex没找到IN糖6固件，改走官方通话与音频桥](cases/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk想取IN糖6麦克风，催Codex找固件未果；改用Mac安卓模拟器跑官方网络通话，再以Core Audio和BlackHole接入ChatGPT，仍需联网接听与挂断。 **[其他 AI 逆向 · 待验证]**
 - [不重写固件：Nikunj用Claude Code研究电视与摄像头运行时／应用层的方向](cases/claude-tv-camera-runtime-app-layer-idea.md) — Nikunj Kothari回应家人设备维护风险，称能经Tailscale把Claude Code指向家中笔记本；电视与摄像头只改运行时和应用层，未给实现或验收。 **[其他 AI 逆向 · 待验证]**
@@ -1688,6 +1689,9 @@
 
 ### 应用与客户端
 
+- [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
+- [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](cases/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik.介绍GPT-code-video-skills从视频提关键帧、镜头节奏与视觉风格，再给二创提示和代码出片；662技能、免费与兼容性为介绍者说法，且其承认提示恢复不保证准确。 **[其他 AI 逆向 · 相关项目]**
+- [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**
 - [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
 - [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
 - [免费VPN扩展里找代理节点：一则AI辅助分析idea](cases/ai-free-vpn-browser-extension-node-analysis-idea.md) — 作者提出用AI分析免费VPN浏览器扩展提取SOCKS5／HTTP代理节点；没有指定扩展、脚本或结果，仅作方法idea，不发布节点或凭据。 **[其他 AI 逆向 · 相关项目]**
@@ -3188,6 +3192,8 @@
 
 ### 算法与功能重建
 
+- [一条Reel到同风格新片：Sabrina称Claude逐帧研究再制作](cases/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov自述将热门Reel交Claude逐帧逆向，再生成同风格新视频；参考片未具名、教程未展开，不证明镜头或制作方式一致。 **[其他 AI 逆向 · 待验证]**
+- [借景水彩到模拟iPad录屏：Astra与C++从终稿反推笔画的视频重建转述](cases/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱转述Astra以ImageGen终稿反推数百矢量笔画，用C++模拟15阶段绘画及iPad交互，渲染1092帧；不是Procreate内部逆向，参数与末帧一致均未复核。 **[其他 AI 逆向 · 待验证]**
 - [Codex学EnkaNetwork蓝图格式：先生成并导入，路由与压缩仍在研究](cases/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro称Codex学习配方、布局与EnkaNetwork文件格式后生成蓝图并导入网站；仍在学逻辑和路由，未完成整理压缩。 **[其他 AI 逆向 · 进行中]**
 - [900笔交易仍没找到模式：SamKramerX用Claude反推SolTraderLS策略的失败报告](cases/soltrader-claude-900-transactions-no-pattern-report.md) — SamKramerX称用Claude反推SolTraderLS策略，找到900笔交易却未识别真实模式；不能由一次失败证明策略不可复制。 **[其他 AI 逆向 · 分析测试]**
 - [从Astra发布片反推制作配方：参考动作库、真实UI与Agent自审的流程idea](cases/astra-launch-video-motion-library-reconstruction-workflow.md) — 发帖者称反推GPT-6.3 Astra发布片流程，建议拆参考动作库、给真实UI资产并让Agent审渲染；52秒／3000万tokens为其转述的原片数字，不是本人重建计时。 **[其他 AI 逆向 · 待验证]**

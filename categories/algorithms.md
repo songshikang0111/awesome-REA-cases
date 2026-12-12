@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [一条Reel到同风格新片：Sabrina称Claude逐帧研究再制作](../cases/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov自述将热门Reel交Claude逐帧逆向，再生成同风格新视频；参考片未具名、教程未展开，不证明镜头或制作方式一致。 **[其他 AI 逆向 · 待验证]**
+- [借景水彩到模拟iPad录屏：Astra与C++从终稿反推笔画的视频重建转述](../cases/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱转述Astra以ImageGen终稿反推数百矢量笔画，用C++模拟15阶段绘画及iPad交互，渲染1092帧；不是Procreate内部逆向，参数与末帧一致均未复核。 **[其他 AI 逆向 · 待验证]**
 - [Codex学EnkaNetwork蓝图格式：先生成并导入，路由与压缩仍在研究](../cases/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro称Codex学习配方、布局与EnkaNetwork文件格式后生成蓝图并导入网站；仍在学逻辑和路由，未完成整理压缩。 **[其他 AI 逆向 · 进行中]**
 - [900笔交易仍没找到模式：SamKramerX用Claude反推SolTraderLS策略的失败报告](../cases/soltrader-claude-900-transactions-no-pattern-report.md) — SamKramerX称用Claude反推SolTraderLS策略，找到900笔交易却未识别真实模式；不能由一次失败证明策略不可复制。 **[其他 AI 逆向 · 分析测试]**
 - [从Astra发布片反推制作配方：参考动作库、真实UI与Agent自审的流程idea](../cases/astra-launch-video-motion-library-reconstruction-workflow.md) — 发帖者称反推GPT-6.3 Astra发布片流程，建议拆参考动作库、给真实UI资产并让Agent审渲染；52秒／3000万tokens为其转述的原片数字，不是本人重建计时。 **[其他 AI 逆向 · 待验证]**
