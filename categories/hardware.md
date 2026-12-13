@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](../cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
+- [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](../cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
 - [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](../cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
 - [Sony A7 IV启动与照片签名研究：西语帖转述David Buchanan用Claude写payload](../cases/sony-a7iv-claude-boot-c2pa-buchanan-report.md) — 转述称David Buchanan以Claude辅助A7 IV启动研究，编写fastboot与USB代码，指出照片C2PA签名风险；没有读原文或核硬件，不能确认密钥提取速度与A7 V影响。 **[其他 AI 逆向 · 待验证]**
 - [iPad Air 2跑macOS的研究：Celestial在费用回复中说明Claude支持逆向项目](../cases/celestial-ipad-air2-macos-claude-research.md) — Celestial紗雪在iPad Air 2运行macOS的费用串中称需Claude Ultra维护Apple相关工具与逆向项目；是具名设备研究的作者自述，没有启动、驱动或兼容性验证。 **[其他 AI 逆向 · 进行中]**
@@ -26,7 +28,7 @@
 - [Agentic Fault Analysis：摘要称Agent经agentlab控制故障注入并恢复密钥](../cases/agentic-fault-analysis-agentlab-key-recovery-study.md) — Tanat转发研究摘要：Agent经agentlab编排故障注入、建模与密钥恢复，覆盖八种密码；Opus 5.5对时间冗余目标20次中成功12次，均未独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [2022 Samsung Frame本地挂画：Jack转述Copilot／Opus上传与脱机轮播](../cases/samsung-frame-2022-copilot-opus-local-art-report.md) — Jack转述Opus 5.5经Copilot CLI发现电视、用开源库写Python上传测试图和10幅4K公版画并设每日轮播；是本地接口互通自述，不是破解付费图库。 **[其他 AI 逆向 · 待验证]**
 - [LilyGo T-Deck Plus换固件：Devsec AI称Gemini Neon不足一小时完成初步替换](../cases/devsec-gemini-neon-lilygo-tdeck-plus-firmware-report.md) — Devsec AI称用Gemini Neon不到一小时替换LilyGo T-Deck Plus原固件，继续做LoRa／Mesh多用途设备；没有源码、固件版本、协议分析或无线测试证据。 **[其他 AI 逆向 · 进行中]**
-- [显示器固件里的HDCP身份：Xusheng Li的AI发现、镜像调查与两款真机边界](../cases/xusheng-li-ai-monitor-firmware-hdcp-identity-study.md) — 转述称AI先在公开固件发现HDCP接收端证书与私钥；814镜像、303型号不等于全部真机确认，新帖具名Pixio PX278 Wave与Samsung U32J590握手测试及627份固件统计，均未复现。 **[其他 AI 逆向 · 待验证]**
+- [显示器固件里的HDCP身份：Xusheng Li的AI发现、镜像调查与两款真机边界](../cases/xusheng-li-ai-monitor-firmware-hdcp-identity-study.md) — 转述称AI在公开固件发现HDCP身份，814镜像与303型号不是逐台真机验证；12月13日回复提醒其中一台握手证书不同于固件所存，不应把公开文件等同实际使用。 **[其他 AI 逆向 · 待验证]**
 - [MetroZ扫描到CAD：雷哥介绍Revo Agents的AI逆向建模路线](../cases/revopoint-metroz-revo-agents-scan-to-cad-project.md) — 雷哥介绍Revopoint MetroZ／Plus配独立订阅Revo Agents，把扫描网格转为可编辑CAD以便曲面重建和改型；产品预售与价格是转述，未测精度或建模结果。 **[其他 AI 逆向 · 相关项目]**
 - [华硕幻系列第三方电源限功耗：REA固件与Agent测线的双路径idea](../cases/asus-zephyrus-charger-rea-firmware-patch-idea.md) — sayako_8964建议REA研究华硕幻系列固件以绕过第三方电源限制，后又提原厂线、逻辑分析仪接Agent和BIOS／VBIOS；原用户称有EC物理控制，未有patch或硬件实现。 **[REA · 待验证]**
 - [飞针机械臂接相机与逻辑分析仪：WilliamF的AI电路逆向idea](../cases/williamf-flying-probe-ai-circuit-reversing-idea.md) — WilliamF想把飞针测试设备、相机、逻辑分析仪和AI harness接到电脑做电路逆向；作者串澄清设备背景，尚无目标板、控制实现或测量结果。 **[其他 AI 逆向 · 待验证]**

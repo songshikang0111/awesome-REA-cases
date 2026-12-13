@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Android 17认证工具闪退：Bssn称WorkBuddy补丁修复加固组件兼容性](../cases/bssn-android17-authenticator-packed-apk-workbuddy-repair.md) — Bssn报告升级Android17后工作认证APK闪退，Codex/Neon分析后拒修改、Argon中断，最后WorkBuddy定位加固组件并做临时补丁；目标未具名，未测认证安全。 **[其他 AI 逆向 · 待验证]**
 - [HTTPS抓包失败后换看统计库：Opus找到Android视频地址的转述](../cases/opus-android-video-statistics-db-stream-discovery.md) — 澜知AI转述论坛比较：未命名Android App没有下载入口，Astra与Opus都未解开HTTPS，后者据称从播放后写入的统计库取到明文地址；缺少原记录，不能泛化模型优劣。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity研究Google Play套餐：商品元数据不等于8.99美元已购订单](../cases/antigravity-google-play-billing-sku-research-report.md) — jackluos称Antigravity研究计费接口找到组合套餐；Su随后指出仅见元数据与offerIdToken、未见扣款，monthly-transit资格存疑。区域试用与客户端改包风险均为转述，未访问账号验证。 **[其他 AI 逆向 · 待验证]**
 - [180万Android包反编译扫描秘密：一则AI相关滥用事件转述](../cases/android-apk-ai-decompile-secret-scan-secondary-report.md) — AlwaysLearning转述疑似ShinyHunters关联者批量下载、反编译APK并扫描硬编码秘密；AI分工、180万规模与出售结果未核原始报告，不含凭据或操作配方。 **[其他 AI 逆向 · 待验证]**

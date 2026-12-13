@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [RecompNX：AI辅助Switch启动器，整理重编译与原生移植项目](../cases/recompnx-switch-ai-assisted-port-launcher.md) — The Gaming Emporium转述CodyG0228的RecompNX v1.1.0：300余项目目录、279封面与安装管理；AI用于启动器开发，不代表这些游戏均由AI逆向或已逐款验证。 **[其他 AI 逆向 · 相关项目]**
+- [game.com版RE2到GB／GBA：Alexander Miranda提出Claude反编译移植idea](../cases/gamecom-re2-claude-gb-gba-port-idea.md) — Alexander Miranda建议告诉Claude ROM填充信息，再反编译移植到GB/GBA；补读串确认game.com版Resident Evil 2与未用道具/Claire讨论，尚无实现。 **[其他 AI 逆向 · 待验证]**
+- [rpxrecomp：sunryze称AI辅助Wii U静态重编译，让Splatoon运行Linux](../cases/sunryze-rpxrecomp-wiiu-linux-runtime.md) — sunryze承认rpxrecomp开发使用AI，并归功Wii U逆向社区；作者报告Splatoon原生运行Linux、约2GB内存，未核代码或性能。 **[其他 AI 逆向 · 进行中]**
+- [TWIN：从游戏交互反推规则，再写Python世界模型的项目转述](../cases/twin-arc-agi3-executable-world-model-reconstruction.md) — 喵总研究所介绍TWIN以交互观察编写并修正Python孪生模型，报告25个ARC-AGI-3游戏中完成23个、179关；93.3%为转述指标，不是通用游戏成功率。 **[其他 AI 逆向 · 待验证]**
 - [Spiritfarer存档变个人地图：Eduard称Astra解析进度并逆向船坐标](../cases/spiritfarer-astra-desktop-commander-save-map.md) — Eduard Ruzga称与孩子玩到51%卡住后，让Desktop Commander配Astra 6.2解码存档、研究坐标并做任务地图网页；两次提示为自报，无源码或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [PortHub：Claude辅助安装配方，把社区移植接到自己的Android游戏库](../cases/porthub-claude-android-community-port-launcher.md) — The Gaming Emporium介绍PepePondo的PortHub v0.3.11，以Claude Code辅助开发和安装配方；128配方、账号接入及运行范围为转述，不代表作者AI逆向了每款游戏。 **[其他 AI 逆向 · 相关项目]**
 - [GTA VI第一章解锁idea：Shadow Mann提议Claude用IDA保留Jason自由活动](../cases/gta-vi-jason-chapter-one-claude-ida-idea.md) — Shadow Mann提出让Claude等AI用IDA研究任务锁定，留在第一章同时解锁功能；串中另一人自报延长失败计时，但不是AI已完成Mod的证据。 **[其他 AI 逆向 · 进行中]**

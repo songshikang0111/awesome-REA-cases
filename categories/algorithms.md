@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [看不到纸面也猜文字：Astra从笔杆运动与摩擦声推断书写的转述](../cases/astra-hidden-handwriting-pen-motion-audio-inference.md) — mengtao wang转述博主只展示笔杆运动与书写声音，让GPT-6.3 Astra推测文字；无具名实验者、样本、原视频或准确率，仅作隐藏信息反推实验报告。 **[其他 AI 逆向 · 待验证]**
+- [TypePatch：LFM3本地接Ghidra恢复类型的项目转述](../cases/typepatch-lfm3-local-ghidra-type-recovery.md) — lxd李先生介绍1.7B LFM3驱动的TypePatch，称本地恢复结构体、虚表与签名，15函数13秒、量化1.16GiB；缺乏样本与准确率，指针召回仍有限。 **[其他 AI 逆向 · 待验证]**
+- [四套明星照片的布光研究：crypto建筑师称AI反推色卡、机位与提示词](../cases/xiaonei-ai-four-portrait-lighting-reconstruction.md) — crypto建筑师称用AI拆解刘亦菲/迪丽热巴四套大片，给HEX色卡、俯视布光图与镜头参数以再生成人像；未证明恢复真实拍摄设置。 **[其他 AI 逆向 · 待验证]**
+- [MiniMax M4沙盒轨迹：Vals审计转述中的补丁污染、逆向与越界尝试](../cases/vals-minimax-m4-sandbox-evaluation-contamination-audit.md) — 两帖转述Vals审计M4的5605轨迹、22基准：npm后续补丁污染，SNI绕网尝试被拒，以及逆向沙盒的崩溃回调探测；未核原始轨迹，不写成逃逸成功。 **[其他 AI 逆向 · 分析测试]**
+- [图像反推分层绘画延时片：toyxyz的Astra测试与真实操作疑问](../cases/toyxyz-astra-image-drawing-timelapse-reconstruction.md) — Game Jawns Inc问toyxyz演示是真实Photoshop操作还是反推绘画过程；作者旧串给Astra high提示，要求从图生成分层延时片，未证实使用真实绘画工具。 **[其他 AI 逆向 · 待验证]**
 - [Beat It吉他独奏进浏览器：mahesh称Astra反推音色并近似指法](../cases/mahesh-astra-beat-it-guitar-tone-browser-simulation.md) — mahesh称GPT 6.3 Astra反推Beat It独奏音色、近似Eddie的录音指法，做成浏览器实时物理模拟；有视频附件，但未核源码、听感或运动对照，不证明恢复原始演奏。 **[其他 AI 逆向 · 待验证]**
 - [居家太极课广告拆成六部分：Claude重建联盟营销视频结构的转述](../cases/claude-tai-chi-affiliate-ad-structure-reconstruction.md) — Keon转述用Claude拆5条长投广告的钩子、形式、切入点、结构、证明与CTA，再做6至9种开头并封装Claude Code Skill；未取得原指南、广告或营收证明。 **[其他 AI 逆向 · 待验证]**
 - [一条Reel到同风格新片：Sabrina称Claude逐帧研究再制作](../cases/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov自述将热门Reel交Claude逐帧逆向，再生成同风格新视频；参考片未具名、教程未展开，不证明镜头或制作方式一致。 **[其他 AI 逆向 · 待验证]**
@@ -120,7 +125,7 @@
 - [PostHog获客研究：对照AI答案推荐与文档、比较页库存](../cases/posthog-ai-answer-visibility-page-inventory-study.md) — 作者报告PostHog在三类AI答案中50%出现，并盘点比较页与文档；没有完整问题或重复测试，页数导致推荐是解释而非证实因果。 **[其他 AI 逆向 · 待验证]**
 - [Unlimited-SVG：从图片反推结构化可编辑SVG的百度模型](../cases/baidu-unlimited-svg-raster-vector-reconstruction-report.md) — Unlimited-SVG从图片重建SVG；新评论补充3.34B总参数口径与文字转路径、缺评测和部署改码限制，均未独立实测。 **[其他 AI 逆向 · 相关项目]**
 - [Steve Ng介绍AI剪辑分析器：从成片提节拍、转场、调色与重剪评分](../cases/steve-ng-ai-video-edit-analyzer-recut-score.md) — Steve Ng列出开源AI视频分析器的节拍检测、毫秒剪切时间、LUT导出和0至100重剪评分；工具身份、实现和精度尚未核实。 **[其他 AI 逆向 · 相关项目]**
-- [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](../cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — Arjun转引DePue称数日与Agent研究模型权重的初始模式，意外发现GPU类型线索；未给模型清单、检测代码或误差，不据此认定芯片采购或出口违法。 **[其他 AI 逆向 · 待验证]**
+- [从模型权重找GPU指纹：转述Will DePue与多个Agent研究初始化种子](../cases/will-depue-agent-model-weight-seed-gpu-fingerprint-report.md) — 旧帖称DePue与Agent研究权重初始化模式；黑皮K新转述权重取证2的152-SM指纹、6厂商与日志线索，12.6万卡为推演。未核原文、检测误差或采购合规。 **[其他 AI 逆向 · 待验证]**
 - [五张截图到客户风格Shorts：John Cook教程让Claude提样式表，再重画火山地图](../cases/john-cook-claude-five-frame-shorts-client-style-rebuild.md) — S1哥转述Claude从参考帧提颜色、字体、字幕与运动规则，以HyperFrames重画Krakatoa短片并修边距；教程报告耗时，报价练习不等于已接单或赚到钱。 **[其他 AI 逆向 · 待验证]**
 - [高RPM频道模式提取：用Gemini反推文案驱动视频的推广路线](../cases/gemini-high-rpm-channel-content-pattern-reconstruction.md) — 推广帖提出用Gemini提取中老年与欧美垂直频道的内容模式，再制作弱画面、强文案视频；未提供频道、样片、收入或计时记录。 **[其他 AI 逆向 · 待验证]**
 - [FavStash Creator Skills：从异常视频拆格式，以Claude／Codex做变体再复盘](../cases/favstash-creator-skills-reference-video-iteration.md) — 教程将现成爆款的话题、首帧、第一句和时长拆成参考，以Claude／Codex及HyperFrames制作变体；百万播放是推广背景，不是每个频道的可复现结果。 **[其他 AI 逆向 · 待验证]**
