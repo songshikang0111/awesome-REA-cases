@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3779 cases & projects
+# 3791 cases & projects
 
-**Latest case source update:** December 13, 2026, 15:56 · **Last maintained:** December 13, 2026, 16:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 13, 2026, 19:36 · **Last maintained:** December 13, 2026, 20:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, revisit Wii U games on Linux and turn a family game save into a personal map. Concrete targets and checkable evidence matter more than promotional reach. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, revisit Wii U games on Linux and preserve two DOS Mega Man games. Concrete targets and checkable evidence matter more than promotional reach. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-13` report — **Rust and paged MCP** connect functions to evidence. A new v0.2.1 retelling gives **78 seconds on one core, 76 MiB peak**; the 18-second result uses 32 cores. DecBench is project-scored, and sample text can inject instructions. Not rerun here; speed is not correctness or safe tool access. `Analysis test`
@@ -32,7 +32,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[Oxo Synth2: keep Synth1 patches playable](cases/en/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07` report; `2026-12-03` pinned docs — chab credits **Claude-assisted audio measurement, not decompilation**, for a modern plugin with .sy1 imports. Docs list **4,270 reference renders** and cross-platform formats, not proof of identical sound for every patch. MIT code excludes names and icons. Docs read, audio comparisons not run. `In progress`
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[Oblivion Remastered: repair the engine, then measure it](cases/en/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06` release and pinned docs; `2026-12-08` report — LTSharpe credits **Claude Code for profiling and reversing**, with human decisions and playtests. One 4K recording without frame generation reports **51→64 average FPS, 18→46 at the 1% low**; hidden runs still show a long frame, and optional tweaks can change visuals. Docs read, not run here. `Unverified here`
-9. **[Spiritfarer: turn a save into a personal map](cases/en/spiritfarer-astra-desktop-commander-save-map.md)** · `2026-12-13` author report — Stuck at **51% progress** with his child, Eduard Ruzga credits **Desktop Commander and Astra 6.2** with decoding saves, researching ship coordinates and building a map with next quests. Two prompts is his account, not measured work time; no code, save or runnable app was checked here. `Unverified here`
+9. **[Mega Man DOS Duo: preserve two DOS games](cases/en/mega-man-dos-duo-wootbeer-claude-decompilation.md)** · `2026-12-13` release introduction — wootbeer's **C/SDL2 dual-game port** credits Claude Code Opus 5.5 assistance. Byte-matching assembly and C comparisons are reported, not rerun here; **save states are version-bound**, and high-refresh graphics interpolate rather than speed up the original simulation. Still beta; original game files required. `In progress`
 10. **[rpxrecomp: bring Wii U games to Linux](cases/en/sunryze-rpxrecomp-wiiu-linux-runtime.md)** · `2026-12-13` author thread — sunryze reports **native Splatoon and roughly 2 GB RAM**, acknowledges AI-assisted runtime development and credits prior Wii U research. No code or performance test was checked here; “the entire OS” is an author claim, not all-game compatibility. `In progress`
 
 ## Classic cases
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **705** |
-| [Hardware & interoperability](categories/en/hardware.md) | **964** |
-| [Applications & clients](categories/en/apps.md) | **1506** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **604** |
+| [Games & preservation](categories/en/games.md) | **707** |
+| [Hardware & interoperability](categories/en/hardware.md) | **967** |
+| [Applications & clients](categories/en/apps.md) | **1511** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **606** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

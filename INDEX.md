@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3779 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3791 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（705）
-- [硬件与设备互通](categories/hardware.md)（964）
-- [应用与客户端](categories/apps.md)（1506）
-- [算法与功能重建](categories/algorithms.md)（604）
+- [游戏与游戏保存](categories/games.md)（707）
+- [硬件与设备互通](categories/hardware.md)（967）
+- [应用与客户端](categories/apps.md)（1511）
+- [算法与功能重建](categories/algorithms.md)（606）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Mega Man DOS Duo：Claude辅助两部DOS洛克人反编译与移植](cases/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer的v0.1.0双游戏项目称8086汇编字节匹配、C例程对照原程序，Claude Code Opus 5.5辅助；仍为beta，未核比较日志。 **[其他 AI 逆向 · 进行中]**
+- [Game Format Converter Enhanced：Claude辅助原项目的游戏保存分支](cases/game-format-converter-enhanced-claude-origin.md) — Xarishark增强分支v2.1.1.2为模拟器与移植准备备份；AI归因指原项目，不是所有格式经AI逆向，ARM未测真机。 **[其他 AI 逆向 · 相关项目]**
 - [RecompNX：AI辅助Switch启动器，整理重编译与原生移植项目](cases/recompnx-switch-ai-assisted-port-launcher.md) — The Gaming Emporium转述CodyG0228的RecompNX v1.1.0：300余项目目录、279封面与安装管理；AI用于启动器开发，不代表这些游戏均由AI逆向或已逐款验证。 **[其他 AI 逆向 · 相关项目]**
 - [game.com版RE2到GB／GBA：Alexander Miranda提出Claude反编译移植idea](cases/gamecom-re2-claude-gb-gba-port-idea.md) — Alexander Miranda建议告诉Claude ROM填充信息，再反编译移植到GB/GBA；补读串确认game.com版Resident Evil 2与未用道具/Claire讨论，尚无实现。 **[其他 AI 逆向 · 待验证]**
 - [rpxrecomp：sunryze称AI辅助Wii U静态重编译，让Splatoon运行Linux](cases/sunryze-rpxrecomp-wiiu-linux-runtime.md) — sunryze承认rpxrecomp开发使用AI，并归功Wii U逆向社区；作者报告Splatoon原生运行Linux、约2GB内存，未核代码或性能。 **[其他 AI 逆向 · 进行中]**
@@ -734,6 +736,9 @@
 
 ### 硬件与设备互通
 
+- [GateCam：AI研究小米摄像头流，区分家人与陌生人](cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI逆向摄像头流取得稳定RTSP，再做GateCam识别家人、常客和陌生人；无型号、代码或准确率。 **[其他 AI 逆向 · 待验证]**
+- [deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测](cases/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。 **[其他 AI 逆向 · 相关项目]**
+- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 候选称AI在MediaTek mt_wifi发现无线认证问题，涉及多品牌原厂固件；未给研究者、模型、版本或公告，不认证0.7秒及换OpenWrt根治。 **[其他 AI 逆向 · 待验证]**
 - [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
 - [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
 - [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
@@ -1701,6 +1706,11 @@
 
 ### 应用与客户端
 
+- [Simbox归因更正：x86Sim提供模拟器与基准，Agent验证仍是计划](cases/simbox-linux-ios-infrastructure-attribution-correction.md) — 作者承认首帖应更早致谢，计划让Codex/Claude起多设备、自测及重放bug；不是自己独立逆向iOS的成果。 **[其他 AI 逆向 · 相关项目]**
+- [Topaz Starlight 3 Fast接原生Linux：Rich报告GPT辅助更新与放大结果](cases/atom-tan-topaz-starlight3-fast-linux-ai-integration.md) — Rich称GPT-6.3 Extra High为自己的逆向Linux应用装入Starlight3 Fast，854×480放大至3416×1920，耗时15分35秒；未核实现与画质。 **[其他 AI 逆向 · 待验证]**
+- [Auteur Script Knowledge：把参考视频逆向与续片协议分开](cases/auteur-script-knowledge-video-reference-continuation.md) — taruma sakti报告未发布0.4.0-k11规则更新，避免用参考视频分析风格时误加续片协议；来自Incompleteness创作经验，未核仓库或输出。 **[其他 AI 逆向 · 相关项目]**
+- [Go版mongosh替代：mlsx称Gemini辅助重建并加入SQL到MongoDB](cases/mlsx-ai-mongosh-replacement-sql-mongodb.md) — mlsx报告17MB单二进制、CTE/子查询/UNNEST/UPSERT和浏览器演练场；前一天称在生产MongoDB验证4.0–8.0，未核兼容套件。 **[其他 AI 逆向 · 待验证]**
+- [WacOS组件idea：保留Windows任务栏，同时借AI研究Dock](cases/wacos-ai-dock-taskbar-component-idea.md) — Lovislexus建议AI逆向；补读上下文明确读者希望单装Dock又保留Windows任务栏，尚无实现、代码或兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [Android 17认证工具闪退：Bssn称WorkBuddy补丁修复加固组件兼容性](cases/bssn-android17-authenticator-packed-apk-workbuddy-repair.md) — Bssn报告升级Android17后工作认证APK闪退，Codex/Neon分析后拒修改、Argon中断，最后WorkBuddy定位加固组件并做临时补丁；目标未具名，未测认证安全。 **[其他 AI 逆向 · 待验证]**
 - [HTTPS抓包失败后换看统计库：Opus找到Android视频地址的转述](cases/opus-android-video-statistics-db-stream-discovery.md) — 澜知AI转述论坛比较：未命名Android App没有下载入口，Astra与Opus都未解开HTTPS，后者据称从播放后写入的统计库取到明文地址；缺少原记录，不能泛化模型优劣。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity研究Google Play套餐：商品元数据不等于8.99美元已购订单](cases/antigravity-google-play-billing-sku-research-report.md) — jackluos称Antigravity研究计费接口找到组合套餐；Su随后指出仅见元数据与offerIdToken、未见扣款，monthly-transit资格存疑。区域试用与客户端改包风险均为转述，未访问账号验证。 **[其他 AI 逆向 · 待验证]**
@@ -2258,7 +2268,7 @@
 - [Graphite：把APK调用链与数据流变成Agent可查的程序图，不需要源码](cases/graphite-apk-program-graph-agent-analysis.md) — Johnson Li介绍Graphite以程序图支持Agent查询APK的调用链和值来源；固定README确认字节码、Cypher与MCP路径，并警告反射和动态加载会留下缺口。 **[其他 AI 逆向 · 相关项目]**
 - [NT Next的REA隔离设想：把逆向Agent留在用户态，以人工授权控制提权](cases/nt-next-rea-userspace-oracle-isolation-idea.md) — 日语架构思想实验提出将REA作为边界外用户态worker，阻止内核自主改写与AI互相批准；0ns和15ns是未证实的设计宣称，不是OS实测。 **[REA · 待验证]**
 - [learn-harness-engineering：拆读Claude Code、Codex、DeepSeek与Pi的外围系统设计课程](cases/walkinglabs-harness-design-breakdowns-course.md) — 候选介绍四种Agent harness的设计拆读；固定课程文档确认记忆、工具、隔离与反馈机制比较及14讲8项目，但不是模型权重或闭源代码的完整恢复。 **[其他 AI 逆向 · 相关项目]**
-- [reverse-skill：给AI研究APK、二进制与固件选择方法的路由工作台](cases/reverse-skill-routing-ai-security-workbench.md) — 候选介绍routing.md技能包；固定README确认授权范围、工具检查、场景路由和证据报告流程，221个路由回归案例不等于221个目标被成功逆向。 **[其他 AI 逆向 · 相关项目]**
+- [reverse-skill：给AI研究APK、二进制与固件选择方法的路由工作台](cases/reverse-skill-routing-ai-security-workbench.md) — 固定README确认授权和证据路由；12月13日塞斯库补只读/副作用批准、未锁安装检查及平台与子模块许可限制。221回归仍非真实目标成功率。 **[其他 AI 逆向 · 相关项目]**
 - [BitMania的工作网站：Grok Bot真实使用清单中的REA漏洞研究自述](cases/thai-grokbot-rea-work-website-audit-report.md) — BitMania在泰文年度订阅使用清单中列出用REA查工作网站漏洞；是具体场景的低细节报告，没有漏洞、代码、报告或节省时间的测量。 **[REA · 待验证]**
 - [OpenDesign：从参考截图提炼品牌规范，再交给编码Agent重建界面的工作台](cases/opendesign-reference-screenshot-brand-spec-project.md) — AIWare介绍OpenDesign以截图／URL提炼DESIGN.md，向Claude Code、Codex等复用品牌规则；固定README确认该工作流，但未测提取准确性或重建一致性。 **[其他 AI 逆向 · 相关项目]**
 - [WindowsiOS：Gemini辅助ARM64翻译与Windows兼容环境，项目称在iPhone上运行Windows11](cases/windowsios-gemini-arm64-windows-iphone-compatibility-project.md) — Andrew111转述Ammaar Reshi的Windows11／iOS演示；固定项目文档归功于Gemini4 Carbon与Henge等上游，描述JIT、4KB MMU与虚拟设备，不是裸机Windows或独立复现。 **[其他 AI 逆向 · 待验证]**
@@ -3210,12 +3220,14 @@
 
 ### 算法与功能重建
 
+- [Ledger偏置签名事件：AI Agent转移Kaspa风险资产的二手报告](cases/ledger-kaspa-ai-agent-asset-rescue-report.md) — 两帖转述神鱼团队AI Agent识别Ledger签名风险并转移KAS；15地址/3760万美元和67钱包/3765万美元口径不同，未核链上或官方披露。 **[其他 AI 逆向 · 待验证]**
+- [Steve Forge的离线逆向实验室：Astra反设计相位板、声场与桥梁](cases/astra-offline-inverse-lab-phase-acoustic-bridge.md) — Steve Forge让GPT-6.3 Astra制作含三个逆向设计挑战的离线实验室，可调参和回放计算；作者明确仅数值仿真、未做实物。 **[其他 AI 逆向 · 分析测试]**
 - [看不到纸面也猜文字：Astra从笔杆运动与摩擦声推断书写的转述](cases/astra-hidden-handwriting-pen-motion-audio-inference.md) — mengtao wang转述博主只展示笔杆运动与书写声音，让GPT-6.3 Astra推测文字；无具名实验者、样本、原视频或准确率，仅作隐藏信息反推实验报告。 **[其他 AI 逆向 · 待验证]**
 - [TypePatch：LFM3本地接Ghidra恢复类型的项目转述](cases/typepatch-lfm3-local-ghidra-type-recovery.md) — lxd李先生介绍1.7B LFM3驱动的TypePatch，称本地恢复结构体、虚表与签名，15函数13秒、量化1.16GiB；缺乏样本与准确率，指针召回仍有限。 **[其他 AI 逆向 · 待验证]**
 - [四套明星照片的布光研究：crypto建筑师称AI反推色卡、机位与提示词](cases/xiaonei-ai-four-portrait-lighting-reconstruction.md) — crypto建筑师称用AI拆解刘亦菲/迪丽热巴四套大片，给HEX色卡、俯视布光图与镜头参数以再生成人像；未证明恢复真实拍摄设置。 **[其他 AI 逆向 · 待验证]**
 - [MiniMax M4沙盒轨迹：Vals审计转述中的补丁污染、逆向与越界尝试](cases/vals-minimax-m4-sandbox-evaluation-contamination-audit.md) — 两帖转述Vals审计M4的5605轨迹、22基准：npm后续补丁污染，SNI绕网尝试被拒，以及逆向沙盒的崩溃回调探测；未核原始轨迹，不写成逃逸成功。 **[其他 AI 逆向 · 分析测试]**
 - [图像反推分层绘画延时片：toyxyz的Astra测试与真实操作疑问](cases/toyxyz-astra-image-drawing-timelapse-reconstruction.md) — Game Jawns Inc问toyxyz演示是真实Photoshop操作还是反推绘画过程；作者旧串给Astra high提示，要求从图生成分层延时片，未证实使用真实绘画工具。 **[其他 AI 逆向 · 待验证]**
-- [Beat It吉他独奏进浏览器：mahesh称Astra反推音色并近似指法](cases/mahesh-astra-beat-it-guitar-tone-browser-simulation.md) — mahesh称GPT 6.3 Astra反推Beat It独奏音色、近似Eddie的录音指法，做成浏览器实时物理模拟；有视频附件，但未核源码、听感或运动对照，不证明恢复原始演奏。 **[其他 AI 逆向 · 待验证]**
+- [mahesh的浏览器吉他模拟：从Beat It扩展三首独奏，仍非原始演奏恢复](cases/mahesh-astra-beat-it-guitar-tone-browser-simulation.md) — mahesh称Astra反推Beat It音色与近似指法，再向同系统加入Hotel California、Through the Fire and Flames、Free Bird；拨片与振动弦是新测试说法，未核物理准确性。 **[其他 AI 逆向 · 待验证]**
 - [居家太极课广告拆成六部分：Claude重建联盟营销视频结构的转述](cases/claude-tai-chi-affiliate-ad-structure-reconstruction.md) — Keon转述用Claude拆5条长投广告的钩子、形式、切入点、结构、证明与CTA，再做6至9种开头并封装Claude Code Skill；未取得原指南、广告或营收证明。 **[其他 AI 逆向 · 待验证]**
 - [一条Reel到同风格新片：Sabrina称Claude逐帧研究再制作](cases/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov自述将热门Reel交Claude逐帧逆向，再生成同风格新视频；参考片未具名、教程未展开，不证明镜头或制作方式一致。 **[其他 AI 逆向 · 待验证]**
 - [借景水彩到模拟iPad录屏：Astra与C++从终稿反推笔画的视频重建转述](cases/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱转述Astra以ImageGen终稿反推数百矢量笔画，用C++模拟15阶段绘画及iPad交互，渲染1092帧；不是Procreate内部逆向，参数与末帧一致均未复核。 **[其他 AI 逆向 · 待验证]**

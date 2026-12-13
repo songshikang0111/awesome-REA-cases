@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Mega Man DOS Duo：Claude辅助两部DOS洛克人反编译与移植](../cases/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer的v0.1.0双游戏项目称8086汇编字节匹配、C例程对照原程序，Claude Code Opus 5.5辅助；仍为beta，未核比较日志。 **[其他 AI 逆向 · 进行中]**
+- [Game Format Converter Enhanced：Claude辅助原项目的游戏保存分支](../cases/game-format-converter-enhanced-claude-origin.md) — Xarishark增强分支v2.1.1.2为模拟器与移植准备备份；AI归因指原项目，不是所有格式经AI逆向，ARM未测真机。 **[其他 AI 逆向 · 相关项目]**
 - [RecompNX：AI辅助Switch启动器，整理重编译与原生移植项目](../cases/recompnx-switch-ai-assisted-port-launcher.md) — The Gaming Emporium转述CodyG0228的RecompNX v1.1.0：300余项目目录、279封面与安装管理；AI用于启动器开发，不代表这些游戏均由AI逆向或已逐款验证。 **[其他 AI 逆向 · 相关项目]**
 - [game.com版RE2到GB／GBA：Alexander Miranda提出Claude反编译移植idea](../cases/gamecom-re2-claude-gb-gba-port-idea.md) — Alexander Miranda建议告诉Claude ROM填充信息，再反编译移植到GB/GBA；补读串确认game.com版Resident Evil 2与未用道具/Claire讨论，尚无实现。 **[其他 AI 逆向 · 待验证]**
 - [rpxrecomp：sunryze称AI辅助Wii U静态重编译，让Splatoon运行Linux](../cases/sunryze-rpxrecomp-wiiu-linux-runtime.md) — sunryze承认rpxrecomp开发使用AI，并归功Wii U逆向社区；作者报告Splatoon原生运行Linux、约2GB内存，未核代码或性能。 **[其他 AI 逆向 · 进行中]**

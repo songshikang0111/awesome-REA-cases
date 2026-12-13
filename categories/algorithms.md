@@ -2,12 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Ledger偏置签名事件：AI Agent转移Kaspa风险资产的二手报告](../cases/ledger-kaspa-ai-agent-asset-rescue-report.md) — 两帖转述神鱼团队AI Agent识别Ledger签名风险并转移KAS；15地址/3760万美元和67钱包/3765万美元口径不同，未核链上或官方披露。 **[其他 AI 逆向 · 待验证]**
+- [Steve Forge的离线逆向实验室：Astra反设计相位板、声场与桥梁](../cases/astra-offline-inverse-lab-phase-acoustic-bridge.md) — Steve Forge让GPT-6.3 Astra制作含三个逆向设计挑战的离线实验室，可调参和回放计算；作者明确仅数值仿真、未做实物。 **[其他 AI 逆向 · 分析测试]**
 - [看不到纸面也猜文字：Astra从笔杆运动与摩擦声推断书写的转述](../cases/astra-hidden-handwriting-pen-motion-audio-inference.md) — mengtao wang转述博主只展示笔杆运动与书写声音，让GPT-6.3 Astra推测文字；无具名实验者、样本、原视频或准确率，仅作隐藏信息反推实验报告。 **[其他 AI 逆向 · 待验证]**
 - [TypePatch：LFM3本地接Ghidra恢复类型的项目转述](../cases/typepatch-lfm3-local-ghidra-type-recovery.md) — lxd李先生介绍1.7B LFM3驱动的TypePatch，称本地恢复结构体、虚表与签名，15函数13秒、量化1.16GiB；缺乏样本与准确率，指针召回仍有限。 **[其他 AI 逆向 · 待验证]**
 - [四套明星照片的布光研究：crypto建筑师称AI反推色卡、机位与提示词](../cases/xiaonei-ai-four-portrait-lighting-reconstruction.md) — crypto建筑师称用AI拆解刘亦菲/迪丽热巴四套大片，给HEX色卡、俯视布光图与镜头参数以再生成人像；未证明恢复真实拍摄设置。 **[其他 AI 逆向 · 待验证]**
 - [MiniMax M4沙盒轨迹：Vals审计转述中的补丁污染、逆向与越界尝试](../cases/vals-minimax-m4-sandbox-evaluation-contamination-audit.md) — 两帖转述Vals审计M4的5605轨迹、22基准：npm后续补丁污染，SNI绕网尝试被拒，以及逆向沙盒的崩溃回调探测；未核原始轨迹，不写成逃逸成功。 **[其他 AI 逆向 · 分析测试]**
 - [图像反推分层绘画延时片：toyxyz的Astra测试与真实操作疑问](../cases/toyxyz-astra-image-drawing-timelapse-reconstruction.md) — Game Jawns Inc问toyxyz演示是真实Photoshop操作还是反推绘画过程；作者旧串给Astra high提示，要求从图生成分层延时片，未证实使用真实绘画工具。 **[其他 AI 逆向 · 待验证]**
-- [Beat It吉他独奏进浏览器：mahesh称Astra反推音色并近似指法](../cases/mahesh-astra-beat-it-guitar-tone-browser-simulation.md) — mahesh称GPT 6.3 Astra反推Beat It独奏音色、近似Eddie的录音指法，做成浏览器实时物理模拟；有视频附件，但未核源码、听感或运动对照，不证明恢复原始演奏。 **[其他 AI 逆向 · 待验证]**
+- [mahesh的浏览器吉他模拟：从Beat It扩展三首独奏，仍非原始演奏恢复](../cases/mahesh-astra-beat-it-guitar-tone-browser-simulation.md) — mahesh称Astra反推Beat It音色与近似指法，再向同系统加入Hotel California、Through the Fire and Flames、Free Bird；拨片与振动弦是新测试说法，未核物理准确性。 **[其他 AI 逆向 · 待验证]**
 - [居家太极课广告拆成六部分：Claude重建联盟营销视频结构的转述](../cases/claude-tai-chi-affiliate-ad-structure-reconstruction.md) — Keon转述用Claude拆5条长投广告的钩子、形式、切入点、结构、证明与CTA，再做6至9种开头并封装Claude Code Skill；未取得原指南、广告或营收证明。 **[其他 AI 逆向 · 待验证]**
 - [一条Reel到同风格新片：Sabrina称Claude逐帧研究再制作](../cases/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov自述将热门Reel交Claude逐帧逆向，再生成同风格新视频；参考片未具名、教程未展开，不证明镜头或制作方式一致。 **[其他 AI 逆向 · 待验证]**
 - [借景水彩到模拟iPad录屏：Astra与C++从终稿反推笔画的视频重建转述](../cases/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱转述Astra以ImageGen终稿反推数百矢量笔画，用C++模拟15阶段绘画及iPad交互，渲染1092帧；不是Procreate内部逆向，参数与末帧一致均未复核。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Simbox归因更正：x86Sim提供模拟器与基准，Agent验证仍是计划](../cases/simbox-linux-ios-infrastructure-attribution-correction.md) — 作者承认首帖应更早致谢，计划让Codex/Claude起多设备、自测及重放bug；不是自己独立逆向iOS的成果。 **[其他 AI 逆向 · 相关项目]**
+- [Topaz Starlight 3 Fast接原生Linux：Rich报告GPT辅助更新与放大结果](../cases/atom-tan-topaz-starlight3-fast-linux-ai-integration.md) — Rich称GPT-6.3 Extra High为自己的逆向Linux应用装入Starlight3 Fast，854×480放大至3416×1920，耗时15分35秒；未核实现与画质。 **[其他 AI 逆向 · 待验证]**
+- [Auteur Script Knowledge：把参考视频逆向与续片协议分开](../cases/auteur-script-knowledge-video-reference-continuation.md) — taruma sakti报告未发布0.4.0-k11规则更新，避免用参考视频分析风格时误加续片协议；来自Incompleteness创作经验，未核仓库或输出。 **[其他 AI 逆向 · 相关项目]**
+- [Go版mongosh替代：mlsx称Gemini辅助重建并加入SQL到MongoDB](../cases/mlsx-ai-mongosh-replacement-sql-mongodb.md) — mlsx报告17MB单二进制、CTE/子查询/UNNEST/UPSERT和浏览器演练场；前一天称在生产MongoDB验证4.0–8.0，未核兼容套件。 **[其他 AI 逆向 · 待验证]**
+- [WacOS组件idea：保留Windows任务栏，同时借AI研究Dock](../cases/wacos-ai-dock-taskbar-component-idea.md) — Lovislexus建议AI逆向；补读上下文明确读者希望单装Dock又保留Windows任务栏，尚无实现、代码或兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [Android 17认证工具闪退：Bssn称WorkBuddy补丁修复加固组件兼容性](../cases/bssn-android17-authenticator-packed-apk-workbuddy-repair.md) — Bssn报告升级Android17后工作认证APK闪退，Codex/Neon分析后拒修改、Argon中断，最后WorkBuddy定位加固组件并做临时补丁；目标未具名，未测认证安全。 **[其他 AI 逆向 · 待验证]**
 - [HTTPS抓包失败后换看统计库：Opus找到Android视频地址的转述](../cases/opus-android-video-statistics-db-stream-discovery.md) — 澜知AI转述论坛比较：未命名Android App没有下载入口，Astra与Opus都未解开HTTPS，后者据称从播放后写入的统计库取到明文地址；缺少原记录，不能泛化模型优劣。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity研究Google Play套餐：商品元数据不等于8.99美元已购订单](../cases/antigravity-google-play-billing-sku-research-report.md) — jackluos称Antigravity研究计费接口找到组合套餐；Su随后指出仅见元数据与offerIdToken、未见扣款，monthly-transit资格存疑。区域试用与客户端改包风险均为转述，未访问账号验证。 **[其他 AI 逆向 · 待验证]**
@@ -559,7 +564,7 @@
 - [Graphite：把APK调用链与数据流变成Agent可查的程序图，不需要源码](../cases/graphite-apk-program-graph-agent-analysis.md) — Johnson Li介绍Graphite以程序图支持Agent查询APK的调用链和值来源；固定README确认字节码、Cypher与MCP路径，并警告反射和动态加载会留下缺口。 **[其他 AI 逆向 · 相关项目]**
 - [NT Next的REA隔离设想：把逆向Agent留在用户态，以人工授权控制提权](../cases/nt-next-rea-userspace-oracle-isolation-idea.md) — 日语架构思想实验提出将REA作为边界外用户态worker，阻止内核自主改写与AI互相批准；0ns和15ns是未证实的设计宣称，不是OS实测。 **[REA · 待验证]**
 - [learn-harness-engineering：拆读Claude Code、Codex、DeepSeek与Pi的外围系统设计课程](../cases/walkinglabs-harness-design-breakdowns-course.md) — 候选介绍四种Agent harness的设计拆读；固定课程文档确认记忆、工具、隔离与反馈机制比较及14讲8项目，但不是模型权重或闭源代码的完整恢复。 **[其他 AI 逆向 · 相关项目]**
-- [reverse-skill：给AI研究APK、二进制与固件选择方法的路由工作台](../cases/reverse-skill-routing-ai-security-workbench.md) — 候选介绍routing.md技能包；固定README确认授权范围、工具检查、场景路由和证据报告流程，221个路由回归案例不等于221个目标被成功逆向。 **[其他 AI 逆向 · 相关项目]**
+- [reverse-skill：给AI研究APK、二进制与固件选择方法的路由工作台](../cases/reverse-skill-routing-ai-security-workbench.md) — 固定README确认授权和证据路由；12月13日塞斯库补只读/副作用批准、未锁安装检查及平台与子模块许可限制。221回归仍非真实目标成功率。 **[其他 AI 逆向 · 相关项目]**
 - [BitMania的工作网站：Grok Bot真实使用清单中的REA漏洞研究自述](../cases/thai-grokbot-rea-work-website-audit-report.md) — BitMania在泰文年度订阅使用清单中列出用REA查工作网站漏洞；是具体场景的低细节报告，没有漏洞、代码、报告或节省时间的测量。 **[REA · 待验证]**
 - [OpenDesign：从参考截图提炼品牌规范，再交给编码Agent重建界面的工作台](../cases/opendesign-reference-screenshot-brand-spec-project.md) — AIWare介绍OpenDesign以截图／URL提炼DESIGN.md，向Claude Code、Codex等复用品牌规则；固定README确认该工作流，但未测提取准确性或重建一致性。 **[其他 AI 逆向 · 相关项目]**
 - [WindowsiOS：Gemini辅助ARM64翻译与Windows兼容环境，项目称在iPhone上运行Windows11](../cases/windowsios-gemini-arm64-windows-iphone-compatibility-project.md) — Andrew111转述Ammaar Reshi的Windows11／iOS演示；固定项目文档归功于Gemini4 Carbon与Henge等上游，描述JIT、4KB MMU与虚拟设备，不是裸机Windows或独立复现。 **[其他 AI 逆向 · 待验证]**

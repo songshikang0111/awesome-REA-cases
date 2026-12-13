@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [GateCam：AI研究小米摄像头流，区分家人与陌生人](../cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI逆向摄像头流取得稳定RTSP，再做GateCam识别家人、常客和陌生人；无型号、代码或准确率。 **[其他 AI 逆向 · 待验证]**
+- [deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测](../cases/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。 **[其他 AI 逆向 · 相关项目]**
+- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](../cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 候选称AI在MediaTek mt_wifi发现无线认证问题，涉及多品牌原厂固件；未给研究者、模型、版本或公告，不认证0.7秒及换OpenWrt根治。 **[其他 AI 逆向 · 待验证]**
 - [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](../cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
 - [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](../cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
 - [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](../cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
