@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3791 cases & projects
+# 3802 cases & projects
 
-**Latest case source update:** December 13, 2026, 19:36 · **Last maintained:** December 13, 2026, 20:12 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 13, 2026, 23:46 · **Last maintained:** December 14, 2026, 00:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, revisit Wii U games on Linux and preserve two DOS Mega Man games. Concrete targets and checkable evidence matter more than promotional reach. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, preserve DOS games and test what a faster replacement actually does. These picks balance concrete uses with evidence readers can inspect—not just attention or a claimed success rate. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-13` report — **Rust and paged MCP** connect functions to evidence. A new v0.2.1 retelling gives **78 seconds on one core, 76 MiB peak**; the 18-second result uses 32 cores. DecBench is project-scored, and sample text can inject instructions. Not rerun here; speed is not correctness or safe tool access. `Analysis test`
@@ -52,9 +52,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | Category | Entries |
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **707** |
-| [Hardware & interoperability](categories/en/hardware.md) | **967** |
-| [Applications & clients](categories/en/apps.md) | **1511** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **606** |
+| [Hardware & interoperability](categories/en/hardware.md) | **970** |
+| [Applications & clients](categories/en/apps.md) | **1516** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **609** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [用Astra听DJ衔接与remix：从成品反推制作的学习idea](../cases/astra-native-audio-dj-transition-remix-study-idea.md) — 作者转述看到Astra原生音频解析DJ衔接、remix与音乐视觉重构的演示，倾向让AI操作音乐工具来学习；没有曲目、步骤或验证输出。 **[其他 AI 逆向 · 待验证]**
+- [MIM研究视频App双层虚拟机：13小时10分签名还原的转述](../cases/minimax-mim-video-app-dual-vm-signature-report.md) — 二手帖称MIM在MCode自写符号执行工具，挂机13小时10分研究未具名视频App双层VM，一天复刻多数核心签名算法并校验通过；无测试明细。 **[其他 AI 逆向 · 待验证]**
+- [MIM反推自定义字节码密钥：3745条与352／352匹配的二手报告](../cases/minimax-mim-custom-bytecode-key-formula-report.md) — 候选称二进制磨剑让MIM以黑盒探针研究3745条自定义字节码，3小时43分推出密钥公式、352/352逐字节一致；未给任务或验证集定义。 **[其他 AI 逆向 · 待验证]**
 - [Ledger偏置签名事件：AI Agent转移Kaspa风险资产的二手报告](../cases/ledger-kaspa-ai-agent-asset-rescue-report.md) — 两帖转述神鱼团队AI Agent识别Ledger签名风险并转移KAS；15地址/3760万美元和67钱包/3765万美元口径不同，未核链上或官方披露。 **[其他 AI 逆向 · 待验证]**
 - [Steve Forge的离线逆向实验室：Astra反设计相位板、声场与桥梁](../cases/astra-offline-inverse-lab-phase-acoustic-bridge.md) — Steve Forge让GPT-6.3 Astra制作含三个逆向设计挑战的离线实验室，可调参和回放计算；作者明确仅数值仿真、未做实物。 **[其他 AI 逆向 · 分析测试]**
 - [看不到纸面也猜文字：Astra从笔杆运动与摩擦声推断书写的转述](../cases/astra-hidden-handwriting-pen-motion-audio-inference.md) — mengtao wang转述博主只展示笔杆运动与书写声音，让GPT-6.3 Astra推测文字；无具名实验者、样本、原视频或准确率，仅作隐藏信息反推实验报告。 **[其他 AI 逆向 · 待验证]**

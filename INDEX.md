@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3791 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3802 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（707）
-- [硬件与设备互通](categories/hardware.md)（967）
-- [应用与客户端](categories/apps.md)（1511）
-- [算法与功能重建](categories/algorithms.md)（606）
+- [硬件与设备互通](categories/hardware.md)（970）
+- [应用与客户端](categories/apps.md)（1516）
+- [算法与功能重建](categories/algorithms.md)（609）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -736,9 +736,12 @@
 
 ### 硬件与设备互通
 
-- [GateCam：AI研究小米摄像头流，区分家人与陌生人](cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI逆向摄像头流取得稳定RTSP，再做GateCam识别家人、常客和陌生人；无型号、代码或准确率。 **[其他 AI 逆向 · 待验证]**
+- [忘记配网按键的DIY日历：AI经USB识别ESP32与菜单方法](cases/diy-esp32-calendar-ai-usb-menu-recovery.md) — 作者称旧DIY电子日历需重新配网，AI网上查固件失败后，经USB读取设备固件与配置、识别ESP32并找回按键方法；未给型号或日志。 **[其他 AI 逆向 · 待验证]**
+- [HTC One M8旧机恢复：日报转述本地Qwen与Hermes编写刷机工具](cases/htc-one-m8-hermes-qwen-local-firmware-recovery-report.md) — 日报称Reddit用户以本地Qwen4-35B-A3B配Hermes Agent救回OTA后循环启动的HTC One M8，AI写刷机工具、人按组合键；未取得原串或日志。 **[其他 AI 逆向 · 待验证]**
+- [B02N与EKD01电助力车显示器：两年逆向后以Gemini／qwen3.5完成Android应用](cases/b02n-ekd01-ebike-display-android-gemini-qwen.md) — 法语作者称为Bafang与Tongsheng电机用B02N/EKD01显示器开发Android应用，断续逆向两年，以Gemini和本地qwen3.5收尾并征反馈；未核协议或真机兼容。 **[其他 AI 逆向 · 进行中]**
+- [GateCam：AI研究小米摄像头流，区分家人与陌生人](cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI取得摄像头RTSP；后续GateCam回复补充Xiaomi 360、家用笔记本CPU识别与语音问候家人，未有准确率或完整型号。 **[其他 AI 逆向 · 待验证]**
 - [deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测](cases/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。 **[其他 AI 逆向 · 相关项目]**
-- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 候选称AI在MediaTek mt_wifi发现无线认证问题，涉及多品牌原厂固件；未给研究者、模型、版本或公告，不认证0.7秒及换OpenWrt根治。 **[其他 AI 逆向 · 待验证]**
+- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 后续葡语帖把mt_wifi研究归于Mohammed al-Ramadany及其Flint 2，称多数漏洞借LLM发现；至多40次认证尝试与约10秒密钥恢复是不同任务，未核公告或复现。 **[其他 AI 逆向 · 待验证]**
 - [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
 - [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
 - [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
@@ -1706,6 +1709,11 @@
 
 ### 应用与客户端
 
+- [Corsair iCue重建：回复者称用Craft-Anything配合编程AI完成](cases/craft-anything-corsair-icue-rebuild-report.md) — 葡语回复者称已用Craft-Anything研究重做Corsair iCue，并推荐配Claude Code、Codex或REA；没说实际选了哪一个，也无兼容测试。 **[其他 AI 逆向 · 待验证]**
+- [Logitech软件重建idea：在iCue之后继续用Craft-Anything与AI](cases/craft-anything-logitech-app-rebuild-idea.md) — 同一回复者在自述重建iCue后，计划用Craft-Anything与编程AI研究Logitech软件；未命名具体应用或外设，也没报告开始或完成。 **[其他 AI 逆向 · 待验证]**
+- [Baiz／白泽：把APK逆向与漏洞审计交给分阶段Agent的工具转述](cases/baiz-agent-apk-reverse-audit-pipeline.md) — 介绍称Baiz接受APK，以不同Agent串联拆包、逆向、代码及接口审计、设备验证，输出Markdown/Word报告；未读源码或验证漏洞。 **[其他 AI 逆向 · 相关项目]**
+- [MIM／MCode静态脱壳：转述二进制磨剑44分钟还原DEX](cases/minimax-mim-mcode-static-dex-unpacking-report.md) — 候选称二进制磨剑在MCode给MiniMax内测MIM三个工具，无真机和动态调试，44分钟静态脱壳还原真实DEX；未有样本与日志。 **[其他 AI 逆向 · 待验证]**
+- [把VMProtect 3.10教程交给AI：围绕同一样本入口重建的学习idea](cases/vmprotect310-tutorial-ai-entrypoint-rebuild-idea.md) — 候选推荐两篇VMP 3.10教程作为AI辅助学习材料；教程对同一64位程序的两种保护比较，称恢复四条x64指令并运行EXE，不是AI执行结果。 **[其他 AI 逆向 · 相关项目]**
 - [Simbox归因更正：x86Sim提供模拟器与基准，Agent验证仍是计划](cases/simbox-linux-ios-infrastructure-attribution-correction.md) — 作者承认首帖应更早致谢，计划让Codex/Claude起多设备、自测及重放bug；不是自己独立逆向iOS的成果。 **[其他 AI 逆向 · 相关项目]**
 - [Topaz Starlight 3 Fast接原生Linux：Rich报告GPT辅助更新与放大结果](cases/atom-tan-topaz-starlight3-fast-linux-ai-integration.md) — Rich称GPT-6.3 Extra High为自己的逆向Linux应用装入Starlight3 Fast，854×480放大至3416×1920，耗时15分35秒；未核实现与画质。 **[其他 AI 逆向 · 待验证]**
 - [Auteur Script Knowledge：把参考视频逆向与续片协议分开](cases/auteur-script-knowledge-video-reference-continuation.md) — taruma sakti报告未发布0.4.0-k11规则更新，避免用参考视频分析风格时误加续片协议；来自Incompleteness创作经验，未核仓库或输出。 **[其他 AI 逆向 · 相关项目]**
@@ -3220,6 +3228,9 @@
 
 ### 算法与功能重建
 
+- [用Astra听DJ衔接与remix：从成品反推制作的学习idea](cases/astra-native-audio-dj-transition-remix-study-idea.md) — 作者转述看到Astra原生音频解析DJ衔接、remix与音乐视觉重构的演示，倾向让AI操作音乐工具来学习；没有曲目、步骤或验证输出。 **[其他 AI 逆向 · 待验证]**
+- [MIM研究视频App双层虚拟机：13小时10分签名还原的转述](cases/minimax-mim-video-app-dual-vm-signature-report.md) — 二手帖称MIM在MCode自写符号执行工具，挂机13小时10分研究未具名视频App双层VM，一天复刻多数核心签名算法并校验通过；无测试明细。 **[其他 AI 逆向 · 待验证]**
+- [MIM反推自定义字节码密钥：3745条与352／352匹配的二手报告](cases/minimax-mim-custom-bytecode-key-formula-report.md) — 候选称二进制磨剑让MIM以黑盒探针研究3745条自定义字节码，3小时43分推出密钥公式、352/352逐字节一致；未给任务或验证集定义。 **[其他 AI 逆向 · 待验证]**
 - [Ledger偏置签名事件：AI Agent转移Kaspa风险资产的二手报告](cases/ledger-kaspa-ai-agent-asset-rescue-report.md) — 两帖转述神鱼团队AI Agent识别Ledger签名风险并转移KAS；15地址/3760万美元和67钱包/3765万美元口径不同，未核链上或官方披露。 **[其他 AI 逆向 · 待验证]**
 - [Steve Forge的离线逆向实验室：Astra反设计相位板、声场与桥梁](cases/astra-offline-inverse-lab-phase-acoustic-bridge.md) — Steve Forge让GPT-6.3 Astra制作含三个逆向设计挑战的离线实验室，可调参和回放计算；作者明确仅数值仿真、未做实物。 **[其他 AI 逆向 · 分析测试]**
 - [看不到纸面也猜文字：Astra从笔杆运动与摩擦声推断书写的转述](cases/astra-hidden-handwriting-pen-motion-audio-inference.md) — mengtao wang转述博主只展示笔杆运动与书写声音，让GPT-6.3 Astra推测文字；无具名实验者、样本、原视频或准确率，仅作隐藏信息反推实验报告。 **[其他 AI 逆向 · 待验证]**

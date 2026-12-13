@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Corsair iCue重建：回复者称用Craft-Anything配合编程AI完成](../cases/craft-anything-corsair-icue-rebuild-report.md) — 葡语回复者称已用Craft-Anything研究重做Corsair iCue，并推荐配Claude Code、Codex或REA；没说实际选了哪一个，也无兼容测试。 **[其他 AI 逆向 · 待验证]**
+- [Logitech软件重建idea：在iCue之后继续用Craft-Anything与AI](../cases/craft-anything-logitech-app-rebuild-idea.md) — 同一回复者在自述重建iCue后，计划用Craft-Anything与编程AI研究Logitech软件；未命名具体应用或外设，也没报告开始或完成。 **[其他 AI 逆向 · 待验证]**
+- [Baiz／白泽：把APK逆向与漏洞审计交给分阶段Agent的工具转述](../cases/baiz-agent-apk-reverse-audit-pipeline.md) — 介绍称Baiz接受APK，以不同Agent串联拆包、逆向、代码及接口审计、设备验证，输出Markdown/Word报告；未读源码或验证漏洞。 **[其他 AI 逆向 · 相关项目]**
+- [MIM／MCode静态脱壳：转述二进制磨剑44分钟还原DEX](../cases/minimax-mim-mcode-static-dex-unpacking-report.md) — 候选称二进制磨剑在MCode给MiniMax内测MIM三个工具，无真机和动态调试，44分钟静态脱壳还原真实DEX；未有样本与日志。 **[其他 AI 逆向 · 待验证]**
+- [把VMProtect 3.10教程交给AI：围绕同一样本入口重建的学习idea](../cases/vmprotect310-tutorial-ai-entrypoint-rebuild-idea.md) — 候选推荐两篇VMP 3.10教程作为AI辅助学习材料；教程对同一64位程序的两种保护比较，称恢复四条x64指令并运行EXE，不是AI执行结果。 **[其他 AI 逆向 · 相关项目]**
 - [Simbox归因更正：x86Sim提供模拟器与基准，Agent验证仍是计划](../cases/simbox-linux-ios-infrastructure-attribution-correction.md) — 作者承认首帖应更早致谢，计划让Codex/Claude起多设备、自测及重放bug；不是自己独立逆向iOS的成果。 **[其他 AI 逆向 · 相关项目]**
 - [Topaz Starlight 3 Fast接原生Linux：Rich报告GPT辅助更新与放大结果](../cases/atom-tan-topaz-starlight3-fast-linux-ai-integration.md) — Rich称GPT-6.3 Extra High为自己的逆向Linux应用装入Starlight3 Fast，854×480放大至3416×1920，耗时15分35秒；未核实现与画质。 **[其他 AI 逆向 · 待验证]**
 - [Auteur Script Knowledge：把参考视频逆向与续片协议分开](../cases/auteur-script-knowledge-video-reference-continuation.md) — taruma sakti报告未发布0.4.0-k11规则更新，避免用参考视频分析风格时误加续片协议；来自Incompleteness创作经验，未核仓库或输出。 **[其他 AI 逆向 · 相关项目]**
