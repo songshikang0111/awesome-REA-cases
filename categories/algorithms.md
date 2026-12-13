@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Beat It吉他独奏进浏览器：mahesh称Astra反推音色并近似指法](../cases/mahesh-astra-beat-it-guitar-tone-browser-simulation.md) — mahesh称GPT 6.3 Astra反推Beat It独奏音色、近似Eddie的录音指法，做成浏览器实时物理模拟；有视频附件，但未核源码、听感或运动对照，不证明恢复原始演奏。 **[其他 AI 逆向 · 待验证]**
+- [居家太极课广告拆成六部分：Claude重建联盟营销视频结构的转述](../cases/claude-tai-chi-affiliate-ad-structure-reconstruction.md) — Keon转述用Claude拆5条长投广告的钩子、形式、切入点、结构、证明与CTA，再做6至9种开头并封装Claude Code Skill；未取得原指南、广告或营收证明。 **[其他 AI 逆向 · 待验证]**
 - [一条Reel到同风格新片：Sabrina称Claude逐帧研究再制作](../cases/sabrina-claude-viral-reel-frame-style-reconstruction.md) — Sabrina Ramonov自述将热门Reel交Claude逐帧逆向，再生成同风格新视频；参考片未具名、教程未展开，不证明镜头或制作方式一致。 **[其他 AI 逆向 · 待验证]**
 - [借景水彩到模拟iPad录屏：Astra与C++从终稿反推笔画的视频重建转述](../cases/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱转述Astra以ImageGen终稿反推数百矢量笔画，用C++模拟15阶段绘画及iPad交互，渲染1092帧；不是Procreate内部逆向，参数与末帧一致均未复核。 **[其他 AI 逆向 · 待验证]**
 - [Codex学EnkaNetwork蓝图格式：先生成并导入，路由与压缩仍在研究](../cases/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro称Codex学习配方、布局与EnkaNetwork文件格式后生成蓝图并导入网站；仍在学逻辑和路由，未完成整理压缩。 **[其他 AI 逆向 · 进行中]**

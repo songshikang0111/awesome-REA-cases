@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3763 cases & projects
+# 3767 cases & projects
 
-**Latest case source update:** December 13, 2026, 06:56 · **Last maintained:** December 13, 2026, 08:10 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 13, 2026, 11:56 · **Last maintained:** December 13, 2026, 12:11 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -25,7 +25,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 **10 worth reading**: recover an old compiler, put an N64 online, turn a family game save into a personal map and ask whether faster replacements do the same work. Concrete targets and checkable evidence matter more than promotional reach. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
-2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-12` reports — **Rust and paged MCP** connect functions to evidence. Evening retellings add **shell32.dll in 21 seconds** and warn that malicious sample text can instruct the agent. DecBench is project-scored; replay counts and memory metrics differ across reports. Not rerun here; speed is not correctness or safe tool access. `Analysis test`
+2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-13` report — **Rust and paged MCP** connect functions to evidence. A new v0.2.1 retelling gives **78 seconds on one core, 76 MiB peak**; the 18-second result uses 32 cores. DecBench is project-scored, and sample text can inject instructions. Not rerun here; speed is not correctness or safe tool access. `Analysis test`
 3. **[SC64 Link: put an original N64 online](cases/en/sc64-link-summercart64-claude-esp32-usb-wifi.md)** · `2026-12-12` author thread; `2026-12-05` pinned docs — Hudson Brendon credits **Claude-assisted SummerCart64 research and new ESP32-S3 firmware** for Wi-Fi, achievements and cloud saves without a nearby PC. Netplay was tried only with Mario Kart 64; achievement sampling can miss frames, and password-free defaults need care. Docs read, hardware not tested here. `In progress`
 4. **[USB Blaster clones: trace the CPLD's origin](cases/en/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06` author article; `2026-12-07` retelling — Doug Brown has **Claude iterate Quartus designs**, then supplies ixo-jtag context after a first result misses 90 fuses. He reports **all 30,682 fuses matching on each of two clones**; not unique source recovery or a GPL ruling. Article read, comparison not rerun. `Analysis test`
 5. **[CleverGit: faster, but is it equivalent?](cases/en/clevergit-llm-git-reimplementation-benchmark-audit.md)** · `2026-12-12` audit and reply — Robert Penner credits **Astra, Claude and Neon** with checking a Git reimplementation: fsck, gc and archive reportedly do different work. **32,335 passing upstream tests** do not establish equal-semantics speedups; a reply describes broader real-repository testing underway. Source-level findings are the author's, not reproduced here. `Analysis test`
@@ -53,8 +53,8 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **701** |
 | [Hardware & interoperability](categories/en/hardware.md) | **962** |
-| [Applications & clients](categories/en/apps.md) | **1503** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **597** |
+| [Applications & clients](categories/en/apps.md) | **1505** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **599** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

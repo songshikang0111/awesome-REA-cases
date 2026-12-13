@@ -2,11 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [HTTPS抓包失败后换看统计库：Opus找到Android视频地址的转述](../cases/opus-android-video-statistics-db-stream-discovery.md) — 澜知AI转述论坛比较：未命名Android App没有下载入口，Astra与Opus都未解开HTTPS，后者据称从播放后写入的统计库取到明文地址；缺少原记录，不能泛化模型优劣。 **[其他 AI 逆向 · 待验证]**
+- [Antigravity研究Google Play套餐：商品元数据不等于8.99美元已购订单](../cases/antigravity-google-play-billing-sku-research-report.md) — jackluos称Antigravity研究计费接口找到组合套餐；Su随后指出仅见元数据与offerIdToken、未见扣款，monthly-transit资格存疑。区域试用与客户端改包风险均为转述，未访问账号验证。 **[其他 AI 逆向 · 待验证]**
 - [180万Android包反编译扫描秘密：一则AI相关滥用事件转述](../cases/android-apk-ai-decompile-secret-scan-secondary-report.md) — AlwaysLearning转述疑似ShinyHunters关联者批量下载、反编译APK并扫描硬编码秘密；AI分工、180万规模与出售结果未核原始报告，不含凭据或操作配方。 **[其他 AI 逆向 · 待验证]**
 - [Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码](../cases/kampus-ai-mvp-figma-token-reconstruction.md) — 作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。 **[未确认使用 REA · 进行中]**
 - [从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述](../cases/claude-code-hooks-harness-security-layer-report.md) — 作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。 **[未确认使用 REA · 进行中]**
 - [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](../cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
-- [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik.介绍GPT-code-video-skills从视频提关键帧、镜头节奏与视觉风格，再给二创提示和代码出片；662技能、免费与兼容性为介绍者说法，且其承认提示恢复不保证准确。 **[其他 AI 逆向 · 相关项目]**
+- [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — GPT-code-video-skills据称从参考片拆镜头并代码重建；新帖说明662项是分类目录，SAFE只据README评级。rea-video基础、MIT与兼容性为转述，未审代码或运行。 **[其他 AI 逆向 · 相关项目]**
 - [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](../cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**
 - [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](../cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
 - [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](../cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
@@ -84,7 +86,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月12日晚转述shell32.dll约3.4万函数21秒、DecBench项目自算58.0%及提示注入权限边界。78秒、内存与回放分母须分口径，均未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月13日新转述列v0.2.1单核78秒、峰值76MiB与DecBench优化集39.6%，均为项目口径。旧18秒32核、内存及回放分母分开保留，未重跑。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
