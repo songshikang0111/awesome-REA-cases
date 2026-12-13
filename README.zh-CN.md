@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3754 个案例与项目
+# 3763 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 13 日 03:30 · **最近维护：**2026 年 12 月 13 日 04:20 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 13 日 06:56 · **最近维护：**2026 年 12 月 13 日 08:10 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器，让原机N64联网，重新接通阅读书库，也追问更快的替代品是否做了同样的工作。具体目标与可核对证据比宣传热度更重要。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器，让原机N64联网，把亲子游戏存档变成个人地图，也追问更快的替代品是否做了同样的工作。具体目标与可核对证据比宣传热度更重要。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-12`报告 — **Rust与分页MCP**把函数接回证据。晚间转述补充**shell32.dll耗时21秒**，也提醒恶意样本文本会向Agent发指令。DecBench是项目自算，不同报告的回放计数与内存口径有分歧。本合集未重跑；速度不等于正确性或工具权限安全。`分析测试`
@@ -32,7 +32,7 @@
 6. **[Oxo Synth2：让Synth1音色继续可用](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07`介绍；`2026-12-03`固定文档 — chab将现代插件重建归功**Claude辅助音频测绘，而非反编译**，支持.sy1导入。文档列**4270份参考录音**与跨平台格式，不证明所有音色声音完全一致。MIT代码不含名称与图标授权；已读文档，未运行音频对照。`进行中`
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 8. **[Oblivion Remastered：修引擎，再量实际效果](cases/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06`发布与固定文档；`2026-12-08`转述 — LTSharpe将**性能分析与逆向归功Claude Code**，人决定并逐版试玩。单次4K无帧生成录制报告**平均51→64 FPS、1%低帧18→46**；隐藏运行仍有长帧，可选项可能改变画面。已读文档，未运行。`未独立核验`
-9. **[HybridLink：替换封闭的调试器固件](cases/stm32world-hybridlink-claude-usb-stlink-firmware.md)** · `2026-12-10`转述与固定文档 — 转述称STM32World用**Claude Code与USB抓包**四小时做出ST-Link兼容初版，不是全部后续功能工时。文档记录**CubeIDE调试与运行时切换CMSIS-DAP**，也警告测试不足、刷写失败可能需SWD恢复，尚未随量产探针出货。已读文档，未测硬件。`进行中`
+9. **[Spiritfarer：把存档变成个人地图](cases/spiritfarer-astra-desktop-commander-save-map.md)** · `2026-12-13`作者报告 — 与孩子玩到**51%进度**卡住后，Eduard Ruzga称以**Desktop Commander和Astra 6.2**解码存档、研究船位坐标，再做出地图与下一步任务。两次提示是自述，不是实测工时；未核代码、存档或可运行网页。`未独立核验`
 10. **[Goodreads MCP：重新接通自己的阅读书库](cases/awesamarth-goodreads-internal-endpoints-mcp.md)** · `2026-12-13`作者报告；`2026-12-12`固定文档 — Samarth称**逆向内部接口，让Agent读写书架、评分与评论**；未说明逆向阶段是否用AI。评分会移到read，从主要书架移除会删除书库记录。已读文档，未访问账号或测试写入。`未独立核验`
 
 ## 经典案例
@@ -51,9 +51,9 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **697** |
-| [硬件与设备互通](categories/hardware.md) | **960** |
-| [应用与客户端](categories/apps.md) | **1500** |
+| [游戏与游戏保存](categories/games.md) | **701** |
+| [硬件与设备互通](categories/hardware.md) | **962** |
+| [应用与客户端](categories/apps.md) | **1503** |
 | [算法与功能重建](categories/algorithms.md) | **597** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)

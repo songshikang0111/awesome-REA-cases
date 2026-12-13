@@ -10,15 +10,15 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3754 entries**, organized by use case, without a Top-N or popularity threshold.
+**3763 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (697)
-- [Hardware and interoperability](categories/en/hardware.md) (960)
-- [Applications and clients](categories/en/apps.md) (1500)
+- [Games and preservation](categories/en/games.md) (701)
+- [Hardware and interoperability](categories/en/hardware.md) (962)
+- [Applications and clients](categories/en/apps.md) (1503)
 - [Algorithms and feature recovery](categories/en/algorithms.md) (597)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
@@ -28,6 +28,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Spiritfarer saves become a personal map: Eduard credits Astra with progress decoding and ship-coordinate research](cases/en/spiritfarer-astra-desktop-commander-save-map.md) — Stuck at 51% with his child, Eduard Ruzga says Desktop Commander and Astra 6.2 decoded saves, researched coordinates and built a quest-map web app. Two prompts is self-reported; no code or runtime comparison was obtained. **[Other AI-assisted work · Needs verification]**
+- [PortHub: Claude-assisted installation recipes connect community ports to an Android game library](cases/en/porthub-claude-android-community-port-launcher.md) — The Gaming Emporium introduces PepePondo's PortHub v0.3.11, crediting Claude Code for development and installation recipes. Its 128 recipes, account integration and runtime scope are relayed claims, not evidence of AI reversing every game. **[Other AI-assisted work · Related project]**
+- [A GTA VI Chapter 1 unlock idea: Shadow Mann proposes Claude and IDA to preserve Jason's free roam](cases/en/gta-vi-jason-chapter-one-claude-ida-idea.md) — Shadow Mann proposes AI use of IDA to unlock features while staying in Chapter 1. Another participant reports extending a mission-failure timer, not evidence that AI has completed the mod. **[Other AI-assisted work · In progress]**
+- [Astra upgrades an anti-game-reversing project: Bobopig claims defense against REA and RAEA](cases/en/astra-anti-game-reverse-engineering-defense-project.md) — Bobopig says GPT 6.3 Astra upgraded an anti-game-reversing project to immediately resist REA/RAEA. No named game, protection mechanism or adversarial comparison establishes effectiveness. **[Other AI-assisted work · Needs verification]**
 - [Wings of Fury: Lon Seidman credits Claude and ChatGPT with decompiling and reimagining an Apple II game](cases/en/lon-seidman-wings-of-fury-claude-chatgpt-reimagining.md) — Lon Seidman reports using Claude and ChatGPT together to decompile and reimagine the classic Apple II game Wings of Fury. Code, completeness and runtime comparisons are unavailable. **[Other AI-assisted work · Needs verification]**
 - [Stratos rebuilds Saturn Sega Rally: Claude-assisted function ports with timing caveats](cases/en/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium introduces Stratos v1.0.1. A pinned README credits danisandoval's Claude, Ghidra and BizHawk workflow for porting SH-2 logic to native Windows C++, including a reported 60 Hz mode. Not run independently. **[Other AI-assisted work · Needs verification]**
 - [Ricocheting shields and a whip in No Rest for the Wicked: Venompool bounds the AI-assisted changes](cases/en/venompool-wicked-ai-shield-whip-mod.md) — Venompool reports AI-assisted changes to Wicked's shield trajectory, enemy ricochets, whip physics and elemental effects, explicitly reusing existing runes and animations. Code and playability were not checked; the assets are not all AI originals. **[Other AI-assisted work · In progress]**
@@ -728,6 +732,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Linux agents controlling an iPhone to organize photos: CantBeBlank's Codex and Claude Code direction](cases/en/linux-codex-claude-iphone-photo-control-idea.md) — In Hebrew, CantBeBlank says he runs Codex and Claude Code on Linux and seeks iPhone control for effortless photo organization. REA's meaning is ambiguous; no protocol, implementation or successful result is supplied. **[REA use unconfirmed · In progress]**
+- [Sony A7 IV boot and photo-signing research: a Spanish post credits David Buchanan and Claude-written payload code](cases/en/sony-a7iv-claude-boot-c2pa-buchanan-report.md) — A retelling credits David Buchanan with Claude-assisted A7 IV boot research, fastboot/USB code and C2PA signing-risk findings. The original and hardware were not checked; key-extraction timing and A7 V impact remain unconfirmed. **[Other AI-assisted work · Needs verification]**
 - [Research toward macOS on an iPad Air 2: Celestial links Claude use to reversing projects in a cost discussion](cases/en/celestial-ipad-air2-macos-claude-research.md) — In an iPad Air 2 macOS cost thread, Celestial紗雪 says Claude Ultra supports Apple tools and reversing projects. This is an author-reported device-research direction without boot, driver or compatibility validation. **[Other AI-assisted work · In progress]**
 - [SC64 Link: Claude-assisted SummerCart64 research turns an ESP32-S3 into an N64 Wi-Fi bridge](cases/en/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon credits Claude with SummerCart64 reversing and new ESP firmware for Wi-Fi, achievements and saves on original hardware. Netplay was tried only with Mario Kart 64; achievement sampling and password-free defaults have limits. **[Other AI-assisted work · In progress]**
 - [A Tmall Genie as a Mac microphone: Codex fails to find IN Sugar 6 firmware, then bridges official calls](cases/en/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk could not obtain IN Sugar 6 firmware with Codex, then used the official calling app in a Mac Android emulator with Core Audio and BlackHole to feed ChatGPT. Internet access, answering and hanging up remain necessary. **[Other AI-assisted work · Needs verification]**
@@ -1691,6 +1697,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Reported decompilation and secret scanning of 1.8 million Android packages: a secondary AI-abuse account](cases/en/android-apk-ai-decompile-secret-scan-secondary-report.md) — AlwaysLearning relays a suspected ShinyHunters affiliate's bulk APK download, decompilation and hardcoded-secret scanning. AI roles, the 1.8 million scale and sales were not checked against the original report; no credentials or operational recipe are included. **[Other AI-assisted work · Needs verification]**
+- [Kampus reconstructs a design system from AI draft screens: three-tier Figma tokens and a shared web/mobile codebase](cases/en/kampus-ai-mvp-figma-token-reconstruction.md) — The poster says AI built the Kampus MVP and now describes extracting a three-tier Figma token system and rebuilding shared Next.js/Expo code. AI's role during reconstruction and actual deliverables remain unspecified. **[REA use unconfirmed · In progress]**
+- [From Claude Code hook research to an AI security layer: Bitan Dutta's six-month project account](cases/en/claude-code-hooks-harness-security-layer-report.md) — A poster describes six months studying Claude Code's agent harness, especially hooks, while building an AI security layer. Product name, source and enforcement tests are absent; customers and growth are self-reported and AI-assisted reversing methods unspecified. **[REA use unconfirmed · In progress]**
 - [Goodreads internal endpoints through MCP: Samarth lets agents read and change personal shelves, ratings and reviews](cases/en/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth reports reversing Goodreads internal endpoints and releasing an MCP server for Claude and other agents. Pinned docs describe login and write side effects; no API call was tested here, and AI use during reversing is unspecified. **[Other AI-assisted work · Needs verification]**
 - [GPT-code-video-skills: a reported toolkit for shot analysis, prompt inference and code-based video reconstruction](cases/en/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik. describes extracting keyframes, shot rhythm and visual style to produce adaptation prompts and code-rendered videos. The 662 skills, free use and compatibility are promotional claims; the poster admits prompt inference is not guaranteed accurate. **[Other AI-assisted work · Related project]**
 - [REA workflow V4 versus V5: khaled asks Astra to reassess his process; 20% is only a model quote](cases/en/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled proposes an Astra 6.3 reassessment and competing REA workflow, then reports V4 beating V5. Projects, scoring and run records are missing; a quoted claim of 20% worse results with ordinary REA is not measured improvement. **[REA · Analysis test]**

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [180万Android包反编译扫描秘密：一则AI相关滥用事件转述](../cases/android-apk-ai-decompile-secret-scan-secondary-report.md) — AlwaysLearning转述疑似ShinyHunters关联者批量下载、反编译APK并扫描硬编码秘密；AI分工、180万规模与出售结果未核原始报告，不含凭据或操作配方。 **[其他 AI 逆向 · 待验证]**
+- [Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码](../cases/kampus-ai-mvp-figma-token-reconstruction.md) — 作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。 **[未确认使用 REA · 进行中]**
+- [从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述](../cases/claude-code-hooks-harness-security-layer-report.md) — 作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。 **[未确认使用 REA · 进行中]**
 - [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](../cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
 - [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik.介绍GPT-code-video-skills从视频提关键帧、镜头节奏与视觉风格，再给二创提示和代码出片；662技能、免费与兼容性为介绍者说法，且其承认提示恢复不保证准确。 **[其他 AI 逆向 · 相关项目]**
 - [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](../cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**

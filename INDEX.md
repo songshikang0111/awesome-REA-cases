@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3754 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3763 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（697）
-- [硬件与设备互通](categories/hardware.md)（960）
-- [应用与客户端](categories/apps.md)（1500）
+- [游戏与游戏保存](categories/games.md)（701）
+- [硬件与设备互通](categories/hardware.md)（962）
+- [应用与客户端](categories/apps.md)（1503）
 - [算法与功能重建](categories/algorithms.md)（597）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,10 @@
 
 ### 游戏与游戏保存
 
+- [Spiritfarer存档变个人地图：Eduard称Astra解析进度并逆向船坐标](cases/spiritfarer-astra-desktop-commander-save-map.md) — Eduard Ruzga称与孩子玩到51%卡住后，让Desktop Commander配Astra 6.2解码存档、研究坐标并做任务地图网页；两次提示为自报，无源码或运行对照。 **[其他 AI 逆向 · 待验证]**
+- [PortHub：Claude辅助安装配方，把社区移植接到自己的Android游戏库](cases/porthub-claude-android-community-port-launcher.md) — The Gaming Emporium介绍PepePondo的PortHub v0.3.11，以Claude Code辅助开发和安装配方；128配方、账号接入及运行范围为转述，不代表作者AI逆向了每款游戏。 **[其他 AI 逆向 · 相关项目]**
+- [GTA VI第一章解锁idea：Shadow Mann提议Claude用IDA保留Jason自由活动](cases/gta-vi-jason-chapter-one-claude-ida-idea.md) — Shadow Mann提出让Claude等AI用IDA研究任务锁定，留在第一章同时解锁功能；串中另一人自报延长失败计时，但不是AI已完成Mod的证据。 **[其他 AI 逆向 · 进行中]**
+- [用Astra升级游戏反逆向项目：Bobopig自称能抵御REA与RAEA](cases/astra-anti-game-reverse-engineering-defense-project.md) — Bobopig称GPT 6.3 Astra升级了游戏反逆向项目，可立即防住REA／RAEA；无具名游戏、保护机制或攻防对照，不能当有效防护结论。 **[其他 AI 逆向 · 待验证]**
 - [Wings of Fury：Lon Seidman称用Claude与ChatGPT反编译再重新构想Apple II游戏](cases/lon-seidman-wings-of-fury-claude-chatgpt-reimagining.md) — Lon Seidman报告将经典Apple II游戏Wings of Fury交Claude与ChatGPT共同反编译并重新构想；没有可核的代码、完整度或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Stratos重建土星Sega Rally：Claude辅助逐函数移植，保留时序差异边界](cases/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium介绍Stratos v1.0.1；固定README确认danisandoval用Claude、Ghidra和BizHawk对照将SH-2逻辑移植到C++，报告60Hz原生Windows游戏，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [No Rest for the Wicked盾牌弹射与鞭子：Venompool解释AI辅助改动的边界](cases/venompool-wicked-ai-shield-whip-mod.md) — Venompool报告用AI修改Wicked的盾牌轨迹、敌间弹射及鞭子物理与元素效果，明确投掷动画、符文和攻击动画已有；未核代码或可玩结果，不称AI原创全部素材。 **[其他 AI 逆向 · 进行中]**
@@ -726,6 +730,8 @@
 
 ### 硬件与设备互通
 
+- [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
+- [Sony A7 IV启动与照片签名研究：西语帖转述David Buchanan用Claude写payload](cases/sony-a7iv-claude-boot-c2pa-buchanan-report.md) — 转述称David Buchanan以Claude辅助A7 IV启动研究，编写fastboot与USB代码，指出照片C2PA签名风险；没有读原文或核硬件，不能确认密钥提取速度与A7 V影响。 **[其他 AI 逆向 · 待验证]**
 - [iPad Air 2跑macOS的研究：Celestial在费用回复中说明Claude支持逆向项目](cases/celestial-ipad-air2-macos-claude-research.md) — Celestial紗雪在iPad Air 2运行macOS的费用串中称需Claude Ultra维护Apple相关工具与逆向项目；是具名设备研究的作者自述，没有启动、驱动或兼容性验证。 **[其他 AI 逆向 · 进行中]**
 - [SC64 Link：Claude研究SummerCart64，把ESP32-S3变成N64联网桥](cases/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon称用Claude逆向SummerCart64并从零写ESP固件，让原机接Wi-Fi、成就与存档；网战只试Mario Kart 64，成就采样与默认无密码均有限制。 **[其他 AI 逆向 · 进行中]**
 - [天猫精灵当Mac麦克风：Codex没找到IN糖6固件，改走官方通话与音频桥](cases/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk想取IN糖6麦克风，催Codex找固件未果；改用Mac安卓模拟器跑官方网络通话，再以Core Audio和BlackHole接入ChatGPT，仍需联网接听与挂断。 **[其他 AI 逆向 · 待验证]**
@@ -1689,6 +1695,9 @@
 
 ### 应用与客户端
 
+- [180万Android包反编译扫描秘密：一则AI相关滥用事件转述](cases/android-apk-ai-decompile-secret-scan-secondary-report.md) — AlwaysLearning转述疑似ShinyHunters关联者批量下载、反编译APK并扫描硬编码秘密；AI分工、180万规模与出售结果未核原始报告，不含凭据或操作配方。 **[其他 AI 逆向 · 待验证]**
+- [Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码](cases/kampus-ai-mvp-figma-token-reconstruction.md) — 作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。 **[未确认使用 REA · 进行中]**
+- [从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述](cases/claude-code-hooks-harness-security-layer-report.md) — 作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。 **[未确认使用 REA · 进行中]**
 - [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
 - [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](cases/gpt-code-video-skills-reference-video-reconstruction.md) — 7ik.介绍GPT-code-video-skills从视频提关键帧、镜头节奏与视觉风格，再给二创提示和代码出片；662技能、免费与兼容性为介绍者说法，且其承认提示恢复不保证准确。 **[其他 AI 逆向 · 相关项目]**
 - [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**

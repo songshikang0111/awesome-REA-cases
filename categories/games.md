@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Spiritfarer存档变个人地图：Eduard称Astra解析进度并逆向船坐标](../cases/spiritfarer-astra-desktop-commander-save-map.md) — Eduard Ruzga称与孩子玩到51%卡住后，让Desktop Commander配Astra 6.2解码存档、研究坐标并做任务地图网页；两次提示为自报，无源码或运行对照。 **[其他 AI 逆向 · 待验证]**
+- [PortHub：Claude辅助安装配方，把社区移植接到自己的Android游戏库](../cases/porthub-claude-android-community-port-launcher.md) — The Gaming Emporium介绍PepePondo的PortHub v0.3.11，以Claude Code辅助开发和安装配方；128配方、账号接入及运行范围为转述，不代表作者AI逆向了每款游戏。 **[其他 AI 逆向 · 相关项目]**
+- [GTA VI第一章解锁idea：Shadow Mann提议Claude用IDA保留Jason自由活动](../cases/gta-vi-jason-chapter-one-claude-ida-idea.md) — Shadow Mann提出让Claude等AI用IDA研究任务锁定，留在第一章同时解锁功能；串中另一人自报延长失败计时，但不是AI已完成Mod的证据。 **[其他 AI 逆向 · 进行中]**
+- [用Astra升级游戏反逆向项目：Bobopig自称能抵御REA与RAEA](../cases/astra-anti-game-reverse-engineering-defense-project.md) — Bobopig称GPT 6.3 Astra升级了游戏反逆向项目，可立即防住REA／RAEA；无具名游戏、保护机制或攻防对照，不能当有效防护结论。 **[其他 AI 逆向 · 待验证]**
 - [Wings of Fury：Lon Seidman称用Claude与ChatGPT反编译再重新构想Apple II游戏](../cases/lon-seidman-wings-of-fury-claude-chatgpt-reimagining.md) — Lon Seidman报告将经典Apple II游戏Wings of Fury交Claude与ChatGPT共同反编译并重新构想；没有可核的代码、完整度或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Stratos重建土星Sega Rally：Claude辅助逐函数移植，保留时序差异边界](../cases/stratos-sega-rally-saturn-claude-native-port.md) — The Gaming Emporium介绍Stratos v1.0.1；固定README确认danisandoval用Claude、Ghidra和BizHawk对照将SH-2逻辑移植到C++，报告60Hz原生Windows游戏，未独立运行。 **[其他 AI 逆向 · 待验证]**
 - [No Rest for the Wicked盾牌弹射与鞭子：Venompool解释AI辅助改动的边界](../cases/venompool-wicked-ai-shield-whip-mod.md) — Venompool报告用AI修改Wicked的盾牌轨迹、敌间弹射及鞭子物理与元素效果，明确投掷动画、符文和攻击动画已有；未核代码或可玩结果，不称AI原创全部素材。 **[其他 AI 逆向 · 进行中]**

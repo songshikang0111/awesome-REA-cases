@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](../cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
+- [Sony A7 IV启动与照片签名研究：西语帖转述David Buchanan用Claude写payload](../cases/sony-a7iv-claude-boot-c2pa-buchanan-report.md) — 转述称David Buchanan以Claude辅助A7 IV启动研究，编写fastboot与USB代码，指出照片C2PA签名风险；没有读原文或核硬件，不能确认密钥提取速度与A7 V影响。 **[其他 AI 逆向 · 待验证]**
 - [iPad Air 2跑macOS的研究：Celestial在费用回复中说明Claude支持逆向项目](../cases/celestial-ipad-air2-macos-claude-research.md) — Celestial紗雪在iPad Air 2运行macOS的费用串中称需Claude Ultra维护Apple相关工具与逆向项目；是具名设备研究的作者自述，没有启动、驱动或兼容性验证。 **[其他 AI 逆向 · 进行中]**
 - [SC64 Link：Claude研究SummerCart64，把ESP32-S3变成N64联网桥](../cases/sc64-link-summercart64-claude-esp32-usb-wifi.md) — Hudson Brendon称用Claude逆向SummerCart64并从零写ESP固件，让原机接Wi-Fi、成就与存档；网战只试Mario Kart 64，成就采样与默认无密码均有限制。 **[其他 AI 逆向 · 进行中]**
 - [天猫精灵当Mac麦克风：Codex没找到IN糖6固件，改走官方通话与音频桥](../cases/forestkk-tmall-in-sugar6-codex-mac-microphone.md) — forestkk想取IN糖6麦克风，催Codex找固件未果；改用Mac安卓模拟器跑官方网络通话，再以Core Audio和BlackHole接入ChatGPT，仍需联网接听与挂断。 **[其他 AI 逆向 · 待验证]**

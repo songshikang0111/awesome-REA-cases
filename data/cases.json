@@ -1,5 +1,149 @@
 [
   {
+    "id":"spiritfarer-astra-desktop-commander-save-map",
+    "title":"Spiritfarer存档变个人地图：Eduard称Astra解析进度并逆向船坐标",
+    "category":"games", "rea":"other-ai", "status":"unverified",
+    "summary":"Eduard Ruzga称与孩子玩到51%卡住后，让Desktop Commander配Astra 6.2解码存档、研究坐标并做任务地图网页；两次提示为自报，无源码或运行对照。",
+    "description":"2026年12月13日04:19:36（北京时间），Eduard Ruzga（@wonderwhy_er）说自己与孩子玩Spiritfarer（原帖写Spirit Farer），解锁二段跳等能力后要重访岛屿，却难记住先前到不了的地点，进度51%时卡住。他让Desktop Commander配Astra 6.2查Mod、作弊或存档编辑的可能性，目标是依据自家实际进度找到下一步，而非重写整部游戏。\n\n作者报告Agent解码了存档，判断已完成及未完成事项，列出可去地点，并生成带交互地图、个性化任务、路标、缩放、资源搜索与实际船位的网页；还称逆向游戏代码，弄清存档船位到地图坐标的转换。两次提示是作者的提示次数，不是总工时或通用自动化成功率。他提及当天另有两件惊喜，但未描述独立目标，未据此另建案例。\n\n补读原帖确认署名及三张图片附件，未分析图片、取得代码、存档、坐标公式或可运行网页。没有游戏版本、平台、存档格式、反编译器、提示全文或任务正确性对照；不能证明所有任务和资源位置正确，也没有修改存档的证据。不把Astra版本改成其他模型名称，REA未说明。未访问玩家文件、运行游戏或独立复现，结果均归作者。",
+    "sources":[{"label":"Eduard的Spiritfarer存档与地图报告，2026-12-13 04:19:36北京时间","url":"https://x.com/i/status/2131846450976051253"}],
+    "snapshot_date":"2026-12-13", "metadata":["封存0赞、20浏览、0转发、0回复；51%进度与两次提示均为作者自述。"],
+    "en":{
+      "title":"Spiritfarer saves become a personal map: Eduard credits Astra with progress decoding and ship-coordinate research",
+      "summary":"Stuck at 51% with his child, Eduard Ruzga says Desktop Commander and Astra 6.2 decoded saves, researched coordinates and built a quest-map web app. Two prompts is self-reported; no code or runtime comparison was obtained.",
+      "description":"At 04:19:36 Beijing time on December 13, 2026, Eduard Ruzga (@wonderwhy_er) describes playing Spiritfarer, written Spirit Farer in the post, with his child. New abilities such as double jump require revisiting islands, but previously inaccessible places are hard to remember, leaving them stuck at 51% progress. He asked Desktop Commander with Astra 6.2 to explore mods, cheats or save editors. The goal was to find next steps from their actual progress, not rebuild the whole game.\n\nHe reports that the agent decoded saves, identified completed and outstanding activities, found reachable destinations and built a web app with an interactive map, personalized quests, waypoints, zoom, resource search and their actual ship position. He also says it reverse-engineered game code to translate the ship's saved position into map coordinates. Two prompts is his prompt count, not total work time or a general automation success rate. He mentions two other surprises that day without describing independent targets; no additional cases are inferred.\n\nSupplementary original-post reading confirms attribution and three image attachments. Images were not analyzed, and no code, save, coordinate formula or runnable web app was obtained. Game version, platform, save format, decompiler, full prompts and quest-correctness comparisons are absent. This does not establish correct locations for all quests and resources, nor is there evidence of save modification. The author's Astra revision is not substituted with another model name; REA use is unspecified. No player files were accessed, game run or result independently reproduced. All outcomes remain attributed to the author.",
+      "metadata":["Sealed: 0 likes, 20 views, 0 reposts, 0 replies. The 51% progress and two prompts are author reports."],
+      "source_labels":["Eduard's Spiritfarer save and map report, December 13, 2026 at 04:19:36 Beijing time"]
+    }
+  },
+  {
+    "id":"porthub-claude-android-community-port-launcher",
+    "title":"PortHub：Claude辅助安装配方，把社区移植接到自己的Android游戏库",
+    "category":"games", "rea":"other-ai", "status":"related-project",
+    "summary":"The Gaming Emporium介绍PepePondo的PortHub v0.3.11，以Claude Code辅助开发和安装配方；128配方、账号接入及运行范围为转述，不代表作者AI逆向了每款游戏。",
+    "description":"2026年12月13日04:25:22（北京时间），The Gaming Emporium（@TheEmporium83）介绍PepePondo开发的Android启动器PortHub v0.3.11，帮助用自己合法持有的Steam、GOG、Epic游戏文件安装社区原生移植、反编译／重编译成果及兼容游戏。完整正文末段明确称开发者广泛使用Claude Code协助开发及单独游戏的安装配方；按AI参与游戏保存工具链的相关项目收录，不声称PortHub或Claude完成所有底层移植的逆向。\n\n介绍称有128个单独配置的配方，包含108款商店游戏及20款主机游戏，另有数百个社区条目；提供下载、文件准备、启动、Unity／GameMaker runner及Steam云存档下载。列举Celeste、Fallout、TUNIC等不等于本合集确认每款可玩。它还介绍备份镜像处理、本地校验、商店令牌加密和桌面入口，均是介绍者说法，不认证安全性或下载来源。\n\n原文同时限制：ARM64 Android，开发者报告在Retroid Pocket 5和AYN Thor测试；部分配方实验性或需手工干预，Epic接入未测，Steam云存档只下载不上传，有些游戏使用兼容／翻译层而非完全原生运行。GPL-3.0和免费为贴文声明，未读仓库、核许可、安装包或配方。没有登录商店、访问令牌、下载游戏或运行移植，未独立复现；合法游戏文件及备份应由使用者自行持有，REA未说明。",
+    "sources":[{"label":"The Gaming Emporium的PortHub v0.3.11介绍与限制，2026-12-13 04:25:22北京时间","url":"https://x.com/i/status/2131847903454912934"}],
+    "snapshot_date":"2026-12-13", "metadata":["候选封存22赞、1070浏览、2转发、0回复；补读原帖的1086浏览不覆盖封存。","Claude归因来自介绍者，未核开发者原始声明；社区底层移植不据此全部归于AI。"],
+    "en":{
+      "title":"PortHub: Claude-assisted installation recipes connect community ports to an Android game library",
+      "summary":"The Gaming Emporium introduces PepePondo's PortHub v0.3.11, crediting Claude Code for development and installation recipes. Its 128 recipes, account integration and runtime scope are relayed claims, not evidence of AI reversing every game.",
+      "description":"At 04:25:22 Beijing time on December 13, 2026, The Gaming Emporium (@TheEmporium83) introduces PepePondo's Android launcher PortHub v0.3.11. It aims to install community native ports, decompilations, recompilations and compatible games from users' legitimately owned Steam, GOG and Epic files. The end of the full text explicitly says the developer extensively uses Claude Code for development and individual game installation recipes. Included as a related AI-assisted game-preservation toolchain project, not a claim that PortHub or Claude reversed all underlying ports.\n\nThe introduction lists 128 individually configured recipes comprising 108 storefront and 20 console games, plus hundreds of community listings. Claimed functions include downloading, file preparation, launching, Unity/GameMaker runners and Steam Cloud save downloads. Listing Celeste, Fallout, TUNIC and others does not mean this collection confirmed playability. Backup-image preparation, local verification, encrypted storefront tokens and home-screen shortcuts are also the commentator's claims, not certification of security or download origins.\n\nThe same text limits support to ARM64 Android, with developer-reported testing on Retroid Pocket 5 and AYN Thor. Some recipes are experimental or require manual intervention. Epic integration is untested, Steam Cloud is download-only, and some games use compatibility or translation layers rather than fully native execution. GPL-3.0 and free availability are post claims; repository, licensing, packages and recipes were not inspected. No storefront login, token access, game download or port execution occurred, and nothing was independently reproduced. Users must supply their own lawful game files and backups. REA use is unspecified.",
+      "metadata":["Sealed candidate: 22 likes, 1,070 views, 2 reposts, 0 replies. The supplementary original's 1,086 views do not replace that snapshot.","Claude attribution comes from the commentator; the developer's original statement was not checked. Underlying community ports are not all credited to AI."],
+      "source_labels":["The Gaming Emporium introduces PortHub v0.3.11 and its limitations, December 13, 2026 at 04:25:22 Beijing time"]
+    }
+  },
+  {
+    "id":"android-apk-ai-decompile-secret-scan-secondary-report",
+    "title":"180万Android包反编译扫描秘密：一则AI相关滥用事件转述",
+    "category":"apps", "rea":"other-ai", "status":"unverified",
+    "summary":"AlwaysLearning转述疑似ShinyHunters关联者批量下载、反编译APK并扫描硬编码秘密；AI分工、180万规模与出售结果未核原始报告，不含凭据或操作配方。",
+    "description":"2026年12月13日04:03:40（北京时间），AlwaysLearning（@WhisperingJack3）以Mobile Apps Are on the Front Line of Financial Cybercrime为题，转述其称Anthropic在2026年9月报告的事件：疑似ShinyHunters关联者分布式下载多个商店的180万份Android应用包，反编译后扫描硬编码秘密，将凭据和令牌发现自动送到Telegram群并出售。这里的目标不是恢复应用完整源码，而是从编译发布物中提取敏感配置，按AI相关逆向滥用的二手报告记录。\n\n9月是帖子给出的原报告时间，不是本窗口新发生事件的确认日期。AI-fueled是转述框架，没有模型、Agent分工、去重方式、包数量日志、命中率或出售证明；180万指其声称的包数量，不能改写成180万独立应用或180万泄露凭据。疑似关联也不是已确认犯罪归属。\n\n补读原帖只确认署名和相同正文，未取得所链文章及Anthropic原始报告，无法独立核实日期、规模、AI实际作用与后续结果。未下载APK、搜索或接触任何秘密、访问群组或执行扫描，不公开凭据或利用步骤，REA未说明。",
+    "sources":[{"label":"AlwaysLearning转述Android批量反编译事件，2026-12-13 04:03:40北京时间；原报告日期仅据该帖","url":"https://x.com/i/status/2131842442894995925"}],
+    "snapshot_date":"2026-12-13", "metadata":["封存0赞、24浏览、0转发、0回复；二手报道未独立确认。"],
+    "en":{
+      "title":"Reported decompilation and secret scanning of 1.8 million Android packages: a secondary AI-abuse account",
+      "summary":"AlwaysLearning relays a suspected ShinyHunters affiliate's bulk APK download, decompilation and hardcoded-secret scanning. AI roles, the 1.8 million scale and sales were not checked against the original report; no credentials or operational recipe are included.",
+      "description":"At 04:03:40 Beijing time on December 13, 2026, AlwaysLearning (@WhisperingJack3) posts Mobile Apps Are on the Front Line of Financial Cybercrime, relaying an event attributed to an Anthropic report in September 2026. A suspected ShinyHunters affiliate allegedly used a distributed operation to download 1.8 million Android packages from multiple stores, decompile them and scan for hardcoded secrets, automatically routing credential and token findings to a Telegram group for sale. The objective is sensitive-configuration extraction from compiled releases, not complete source recovery. This is recorded as a secondary account of AI-related reversing abuse.\n\nSeptember is the original-report date asserted by the post, not confirmation that the event newly occurred in this window. AI-fueled is the account's framing; models, agent roles, deduplication, package-count logs, hit rates and evidence of sales are absent. The 1.8 million figure refers to claimed packages, not necessarily distinct apps or leaked credentials. Suspected affiliation is not confirmed criminal attribution.\n\nSupplementary original-post reading confirms attribution and the same text only. Neither the linked article nor Anthropic's original report was obtained. Dates, scale, AI's actual role and subsequent outcomes remain independently unverified. No APK was downloaded, secret searched for or accessed, group visited or scan executed. No credentials or exploitation steps are published. REA use is unspecified.",
+      "metadata":["Sealed: 0 likes, 24 views, 0 reposts, 0 replies. The secondary account is not independently confirmed."],
+      "source_labels":["AlwaysLearning relays an Android bulk-decompilation incident, December 13, 2026 at 04:03:40 Beijing time; original report date is only the post's claim"]
+    }
+  },
+  {
+    "id":"linux-codex-claude-iphone-photo-control-idea",
+    "title":"Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向",
+    "category":"hardware", "rea":"unknown", "status":"in-progress",
+    "summary":"CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。",
+    "description":"2026年12月13日04:18:41（北京时间），CantBeBlank（@Naming_User）用希伯来语对比不敢让AI接邮件的人，称自己在Linux运行Codex与ק״ק（上下文按Claude Code理解），提到其他开发者抓取及对一切做REA，希望Agent全面控制自己的iPhone，最终免力整理照片。按具名设备和具体照片管理目标的进行中方向收录，而非已完成手机接管。\n\n补读原帖确认署名，没有图片、仓库或串内方法。原文REA可能泛指逆向，也可能是工具名，未确认实际调用morluto/rea；因此rea保留unknown，不因大写词就标成REA实测。没有Linux发行版、iPhone型号、iOS版本、连接协议、权限、照片读取／写入机制、演示或成功日志。不能补成越狱、恢复Apple私有协议或已完成相册分类。未访问设备、照片、登录态或执行任何工具链。",
+    "sources":[{"label":"CantBeBlank的Linux Agent与iPhone照片目标，2026-12-13 04:18:41北京时间","url":"https://x.com/i/status/2131846221920706603"}],
+    "snapshot_date":"2026-12-13", "metadata":["封存0赞、20浏览、0转发、0回复；语言解释与目标边界保留，不推断完成状态。"],
+    "en":{
+      "title":"Linux agents controlling an iPhone to organize photos: CantBeBlank's Codex and Claude Code direction",
+      "summary":"In Hebrew, CantBeBlank says he runs Codex and Claude Code on Linux and seeks iPhone control for effortless photo organization. REA's meaning is ambiguous; no protocol, implementation or successful result is supplied.",
+      "description":"At 04:18:41 Beijing time on December 13, 2026, CantBeBlank (@Naming_User) contrasts people reluctant to connect AI to email with his own Linux use of Codex and ק״ק, interpreted in context as Claude Code. The Hebrew post mentions other developers scraping and doing REA on everything, seeking full agent control of his iPhone and ultimately effortless photo organization. Included as an ongoing direction with an identified device and photo-management objective, not a completed phone takeover.\n\nSupplementary original-post reading confirms attribution, without images, a repository or methodological thread. REA might refer generically to reversing or to a named tool; use of morluto/rea is not confirmed. The rea field therefore remains unknown rather than treating capitalization as proof of execution. Linux distribution, iPhone model, iOS version, connection protocol, permissions, photo read/write mechanism, demonstration and success logs are absent. Jailbreaking, Apple private-protocol recovery and completed album classification are not inferred. No device, photo or session was accessed and no toolchain was run.",
+      "metadata":["Sealed: 0 likes, 20 views, 0 reposts, 0 replies. Linguistic interpretation and goal boundaries are retained; completion is not inferred."],
+      "source_labels":["CantBeBlank's Linux-agent and iPhone photo objective, December 13, 2026 at 04:18:41 Beijing time"]
+    }
+  },
+  {
+    "id":"gta-vi-jason-chapter-one-claude-ida-idea",
+    "title":"GTA VI第一章解锁idea：Shadow Mann提议Claude用IDA保留Jason自由活动",
+    "category":"games", "rea":"other-ai", "status":"in-progress",
+    "summary":"Shadow Mann提出让Claude等AI用IDA研究任务锁定，留在第一章同时解锁功能；串中另一人自报延长失败计时，但不是AI已完成Mod的证据。",
+    "description":"2026年12月13日05:27:30（北京时间），Shadow Mann（@ShadowMann9）提出：第一任务开始已能让Jason自由活动，若保持任务并提前解锁其余内容，就能一直留在第一章；可以让Claude或其他AI使用IDA研究。候选没有游戏名，补读公开回复链定位为GTA VI讨论，而非据角色名猜测。按具体任务状态与功能解锁的AI辅助逆向idea收录。\n\n补充串中，另一作者AV8 Kyle（@BadStrafe）在同日04:46:51称正把任务失败时间延到不可能达到的值，测试跨加载能否保留；04:58:01称重启后似乎可用，但正在任务会阻止未来任务触发，可能需在IDA找脚本。这些是他人的手工／未明工具Mod自述，不是Shadow Mann或Claude已实现目标。更早12月12日的帖子只用于辨认游戏与争论背景，不作本轮新候选。\n\n未取得游戏文件、补丁、IDA数据库、脚本或验证记录，也未确认帖子对游戏实际机制和平台的说法。没有Agent连接IDA的方法或运行结果，不保证一章内全部功能可解锁、存档兼容或任务可继续。串中人物攻击性言辞不纳入技术介绍；未运行游戏、改存档或独立复现，REA未说明。",
+    "sources":[{"label":"候选：Shadow Mann提出Claude／IDA方法，2026-12-13 05:27:30北京时间","url":"https://x.com/i/status/2131863540067913835"},{"label":"补充回复链：AV8 Kyle的重启与任务触发限制，2026-12-13 04:58:01北京时间","url":"https://x.com/i/status/2131856118611931638"},{"label":"补充游戏辨认背景，2026-12-12 04:09:55北京时间，早于窗口；不验证游戏机制","url":"https://x.com/i/status/2131481627658424486"}],
+    "snapshot_date":"2026-12-13", "metadata":["候选封存1赞、22浏览、0转发、1回复；idea与其他作者的Mod自述分开。"],
+    "en":{
+      "title":"A GTA VI Chapter 1 unlock idea: Shadow Mann proposes Claude and IDA to preserve Jason's free roam",
+      "summary":"Shadow Mann proposes AI use of IDA to unlock features while staying in Chapter 1. Another participant reports extending a mission-failure timer, not evidence that AI has completed the mod.",
+      "description":"At 05:27:30 Beijing time on December 13, 2026, Shadow Mann (@ShadowMann9) proposes keeping Jason in the opening mission, which reportedly already permits free roam, while unlocking the remaining content from the start so he can remain in Chapter 1. Claude or another AI could use IDA for this research. The candidate does not name the game; supplementary public-thread reading identifies GTA VI rather than guessing from the character. Included as a specific AI-assisted reversing idea involving mission state and feature unlocks.\n\nIn supporting thread context, a different author, AV8 Kyle (@BadStrafe), says at 04:46:51 that day that he is extending the failure timer to an impossible value and testing persistence across loads. At 04:58:01 he says it seems to work after fresh boots, but an active quest prevents future quests from triggering and finding scripts in IDA might be necessary. These are another person's manual or tool-unspecified mod reports, not implementation by Shadow Mann or Claude. Earlier December 12 posts identify the game and discussion background only, not new candidates in this window.\n\nNo game files, patch, IDA database, script or validation record was obtained. The posts' claims about actual mechanics and platforms were not confirmed. There is no agent-to-IDA integration method or execution result, and no guarantee of all features unlocking within one chapter, save compatibility or continuing missions. Personal attacks in the thread are excluded from the technical description. No game was run, save changed or result independently reproduced. REA use is unspecified.",
+      "metadata":["Sealed candidate: 1 like, 22 views, 0 reposts, 1 reply. The idea remains separate from another author's mod account."],
+      "source_labels":["Candidate: Shadow Mann proposes Claude/IDA, December 13, 2026 at 05:27:30 Beijing time","Supplementary thread: AV8 Kyle's reboot and mission-trigger limitations, December 13, 2026 at 04:58:01 Beijing time","Supplementary game-identification background, December 12, 2026 at 04:09:55 Beijing time, before the window; not validation of game mechanics"]
+    }
+  },
+  {
+    "id":"astra-anti-game-reverse-engineering-defense-project",
+    "title":"用Astra升级游戏反逆向项目：Bobopig自称能抵御REA与RAEA",
+    "category":"games", "rea":"other-ai", "status":"unverified",
+    "summary":"Bobopig称GPT 6.3 Astra升级了游戏反逆向项目，可立即防住REA／RAEA；无具名游戏、保护机制或攻防对照，不能当有效防护结论。",
+    "description":"2026年12月13日05:50:10（北京时间），Bobopig（@bobopig57）回复称用GPT 6.3 Astra升级自己的anti-game reverse engineering项目，现能立即防御REA与RAEA，并附短链接。具体目标是阻碍AI工具研究游戏，而不是展示某游戏被反编译；按AI辅助逆向的对抗项目报告收录。\n\n补读原帖确认作者、相同主张及回复背景，但未取得短链目标、仓库、保护样本、威胁模型、工具版本、运行日志或失败／成功对照。无法区分混淆、检测、提示注入或其他机制，不补造实现。REA和RAEA是声称防御的目标，不是已证实实际运行过它们。立即和能抵御均为作者断言，不推断普适防护、性能开销或安全性；未运行目标、安装依赖或独立攻防验证。",
+    "sources":[{"label":"Bobopig的Astra反逆向升级主张，2026-12-13 05:50:10北京时间","url":"https://x.com/i/status/2131869241670590657"}],
+    "snapshot_date":"2026-12-13", "metadata":["候选封存17赞、4797浏览、0转发、0回复；补读18赞、4917浏览不覆盖封存，传播不是有效性证明。"],
+    "en":{
+      "title":"Astra upgrades an anti-game-reversing project: Bobopig claims defense against REA and RAEA",
+      "summary":"Bobopig says GPT 6.3 Astra upgraded an anti-game-reversing project to immediately resist REA/RAEA. No named game, protection mechanism or adversarial comparison establishes effectiveness.",
+      "description":"At 05:50:10 Beijing time on December 13, 2026, Bobopig (@bobopig57) replies that GPT 6.3 Astra upgraded his anti-game reverse engineering project, which can now immediately defend against REA and RAEA, attaching a short link. The concrete objective is to obstruct AI tools studying games, not demonstrate a decompiled game. Included as an adversarial project report around AI-assisted reversing.\n\nSupplementary original-post reading confirms the author, same claim and reply context, but no short-link destination, repository, protected sample, threat model, tool version, run logs or success/failure comparison was obtained. Obfuscation, detection, prompt injection and other mechanisms cannot be distinguished, so no implementation is invented. REA and RAEA are claimed defense targets, not tools proven to have run. Immediate resistance is the author's assertion, not general protection, performance-overhead or safety evidence. No target was run, dependency installed or independent attack/defense validation performed.",
+      "metadata":["Sealed candidate: 17 likes, 4,797 views, 0 reposts, 0 replies. Supplementary counts of 18 likes and 4,917 views do not replace the snapshot; reach does not establish effectiveness."],
+      "source_labels":["Bobopig's Astra anti-reversing upgrade claim, December 13, 2026 at 05:50:10 Beijing time"]
+    }
+  },
+  {
+    "id":"kampus-ai-mvp-figma-token-reconstruction",
+    "title":"Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码",
+    "category":"apps", "rea":"unknown", "status":"in-progress",
+    "summary":"作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。",
+    "description":"2026年12月13日05:52:58（北京时间），Muyiwa（@FaithMuyiwa）说自己用AI做出Kampus MVP，现在反向研究它以重新正确实现：把粗糙的AI生成页面转成结构化三层Figma token系统与统一Web／移动代码库，并点名Next.js和Expo。目标是从现成表现恢复可维护设计与实现结构，不是闭源二进制反编译。按广义AI相关界面重建的进行中项目记录。\n\n补读原帖确认署名与两张图片附件，未分析图片或取得短链接内容。没有三层具体含义、token清单、页面数量、仓库、设计文件或可核完成程度。AI明确用于原MVP生成，是否参与逆向、如何调用以及用了什么模型并未交代，因此rea为unknown。不声称已统一代码、恢复唯一原设计或完成跨端一致性测试；未打开Figma、运行项目或独立复现。",
+    "sources":[{"label":"Muyiwa的Kampus设计系统与跨端重建计划，2026-12-13 05:52:58北京时间","url":"https://x.com/i/status/2131869949891060115"}],
+    "snapshot_date":"2026-12-13", "metadata":["封存4赞、137浏览、2转发、1回复；三层系统是作者目标，未核定义和实现。"],
+    "en":{
+      "title":"Kampus reconstructs a design system from AI draft screens: three-tier Figma tokens and a shared web/mobile codebase",
+      "summary":"The poster says AI built the Kampus MVP and now describes extracting a three-tier Figma token system and rebuilding shared Next.js/Expo code. AI's role during reconstruction and actual deliverables remain unspecified.",
+      "description":"At 05:52:58 Beijing time on December 13, 2026, Muyiwa (@FaithMuyiwa) says AI built the Kampus MVP and he is now reverse-engineering it to engineer it properly: turning rough AI-generated screens into a structured three-tier Figma token system and a unified web/mobile codebase, naming Next.js and Expo. The goal is to recover maintainable design and implementation structure from existing behavior and appearance, not decompile a closed binary. Recorded as an ongoing broader AI-related interface-reconstruction project.\n\nSupplementary original-post reading confirms attribution and two image attachments, without analyzing the images or obtaining the short-link content. Definitions of the tiers, tokens, page counts, repository, design files and a checkable completion level are absent. AI involvement is explicit for generating the original MVP; whether it assists reversing, how it is invoked and which model is used are unspecified, leaving rea unknown. A completed unified codebase, unique original design recovery and cross-platform consistency tests are not claimed. Figma was not opened, the project not run and no result independently reproduced.",
+      "metadata":["Sealed: 4 likes, 137 views, 2 reposts, 1 reply. The three-tier system is the poster's goal; its definition and implementation were not checked."],
+      "source_labels":["Muyiwa's Kampus design-system and cross-platform reconstruction plan, December 13, 2026 at 05:52:58 Beijing time"]
+    }
+  },
+  {
+    "id":"claude-code-hooks-harness-security-layer-report",
+    "title":"从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述",
+    "category":"apps", "rea":"unknown", "status":"in-progress",
+    "summary":"作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。",
+    "description":"2026年12月13日06:38:22（北京时间），Bitan Dutta（@Oneport_）自称独立创始人，说凌晨四点还在写代码，为AI构建安全层，过去六个月逆向Claude Code的agent harness，重点在hooks。按围绕具体Agent运行框架的安全互通研究项目记录；这里Claude Code既是研究对象，也是目标生态，不能仅凭名称说Claude执行了研究。\n\n作者称有获YC和NVIDIA Inception支持的初创公司使用产品、周增长106%、消耗超过500万tokens。这些没有客户名、时间序列、增长指标分母、账单或测试支撑，不等于YC／NVIDIA背书该产品，也不能把token量换算成工时或逆向成本。补读原帖确认署名及两张图片附件，未分析图片，产品未具名。\n\n没有取得hooks事件清单、策略执行位置、权限模型、绕过测试、代码或演示，无法判断是配置公开扩展点、分析内部实现还是新协议恢复。不补造安全功能，不认定已阻止攻击；AI是否辅助研究未说明，rea为unknown。未读取会话、账号或凭据，未运行目标或独立验证。",
+    "sources":[{"label":"Bitan Dutta的Claude Code harness／hooks与AI安全层项目自述，2026-12-13 06:38:22北京时间","url":"https://x.com/i/status/2131881371287331294"}],
+    "snapshot_date":"2026-12-13", "metadata":["封存0赞、24浏览、0转发、0回复；六个月、106%周增长与500万以上tokens均为自报。"],
+    "en":{
+      "title":"From Claude Code hook research to an AI security layer: Bitan Dutta's six-month project account",
+      "summary":"A poster describes six months studying Claude Code's agent harness, especially hooks, while building an AI security layer. Product name, source and enforcement tests are absent; customers and growth are self-reported and AI-assisted reversing methods unspecified.",
+      "description":"At 06:38:22 Beijing time on December 13, 2026, Bitan Dutta (@Oneport_), a self-described solo founder, says he is coding at 4 a.m., building a security layer for AI after six months reverse-engineering Claude Code's agent harness, especially hooks. Recorded as a security-interoperability research project around a specific agent runtime. Claude Code is the research target and ecosystem; its name alone does not establish Claude performing the research.\n\nThe author claims use by startups backed by YC and NVIDIA Inception, 106% week-over-week growth and more than five million tokens consumed. No customers, time series, growth denominator, bills or tests support these figures. They do not imply YC/NVIDIA endorsement of the product, nor does token consumption establish work time or reversing cost. Supplementary original-post reading confirms attribution and two image attachments, which were not analyzed. The product is unnamed.\n\nNo hook-event list, enforcement location, permission model, bypass tests, code or demonstration was obtained. Configuring public extension points, analyzing internal implementation and recovering a new protocol cannot be distinguished. Security features are not invented and blocked attacks are not established. AI assistance during research is unspecified, leaving rea unknown. No session, account or credential was read, target run or outcome independently verified.",
+      "metadata":["Sealed: 0 likes, 24 views, 0 reposts, 0 replies. Six months, 106% weekly growth and more than five million tokens are self-reports."],
+      "source_labels":["Bitan Dutta's Claude Code harness/hooks and AI security-layer project account, December 13, 2026 at 06:38:22 Beijing time"]
+    }
+  },
+  {
+    "id":"sony-a7iv-claude-boot-c2pa-buchanan-report",
+    "title":"Sony A7 IV启动与照片签名研究：西语帖转述David Buchanan用Claude写payload",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"转述称David Buchanan以Claude辅助A7 IV启动研究，编写fastboot与USB代码，指出照片C2PA签名风险；没有读原文或核硬件，不能确认密钥提取速度与A7 V影响。",
+    "description":"2026年12月13日06:56:40（北京时间），Omar Hernández（@ohernandezdev）用西语转述David Buchanan研究Sony A7 IV：相机可为照片签名以证明真实拍摄，但持有相机的人可在几秒内复制签名密钥。帖子将工作归于每月20美元的Claude订阅、没有skills或子Agent，称Claude写了fastboot payload和USB驱动。这是设备启动链与内容来源认证研究，不是既有Sony拍摄限制／Open Gate idea的重复。\n\n按该帖说法，相机没有安全启动、固件可改，芯片有通过配件接口响应的隐藏启动模式，以明文保存的32位代码保护；它还称模式固化于硅、固件更新无法移除，并据他人告知可能以变化形式留在A7 V。以上均为二手主张：未读David原文、固件、硬件文档、提交或测试日志，不能据此确认所有机型、部署配置、认证影响范围或Sony回应。20美元不是经核总研究成本，几秒不是本合集计时。\n\n补读原帖确认转述者署名，但未取得原研究日期，12月13日仅为候选转述日期。未访问密钥、下载payload、操作相机或执行代码；没有独立验证密钥提取、伪造签名、启动安全或驱动功能，不提供提取步骤。REA未说明；保留作者归因与跨机型证据限制，不把照片带签名等同绝对真实，也不把传闻升级成已证实通用漏洞。",
+    "sources":[{"label":"Omar Hernández西语转述Buchanan的A7 IV与Claude研究，2026-12-13 06:56:40北京时间；未核原文","url":"https://x.com/i/status/2131885977383714954"}],
+    "snapshot_date":"2026-12-13", "metadata":["封存0赞、29浏览、0转发、0回复；原研究日期、订阅成本及硬件结果未另核。"],
+    "en":{
+      "title":"Sony A7 IV boot and photo-signing research: a Spanish post credits David Buchanan and Claude-written payload code",
+      "summary":"A retelling credits David Buchanan with Claude-assisted A7 IV boot research, fastboot/USB code and C2PA signing-risk findings. The original and hardware were not checked; key-extraction timing and A7 V impact remain unconfirmed.",
+      "description":"At 06:56:40 Beijing time on December 13, 2026, Omar Hernández (@ohernandezdev) relays David Buchanan's Sony A7 IV research in Spanish: the camera can sign photographs to attest to real capture, but someone holding the camera can allegedly copy its signing key in seconds. The post credits a $20-per-month Claude subscription without skills or subagents, saying Claude wrote a fastboot payload and USB drivers. This concerns device boot chains and content provenance, distinct from existing Sony shooting-restriction/Open Gate ideas.\n\nAccording to the post, the camera lacks secure boot and permits firmware changes. A hidden chip boot mode listens through the accessory connector and is protected by a 32-bit code stored in plaintext. The post says this mode is fixed in silicon and cannot be removed by firmware updates, and relays hearsay that a modified form persists in A7 V. These are secondary claims: David's original article, firmware, hardware docs, commits and test logs were not read. Affected models, deployment configurations, authentication impact and Sony's response are therefore not confirmed. Twenty dollars is not a checked total research cost; seconds is not a timing measured here.\n\nSupplementary original-post reading confirms the commentator's identity, but the original research date was not obtained; December 13 is only the candidate's retelling date. No key was accessed, payload downloaded, camera operated or code executed. Key extraction, forged signatures, boot security and driver functionality were not independently validated, and extraction steps are not provided. REA use is unspecified. Attribution and cross-model evidence limits are retained: a signed photograph is not treated as absolute truth, nor hearsay as a confirmed universal vulnerability.",
+      "metadata":["Sealed: 0 likes, 29 views, 0 reposts, 0 replies. Original research date, subscription cost and hardware outcomes were not separately checked."],
+      "source_labels":["Omar Hernández's Spanish retelling of Buchanan's A7 IV/Claude research, December 13, 2026 at 06:56:40 Beijing time; original unchecked"]
+    }
+  },
+  {
     "id":"awesamarth-goodreads-internal-endpoints-mcp",
     "title":"Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论",
     "category":"apps", "rea":"other-ai", "status":"unverified",
