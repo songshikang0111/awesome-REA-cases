@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3840 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3851 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（713）
-- [硬件与设备互通](categories/hardware.md)（980）
-- [应用与客户端](categories/apps.md)（1528）
-- [算法与功能重建](categories/algorithms.md)（619）
+- [游戏与游戏保存](categories/games.md)（715）
+- [硬件与设备互通](categories/hardware.md)（983）
+- [应用与客户端](categories/apps.md)（1533）
+- [算法与功能重建](categories/algorithms.md)（620）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [《燃烧战车》浏览器复刻：Lizoo研究93XYZ精灵格式与地形破坏](cases/burning-tank-93xyz-ai-canvas-recreation.md) — Lizoo称为朋友复刻2004年韩服网游，用AI编程与93XYZ格式研究实现Canvas地形、机甲动画、17道具和四位房号联机；无代码或演示可核。 **[其他 AI 逆向 · 待验证]**
+- [Temu Sekiro后续idea：让AI研究Kannagi Usagi作为动作参照](cases/temu-sekiro-kannagi-usagi-ai-study-idea.md) — awkward andy建议让模型研究Kannagi Usagi以辅助Daniel Nguyen的类只狼项目；父帖提Astra 6.3和购买动作包，建议未执行，不把pre-AI游戏归为AI成果。 **[其他 AI 逆向 · 待验证]**
 - [Titanfall文件到The Finals：AI反编译后跨游戏重建的idea](cases/titanfall-the-finals-ai-decompile-rebuild-idea.md) — 回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。 **[其他 AI 逆向 · 待验证]**
 - [MHGURecomp PS5：Gemini辅助《怪物猎人XX》Switch版的原生重编译移植](cases/mhgurecomp-ps5-gemini-native-port-v011.md) — 介绍称Fiqiri-Arifi以Gemini辅助把morerokk的PC静态重编译适配PS5，v0.1.1报告119.9fps；仅一台PS5 Slim，完整通关与广泛兼容未核。 **[其他 AI 逆向 · 进行中]**
 - [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
@@ -742,6 +744,9 @@
 
 ### 硬件与设备互通
 
+- [syntec-plc-ladder：从新代二进制梯形图到AI可读的离线维护](cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md) — MCP把SYNTEC .lad转为拓扑和负载条件，再保留未改行原字节；文档列11公开样本及私有真机程序回归，CI成功不代表机床逻辑安全。 **[其他 AI 逆向 · 进行中]**
+- [BOOX Picco退货前清理：Moji让Claude找出并擦除NVS个人数据](cases/boox-picco-claude-nvs-return-reset.md) — Moji称解绑后邮箱仍在，Claude协助分析16MB闪存、将个人数据定位NVS，仅擦分区后回到语言页；不到5分钟与无其他副本均未独立确认。 **[其他 AI 逆向 · 待验证]**
+- [AOR DV10替代固件idea：F4TUG建议让Claude接手](cases/aor-dv10-claude-alternative-firmware-idea.md) — 面对DV10固件更新无新内容的抱怨，F4TUG说也许在等人用Claude做替代固件；只是具体设备idea，无协议、代码或真机成果。 **[其他 AI 逆向 · 待验证]**
 - [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。 **[其他 AI 逆向 · 进行中]**
 - [没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励](cases/trainium2-digital-chip-gpt-oss-kernel-rl-report.md) — Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。 **[其他 AI 逆向 · 待验证]**
 - [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
@@ -1725,6 +1730,11 @@
 
 ### 应用与客户端
 
+- [Weavon重建Pandoc：作者澄清黑盒测试、宽松许可复用与非严格净室边界](cases/weavon-pandoc-ai-blackbox-provenance.md) — deyvium称以手册、格式规范和Pandoc二进制作AI辅助重实现，未输入GPL Haskell源码；v0.3.1文档报告67041测试单元匹配，不等于全输入兼容或法律认可。 **[其他 AI 逆向 · 进行中]**
+- [REA前加aiskills预筛：155文件Electron应用的分析开销实验](cases/rea-aiskills-electron-prefilter-155file-experiment.md) — AbdullahBilal称先定位main／preload与线索文件再交REA，耗时11.21降至2.21秒、峰值RSS433.9降至267.7MB；跳过vendor不证明证据覆盖相同。 **[REA · 分析测试]**
+- [VS Code到Rust的重写转述：19天、187亿Token与功能等价尚未核实](cases/vscode-rust-rewrite-19day-token-report.md) — 鸡骑猫称一人花19天与约1万美元借大量Token重写VS Code并移除Electron、AI与遥测；项目名、模型、账单和兼容性均未核。 **[其他 AI 逆向 · 待验证]**
+- [山姆App接口研究idea：让Agent逆向与观察流量，减少UI依赖](cases/sams-club-app-agent-api-study-idea.md) — 候选以山姆为例，建议Agent研究App并观察HTTPS接口以直接使用API；没有执行记录或接口清单，不认定已找全API。 **[其他 AI 逆向 · 待验证]**
+- [Shadowrocket重建idea：先研究核心，再交给Claude实现](cases/shadowrocket-core-reverse-claude-rebuild-idea.md) — hello hell回应小火箭能否被AI重建的挑战，提出自己先逆向核心再交Claude；后台稳定性、上架与实现均没有结果。 **[其他 AI 逆向 · 待验证]**
 - [Mykola的Claude Code逆向Skill：识别多种程序并寻找API调用](cases/claude-code-multiformat-reverse-engineering-skill-report.md) — Mykola称其Skill可识别APK、EXE、固件或Electron并安排反编译、查API；没有样本与验证日志，100星只是作者自报。 **[其他 AI 逆向 · 相关项目]**
 - [haxpent的ARTEX集成：自定义工具连接REA、Ghidra和Semgrep](cases/artex-rea-ghidra-semgrep-custom-integration.md) — haxpent称已用自定义脚本把REA、Ghidra和Semgrep接入ARTEX；没有源码、目标或测试，成熟与强大只是其自评。 **[REA · 进行中]**
 - [Meta多应用宕机：Ares称用REA与Ghidra研究，根因仍是假说](cases/meta-outage-rea-ghidra-author-hypothesis.md) — Ares声称用REA与Ghidra研究Meta宕机，从多应用同时异常推测共享后台部署或配置故障；没有二进制、日志或官方根因确认。 **[REA · 待验证]**
@@ -2222,7 +2232,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api v1.13.0：长会话缓存、视频与搜索接入，满血模型仍是作者宣称](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.13.0加入可选前缀缓存、图片上限、原生YouTube、Hydrogen搜索与Carbon支持；未核源码、额度测量或账号安全，新版宣传不解除旧模型能力证据限制。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.15.0：生图与Antigravity插件，额度翻倍与满血仍未核](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.15.0加入生图、参考图修图、Antigravity subagent插件与MCP App面板；未核源码、额度翻倍、模型身份或账号安全，保留相关项目状态。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**
@@ -3256,6 +3266,7 @@
 
 ### 算法与功能重建
 
+- [从交易哈希反推MEV策略：waynesun称Mythos辅助跑出两笔小额收益](cases/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun从他人闪电贷收益帖追到tx hash，以AI反推策略；两周后称出现两笔零点几美元正收益，100u/日是目标，净收益与策略未核。 **[其他 AI 逆向 · 待验证]**
 - [48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图](cases/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。 **[其他 AI 逆向 · 待验证]**
 - [卡兹克圆明园参考片：交给Astra反推提示词的idea](cases/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — 回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。 **[其他 AI 逆向 · 待验证]**
 - [1786年西洋楼重建idea：档案分级、Blender建模与只读Agent评审](cases/yuanmingyuan-1786-blender-evidence-graded-reconstruction-idea.md) — 完整提示要求从铜版画、遗址与档案推测重建圆明园西洋楼，按A/B/C证据控制细节；60秒4K、六轮评审和四小时均为交付要求，不是实测结果。 **[其他 AI 逆向 · 待验证]**

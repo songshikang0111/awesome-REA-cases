@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [《燃烧战车》浏览器复刻：Lizoo研究93XYZ精灵格式与地形破坏](../cases/burning-tank-93xyz-ai-canvas-recreation.md) — Lizoo称为朋友复刻2004年韩服网游，用AI编程与93XYZ格式研究实现Canvas地形、机甲动画、17道具和四位房号联机；无代码或演示可核。 **[其他 AI 逆向 · 待验证]**
+- [Temu Sekiro后续idea：让AI研究Kannagi Usagi作为动作参照](../cases/temu-sekiro-kannagi-usagi-ai-study-idea.md) — awkward andy建议让模型研究Kannagi Usagi以辅助Daniel Nguyen的类只狼项目；父帖提Astra 6.3和购买动作包，建议未执行，不把pre-AI游戏归为AI成果。 **[其他 AI 逆向 · 待验证]**
 - [Titanfall文件到The Finals：AI反编译后跨游戏重建的idea](../cases/titanfall-the-finals-ai-decompile-rebuild-idea.md) — 回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。 **[其他 AI 逆向 · 待验证]**
 - [MHGURecomp PS5：Gemini辅助《怪物猎人XX》Switch版的原生重编译移植](../cases/mhgurecomp-ps5-gemini-native-port-v011.md) — 介绍称Fiqiri-Arifi以Gemini辅助把morerokk的PC静态重编译适配PS5，v0.1.1报告119.9fps；仅一台PS5 Slim，完整通关与广泛兼容未核。 **[其他 AI 逆向 · 进行中]**
 - [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](../cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**

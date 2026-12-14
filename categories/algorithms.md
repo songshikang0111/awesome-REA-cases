@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从交易哈希反推MEV策略：waynesun称Mythos辅助跑出两笔小额收益](../cases/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun从他人闪电贷收益帖追到tx hash，以AI反推策略；两周后称出现两笔零点几美元正收益，100u/日是目标，净收益与策略未核。 **[其他 AI 逆向 · 待验证]**
 - [48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图](../cases/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。 **[其他 AI 逆向 · 待验证]**
 - [卡兹克圆明园参考片：交给Astra反推提示词的idea](../cases/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — 回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。 **[其他 AI 逆向 · 待验证]**
 - [1786年西洋楼重建idea：档案分级、Blender建模与只读Agent评审](../cases/yuanmingyuan-1786-blender-evidence-graded-reconstruction-idea.md) — 完整提示要求从铜版画、遗址与档案推测重建圆明园西洋楼，按A/B/C证据控制细节；60秒4K、六轮评审和四小时均为交付要求，不是实测结果。 **[其他 AI 逆向 · 待验证]**

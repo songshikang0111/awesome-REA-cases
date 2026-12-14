@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Weavon重建Pandoc：作者澄清黑盒测试、宽松许可复用与非严格净室边界](../cases/weavon-pandoc-ai-blackbox-provenance.md) — deyvium称以手册、格式规范和Pandoc二进制作AI辅助重实现，未输入GPL Haskell源码；v0.3.1文档报告67041测试单元匹配，不等于全输入兼容或法律认可。 **[其他 AI 逆向 · 进行中]**
+- [REA前加aiskills预筛：155文件Electron应用的分析开销实验](../cases/rea-aiskills-electron-prefilter-155file-experiment.md) — AbdullahBilal称先定位main／preload与线索文件再交REA，耗时11.21降至2.21秒、峰值RSS433.9降至267.7MB；跳过vendor不证明证据覆盖相同。 **[REA · 分析测试]**
+- [VS Code到Rust的重写转述：19天、187亿Token与功能等价尚未核实](../cases/vscode-rust-rewrite-19day-token-report.md) — 鸡骑猫称一人花19天与约1万美元借大量Token重写VS Code并移除Electron、AI与遥测；项目名、模型、账单和兼容性均未核。 **[其他 AI 逆向 · 待验证]**
+- [山姆App接口研究idea：让Agent逆向与观察流量，减少UI依赖](../cases/sams-club-app-agent-api-study-idea.md) — 候选以山姆为例，建议Agent研究App并观察HTTPS接口以直接使用API；没有执行记录或接口清单，不认定已找全API。 **[其他 AI 逆向 · 待验证]**
+- [Shadowrocket重建idea：先研究核心，再交给Claude实现](../cases/shadowrocket-core-reverse-claude-rebuild-idea.md) — hello hell回应小火箭能否被AI重建的挑战，提出自己先逆向核心再交Claude；后台稳定性、上架与实现均没有结果。 **[其他 AI 逆向 · 待验证]**
 - [Mykola的Claude Code逆向Skill：识别多种程序并寻找API调用](../cases/claude-code-multiformat-reverse-engineering-skill-report.md) — Mykola称其Skill可识别APK、EXE、固件或Electron并安排反编译、查API；没有样本与验证日志，100星只是作者自报。 **[其他 AI 逆向 · 相关项目]**
 - [haxpent的ARTEX集成：自定义工具连接REA、Ghidra和Semgrep](../cases/artex-rea-ghidra-semgrep-custom-integration.md) — haxpent称已用自定义脚本把REA、Ghidra和Semgrep接入ARTEX；没有源码、目标或测试，成熟与强大只是其自评。 **[REA · 进行中]**
 - [Meta多应用宕机：Ares称用REA与Ghidra研究，根因仍是假说](../cases/meta-outage-rea-ghidra-author-hypothesis.md) — Ares声称用REA与Ghidra研究Meta宕机，从多应用同时异常推测共享后台部署或配置故障；没有二进制、日志或官方根因确认。 **[REA · 待验证]**
@@ -499,7 +504,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](../cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](../cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](../cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api v1.13.0：长会话缓存、视频与搜索接入，满血模型仍是作者宣称](../cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.13.0加入可选前缀缓存、图片上限、原生YouTube、Hydrogen搜索与Carbon支持；未核源码、额度测量或账号安全，新版宣传不解除旧模型能力证据限制。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.15.0：生图与Antigravity插件，额度翻倍与满血仍未核](../cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.15.0加入生图、参考图修图、Antigravity subagent插件与MCP App面板；未核源码、额度翻倍、模型身份或账号安全，保留相关项目状态。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](../cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](../cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](../cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**

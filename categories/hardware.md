@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [syntec-plc-ladder：从新代二进制梯形图到AI可读的离线维护](../cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md) — MCP把SYNTEC .lad转为拓扑和负载条件，再保留未改行原字节；文档列11公开样本及私有真机程序回归，CI成功不代表机床逻辑安全。 **[其他 AI 逆向 · 进行中]**
+- [BOOX Picco退货前清理：Moji让Claude找出并擦除NVS个人数据](../cases/boox-picco-claude-nvs-return-reset.md) — Moji称解绑后邮箱仍在，Claude协助分析16MB闪存、将个人数据定位NVS，仅擦分区后回到语言页；不到5分钟与无其他副本均未独立确认。 **[其他 AI 逆向 · 待验证]**
+- [AOR DV10替代固件idea：F4TUG建议让Claude接手](../cases/aor-dv10-claude-alternative-firmware-idea.md) — 面对DV10固件更新无新内容的抱怨，F4TUG说也许在等人用Claude做替代固件；只是具体设备idea，无协议、代码或真机成果。 **[其他 AI 逆向 · 待验证]**
 - [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](../cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。 **[其他 AI 逆向 · 进行中]**
 - [没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励](../cases/trainium2-digital-chip-gpt-oss-kernel-rl-report.md) — Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。 **[其他 AI 逆向 · 待验证]**
 - [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](../cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
