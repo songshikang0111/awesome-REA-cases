@@ -1,0 +1,21 @@
+# Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告
+
+分类：硬件与设备互通 · 其他 AI 逆向
+记录日期：2026-12-14
+阶段：进行中
+
+2026年12月14日11:00与11:19（北京时间），两帖将Gravity Linux描述为Asahi Linux分支，称利用LLM辅助GPU profiling、逆向和内核驱动重写。第二帖明确引用Cody的12月13日文章《Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update》。文章日期是转述给出的窗口前背景，本合集未直接读到原文，不将引用标题当独立核验。
+
+两帖报告面向M4系列Mac和MacBook Neo的Alpha、Vulkan 1.4及KDE/GNOME/Sway，称基础M4 Mac mini以1080p约40—45fps运行Elden Ring、驱动比旧版快两倍多。这些是介绍者转述，不是本合集跑分，缺少固定构建、对照配置与完整性能数据；不能把AI作为速度提升的唯一因果。
+
+M5逆向已全部完成、raytracing和mesh shading就绪是宣称，M5 Pro/Max缺实机、全系列几周可支持是条件预测，不写成已经验证发布。其他本轮背景帖称指纹仍坏、Neo的6GHz Wi-Fi有问题、未测机器须开发模式，并以约42fps截图描述同一M4演示；这些限制来自另一转述，未读取截图。尚未合入上游；Asahi拒用LLM的概括也未核其完整贡献政策。
+
+收录为进行中硬件互通研究，不是安装建议。未运行curl安装命令、下载系统、读源码或测Mac；模型、提示和AI实际改动范围仍未知，REA未提及。
+
+## 来源
+
+- [LLM辅助GPU研究与M4 Alpha转述，2026-12-14 11:00北京时间](https://x.com/i/status/2132309602477994203)
+- [补充Cody文章标题、12月13日日期与硬件限制，2026-12-14 11:19北京时间](https://x.com/i/status/2132314384223653946)
+- [同窗口背景：Alpha、指纹及Wi-Fi限制，2026-12-14 10:06北京时间](https://x.com/i/status/2132296033761968274)
+
+[English](en/gravity-linux-m4-alpha-ai-gpu-driver-report.md) | [返回目录](../README.zh-CN.md)

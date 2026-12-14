@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](../cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
+- [Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告](../cases/gravity-linux-m4-alpha-ai-gpu-driver-report.md) — 转述将M4/MacBook Neo的Linux Alpha归因工程与LLM辅助GPU研究，报告1080p艾尔登法环40—45fps；M5完成宣称不等于全机型实测。 **[其他 AI 逆向 · 进行中]**
+- [ePIC SC200固件研究：Luke Dashjr强调LLM辅助报告对应真实测试问题](../cases/epic-sc200-llm-assisted-firmware-bug-report.md) — Luke Dashjr称编写测试SC200固件时发现真实bug，报告大量借助LLM；未指明具体故障或确认AI参与逆向，未核维护者处理。 **[其他 AI 逆向 · 进行中]**
+- [jbairp 400净化器停机：开放固件让LLM协助修复的idea](../cases/jbairp-400-open-firmware-llm-repair-idea.md) — ananthbh报告400型号两次冻结、风扇停转且App无响应，提出开放固件后用LLM修bug；尚未获取固件或完成修复。 **[其他 AI 逆向 · 相关项目]**
+- [廉价文本屏戒指：作者称Claude写定制固件滚动显示手机文字](../cases/claude-biometric-ring-scrolling-text-firmware.md) — 作者称买了带数字文本屏的生物指标戒指，并让Claude制作定制固件显示手机App任意文字；无型号、协议或刷写验证。 **[其他 AI 逆向 · 待验证]**
 - [Pond与CASIO GBD-H2000：本地AI直接读手表数据的自述](../cases/pond-local-ai-casio-gbdh2000-direct-data-report.md) — raspy称本地Pond AI逆向CASIO GBD-H2000并每日自动读取数据；没有协议、代码或流量审计，100%隐私只是作者口号。 **[其他 AI 逆向 · 待验证]**
 - [SCAR17的RTX3080解除限制：作者建议把Linux诊断记录交Neon复做](../cases/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — 作者报告SCAR17／RTX3080在Linux调整启动与功耗层、不刷VBIOS后GEMM提升，并建议交Neon复做；AI参与原研究未确认，数值与稳定性未复测。 **[其他 AI 逆向 · 待验证]**
 - [Intel N150黑苹果驱动：Chronoak转述6.3 ultra未解，Gemini不到一小时称完成](../cases/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak转述Intel N150黑苹果驱动任务，6.3 ultra用10—20小时未解决、换Gemini不到1小时完成；无驱动名、代码或真机记录，不把愿意回答等同可用。 **[其他 AI 逆向 · 待验证]**
@@ -10,7 +15,7 @@
 - [B02N与EKD01电助力车显示器：两年逆向后以Gemini／qwen3.5完成Android应用](../cases/b02n-ekd01-ebike-display-android-gemini-qwen.md) — 法语作者称为Bafang与Tongsheng电机用B02N/EKD01显示器开发Android应用，断续逆向两年，以Gemini和本地qwen3.5收尾并征反馈；未核协议或真机兼容。 **[其他 AI 逆向 · 进行中]**
 - [GateCam：AI研究小米摄像头流，区分家人与陌生人](../cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI取得摄像头RTSP；后续GateCam回复补充Xiaomi 360、家用笔记本CPU识别与语音问候家人，未有准确率或完整型号。 **[其他 AI 逆向 · 待验证]**
 - [deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测](../cases/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。 **[其他 AI 逆向 · 相关项目]**
-- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](../cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 后续葡语帖把mt_wifi研究归于Mohammed al-Ramadany及其Flint 2，称多数漏洞借LLM发现；至多40次认证尝试与约10秒密钥恢复是不同任务，未核公告或复现。 **[其他 AI 逆向 · 待验证]**
+- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](../cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 新转述明确GL-MT6000固件4.11.4与mt_wifi 7.6.7.1，区分8项无线实测问题和另47项模拟/二进制发现；多数发现借助LLM仍为研究者归因，未核原始披露。 **[其他 AI 逆向 · 待验证]**
 - [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](../cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
 - [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](../cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
 - [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](../cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Plumb：Codex CLI驱动51 Agent闭源软件研究流水线的转述](../cases/plumb-codex-51-agent-closed-source-research.md) — 三帖描述在隔离环境部署闭源软件，经反编译、审计、PoC与复核形成证据；180公告、15 CVE与20批次均未核原始清单。 **[其他 AI 逆向 · 待验证]**
+- [Argusic测试REA：可运行但使用mocks，不是实际目标逆向验证](../cases/argusic-rea-dec13-installation-with-mocks.md) — 12月13日UTC安装日报将REA标为Runs with mocks；Agent自动安装的测试记录，不证明真实逆向工具、所有后端或分析结果可用。 **[REA · 分析测试]**
 - [rea-shield：给逆向目标文本加围栏，未自动拦截原始MCP回复](../cases/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy发布Python文本护栏：清理隐藏字符并标记注入。400个macOS二进制中4个误报不是检出率，模型选择调用工具前仍可能先读到原始MCP文本。 **[REA · 分析测试]**
 - [自称GTA6的FitGirl安装器：回复者归因Claude／REA的安全分析说法](../cases/fitgirl-gta6-installer-claude-rea-safety-claim.md) — Davis Hann称Claude用REA检查后认为干净；父帖只报告安装器域名重定向与未见明显窃密，不证明整包安全、官方来源或游戏真实可用。 **[REA · 待验证]**
 - [让AI逆向自己再原地重写：未具名旧项目的重构自述](../cases/ai-self-reverse-in-place-legacy-project-rewrite.md) — 作者称按新标准让AI研究自身旧实现并原地重写，多次后代码负担减小；没有项目名、测试或token账单，省心省量是主观判断。 **[其他 AI 逆向 · 待验证]**
@@ -1018,7 +1020,7 @@
 - [React生态迁到Solid：Savvas提出借AI重建缺失组件的idea](../cases/savvas-ai-react-ecosystem-solid-rebuild-idea.md) — Savvas认为既然AI可用于软件反编译，也应能在Solid重建React生态的大块功能，以降低框架迁移阻力；未点名库、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [darkzodchi的逆向学习站：REA路线与假App十二课](../cases/darkzodchi-rea-twelve-target-prompt-roadmap.md) — darkzodchi先介绍REA目标与提示路线，后称用Opus5.5做假App交互课程，练界面、网络、存储及规格重建；课程数量、免费与教学效果均未验收。 **[REA · 相关项目]**
 - [预测市场终端：Stingy询问Claude/REA能否研究跨平台交易界面](../cases/stingy-prediction-market-terminal-rea-idea.md) — Stingy对一款跨Polymarket/Kalshi的预测市场终端询问能否用Claude配REA研究；父帖提供界面用途，但未给软件身份、源码或验证结果。 **[REA · 待验证]**
-- [Claude Android与Sift：钱多多转述APK采集字段研究，非封号算法还原](../cases/claude-android-sift-secondary-analysis-report.md) — 新转述点名Claude Android 1.260930.20的Sift字段与冷启动流量，区分SIM和网络国家码；原审计未读，AI参与及KYC因果仍未知。 **[未确认使用 REA · 相关项目]**
+- [Claude Android与Sift：钱多多转述APK采集字段研究，非封号算法还原](../cases/claude-android-sift-secondary-analysis-report.md) — 既有转述讨论Claude Android 1.260930.20的Sift字段；12月14日Abraham Jim提出REA移除设备检测的idea，未打补丁，49项检测说法未核。 **[未确认使用 REA · 相关项目]**
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](../cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](../cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](../cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**

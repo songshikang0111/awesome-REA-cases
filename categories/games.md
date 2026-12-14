@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [MHGURecomp PS5：Gemini辅助《怪物猎人XX》Switch版的原生重编译移植](../cases/mhgurecomp-ps5-gemini-native-port-v011.md) — 介绍称Fiqiri-Arifi以Gemini辅助把morerokk的PC静态重编译适配PS5，v0.1.1报告119.9fps；仅一台PS5 Slim，完整通关与广泛兼容未核。 **[其他 AI 逆向 · 进行中]**
 - [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](../cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
 - [逐函数贴十六进制与汇编：Sam回忆Codex之前用ChatGPT研究游戏格式](../cases/sam-chatgpt-hexdump-game-format-function-study.md) — Sam称早期反编译一款未命名游戏时，把hexdump和汇编逐函数交ChatGPT取得粗略猜测；未报告完成度或正确性。 **[其他 AI 逆向 · 待验证]**
 - [SourceMod从CSGO到CS2：Niko Storni的Astra长期逆向移植项目](../cases/niko-sourcemod-csgo-cs2-astra-port-project.md) — Niko在Astra周末项目串称正逆向游戏，把SourceMod从CSGO迁到CS2，明确尚未发布；没有仓库、插件兼容清单或可运行验证。 **[其他 AI 逆向 · 进行中]**

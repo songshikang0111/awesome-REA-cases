@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从等位基因反推形态：让Agent重查文献的低信心idea](../cases/agent-allele-physical-reconstruction-literature-idea.md) — 作者对仅从等位基因重建外形仍怀疑，提出让Agent重查旧论文，或给VLA足够线索猜测；没有实验、数据集或准确率。 **[其他 AI 逆向 · 相关项目]**
+- [把单层三视图拆回可分件工程：LLM减轻美术重复劳动的idea](../cases/llm-single-layer-three-view-part-layer-reconstruction-idea.md) — 回复者提出让LLM处理扩散模型生成的单层模糊三视图和部件分件，省下修图时间；没有具体输入、工具或效果演示。 **[其他 AI 逆向 · 相关项目]**
+- [逐镜逆向后不再装Skill：五段复刻卡自查的工作流自述](../cases/video-remake-five-part-card-self-check-workflow.md) — 作者称已有逐镜头逆向，只把新Skill的公式迁移思路加入复刻卡：拆钩子、结构、停留点，换主体与台词；未展示输入输出。 **[未确认使用 REA · 进行中]**
 - [Vals的Astra逆向评测转述：262题中解215题，不是通用重建保证](../cases/vals-astra-215-of-262-reverse-engineering-evaluation.md) — 候选称Vals以23项基准测GPT-6.3 Astra，逆向任务215／262；未取得题集、轨迹与计分规则，不把综合领先或数学分数当逆向验证。 **[其他 AI 逆向 · 分析测试]**
 - [Hendrix的Little Wing演奏拆解：gakonst让Astra生成注释课程的转述](../cases/astra-hendrix-little-wing-annotated-performance-study.md) — 音乐制作观察者称gakonst把1969年Royal Albert Hall的Little Wing交Astra，得到注释讲解并高度评价；没有谱面、逐音或视频对照。 **[其他 AI 逆向 · 待验证]**
 - [Radiohead前30秒到Python讲解片：Astra重建Everything in Its Right Place的转述](../cases/astra-radiohead-everything-first30s-python-reconstruction.md) — 观察帖称ironstevezhou要求Astra重建Everything in Its Right Place前30秒并解释，洗澡回来得到两分钟讲解片；无音频与代码对照。 **[其他 AI 逆向 · 待验证]**
@@ -83,7 +86,7 @@
 - [Picsart Image to Prompt：参考图细节提取与Nano Banana适配的未核介绍](../cases/picsart-image-to-prompt-reference-detail-extraction.md) — 清单称Picsart Image to Prompt有双模式、可高精度提细节并适配Nano Banana；未命名两模式、给样本或测误差，精度仅为宣传。 **[其他 AI 逆向 · 待验证]**
 - [Reprompt：临时拆参考图要素的图片反推工具线索](../cases/reprompt-reference-image-element-teardown.md) — 作者推荐Reprompt用于临时快速拆参考图要素；没有要素类别、输出或速度测量，按未核验工具用途记录。 **[其他 AI 逆向 · 待验证]**
 - [偷师PixPix：从商业海报反推排版与字体结构的未核工具转述](../cases/pixpix-poster-layout-font-reference-analysis.md) — 清单推荐偷师PixPix识别商业海报排版和字体结构；未给案例图、字体匹配或准确率，不将非常准当测量。 **[其他 AI 逆向 · 待验证]**
-- [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](../cases/rosetta-llm-decompiler-differential-execution-rl.md) — 研究摘要称Rosetta用四阶段强化学习把Ghidra伪代码改成C，同时检查行为与Crash Parity；85.37%及修复后90.48%是不同评测口径，未复跑。 **[其他 AI 逆向 · 分析测试]**
+- [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](../cases/rosetta-llm-decompiler-differential-execution-rl.md) — 已读arXiv:2612.12500v2摘要页，确认Rahul Chandelkar署名及12月8/9日版本日期；差分执行、Crash Parity和各项评测仍为研究报告，未复跑。 **[其他 AI 逆向 · 分析测试]**
 - [参考视频到3D合成Skill：作者用Agent串起Blender、抠图与道路跟踪](../cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md) — 作者称研究KhimairaStudio参考帖后，用Agent与开源无头工具添加3D特效；道路平面跟踪比Depth Anything更合适，48小时内改完并封装Skill，未看成片或项目。 **[其他 AI 逆向 · 待验证]**
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](../cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
 - [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](../cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**

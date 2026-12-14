@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3820 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3831 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（711）
-- [硬件与设备互通](categories/hardware.md)（973）
-- [应用与客户端](categories/apps.md)（1523）
-- [算法与功能重建](categories/algorithms.md)（613）
+- [游戏与游戏保存](categories/games.md)（712）
+- [硬件与设备互通](categories/hardware.md)（978）
+- [应用与客户端](categories/apps.md)（1525）
+- [算法与功能重建](categories/algorithms.md)（616）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [MHGURecomp PS5：Gemini辅助《怪物猎人XX》Switch版的原生重编译移植](cases/mhgurecomp-ps5-gemini-native-port-v011.md) — 介绍称Fiqiri-Arifi以Gemini辅助把morerokk的PC静态重编译适配PS5，v0.1.1报告119.9fps；仅一台PS5 Slim，完整通关与广泛兼容未核。 **[其他 AI 逆向 · 进行中]**
 - [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
 - [逐函数贴十六进制与汇编：Sam回忆Codex之前用ChatGPT研究游戏格式](cases/sam-chatgpt-hexdump-game-format-function-study.md) — Sam称早期反编译一款未命名游戏时，把hexdump和汇编逐函数交ChatGPT取得粗略猜测；未报告完成度或正确性。 **[其他 AI 逆向 · 待验证]**
 - [SourceMod从CSGO到CS2：Niko Storni的Astra长期逆向移植项目](cases/niko-sourcemod-csgo-cs2-astra-port-project.md) — Niko在Astra周末项目串称正逆向游戏，把SourceMod从CSGO迁到CS2，明确尚未发布；没有仓库、插件兼容清单或可运行验证。 **[其他 AI 逆向 · 进行中]**
@@ -740,6 +741,11 @@
 
 ### 硬件与设备互通
 
+- [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
+- [Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告](cases/gravity-linux-m4-alpha-ai-gpu-driver-report.md) — 转述将M4/MacBook Neo的Linux Alpha归因工程与LLM辅助GPU研究，报告1080p艾尔登法环40—45fps；M5完成宣称不等于全机型实测。 **[其他 AI 逆向 · 进行中]**
+- [ePIC SC200固件研究：Luke Dashjr强调LLM辅助报告对应真实测试问题](cases/epic-sc200-llm-assisted-firmware-bug-report.md) — Luke Dashjr称编写测试SC200固件时发现真实bug，报告大量借助LLM；未指明具体故障或确认AI参与逆向，未核维护者处理。 **[其他 AI 逆向 · 进行中]**
+- [jbairp 400净化器停机：开放固件让LLM协助修复的idea](cases/jbairp-400-open-firmware-llm-repair-idea.md) — ananthbh报告400型号两次冻结、风扇停转且App无响应，提出开放固件后用LLM修bug；尚未获取固件或完成修复。 **[其他 AI 逆向 · 相关项目]**
+- [廉价文本屏戒指：作者称Claude写定制固件滚动显示手机文字](cases/claude-biometric-ring-scrolling-text-firmware.md) — 作者称买了带数字文本屏的生物指标戒指，并让Claude制作定制固件显示手机App任意文字；无型号、协议或刷写验证。 **[其他 AI 逆向 · 待验证]**
 - [Pond与CASIO GBD-H2000：本地AI直接读手表数据的自述](cases/pond-local-ai-casio-gbdh2000-direct-data-report.md) — raspy称本地Pond AI逆向CASIO GBD-H2000并每日自动读取数据；没有协议、代码或流量审计，100%隐私只是作者口号。 **[其他 AI 逆向 · 待验证]**
 - [SCAR17的RTX3080解除限制：作者建议把Linux诊断记录交Neon复做](cases/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — 作者报告SCAR17／RTX3080在Linux调整启动与功耗层、不刷VBIOS后GEMM提升，并建议交Neon复做；AI参与原研究未确认，数值与稳定性未复测。 **[其他 AI 逆向 · 待验证]**
 - [Intel N150黑苹果驱动：Chronoak转述6.3 ultra未解，Gemini不到一小时称完成](cases/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak转述Intel N150黑苹果驱动任务，6.3 ultra用10—20小时未解决、换Gemini不到1小时完成；无驱动名、代码或真机记录，不把愿意回答等同可用。 **[其他 AI 逆向 · 待验证]**
@@ -748,7 +754,7 @@
 - [B02N与EKD01电助力车显示器：两年逆向后以Gemini／qwen3.5完成Android应用](cases/b02n-ekd01-ebike-display-android-gemini-qwen.md) — 法语作者称为Bafang与Tongsheng电机用B02N/EKD01显示器开发Android应用，断续逆向两年，以Gemini和本地qwen3.5收尾并征反馈；未核协议或真机兼容。 **[其他 AI 逆向 · 进行中]**
 - [GateCam：AI研究小米摄像头流，区分家人与陌生人](cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI取得摄像头RTSP；后续GateCam回复补充Xiaomi 360、家用笔记本CPU识别与语音问候家人，未有准确率或完整型号。 **[其他 AI 逆向 · 待验证]**
 - [deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测](cases/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。 **[其他 AI 逆向 · 相关项目]**
-- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 后续葡语帖把mt_wifi研究归于Mohammed al-Ramadany及其Flint 2，称多数漏洞借LLM发现；至多40次认证尝试与约10秒密钥恢复是不同任务，未核公告或复现。 **[其他 AI 逆向 · 待验证]**
+- [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 新转述明确GL-MT6000固件4.11.4与mt_wifi 7.6.7.1，区分8项无线实测问题和另47项模拟/二进制发现；多数发现借助LLM仍为研究者归因，未核原始披露。 **[其他 AI 逆向 · 待验证]**
 - [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
 - [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
 - [Linux上让Agent控制iPhone整理照片：CantBeBlank的Codex与Claude Code方向](cases/linux-codex-claude-iphone-photo-control-idea.md) — CantBeBlank希伯来语自述在Linux跑Codex和Claude Code，期望研究iPhone控制来自动整理照片；REA一词语义不明，没有协议、实现或成功结果。 **[未确认使用 REA · 进行中]**
@@ -1716,6 +1722,8 @@
 
 ### 应用与客户端
 
+- [Plumb：Codex CLI驱动51 Agent闭源软件研究流水线的转述](cases/plumb-codex-51-agent-closed-source-research.md) — 三帖描述在隔离环境部署闭源软件，经反编译、审计、PoC与复核形成证据；180公告、15 CVE与20批次均未核原始清单。 **[其他 AI 逆向 · 待验证]**
+- [Argusic测试REA：可运行但使用mocks，不是实际目标逆向验证](cases/argusic-rea-dec13-installation-with-mocks.md) — 12月13日UTC安装日报将REA标为Runs with mocks；Agent自动安装的测试记录，不证明真实逆向工具、所有后端或分析结果可用。 **[REA · 分析测试]**
 - [rea-shield：给逆向目标文本加围栏，未自动拦截原始MCP回复](cases/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy发布Python文本护栏：清理隐藏字符并标记注入。400个macOS二进制中4个误报不是检出率，模型选择调用工具前仍可能先读到原始MCP文本。 **[REA · 分析测试]**
 - [自称GTA6的FitGirl安装器：回复者归因Claude／REA的安全分析说法](cases/fitgirl-gta6-installer-claude-rea-safety-claim.md) — Davis Hann称Claude用REA检查后认为干净；父帖只报告安装器域名重定向与未见明显窃密，不证明整包安全、官方来源或游戏真实可用。 **[REA · 待验证]**
 - [让AI逆向自己再原地重写：未具名旧项目的重构自述](cases/ai-self-reverse-in-place-legacy-project-rewrite.md) — 作者称按新标准让AI研究自身旧实现并原地重写，多次后代码负担减小；没有项目名、测试或token账单，省心省量是主观判断。 **[其他 AI 逆向 · 待验证]**
@@ -2732,7 +2740,7 @@
 - [React生态迁到Solid：Savvas提出借AI重建缺失组件的idea](cases/savvas-ai-react-ecosystem-solid-rebuild-idea.md) — Savvas认为既然AI可用于软件反编译，也应能在Solid重建React生态的大块功能，以降低框架迁移阻力；未点名库、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [darkzodchi的逆向学习站：REA路线与假App十二课](cases/darkzodchi-rea-twelve-target-prompt-roadmap.md) — darkzodchi先介绍REA目标与提示路线，后称用Opus5.5做假App交互课程，练界面、网络、存储及规格重建；课程数量、免费与教学效果均未验收。 **[REA · 相关项目]**
 - [预测市场终端：Stingy询问Claude/REA能否研究跨平台交易界面](cases/stingy-prediction-market-terminal-rea-idea.md) — Stingy对一款跨Polymarket/Kalshi的预测市场终端询问能否用Claude配REA研究；父帖提供界面用途，但未给软件身份、源码或验证结果。 **[REA · 待验证]**
-- [Claude Android与Sift：钱多多转述APK采集字段研究，非封号算法还原](cases/claude-android-sift-secondary-analysis-report.md) — 新转述点名Claude Android 1.260930.20的Sift字段与冷启动流量，区分SIM和网络国家码；原审计未读，AI参与及KYC因果仍未知。 **[未确认使用 REA · 相关项目]**
+- [Claude Android与Sift：钱多多转述APK采集字段研究，非封号算法还原](cases/claude-android-sift-secondary-analysis-report.md) — 既有转述讨论Claude Android 1.260930.20的Sift字段；12月14日Abraham Jim提出REA移除设备检测的idea，未打补丁，49项检测说法未核。 **[未确认使用 REA · 相关项目]**
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
@@ -3242,6 +3250,9 @@
 
 ### 算法与功能重建
 
+- [从等位基因反推形态：让Agent重查文献的低信心idea](cases/agent-allele-physical-reconstruction-literature-idea.md) — 作者对仅从等位基因重建外形仍怀疑，提出让Agent重查旧论文，或给VLA足够线索猜测；没有实验、数据集或准确率。 **[其他 AI 逆向 · 相关项目]**
+- [把单层三视图拆回可分件工程：LLM减轻美术重复劳动的idea](cases/llm-single-layer-three-view-part-layer-reconstruction-idea.md) — 回复者提出让LLM处理扩散模型生成的单层模糊三视图和部件分件，省下修图时间；没有具体输入、工具或效果演示。 **[其他 AI 逆向 · 相关项目]**
+- [逐镜逆向后不再装Skill：五段复刻卡自查的工作流自述](cases/video-remake-five-part-card-self-check-workflow.md) — 作者称已有逐镜头逆向，只把新Skill的公式迁移思路加入复刻卡：拆钩子、结构、停留点，换主体与台词；未展示输入输出。 **[未确认使用 REA · 进行中]**
 - [Vals的Astra逆向评测转述：262题中解215题，不是通用重建保证](cases/vals-astra-215-of-262-reverse-engineering-evaluation.md) — 候选称Vals以23项基准测GPT-6.3 Astra，逆向任务215／262；未取得题集、轨迹与计分规则，不把综合领先或数学分数当逆向验证。 **[其他 AI 逆向 · 分析测试]**
 - [Hendrix的Little Wing演奏拆解：gakonst让Astra生成注释课程的转述](cases/astra-hendrix-little-wing-annotated-performance-study.md) — 音乐制作观察者称gakonst把1969年Royal Albert Hall的Little Wing交Astra，得到注释讲解并高度评价；没有谱面、逐音或视频对照。 **[其他 AI 逆向 · 待验证]**
 - [Radiohead前30秒到Python讲解片：Astra重建Everything in Its Right Place的转述](cases/astra-radiohead-everything-first30s-python-reconstruction.md) — 观察帖称ironstevezhou要求Astra重建Everything in Its Right Place前30秒并解释，洗澡回来得到两分钟讲解片；无音频与代码对照。 **[其他 AI 逆向 · 待验证]**
@@ -3323,7 +3334,7 @@
 - [Picsart Image to Prompt：参考图细节提取与Nano Banana适配的未核介绍](cases/picsart-image-to-prompt-reference-detail-extraction.md) — 清单称Picsart Image to Prompt有双模式、可高精度提细节并适配Nano Banana；未命名两模式、给样本或测误差，精度仅为宣传。 **[其他 AI 逆向 · 待验证]**
 - [Reprompt：临时拆参考图要素的图片反推工具线索](cases/reprompt-reference-image-element-teardown.md) — 作者推荐Reprompt用于临时快速拆参考图要素；没有要素类别、输出或速度测量，按未核验工具用途记录。 **[其他 AI 逆向 · 待验证]**
 - [偷师PixPix：从商业海报反推排版与字体结构的未核工具转述](cases/pixpix-poster-layout-font-reference-analysis.md) — 清单推荐偷师PixPix识别商业海报排版和字体结构；未给案例图、字体匹配或准确率，不将非常准当测量。 **[其他 AI 逆向 · 待验证]**
-- [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](cases/rosetta-llm-decompiler-differential-execution-rl.md) — 研究摘要称Rosetta用四阶段强化学习把Ghidra伪代码改成C，同时检查行为与Crash Parity；85.37%及修复后90.48%是不同评测口径，未复跑。 **[其他 AI 逆向 · 分析测试]**
+- [Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码](cases/rosetta-llm-decompiler-differential-execution-rl.md) — 已读arXiv:2612.12500v2摘要页，确认Rahul Chandelkar署名及12月8/9日版本日期；差分执行、Crash Parity和各项评测仍为研究报告，未复跑。 **[其他 AI 逆向 · 分析测试]**
 - [参考视频到3D合成Skill：作者用Agent串起Blender、抠图与道路跟踪](cases/khimaira-reference-video-agent-headless-3d-vfx-workflow.md) — 作者称研究KhimairaStudio参考帖后，用Agent与开源无头工具添加3D特效；道路平面跟踪比Depth Anything更合适，48小时内改完并封装Skill，未看成片或项目。 **[其他 AI 逆向 · 待验证]**
 - [AlphaFold2推理重实现：作者称一个月Agent转译包含MSA的端到端流程](cases/alphafold2-agentic-inference-reimplementation-report.md) — 作者称历经一个月agentic transpilation，重实现AlphaFold2推理且包含MSA；只见串中这一条，无仓库、语言、模型或结构预测精度对照。 **[其他 AI 逆向 · 待验证]**
 - [珠宝网站反推品牌系统：作者让Grok Bot把视觉与文案规则写成共享指南](cases/grok-bot-jewelry-site-brand-system-reconstruction.md) — 作者称把自己先建的珠宝网站和需求文档交给Grok Bot团队，从摄影、标志、字体及语气归纳品牌系统，并把一个月文案规则存到Google Drive；未看指南。 **[其他 AI 逆向 · 待验证]**
