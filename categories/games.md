@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Ahmad Khaled的童年游戏重制：称用Astra逆向与remaster，游戏未命名](../cases/ahmad-khaled-astra-childhood-game-remaster-report.md) — Ahmad Khaled的阿语帖称测试GPT-6.3 Astra，逆向并remaster一款童年游戏，附试玩短链与图片；未取得目标名、源码或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Mega Man DOS Duo：Claude辅助两部DOS洛克人反编译与移植](../cases/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer的v0.1.0双游戏项目称8086汇编字节匹配、C例程对照原程序，Claude Code Opus 5.5辅助；仍为beta，未核比较日志。 **[其他 AI 逆向 · 进行中]**
 - [Game Format Converter Enhanced：Claude辅助原项目的游戏保存分支](../cases/game-format-converter-enhanced-claude-origin.md) — Xarishark增强分支v2.1.1.2为模拟器与移植准备备份；AI归因指原项目，不是所有格式经AI逆向，ARM未测真机。 **[其他 AI 逆向 · 相关项目]**
 - [RecompNX：AI辅助Switch启动器，整理重编译与原生移植项目](../cases/recompnx-switch-ai-assisted-port-launcher.md) — The Gaming Emporium转述CodyG0228的RecompNX v1.1.0：300余项目目录、279封面与安装管理；AI用于启动器开发，不代表这些游戏均由AI逆向或已逐款验证。 **[其他 AI 逆向 · 相关项目]**

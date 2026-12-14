@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [SCAR17的RTX3080解除限制：作者建议把Linux诊断记录交Neon复做](../cases/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — 作者报告SCAR17／RTX3080在Linux调整启动与功耗层、不刷VBIOS后GEMM提升，并建议交Neon复做；AI参与原研究未确认，数值与稳定性未复测。 **[其他 AI 逆向 · 待验证]**
+- [Intel N150黑苹果驱动：Chronoak转述6.3 ultra未解，Gemini不到一小时称完成](../cases/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak转述Intel N150黑苹果驱动任务，6.3 ultra用10—20小时未解决、换Gemini不到1小时完成；无驱动名、代码或真机记录，不把愿意回答等同可用。 **[其他 AI 逆向 · 待验证]**
 - [忘记配网按键的DIY日历：AI经USB识别ESP32与菜单方法](../cases/diy-esp32-calendar-ai-usb-menu-recovery.md) — 作者称旧DIY电子日历需重新配网，AI网上查固件失败后，经USB读取设备固件与配置、识别ESP32并找回按键方法；未给型号或日志。 **[其他 AI 逆向 · 待验证]**
 - [HTC One M8旧机恢复：日报转述本地Qwen与Hermes编写刷机工具](../cases/htc-one-m8-hermes-qwen-local-firmware-recovery-report.md) — 日报称Reddit用户以本地Qwen4-35B-A3B配Hermes Agent救回OTA后循环启动的HTC One M8，AI写刷机工具、人按组合键；未取得原串或日志。 **[其他 AI 逆向 · 待验证]**
 - [B02N与EKD01电助力车显示器：两年逆向后以Gemini／qwen3.5完成Android应用](../cases/b02n-ekd01-ebike-display-android-gemini-qwen.md) — 法语作者称为Bafang与Tongsheng电机用B02N/EKD01显示器开发Android应用，断续逆向两年，以Gemini和本地qwen3.5收尾并征反馈；未核协议或真机兼容。 **[其他 AI 逆向 · 进行中]**

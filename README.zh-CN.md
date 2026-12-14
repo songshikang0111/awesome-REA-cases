@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3802 个案例与项目
+# 3814 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 13 日 23:46 · **最近维护：**2026 年 12 月 14 日 00:13 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 14 日 03:46 · **最近维护：**2026 年 12 月 14 日 12:14 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,18 +22,18 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器，让原机N64联网，保存DOS游戏，也追问更快的替代实现究竟做了什么。选择兼顾具体用途与读者能核对的证据，不只看热度或自报成功率。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器，让原机N64联网，保存DOS游戏，也找出AI重建漏了什么。具体用途和可核对的证据比成功口号更重要。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
-2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-13`报告 — **Rust与分页MCP**把函数接回证据。v0.2.1新转述列**单核78秒、峰值76MiB**；18秒另属32核。DecBench为项目自算，样本文本还可能注入指令。本合集未重跑；速度不等于正确性或工具权限安全。`分析测试`
+2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-14`介绍；`2026-12-13`固定GUI文档 — **Rust、分页MCP与桌面预览**把伪代码接回所引指令。Windows预览未签名，须匹配0.2.2引擎；**Ask Agent只复制提示**，不发消息。已读文档，未运行GUI；基准仍为项目口径，样本文本可注入Agent。`分析测试`
 3. **[SC64 Link：让原机N64联网](cases/sc64-link-summercart64-claude-esp32-usb-wifi.md)** · `2026-12-12`作者串；`2026-12-05`固定文档 — Hudson Brendon将**SummerCart64逆向与新ESP32-S3固件归功Claude**，不用在主机旁留PC即可接Wi-Fi、成就与云存档。网战只试Mario Kart 64，成就采样可能漏帧，默认无密码须留意。已读文档，未测硬件。`进行中`
 4. **[USB Blaster克隆：追溯CPLD来自哪里](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06`作者文章；`2026-12-07`转述 — Doug Brown让**Claude迭代Quartus设计**，首次差90个熔丝，再由人提供ixo-jtag背景。作者报告**两款克隆各30682熔丝全匹配**，不等于唯一原始源码或GPL判决。已读文章，未重跑对照。`分析测试`
 5. **[CleverGit：更快，还是少做了工作？](cases/clevergit-llm-git-reimplementation-benchmark-audit.md)** · `2026-12-12`核对与回复 — Robert Penner称以**Astra、Claude与Neon**检查Git重实现，指出fsck、gc、archive工作量不同。**32335项上游测试通过**不证明同语义加速；回复称仍在扩测真实仓库。源码核对结论来自作者，本合集未复现。`分析测试`
 6. **[Oxo Synth2：让Synth1音色继续可用](cases/oxo-synth2-synth1-claude-audio-black-box-recreation.md)** · `2026-12-07`介绍；`2026-12-03`固定文档 — chab将现代插件重建归功**Claude辅助音频测绘，而非反编译**，支持.sy1导入。文档列**4270份参考录音**与跨平台格式，不证明所有音色声音完全一致。MIT代码不含名称与图标授权；已读文档，未运行音频对照。`进行中`
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
-8. **[Oblivion Remastered：修引擎，再量实际效果](cases/oblivion-remastered-claude-performance-fix.md)** · `2026-12-06`发布与固定文档；`2026-12-08`转述 — LTSharpe将**性能分析与逆向归功Claude Code**，人决定并逐版试玩。单次4K无帧生成录制报告**平均51→64 FPS、1%低帧18→46**；隐藏运行仍有长帧，可选项可能改变画面。已读文档，未运行。`未独立核验`
+8. **[Little Wing：把罕见演奏变成课程](cases/astra-hendrix-little-wing-annotated-performance-study.md)** · `2026-12-12`原作者帖与提示 — gakonst让Astra把**Hendrix的1969年演奏与注释、指板／tab同步**。弹琴22年的他称这是自己见过最好的该曲课程。已读原文，未核视频与逐音；其“99%”不是测得准确率。`未独立核验`
 9. **[Mega Man DOS Duo：保存两部DOS洛克人](cases/mega-man-dos-duo-wootbeer-claude-decompilation.md)** · `2026-12-13`发布介绍 — wootbeer的**C／SDL2双游戏移植**归功Claude Code Opus 5.5辅助。汇编字节匹配与C对照是转述，未重跑；**存档状态绑定版本**，高刷新只插值画面，不提高原模拟速率。仍为beta，须自备原游戏文件。`进行中`
-10. **[rpxrecomp：把Wii U游戏带到Linux](cases/sunryze-rpxrecomp-wiiu-linux-runtime.md)** · `2026-12-13`作者串 — sunryze报告**Splatoon原生运行、约2GB内存**，承认AI辅助运行时开发并归功Wii U先行研究。本合集未核代码或性能；“整个OS”是作者主张，不代表全游戏兼容。`进行中`
+10. **[像素级网页，漏了整步验证码](cases/ai-pixel-perfect-page-rebuild-script29-vs-human16.md)** · `2026-12-14`作者报告 — AI重建漏掉captcha，**三轮自审**仍遗漏。逐按钮脚本据报找到**29处差异，人工为16处**。未核网页、脚本或差异表；发现更多不等于全部修复。`分析测试`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **707** |
-| [硬件与设备互通](categories/hardware.md) | **970** |
-| [应用与客户端](categories/apps.md) | **1516** |
-| [算法与功能重建](categories/algorithms.md) | **609** |
+| [游戏与游戏保存](categories/games.md) | **708** |
+| [硬件与设备互通](categories/hardware.md) | **972** |
+| [应用与客户端](categories/apps.md) | **1521** |
+| [算法与功能重建](categories/algorithms.md) | **613** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

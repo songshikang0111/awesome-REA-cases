@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3802 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3814 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（707）
-- [硬件与设备互通](categories/hardware.md)（970）
-- [应用与客户端](categories/apps.md)（1516）
-- [算法与功能重建](categories/algorithms.md)（609）
+- [游戏与游戏保存](categories/games.md)（708）
+- [硬件与设备互通](categories/hardware.md)（972）
+- [应用与客户端](categories/apps.md)（1521）
+- [算法与功能重建](categories/algorithms.md)（613）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Ahmad Khaled的童年游戏重制：称用Astra逆向与remaster，游戏未命名](cases/ahmad-khaled-astra-childhood-game-remaster-report.md) — Ahmad Khaled的阿语帖称测试GPT-6.3 Astra，逆向并remaster一款童年游戏，附试玩短链与图片；未取得目标名、源码或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Mega Man DOS Duo：Claude辅助两部DOS洛克人反编译与移植](cases/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer的v0.1.0双游戏项目称8086汇编字节匹配、C例程对照原程序，Claude Code Opus 5.5辅助；仍为beta，未核比较日志。 **[其他 AI 逆向 · 进行中]**
 - [Game Format Converter Enhanced：Claude辅助原项目的游戏保存分支](cases/game-format-converter-enhanced-claude-origin.md) — Xarishark增强分支v2.1.1.2为模拟器与移植准备备份；AI归因指原项目，不是所有格式经AI逆向，ARM未测真机。 **[其他 AI 逆向 · 相关项目]**
 - [RecompNX：AI辅助Switch启动器，整理重编译与原生移植项目](cases/recompnx-switch-ai-assisted-port-launcher.md) — The Gaming Emporium转述CodyG0228的RecompNX v1.1.0：300余项目目录、279封面与安装管理；AI用于启动器开发，不代表这些游戏均由AI逆向或已逐款验证。 **[其他 AI 逆向 · 相关项目]**
@@ -736,6 +737,8 @@
 
 ### 硬件与设备互通
 
+- [SCAR17的RTX3080解除限制：作者建议把Linux诊断记录交Neon复做](cases/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — 作者报告SCAR17／RTX3080在Linux调整启动与功耗层、不刷VBIOS后GEMM提升，并建议交Neon复做；AI参与原研究未确认，数值与稳定性未复测。 **[其他 AI 逆向 · 待验证]**
+- [Intel N150黑苹果驱动：Chronoak转述6.3 ultra未解，Gemini不到一小时称完成](cases/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak转述Intel N150黑苹果驱动任务，6.3 ultra用10—20小时未解决、换Gemini不到1小时完成；无驱动名、代码或真机记录，不把愿意回答等同可用。 **[其他 AI 逆向 · 待验证]**
 - [忘记配网按键的DIY日历：AI经USB识别ESP32与菜单方法](cases/diy-esp32-calendar-ai-usb-menu-recovery.md) — 作者称旧DIY电子日历需重新配网，AI网上查固件失败后，经USB读取设备固件与配置、识别ESP32并找回按键方法；未给型号或日志。 **[其他 AI 逆向 · 待验证]**
 - [HTC One M8旧机恢复：日报转述本地Qwen与Hermes编写刷机工具](cases/htc-one-m8-hermes-qwen-local-firmware-recovery-report.md) — 日报称Reddit用户以本地Qwen4-35B-A3B配Hermes Agent救回OTA后循环启动的HTC One M8，AI写刷机工具、人按组合键；未取得原串或日志。 **[其他 AI 逆向 · 待验证]**
 - [B02N与EKD01电助力车显示器：两年逆向后以Gemini／qwen3.5完成Android应用](cases/b02n-ekd01-ebike-display-android-gemini-qwen.md) — 法语作者称为Bafang与Tongsheng电机用B02N/EKD01显示器开发Android应用，断续逆向两年，以Gemini和本地qwen3.5收尾并征反馈；未核协议或真机兼容。 **[其他 AI 逆向 · 进行中]**
@@ -1709,6 +1712,11 @@
 
 ### 应用与客户端
 
+- [让AI逆向自己再原地重写：未具名旧项目的重构自述](cases/ai-self-reverse-in-place-legacy-project-rewrite.md) — 作者称按新标准让AI研究自身旧实现并原地重写，多次后代码负担减小；没有项目名、测试或token账单，省心省量是主观判断。 **[其他 AI 逆向 · 待验证]**
+- [像素级网页复刻漏了验证码：脚本找29处差异，人工只找16处](cases/ai-pixel-perfect-page-rebuild-script29-vs-human16.md) — 作者报告AI自称完成像素级网页重建，却缺整步验证码；三轮自审仍漏项，改用脚本点每个按钮，报29处对人工16处，未有可复核差异表。 **[其他 AI 逆向 · 分析测试]**
+- [让Neon 4审Sol 6的逆向再回写指令：双模型提示反馈的自述](cases/gemini-neon4-directs-sol6-reversing-feedback-workflow.md) — 回复者建议用Gemini Neon 4分析Sol 6正在做的逆向并为其写指令，称原本多天反复提示变数小时进展；目标与日志未提供，不等于完成。 **[其他 AI 逆向 · 进行中]**
+- [VSCode扩展的REA报告演示：tonbi介绍v7.0／7.1的输出变化](cases/tonbi-rea-v71-vscode-extension-reporting-demo.md) — tonbi称制作视频介绍REA v7.0／7.1，并分析一个VSCode扩展展示报告格式；补查确认署名与视频附件，未核视频内容或扩展源码。 **[REA · 分析测试]**
+- [NemesIIS阶段感知蜜罐：本地AI看日志，静态假响应诱收后续样本的转述](cases/lilith-datura-nemesiis-ai-monitored-protocol-honeypot.md) — Lilith Datura转述IIS协议诱饵以预制静态响应收集二阶段载荷，AI监看日志后供静态逆向；未取得样本、规则或日志，后续检测与清理是建议。 **[其他 AI 逆向 · 待验证]**
 - [Corsair iCue重建：回复者称用Craft-Anything配合编程AI完成](cases/craft-anything-corsair-icue-rebuild-report.md) — 葡语回复者称已用Craft-Anything研究重做Corsair iCue，并推荐配Claude Code、Codex或REA；没说实际选了哪一个，也无兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [Logitech软件重建idea：在iCue之后继续用Craft-Anything与AI](cases/craft-anything-logitech-app-rebuild-idea.md) — 同一回复者在自述重建iCue后，计划用Craft-Anything与编程AI研究Logitech软件；未命名具体应用或外设，也没报告开始或完成。 **[其他 AI 逆向 · 待验证]**
 - [Baiz／白泽：把APK逆向与漏洞审计交给分阶段Agent的工具转述](cases/baiz-agent-apk-reverse-audit-pipeline.md) — 介绍称Baiz接受APK，以不同Agent串联拆包、逆向、代码及接口审计、设备验证，输出Markdown/Word报告；未读源码或验证漏洞。 **[其他 AI 逆向 · 相关项目]**
@@ -1804,7 +1812,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月13日新转述列v0.2.1单核78秒、峰值76MiB与DecBench优化集39.6%，均为项目口径。旧18秒32核、内存及回放分母分开保留，未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；12月14日候选补充桌面GUI，固定0.2.2文档限定Windows未签名预览与Ask Agent只复制提示。旧基准保持各自口径，未运行或独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3228,6 +3236,10 @@
 
 ### 算法与功能重建
 
+- [Vals的Astra逆向评测转述：262题中解215题，不是通用重建保证](cases/vals-astra-215-of-262-reverse-engineering-evaluation.md) — 候选称Vals以23项基准测GPT-6.3 Astra，逆向任务215／262；未取得题集、轨迹与计分规则，不把综合领先或数学分数当逆向验证。 **[其他 AI 逆向 · 分析测试]**
+- [Hendrix的Little Wing演奏拆解：gakonst让Astra生成注释课程的转述](cases/astra-hendrix-little-wing-annotated-performance-study.md) — 音乐制作观察者称gakonst把1969年Royal Albert Hall的Little Wing交Astra，得到注释讲解并高度评价；没有谱面、逐音或视频对照。 **[其他 AI 逆向 · 待验证]**
+- [Radiohead前30秒到Python讲解片：Astra重建Everything in Its Right Place的转述](cases/astra-radiohead-everything-first30s-python-reconstruction.md) — 观察帖称ironstevezhou要求Astra重建Everything in Its Right Place前30秒并解释，洗澡回来得到两分钟讲解片；无音频与代码对照。 **[其他 AI 逆向 · 待验证]**
+- [Daft Punk的One More Time采样重建：_mnat_让Astra找素材的转述](cases/astra-daft-punk-one-more-time-sample-reconstruction.md) — 观察帖称_mnat_让Astra找采样重建One More Time；补读12月12日原帖确认该请求，12月14日查时1148335浏览。未核音频、代码或素材权利。 **[其他 AI 逆向 · 待验证]**
 - [用Astra听DJ衔接与remix：从成品反推制作的学习idea](cases/astra-native-audio-dj-transition-remix-study-idea.md) — 作者转述看到Astra原生音频解析DJ衔接、remix与音乐视觉重构的演示，倾向让AI操作音乐工具来学习；没有曲目、步骤或验证输出。 **[其他 AI 逆向 · 待验证]**
 - [MIM研究视频App双层虚拟机：13小时10分签名还原的转述](cases/minimax-mim-video-app-dual-vm-signature-report.md) — 二手帖称MIM在MCode自写符号执行工具，挂机13小时10分研究未具名视频App双层VM，一天复刻多数核心签名算法并校验通过；无测试明细。 **[其他 AI 逆向 · 待验证]**
 - [MIM反推自定义字节码密钥：3745条与352／352匹配的二手报告](cases/minimax-mim-custom-bytecode-key-formula-report.md) — 候选称二进制磨剑让MIM以黑盒探针研究3745条自定义字节码，3小时43分推出密钥公式、352/352逐字节一致；未给任务或验证集定义。 **[其他 AI 逆向 · 待验证]**

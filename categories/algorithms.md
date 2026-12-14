@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Vals的Astra逆向评测转述：262题中解215题，不是通用重建保证](../cases/vals-astra-215-of-262-reverse-engineering-evaluation.md) — 候选称Vals以23项基准测GPT-6.3 Astra，逆向任务215／262；未取得题集、轨迹与计分规则，不把综合领先或数学分数当逆向验证。 **[其他 AI 逆向 · 分析测试]**
+- [Hendrix的Little Wing演奏拆解：gakonst让Astra生成注释课程的转述](../cases/astra-hendrix-little-wing-annotated-performance-study.md) — 音乐制作观察者称gakonst把1969年Royal Albert Hall的Little Wing交Astra，得到注释讲解并高度评价；没有谱面、逐音或视频对照。 **[其他 AI 逆向 · 待验证]**
+- [Radiohead前30秒到Python讲解片：Astra重建Everything in Its Right Place的转述](../cases/astra-radiohead-everything-first30s-python-reconstruction.md) — 观察帖称ironstevezhou要求Astra重建Everything in Its Right Place前30秒并解释，洗澡回来得到两分钟讲解片；无音频与代码对照。 **[其他 AI 逆向 · 待验证]**
+- [Daft Punk的One More Time采样重建：_mnat_让Astra找素材的转述](../cases/astra-daft-punk-one-more-time-sample-reconstruction.md) — 观察帖称_mnat_让Astra找采样重建One More Time；补读12月12日原帖确认该请求，12月14日查时1148335浏览。未核音频、代码或素材权利。 **[其他 AI 逆向 · 待验证]**
 - [用Astra听DJ衔接与remix：从成品反推制作的学习idea](../cases/astra-native-audio-dj-transition-remix-study-idea.md) — 作者转述看到Astra原生音频解析DJ衔接、remix与音乐视觉重构的演示，倾向让AI操作音乐工具来学习；没有曲目、步骤或验证输出。 **[其他 AI 逆向 · 待验证]**
 - [MIM研究视频App双层虚拟机：13小时10分签名还原的转述](../cases/minimax-mim-video-app-dual-vm-signature-report.md) — 二手帖称MIM在MCode自写符号执行工具，挂机13小时10分研究未具名视频App双层VM，一天复刻多数核心签名算法并校验通过；无测试明细。 **[其他 AI 逆向 · 待验证]**
 - [MIM反推自定义字节码密钥：3745条与352／352匹配的二手报告](../cases/minimax-mim-custom-bytecode-key-formula-report.md) — 候选称二进制磨剑让MIM以黑盒探针研究3745条自定义字节码，3小时43分推出密钥公式、352/352逐字节一致；未给任务或验证集定义。 **[其他 AI 逆向 · 待验证]**

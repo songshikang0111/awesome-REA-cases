@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [让AI逆向自己再原地重写：未具名旧项目的重构自述](../cases/ai-self-reverse-in-place-legacy-project-rewrite.md) — 作者称按新标准让AI研究自身旧实现并原地重写，多次后代码负担减小；没有项目名、测试或token账单，省心省量是主观判断。 **[其他 AI 逆向 · 待验证]**
+- [像素级网页复刻漏了验证码：脚本找29处差异，人工只找16处](../cases/ai-pixel-perfect-page-rebuild-script29-vs-human16.md) — 作者报告AI自称完成像素级网页重建，却缺整步验证码；三轮自审仍漏项，改用脚本点每个按钮，报29处对人工16处，未有可复核差异表。 **[其他 AI 逆向 · 分析测试]**
+- [让Neon 4审Sol 6的逆向再回写指令：双模型提示反馈的自述](../cases/gemini-neon4-directs-sol6-reversing-feedback-workflow.md) — 回复者建议用Gemini Neon 4分析Sol 6正在做的逆向并为其写指令，称原本多天反复提示变数小时进展；目标与日志未提供，不等于完成。 **[其他 AI 逆向 · 进行中]**
+- [VSCode扩展的REA报告演示：tonbi介绍v7.0／7.1的输出变化](../cases/tonbi-rea-v71-vscode-extension-reporting-demo.md) — tonbi称制作视频介绍REA v7.0／7.1，并分析一个VSCode扩展展示报告格式；补查确认署名与视频附件，未核视频内容或扩展源码。 **[REA · 分析测试]**
+- [NemesIIS阶段感知蜜罐：本地AI看日志，静态假响应诱收后续样本的转述](../cases/lilith-datura-nemesiis-ai-monitored-protocol-honeypot.md) — Lilith Datura转述IIS协议诱饵以预制静态响应收集二阶段载荷，AI监看日志后供静态逆向；未取得样本、规则或日志，后续检测与清理是建议。 **[其他 AI 逆向 · 待验证]**
 - [Corsair iCue重建：回复者称用Craft-Anything配合编程AI完成](../cases/craft-anything-corsair-icue-rebuild-report.md) — 葡语回复者称已用Craft-Anything研究重做Corsair iCue，并推荐配Claude Code、Codex或REA；没说实际选了哪一个，也无兼容测试。 **[其他 AI 逆向 · 待验证]**
 - [Logitech软件重建idea：在iCue之后继续用Craft-Anything与AI](../cases/craft-anything-logitech-app-rebuild-idea.md) — 同一回复者在自述重建iCue后，计划用Craft-Anything与编程AI研究Logitech软件；未命名具体应用或外设，也没报告开始或完成。 **[其他 AI 逆向 · 待验证]**
 - [Baiz／白泽：把APK逆向与漏洞审计交给分阶段Agent的工具转述](../cases/baiz-agent-apk-reverse-audit-pipeline.md) — 介绍称Baiz接受APK，以不同Agent串联拆包、逆向、代码及接口审计、设备验证，输出Markdown/Word报告；未读源码或验证漏洞。 **[其他 AI 逆向 · 相关项目]**
@@ -97,7 +102,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword以MCP返回字节证据；12月13日新转述列v0.2.1单核78秒、峰值76MiB与DecBench优化集39.6%，均为项目口径。旧18秒32核、内存及回放分母分开保留，未重跑。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；12月14日候选补充桌面GUI，固定0.2.2文档限定Windows未签名预览与Ask Agent只复制提示。旧基准保持各自口径，未运行或独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
