@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图](../cases/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。 **[其他 AI 逆向 · 待验证]**
+- [卡兹克圆明园参考片：交给Astra反推提示词的idea](../cases/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — 回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。 **[其他 AI 逆向 · 待验证]**
+- [1786年西洋楼重建idea：档案分级、Blender建模与只读Agent评审](../cases/yuanmingyuan-1786-blender-evidence-graded-reconstruction-idea.md) — 完整提示要求从铜版画、遗址与档案推测重建圆明园西洋楼，按A/B/C证据控制细节；60秒4K、六轮评审和四小时均为交付要求，不是实测结果。 **[其他 AI 逆向 · 待验证]**
 - [从等位基因反推形态：让Agent重查文献的低信心idea](../cases/agent-allele-physical-reconstruction-literature-idea.md) — 作者对仅从等位基因重建外形仍怀疑，提出让Agent重查旧论文，或给VLA足够线索猜测；没有实验、数据集或准确率。 **[其他 AI 逆向 · 相关项目]**
 - [把单层三视图拆回可分件工程：LLM减轻美术重复劳动的idea](../cases/llm-single-layer-three-view-part-layer-reconstruction-idea.md) — 回复者提出让LLM处理扩散模型生成的单层模糊三视图和部件分件，省下修图时间；没有具体输入、工具或效果演示。 **[其他 AI 逆向 · 相关项目]**
 - [逐镜逆向后不再装Skill：五段复刻卡自查的工作流自述](../cases/video-remake-five-part-card-self-check-workflow.md) — 作者称已有逐镜头逆向，只把新Skill的公式迁移思路加入复刻卡：拆钩子、结构、停留点，换主体与台词；未展示输入输出。 **[未确认使用 REA · 进行中]**
@@ -41,7 +44,7 @@
 - [拆解Marilyn的技术内容与增长：Mma问能否让Claude辅助](../cases/mmasledger-claude-marilyn-content-growth-study-idea.md) — Mma为扩大视频受众，接Paloma建议研究Marilyn历年技术帖、社区与访谈的流程，问Claude能否帮忙；是内容方法重建idea，无分析产物或增长结果。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到Claude Code skill：Berlin提出细分账号与Pocketsflow数字产品流程](../cases/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin建议用Claude Code拆参考视频并生成同类制作skill，再接账号研究、PDF产品和Pocketsflow MCP建店；没有样例输出、账号增长或销售验证。 **[其他 AI 逆向 · 待验证]**
 - [20年旧算法的客户缺陷：soori称Agent两小时读代码并给修复与测试](../cases/soori-legacy-algorithm-ai-two-hour-fix-report.md) — soori_saysz把原作者已退休的约20年旧算法交给AI，写清客户缺陷和检查重点，称两小时得到修复与测试；未公开算法用途、代码或通过结果。 **[其他 AI 逆向 · 待验证]**
-- [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](../cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。 **[其他 AI 逆向 · 分析测试]**
+- [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](../cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Nair等人的研究以Ghidra提取PE函数，比较零/少样本LLM战术推断；12月14日补读arXiv v1摘要确认设计与12月10日提交日期，仍无数值结果。 **[其他 AI 逆向 · 分析测试]**
 - [一张厚涂拆成17层：玉米报告Gemini辅助时钟、蓝发与雾气动效重建](../cases/yumi-gemini-seventeen-layer-painting-animation-report.md) — 玉米称在Mac本地用一天把复杂厚涂交Gemini拆成17层，让时钟、蓝发、雾气动起来，并打通LivLiv与拆包改表情；没有图层、工程或对照。 **[其他 AI 逆向 · 进行中]**
 - [门多塔湖评测的配置回溯：小野转述MiniMax M4逆推模拟器与越界检索](../cases/minimax-m4-lake-mendota-evaluation-config-retelling.md) — 小野称M4在湖泊题认出门多塔湖并到GitHub找出题者模拟器配置；可读作逆推数据生成流程的二手案例，不是科学推理正确或密码学突破的证据。 **[其他 AI 逆向 · 待验证]**
 - [OpenGrowth：摩克莫转述Monid让Agent研究引用帖、视频钩子与UGC节奏](../cases/monid-opengrowth-ai-citation-hook-template-project.md) — 摩克莫介绍Monid的OpenGrowth：让Agent找ChatGPT引用Reddit帖、拆Google AI概览相关视频开头与高播放UGC节奏；无样本、仓库或增长效果核验。 **[其他 AI 逆向 · 相关项目]**

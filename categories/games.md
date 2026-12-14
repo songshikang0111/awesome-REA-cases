@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Titanfall文件到The Finals：AI反编译后跨游戏重建的idea](../cases/titanfall-the-finals-ai-decompile-rebuild-idea.md) — 回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。 **[其他 AI 逆向 · 待验证]**
 - [MHGURecomp PS5：Gemini辅助《怪物猎人XX》Switch版的原生重编译移植](../cases/mhgurecomp-ps5-gemini-native-port-v011.md) — 介绍称Fiqiri-Arifi以Gemini辅助把morerokk的PC静态重编译适配PS5，v0.1.1报告119.9fps；仅一台PS5 Slim，完整通关与广泛兼容未核。 **[其他 AI 逆向 · 进行中]**
 - [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](../cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
 - [逐函数贴十六进制与汇编：Sam回忆Codex之前用ChatGPT研究游戏格式](../cases/sam-chatgpt-hexdump-game-format-function-study.md) — Sam称早期反编译一款未命名游戏时，把hexdump和汇编逐函数交ChatGPT取得粗略猜测；未报告完成度或正确性。 **[其他 AI 逆向 · 待验证]**

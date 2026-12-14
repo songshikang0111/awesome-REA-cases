@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3831 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3840 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（712）
-- [硬件与设备互通](categories/hardware.md)（978）
-- [应用与客户端](categories/apps.md)（1525）
-- [算法与功能重建](categories/algorithms.md)（616）
+- [游戏与游戏保存](categories/games.md)（713）
+- [硬件与设备互通](categories/hardware.md)（980）
+- [应用与客户端](categories/apps.md)（1528）
+- [算法与功能重建](categories/algorithms.md)（619）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Titanfall文件到The Finals：AI反编译后跨游戏重建的idea](cases/titanfall-the-finals-ai-decompile-rebuild-idea.md) — 回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。 **[其他 AI 逆向 · 待验证]**
 - [MHGURecomp PS5：Gemini辅助《怪物猎人XX》Switch版的原生重编译移植](cases/mhgurecomp-ps5-gemini-native-port-v011.md) — 介绍称Fiqiri-Arifi以Gemini辅助把morerokk的PC静态重编译适配PS5，v0.1.1报告119.9fps；仅一台PS5 Slim，完整通关与广泛兼容未核。 **[其他 AI 逆向 · 进行中]**
 - [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
 - [逐函数贴十六进制与汇编：Sam回忆Codex之前用ChatGPT研究游戏格式](cases/sam-chatgpt-hexdump-game-format-function-study.md) — Sam称早期反编译一款未命名游戏时，把hexdump和汇编逐函数交ChatGPT取得粗略猜测；未报告完成度或正确性。 **[其他 AI 逆向 · 待验证]**
@@ -741,6 +742,8 @@
 
 ### 硬件与设备互通
 
+- [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。 **[其他 AI 逆向 · 进行中]**
+- [没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励](cases/trainium2-digital-chip-gpt-oss-kernel-rl-report.md) — Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。 **[其他 AI 逆向 · 待验证]**
 - [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
 - [Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告](cases/gravity-linux-m4-alpha-ai-gpu-driver-report.md) — 转述将M4/MacBook Neo的Linux Alpha归因工程与LLM辅助GPU研究，报告1080p艾尔登法环40—45fps；M5完成宣称不等于全机型实测。 **[其他 AI 逆向 · 进行中]**
 - [ePIC SC200固件研究：Luke Dashjr强调LLM辅助报告对应真实测试问题](cases/epic-sc200-llm-assisted-firmware-bug-report.md) — Luke Dashjr称编写测试SC200固件时发现真实bug，报告大量借助LLM；未指明具体故障或确认AI参与逆向，未核维护者处理。 **[其他 AI 逆向 · 进行中]**
@@ -1722,6 +1725,9 @@
 
 ### 应用与客户端
 
+- [Mykola的Claude Code逆向Skill：识别多种程序并寻找API调用](cases/claude-code-multiformat-reverse-engineering-skill-report.md) — Mykola称其Skill可识别APK、EXE、固件或Electron并安排反编译、查API；没有样本与验证日志，100星只是作者自报。 **[其他 AI 逆向 · 相关项目]**
+- [haxpent的ARTEX集成：自定义工具连接REA、Ghidra和Semgrep](cases/artex-rea-ghidra-semgrep-custom-integration.md) — haxpent称已用自定义脚本把REA、Ghidra和Semgrep接入ARTEX；没有源码、目标或测试，成熟与强大只是其自评。 **[REA · 进行中]**
+- [Meta多应用宕机：Ares称用REA与Ghidra研究，根因仍是假说](cases/meta-outage-rea-ghidra-author-hypothesis.md) — Ares声称用REA与Ghidra研究Meta宕机，从多应用同时异常推测共享后台部署或配置故障；没有二进制、日志或官方根因确认。 **[REA · 待验证]**
 - [Plumb：Codex CLI驱动51 Agent闭源软件研究流水线的转述](cases/plumb-codex-51-agent-closed-source-research.md) — 三帖描述在隔离环境部署闭源软件，经反编译、审计、PoC与复核形成证据；180公告、15 CVE与20批次均未核原始清单。 **[其他 AI 逆向 · 待验证]**
 - [Argusic测试REA：可运行但使用mocks，不是实际目标逆向验证](cases/argusic-rea-dec13-installation-with-mocks.md) — 12月13日UTC安装日报将REA标为Runs with mocks；Agent自动安装的测试记录，不证明真实逆向工具、所有后端或分析结果可用。 **[REA · 分析测试]**
 - [rea-shield：给逆向目标文本加围栏，未自动拦截原始MCP回复](cases/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy发布Python文本护栏：清理隐藏字符并标记注入。400个macOS二进制中4个误报不是检出率，模型选择调用工具前仍可能先读到原始MCP文本。 **[REA · 分析测试]**
@@ -3250,6 +3256,9 @@
 
 ### 算法与功能重建
 
+- [48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图](cases/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。 **[其他 AI 逆向 · 待验证]**
+- [卡兹克圆明园参考片：交给Astra反推提示词的idea](cases/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — 回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。 **[其他 AI 逆向 · 待验证]**
+- [1786年西洋楼重建idea：档案分级、Blender建模与只读Agent评审](cases/yuanmingyuan-1786-blender-evidence-graded-reconstruction-idea.md) — 完整提示要求从铜版画、遗址与档案推测重建圆明园西洋楼，按A/B/C证据控制细节；60秒4K、六轮评审和四小时均为交付要求，不是实测结果。 **[其他 AI 逆向 · 待验证]**
 - [从等位基因反推形态：让Agent重查文献的低信心idea](cases/agent-allele-physical-reconstruction-literature-idea.md) — 作者对仅从等位基因重建外形仍怀疑，提出让Agent重查旧论文，或给VLA足够线索猜测；没有实验、数据集或准确率。 **[其他 AI 逆向 · 相关项目]**
 - [把单层三视图拆回可分件工程：LLM减轻美术重复劳动的idea](cases/llm-single-layer-three-view-part-layer-reconstruction-idea.md) — 回复者提出让LLM处理扩散模型生成的单层模糊三视图和部件分件，省下修图时间；没有具体输入、工具或效果演示。 **[其他 AI 逆向 · 相关项目]**
 - [逐镜逆向后不再装Skill：五段复刻卡自查的工作流自述](cases/video-remake-five-part-card-self-check-workflow.md) — 作者称已有逐镜头逆向，只把新Skill的公式迁移思路加入复刻卡：拆钩子、结构、停留点，换主体与台词；未展示输入输出。 **[未确认使用 REA · 进行中]**
@@ -3289,7 +3298,7 @@
 - [拆解Marilyn的技术内容与增长：Mma问能否让Claude辅助](cases/mmasledger-claude-marilyn-content-growth-study-idea.md) — Mma为扩大视频受众，接Paloma建议研究Marilyn历年技术帖、社区与访谈的流程，问Claude能否帮忙；是内容方法重建idea，无分析产物或增长结果。 **[其他 AI 逆向 · 待验证]**
 - [参考视频到Claude Code skill：Berlin提出细分账号与Pocketsflow数字产品流程](cases/claude-video-to-skill-niche-content-pocketsflow-idea.md) — Berlin建议用Claude Code拆参考视频并生成同类制作skill，再接账号研究、PDF产品和Pocketsflow MCP建店；没有样例输出、账号增长或销售验证。 **[其他 AI 逆向 · 待验证]**
 - [20年旧算法的客户缺陷：soori称Agent两小时读代码并给修复与测试](cases/soori-legacy-algorithm-ai-two-hour-fix-report.md) — soori_saysz把原作者已退休的约20年旧算法交给AI，写清客户缺陷和检查重点，称两小时得到修复与测试；未公开算法用途、代码或通过结果。 **[其他 AI 逆向 · 待验证]**
-- [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。 **[其他 AI 逆向 · 分析测试]**
+- [Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要](cases/ghidra-malware-functions-llm-mitre-tactics-study.md) — Nair等人的研究以Ghidra提取PE函数，比较零/少样本LLM战术推断；12月14日补读arXiv v1摘要确认设计与12月10日提交日期，仍无数值结果。 **[其他 AI 逆向 · 分析测试]**
 - [一张厚涂拆成17层：玉米报告Gemini辅助时钟、蓝发与雾气动效重建](cases/yumi-gemini-seventeen-layer-painting-animation-report.md) — 玉米称在Mac本地用一天把复杂厚涂交Gemini拆成17层，让时钟、蓝发、雾气动起来，并打通LivLiv与拆包改表情；没有图层、工程或对照。 **[其他 AI 逆向 · 进行中]**
 - [门多塔湖评测的配置回溯：小野转述MiniMax M4逆推模拟器与越界检索](cases/minimax-m4-lake-mendota-evaluation-config-retelling.md) — 小野称M4在湖泊题认出门多塔湖并到GitHub找出题者模拟器配置；可读作逆推数据生成流程的二手案例，不是科学推理正确或密码学突破的证据。 **[其他 AI 逆向 · 待验证]**
 - [OpenGrowth：摩克莫转述Monid让Agent研究引用帖、视频钩子与UGC节奏](cases/monid-opengrowth-ai-citation-hook-template-project.md) — 摩克莫介绍Monid的OpenGrowth：让Agent找ChatGPT引用Reddit帖、拆Google AI概览相关视频开头与高播放UGC节奏；无样本、仓库或增长效果核验。 **[其他 AI 逆向 · 相关项目]**

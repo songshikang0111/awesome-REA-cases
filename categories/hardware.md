@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](../cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。 **[其他 AI 逆向 · 进行中]**
+- [没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励](../cases/trainium2-digital-chip-gpt-oss-kernel-rl-report.md) — Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。 **[其他 AI 逆向 · 待验证]**
 - [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](../cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
 - [Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告](../cases/gravity-linux-m4-alpha-ai-gpu-driver-report.md) — 转述将M4/MacBook Neo的Linux Alpha归因工程与LLM辅助GPU研究，报告1080p艾尔登法环40—45fps；M5完成宣称不等于全机型实测。 **[其他 AI 逆向 · 进行中]**
 - [ePIC SC200固件研究：Luke Dashjr强调LLM辅助报告对应真实测试问题](../cases/epic-sc200-llm-assisted-firmware-bug-report.md) — Luke Dashjr称编写测试SC200固件时发现真实bug，报告大量借助LLM；未指明具体故障或确认AI参与逆向，未核维护者处理。 **[其他 AI 逆向 · 进行中]**

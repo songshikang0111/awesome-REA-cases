@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Mykola的Claude Code逆向Skill：识别多种程序并寻找API调用](../cases/claude-code-multiformat-reverse-engineering-skill-report.md) — Mykola称其Skill可识别APK、EXE、固件或Electron并安排反编译、查API；没有样本与验证日志，100星只是作者自报。 **[其他 AI 逆向 · 相关项目]**
+- [haxpent的ARTEX集成：自定义工具连接REA、Ghidra和Semgrep](../cases/artex-rea-ghidra-semgrep-custom-integration.md) — haxpent称已用自定义脚本把REA、Ghidra和Semgrep接入ARTEX；没有源码、目标或测试，成熟与强大只是其自评。 **[REA · 进行中]**
+- [Meta多应用宕机：Ares称用REA与Ghidra研究，根因仍是假说](../cases/meta-outage-rea-ghidra-author-hypothesis.md) — Ares声称用REA与Ghidra研究Meta宕机，从多应用同时异常推测共享后台部署或配置故障；没有二进制、日志或官方根因确认。 **[REA · 待验证]**
 - [Plumb：Codex CLI驱动51 Agent闭源软件研究流水线的转述](../cases/plumb-codex-51-agent-closed-source-research.md) — 三帖描述在隔离环境部署闭源软件，经反编译、审计、PoC与复核形成证据；180公告、15 CVE与20批次均未核原始清单。 **[其他 AI 逆向 · 待验证]**
 - [Argusic测试REA：可运行但使用mocks，不是实际目标逆向验证](../cases/argusic-rea-dec13-installation-with-mocks.md) — 12月13日UTC安装日报将REA标为Runs with mocks；Agent自动安装的测试记录，不证明真实逆向工具、所有后端或分析结果可用。 **[REA · 分析测试]**
 - [rea-shield：给逆向目标文本加围栏，未自动拦截原始MCP回复](../cases/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy发布Python文本护栏：清理隐藏字符并标记注入。400个macOS二进制中4个误报不是检出率，模型选择调用工具前仍可能先读到原始MCP文本。 **[REA · 分析测试]**

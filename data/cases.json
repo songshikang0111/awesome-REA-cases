@@ -1,5 +1,140 @@
 [
   {
+    "id": "claude-code-multiformat-reverse-engineering-skill-report",
+    "title": "Mykola的Claude Code逆向Skill：识别多种程序并寻找API调用",
+    "category": "apps", "rea": "other-ai", "status": "related-project",
+    "summary": "Mykola称其Skill可识别APK、EXE、固件或Electron并安排反编译、查API；没有样本与验证日志，100星只是作者自报。",
+    "description": "2026年12月14日12:22:47（北京时间），Mykola（@EncidXVII）介绍自己为Claude Code编写的逆向Skill，称把APK、EXE、固件或Electron应用交给Agent后，它会识别目标、反编译并寻找API调用。具体用途是把多格式程序的初步理解交给编码Agent，而不是仅生成新代码。\n\n作者称GitHub达到100星；本合集补取原帖确认署名与文字，但未展开仓库短链，未确认项目名称、版本、工具依赖、授权门禁或许可证。不能把四类输入清单当成每种格式都有可靠反编译器，也不能把找到API等同已恢复协议或成功调用服务。没有目标样本、输出、准确率或完成时间，未安装或运行；REA未提及，按相关项目保守收录。",
+    "sources": [{"label": "Mykola介绍Claude Code逆向Skill，2026-12-14 12:22:47北京时间", "url": "https://x.com/i/status/2132330435610845311"}],
+    "snapshot_date": "2026-12-14", "metadata": ["100 GitHub星为2026年12月14日作者自报；未核仓库或目标实验。"],
+    "en": {
+      "title": "Mykola's Claude Code reversing skill: identify multiple program formats and locate API calls",
+      "summary": "Mykola describes a skill identifying APKs, EXEs, firmware and Electron apps, arranging decompilation and finding APIs. No sample or validation log is supplied; 100 stars are self-reported.",
+      "description": "At 12:22:47 Beijing time on December 14, 2026, Mykola (@EncidXVII) introduces a reversing skill written for Claude Code. The author says an agent given an APK, EXE, firmware image or Electron app identifies it, decompiles it and finds API calls. The concrete purpose is delegating initial understanding of multiple program formats to a coding agent, rather than simply generating new code.\n\nThe author reports reaching 100 GitHub stars. Supplementary retrieval confirmed attribution and wording, but the repository short link was not expanded and its project name, revision, dependencies, authorization gates and license were not checked. A list of four input classes does not establish reliable decompilers for each, and locating API calls is not protocol recovery or successful service access. No target sample, output, accuracy or completion time is provided. Nothing was installed or run here; REA is not mentioned. Conservatively included as a related project.",
+      "metadata": ["100 GitHub stars are the author's December 14, 2026 report; repository and target experiments were not checked."], "source_labels": ["Mykola introduces the Claude Code reversing skill, December 14, 2026 at 12:22:47 Beijing time"]
+    }
+  },
+  {
+    "id": "apple-portrait-48mp-depth-pro2-rend-reconstruction",
+    "title": "48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。",
+    "description": "2026年12月14日12:23:39（北京时间），enes（@aykuterenes）称花48小时研究Apple Portrait管线，希望让完整48MP iPhone照片也能使用Photos原生人像开关、虚化与光效编辑，而非按其所述退到24MP和768×576深度图。AI明确用于单图深度预测与抠图，没有证据表明反编译或标志位研究也由AI完成。\n\n作者称模糊测试32个私有二进制标志，找到3位控制UI及可还原编辑；分析含167数值的REND元数据，分为159个固定镜头常量和随亮度S曲线变化的8个值，在65张未见照片上匹配到6位小数，R²=1.000000。这是作者的拟合测试，不是本合集对所有机型或iOS版本的确认。\n\n他称用Apple Depth Pro 2生成12.2MP深度，比其引用的原生图高27.5倍；超过4096像素宽时点按对焦出现限制，改为4032像素，增加约200KB。另称关闭两个旧REND标志可改善头发，给出发缘245倍与飞发378倍指标，但未解释测量定义；四种AI抠图模型中BiRefNet在10次比较赢9次，Stage Light背景清理约2秒。数值仅归作者，不当感知画质普遍增益。\n\n最终据称封装为iPhone分享菜单快捷方式，在Mac Studio运行，60秒内返回无损、原生可编辑的48MP人像。补取原帖确认署名与完整文本；未查看演示、取得代码/样本/测量记录或运行管线，不能确认所谓隐藏GPU bug的根因、开源模型版本或跨设备兼容。REA未说明。",
+    "sources": [{"label": "enes的48MP人像、REND与AI模型研究自述，2026-12-14 12:23:39北京时间", "url": "https://x.com/i/status/2132330653605659133"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "Native 48MP portraits: enes reverses Apple Photos metadata and adds AI depth and matting",
+      "summary": "enes reports studying hidden flags and REND, then using Depth Pro 2 and BiRefNet to rebuild editable 48MP Apple Photos portraits. The 65-photo formula comparison and image-quality multipliers remain author-reported.",
+      "description": "At 12:23:39 Beijing time on December 14, 2026, enes (@aykuterenes) reports spending 48 hours studying Apple's Portrait pipeline to enable native Photos portrait toggles, blur and lighting edits on full 48MP iPhone photos, rather than the reported 24MP output and 768×576 depth map. AI is explicitly used for single-image depth prediction and matting; there is no evidence that AI also performed the decompilation or flag investigation.\n\nThe author reports fuzzing 32 private binary flags and finding three bits controlling the UI and reversible editing. A 167-number REND metadata block is described as 159 fixed lens constants plus eight values driven by a scene-brightness S-curve, with six-decimal agreement and R²=1.000000 on 65 unseen photos. These are the author's fitting tests, not this collection confirming every device or iOS version.\n\nThe post describes Apple Depth Pro 2 producing a 12.2MP depth map, 27.5 times the cited native resolution. Widths above 4,096 pixels reportedly limit tap-to-focus; using 4,032 pixels avoids this and adds about 200KB. Turning off two legacy REND flags reportedly improves hair, with 245× hair-edge and 378× flyaway metrics whose measurement definitions are absent. BiRefNet reportedly wins nine of ten comparisons among four AI matting models, cleaning Stage Light backgrounds in about two seconds. These figures are attributed only to the author, not universal perceptual-quality gains.\n\nThe pipeline is reportedly wrapped in an iPhone Share Sheet shortcut running on a Mac Studio and returning a lossless, natively editable 48MP portrait in under 60 seconds. Retrieval confirmed attribution and full text. No demo, code, samples or measurement records were examined and no pipeline run here. The alleged hidden GPU bug's cause, open-source model revision and cross-device compatibility remain unconfirmed. REA use is unspecified.",
+      "metadata": [], "source_labels": ["enes's account of 48MP portraits, REND and AI models, December 14, 2026 at 12:23:39 Beijing time"]
+    }
+  },
+  {
+    "id": "oura-ring4-bluetooth-grok-mcp-project",
+    "title": "Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP",
+    "category": "hardware", "rea": "other-ai", "status": "in-progress",
+    "summary": "Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。",
+    "description": "2026年12月14日12:24:54（北京时间），Paw（@fullsendsaw）称正在逆向Oura Ring 4智能戒指的蓝牙协议、替换其认证key，并建立MCP，让Grok Bot访问自己的Oura数据。用途是自有健康设备与个人AI助手互通，不等同既有反推WHOOP/Oura评分算法的项目。\n\n补取原帖确认署名和进行时表述。没有代码、协议、数据字段、读数截图或连接验证；不能认定认证替换已成功、所有历史数据已取回，或无需官方服务。AI在此明确为目标数据消费者，未说明辅助逆向的模型与过程；REA未提及。只保留进行中自述，不接触认证材料、健康数据或硬件。",
+    "sources": [{"label": "Paw的Oura Ring 4蓝牙与Grok MCP项目，2026-12-14 12:24:54北京时间", "url": "https://x.com/i/status/2132330967717273683"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "Oura Ring 4 to Grok: Paw investigates Bluetooth and a personal-data MCP",
+      "summary": "Paw reports reversing Oura Ring 4 Bluetooth, replacing its authentication key and building an MCP for Grok Bot to read personal data. Completion and protocol details are not supplied.",
+      "description": "At 12:24:54 Beijing time on December 14, 2026, Paw (@fullsendsaw) reports reverse-engineering the Oura Ring 4 smart ring's Bluetooth protocol, replacing its authentication key and building an MCP to give Grok Bot access to personal Oura data. The purpose is interoperability between an owned health device and a personal AI assistant, distinct from the existing project inferring WHOOP/Oura scoring algorithms.\n\nRetrieval confirms attribution and the in-progress wording. No code, protocol, data fields, reading screenshots or connection validation is supplied. Successful authentication replacement, retrieval of all historical data and independence from official services are not established. AI is explicitly the intended data consumer; the model and process assisting the reversing are unspecified, and REA is not mentioned. Retained only as work in progress; no authentication material, health data or hardware was accessed here.",
+      "metadata": [], "source_labels": ["Paw's Oura Ring 4 Bluetooth and Grok MCP project, December 14, 2026 at 12:24:54 Beijing time"]
+    }
+  },
+  {
+    "id": "titanfall-the-finals-ai-decompile-rebuild-idea",
+    "title": "Titanfall文件到The Finals：AI反编译后跨游戏重建的idea",
+    "category": "games", "rea": "other-ai", "status": "unverified",
+    "summary": "回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。",
+    "description": "2026年12月14日13:01:56（北京时间），一条回复建议先用AI反编译Titanfall文件，再同样借AI将其重新编入The Finals。这是把一个游戏内容或行为带到另一个游戏的具体想法；原文只写Titan fall，不自行指定是第一代还是第二代，也不把已有Titanfall 2 VR案例并入。\n\n帖子没有说明迁移的是移动、武器、地图还是资产，没有工具、文件格式、目标引擎接入方式、代码或测试。不能假定两款商业游戏支持直接重编译、可加载自定义文件或具备迁移授权。保留未验证idea，署名未确认，REA未提及；本合集不下载或处理游戏资产。",
+    "sources": [{"label": "AI反编译Titanfall并在The Finals重建的建议，2026-12-14 13:01:56北京时间", "url": "https://x.com/i/status/2132340286890385467"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "Titanfall files to The Finals: an AI decompilation and cross-game rebuilding idea",
+      "summary": "A reply proposes decompiling Titanfall files with AI, then rebuilding them in The Finals with AI. Files, integration interfaces and completed results are unspecified.",
+      "description": "At 13:01:56 Beijing time on December 14, 2026, a reply suggests decompiling Titanfall files with AI and using AI again to recompile them in The Finals. This is a concrete idea for bringing one game's content or behavior into another. The source writes Titan fall without identifying the first or second game, so neither is assumed and the existing Titanfall 2 VR case is not merged into it.\n\nThe post does not identify movement, weapons, maps or assets as the intended transfer, nor tools, file formats, target-engine integration, code or tests. Direct recompilation between commercial games, custom-file loading and migration permission are not assumed. Retained as an unverified idea; attribution was not confirmed and REA is not mentioned. No game assets were downloaded or processed here.",
+      "metadata": [], "source_labels": ["Suggestion to decompile Titanfall with AI and rebuild in The Finals, December 14, 2026 at 13:01:56 Beijing time"]
+    }
+  },
+  {
+    "id": "yuanmingyuan-reference-video-astra-prompt-reconstruction-idea",
+    "title": "卡兹克圆明园参考片：交给Astra反推提示词的idea",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。",
+    "description": "2026年12月14日13:33:21（北京时间），回复@NoraBestAI的作者给出三步建议：取得卡兹克的圆明园视频、交给GPT-6.3 Astra、要求逆向提示词。目标是从成片反推生成说明，便于研究参考画面的制作方式，不是已完成历史建筑考据或三维重建。\n\n没有参考片URL、模型输出、分镜、生成对照或本人实际执行记录。只能把它称为具体idea，不能认定能找回原作者真实提示词、重建同一场景或准确还原圆明园。署名未确认，REA未提及，本合集未下载视频或调用模型。",
+    "sources": [{"label": "圆明园参考视频交Astra逆推提示词的建议，2026-12-14 13:33:21北京时间", "url": "https://x.com/i/status/2132348195015717018"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "Kazike's Yuanmingyuan reference video: an idea to infer prompts with Astra",
+      "summary": "A reply proposes giving Kazike's Yuanmingyuan video to GPT-6.3 Astra to infer prompts. This is a reference-specific workflow suggestion without outputs or comparisons.",
+      "description": "At 13:33:21 Beijing time on December 14, 2026, an author replying to @NoraBestAI proposes three steps: obtain Kazike's Yuanmingyuan video, give it to GPT-6.3 Astra, and request reverse-engineered prompts. The target is inferring production instructions from a finished clip to study how its imagery was made, not completed historical architectural research or 3D reconstruction.\n\nNo reference URL, model output, storyboard, generated comparison or record of personal execution is supplied. It is a concrete idea only, not evidence that the original creator's actual prompts can be recovered, the same scene rebuilt or Yuanmingyuan accurately reconstructed. Attribution was not confirmed; REA is not mentioned. No video was downloaded or model called here.",
+      "metadata": [], "source_labels": ["Suggestion to infer Yuanmingyuan reference-video prompts with Astra, December 14, 2026 at 13:33:21 Beijing time"]
+    }
+  },
+  {
+    "id": "artex-rea-ghidra-semgrep-custom-integration",
+    "title": "haxpent的ARTEX集成：自定义工具连接REA、Ghidra和Semgrep",
+    "category": "apps", "rea": "REA", "status": "in-progress",
+    "summary": "haxpent称已用自定义脚本把REA、Ghidra和Semgrep接入ARTEX；没有源码、目标或测试，成熟与强大只是其自评。",
+    "description": "2026年12月14日14:17:46（北京时间），haxpent（@haxpent）在回复中称自己创建了自定义工具，通过脚本把REA、Ghidra和Semgrep整合到ARTEX，并据此感到系统强大、成熟。具体项目是安全工作台的工具集成；与既有ARTEX事件调查、Juice Shop测试和隐私审计不同，不能因同名框架认定是同一操作者或事件。\n\n补取原帖确认作者和全文。没有给出接口、版本、代码、被分析目标、静态与动态分工或验收记录，不能称工具能自动攻破目标、成熟度已验证或结果可复现。仅保留作者称已做集成的进行中项目，不推断框架默认内置这些工具。本合集不部署框架、不运行脚本、不访问任何目标。",
+    "sources": [{"label": "haxpent自述ARTEX连接REA、Ghidra与Semgrep，2026-12-14 14:17:46北京时间", "url": "https://x.com/i/status/2132359371623653548"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "haxpent's ARTEX integration: custom tools connect REA, Ghidra and Semgrep",
+      "summary": "haxpent reports integrating REA, Ghidra and Semgrep into ARTEX through custom scripts. No source, target or tests are supplied; maturity and power are personal assessments.",
+      "description": "At 14:17:46 Beijing time on December 14, 2026, haxpent (@haxpent) says in a reply that custom tools and scripts integrate REA, Ghidra and Semgrep into ARTEX, leading to a personal assessment that the system is powerful and mature. The concrete project is security-workbench tool integration. It is distinct from existing ARTEX incident investigations, Juice Shop tests and privacy audits; a shared framework name does not establish the same operator or event.\n\nRetrieval confirmed attribution and full wording. Interfaces, versions, code, analyzed targets, division of static/dynamic work and acceptance records are absent. Automatic compromise, verified maturity and reproducibility are not established. Retained only as an in-progress project with reported integration work, not evidence that ARTEX includes these tools by default. No framework was deployed, script run or target accessed here.",
+      "metadata": [], "source_labels": ["haxpent reports connecting ARTEX to REA, Ghidra and Semgrep, December 14, 2026 at 14:17:46 Beijing time"]
+    }
+  },
+  {
+    "id": "meta-outage-rea-ghidra-author-hypothesis",
+    "title": "Meta多应用宕机：Ares称用REA与Ghidra研究，根因仍是假说",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "Ares声称用REA与Ghidra研究Meta宕机，从多应用同时异常推测共享后台部署或配置故障；没有二进制、日志或官方根因确认。",
+    "description": "2026年12月14日14:58:22（北京时间），Ares（@neko23423）称用REA与Ghidra逆向Meta宕机，列Facebook、Instagram、WhatsApp、Messenger、Threads和Muse AI同时冻结，称美国Instagram异常报告超过32900条、服务器已恢复200 OK，进而判断共享后台部署或配置出了问题。\n\n补取原帖确认署名与表述，但没有分析对象文件、函数、调用链、流量、时间线或工具输出，未说明Ghidra究竟分析了什么。多服务同时异常和HTTP 200本身不能证明具体根因，也不证明所有用户已恢复；报告数的来源与计量窗口未给。作者还称Meta未回应，不能写成官方结论。仅收录具体工具与事件关联的未验证研究自述，本合集没有独立核对宕机统计、访问服务或复现分析。",
+    "sources": [{"label": "Ares关于Meta宕机的REA/Ghidra研究宣称，2026-12-14 14:58:22北京时间", "url": "https://x.com/i/status/2132369590290407572"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "Meta's multi-app outage: Ares claims REA/Ghidra research, with the root cause still hypothetical",
+      "summary": "Ares claims to have investigated Meta's outage with REA and Ghidra, inferring a shared-backend deployment/configuration failure from simultaneous disruption. No binary, logs or official root-cause confirmation is supplied.",
+      "description": "At 14:58:22 Beijing time on December 14, 2026, Ares (@neko23423) claims to have reverse-engineered a Meta outage with REA and Ghidra. The post lists Facebook, Instagram, WhatsApp, Messenger, Threads and Muse AI freezing together, reports more than 32,900 US Instagram complaints and servers returning 200 OK, and infers a shared-backend deployment or configuration failure.\n\nRetrieval confirmed attribution and wording, but no analyzed file, function, call chain, traffic, timeline or tool output is supplied; what Ghidra analyzed is unspecified. Simultaneous disruption and HTTP 200 alone do not prove a particular root cause or recovery for every user. The source and measurement window for the complaint count are absent. The author also says Meta has not commented, so this is not an official conclusion. Included only as an unverified research claim connecting specific tools to a specific event. This collection did not independently check outage statistics, access the services or reproduce the analysis.",
+      "metadata": [], "source_labels": ["Ares's claim of REA/Ghidra research into a Meta outage, December 14, 2026 at 14:58:22 Beijing time"]
+    }
+  },
+  {
+    "id": "yuanmingyuan-1786-blender-evidence-graded-reconstruction-idea",
+    "title": "1786年西洋楼重建idea：档案分级、Blender建模与只读Agent评审",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "完整提示要求从铜版画、遗址与档案推测重建圆明园西洋楼，按A/B/C证据控制细节；60秒4K、六轮评审和四小时均为交付要求，不是实测结果。",
+    "description": "2026年12月14日15:46:50（北京时间），一条长回复提出用本地Blender重建约1786年圆明园长春园西洋楼的连续核心段，从海晏堂、远瀛观和大水法到线法山、方河及湖东线法墙，目标为可自由选机位的真实尺度三维场景与60秒4K历史纪录片式短片。它明确是多源史料支持的推测性重建，不是绝对定论复原；与从卡兹克视频反推提示词的另一idea分别收录。\n\n提示要求先查《长春园西洋楼铜版画》、遗址和1873年照片、样式雷图档、清工部及内务府档案，再以现代研究交叉核尺寸，不直接拷贝现成模型。资产清单记录位置、尺寸、材质与出处，按A类图像加尺度证据、B类单一图像或文字、C类只知方位等限制近景精度；低证据细节不准伪装确凿史实。原文的年代、面积3.5–4公顷、纵深60–100米与建筑叙述仍是提示所给，未独立考据确认。\n\n工作流计划由Agent冻结考据清单，各建筑子工程单一写入、主场景库链接，按6–8个固定机位与抽帧小样由只读评审Agent核历史、结构、材质、环境与镜头，再留改动对照。最多六轮或连续两轮无新增高优先级问题，墙钟四小时，临近预算可降为2K超分、降采样和精简远景。最终要求Blender 5.2.2 LTS兼容工程、60秒成片、考据笔记、分级表及迭代记录。\n\n这些是作者的目标与预算约束，帖子没有执行日志、工程或渲染结果；不能称已成功复原、自动史料审核可靠或必能四小时完成。本合集完整阅读长帖，未核档案、运行Blender或启动任何Agent；作者署名与模型未确认，REA未说明。",
+    "sources": [{"label": "1786年前后圆明园西洋楼的完整Agent/Blender重建提示，2026-12-14 15:46:50北京时间", "url": "https://x.com/i/status/2132381786441445851"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "An idea to reconstruct the Western Mansions circa 1786: graded archival evidence, Blender and read-only agent review",
+      "summary": "A full prompt proposes reconstructing Yuanmingyuan's Western Mansions from engravings, remains and archives with A/B/C evidence-controlled detail. A 60-second 4K film, six review rounds and four hours are requested deliverables, not measured outcomes.",
+      "description": "At 15:46:50 Beijing time on December 14, 2026, a long reply proposes using local Blender to reconstruct a continuous core section of Yuanmingyuan's Changchun Garden Western Mansions circa 1786: Haiyantang, Yuanyingguan and Dashuifa through Xianfashan, Fanghe and the eastern perspective wall. The goal is a true-scale 3D scene allowing freely chosen camera positions and a 60-second 4K historical-documentary-style film. It explicitly calls this multi-source, evidence-based conjectural reconstruction, not definitive restoration, and is separate from the idea of inferring prompts from Kazike's reference video.\n\nThe prompt prioritizes the Western Mansions copperplate engravings, surviving remains and 1873 photographs, Yangshi Lei plans, and Qing public-works and imperial-household records, cross-checking dimensions against modern scholarship without copying finished models. An asset list records location, dimensions, materials and citations. Grade A combines imagery with scale evidence; B has imagery or text alone; C has little more than location, restricting close-up detail. Weakly evidenced details must not be presented as established history. The dates, 3.5–4-hectare area, 60–100-meter depth and architectural descriptions are prompt inputs, not independently checked historical facts.\n\nThe proposed workflow has agents freeze the research inventory, use one writer per building subproject and library-link the main scene. Read-only reviewers assess history, structure, materials, environment and cinematography using six to eight fixed views and sampled previews, retaining before/after change records. Limits are six rounds or two consecutive rounds without new high-priority issues, with a four-hour wall-clock budget. Near the limit, rendering may fall back to 2K with upscaling, lower samples and simpler distant scenery. Requested deliverables include a Blender 5.2.2 LTS-compatible project, the 60-second film, research notes, evidence-grade table and iteration records.\n\nThese are the author's goals and budget constraints, not execution logs, a project or rendered results. Successful restoration, reliable autonomous historical review and guaranteed four-hour completion are not established. The full post was read, but no archives were verified, Blender run or agents started here. Author identity and model are unconfirmed; REA use is unspecified.",
+      "metadata": [], "source_labels": ["Full agent/Blender prompt to reconstruct Yuanmingyuan's Western Mansions circa 1786, December 14, 2026 at 15:46:50 Beijing time"]
+    }
+  },
+  {
+    "id": "trainium2-digital-chip-gpt-oss-kernel-rl-report",
+    "title": "没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。",
+    "description": "2026年12月14日15:51:21（北京时间），Pranav Viswanath（@pranavxviswa）介绍whitecircle全球挑战中的gpt-oss-20b训练。他称无法获得Trainium2实例，因此逆向AWS公开文档构建数字芯片模型，让其重现公开硅片性能profile到微秒级，并将模型当强化学习奖励，目标是生成更快的Trainium 2内核。这里逆向的是文档揭示的性能行为，不是已取得芯片的测量或物理提取。\n\n作者称生成内核变快的尝试比例从2.3%升至65%，超过Kimi K3.1 Pro，并在gpt-oss decode attention上超过AWS自己的内核。帖子没有说明尝试数、工作负载分布、profile拟合误差、训练/评测隔离或硬件复测；模型对公开数据拟合不证明对未见程序预测准确，这些胜出说法不能当Trainium2真机比较。\n\n补取原帖确认署名与完整文本，未展开项目短链、核读源码/训练日志或运行模拟器、模型和内核。保留具体逆向建模与训练项目的未验证自述，不把数字芯片替代物称为经独立验证的硬件仿真；REA未提及。",
+    "sources": [{"label": "Pranav的Trainium2数字模型与gpt-oss-20b训练自述，2026-12-14 15:51:21北京时间", "url": "https://x.com/i/status/2132382922766180730"}],
+    "snapshot_date": "2026-12-14", "metadata": [],
+    "en": {
+      "title": "Without Trainium2 hardware: Pranav models a digital chip from AWS docs for kernel-training rewards",
+      "summary": "Pranav reports modeling Trainium2's public performance from AWS documents, then training gpt-oss-20b kernels, raising faster attempts from 2.3% to 65%. No instance was available, so these are not hardware benchmark results.",
+      "description": "At 15:51:21 Beijing time on December 14, 2026, Pranav Viswanath (@pranavxviswa) describes training gpt-oss-20b for whitecircle's global challenge. Unable to obtain a Trainium2 instance, the author reports reverse-engineering AWS's public documentation into a digital chip reproducing public silicon performance profiles to microseconds, then using it as a reinforcement-learning reward to generate faster Trainium 2 kernels. The reversed target is documented performance behavior, not measurements or physical extraction from an acquired chip.\n\nThe author reports faster-kernel attempts increasing from 2.3% to 65%, outperforming Kimi K3.1 Pro and beating AWS's own kernel on gpt-oss decode attention. Attempt counts, workload distribution, profile-fitting errors, training/evaluation separation and hardware retesting are not specified. Fitting public profiles does not establish prediction accuracy on unseen programs, and these wins must not be presented as Trainium2 hardware comparisons.\n\nRetrieval confirmed attribution and full text. The project short link, source and training logs were not examined, and no simulator, model or kernel was run. Retained as an unverified report of a concrete reverse-modeling and training project, not independently validated hardware simulation. REA is not mentioned.",
+      "metadata": [], "source_labels": ["Pranav's Trainium2 digital-model and gpt-oss-20b training report, December 14, 2026 at 15:51:21 Beijing time"]
+    }
+  },
+  {
     "id": "plumb-codex-51-agent-closed-source-research",
     "title": "Plumb：Codex CLI驱动51 Agent闭源软件研究流水线的转述",
     "category": "apps", "rea": "other-ai", "status": "unverified",
@@ -2179,15 +2314,19 @@
     "id": "ghidra-malware-functions-llm-mitre-tactics-study",
     "title": "Ghidra函数到MITRE战术：LLM静态恶意软件归因研究摘要",
     "category": "algorithms", "rea": "other-ai", "status": "analysis-test",
-    "summary": "Tanat转发研究用Ghidra提取Windows PE函数，比较零样本与少样本LLM的ATT&CK战术推断，以Jaccard和情报报告对照；摘要没有给准确率。",
-    "description": "2026年12月11日12:53:03（北京时间），Tanat Tonguthaisri（@gastronomy）转发From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models摘要。目标是把Windows PE二进制反编译例程的底层行为映射到MITRE ATT&CK战术层，减轻需要逆向经验的静态理解工作，而非直接执行样本。\n\n摘要称用Ghidra静态提取独立函数，在零样本和少样本提示下评估LLM；用Jaccard相似度量化模型间战术集合一致性，再与威胁情报报告提供的基准集合比较。战术集合重合不是模型理解每条路径的证明，也不等于技术层标签、恶意家族或攻击者身份归因。\n\n补取原帖确认转发者，未取得全文、样本集、具体模型、提示、标签规则或数值结果。候选没有给准确率、样本数或胜出模型，不补造这些结论。仅记录具体评估设计，未读取或运行恶意软件、调用模型或复跑；REA未说明。",
-    "sources": [{"label": "Tanat转发Ghidra函数到MITRE战术的研究摘要，2026-12-11 12:53:03北京时间", "url": "https://x.com/i/status/2131250889914520046"}],
-    "snapshot_date": "2026-12-11", "metadata": [],
+    "summary": "Nair等人的研究以Ghidra提取PE函数，比较零/少样本LLM战术推断；12月14日补读arXiv v1摘要确认设计与12月10日提交日期，仍无数值结果。",
+    "description": "2026年12月11日12:53:03（北京时间），Tanat Tonguthaisri（@gastronomy）转发From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models摘要。目标是把Windows PE二进制反编译例程的底层行为映射到MITRE ATT&CK战术层，减轻需要逆向经验的静态理解工作，而非直接执行样本。\n\n摘要称用Ghidra静态提取独立函数，在零样本和少样本提示下评估LLM；用Jaccard相似度量化模型间战术集合一致性，再与威胁情报报告提供的基准集合比较。战术集合重合不是模型理解每条路径的证明，也不等于技术层标签、恶意家族或攻击者身份归因。\n\n2026年12月14日14:01:00的新候选给出Nair等人及arXiv:2612.16746标识。本轮直接补读arXiv v1摘要页，确认作者列Anagha S Nair、Vignesh Kumar Kembu、K V Riya、Antony Samuel、Antonino Nocera与Vinod P，v1提交为2026年12月10日13:22:53 UTC（北京时间21:22:53），摘要支持上述设计。论文提交是窗口前背景，新候选日期与补读日期不冒充论文日期。\n\n此前补取原帖确认转发者；本轮仅核摘要与元数据，未读论文正文、样本集、具体模型、提示、标签规则或数值结果。新旧候选与所读摘要均未给准确率、样本数或胜出模型，不补造结论。未读取或运行恶意软件、调用模型或复跑；REA未说明。",
+    "sources": [
+      {"label": "Tanat转发Ghidra函数到MITRE战术的研究摘要，2026-12-11 12:53:03北京时间", "url": "https://x.com/i/status/2131250889914520046"},
+      {"label": "新转述给出论文标识与研究设计，2026-12-14 14:01:00北京时间", "url": "https://x.com/i/status/2132355152938185128"},
+      {"label": "补读arXiv v1摘要及作者/日期，提交2026-12-10 13:22:53 UTC，阅读2026-12-14", "url": "https://arxiv.org/abs/2612.16746v1"}
+    ],
+    "snapshot_date": "2026-12-14", "metadata": [],
     "en": {
       "title": "Ghidra functions to MITRE tactics: an abstract on LLM static malware attribution",
-      "summary": "Tanat shares a study extracting Windows PE functions with Ghidra and comparing zero-/few-shot LLM ATT&CK tactic inference using Jaccard agreement and intelligence reports. The abstract provides no accuracy figures.",
-      "description": "At 12:53:03 Beijing time on December 11, 2026, Tanat Tonguthaisri (@gastronomy) shares the abstract of From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models. Its target is mapping low-level behavior in decompiled Windows PE routines to MITRE ATT&CK tactics, reducing expert static-code comprehension work rather than executing samples.\n\nThe abstract describes statically extracting individual functions through Ghidra and evaluating LLMs under zero-shot and few-shot prompts. Jaccard similarity measures inter-model agreement on tactic sets, and predicted sets are compared with ground truth from threat-intelligence reports. Set overlap does not prove understanding of every path, nor establish technique-level labels, malware-family classification or attacker identity.\n\nRetrieval confirms the sharing account. The full paper, samples, exact models, prompts, labeling rules and numerical outcomes were not obtained. The candidate supplies no accuracy, sample count or winning model; none is invented. This entry records a concrete evaluation design only. No malware was inspected or run, models called or evaluation reproduced; REA use is unspecified.",
-      "metadata": [], "source_labels": ["Tanat shares the Ghidra-function-to-MITRE-tactics abstract, December 11, 2026 at 12:53:03 Beijing time"]
+      "summary": "Nair and colleagues extract PE functions with Ghidra and compare zero-/few-shot LLM tactic inference. Reading the arXiv v1 abstract on December 14 confirms the design and December 10 submission date, still without numerical results.",
+      "description": "At 12:53:03 Beijing time on December 11, 2026, Tanat Tonguthaisri (@gastronomy) shares the abstract of From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models. Its target is mapping low-level behavior in decompiled Windows PE routines to MITRE ATT&CK tactics, reducing expert static-code comprehension work rather than executing samples.\n\nThe abstract describes statically extracting individual functions through Ghidra and evaluating LLMs under zero-shot and few-shot prompts. Jaccard similarity measures inter-model agreement on tactic sets, and predicted sets are compared with ground truth from threat-intelligence reports. Set overlap does not prove understanding of every path, nor establish technique-level labels, malware-family classification or attacker identity.\n\nA new candidate at 14:01:00 Beijing time on December 14, 2026 identifies Nair and colleagues and arXiv:2612.16746. Direct supplementary reading of the arXiv v1 abstract page confirms Anagha S Nair, Vignesh Kumar Kembu, K V Riya, Antony Samuel, Antonino Nocera and Vinod P as authors, with v1 submitted December 10, 2026 at 13:22:53 UTC (21:22:53 Beijing time). Its abstract supports the design above. Submission predates the candidate window; neither the new post date nor retrieval date is used as the paper date.\n\nEarlier retrieval confirmed the sharing account. This round checked only the abstract and metadata, not the paper body, samples, exact models, prompts, labeling rules or numerical outcomes. Neither candidate nor the read abstract provides accuracy, sample count or a winning model, and none is invented. No malware was inspected or run, models called or evaluation reproduced; REA use is unspecified.",
+      "metadata": [], "source_labels": ["Tanat shares the Ghidra-function-to-MITRE-tactics abstract, December 11, 2026 at 12:53:03 Beijing time", "New retelling identifies the paper and design, December 14, 2026 at 14:01:00 Beijing time", "Supplementary arXiv v1 abstract, authors and date; submitted December 10, 2026 at 13:22:53 UTC, read December 14, 2026"]
     }
   },
   {
