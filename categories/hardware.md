@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Pond与CASIO GBD-H2000：本地AI直接读手表数据的自述](../cases/pond-local-ai-casio-gbdh2000-direct-data-report.md) — raspy称本地Pond AI逆向CASIO GBD-H2000并每日自动读取数据；没有协议、代码或流量审计，100%隐私只是作者口号。 **[其他 AI 逆向 · 待验证]**
 - [SCAR17的RTX3080解除限制：作者建议把Linux诊断记录交Neon复做](../cases/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — 作者报告SCAR17／RTX3080在Linux调整启动与功耗层、不刷VBIOS后GEMM提升，并建议交Neon复做；AI参与原研究未确认，数值与稳定性未复测。 **[其他 AI 逆向 · 待验证]**
 - [Intel N150黑苹果驱动：Chronoak转述6.3 ultra未解，Gemini不到一小时称完成](../cases/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak转述Intel N150黑苹果驱动任务，6.3 ultra用10—20小时未解决、换Gemini不到1小时完成；无驱动名、代码或真机记录，不把愿意回答等同可用。 **[其他 AI 逆向 · 待验证]**
 - [忘记配网按键的DIY日历：AI经USB识别ESP32与菜单方法](../cases/diy-esp32-calendar-ai-usb-menu-recovery.md) — 作者称旧DIY电子日历需重新配网，AI网上查固件失败后，经USB读取设备固件与配置、识别ESP32并找回按键方法；未给型号或日志。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](../cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
+- [逐函数贴十六进制与汇编：Sam回忆Codex之前用ChatGPT研究游戏格式](../cases/sam-chatgpt-hexdump-game-format-function-study.md) — Sam称早期反编译一款未命名游戏时，把hexdump和汇编逐函数交ChatGPT取得粗略猜测；未报告完成度或正确性。 **[其他 AI 逆向 · 待验证]**
+- [SourceMod从CSGO到CS2：Niko Storni的Astra长期逆向移植项目](../cases/niko-sourcemod-csgo-cs2-astra-port-project.md) — Niko在Astra周末项目串称正逆向游戏，把SourceMod从CSGO迁到CS2，明确尚未发布；没有仓库、插件兼容清单或可运行验证。 **[其他 AI 逆向 · 进行中]**
 - [Ahmad Khaled的童年游戏重制：称用Astra逆向与remaster，游戏未命名](../cases/ahmad-khaled-astra-childhood-game-remaster-report.md) — Ahmad Khaled的阿语帖称测试GPT-6.3 Astra，逆向并remaster一款童年游戏，附试玩短链与图片；未取得目标名、源码或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Mega Man DOS Duo：Claude辅助两部DOS洛克人反编译与移植](../cases/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer的v0.1.0双游戏项目称8086汇编字节匹配、C例程对照原程序，Claude Code Opus 5.5辅助；仍为beta，未核比较日志。 **[其他 AI 逆向 · 进行中]**
 - [Game Format Converter Enhanced：Claude辅助原项目的游戏保存分支](../cases/game-format-converter-enhanced-claude-origin.md) — Xarishark增强分支v2.1.1.2为模拟器与移植准备备份；AI归因指原项目，不是所有格式经AI逆向，ARM未测真机。 **[其他 AI 逆向 · 相关项目]**

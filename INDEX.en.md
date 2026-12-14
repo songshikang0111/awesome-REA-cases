@@ -10,15 +10,15 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3814 entries**, organized by use case, without a Top-N or popularity threshold.
+**3820 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (708)
-- [Hardware and interoperability](categories/en/hardware.md) (972)
-- [Applications and clients](categories/en/apps.md) (1521)
+- [Games and preservation](categories/en/games.md) (711)
+- [Hardware and interoperability](categories/en/hardware.md) (973)
+- [Applications and clients](categories/en/apps.md) (1523)
 - [Algorithms and feature recovery](categories/en/algorithms.md) (613)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
@@ -28,6 +28,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Silent Hill Rust Remaster: Claude-assisted native Mac rebuilding from community decompilation, with v1.5 build caveats](cases/en/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87 rebuilds community-decompiled C as Rust on a Metal engine. v1.5 reports widescreen, doubled draw distance and original sound rules; roughly 1,800 tests were not rerun, and two prebuilt files are carried from v1.4. **[Other AI-assisted work · In progress]**
+- [Hexdumps and assembly one function at a time: Sam recalls pre-Codex ChatGPT game-format research](cases/en/sam-chatgpt-hexdump-game-format-function-study.md) — Sam recalls feeding ChatGPT hexdumps and assembly while decompiling an unnamed game, receiving rough function guesses. Completion and correctness are not reported. **[Other AI-assisted work · Needs verification]**
+- [SourceMod from CSGO to CS2: Niko Storni's long-running Astra reversing and porting project](cases/en/niko-sourcemod-csgo-cs2-astra-port-project.md) — In an Astra weekend-project thread, Niko says he is reversing the game to move SourceMod from CSGO to CS2, explicitly not shipped. No repository, plugin-compatibility list or runnable validation is supplied. **[Other AI-assisted work · In progress]**
 - [Ahmad Khaled's childhood-game remaster: Astra-assisted reversing claimed, game unnamed](cases/en/ahmad-khaled-astra-childhood-game-remaster-report.md) — Ahmad Khaled's Arabic post says he tested GPT-6.3 Astra by reversing and remastering a childhood game, linking a playable version and image. Target identity, source and runtime comparisons were not obtained. **[Other AI-assisted work · Needs verification]**
 - [Mega Man DOS Duo: Claude-assisted decompilation and ports of two DOS games](cases/en/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer's v0.1.0 dual-game project reportedly has byte-matching 8086 assembly and C routines tested against originals, with Claude Code Opus 5.5 assistance. It remains beta; comparison logs were not checked. **[Other AI-assisted work · In progress]**
 - [Game Format Converter Enhanced: a preservation fork of a Claude-assisted project](cases/en/game-format-converter-enhanced-claude-origin.md) — Xarishark's enhanced fork v2.1.1.2 prepares backups for emulators and ports. AI attribution concerns the original project, not AI reversing of every format; ARM hardware remains untested. **[Other AI-assisted work · Related project]**
@@ -739,6 +742,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Pond and CASIO GBD-H2000: a report of local AI reading smartwatch data directly](cases/en/pond-local-ai-casio-gbdh2000-direct-data-report.md) — raspy says local Pond AI reversed a CASIO GBD-H2000 for daily automatic data retrieval. Protocol, code and traffic audits are absent; 100% privacy is the author's slogan. **[Other AI-assisted work · Needs verification]**
 - [Unlocking a SCAR17's RTX 3080: an idea to give Neon the Linux diagnostic record to reproduce](cases/en/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — The author reports GEMM gains after Linux boot/power changes on a SCAR17 RTX 3080 without VBIOS flashing, suggesting Neon reproduce them. AI involvement in the original work, measurements and stability remain unverified. **[Other AI-assisted work · Needs verification]**
 - [Intel N150 Hackintosh drivers: Chronoak relays 6.3 ultra failing and Gemini finishing in under an hour](cases/en/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak relays an N150 Hackintosh driver task taking 6.3 ultra 10–20 unsuccessful hours, then reportedly under an hour with Gemini. Driver identity, code and hardware records are absent; willingness to answer is not usability. **[Other AI-assisted work · Needs verification]**
 - [A DIY calendar with forgotten setup controls: AI identifies ESP32 and menu buttons over USB](cases/en/diy-esp32-calendar-ai-usb-menu-recovery.md) — The author says AI searches failed before a USB connection exposed an old calendar's firmware/configuration, identifying ESP32 and recovering its button controls. Device model and logs are absent. **[Other AI-assisted work · Needs verification]**
@@ -1714,6 +1718,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [rea-shield: fencing reverse-engineering target text without automatically intercepting raw MCP replies](cases/en/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy releases Python helpers to strip hidden characters and flag injection. Four false alarms among 400 macOS binaries are not a detection rate; an agent may see raw MCP text before choosing to fence it. **[REA · Analysis test]**
+- [A purported FitGirl GTA6 installer: a reply attributes a safety claim to Claude and REA](cases/en/fitgirl-gta6-installer-claude-rea-safety-claim.md) — Davis Hann says Claude inspected it with REA and considered it clean. The parent only reports domain redirection and no obvious theft in a component, not whole-package safety, official provenance or a real playable game. **[REA · Needs verification]**
 - [Let AI reverse its own implementation and rewrite in place: an unnamed legacy-project report](cases/en/ai-self-reverse-in-place-legacy-project-rewrite.md) — The author says new standards and repeated AI-led inspection/rewrites reduce a legacy project's burden. No project, tests or token accounting are supplied; savings remain subjective. **[Other AI-assisted work · Needs verification]**
 - [A pixel-perfect page rebuild omits captcha: a script finds 29 differences versus a human's 16](cases/en/ai-pixel-perfect-page-rebuild-script29-vs-human16.md) — The author says an AI-declared pixel-perfect page omitted a whole captcha step. Three self-reviews still missed issues; a button-clicking script reportedly found 29 differences versus 16 manually. No auditable diff inventory is supplied. **[Other AI-assisted work · Analysis test]**
 - [Neon 4 reviews Sol 6's reversing and writes its next instructions: a dual-model feedback report](cases/en/gemini-neon4-directs-sol6-reversing-feedback-workflow.md) — A commenter recommends Gemini Neon 4 reviewing Sol 6's reversing and writing instructions, claiming hours of progress instead of days of reprompting. Target and logs are absent; progress is not completion. **[Other AI-assisted work · In progress]**

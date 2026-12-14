@@ -1,7 +1,7 @@
 # Rosetta：用差分执行和崩溃一致性训练LLM修复Ghidra伪代码
 
 分类：算法与功能重建 · 其他 AI 逆向
-记录日期：2026-12-09
+记录日期：2026-12-14
 阶段：分析测试
 
 2026年12月9日11:54:33（北京时间）的候选提供《Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution》完整摘要。目标不是只让反编译代码变好看或可编译，而是让LLM整理Ghidra 12.2伪代码时保留二进制行为，避免虚构符号或悄悄抹掉内存安全漏洞，后者被摘要称为Crash Absence。这里的Rosetta是反编译模型研究，不是既有同名兼容层项目。
@@ -14,9 +14,11 @@ HumanEval-Decompile Track B的剥符号二进制，摘要称相同提示与推�
 
 2026-12-09封存0赞、1浏览、0转发、0回复；传播量不是研究质量。补取原帖确认发布账号Tanat Tonguthaisri（@gastronomy）及摘要文字；账号身份不证明其为论文作者，正文未确认作者身份指研究署名。保留封存传播快照。
 摘要中的“3 74-point”原样保留，不把格式异常改成已确认的3.74；不同评测与修复设置分开。
+2026年12月14日05:11:05（北京时间）新候选以同一标题与副标题列R Chandelkar [Rexion Intelligence] (2026)。这是新增研究署名线索，非本合集核对论文首页或机构身份；短链目标和论文版本仍未确认，也没有新的评测输出。旧文中的作者未确认指缺少第一手署名核对，不代表没有转述线索。新候选封存2赞、284浏览、0转发、0回复。
 
 ## 来源
 
 - [Rosetta研究摘要，2026-12-09 11:54:33北京时间](https://x.com/i/status/2130511390787993682)
+- [新转述给出R Chandelkar／Rexion Intelligence署名，2026-12-14 05:11:05北京时间](https://x.com/i/status/2132221793905819799)
 
 [English](en/rosetta-llm-decompiler-differential-execution-rl.md) | [返回目录](../README.zh-CN.md)

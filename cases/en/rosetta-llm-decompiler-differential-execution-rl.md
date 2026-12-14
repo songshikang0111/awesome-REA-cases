@@ -1,7 +1,7 @@
 # Rosetta: training an LLM decompiler refiner with differential execution and crash parity
 
 Category: Algorithms and feature recovery · Other AI-assisted work
-Record date: 2026-12-09
+Record date: 2026-12-14
 Stage: Analysis test
 
 A candidate at 11:54:33 Beijing time on December 9, 2026 supplies the full abstract of Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution. The goal is not merely prettier or compilable decompilation: an LLM rewriting Ghidra 12.2 pseudocode should preserve binary behavior rather than invent symbols or silently erase memory-safety vulnerabilities, termed Crash Absence in the abstract. This is decompiler-model research, not the older, similarly named compatibility-layer project.
@@ -14,9 +14,11 @@ All training, counts, statistics and outcomes come only from the candidate abstr
 
 December 9, 2026 sealed snapshot: 0 likes, 1 view, 0 reposts, 0 replies. Circulation is not research quality. Original-post retrieval confirms publisher Tanat Tonguthaisri (@gastronomy) and the abstract text. The account does not establish paper authorship; unconfirmed author identity in the description refers to research attribution. Sealed engagement is retained.
 The abstract's '3 74-point' is preserved rather than repaired into a confirmed 3.74. Evaluations and repair settings remain separate.
+A new candidate at 05:11:05 Beijing time on December 14, 2026 lists R Chandelkar [Rexion Intelligence] (2026) under the identical title and subtitle. This adds a research-attribution lead, not a check of the paper's title page or institutional identity. Short-link destination and paper version remain unconfirmed, with no new evaluation output. Earlier unconfirmed authorship means no first-hand attribution check, not absence of a secondary lead. New sealed candidate: 2 likes, 284 views, 0 reposts, 0 replies.
 
 ## Sources
 
 - [Rosetta research abstract, December 9, 2026 at 11:54:33 Beijing time](https://x.com/i/status/2130511390787993682)
+- [New retelling names R Chandelkar/Rexion Intelligence, December 14, 2026 at 05:11:05 Beijing time](https://x.com/i/status/2132221793905819799)
 
 [中文](../rosetta-llm-decompiler-differential-execution-rl.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/algorithms.md)

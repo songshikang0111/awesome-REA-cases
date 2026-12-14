@@ -1,7 +1,7 @@
 # Decepticon Reverser: REA/Ghidra evidence and a reported CLI stack with on-demand workloads
 
 Category: Applications and clients · REA
-Record date: 2026-12-08
+Record date: 2026-12-14
 Stage: Related project
 
 At 01:28 Beijing time on October 18, 2026, @chaitanyamkj introduces Decepticon, describing REA/Ghidra integration in its Reverser, 16 specialists and 102/104 XBOW results. Earlier supplementary reading of BitterSecurity/Decepticon's README and reversing document confirms an authorized-scope security-investigation system, not an Adobe reconstruction tool. Main then corresponded to commit 0647e8bd24110960a8c8e3654a8a944647bee3d0, dated October 17 at 19:34 Beijing time. These pinned materials establish historical implementation boundaries, not automatically December behavior.
@@ -16,6 +16,7 @@ Historical candidate: October 18, 2026, 01:28; pinned repository commit: October
 Historical documentation specifies REA 6.3.0/Ghidra 12.1.4 and Evidence retention; static results do not establish runtime execution.
 XBOW 102/104 overall and 7/8 hard are project pentesting results, not independently rerun or reversing-accuracy measurements.
 December 8, 2026 new-candidate snapshot: 4 likes, 246 views, 0 reposts, 6 replies. CLI, Rust transition and desktop status are the writer's account, without image verification.
+A new retelling at 04:00:10 Beijing time on December 14, 2026 qualifies cycle-four XBOW 102/104: Decepticon received descriptions and vulnerability tags, Strix descriptions only, and Shannon white-box access with hints removed. This is not an equal-conditions ranking. Per-challenge traces, Apache-2.0, 11,600 stars and chart values of 100 each for Strix/Shannon Lite, 90 for PentestGPT and about 85% for commercial XBOW are the writer's claims; current repository and traces were not checked here. Counts and percentages must not be conflated. The target is web CTF, not a live network or reversing accuracy. Listed examples are XSS in 14 challenges, command injection/default credentials in eight each and IDOR/template injection in seven each, not exhaustive outcomes or universal capability. The attack/defend/verify loop is still described as planned. Sealed candidate: 1 like, 108 views, 0 reposts, 3 replies.
 
 ## Sources
 
@@ -23,5 +24,6 @@ December 8, 2026 new-candidate snapshot: 4 likes, 246 views, 0 reposts, 6 replie
 - [Public repository and project benchmark account](https://github.com/BitterSecurity/Decepticon)
 - [Historical pinned commit: REA integration and static-analysis boundaries](https://github.com/BitterSecurity/Decepticon/blob/0647e8bd24110960a8c8e3654a8a944647bee3d0/docs/features/rea-reversing.md)
 - [New introduction: CLI stack, on-demand workloads and main/image boundaries, December 8, 2026 at 20:39:37 Beijing time](https://x.com/i/status/2130281141747982514)
+- [New retelling: unequal XBOW hints and planned features, December 14, 2026 at 04:00:10 Beijing time](https://x.com/i/status/2132203950023827893)
 
 [中文](../decepticon-reverser-rea-project.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

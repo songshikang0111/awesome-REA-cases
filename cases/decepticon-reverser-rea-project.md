@@ -1,7 +1,7 @@
 # Decepticon Reverser：把 REA/Ghidra 静态证据接进授权安全调查
 
 分类：应用与客户端 · REA
-记录日期：2026-12-08
+记录日期：2026-12-14
 阶段：相关项目
 
 2026年10月18日01:28（北京时间），@chaitanyamkj介绍Decepticon安全Agent项目，称其Reverser能接REA/Ghidra，编排16种专家，XBOW通过102/104。此前补读BitterSecurity/Decepticon公开README与专门逆向文档，确认这是授权范围内的安全调查系统，而非Adobe重建工具。仓库main当时对应0647e8bd24110960a8c8e3654a8a944647bee3d0，提交于10月17日19:34北京时间；固定仓库材料是历史实现边界，不自动代表12月版本。
@@ -16,6 +16,7 @@
 历史文档REA 6.3.0/Ghidra 12.1.4与Evidence留存；静态结果不证明运行时路径。
 XBOW 102/104、困难7/8仅为项目渗透测试成绩；未独立复测，不代表逆向正确率。
 2026-12-08新候选快照4赞、246浏览、0转发、6回复；CLI、Rust转型和桌面状态为介绍者报告，未核镜像。
+2026年12月14日04:00:10北京时间的新转述进一步限定第四轮XBOW 102/104：Decepticon获题目说明和漏洞标签，Strix仅说明，Shannon白盒去提示，不能作同条件排名。逐题trace存在、Apache-2.0、11600星以及图中Strix/Shannon Lite各100、PentestGPT90、商业XBOW约85%均为介绍者口径，本轮未核最新仓库或trace；总题数与百分比不可混算。目标是web CTF，不是线上网络，也不是逆向正确率。帖子举XSS14、命令注入和默认凭据各8、IDOR和模板注入各7，不当全部结果或普遍能力；attack/defend/verify闭环仍称计划功能。候选封存1赞、108浏览、0转发、3回复。
 
 ## 来源
 
@@ -23,5 +24,6 @@ XBOW 102/104、困难7/8仅为项目渗透测试成绩；未独立复测，不�
 - [公开仓库与项目基准说明](https://github.com/BitterSecurity/Decepticon)
 - [历史固定提交：REA逆向集成与静态分析边界](https://github.com/BitterSecurity/Decepticon/blob/0647e8bd24110960a8c8e3654a8a944647bee3d0/docs/features/rea-reversing.md)
 - [新介绍：CLI服务栈、按需负载与main／镜像边界，2026-12-08 20:39:37北京时间](https://x.com/i/status/2130281141747982514)
+- [新转述：XBOW提示条件不等与计划功能，2026-12-14 04:00:10北京时间](https://x.com/i/status/2132203950023827893)
 
 [English](en/decepticon-reverser-rea-project.md) | [返回目录](../README.zh-CN.md)

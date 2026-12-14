@@ -1,7 +1,7 @@
 # llm.asm bare-metal GPU inference: Qwen4 hot-reload reports and a correction to Linux comparison boundaries
 
 Category: Hardware and interoperability · REA use unconfirmed
-Record date: 2026-12-06
+Record date: 2026-12-14
 Stage: Related project
 
 At 07:01:05 Beijing time on December 6, 2026, Yisaner relays a single RTX 3090 running a model from motherboard firmware. Replies at 07:01:21 and 07:01:54 describe 64K context in about 22G VRAM, more than 140 characters per second, Tiny C and hot reload, explicitly without validating the author's work. Another candidate at 07:47:22 names llm.asm and claims Qwen4-35B, 150 tok/s, 26,641 SM86 SASS instructions and zero scheduling violations, then suggests industry deployments and prices. Those suggestions are not existing customers, revenue or production auditability guarantees. Identical copy at 07:54:56 is not an independent reproduction.
@@ -16,6 +16,7 @@ Repository docs provide an MIT declaration, UEFI ISO build examples and links to
 
 December 3 sealed candidate: 1,390 likes, 43,917 views, 119 reposts, 126 replies. Historical dissemination snapshot retained, not validation.
 December 6 sealed candidates respectively: 0 likes/11 views/0 reposts/2 replies and 1 like/43 views/0 reposts/1 reply. Roughly 6,000 stars, 150 tok/s and commercialization benefits were not independently checked.
+Two retellings at 06:16:59 and 07:22:59 Beijing time on December 14, 2026 describe the same llm.asm demonstration: a 704 KB UEFI assembly program, 16 GB USB stick, RTX 3090 running Qwen3.5-9B, 5.3 GB Q4_K_M, 105.4 tok/s, 64K context, USB keyboard and GPU monitor, still booting the GPU through NVIDIA R610 GSP. The first says weight loading is sped up 24 times in the video; edited footage is not continuous real loading time. The video was not watched, new source/configuration not reviewed. The 105.4 figure is not compared with older Qwen4, 35B or Linux static-ELF results. AI-assisted reversing remains unconfirmed; bare-metal inference is neither absence of firmware nor a privacy audit. Sealed candidates respectively: 4 likes/554 views/0 reposts/5 replies and 0/13/0/0.
 
 ## Sources
 
@@ -23,5 +24,7 @@ December 6 sealed candidates respectively: 0 likes/11 views/0 reposts/2 replies 
 - [Yisaner's bare-metal RTX 3090 retelling and thread, December 6, 2026 at 07:01:05–07:01:54 Beijing time](https://x.com/i/status/2129350374134055259)
 - [llm.asm Qwen4/hot-reload retelling and non-factual sales suggestions, December 6, 2026 at 07:47:22 Beijing time](https://x.com/i/status/2129362024551632935)
 - [Supplementary pinned README, committed December 6, 2026 at 07:02:56 Beijing time: separate bare-metal/Linux static-ELF tables, restricted bytecode and model distinctions](https://github.com/alesha-pro/llm.asm/blob/ac8685a0aa4b676d90ecd4ad006153501ab0cf0c/README.md)
+- [New retelling of 704 KB/9B model and USB keyboard, December 14, 2026 at 06:16:59 Beijing time](https://x.com/i/status/2132238380368793950)
+- [Same demonstration adds Q4_K_M, R610 GSP and 64K context, December 14, 2026 at 07:22:59 Beijing time](https://x.com/i/status/2132254990471479479)
 
 [中文](../superalesha-rtx3090-uefi-sass-qwen-inference.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/hardware.md)

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [rea-shield：给逆向目标文本加围栏，未自动拦截原始MCP回复](../cases/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy发布Python文本护栏：清理隐藏字符并标记注入。400个macOS二进制中4个误报不是检出率，模型选择调用工具前仍可能先读到原始MCP文本。 **[REA · 分析测试]**
+- [自称GTA6的FitGirl安装器：回复者归因Claude／REA的安全分析说法](../cases/fitgirl-gta6-installer-claude-rea-safety-claim.md) — Davis Hann称Claude用REA检查后认为干净；父帖只报告安装器域名重定向与未见明显窃密，不证明整包安全、官方来源或游戏真实可用。 **[REA · 待验证]**
 - [让AI逆向自己再原地重写：未具名旧项目的重构自述](../cases/ai-self-reverse-in-place-legacy-project-rewrite.md) — 作者称按新标准让AI研究自身旧实现并原地重写，多次后代码负担减小；没有项目名、测试或token账单，省心省量是主观判断。 **[其他 AI 逆向 · 待验证]**
 - [像素级网页复刻漏了验证码：脚本找29处差异，人工只找16处](../cases/ai-pixel-perfect-page-rebuild-script29-vs-human16.md) — 作者报告AI自称完成像素级网页重建，却缺整步验证码；三轮自审仍漏项，改用脚本点每个按钮，报29处对人工16处，未有可复核差异表。 **[其他 AI 逆向 · 分析测试]**
 - [让Neon 4审Sol 6的逆向再回写指令：双模型提示反馈的自述](../cases/gemini-neon4-directs-sol6-reversing-feedback-workflow.md) — 回复者建议用Gemini Neon 4分析Sol 6正在做的逆向并为其写指令，称原本多天反复提示变数小时进展；目标与日志未提供，不等于完成。 **[其他 AI 逆向 · 进行中]**

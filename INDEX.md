@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3814 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3820 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（708）
-- [硬件与设备互通](categories/hardware.md)（972）
-- [应用与客户端](categories/apps.md)（1521）
+- [游戏与游戏保存](categories/games.md)（711）
+- [硬件与设备互通](categories/hardware.md)（973）
+- [应用与客户端](categories/apps.md)（1523）
 - [算法与功能重建](categories/algorithms.md)（613）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [Silent Hill Rust Remaster：Claude辅助社区反编译到原生Mac，v1.5保留构建边界](cases/silent-hill-rust-remaster-majbal87-claude-v15.md) — Majbal87基于社区C反编译重写Rust与Metal引擎；v1.5报告宽屏、双倍绘距与原机音频规则，约1800测试未重跑，构建仍携带1.4的两份预制文件。 **[其他 AI 逆向 · 进行中]**
+- [逐函数贴十六进制与汇编：Sam回忆Codex之前用ChatGPT研究游戏格式](cases/sam-chatgpt-hexdump-game-format-function-study.md) — Sam称早期反编译一款未命名游戏时，把hexdump和汇编逐函数交ChatGPT取得粗略猜测；未报告完成度或正确性。 **[其他 AI 逆向 · 待验证]**
+- [SourceMod从CSGO到CS2：Niko Storni的Astra长期逆向移植项目](cases/niko-sourcemod-csgo-cs2-astra-port-project.md) — Niko在Astra周末项目串称正逆向游戏，把SourceMod从CSGO迁到CS2，明确尚未发布；没有仓库、插件兼容清单或可运行验证。 **[其他 AI 逆向 · 进行中]**
 - [Ahmad Khaled的童年游戏重制：称用Astra逆向与remaster，游戏未命名](cases/ahmad-khaled-astra-childhood-game-remaster-report.md) — Ahmad Khaled的阿语帖称测试GPT-6.3 Astra，逆向并remaster一款童年游戏，附试玩短链与图片；未取得目标名、源码或运行对照。 **[其他 AI 逆向 · 待验证]**
 - [Mega Man DOS Duo：Claude辅助两部DOS洛克人反编译与移植](cases/mega-man-dos-duo-wootbeer-claude-decompilation.md) — wootbeer的v0.1.0双游戏项目称8086汇编字节匹配、C例程对照原程序，Claude Code Opus 5.5辅助；仍为beta，未核比较日志。 **[其他 AI 逆向 · 进行中]**
 - [Game Format Converter Enhanced：Claude辅助原项目的游戏保存分支](cases/game-format-converter-enhanced-claude-origin.md) — Xarishark增强分支v2.1.1.2为模拟器与移植准备备份；AI归因指原项目，不是所有格式经AI逆向，ARM未测真机。 **[其他 AI 逆向 · 相关项目]**
@@ -737,6 +740,7 @@
 
 ### 硬件与设备互通
 
+- [Pond与CASIO GBD-H2000：本地AI直接读手表数据的自述](cases/pond-local-ai-casio-gbdh2000-direct-data-report.md) — raspy称本地Pond AI逆向CASIO GBD-H2000并每日自动读取数据；没有协议、代码或流量审计，100%隐私只是作者口号。 **[其他 AI 逆向 · 待验证]**
 - [SCAR17的RTX3080解除限制：作者建议把Linux诊断记录交Neon复做](cases/scar17-rtx3080-neon-gpu-unlock-reproduction-idea.md) — 作者报告SCAR17／RTX3080在Linux调整启动与功耗层、不刷VBIOS后GEMM提升，并建议交Neon复做；AI参与原研究未确认，数值与稳定性未复测。 **[其他 AI 逆向 · 待验证]**
 - [Intel N150黑苹果驱动：Chronoak转述6.3 ultra未解，Gemini不到一小时称完成](cases/intel-n150-hackintosh-gemini-vs63-driver-report.md) — Chronoak转述Intel N150黑苹果驱动任务，6.3 ultra用10—20小时未解决、换Gemini不到1小时完成；无驱动名、代码或真机记录，不把愿意回答等同可用。 **[其他 AI 逆向 · 待验证]**
 - [忘记配网按键的DIY日历：AI经USB识别ESP32与菜单方法](cases/diy-esp32-calendar-ai-usb-menu-recovery.md) — 作者称旧DIY电子日历需重新配网，AI网上查固件失败后，经USB读取设备固件与配置、识别ESP32并找回按键方法；未给型号或日志。 **[其他 AI 逆向 · 待验证]**
@@ -1712,6 +1716,8 @@
 
 ### 应用与客户端
 
+- [rea-shield：给逆向目标文本加围栏，未自动拦截原始MCP回复](cases/rea-shield-target-text-injection-tripwire.md) — RoaringSiggy发布Python文本护栏：清理隐藏字符并标记注入。400个macOS二进制中4个误报不是检出率，模型选择调用工具前仍可能先读到原始MCP文本。 **[REA · 分析测试]**
+- [自称GTA6的FitGirl安装器：回复者归因Claude／REA的安全分析说法](cases/fitgirl-gta6-installer-claude-rea-safety-claim.md) — Davis Hann称Claude用REA检查后认为干净；父帖只报告安装器域名重定向与未见明显窃密，不证明整包安全、官方来源或游戏真实可用。 **[REA · 待验证]**
 - [让AI逆向自己再原地重写：未具名旧项目的重构自述](cases/ai-self-reverse-in-place-legacy-project-rewrite.md) — 作者称按新标准让AI研究自身旧实现并原地重写，多次后代码负担减小；没有项目名、测试或token账单，省心省量是主观判断。 **[其他 AI 逆向 · 待验证]**
 - [像素级网页复刻漏了验证码：脚本找29处差异，人工只找16处](cases/ai-pixel-perfect-page-rebuild-script29-vs-human16.md) — 作者报告AI自称完成像素级网页重建，却缺整步验证码；三轮自审仍漏项，改用脚本点每个按钮，报29处对人工16处，未有可复核差异表。 **[其他 AI 逆向 · 分析测试]**
 - [让Neon 4审Sol 6的逆向再回写指令：双模型提示反馈的自述](cases/gemini-neon4-directs-sol6-reversing-feedback-workflow.md) — 回复者建议用Gemini Neon 4分析Sol 6正在做的逆向并为其写指令，称原本多天反复提示变数小时进展；目标与日志未提供，不等于完成。 **[其他 AI 逆向 · 进行中]**
