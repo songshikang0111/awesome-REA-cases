@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Hydra TV内部架构：Gabriel Alzate用REA研究模块、调用图与流媒体假说](../cases/gabriel-alzate-rea-hydra-tv-architecture-study.md) — Gabriel Alzate称用REA理解Hydra TV的APK模块与服务结构，推测Yandex广播与用户P2P节点；没有流量、代码或服务端验证，不将付费绕过转述当已实现成果。 **[REA · 待验证]**
+- [tsumugi-v2与DSH研究环境：部分反汇编交LLM，动态与内存分析主要靠人工](../cases/lvz3s-tsumugi-dsh-radare2-ida-hybrid-analysis.md) — @lvz3s描述微调Kimi的tsumugi-v2、DSH、自建skills与radare2/IDA环境，强调LLM只分担部分拆解；未给具体目标或反作弊验证。 **[其他 AI 逆向 · 相关项目]**
+- [猫照替换参考片主角：Leaf用Codex拆镜头，再让HappyWan保留节拍与动作](../cases/leaf-codex-happywan-pet-reference-video-reconstruction.md) — Leaf Yeah!称把原片与猫照给Codex/GPT-6.3，经听拍拆镜、双角度定妆照与HappyWan编辑得到复刻；附四步提示词，未独立逐帧检查。 **[其他 AI 逆向 · 待验证]**
+- [Sidemen纪录片风格重建：Parth用Astra拆参考片，自评只达预期30%](../cases/parth-astra-sidemen-documentary-reference-editing.md) — Parth Arora报告Astra 6.3从参考视频重建Vik／温布利段落，赞部分蒙太奇但指出字体、转场和混音不足；30%是个人满意程度，不是客观准确率。 **[其他 AI 逆向 · 进行中]**
+- [AI短剧带货片逐帧拆解：薛猫预告Gemini Neon剧本与五模块提示词流程](../cases/gemini-neon-short-drama-sales-video-frame-breakdown.md) — 薛猫介绍拆解AI短剧带货制作流水线，称Gemini 4 Neon写剧本、每条6.43元并附五模块母版；只有摘要，未核参考片、正文、成本或开源材料。 **[其他 AI 逆向 · 待验证]**
 - [Weavon重建Pandoc：作者澄清黑盒测试、宽松许可复用与非严格净室边界](../cases/weavon-pandoc-ai-blackbox-provenance.md) — deyvium称以手册、格式规范和Pandoc二进制作AI辅助重实现，未输入GPL Haskell源码；v0.3.1文档报告67041测试单元匹配，不等于全输入兼容或法律认可。 **[其他 AI 逆向 · 进行中]**
 - [REA前加aiskills预筛：155文件Electron应用的分析开销实验](../cases/rea-aiskills-electron-prefilter-155file-experiment.md) — AbdullahBilal称先定位main／preload与线索文件再交REA，耗时11.21降至2.21秒、峰值RSS433.9降至267.7MB；跳过vendor不证明证据覆盖相同。 **[REA · 分析测试]**
 - [VS Code到Rust的重写转述：19天、187亿Token与功能等价尚未核实](../cases/vscode-rust-rewrite-19day-token-report.md) — 鸡骑猫称一人花19天与约1万美元借大量Token重写VS Code并移除Electron、AI与遥测；项目名、模型、账单和兼容性均未核。 **[其他 AI 逆向 · 待验证]**

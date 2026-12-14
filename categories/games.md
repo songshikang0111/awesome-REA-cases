@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars](../cases/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。 **[其他 AI 逆向 · 进行中]**
+- [Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵](../cases/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。 **[其他 AI 逆向 · 相关项目]**
+- [Super Mario 64 DS移植v1.2：Claude辅助底层反编译，Tango报告32人联机](../cases/sm64ds-tango-v12-claude-decompilation-pc-port.md) — Tango及社区PC移植据介绍建立在字节匹配C/C++反编译上，底层使用Claude Code；v1.2报告32人联机与18人房间约30到111FPS，非本合集实测。 **[其他 AI 逆向 · 进行中]**
+- [Prithvi的2003年游戏重建：自述AI辅助逆向后以Rust与Wasm重做引擎](../cases/prithvi-2003-middle-earth-rust-wasm-engine-report.md) — Prithvi称用AI重建童年2003年游戏的引擎，并比作中土版Age of Empires；原帖未明说正式游戏名，未据类比猜名或确认完整可玩。 **[其他 AI 逆向 · 待验证]**
+- [Limbo变网页：Raj Sharma正做AI辅助逆向，想让朋友在iPhone免安装游玩](../cases/raj-sharma-limbo-ai-web-iphone-shader-project.md) — Raj Sharma称正在逆向Limbo并制作实时shader网页，供朋友在iPhone浏览器玩；只报告目标与进行状态，没有可玩构建、源码或对照结果。 **[其他 AI 逆向 · 进行中]**
 - [《燃烧战车》浏览器复刻：Lizoo研究93XYZ精灵格式与地形破坏](../cases/burning-tank-93xyz-ai-canvas-recreation.md) — Lizoo称为朋友复刻2004年韩服网游，用AI编程与93XYZ格式研究实现Canvas地形、机甲动画、17道具和四位房号联机；无代码或演示可核。 **[其他 AI 逆向 · 待验证]**
 - [Temu Sekiro后续idea：让AI研究Kannagi Usagi作为动作参照](../cases/temu-sekiro-kannagi-usagi-ai-study-idea.md) — awkward andy建议让模型研究Kannagi Usagi以辅助Daniel Nguyen的类只狼项目；父帖提Astra 6.3和购买动作包，建议未执行，不把pre-AI游戏归为AI成果。 **[其他 AI 逆向 · 待验证]**
 - [Titanfall文件到The Finals：AI反编译后跨游戏重建的idea](../cases/titanfall-the-finals-ai-decompile-rebuild-idea.md) — 回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。 **[其他 AI 逆向 · 待验证]**

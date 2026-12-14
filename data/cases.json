@@ -1,5 +1,214 @@
 [
   {
+    "id": "atang-cherry-mx83-codex-mac-fn-signal-mapping",
+    "title": "Cherry MX 8.3接Mac：Codex检测Fn不上报，以右Ctrl模拟苹果功能键",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "Atang报告Codex检测键盘信号后发现Fn只在固件内处理，用右Ctrl与Karabiner模拟苹果Fn；保留机械键盘，未刷固件，也非恢复原Fn独立上报。",
+    "description": "2026年12月14日23:25:35（北京时间），Atang 阿汤（@Atang2026）介绍把Cherry MX 8.3机械键盘适配MacBook的经历。目标是保留机械手感，同时获得苹果键盘的功能键组合，例如Fn＋Control＋方向键调整窗口。作者称双系统模式仍未满足需求，先用Gemini给方案、自己操作反馈，连Karabiner-Elements也试过，两天未解决，一度考虑花150美元换Magic Keyboard。\n\n作者称授权Codex在本机运行按键信号检测，发现单按Fn根本不向Mac上报事件，Fn只由键盘固件内部解释，组合后才发送相应信号。随后以少用的右Ctrl模拟苹果Fn，并用Karabiner-Elements重配功能键，报告达到自己想要的操作体验；下载、安装和配置也归功Codex。这是观察输入行为后做主机侧适配，不是逆向或刷写键盘固件，也没有让原Fn获得新的独立事件。\n\n补取原帖确认作者与文字，未取得检测程序、事件日志、Karabiner配置、macOS版本或逐项快捷键测试。两天是作者整体折腾时间，150美元是避免购买的报价，不是测得的工程成本或收入；不能推广为所有Cherry键盘或全部苹果快捷键等价。未运行工具、授权系统权限或测试硬件，REA未提及。",
+    "sources": [{"label":"Atang的Cherry MX 8.3信号诊断与键位适配报告，2026-12-14 23:25:35北京时间","url":"https://x.com/i/status/2132497236043174362"}],
+    "snapshot_date":"2026-12-14",
+    "metadata":["候选快照2赞、37浏览、0转发、4回复；仅作者单机自述，未独立核验。"],
+    "en": {
+      "title":"Cherry MX 8.3 on Mac: Codex diagnoses a silent Fn key and maps right Ctrl to Apple's function key",
+      "summary":"Atang says Codex found Fn was handled only inside keyboard firmware, then used right Ctrl and Karabiner to emulate Apple's Fn. This keeps the mechanical keyboard without flashing firmware or making the original Fn emit an independent event.",
+      "description":"At 23:25:35 Beijing time on December 14, 2026, Atang (@Atang2026) describes adapting a Cherry MX 8.3 mechanical keyboard to a MacBook. The goal was to retain its feel while obtaining Apple-style key combinations, such as Fn + Control + arrow keys for moving windows. The author says its dual-system modes did not suffice: Gemini suggested fixes that the author tried and reported back, including Karabiner-Elements, without solving the issue over two days. Buying a $150 Magic Keyboard was considered.\n\nThe author says Codex was authorized to run a local key-signal detector and found that pressing Fn alone sent no event to the Mac. The keyboard firmware handled Fn internally and sent signals only for combinations. The reported solution maps the rarely used right Ctrl to Apple's Fn and reconfigures function keys with Karabiner-Elements. The author credits Codex with the investigation, download, installation and configuration, and reports the desired experience. This is host-side adaptation based on observed input behavior, not keyboard-firmware reversing or flashing, nor a new independent event from the original Fn.\n\nRetrieval confirms the author and post text. No detector, event log, Karabiner configuration, macOS version or exhaustive shortcut test was obtained. Two days describes the overall effort; $150 is an avoided purchase quote, not measured engineering cost or revenue. The account does not establish equivalence for every Cherry keyboard or Apple shortcut. No tool was run, system permission granted or hardware tested here. REA is not mentioned.",
+      "metadata":["Candidate snapshot: 2 likes, 37 views, 0 reposts, 4 replies. A single author's machine report, not independently verified."],
+      "source_labels":["Atang's Cherry MX 8.3 signal diagnosis and mapping report, December 14, 2026 at 23:25:35 Beijing time"]
+    }
+  },
+  {
+    "id":"pcalau12i-mtt-s80-linux-driver-ai-steam-repair",
+    "title":"MTT S80的Linux驱动：作者称用AI反编译修错，让Steam与少量游戏启动",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"@_pcalau12i称因MTT S80 Linux驱动停止更新而借AI反编译修bug，已让此前无法启动的Steam和几款游戏运行；未给版本、补丁或测试日志。",
+    "description":"2026年12月14日22:33:10（北京时间），@_pcalau12i在介绍个人项目的回复中，称最近用AI反编译MTT S80显卡的Linux驱动。背景是其所用驱动已停止更新，目的在于自行修复问题、继续使用硬件，而非从零设计通用显卡驱动。\n\n作者报告已经让Steam和几款游戏工作，此前连Steam都打不开。原帖没有列出游戏名、发行版、内核、驱动版本、AI型号、修改位置、帧率或兼容性清单，因此只保留该单机结果自述，不推断完整Vulkan支持、性能提升或全部Steam游戏兼容。停止更新同样是作者对其环境的说法，不作为厂商当前政策的独立确认。\n\n补取原帖确认署名与文字；未读取个人站、补丁、源码或运行日志，未安装驱动、运行目标代码或测试显卡。REA未说明，状态保留待验证。",
+    "sources":[{"label":"@_pcalau12i的MTT S80 Linux驱动AI反编译报告，2026-12-14 22:33:10北京时间","url":"https://x.com/i/status/2132484044080234948"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照1赞、43浏览、0转发、0回复；不是独立硬件验证。"],
+    "en":{
+      "title":"MTT S80 Linux driver: an author reports AI-assisted decompilation to get Steam and a few games running",
+      "summary":"@_pcalau12i says AI helped decompile an MTT S80 Linux driver after updates stopped, fixing bugs so Steam and a few games could run. No versions, patches or test logs are provided.",
+      "description":"At 22:33:10 Beijing time on December 14, 2026, @_pcalau12i describes a recent personal project in a reply: using AI to decompile the Linux driver for an MTT S80 graphics card. The stated background is that the driver being used stopped receiving updates. The goal is to fix bugs and keep using the hardware, not design a universal GPU driver from scratch.\n\nThe author reports getting Steam and a few games working where Steam previously would not even launch. No game names, distribution, kernel, driver version, model, patch location, frame rate or compatibility inventory are supplied. The result remains a single author's report, not complete Vulkan support, a measured speedup or compatibility with all Steam games. The update claim describes the author's situation, not independent confirmation of current vendor policy.\n\nRetrieval confirms attribution and text. The personal website, patches, source and run logs were not read. No driver was installed, target code run or card tested. REA is unspecified; status remains unverified.",
+      "metadata":["Candidate snapshot: 1 like, 43 views, 0 reposts, 0 replies; not an independent hardware check."],
+      "source_labels":["@_pcalau12i reports AI decompilation of the MTT S80 Linux driver, December 14, 2026 at 22:33:10 Beijing time"]
+    }
+  },
+  {
+    "id":"endless-wars-pelikast-claude-browser-reimplementation",
+    "title":"Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars",
+    "category":"games", "rea":"other-ai", "status":"in-progress",
+    "summary":"The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。",
+    "description":"2026年12月14日21:04:58（北京时间），The Gaming Emporium（@TheEmporium83）介绍Pelikast设计和指导的Endless Wars v0.1 Beta：以TypeScript引擎在浏览器重建GBA的Advance Wars（2001）、Advance Wars 2: Black Hole Rising（2003）与NDS的Dual Strike（2005）。三部作品归同一重建引擎项目，不拆成三个案例。介绍将研究基础归于sturmds和npiriou/aw2bhr等社区反编译工作，将代码编写归于Claude Fable 5.2及Claude Opus 5.5 agents，未提REA。\n\n帖称重建战斗规则、单位数值、天气、指挥官能力与电脑对手，支持655任务和地图、地图编辑器、2D／HD-2D切换、PWA及离线游玩，并自报800余自动测试和服务端回放校验排行榜。它还称重建GBA／NDS声音驱动及五级电脑难度；这些均是发布介绍的功能与测试口径，不等于全部原版行为对齐或本合集执行过测试。\n\n须自备至少一款美版或欧版ROM，帖称在浏览器本地提取、不上传，日版ROM暂不支持，Safari和iPhone兼容大多未测试；GPL-3.0为介绍所称项目代码许可，不授权原游戏资产。补取全文确认署名与AI开发段落，未读仓库、核测试工件、验证本地提取或运行游戏，不下载ROM，不认证全平台可玩。保留公开beta／进行中。",
+    "sources":[{"label":"The Gaming Emporium介绍Endless Wars v0.1 Beta及Claude开发归因，2026-12-14 21:04:58北京时间","url":"https://x.com/i/status/2132461849127833848"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照22赞、736浏览、3转发、0回复；800余测试是转述项目口径，未独立复测。"],
+    "en":{
+      "title":"Endless Wars: Pelikast directs Claude agents to rebuild three Advance Wars games in TypeScript",
+      "summary":"The Gaming Emporium introduces Endless Wars v0.1 Beta, crediting community decompilation and Claude-written code, with 655 maps and over 800 tests. Source and execution are unchecked; Safari/iPhone support is largely untested.",
+      "description":"At 21:04:58 Beijing time on December 14, 2026, The Gaming Emporium (@TheEmporium83) introduces Pelikast's designed-and-directed Endless Wars v0.1 Beta. A TypeScript engine recreates the GBA games Advance Wars (2001) and Advance Wars 2: Black Hole Rising (2003), plus the NDS title Dual Strike (2005), in a browser. The three games belong to one reconstruction engine, not three separate cases. The introduction credits community decompilation including sturmds and npiriou/aw2bhr for research, and Claude Fable 5.2 and Claude Opus 5.5 agents for writing code. REA is not mentioned.\n\nThe post reports reconstructed combat rules, unit statistics, weather, commanding-officer powers and computer opponents, alongside 655 missions/maps, an editor, 2D/HD-2D switching, PWA installation and offline play. It cites over 800 automated tests and server-side replay verification for ranked scores, as well as rebuilt GBA/NDS sound drivers and five opponent difficulties. These are release-introduction feature and test claims, not complete vanilla equivalence or tests run by this collection.\n\nAn owned US or European ROM of at least one game is required. Assets are reportedly extracted locally in the browser without uploading ROMs; Japanese ROMs are unsupported and Safari/iPhone compatibility is largely untested. The stated GPL-3.0 code license does not authorize original game assets. Full-text retrieval confirms attribution and the AI-development paragraph. Repository code, test artifacts and local extraction were not checked, and no game run or ROM downloaded. Cross-platform play is not certified. Retained as public beta/in progress.",
+      "metadata":["Candidate snapshot: 22 likes, 736 views, 3 reposts, 0 replies. Over 800 tests is a relayed project claim, not independently rerun."],
+      "source_labels":["The Gaming Emporium introduces Endless Wars v0.1 Beta and Claude development attribution, December 14, 2026 at 21:04:58 Beijing time"]
+    }
+  },
+  {
+    "id":"caesar2-hd-geoenigma-tripo-ai-remaster",
+    "title":"Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵",
+    "category":"games", "rea":"other-ai", "status":"related-project",
+    "summary":"Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。",
+    "description":"2026年12月14日20:55:55（北京时间），The Gaming Emporium（@TheEmporium83）介绍Geoenigma的Caesar II HD v1.3-alpha，为Impressions Games于1995年推出的罗马城市建设游戏做Windows 10／11重制。帖称以自定义渲染层和可执行补丁保留原玩法，并致谢Caesar II Reconstruction的逆向研究。\n\nAI的明确用途是通过Tripo AI图像工具制作高清建筑美术，再与原游戏精灵对齐、检查；不是AI恢复游戏源码的证据。介绍列重绘地形、公共建筑、市民和32阶段住宅、平滑缩放、现代施工与信息界面、水动画及覆盖预览，另称可沿用旧存档、从原盘安装且不用DOSBox。均未在本合集运行确认。\n\n须自备Windows 95版Caesar II v1.01光盘或镜像，面向64位Windows 10／11。仍为alpha，省区地图、战斗及部分小图形沿用放大的旧美术，新界面尚未经历整场战斗测试，安装器未签名。GPL-3.0为介绍中的代码许可，不涵盖原游戏或素材。补取完整原帖确认AI段落与署名，未读源码、安装或下载游戏；按AI辅助逆向背景重制相关项目保留，不把AI美术制作写成AI反编译成功。",
+    "sources":[{"label":"The Gaming Emporium介绍Caesar II HD v1.3-alpha、Tripo AI与未测范围，2026-12-14 20:55:55北京时间","url":"https://x.com/i/status/2132459571746607605"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照4赞、443浏览、0转发、0回复；AI归因仅到美术，不到逆向研究本身。"],
+    "en":{
+      "title":"Caesar II HD: a reverse-engineering-based rendering remaster with Tripo AI building art aligned to original sprites",
+      "summary":"Geoenigma's Caesar II HD v1.3-alpha reportedly preserves gameplay with patches and a custom renderer, using Tripo AI for building art. This is not evidence of AI decompilation; the battle interface remains incompletely tested.",
+      "description":"At 20:55:55 Beijing time on December 14, 2026, The Gaming Emporium (@TheEmporium83) introduces Geoenigma's Caesar II HD v1.3-alpha, a Windows 10/11 remaster of Impressions Games' 1995 Roman city builder. The post describes a custom rendering layer and executable patches preserving original gameplay, crediting Caesar II Reconstruction for reverse-engineering research.\n\nAI is specifically credited with creating HD building artwork through Tripo AI image tools, followed by alignment and checking against original sprites. This is not evidence that AI recovered game source. Reported features include redrawn terrain, public buildings, citizens and all 32 housing stages, smooth zoom, modern construction/information interfaces, animated water and coverage previews. Existing saves, installation from the original disc and operation without DOSBox are also claimed, not run here.\n\nAn owned Windows 95 Caesar II v1.01 disc or image is required, targeting 64-bit Windows 10/11. The project remains alpha. Province maps, battles and some small graphics retain enlarged old art; the new interface has not been tested through an entire battle and the installer is unsigned. The reported GPL-3.0 code license does not cover the original game or assets. Full-post retrieval confirms attribution and the AI paragraph. Source was not read, nothing installed and no game downloaded. Included as an AI-assisted remaster related to reverse-engineering work, not AI decompilation success.",
+      "metadata":["Candidate snapshot: 4 likes, 443 views, 0 reposts, 0 replies. AI attribution concerns art, not the reverse-engineering research itself."],
+      "source_labels":["The Gaming Emporium on Caesar II HD v1.3-alpha, Tripo AI and untested areas, December 14, 2026 at 20:55:55 Beijing time"]
+    }
+  },
+  {
+    "id":"sm64ds-tango-v12-claude-decompilation-pc-port",
+    "title":"Super Mario 64 DS移植v1.2：Claude辅助底层反编译，Tango报告32人联机",
+    "category":"games", "rea":"other-ai", "status":"in-progress",
+    "summary":"Tango及社区PC移植据介绍建立在字节匹配C/C++反编译上，底层使用Claude Code；v1.2报告32人联机与18人房间约30到111FPS，非本合集实测。",
+    "description":"2026年12月14日23:15:58（北京时间），The Gaming Emporium介绍Tango（tangosdev）与社区的Super Mario 64 DS原生PC移植v1.2。目标是把任天堂2004年NDS平台游戏迁到现代PC并扩展多人功能，介绍称基础是字节匹配C／C++反编译，Claude Code用于底层反编译项目；未说明每个v1.2功能是否由AI编写，不把这层归因扩大。\n\n介绍报告新增角色衣着与颜色定制、以星星兑换外观的商店、32人联机、随机事件与每30分钟星星竞速，并称渲染负载移到GPU后，在开发者18人房间测试中约30升到111FPS。硬件与对照配置未给，不能推广为普遍加速，也不将高刷新呈现等同提高游戏模拟速率。另提联机同步、存档与mod保护、ROM提取及Steam Deck设置改进，但本合集未验证。\n\n须自备欧版Super Mario 64 DS的NDS文件。当前原生Windows 10／11，Linux与Steam Deck据称经Proton／Wine，原生Linux及Android仍计划中。底层反编译和基础移植代码称MIT，不等于所有扩展资产或原ROM获授权。已读完整候选含末段，未取得仓库、原测试工件或运行游戏，不下载ROM；保持进行中，字节匹配仍为转述。",
+    "sources":[{"label":"Super Mario 64 DS v1.2发布转述、Claude归因与测试限定，2026-12-14 23:15:58北京时间","url":"https://x.com/i/status/2132494815640101017"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照26赞、607浏览、5转发、0回复；帧率为开发者特定房间报告，不是独立复现。"],
+    "en":{
+      "title":"Super Mario 64 DS PC port v1.2: Claude-assisted base decompilation and Tango's reported 32-player co-op",
+      "summary":"Tango's community PC port reportedly builds on byte-matching C/C++ decompilation assisted by Claude Code. v1.2 claims 32-player co-op and about 30 to 111 FPS in an 18-player room, not measured here.",
+      "description":"At 23:15:58 Beijing time on December 14, 2026, The Gaming Emporium introduces v1.2 of Tango (tangosdev) and community contributors' native Super Mario 64 DS PC port. The goal is to bring Nintendo's 2004 NDS platformer to modern PCs and expand multiplayer. The account describes byte-matching C/C++ decompilation as its base and credits Claude Code within that underlying project. It does not specify whether AI wrote each v1.2 feature, so that attribution is not extended.\n\nThe introduction reports clothing/color customization, a Power-Star cosmetic shop, 32-player co-op, random events and Star Races every 30 minutes. Moving rendering work onto the GPU reportedly raised performance from approximately 30 to 111 FPS in a developer-tested 18-player room. Hardware and controlled configuration are absent; the figure is not a universal speedup, and high-refresh presentation does not mean a higher simulation rate. Synchronization, save/mod safeguards, ROM extraction and Steam Deck setup improvements are also listed but unchecked here.\n\nAn owned European Super Mario 64 DS NDS file is required. The current native target is Windows 10/11; Linux and Steam Deck reportedly use Proton/Wine, while native Linux and Android are planned. The stated MIT license concerns underlying decompilation and base-port code, not authorization for all extension assets or the original ROM. The complete candidate, including its ending, was read. Repository code and original test artifacts were not obtained, no game run and no ROM downloaded. Status remains in progress; byte matching is still a relayed claim.",
+      "metadata":["Candidate snapshot: 26 likes, 607 views, 5 reposts, 0 replies. Frame rates describe a developer's particular room, not independent reproduction."],
+      "source_labels":["Super Mario 64 DS v1.2 introduction, Claude attribution and testing limits, December 14, 2026 at 23:15:58 Beijing time"]
+    }
+  },
+  {
+    "id":"prithvi-2003-middle-earth-rust-wasm-engine-report",
+    "title":"Prithvi的2003年游戏重建：自述AI辅助逆向后以Rust与Wasm重做引擎",
+    "category":"games", "rea":"other-ai", "status":"unverified",
+    "summary":"Prithvi称用AI重建童年2003年游戏的引擎，并比作中土版Age of Empires；原帖未明说正式游戏名，未据类比猜名或确认完整可玩。",
+    "description":"2026年12月14日22:00:04（北京时间），Prithvi（@PrithviBtw）称逆向一款自己喜欢的2003年童年游戏，并借AI以Rust和WebAssembly重建引擎。他用“如果你想在中土玩Age of Empires”描述体验，因此目标是旧游戏引擎的现代重建，而不是单纯原创同类游戏。\n\n候选没有明确给正式游戏名，也没说明AI型号、分析工具、平台差异、可玩内容或对照测试。补取原帖和作者串仍只有这一帖，确认附有视频但未观看；不能由2003年和中土类比直接填成某部指环王作品，更不能与基线Open-BFME合并。\n\n只保留作者报告的Rust／Wasm路线与引擎重建主张，未读仓库或执行代码，未确认存档、联网、性能或原资产授权。REA未提及，状态待验证；短链接和视频的存在不是独立复现。",
+    "sources":[{"label":"Prithvi的2003年游戏AI逆向与Rust/Wasm引擎报告，2026-12-14 22:00:04北京时间","url":"https://x.com/i/status/2132475714649879024"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照5赞、176浏览、0转发、0回复；不从中土类比推定游戏名。"],
+    "en":{
+      "title":"Prithvi's 2003 game reconstruction: reported AI-assisted reversing and a Rust/WebAssembly engine",
+      "summary":"Prithvi says AI helped rebuild the engine of a childhood game from 2003, likening it to Age of Empires in Middle-earth. The post does not explicitly name the game; its identity and complete playability are not inferred.",
+      "description":"At 22:00:04 Beijing time on December 14, 2026, Prithvi (@PrithviBtw) says he reverse-engineered a favorite childhood game from 2003 and rebuilt its engine in Rust and WebAssembly using AI. He describes the experience as playing Age of Empires in Middle-earth. This identifies an old-engine reconstruction effort rather than merely an original game in the same genre.\n\nThe candidate does not explicitly give a formal game title, model, analysis tools, platform differences, playable coverage or comparison tests. Supplementary tweet and thread retrieval returns only this post and confirms an attached video, which was not watched. The year and Middle-earth analogy do not justify naming a particular Lord of the Rings title or merging it with the baseline Open-BFME case.\n\nOnly the author's Rust/Wasm approach and engine-rebuilding claim are retained. No repository was read or code executed; saves, networking, performance and original-asset rights are unconfirmed. REA is unmentioned and status is unverified. Short links and a video attachment do not establish independent reproduction.",
+      "metadata":["Candidate snapshot: 5 likes, 176 views, 0 reposts, 0 replies. The Middle-earth analogy is not used to infer a formal title."],
+      "source_labels":["Prithvi reports AI reversing of a 2003 game and a Rust/Wasm engine, December 14, 2026 at 22:00:04 Beijing time"]
+    }
+  },
+  {
+    "id":"raj-sharma-limbo-ai-web-iphone-shader-project",
+    "title":"Limbo变网页：Raj Sharma正做AI辅助逆向，想让朋友在iPhone免安装游玩",
+    "category":"games", "rea":"other-ai", "status":"in-progress",
+    "summary":"Raj Sharma称正在逆向Limbo并制作实时shader网页，供朋友在iPhone浏览器玩；只报告目标与进行状态，没有可玩构建、源码或对照结果。",
+    "description":"2026年12月14日23:55:44（北京时间），Raj Sharma（@Touchkale）在谈自己用AI做项目的回复中，称正在为个人使用逆向Limbo，想把游戏变成带实时shader调用的网站，让朋友不用安装App就能在iPhone上游玩。Limbo是具名目标，免安装移动访问是具体用途，故按进行中项目收录而非泛泛移植愿望。\n\n作者没有说明AI型号、REA、目标版本、素材取得方式、浏览器技术栈或目前已经跑到哪一步；“正在做”不能升级为已在iPhone运行。补取确认署名与文字，未取得网页、仓库、演示或性能／行为对照，也未运行游戏或下载资产。本合集不分发原作文件，个人使用说明不构成版权授权。",
+    "sources":[{"label":"Raj Sharma的Limbo网页逆向进行中自述，2026-12-14 23:55:44北京时间","url":"https://x.com/i/status/2132504822700273920"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照0赞、2浏览、0转发、0回复；极早期报告，不表示可玩验证。"],
+    "en":{
+      "title":"Limbo as a website: Raj Sharma reports AI-assisted reversing for installation-free iPhone play",
+      "summary":"Raj Sharma says he is reversing Limbo into a website with live shader calls so a friend can play on an iPhone. This is an in-progress goal, without a playable build, source or comparison results.",
+      "description":"At 23:55:44 Beijing time on December 14, 2026, Raj Sharma (@Touchkale), discussing projects he makes with AI, says he is reverse-engineering Limbo for personal use. He wants a website with live shader calls so a friend can play on an iPhone without installing an app. Limbo is a named target and installation-free mobile access is a concrete purpose, so this is included as an in-progress project rather than a generic porting wish.\n\nThe author does not name a model, REA, target version, asset-acquisition method, browser stack or implementation milestone. Working on it is not evidence that it already runs on an iPhone. Retrieval confirms attribution and wording. No website, repository, demonstration or performance/behavior comparison was obtained, and no game run or assets downloaded. This collection distributes no original files; a personal-use description is not copyright permission.",
+      "metadata":["Candidate snapshot: 0 likes, 2 views, 0 reposts, 0 replies. An early report, not a playability check."],
+      "source_labels":["Raj Sharma reports work on a Limbo browser reconstruction, December 14, 2026 at 23:55:44 Beijing time"]
+    }
+  },
+  {
+    "id":"gabriel-alzate-rea-hydra-tv-architecture-study",
+    "title":"Hydra TV内部架构：Gabriel Alzate用REA研究模块、调用图与流媒体假说",
+    "category":"apps", "rea":"REA", "status":"unverified",
+    "summary":"Gabriel Alzate称用REA理解Hydra TV的APK模块与服务结构，推测Yandex广播与用户P2P节点；没有流量、代码或服务端验证，不将付费绕过转述当已实现成果。",
+    "description":"2026年12月14日22:36:23（北京时间），Gabriel Alzate（@gabalzate）回顾自己在周日晚上用REA研究Hydra TV的经历，目的说是学习这款影视／体育流媒体App如何工作。发帖日与实际操作日期分开，作者没有给出APK版本或分析时长。\n\n作者的高层解释是核心使用Yandex的一项广播流媒体服务、授权层和用户终端P2P节点，应用充当获授权账户的校验入口，并转述其他修改者删除检查的情况。上述架构和版权／运营判断归作者，不是已核实的服务端设计，也不把他人绕过说法归为作者已经实施。只记录研究问题与假说，不提供APK、密钥、订阅资源或绕过方法。\n\n22:36:24同串补充称REA组织Ghidra函数映射、APK检查、方法调用图与调试工具，帮助理解各模块。补取首帖确认署名，第二帖按封存全文归同一作者串；未取得实际工具调用、反编译片段、网络流量或后台验证，未看附图，未连接服务、修改付费检查或复现结果。保持待验证，不认证Yandex归属或内容合法性。",
+    "sources":[{"label":"Gabriel Alzate报告REA研究Hydra TV与架构假说，2026-12-14 22:36:23北京时间","url":"https://x.com/i/status/2132484853945848091"},{"label":"作者串补充REA/Ghidra、APK检查与模块调用图，22:36:24","url":"https://x.com/i/status/2132484856676274219"}],
+    "snapshot_date":"2026-12-14", "metadata":["两候选快照分别0赞/55浏览/0转发/1回复、0/17/0/1；串帖是同一研究的补证，不另计案例。"],
+    "en":{
+      "title":"Inside Hydra TV: Gabriel Alzate uses REA to study modules, call graphs and streaming-architecture hypotheses",
+      "summary":"Gabriel Alzate reports using REA to understand Hydra TV's APK modules and service structure, hypothesizing Yandex broadcasting and user P2P nodes. No traffic, source or server checks were obtained; payment-bypass retellings are not demonstrated results.",
+      "description":"At 22:36:23 Beijing time on December 14, 2026, Gabriel Alzate (@gabalzate) recounts spending a Sunday evening studying Hydra TV with REA to learn how the film/sports streaming app works. Posting and research dates are distinct; no APK version or analysis duration is supplied.\n\nThe author's high-level explanation invokes a Yandex broadcast-streaming service, authorization layers and user-device P2P nodes, with the app validating authorized accounts. He also relays claims that other modifiers removed checks. Architecture, copyright and operational interpretations remain his account, not verified server design, and other people's alleged bypasses are not attributed to him as implemented work. Only the research question and hypotheses are retained, without APKs, keys, subscription resources or bypass instructions.\n\nA thread post at 22:36:24 describes REA orchestrating Ghidra function mapping, APK inspection, method call graphs and debugging tools to understand modules. Retrieval confirms the first post's author; the second is retained from sealed text as the same author's thread. No actual tool calls, decompiled excerpts, network traffic or backend validation were obtained. The attached image was not viewed, no service contacted, payment checks modified or results reproduced. Status remains unverified, without certifying Yandex attribution or content legality.",
+      "metadata":["The two candidate snapshots respectively: 0 likes/55 views/0 reposts/1 reply and 0/17/0/1. The thread adds evidence to one study, not another case."],
+      "source_labels":["Gabriel Alzate on REA research into Hydra TV and architecture hypotheses, December 14, 2026 at 22:36:23 Beijing time","Author thread adds REA/Ghidra, APK inspection and module call graphs, 22:36:24"]
+    }
+  },
+  {
+    "id":"lvz3s-tsumugi-dsh-radare2-ida-hybrid-analysis",
+    "title":"tsumugi-v2与DSH研究环境：部分反汇编交LLM，动态与内存分析主要靠人工",
+    "category":"apps", "rea":"other-ai", "status":"related-project",
+    "summary":"@lvz3s描述微调Kimi的tsumugi-v2、DSH、自建skills与radare2/IDA环境，强调LLM只分担部分拆解；未给具体目标或反作弊验证。",
+    "description":"2026年12月14日21:31:19（北京时间），日语作者🍓（@lvz3s）介绍自己的混合逆向研究环境：用kimi-k3.1-pro微调得到的tsumugi-v2，以及DSH，接入radare2／IDA Pro、自建skills和知识。模型来源与微调关系均归作者说法，未读训练材料或工具接口。\n\n作者明确说LLM只承担一部分拆解，内存与动态分析几乎都手工完成；又说单用LLM做作弊功能有可能，但独立处理反作弊规避仍不现实。后两项是作者能力判断，不是对某游戏或保护方案的演示，不提供规避流程。\n\n补取原帖确认署名和日语全文，未取得具名二进制、配置、脚本、分析产物或测试日志，未运行模型或工具。按具体AI逆向工作流相关项目记录，不声称完整自动化、特定游戏被攻破或REA使用。",
+    "sources":[{"label":"@lvz3s介绍tsumugi-v2/DSH与人工动态分析边界，2026-12-14 21:31:19北京时间","url":"https://x.com/i/status/2132468478737355049"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照5赞、676浏览、0转发、0回复；不是工具链成功率或模型比较测试。"],
+    "en":{
+      "title":"A tsumugi-v2/DSH research setup: LLMs handle some disassembly while memory and dynamic analysis stay mostly manual",
+      "summary":"@lvz3s describes a Kimi-finetuned tsumugi-v2, DSH, custom skills and radare2/IDA setup, stressing that LLMs handle only part of the work. No concrete target or anti-cheat validation is supplied.",
+      "description":"At 21:31:19 Beijing time on December 14, 2026, Japanese-language author 🍓 (@lvz3s) describes a hybrid reversing setup: tsumugi-v2 reportedly finetuned from kimi-k3.1-pro, plus DSH, with radare2/IDA Pro, custom skills and knowledge. Model provenance and finetuning are the author's claims; training material and tool interfaces were not read.\n\nThe author explicitly assigns only part of the decomposition work to LLMs, keeping memory and dynamic analysis almost entirely manual. The post also judges LLM-only cheat features possible but standalone anti-cheat evasion still unrealistic. Those are capability opinions, not a demonstration against a named game or protection system; no evasion procedure is provided here.\n\nRetrieval confirms attribution and the full Japanese text. No named binary, configuration, script, analysis artifact or test log was obtained, and no model or tool was run. Included as a specific AI-reversing workflow-related project, not complete automation, a particular game compromise or confirmed REA use.",
+      "metadata":["Candidate snapshot: 5 likes, 676 views, 0 reposts, 0 replies. Not a toolchain success rate or model-comparison test."],
+      "source_labels":["@lvz3s describes tsumugi-v2/DSH and manual dynamic-analysis boundaries, December 14, 2026 at 21:31:19 Beijing time"]
+    }
+  },
+  {
+    "id":"leaf-codex-happywan-pet-reference-video-reconstruction",
+    "title":"猫照替换参考片主角：Leaf用Codex拆镜头，再让HappyWan保留节拍与动作",
+    "category":"apps", "rea":"other-ai", "status":"unverified",
+    "summary":"Leaf Yeah!称把原片与猫照给Codex/GPT-6.3，经听拍拆镜、双角度定妆照与HappyWan编辑得到复刻；附四步提示词，未独立逐帧检查。",
+    "description":"2026年12月14日21:00:04（北京时间），Leaf Yeah!（@leaf_sanren）称把参考短视频与猫照交给Codex，用GPT-6.3多模态能力分析节拍与镜头，再调用本地HappyWan换主角。作者认为参考片明显参考陶阿狗君（@taoagou_X），这是作者的来源判断，不认证原片归属。目标是换成自家宠物，同时保留动作、运镜、剪辑节奏、遮挡与音轨，而非恢复唯一原提示词。\n\n帖内四步提示要求先分析原片，再生成正面与背侧两张9:16定妆照，锁品种、毛色、花纹和瞳色；随后优先用HappyWan Edit、720p，以原片驱动动作，连边缘／远景分身一并替换，本机无此模型则兜底同类编辑模型，提交前先报价；交付独立MP4并抽帧查穿帮。这里的分辨率和步骤是工作流要求，不等于已核输出规格或所有检查均通过。\n\n作者报告一条龙跑通，并称HappyWan性价比最高，未给价格或受控比较。补取确认作者与附视频，但未观看或逐帧比较，也未取得素材、调用日志、成本和成片文件。所谓“视频界REA”是类比，不证明调用morluto/rea；未运行视频模型，不宣称每次一致或内容复用获授权。",
+    "sources":[{"label":"Leaf Yeah!的Codex/HappyWan参考视频换宠物工作流，2026-12-14 21:00:04北京时间","url":"https://x.com/i/status/2132460613477789805"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照9赞、965浏览、0转发、3回复；补取热度不覆盖封存快照，效果仍为作者自述。"],
+    "en":{
+      "title":"A cat photo replaces a reference video's lead: Leaf uses Codex shot analysis and HappyWan to retain timing and motion",
+      "summary":"Leaf Yeah! reports giving Codex/GPT-6.3 a reference clip and cat photo, then using beat/shot analysis, two-angle character images and HappyWan editing. A four-step prompt is included; frames were not independently checked.",
+      "description":"At 21:00:04 Beijing time on December 14, 2026, Leaf Yeah! (@leaf_sanren) reports giving Codex a reference short video and a cat photo, using GPT-6.3 multimodal beat/shot analysis before invoking local HappyWan to replace the lead. The author thinks the reference clearly draws on @taoagou_X; that is an attribution judgment, not confirmed ownership. The goal is to substitute a pet while preserving motion, camera work, edits, occlusion and soundtrack, not recover a uniquely original prompt.\n\nThe four-step prompt calls for analyzing the reference, then creating front and rear/side 9:16 character images that lock breed, fur, markings and eye color. It prioritizes HappyWan Edit at 720p, with reference-driven motion and replacement of edge/distant duplicates too. A similar editing model may substitute if unavailable locally, with a quote confirmed before submission. Delivery calls for a standalone MP4 and sampled-frame artifact checks. Resolution and steps are requirements, not verified output specifications or evidence every check passed.\n\nThe author reports the end-to-end flow worked and calls HappyWan best value, without prices or a controlled comparison. Retrieval confirms attribution and an attached video, which was not watched or compared frame by frame. Inputs, call logs, costs and the final file were not obtained. Calling it a video-world REA is an analogy, not evidence of morluto/rea calls. No video model was run here, and repeatability or reuse permission is not claimed.",
+      "metadata":["Candidate snapshot: 9 likes, 965 views, 0 reposts, 3 replies. Later retrieval does not overwrite the sealed snapshot; quality remains author-reported."],
+      "source_labels":["Leaf Yeah!'s Codex/HappyWan pet-substitution workflow for reference video, December 14, 2026 at 21:00:04 Beijing time"]
+    }
+  },
+  {
+    "id":"parth-astra-sidemen-documentary-reference-editing",
+    "title":"Sidemen纪录片风格重建：Parth用Astra拆参考片，自评只达预期30%",
+    "category":"apps", "rea":"other-ai", "status":"in-progress",
+    "summary":"Parth Arora报告Astra 6.3从参考视频重建Vik／温布利段落，赞部分蒙太奇但指出字体、转场和混音不足；30%是个人满意程度，不是客观准确率。",
+    "description":"2026年12月14日22:40:08（北京时间），Parth Arora（@howparth_）介绍以Astra 6.3逆向几段参考视频，试做纪录片风格的Agent剪辑。他称这是迄今最佳输出，但只达到自己想要的30%，不是声称完成商业制作或还原原片全部流程。\n\n作者认为风格和审美符合预期，Vik眼镜到Sidemen网格片段、头像到球场粉丝蒙太奇做得好；字体一般，沙发到温布利球场再到场外的转场一般。声音部分有不错的铺垫和以Stronger配合Vik进球的揭示，但闪光灯段仍是突兀交叉淡化，后段声音设计和混音不足。他问如何避免生硬声音过渡、让切镜顺滑、确保Agent拿到合适素材，显示工作流仍在迭代。\n\n补取原帖确认署名和附视频，未观看影片、取得参考清单、时间轴、提示词或音轨，也未做独立质量评分。30%是作者满意程度，不是镜头恢复率或模型基准；所提音乐和人物素材不因收录获授权，REA未说明。按有明确得失的进行中视频研究记录。",
+    "sources":[{"label":"Parth Arora的Astra 6.3纪录片参考重建与失败边界，2026-12-14 22:40:08北京时间","url":"https://x.com/i/status/2132485795928019354"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照1赞、90浏览、0转发、0回复；30%来自作者个人目标评价。"],
+    "en":{
+      "title":"Rebuilding a Sidemen documentary style: Parth uses Astra references and reports reaching only 30% of his goal",
+      "summary":"Parth Arora reports using Astra 6.3 to reconstruct Vik/Wembley sequences from reference videos, praising some montages but criticizing typography, transitions and mixing. His 30% is personal satisfaction, not objective accuracy.",
+      "description":"At 22:40:08 Beijing time on December 14, 2026, Parth Arora (@howparth_) describes experimenting with Astra 6.3 to reverse-engineer several reference videos into an agent-edited documentary style. He calls this his best output yet but says it reaches only 30% of what he wanted, not completed commercial production or recovery of the reference's full process.\n\nHe praises the style/aesthetic, the transition from Vik's glasses to Sidemen grid clips, and the headshot-to-stadium-fans montage. Typography and the sofa-to-Wembley-to-exterior sequence are rated mediocre. Sound has a good buildup and a reveal combining Vik scoring with Stronger, but the flashing-light sequence crossfades abruptly, and later sound design/mixing falls short. He asks how to improve audio continuity, cuts and access to suitable source content, indicating an evolving workflow.\n\nRetrieval confirms attribution and an attached video. Neither it nor a reference inventory, timeline, prompts or audio tracks were examined, and no independent quality score was produced. The 30% is the author's satisfaction relative to his goal, not shot-recovery accuracy or a model benchmark. Inclusion does not authorize music or footage reuse; REA is unspecified. Retained as in-progress video research with concrete successes and limitations.",
+      "metadata":["Candidate snapshot: 1 like, 90 views, 0 reposts, 0 replies. The 30% is the author's personal assessment against his goal."],
+      "source_labels":["Parth Arora on Astra 6.3 reference-based documentary editing and limitations, December 14, 2026 at 22:40:08 Beijing time"]
+    }
+  },
+  {
+    "id":"gemini-neon-short-drama-sales-video-frame-breakdown",
+    "title":"AI短剧带货片逐帧拆解：薛猫预告Gemini Neon剧本与五模块提示词流程",
+    "category":"apps", "rea":"other-ai", "status":"unverified",
+    "summary":"薛猫介绍拆解AI短剧带货制作流水线，称Gemini 4 Neon写剧本、每条6.43元并附五模块母版；只有摘要，未核参考片、正文、成本或开源材料。",
+    "description":"2026年12月14日20:41:49（北京时间），薛猫（@EeAkkzdtv）介绍一篇“逐帧拆解爆火的AI短剧带货流水线”的材料，目标是把成片拆回可复用制作流程，称用Gemini 4 Neon写爽剧，再自动出片，并提供完整五模块提示词母版。作为具体视频生产流程研究的未核验报告收录，不要求先证明成功。\n\n帖子声称全部开源、每条6.43元，但没有在正文给出参考片身份、五模块内容、片长、调用记录或费用计算范围。补取仅确认署名和同一摘要，未获得链接文章全文或仓库，因此不能把宣传数字当实际总成本、开源许可或可复现成片，也不补写缺失模块。未运行模型或观察对照片，REA未提及，状态待验证。",
+    "sources":[{"label":"薛猫介绍逐帧拆解AI短剧带货流水线，2026-12-14 20:41:49北京时间","url":"https://x.com/i/status/2132456022426243333"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照7赞、1057浏览、1转发、1回复；6.43元/条和开源均是介绍者声明，未核账单或许可。"],
+    "en":{
+      "title":"Frame-by-frame analysis of AI sales mini-dramas: Xuemao introduces a Gemini Neon script and five-module prompt workflow",
+      "summary":"Xuemao introduces analysis of an AI sales-video pipeline, claiming Gemini 4 Neon scripts, ¥6.43 per video and five prompt modules. Only an abstract is available; references, full text, costs and open-source materials are unchecked.",
+      "description":"At 20:41:49 Beijing time on December 14, 2026, Xuemao (@EeAkkzdtv) introduces material described as a frame-by-frame breakdown of a popular AI mini-drama sales-video pipeline. The goal is to work backward from finished videos into a reusable production process, reportedly using Gemini 4 Neon for dramatic scripts and automatic video production with a complete five-module prompt master. Included as an unverified report of a concrete video-production analysis workflow, without requiring prior proof of success.\n\nThe post claims everything is open source and each video costs ¥6.43, but does not identify the reference, list the five modules, specify duration, provide call logs or define cost coverage. Retrieval confirms attribution and the same abstract only. The linked article and repository were not obtained. Promotional numbers are not measured total cost, a confirmed open-source license or reproducible output; missing modules are not invented. No model was run or comparison video examined. REA is unmentioned; status is unverified.",
+      "metadata":["Candidate snapshot: 7 likes, 1,057 views, 1 repost, 1 reply. ¥6.43 per video and open source are promotional claims, without checked billing or licenses."],
+      "source_labels":["Xuemao introduces frame-by-frame analysis of an AI sales mini-drama pipeline, December 14, 2026 at 20:41:49 Beijing time"]
+    }
+  },
+  {
+    "id":"material-to-product-engine-classroom-disassembly-idea",
+    "title":"拆成品后和AI对照：Material-to-Product Engine提出材料逆向课堂idea",
+    "category":"hardware", "rea":"other-ai", "status":"unverified",
+    "summary":"@mp_engine建议学生拆解实物、手工识材，再用AI扫描对照与CAD输出做受约束重设计；是教学方案，不是已验证的材料识别、CAD精度或课堂成果。",
+    "description":"2026年12月14日23:00:00（北京时间），Material-to-Product Engine（@mp_engine）提出材料科学与设计教学框架。其中明确的逆向挑战是给学生一个简单成品，先拆开、手工辨认材料并解释选材，再扫描各部件，比较Engine的分析与自己的假说，最后以其CAD文件和制造计划为起点，按废料制造、成本降低40%或可回收性等约束重设计。40%是示例作业目标，不是报告的成本节省。\n\n帖另建议扫描边角料并设计实测来质疑AI，以及学期材料直觉日志。它自称系统有22名专业AI agents、试用档6至8名，并已从实扫材料设计42余产品；没有具名产品、测试记录或课堂实施报告，不能把这些推广统计当逆向项目成功数。三项活动属于同一教学流程，不拆成多个独立案例。\n\n补取完整原帖确认来源，未使用Engine、扫描实物、核CAD或材料性质，也未读产品文档。只按AI辅助实物拆解／重设计的具体idea收录，保留作者强调人工触摸、弯折、刮擦和实验质疑输出的边界；不是AI替代材料试验或制造安全认证。REA未提及。",
+    "sources":[{"label":"Material-to-Product Engine的材料逆向挑战教学方案，2026-12-14 23:00:00北京时间","url":"https://x.com/i/status/2132490798021173284"}],
+    "snapshot_date":"2026-12-14", "metadata":["候选快照0赞、15浏览、0转发、0回复；22 agents、6至8试用agents、42余产品是推广方自报。"],
+    "en":{
+      "title":"Disassemble a product, then challenge AI: a Material-to-Product Engine classroom reverse-engineering idea",
+      "summary":"@mp_engine proposes disassembling objects, identifying materials by hand, comparing AI scans and using CAD outputs for constrained redesign. A teaching proposal, not validated material recognition, CAD accuracy or classroom results.",
+      "description":"At 23:00:00 Beijing time on December 14, 2026, Material-to-Product Engine (@mp_engine) proposes a materials-science/design teaching framework. Its explicit reverse-engineering challenge gives students a simple finished product to disassemble, identify materials manually and explain selections. They then scan components, compare the Engine's analysis with their hypotheses, and use its CAD files/manufacturing plans as a starting point for redesign under constraints such as waste-material construction, 40% lower cost or recyclability. The 40% is an example assignment target, not achieved savings.\n\nThe post also proposes scanning offcuts and devising physical tests to challenge AI, plus a semester-long material-intuition journal. It claims 22 specialist AI agents, 6–8 on a trial tier, and over 42 products designed from scanned materials. No named products, test records or implemented classroom results are supplied; promotional totals are not successful reverse-engineering counts. The three activities form one teaching workflow, not separate cases.\n\nFull-post retrieval confirms the source. The Engine was not used, objects not scanned, CAD/material properties not checked and product documentation not read. Included only as a concrete AI-assisted disassembly/redesign idea, retaining the author's emphasis on touching, bending, scratching and experimentally questioning outputs. It is not replacement of materials tests or manufacturing-safety certification. REA is unmentioned.",
+      "metadata":["Candidate snapshot: 0 likes, 15 views, 0 reposts, 0 replies. The 22 agents, 6–8 trial agents and over 42 products are the promoter's claims."],
+      "source_labels":["Material-to-Product Engine's classroom materials reverse-engineering challenge, December 14, 2026 at 23:00:00 Beijing time"]
+    }
+  },
+  {
     "id": "weavon-pandoc-ai-blackbox-provenance",
     "title": "Weavon重建Pandoc：作者澄清黑盒测试、宽松许可复用与非严格净室边界",
     "category": "apps", "rea": "other-ai", "status": "in-progress",

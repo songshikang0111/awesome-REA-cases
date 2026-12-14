@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3851 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3864 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（715）
-- [硬件与设备互通](categories/hardware.md)（983）
-- [应用与客户端](categories/apps.md)（1533）
+- [游戏与游戏保存](categories/games.md)（720）
+- [硬件与设备互通](categories/hardware.md)（986）
+- [应用与客户端](categories/apps.md)（1538）
 - [算法与功能重建](categories/algorithms.md)（620）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,11 @@
 
 ### 游戏与游戏保存
 
+- [Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars](cases/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。 **[其他 AI 逆向 · 进行中]**
+- [Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵](cases/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。 **[其他 AI 逆向 · 相关项目]**
+- [Super Mario 64 DS移植v1.2：Claude辅助底层反编译，Tango报告32人联机](cases/sm64ds-tango-v12-claude-decompilation-pc-port.md) — Tango及社区PC移植据介绍建立在字节匹配C/C++反编译上，底层使用Claude Code；v1.2报告32人联机与18人房间约30到111FPS，非本合集实测。 **[其他 AI 逆向 · 进行中]**
+- [Prithvi的2003年游戏重建：自述AI辅助逆向后以Rust与Wasm重做引擎](cases/prithvi-2003-middle-earth-rust-wasm-engine-report.md) — Prithvi称用AI重建童年2003年游戏的引擎，并比作中土版Age of Empires；原帖未明说正式游戏名，未据类比猜名或确认完整可玩。 **[其他 AI 逆向 · 待验证]**
+- [Limbo变网页：Raj Sharma正做AI辅助逆向，想让朋友在iPhone免安装游玩](cases/raj-sharma-limbo-ai-web-iphone-shader-project.md) — Raj Sharma称正在逆向Limbo并制作实时shader网页，供朋友在iPhone浏览器玩；只报告目标与进行状态，没有可玩构建、源码或对照结果。 **[其他 AI 逆向 · 进行中]**
 - [《燃烧战车》浏览器复刻：Lizoo研究93XYZ精灵格式与地形破坏](cases/burning-tank-93xyz-ai-canvas-recreation.md) — Lizoo称为朋友复刻2004年韩服网游，用AI编程与93XYZ格式研究实现Canvas地形、机甲动画、17道具和四位房号联机；无代码或演示可核。 **[其他 AI 逆向 · 待验证]**
 - [Temu Sekiro后续idea：让AI研究Kannagi Usagi作为动作参照](cases/temu-sekiro-kannagi-usagi-ai-study-idea.md) — awkward andy建议让模型研究Kannagi Usagi以辅助Daniel Nguyen的类只狼项目；父帖提Astra 6.3和购买动作包，建议未执行，不把pre-AI游戏归为AI成果。 **[其他 AI 逆向 · 待验证]**
 - [Titanfall文件到The Finals：AI反编译后跨游戏重建的idea](cases/titanfall-the-finals-ai-decompile-rebuild-idea.md) — 回复提出用AI反编译Titanfall文件，再用AI在The Finals里重建；未指明文件、实现接口或任何已完成结果。 **[其他 AI 逆向 · 待验证]**
@@ -744,6 +749,9 @@
 
 ### 硬件与设备互通
 
+- [Cherry MX 8.3接Mac：Codex检测Fn不上报，以右Ctrl模拟苹果功能键](cases/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang报告Codex检测键盘信号后发现Fn只在固件内处理，用右Ctrl与Karabiner模拟苹果Fn；保留机械键盘，未刷固件，也非恢复原Fn独立上报。 **[其他 AI 逆向 · 待验证]**
+- [MTT S80的Linux驱动：作者称用AI反编译修错，让Steam与少量游戏启动](cases/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i称因MTT S80 Linux驱动停止更新而借AI反编译修bug，已让此前无法启动的Steam和几款游戏运行；未给版本、补丁或测试日志。 **[其他 AI 逆向 · 待验证]**
+- [拆成品后和AI对照：Material-to-Product Engine提出材料逆向课堂idea](cases/material-to-product-engine-classroom-disassembly-idea.md) — @mp_engine建议学生拆解实物、手工识材，再用AI扫描对照与CAD输出做受约束重设计；是教学方案，不是已验证的材料识别、CAD精度或课堂成果。 **[其他 AI 逆向 · 待验证]**
 - [syntec-plc-ladder：从新代二进制梯形图到AI可读的离线维护](cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md) — MCP把SYNTEC .lad转为拓扑和负载条件，再保留未改行原字节；文档列11公开样本及私有真机程序回归，CI成功不代表机床逻辑安全。 **[其他 AI 逆向 · 进行中]**
 - [BOOX Picco退货前清理：Moji让Claude找出并擦除NVS个人数据](cases/boox-picco-claude-nvs-return-reset.md) — Moji称解绑后邮箱仍在，Claude协助分析16MB闪存、将个人数据定位NVS，仅擦分区后回到语言页；不到5分钟与无其他副本均未独立确认。 **[其他 AI 逆向 · 待验证]**
 - [AOR DV10替代固件idea：F4TUG建议让Claude接手](cases/aor-dv10-claude-alternative-firmware-idea.md) — 面对DV10固件更新无新内容的抱怨，F4TUG说也许在等人用Claude做替代固件；只是具体设备idea，无协议、代码或真机成果。 **[其他 AI 逆向 · 待验证]**
@@ -1730,6 +1738,11 @@
 
 ### 应用与客户端
 
+- [Hydra TV内部架构：Gabriel Alzate用REA研究模块、调用图与流媒体假说](cases/gabriel-alzate-rea-hydra-tv-architecture-study.md) — Gabriel Alzate称用REA理解Hydra TV的APK模块与服务结构，推测Yandex广播与用户P2P节点；没有流量、代码或服务端验证，不将付费绕过转述当已实现成果。 **[REA · 待验证]**
+- [tsumugi-v2与DSH研究环境：部分反汇编交LLM，动态与内存分析主要靠人工](cases/lvz3s-tsumugi-dsh-radare2-ida-hybrid-analysis.md) — @lvz3s描述微调Kimi的tsumugi-v2、DSH、自建skills与radare2/IDA环境，强调LLM只分担部分拆解；未给具体目标或反作弊验证。 **[其他 AI 逆向 · 相关项目]**
+- [猫照替换参考片主角：Leaf用Codex拆镜头，再让HappyWan保留节拍与动作](cases/leaf-codex-happywan-pet-reference-video-reconstruction.md) — Leaf Yeah!称把原片与猫照给Codex/GPT-6.3，经听拍拆镜、双角度定妆照与HappyWan编辑得到复刻；附四步提示词，未独立逐帧检查。 **[其他 AI 逆向 · 待验证]**
+- [Sidemen纪录片风格重建：Parth用Astra拆参考片，自评只达预期30%](cases/parth-astra-sidemen-documentary-reference-editing.md) — Parth Arora报告Astra 6.3从参考视频重建Vik／温布利段落，赞部分蒙太奇但指出字体、转场和混音不足；30%是个人满意程度，不是客观准确率。 **[其他 AI 逆向 · 进行中]**
+- [AI短剧带货片逐帧拆解：薛猫预告Gemini Neon剧本与五模块提示词流程](cases/gemini-neon-short-drama-sales-video-frame-breakdown.md) — 薛猫介绍拆解AI短剧带货制作流水线，称Gemini 4 Neon写剧本、每条6.43元并附五模块母版；只有摘要，未核参考片、正文、成本或开源材料。 **[其他 AI 逆向 · 待验证]**
 - [Weavon重建Pandoc：作者澄清黑盒测试、宽松许可复用与非严格净室边界](cases/weavon-pandoc-ai-blackbox-provenance.md) — deyvium称以手册、格式规范和Pandoc二进制作AI辅助重实现，未输入GPL Haskell源码；v0.3.1文档报告67041测试单元匹配，不等于全输入兼容或法律认可。 **[其他 AI 逆向 · 进行中]**
 - [REA前加aiskills预筛：155文件Electron应用的分析开销实验](cases/rea-aiskills-electron-prefilter-155file-experiment.md) — AbdullahBilal称先定位main／preload与线索文件再交REA，耗时11.21降至2.21秒、峰值RSS433.9降至267.7MB；跳过vendor不证明证据覆盖相同。 **[REA · 分析测试]**
 - [VS Code到Rust的重写转述：19天、187亿Token与功能等价尚未核实](cases/vscode-rust-rewrite-19day-token-report.md) — 鸡骑猫称一人花19天与约1万美元借大量Token重写VS Code并移除Electron、AI与遥测；项目名、模型、账单和兼容性均未核。 **[其他 AI 逆向 · 待验证]**
