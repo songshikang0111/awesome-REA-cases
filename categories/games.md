@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Star Fox Assault v0.2.0：GameCube静态重编译到Windows，120fps与自由瞄准](../cases/star-fox-assault-gcn-recomp-v020.md) — The Gaming Emporium转述bossman-CT大量用AI建立移植基础；项目发布记录确认120fps选项、自由镜头及实验机器人，未在此运行。 **[其他 AI 逆向 · 进行中]**
 - [Stud Wars：Claude辅助《乐高星球大战》GameCube反编译到Windows](../cases/stud-wars-lego-star-wars-claude-gamecube-port.md) — dennis48326以非匹配反编译、Aurora和SDL3制作Windows移植；须自备美版GL5E4F，部分功能未移植，通关与高帧率可靠性未证。 **[其他 AI 逆向 · 进行中]**
 - [RecoPocket：Claude与MiniMax辅助NGPC静态重编译，116镜像只证明进入代码](../cases/recopocket-ngpc-ai-static-recompilation-v010.md) — Chris Kincaid的Windows框架以文档和社区研究重建NGPC，明确归功Claude Sonnet 5.5与MiniMax-m3.1；116镜像启动和18项TCP测试不是全游戏、联机或真机一致性证明。 **[其他 AI 逆向 · 进行中]**
 - [Wave Race: Blue Storm原生重编译：Claude署名开发记录、VR与动感平台遥测](../cases/wave-race-blue-storm-claude-gcn-static-recompilation.md) — Ethan Nicholas以gcn-recomp将GameCube水上竞速转成本机程序，文档支持PC、Quest 3与Vision Pro；Claude共同署名可见，但60fps限制与整游戏兼容未独立测试。 **[其他 AI 逆向 · 进行中]**
@@ -635,7 +636,7 @@
 - [Skyrim：Codex 调整瑟拉娜召唤外观并排查 Mod 故障](../cases/skyrim-codex-serana-mod-report.md) — 旧作者报告Codex修复瑟拉娜与随从Mod；另一读者新提AI反编译后加入Morrowind式自定法术与悬浮，两人的引擎设想均未实现验证。 **[其他 AI 逆向 · 待验证]**
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](../cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](../cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
-- [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](../cases/battlefield-frostbite-ai-open-idea.md) — 读者猜想有人可能正在用 AI 逆向 Battlefield 或 Frostbite，以做玩家想要的游戏；没有项目证据。 **[其他 AI 逆向 · 待验证]**
+- [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](../cases/battlefield-frostbite-ai-open-idea.md) — Battlefield／Frostbite开放实现猜想新增AI反汇编、提升C++的建议；没有游戏版本、代码或执行证明。 **[其他 AI 逆向 · 待验证]**
 - [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](../cases/gta6-ai-decompile-prediction.md) — GTA6社区移植又有上万仓库下架与Windows11／RTX5070启动转述，后者仍卡着色器；无具名构建、通知或日志，不将这些传闻拼成可玩PC版证据。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](../cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](../cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**

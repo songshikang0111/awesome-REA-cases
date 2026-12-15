@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](../cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
+- [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](../cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
+- [微信马赛克与Astra像素碰撞：缺少样本的隐私风险转述](../cases/astra-wechat-mosaic-pixel-collision-report.md) — 中文帖称Astra写代码碰撞像素、几分钟还原微信马赛克；没有样本或准确率，不认定能普遍恢复隐去信息。 **[其他 AI 逆向 · 待验证]**
+- [Oyu_Noi的40秒动画作参考：大卫提出Midjourney到Kling重建路线](../cases/oyu-noi-40second-animation-ai-reconstruction-idea.md) — 大卫从Oyu_Noi赛博朋克短片反推视觉、分镜和运动提示路线，明确多数是自己的推演，不是原作者已公开的完整流程。 **[其他 AI 逆向 · 待验证]**
+- [MrBeast／DOAC剪辑风格进Claude skills：Julien的参考重建与渲染账单](../cases/creator-editing-style-claude-skills-agent37.md) — Julien称把喜爱创作者的切镜、音效、字幕与节奏转成Claude skills；agent37渲染0.000575美元是账单，e2b／Daytona对照是估算。 **[其他 AI 逆向 · 进行中]**
+- [SpaceCut从参考视频教Claude剪辑品味：Théo访谈的效率自述](../cases/spacecut-reference-video-claude-editing-style.md) — 访谈介绍Théo的SpaceCut让Claude／Codex学参考视频风格；10至20分钟成片从一两天降到约两小时为本人说法，未对照复测。 **[其他 AI 逆向 · 进行中]**
 - [LLM-GoAsm：从编译后的Go汇编反推模型作者，组合分类报告64.32%](../cases/llm-goasm-compiled-go-model-authorship-attribution.md) — Dubniczky等研究五类模型代码编译后的风格归因；摘要报告简化汇编上XGBoost加CodeT5达64.32%，不等于任意二进制作者识别。 **[其他 AI 逆向 · 分析测试]**
 - [《上岸这件小事》实拍转动画：檀奕的Astra参考重建路线](../cases/astra-shangan-live-action-reference-animation-idea.md) — Astra视频教程以《上岸这件小事》提出实拍转动画；让Codex读取参考或先抽关键帧，再以程序重做，未提供逐帧对照。 **[其他 AI 逆向 · 待验证]**
 - [Parkour重做WWDC24跑酷镜头：cpp-3d-styles的Astra代码动画转述](../cases/cpp-3d-styles-wwdc24-parkour-reference-rebuild.md) — 介绍者称Peter Gostev的Astra／审片工作流以纯C++和CPU重做WWDC24跑酷长镜头，未查看原片与重建对照。 **[其他 AI 逆向 · 待验证]**
@@ -96,7 +102,7 @@
 - [Ocean Facts示范：Claude从异常播放角度提选题，再存成有人工关卡的Skill](../cases/ocean-facts-claude-vidiq-outlier-angle-content-workflow.md) — S1哥转述AI Master教程，以vidIQ找至少两视频重复的异常播放角度，再让Claude研究、分镜与拼片；Ocean Facts为虚构示范，无播放或收入成果。 **[其他 AI 逆向 · 待验证]**
 - [从竞品互动、差评与广告反推市场：一套Claude持续情报工作流idea](../cases/claude-competitor-market-intelligence-workflow-idea.md) — 作者建议Traxy MCP接Claude筛互动意向，以差评提未满足需求、Meta广告拆hook与offer，再做渠道地图和持续监测；无具名客户或执行数据。 **[其他 AI 逆向 · 待验证]**
 - [迪士尼动画机制到大模型代码：多层相机与双骨骼反向动力学引出的idea](../cases/disney-animation-multiplane-ik-ai-code-reconstruction-idea.md) — 读者转述一位女性用代码研究迪士尼动画，提多层相机与双骨骼反向动力学，进而设想大模型生成同级动画；未确认原项目用AI、目标影片或质量。 **[其他 AI 逆向 · 待验证]**
-- [公开PnL加帖文时间线：Grok检索、Claude关联推交易策略的idea](../cases/grok-claude-public-pnl-posts-strategy-inference-idea.md) — 用户提出Grok搜公开帖子与回复，再让Claude结合PnL和同期信息反推交易策略；没有交易员、样本、恢复规则或测试，不认定可以复制收益。 **[其他 AI 逆向 · 待验证]**
+- [公开PnL加帖文时间线：Grok检索、Claude关联推交易策略的idea](../cases/grok-claude-public-pnl-posts-strategy-inference-idea.md) — 公开PnL与帖文关联的idea新增凌晨4点扑克脸的ReAct尝试自述；没有恢复规则或回测，不认定能复制收益。 **[其他 AI 逆向 · 待验证]**
 - [ImageToPrompt：为Nano Banana与Gemini反推参考图长描述的工具转述](../cases/imagetoprompt-nano-banana-gemini-reference-description.md) — 工具清单称ImageToPrompt内置Nano Banana/Gemini长句描述优化，把参考图转提示；未测试图像或查产品，不能视为恢复原始提示。 **[其他 AI 逆向 · 待验证]**
 - [ImagePrompt：多图批量反推与JSON结构化提示的工具转述](../cases/imageprompt-batch-reference-json-reconstruction.md) — 清单称ImagePrompt支持多图批量反推并输出JSON；未给字段、样本或验证，不将结构化描述当作找回原工程。 **[其他 AI 逆向 · 待验证]**
 - [Picsart Image to Prompt：参考图细节提取与Nano Banana适配的未核介绍](../cases/picsart-image-to-prompt-reference-detail-extraction.md) — 清单称Picsart Image to Prompt有双模式、可高精度提细节并适配Nano Banana；未命名两模式、给样本或测误差，精度仅为宣传。 **[其他 AI 逆向 · 待验证]**
@@ -236,7 +242,7 @@
 - [CoT-Factory：从历史Agent动作反向合成推理，而非找回闭源模型真实思维](../cases/cot-factory-action-conditioned-reasoning-reconstruction.md) — 转述京东与清华从交互轨迹、目标动作合成思维链，用结构验证与Tree-SFT训练；Qwen3.5-4B的26.96%为研究报告数，不证明恢复了原模型内部推理。 **[其他 AI 逆向 · 分析测试]**
 - [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](../cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](../cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
-- [Gojiberry增长渠道：Composio分析后，Treg补充三月搜索峰值观察](../cases/gojiberry-composio-ai-growth-channel-analysis.md) — Unscaled称Composio花0.15美元研究Reddit等渠道，新帖称Treg SEO找到三月流量峰值；收入为公司自报、流量为观察，不是因果实验。 **[其他 AI 逆向 · 待验证]**
+- [Gojiberry增长渠道：从Composio到Treg的内容漏斗与收入时间线](../cases/gojiberry-composio-ai-growth-channel-analysis.md) — Composio渠道与Treg搜索观察新增Shann的内容漏斗分析；0.44美元为单次报告，收入与转化数字不证明因果。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](../cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](../cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**
 - [Bonereaper到Quant Drift Kelly：Gemini策略解释不等于复制收益](../cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — 新帖称把Bonereaper交易交Gemini 4 Neon后建Quant Drift Kelly终端，列卡尔曼、概率及1/4凯利公式；保留旧费用/返佣口径，147万美元不是复制终端的净收益。 **[其他 AI 逆向 · 待验证]**

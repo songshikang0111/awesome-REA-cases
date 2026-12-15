@@ -4,11 +4,13 @@
 记录日期：2026-12-15
 阶段：进行中
 
-2026年12月15日13:26:34的yishan（@tspy）与15:46:09的傅盛（@FuSheng_0306）候选转述Skydive开源替代版。补取引用定位Walid（@WalidBou07）同日08:39:22的Freefall原帖：称用Skydive逆向自身，30分钟后有替代版，构建归因Astra6.3与Fable5.2。原帖是窗口前定位补证，不是新增候选；REA只见于转述评论，未确认作者调用。
+2026年12月15日13:26:34的yishan（@tspy）与15:46:09的傅盛（@FuSheng_0306）转述Freefall。旧补取定位Walid（@WalidBou07）同日08:39:22原帖：用Skydive研究自身，30分钟后有替代版，归因Astra6.3与Fable5.2。原帖早于当时窗口，为定位补证；REA只见评论，作者调用未确认。
 
-补读dc2e9f454c8125ddbcc7c9828c68d53159d7dcc0完整README，提交同日10:43:48北京时间、窗口前。项目是macOS14+ Swift菜单栏应用与Python brain：变化屏幕捕获、语音部分转写、规划器分行命令、快速模型判断，每行经安全门执行，不是恢复Skydive私有模型。CLI默认dry-run，应用有Dry-run／Background／Drive；后台依赖Accessibility及目标应用，不保证全应用无干扰。
+已读固定dc2e9f454c8125ddbcc7c9828c68d53159d7dcc0完整README，提交同日10:43:48北京时间、窗口前。项目为macOS14+ Swift菜单栏和Python brain，变化捕屏、语音部分转写、规划器分行命令、快速模型判断，各行经安全门，不是恢复私有模型。CLI默认dry-run，应用有Dry-run／Background／Drive；后台依赖Accessibility与应用支持。文档自报FixtureApp后台搜索、结果回读、前台不变测试，未在此复测。
 
-文档自报FixtureApp后台搜索、回读结果且前台不变的端到端测试。Live约1fps仍预览，OpenAI Realtime未对真实API运行，Qwen实时路径实验且未测；任意模型宣传不保证所有组合。五项判断736ms对Responses首字2619ms是单次，不是通用基准。双Esc急停、发送／删除／购买确认是设计，未做安全验证；屏幕语音可能送选定模型，开源不等于离线。该版本Windows／Linux未支持，签名公证下载在路线图。30分钟不代表后续版本、文档和全部测试总工时。只读帖子文档，未构建、授权桌面或运行模型。
+Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验且未测；任意模型不保证全部组合。五项判断736ms与Responses首字2619ms口径不同、只一次，不是通用性能结论。双Esc急停和发送／删除／购买确认为设计，不是安全认证。固定版无Windows／Linux，签名公证下载为路线图；独立Windows fork不代表主项目支持。30分钟不含后续版本、文档及全部测试。
+
+21:00:03新候选称读README后发现默认把所选显示器全部窗口送模型，敏感操作前确认可在设置关闭，并建议单应用隐私模式或本地模型。作为二手文档解读补充，不认定所有版本默认相同、遮罩无泄漏或本地模型绝不联网；约1500星亦仅该帖快照说法。屏幕／语音可能外发，开源不等于离线。只读帖子与先前固定文档，未测试新默认、构建、授权桌面或运行模型。
 
 两候选快照1赞／154浏览、4赞／677浏览；12月15日较晚补取原帖4718赞、491265浏览、387转发、301回复，不替换候选或证明功能。
 
@@ -18,5 +20,6 @@
 - [傅盛重复30分钟说法，2026-12-15 15:46:09北京时间](https://x.com/i/status/2132744002000838733)
 - [补充Walid原帖，2026-12-15 08:39:22北京时间，窗口前](https://x.com/WalidBou07/status/2132636600739778992)
 - [补充固定README，提交2026-12-15 10:43:48北京时间，窗口前](https://github.com/walidboulanouar/freefall/blob/dc2e9f454c8125ddbcc7c9828c68d53159d7dcc0/README.md)
+- [全屏外发、隐私模式和确认设置的评论，2026-12-15 21:00:03北京时间](https://x.com/i/status/2132822998570914076)
 
 [English](en/freefall-skydive-astra-fable-open-source-alternative.md) | [返回目录](../README.zh-CN.md)

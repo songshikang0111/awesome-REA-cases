@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [MSI Raider 16的Linux EC支持：因变砖风险放弃Agent修复的idea](../cases/msi-raider16-ec-linux-agent-fix-declined-idea.md) — Jeffrey Sauer因Linux缺EC支持无法限充80%及切散热档，考虑让Agent修复但未敢冒险，转回Windows。 **[其他 AI 逆向 · 待验证]**
+- [Hexagon扫描转CAD：工业评论中的AI曲面重建更新](../cases/hexagon-ai-scan-to-cad-secondary-report.md) — 中文评论称Hexagon更新逆向软件，以AI加速三维扫描到CAD；产品名、版本、误差与样本未给，不能并入QUICKSURFACE。 **[其他 AI 逆向 · 相关项目]**
 - [Codex改键盘固件：Son Luong的进行中补丁报告](../cases/son-luong-codex-keyboard-firmware-patching.md) — Son Luong称Codex正在为自己的键盘打固件补丁；未给机型、改动内容或刷写测试，不认定已经成功运行。 **[其他 AI 逆向 · 待验证]**
 - [瓶盖大小的DJ唱盘：Fuse提出用Claude重做ESP32触觉划碟固件](../cases/esp32-haptic-mini-dj-turntable-claude-rebuild-idea.md) — Fuse以现有迷你唱盘为参考，建议让Claude写ESP32电机位置、屏幕唱片及音频划碟联动；未证明被引用原机由AI制作。 **[其他 AI 逆向 · 待验证]**
 - [Colossus RTOS复活：Claude与Qwen辅助模拟ColdFire并补回遗失ROM](../cases/colossus-rtos-mcf5307-claude-qwen-rom-reconstruction.md) — 长文转述Miron Vranjes用AI复活2008年课程RTOS，模拟MCF5307并从内核调用补ROM；浏览器故事生成与速度均未在此实测。 **[其他 AI 逆向 · 待验证]**
@@ -20,7 +22,7 @@
 - [syntec-plc-ladder：从新代二进制梯形图到AI可读的离线维护](../cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md) — MCP把SYNTEC .lad转为拓扑和负载条件，再保留未改行原字节；文档列11公开样本及私有真机程序回归，CI成功不代表机床逻辑安全。 **[其他 AI 逆向 · 进行中]**
 - [BOOX Picco退货前清理：Moji让Claude找出并擦除NVS个人数据](../cases/boox-picco-claude-nvs-return-reset.md) — Moji称解绑后邮箱仍在，Claude协助分析16MB闪存、将个人数据定位NVS，仅擦分区后回到语言页；不到5分钟与无其他副本均未独立确认。 **[其他 AI 逆向 · 待验证]**
 - [AOR DV10替代固件idea：F4TUG建议让Claude接手](../cases/aor-dv10-claude-alternative-firmware-idea.md) — 面对DV10固件更新无新内容的抱怨，F4TUG说也许在等人用Claude做替代固件；只是具体设备idea，无协议、代码或真机成果。 **[其他 AI 逆向 · 待验证]**
-- [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](../cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。 **[其他 AI 逆向 · 进行中]**
+- [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](../cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw的Oura Ring 4蓝牙／Grok MCP项目新增二手摘要：固件2.7.0、AES-128认证与冲刺事件解码；AI做全部工作仍为转述，未独立核验。 **[其他 AI 逆向 · 进行中]**
 - [没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励](../cases/trainium2-digital-chip-gpt-oss-kernel-rl-report.md) — Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。 **[其他 AI 逆向 · 待验证]**
 - [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](../cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
 - [Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告](../cases/gravity-linux-m4-alpha-ai-gpu-driver-report.md) — 转述将M4/MacBook Neo的Linux Alpha归因工程与LLM辅助GPU研究，报告1080p艾尔登法环40—45fps；M5完成宣称不等于全机型实测。 **[其他 AI 逆向 · 进行中]**

@@ -1,20 +1,20 @@
-# Gemini-app2api v1.15.0：生图与Antigravity插件，额度翻倍与满血仍未核
+# Gemini-app2api v1.16.1：多模态生成与阅读，额度及满血说法未核
 
 分类：应用与客户端 · 未确认使用 REA
-记录日期：2026-12-14
+记录日期：2026-12-15
 阶段：相关项目
 
-2026年11月19日14:41:15（北京时间），野鴨（@vildanden_ai）称Gemini-app2api更新至v1.5.0，新增pi extension，可在pi内直接用Hydrogen／Neon，无需另起gemini-app2api server。目标是把Gemini app模型访问接到编程Agent，而非恢复模型权重或内部推理算法。同日15:08:55英文帖重复发布，不另计成果；此前补取中文原帖确认署名与文字。
+2026年11月19日14:41:15（北京时间），野鴨（@vildanden_ai）发布Gemini-app2api v1.5.0，新增pi extension，称无需另起server即可在pi调用Hydrogen／Neon；15:08:55英文帖重复发布。目标是把Gemini app访问接到Agent，不是恢复权重。作者明确逆向工程，使用App而非Antigravity额度，模型依订阅、含免费账号；Hydrogen／Neon仅作者命名，非已核官方身份。旧补取核署名，无AI参与协议研究证明，REA unknown、related-project。
 
-作者明确标为逆向工程，称使用Gemini app额度、不同于Antigravity额度，可用模型随订阅方案而异，含免费账号。Hydrogen／Neon保留作者命名，不确认官方型号。所谓尚无Gemini app封号报告不是安全、授权或长期兼容保证，不将另一服务被封仍能用写成测试事实，也不提供规避限制指引。没有证据表明AI参与协议研究，REA未知，保留related-project。
+11月23日16:56:44作者称逆向反代补原App过滤的tool call，调用者负责harness，但承认后台弱化是听说且无法解决。补读11月22日15:20:59的v1.6.5父帖，列pi／OpenClaw、长任务图片与自报四小时模拟真人e2e、百余图片，无日志、格式或权限核验；父帖为当时窗口前背景。11月27日17:14:39 v1.9.0称零依赖原生HTTP/2，六类入口为多账号OpenAI兼容gateway、Pi、OpenClaw、OpenCode、CLI、MCP，限制详见metadata。
 
-11月23日16:56:44，作者称项目为拆解逆向反代，补回原生App过滤掉的tool call，由调用者处理harness；同时承认后台模型是否弱化只是听说且无法解决，不能认定恢复满血。补读11月22日15:20:59的v1.6.5父帖：称加入pi与OpenClaw、解决长任务图片交互，自测模拟真人e2e四小时、百余图片跑通。这是当时窗口前背景，非独立测试；无原始日志、tool call格式或权限核验。11月27日17:14:39的v1.9.0再称零依赖原生HTTP/2，列OpenAI兼容多账号gateway、Pi、OpenClaw、OpenCode、CLI、MCP六类入口，细节与快照见metadata。
+12月7日16:11:08中文、16:13:04英文v1.13.0称改善长会话额度／速度、多图、原生YouTube与Hydrogen搜索；另列可选Admin UI前缀缓存、图片上限与自动压缩、可选YouTube、gemini-hydrogen原生Google Search、可选突发排队、临时降档429退避（#18）、gemini-carbon（Ultra）及插件修复。不是两个独立测试，选配非默认，满血说法未推翻11月23日限制。
 
-12月7日16:11:08中文及16:13:04英文帖报告v1.13.0：长会话额度／速度改善、多图片、原生YouTube与Hydrogen搜索。英文还列Admin UI可选前缀缓存、图片上限和自动压缩触发、可选YouTube、gemini-hydrogen原生Google Search、可选突发排队、临时降档429退避（#18）、gemini-carbon（Ultra）和插件修复。同一版本不算两次验证，选配不写成默认。所谓满血Hydrogen／Neon／Carbon仍未推翻11月23日的限制。
+12月14日17:10:26 v1.15.0称新增Antigravity subagent插件、MCP App额度／开关面板、一键OAuth；gateway／MCP／CLI生图，/v1/images/generations及Nano Banana参考修图，保留搜索和YouTube总结，入口共七类。未测端点、OAuth或默认值。
 
-12月14日17:10:26的新候选宣布v1.15.0，称新增Antigravity插件，以subagent调用Gemini app额度，带MCP App互动额度／开关面板与一键OAuth；gateway、MCP及CLI加入生图，列OpenAI兼容/v1/images/generations与Nano Banana参考图修图，仍列搜索和YouTube总结。入口由前述六类加上Antigravity插件成为七类。这里只记录作者版本介绍，未测试端点、OAuth权限或默认配置。
+12月15日22:43:29 v1.16.1新增文生／图生视频、音乐、动态GIF与图／视频／音频／PDF阅读，称gateway的/v1/videos/generations与/v1/music/generations及既有生图接口均支持，CLI／MCP也可用，面板中英双语，仍七类入口。这是版本宣传，没有新增测试、输入限制或质量指标。
 
-新帖称Antigravity额度翻倍，却同时说明消费的是Gemini app额度、与Antigravity无关；不能据此认定任何账户额度真正翻倍。App harness刻意降智、项目提供满血Hydrogen／Neon和零依赖HTTP/2亦是作者宣称，没有源码、依赖清单、版本工件、基准、额度账单、模型身份对照、服务政策或账号记录来证实。作者再次声明技术研究与封禁风险，不能将不同服务区分当免封保证。本合集未取得仓库、运行插件或访问账号。
+作者再说Antigravity额度翻倍，同时承认花的是独立Gemini app额度，不能当任何账号实际翻倍。满血、App刻意降智、零依赖HTTP/2及免封暗示无源码、依赖表、版本工件、基准、账单、模型对照、政策或账号记录支持。技术研究与封号风险仍在，所谓尚无封号报告不是安全或授权，另一服务被封仍可用不是测试结论，不提供规避指引。未取得仓库、运行插件或访问账号。
 
 2026-11-19中文候选快照7赞、327浏览、0转发、0回复；英文重复发布不合并热度，不构成独立验证。
 11月23日候选0赞、14浏览、0转发、1回复；四小时和百余图片来自11月22日父帖，未读测试工件。
@@ -30,5 +30,6 @@
 - [v1.13.0中文发布，2026-12-07 16:11:08北京时间](https://x.com/i/status/2129851189067973010)
 - [v1.13.0英文发布补充可选缓存、图片限制与429退避，2026-12-07 16:13:04北京时间](https://x.com/i/status/2129851675829809459)
 - [v1.15.0：生图与Antigravity插件，2026-12-14 17:10:26北京时间](https://x.com/i/status/2132402824625676416)
+- [v1.16.1多模态生成与阅读发布，2026-12-15 22:43:29北京时间](https://x.com/i/status/2132849027473719545)
 
 [English](en/gemini-app2api-v150-pi-extension-report.md) | [返回目录](../README.zh-CN.md)

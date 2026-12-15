@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3915 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3930 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（728）
-- [硬件与设备互通](categories/hardware.md)（998）
-- [应用与客户端](categories/apps.md)（1557）
-- [算法与功能重建](categories/algorithms.md)（632）
+- [游戏与游戏保存](categories/games.md)（729）
+- [硬件与设备互通](categories/hardware.md)（1000）
+- [应用与客户端](categories/apps.md)（1563）
+- [算法与功能重建](categories/algorithms.md)（638）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Star Fox Assault v0.2.0：GameCube静态重编译到Windows，120fps与自由瞄准](cases/star-fox-assault-gcn-recomp-v020.md) — The Gaming Emporium转述bossman-CT大量用AI建立移植基础；项目发布记录确认120fps选项、自由镜头及实验机器人，未在此运行。 **[其他 AI 逆向 · 进行中]**
 - [Stud Wars：Claude辅助《乐高星球大战》GameCube反编译到Windows](cases/stud-wars-lego-star-wars-claude-gamecube-port.md) — dennis48326以非匹配反编译、Aurora和SDL3制作Windows移植；须自备美版GL5E4F，部分功能未移植，通关与高帧率可靠性未证。 **[其他 AI 逆向 · 进行中]**
 - [RecoPocket：Claude与MiniMax辅助NGPC静态重编译，116镜像只证明进入代码](cases/recopocket-ngpc-ai-static-recompilation-v010.md) — Chris Kincaid的Windows框架以文档和社区研究重建NGPC，明确归功Claude Sonnet 5.5与MiniMax-m3.1；116镜像启动和18项TCP测试不是全游戏、联机或真机一致性证明。 **[其他 AI 逆向 · 进行中]**
 - [Wave Race: Blue Storm原生重编译：Claude署名开发记录、VR与动感平台遥测](cases/wave-race-blue-storm-claude-gcn-static-recompilation.md) — Ethan Nicholas以gcn-recomp将GameCube水上竞速转成本机程序，文档支持PC、Quest 3与Vision Pro；Claude共同署名可见，但60fps限制与整游戏兼容未独立测试。 **[其他 AI 逆向 · 进行中]**
@@ -659,7 +660,7 @@
 - [Skyrim：Codex 调整瑟拉娜召唤外观并排查 Mod 故障](cases/skyrim-codex-serana-mod-report.md) — 旧作者报告Codex修复瑟拉娜与随从Mod；另一读者新提AI反编译后加入Morrowind式自定法术与悬浮，两人的引擎设想均未实现验证。 **[其他 AI 逆向 · 待验证]**
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
-- [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](cases/battlefield-frostbite-ai-open-idea.md) — 读者猜想有人可能正在用 AI 逆向 Battlefield 或 Frostbite，以做玩家想要的游戏；没有项目证据。 **[其他 AI 逆向 · 待验证]**
+- [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](cases/battlefield-frostbite-ai-open-idea.md) — Battlefield／Frostbite开放实现猜想新增AI反汇编、提升C++的建议；没有游戏版本、代码或执行证明。 **[其他 AI 逆向 · 待验证]**
 - [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — GTA6社区移植又有上万仓库下架与Windows11／RTX5070启动转述，后者仍卡着色器；无具名构建、通知或日志，不将这些传闻拼成可玩PC版证据。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
@@ -757,6 +758,8 @@
 
 ### 硬件与设备互通
 
+- [MSI Raider 16的Linux EC支持：因变砖风险放弃Agent修复的idea](cases/msi-raider16-ec-linux-agent-fix-declined-idea.md) — Jeffrey Sauer因Linux缺EC支持无法限充80%及切散热档，考虑让Agent修复但未敢冒险，转回Windows。 **[其他 AI 逆向 · 待验证]**
+- [Hexagon扫描转CAD：工业评论中的AI曲面重建更新](cases/hexagon-ai-scan-to-cad-secondary-report.md) — 中文评论称Hexagon更新逆向软件，以AI加速三维扫描到CAD；产品名、版本、误差与样本未给，不能并入QUICKSURFACE。 **[其他 AI 逆向 · 相关项目]**
 - [Codex改键盘固件：Son Luong的进行中补丁报告](cases/son-luong-codex-keyboard-firmware-patching.md) — Son Luong称Codex正在为自己的键盘打固件补丁；未给机型、改动内容或刷写测试，不认定已经成功运行。 **[其他 AI 逆向 · 待验证]**
 - [瓶盖大小的DJ唱盘：Fuse提出用Claude重做ESP32触觉划碟固件](cases/esp32-haptic-mini-dj-turntable-claude-rebuild-idea.md) — Fuse以现有迷你唱盘为参考，建议让Claude写ESP32电机位置、屏幕唱片及音频划碟联动；未证明被引用原机由AI制作。 **[其他 AI 逆向 · 待验证]**
 - [Colossus RTOS复活：Claude与Qwen辅助模拟ColdFire并补回遗失ROM](cases/colossus-rtos-mcf5307-claude-qwen-rom-reconstruction.md) — 长文转述Miron Vranjes用AI复活2008年课程RTOS，模拟MCF5307并从内核调用补ROM；浏览器故事生成与速度均未在此实测。 **[其他 AI 逆向 · 待验证]**
@@ -775,7 +778,7 @@
 - [syntec-plc-ladder：从新代二进制梯形图到AI可读的离线维护](cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md) — MCP把SYNTEC .lad转为拓扑和负载条件，再保留未改行原字节；文档列11公开样本及私有真机程序回归，CI成功不代表机床逻辑安全。 **[其他 AI 逆向 · 进行中]**
 - [BOOX Picco退货前清理：Moji让Claude找出并擦除NVS个人数据](cases/boox-picco-claude-nvs-return-reset.md) — Moji称解绑后邮箱仍在，Claude协助分析16MB闪存、将个人数据定位NVS，仅擦分区后回到语言页；不到5分钟与无其他副本均未独立确认。 **[其他 AI 逆向 · 待验证]**
 - [AOR DV10替代固件idea：F4TUG建议让Claude接手](cases/aor-dv10-claude-alternative-firmware-idea.md) — 面对DV10固件更新无新内容的抱怨，F4TUG说也许在等人用Claude做替代固件；只是具体设备idea，无协议、代码或真机成果。 **[其他 AI 逆向 · 待验证]**
-- [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw称正在逆向Oura Ring 4蓝牙、替换认证key并构建MCP，让Grok Bot读取自己的数据；没有完成证明或协议细节。 **[其他 AI 逆向 · 进行中]**
+- [Oura Ring 4到Grok：Paw研究蓝牙协议与个人数据MCP](cases/oura-ring4-bluetooth-grok-mcp-project.md) — Paw的Oura Ring 4蓝牙／Grok MCP项目新增二手摘要：固件2.7.0、AES-128认证与冲刺事件解码；AI做全部工作仍为转述，未独立核验。 **[其他 AI 逆向 · 进行中]**
 - [没有Trainium2真机：Pranav从AWS文档构建数字芯片作内核训练奖励](cases/trainium2-digital-chip-gpt-oss-kernel-rl-report.md) — Pranav称逆向AWS文档拟合Trainium2公开性能，再训练gpt-oss-20b生成内核，变快比例从2.3%到65%；未拿到实例，不能当真机跑分。 **[其他 AI 逆向 · 待验证]**
 - [OrbitScan Studio：从塑料件摄影测量到AI Mesh-to-CAD](cases/orbitscan-studio-iphone-ai-mesh-to-cad.md) — 作者因不满意手机LiDAR扫描而做48MP iPhone摄影测量、ArUco定标与AI网格转CAD；可打印扫描架仍WIP，尺寸精度未核。 **[其他 AI 逆向 · 进行中]**
 - [Gravity Linux M4 Alpha：LLM辅助GPU逆向与驱动重写的报告](cases/gravity-linux-m4-alpha-ai-gpu-driver-report.md) — 转述将M4/MacBook Neo的Linux Alpha归因工程与LLM辅助GPU研究，报告1080p艾尔登法环40—45fps；M5完成宣称不等于全机型实测。 **[其他 AI 逆向 · 进行中]**
@@ -1758,15 +1761,21 @@
 
 ### 应用与客户端
 
+- [Freefall的Windows分支：Chris Tabasco报告移植并增加专用界面](cases/freefall-windows-fork-dedicated-ui.md) — Chris称从Skydive逆向替代项目再做Windows版，并回复Walid确认fork与专用UI；未核仓库、AI分工或运行。 **[未确认使用 REA · 待验证]**
+- [Skydive指挥Claude Code仿做Apple Notes：50分钟的录像转述](cases/skydive-claude-apple-notes-50-minute-rebuild.md) — Mr. Next转述边做饭边让Skydive指挥Claude Code在50分钟仿做Apple Notes；没有功能覆盖或数据兼容证据。 **[其他 AI 逆向 · 待验证]**
+- [ShipArmor：Bobopig宣布防AI逆向与自动克隆的开源防护项目](cases/shiparmor-ai-reverse-engineering-defense.md) — Bobopig宣布ShipArmor用于防AI逆向、未授权Agent与自动克隆；仅有发布自述，没有防护原理或攻防验证。 **[未确认使用 REA · 相关项目]**
+- [PandaOS改名克隆仍回传报错：Devstratis的两份副本发现报告](cases/pandaos-renamed-clones-error-report-discovery.md) — PandaOS开发者称上周发现两个改名副本，因仍向原方发送错误报告而暴露；提REA背景不证明克隆者使用AI。 **[未确认使用 REA · 相关项目]**
+- [Max Kouzes称用REA开源Skydive：尚无实现细节的自述](cases/max-kouzes-rea-skydive-open-source-report.md) — Max Kouzes感谢REA使其能开源Skydive；无仓库、功能或测试，不推定为Freefall或完整原始源码恢复。 **[REA · 待验证]**
+- [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟研究Skydive并用Astra／Fable做Freefall；固定文档列macOS、分行执行和安全门，Live预览与OpenAI实时后端未实测边界仍在。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；固定文档的Live及实时API边界仍在，新评论补充全屏外发与可关闭确认的隐私风险。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
 - [Arcus／Lighter面板入侵：作者让AI从日志还原接口与策略滥用链](cases/arcus-lighter-ai-incident-log-reconstruction.md) — 作者称无密码对冲面板被控，AI读日志还原密钥探测和薄盘口交易；18轮、三小时多与17U损失是自述。 **[其他 AI 逆向 · 待验证]**
 - [Oneport：研究Claude Code harness与hooks，在Agent写仓库前检查](cases/oneport-claude-code-harness-prewrite-security.md) — Bitan称六个月研究hooks与流量做写入前安全层；AI是目标工作流，未说明模型辅助逆向或检测率。 **[其他 AI 逆向 · 进行中]**
-- [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](cases/antigravity-codex-logprogress-ssd-write-amplification.md) — 转述称Codex发现Antigravity按秒全量重写膨胀日志，造成大量磁盘写入；210TB与寿命下降20%缺少原始诊断记录，修复尚未核实。 **[其他 AI 逆向 · 待验证]**
+- [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](cases/antigravity-codex-logprogress-ssd-write-amplification.md) — Codex日志写放大诊断新增三版本对照转述：2.40.1约4KB，2.40.0及2.41.0约1028KB；原始记录未核，不认定永久损伤。 **[其他 AI 逆向 · 待验证]**
 - [随机Windows驱动函数注释：Elias让Claude配合zwordsql反编译的演示](cases/zwordsql-claude-random-windows-driver-annotation-demo.md) — Elias Bachaalany让Claude从Windows驱动目录挑随机系统驱动及中等函数，用zwordsql反编译并完整注释；附图未核，未给函数、版本或语义测试。 **[其他 AI 逆向 · 分析测试]**
 - [描述现象后反编译Windows DLL：Chunxi Zhang称Neon找到了一个bug](cases/chunxi-zhang-neon-windows-dll-bug-report.md) — Chunxi Zhang一手称Neon直接反编译Windows DLL找到bug，只需描述现象；DLL、故障、修复与安全影响均未说明。 **[其他 AI 逆向 · 待验证]**
 - [鹈鹕骑行宣传片到17秒HTML：许可之用6.3 Astra在手机上做参考重建测试](cases/xuk512520-astra-pelican-promo-html-reconstruction.md) — 许可之给6.3 Astra/max鹈鹕骑行、Chat/Work合流的详细分镜，要求自包含HTML与录制下载；自评动画音效好、渲染不足，没有源码或客观相似度。 **[其他 AI 逆向 · 分析测试]**
@@ -2284,7 +2293,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api v1.15.0：生图与Antigravity插件，额度翻倍与满血仍未核](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.15.0加入生图、参考图修图、Antigravity subagent插件与MCP App面板；未核源码、额度翻倍、模型身份或账号安全，保留相关项目状态。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.16.1：多模态生成与阅读，额度及满血说法未核](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.16.1新增视频、音乐、GIF生成及图／片／音频／PDF阅读；沿用七类入口，配额翻倍、满血及账号安全仍未证实。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**
@@ -3318,6 +3327,12 @@
 
 ### 算法与功能重建
 
+- [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
+- [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
+- [微信马赛克与Astra像素碰撞：缺少样本的隐私风险转述](cases/astra-wechat-mosaic-pixel-collision-report.md) — 中文帖称Astra写代码碰撞像素、几分钟还原微信马赛克；没有样本或准确率，不认定能普遍恢复隐去信息。 **[其他 AI 逆向 · 待验证]**
+- [Oyu_Noi的40秒动画作参考：大卫提出Midjourney到Kling重建路线](cases/oyu-noi-40second-animation-ai-reconstruction-idea.md) — 大卫从Oyu_Noi赛博朋克短片反推视觉、分镜和运动提示路线，明确多数是自己的推演，不是原作者已公开的完整流程。 **[其他 AI 逆向 · 待验证]**
+- [MrBeast／DOAC剪辑风格进Claude skills：Julien的参考重建与渲染账单](cases/creator-editing-style-claude-skills-agent37.md) — Julien称把喜爱创作者的切镜、音效、字幕与节奏转成Claude skills；agent37渲染0.000575美元是账单，e2b／Daytona对照是估算。 **[其他 AI 逆向 · 进行中]**
+- [SpaceCut从参考视频教Claude剪辑品味：Théo访谈的效率自述](cases/spacecut-reference-video-claude-editing-style.md) — 访谈介绍Théo的SpaceCut让Claude／Codex学参考视频风格；10至20分钟成片从一两天降到约两小时为本人说法，未对照复测。 **[其他 AI 逆向 · 进行中]**
 - [LLM-GoAsm：从编译后的Go汇编反推模型作者，组合分类报告64.32%](cases/llm-goasm-compiled-go-model-authorship-attribution.md) — Dubniczky等研究五类模型代码编译后的风格归因；摘要报告简化汇编上XGBoost加CodeT5达64.32%，不等于任意二进制作者识别。 **[其他 AI 逆向 · 分析测试]**
 - [《上岸这件小事》实拍转动画：檀奕的Astra参考重建路线](cases/astra-shangan-live-action-reference-animation-idea.md) — Astra视频教程以《上岸这件小事》提出实拍转动画；让Codex读取参考或先抽关键帧，再以程序重做，未提供逐帧对照。 **[其他 AI 逆向 · 待验证]**
 - [Parkour重做WWDC24跑酷镜头：cpp-3d-styles的Astra代码动画转述](cases/cpp-3d-styles-wwdc24-parkour-reference-rebuild.md) — 介绍者称Peter Gostev的Astra／审片工作流以纯C++和CPU重做WWDC24跑酷长镜头，未查看原片与重建对照。 **[其他 AI 逆向 · 待验证]**
@@ -3412,7 +3427,7 @@
 - [Ocean Facts示范：Claude从异常播放角度提选题，再存成有人工关卡的Skill](cases/ocean-facts-claude-vidiq-outlier-angle-content-workflow.md) — S1哥转述AI Master教程，以vidIQ找至少两视频重复的异常播放角度，再让Claude研究、分镜与拼片；Ocean Facts为虚构示范，无播放或收入成果。 **[其他 AI 逆向 · 待验证]**
 - [从竞品互动、差评与广告反推市场：一套Claude持续情报工作流idea](cases/claude-competitor-market-intelligence-workflow-idea.md) — 作者建议Traxy MCP接Claude筛互动意向，以差评提未满足需求、Meta广告拆hook与offer，再做渠道地图和持续监测；无具名客户或执行数据。 **[其他 AI 逆向 · 待验证]**
 - [迪士尼动画机制到大模型代码：多层相机与双骨骼反向动力学引出的idea](cases/disney-animation-multiplane-ik-ai-code-reconstruction-idea.md) — 读者转述一位女性用代码研究迪士尼动画，提多层相机与双骨骼反向动力学，进而设想大模型生成同级动画；未确认原项目用AI、目标影片或质量。 **[其他 AI 逆向 · 待验证]**
-- [公开PnL加帖文时间线：Grok检索、Claude关联推交易策略的idea](cases/grok-claude-public-pnl-posts-strategy-inference-idea.md) — 用户提出Grok搜公开帖子与回复，再让Claude结合PnL和同期信息反推交易策略；没有交易员、样本、恢复规则或测试，不认定可以复制收益。 **[其他 AI 逆向 · 待验证]**
+- [公开PnL加帖文时间线：Grok检索、Claude关联推交易策略的idea](cases/grok-claude-public-pnl-posts-strategy-inference-idea.md) — 公开PnL与帖文关联的idea新增凌晨4点扑克脸的ReAct尝试自述；没有恢复规则或回测，不认定能复制收益。 **[其他 AI 逆向 · 待验证]**
 - [ImageToPrompt：为Nano Banana与Gemini反推参考图长描述的工具转述](cases/imagetoprompt-nano-banana-gemini-reference-description.md) — 工具清单称ImageToPrompt内置Nano Banana/Gemini长句描述优化，把参考图转提示；未测试图像或查产品，不能视为恢复原始提示。 **[其他 AI 逆向 · 待验证]**
 - [ImagePrompt：多图批量反推与JSON结构化提示的工具转述](cases/imageprompt-batch-reference-json-reconstruction.md) — 清单称ImagePrompt支持多图批量反推并输出JSON；未给字段、样本或验证，不将结构化描述当作找回原工程。 **[其他 AI 逆向 · 待验证]**
 - [Picsart Image to Prompt：参考图细节提取与Nano Banana适配的未核介绍](cases/picsart-image-to-prompt-reference-detail-extraction.md) — 清单称Picsart Image to Prompt有双模式、可高精度提细节并适配Nano Banana；未命名两模式、给样本或测误差，精度仅为宣传。 **[其他 AI 逆向 · 待验证]**
@@ -3552,7 +3567,7 @@
 - [CoT-Factory：从历史Agent动作反向合成推理，而非找回闭源模型真实思维](cases/cot-factory-action-conditioned-reasoning-reconstruction.md) — 转述京东与清华从交互轨迹、目标动作合成思维链，用结构验证与Tree-SFT训练；Qwen3.5-4B的26.96%为研究报告数，不证明恢复了原模型内部推理。 **[其他 AI 逆向 · 分析测试]**
 - [Polymarket月度BTC目标：helicerat把期权价差反推写成Claude skill](cases/helicerat-polymarket-options-price-claude-skill.md) — helicerat称由钱包行为反推月度BTC目标的YES／NO与价差收敛策略，并做成Claude分析skill；310万美元收益、定价公式及任意钱包适用性未核。 **[其他 AI 逆向 · 待验证]**
 - [三种蔬菜改成一种：Everygen研究切菜产品视频后展示AI重做版](cases/everygen-vegetable-product-video-reference-remake.md) — Everygen称研究一条1400万浏览的切菜产品视频，再用自家工具重做并改变蔬菜数量；附对照媒体，但原片热度不是重做版效果。 **[其他 AI 逆向 · 待验证]**
-- [Gojiberry增长渠道：Composio分析后，Treg补充三月搜索峰值观察](cases/gojiberry-composio-ai-growth-channel-analysis.md) — Unscaled称Composio花0.15美元研究Reddit等渠道，新帖称Treg SEO找到三月流量峰值；收入为公司自报、流量为观察，不是因果实验。 **[其他 AI 逆向 · 待验证]**
+- [Gojiberry增长渠道：从Composio到Treg的内容漏斗与收入时间线](cases/gojiberry-composio-ai-growth-channel-analysis.md) — Composio渠道与Treg搜索观察新增Shann的内容漏斗分析；0.44美元为单次报告，收入与转化数字不证明因果。 **[其他 AI 逆向 · 待验证]**
 - [祖母的节日食谱：Kristine Froeba转述Claude重建配方出现严重错误](cases/claude-grandmother-holiday-recipe-reconstruction-failure.md) — 作者转述熟人用Claude反推祖母食谱，出现会令菜不能吃的错误与1950年不存在的食材；没有配方或实做记录，不把判断写成独立烹饪测试。 **[其他 AI 逆向 · 待验证]**
 - [Hussain的销售邮件：从自有高转化样本提炼1574词AI提示](cases/hussain-sales-email-1574-word-ai-prompt-report.md) — Hussain称将自己表现最好的邮件拆成1574词AI提示，帮助按同样原则写信；90%营收来自邮件不是此提示带来的已测提升。 **[其他 AI 逆向 · 待验证]**
 - [Bonereaper到Quant Drift Kelly：Gemini策略解释不等于复制收益](cases/bonereaper-polymarket-gemini-neon-strategy-secondary-study.md) — 新帖称把Bonereaper交易交Gemini 4 Neon后建Quant Drift Kelly终端，列卡尔曼、概率及1/4凯利公式；保留旧费用/返佣口径，147万美元不是复制终端的净收益。 **[其他 AI 逆向 · 待验证]**

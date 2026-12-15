@@ -2,15 +2,21 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Freefall的Windows分支：Chris Tabasco报告移植并增加专用界面](../cases/freefall-windows-fork-dedicated-ui.md) — Chris称从Skydive逆向替代项目再做Windows版，并回复Walid确认fork与专用UI；未核仓库、AI分工或运行。 **[未确认使用 REA · 待验证]**
+- [Skydive指挥Claude Code仿做Apple Notes：50分钟的录像转述](../cases/skydive-claude-apple-notes-50-minute-rebuild.md) — Mr. Next转述边做饭边让Skydive指挥Claude Code在50分钟仿做Apple Notes；没有功能覆盖或数据兼容证据。 **[其他 AI 逆向 · 待验证]**
+- [ShipArmor：Bobopig宣布防AI逆向与自动克隆的开源防护项目](../cases/shiparmor-ai-reverse-engineering-defense.md) — Bobopig宣布ShipArmor用于防AI逆向、未授权Agent与自动克隆；仅有发布自述，没有防护原理或攻防验证。 **[未确认使用 REA · 相关项目]**
+- [PandaOS改名克隆仍回传报错：Devstratis的两份副本发现报告](../cases/pandaos-renamed-clones-error-report-discovery.md) — PandaOS开发者称上周发现两个改名副本，因仍向原方发送错误报告而暴露；提REA背景不证明克隆者使用AI。 **[未确认使用 REA · 相关项目]**
+- [Max Kouzes称用REA开源Skydive：尚无实现细节的自述](../cases/max-kouzes-rea-skydive-open-source-report.md) — Max Kouzes感谢REA使其能开源Skydive；无仓库、功能或测试，不推定为Freefall或完整原始源码恢复。 **[REA · 待验证]**
+- [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](../cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](../cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](../cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟研究Skydive并用Astra／Fable做Freefall；固定文档列macOS、分行执行和安全门，Live预览与OpenAI实时后端未实测边界仍在。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；固定文档的Live及实时API边界仍在，新评论补充全屏外发与可关闭确认的隐私风险。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
 - [Arcus／Lighter面板入侵：作者让AI从日志还原接口与策略滥用链](../cases/arcus-lighter-ai-incident-log-reconstruction.md) — 作者称无密码对冲面板被控，AI读日志还原密钥探测和薄盘口交易；18轮、三小时多与17U损失是自述。 **[其他 AI 逆向 · 待验证]**
 - [Oneport：研究Claude Code harness与hooks，在Agent写仓库前检查](../cases/oneport-claude-code-harness-prewrite-security.md) — Bitan称六个月研究hooks与流量做写入前安全层；AI是目标工作流，未说明模型辅助逆向或检测率。 **[其他 AI 逆向 · 进行中]**
-- [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](../cases/antigravity-codex-logprogress-ssd-write-amplification.md) — 转述称Codex发现Antigravity按秒全量重写膨胀日志，造成大量磁盘写入；210TB与寿命下降20%缺少原始诊断记录，修复尚未核实。 **[其他 AI 逆向 · 待验证]**
+- [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](../cases/antigravity-codex-logprogress-ssd-write-amplification.md) — Codex日志写放大诊断新增三版本对照转述：2.40.1约4KB，2.40.0及2.41.0约1028KB；原始记录未核，不认定永久损伤。 **[其他 AI 逆向 · 待验证]**
 - [随机Windows驱动函数注释：Elias让Claude配合zwordsql反编译的演示](../cases/zwordsql-claude-random-windows-driver-annotation-demo.md) — Elias Bachaalany让Claude从Windows驱动目录挑随机系统驱动及中等函数，用zwordsql反编译并完整注释；附图未核，未给函数、版本或语义测试。 **[其他 AI 逆向 · 分析测试]**
 - [描述现象后反编译Windows DLL：Chunxi Zhang称Neon找到了一个bug](../cases/chunxi-zhang-neon-windows-dll-bug-report.md) — Chunxi Zhang一手称Neon直接反编译Windows DLL找到bug，只需描述现象；DLL、故障、修复与安全影响均未说明。 **[其他 AI 逆向 · 待验证]**
 - [鹈鹕骑行宣传片到17秒HTML：许可之用6.3 Astra在手机上做参考重建测试](../cases/xuk512520-astra-pelican-promo-html-reconstruction.md) — 许可之给6.3 Astra/max鹈鹕骑行、Chat/Work合流的详细分镜，要求自包含HTML与录制下载；自评动画音效好、渲染不足，没有源码或客观相似度。 **[其他 AI 逆向 · 分析测试]**
@@ -528,7 +534,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](../cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](../cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](../cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api v1.15.0：生图与Antigravity插件，额度翻倍与满血仍未核](../cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.15.0加入生图、参考图修图、Antigravity subagent插件与MCP App面板；未核源码、额度翻倍、模型身份或账号安全，保留相关项目状态。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.16.1：多模态生成与阅读，额度及满血说法未核](../cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.16.1新增视频、音乐、GIF生成及图／片／音频／PDF阅读；沿用七类入口，配额翻倍、满血及账号安全仍未证实。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](../cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](../cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](../cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**
