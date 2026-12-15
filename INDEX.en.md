@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3872 entries**, organized by use case, without a Top-N or popularity threshold.
+**3881 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (721)
-- [Hardware and interoperability](categories/en/hardware.md) (987)
-- [Applications and clients](categories/en/apps.md) (1542)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (622)
+- [Games and preservation](categories/en/games.md) (724)
+- [Hardware and interoperability](categories/en/hardware.md) (989)
+- [Applications and clients](categories/en/apps.md) (1545)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (623)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [SNES Donkey Kong Country decompilation: Luke Chase's unpublished AI project](cases/en/metalfox-donkey-kong-country-snes-ai-decompilation.md) — Luke Chase lists SNES Donkey Kong Country decompilation in a discussion of things built with AI. No completion rate, code, port or byte matching is reported. **[Other AI-assisted work · In progress]**
+- [YO3 Revival: a Rust server reconstructed from the original client, with reported Claude-tagged commits](cases/en/yo3-revival-rust-claude-private-server.md) — Yuanchaoniann describes a Yu-Gi-Oh! Online 3 server and launcher, Rust reconstruction and EDOPro duels, saying 196 of the last 200 commits credit Claude Opus. No repository or execution was checked. **[Other AI-assisted work · Needs verification]**
+- [An Outer Wilds level: a report of Astra stalling after two hours over internal review filenames](cases/en/theo-outer-wilds-astra-level-agent-stall-report.md) — Marvin Tang relays Theo's Astra level task, reportedly halted by a question about two internal MP4 names. Different games also allegedly received bellwether levels; no sessions or playable output were checked. **[Other AI-assisted work · Needs verification]**
 - [Shadowrun Enhanced: Korbeyn's AI-assisted reversing and browser reconstruction of the SNES cyberpunk RPG](cases/en/shadowrun-enhanced-korbeyn-ai-javascript-browser-reimplementation.md) — The Gaming Emporium describes Stefan Kubsch's non-matching disassembly and JavaScript reimplementation, crediting AI research/coding and claiming a playable campaign. Touch controls are absent; code and execution are unchecked. **[Other AI-assisted work · In progress]**
 - [Endless Wars: Pelikast directs Claude agents to rebuild three Advance Wars games in TypeScript](cases/en/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium introduces Endless Wars v0.1 Beta, crediting community decompilation and Claude-written code, with 655 maps and over 800 tests. Source and execution are unchecked; Safari/iPhone support is largely untested. **[Other AI-assisted work · In progress]**
 - [Caesar II HD: a reverse-engineering-based rendering remaster with Tripo AI building art aligned to original sprites](cases/en/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma's Caesar II HD v1.3-alpha reportedly preserves gameplay with patches and a custom renderer, using Tripo AI for building art. This is not evidence of AI decompilation; the battle interface remains incompletely tested. **[Other AI-assisted work · Related project]**
@@ -752,6 +755,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Amazon Blink cameras and sync modules: Danny Hallwood's LLM reversing idea to avoid monthly fees](cases/en/danny-hallwood-blink-camera-sync-llm-idea.md) — Danny Hallwood asks whether anyone has used LLMs to study Blink cameras and sync modules, seeking image access and detection without monthly fees. No implementation, protocol or test is supplied. **[Other AI-assisted work · Needs verification]**
+- [His father's printer firmware: Ben says Claude helped repair it instead of replacing the printer](cases/en/benstreeet-claude-dad-printer-firmware-repair.md) — Ben says Claude fixed his father's printer firmware and avoided a replacement. Brand, failure, repair method and depth of reversing are unspecified. **[Other AI-assisted work · Needs verification]**
 - [A DMR firmware repair idea: KF suggests LLM .bin patching and hardware-free QEMU checks](cases/en/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — In a DMR frame-reassembly discussion, KF suggests LLM binary patching and QEMU validation. No model, exact device, patch or emulator log is supplied; a working fix is not established. **[Other AI-assisted work · Needs verification]**
 - [Cherry MX 8.3 on Mac: Codex diagnoses a silent Fn key and maps right Ctrl to Apple's function key](cases/en/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang says Codex found Fn was handled only inside keyboard firmware, then used right Ctrl and Karabiner to emulate Apple's Fn. This keeps the mechanical keyboard without flashing firmware or making the original Fn emit an independent event. **[Other AI-assisted work · Needs verification]**
 - [MTT S80 Linux driver: an author reports AI-assisted decompilation to get Steam and a few games running](cases/en/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i says AI helped decompile an MTT S80 Linux driver after updates stopped, fixing bugs so Steam and a few games could run. No versions, patches or test logs are provided. **[Other AI-assisted work · Needs verification]**
@@ -1742,6 +1747,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Study Skydive with REA, then integrate its behaviors into Siri: gun's proposal to Apple](cases/en/gun-skydive-rea-siri-behavior-integration-idea.md) — gun suggests that Apple study Skydive with REA and add its agent behaviors to Siri. This is a named feature-transfer idea, not interface research or an implementation. **[REA · Needs verification]**
+- [Guanabara Bay currents: Aaron Becker reuses Navy desktop data with agent-assisted Rust rendering](cases/en/brazilian-navy-desktop-data-agent-webgpu-rendering.md) — Aaron Becker says data comes from a reverse-engineered Brazilian Navy desktop app, with Python preparation, Rust/WebGPU rendering and substantial agent-written code. AI performing the original reversing is not established. **[Other AI-assisted work · Needs verification]**
+- [A Final Cut Pro clone inside Blender 5.3: Luke Chase corrects the initial Logic Pro name](cases/en/metalfox-final-cut-pro-blender53-ai-clone.md) — In a discussion of private AI projects, Luke Chase lists an editor clone inside Blender 5.3, then corrects its target to Final Cut Pro rather than Logic Pro. No code or feature comparison is supplied. **[Other AI-assisted work · In progress]**
 - [OpenSky: REA studies Codex Computer Use interfaces for a Mac control layer that yields the keyboard](cases/en/opensky-rea-codex-computer-use-mac-mcp.md) — Ihusan Adam credits REA research and Astra with OpenSky. Pinned docs describe local MCP, background Chrome and serialized physical input, not recovery of all native internals or compatibility with every app. **[REA · In progress]**
 - [A personal local Photoshop alternative: Adan asks Codex and Claude Code to fill feature gaps](cases/en/local-photoshop-alternative-codex-claude-feature-rebuild.md) — Adan Avelar Islas says he is building a local image editor, asking Codex and Claude Code for improvements. It reportedly serves his personal needs without continued Adobe payments, not recovered source or full equivalence. **[Other AI-assisted work · In progress]**
 - [EXA: Aymeric Rabot's REA-inspired SDK and agent skills for moving data between apps](cases/en/exa-aymeric-rabot-agent-skills-app-data-portability.md) — Aymeric Rabot reports an open-source TypeScript SDK and agent skills addressing difficult app-to-app migration. No connectors, comparisons or migration logs are supplied; reversing a particular service is not established. **[REA use unconfirmed · Related project]**
@@ -3287,6 +3295,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Theo's ts-rust compiler: a report of an Opus rewrite followed by eleven ineffective Astra optimization days](cases/en/theo-ts-rust-opus-astra-optimization-failure-report.md) — Marvin Tang relays Theo's Rust TypeScript rewrite: Opus reportedly got it working in under two weeks for about $20,000, while Astra's size focus made it 56% slower and later speed work stalled. Logs and benchmarks are unchecked. **[Other AI-assisted work · Needs verification]**
 - [Three hexagonal mechanical cores from a reference image: sundyme's editable Blender reconstruction idea](cases/en/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme shares a prompt to break a 2048×8192 reference into components and rebuild it in Blender/Cycles, with gray-model overlays, real coils and oblique checks. No project or rendered result was verified. **[Other AI-assisted work · Needs verification]**
 - [obfuscator-samples: Samuel Tulach's source, clean and protected builds for LLM deobfuscation comparisons](cases/en/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY recommends a Windows deobfuscation dataset. Pinned README confirms paired x86_64 source and protected builds, not LLM success rates, scores or independent reproduction. Samples were not downloaded. **[Other AI-assisted work · Related project]**
 - [Reconstructing an MEV strategy from a transaction hash: waynesun reports two small wins with Mythos](cases/en/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun traces a flash-loan profit post to a transaction hash and uses AI to infer the strategy. After two weeks, two small positive trades are reported; 100u/day is a goal, not audited net income. **[Other AI-assisted work · Needs verification]**

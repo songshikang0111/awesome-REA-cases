@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Amazon Blink摄像头与同步模块：Danny Hallwood提出LLM逆向免月费idea](../cases/danny-hallwood-blink-camera-sync-llm-idea.md) — Danny Hallwood问有没有人用LLM研究Blink摄像头和同步模块，希望查看图像及检测不必按月付费；无实现、协议或测试。 **[其他 AI 逆向 · 待验证]**
+- [父亲的打印机固件：Ben称Claude帮忙修好，不用买新机](../cases/benstreeet-claude-dad-printer-firmware-repair.md) — Ben一手称用Claude修好父亲的打印机固件，避免换机；品牌、故障、修复方式和逆向深度均未说明。 **[其他 AI 逆向 · 待验证]**
 - [DMR固件修补idea：KF建议让LLM改.bin，再用QEMU无硬件验证](../cases/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — KF在DMR帧重组漏洞讨论中建议LLM给固件二进制打补丁并在QEMU验证；没有提供模型、设备型号、补丁或模拟日志，不是已确认修复。 **[其他 AI 逆向 · 待验证]**
 - [Cherry MX 8.3接Mac：Codex检测Fn不上报，以右Ctrl模拟苹果功能键](../cases/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang报告Codex检测键盘信号后发现Fn只在固件内处理，用右Ctrl与Karabiner模拟苹果Fn；保留机械键盘，未刷固件，也非恢复原Fn独立上报。 **[其他 AI 逆向 · 待验证]**
 - [MTT S80的Linux驱动：作者称用AI反编译修错，让Steam与少量游戏启动](../cases/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i称因MTT S80 Linux驱动停止更新而借AI反编译修bug，已让此前无法启动的Steam和几款游戏运行；未给版本、补丁或测试日志。 **[其他 AI 逆向 · 待验证]**

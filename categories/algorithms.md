@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Theo的ts-rust编译器：二手报告Opus重写跑通，Astra优化11天无效且变慢](../cases/theo-ts-rust-opus-astra-optimization-failure-report.md) — Marvin Tang转述Theo以Rust重写TypeScript，称Opus不到两周约2万美元跑通，Astra追体积反慢56%，改追速度后仍无进展；未核原始日志或基准。 **[其他 AI 逆向 · 待验证]**
 - [三六边形机械核心参考图到Blender：sundyme的可编辑三维重建idea](../cases/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme分享将2048×8192参考图拆成机械组件、以Blender与Cycles重建的提示词；要求灰模叠加、真实线圈和斜视验证，没有已核工程或渲染结果。 **[其他 AI 逆向 · 待验证]**
 - [obfuscator-samples：Samuel Tulach以源码、干净版和保护版支持LLM反混淆对照](../cases/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY推荐Windows反混淆数据集；固定README确认x86_64源码与多种保护版配对，但没有LLM成功率、评分或独立复现，不下载样本。 **[其他 AI 逆向 · 相关项目]**
 - [从交易哈希反推MEV策略：waynesun称Mythos辅助跑出两笔小额收益](../cases/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun从他人闪电贷收益帖追到tx hash，以AI反推策略；两周后称出现两笔零点几美元正收益，100u/日是目标，净收益与策略未核。 **[其他 AI 逆向 · 待验证]**

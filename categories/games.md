@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [SNES Donkey Kong Country反编译：Luke Chase列出的未公开AI项目](../cases/metalfox-donkey-kong-country-snes-ai-decompilation.md) — Luke Chase在用AI做过什么的讨论中列出SNES Donkey Kong Country反编译；未报告完成度、源码、移植或字节匹配。 **[其他 AI 逆向 · 进行中]**
+- [YO3 Revival：逆向原客户端的Rust私服，转述称近200次提交多有Claude署名](../cases/yo3-revival-rust-claude-private-server.md) — Yuanchaoniann介绍Yu-Gi-Oh! Online 3私服与启动器，称以Rust重建服务器、EDOPro跑对战，最近200提交196有Claude Opus署名；未读仓库或运行。 **[其他 AI 逆向 · 待验证]**
+- [Outer Wilds新关卡：二手报告Astra两小时后因内部审核文件问题停工](../cases/theo-outer-wilds-astra-level-agent-stall-report.md) — Marvin Tang转述Theo让Astra做Outer Wilds关卡，称模型因两个内部MP4名向人提问而停住；另报不同游戏关卡同名bellwether，未核会话或成品。 **[其他 AI 逆向 · 待验证]**
 - [Shadowrun Enhanced：Korbeyn以AI辅助逆向，将SNES赛博朋克RPG重建到浏览器](../cases/shadowrun-enhanced-korbeyn-ai-javascript-browser-reimplementation.md) — The Gaming Emporium介绍Stefan Kubsch的非匹配反汇编与JavaScript重实现，称AI辅助研究和编程、全战役可玩；无触屏支持，未核代码或运行。 **[其他 AI 逆向 · 进行中]**
 - [Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars](../cases/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。 **[其他 AI 逆向 · 进行中]**
 - [Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵](../cases/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。 **[其他 AI 逆向 · 相关项目]**

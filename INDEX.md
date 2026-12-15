@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3872 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3881 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（721）
-- [硬件与设备互通](categories/hardware.md)（987）
-- [应用与客户端](categories/apps.md)（1542）
-- [算法与功能重建](categories/algorithms.md)（622）
+- [游戏与游戏保存](categories/games.md)（724）
+- [硬件与设备互通](categories/hardware.md)（989）
+- [应用与客户端](categories/apps.md)（1545）
+- [算法与功能重建](categories/algorithms.md)（623）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [SNES Donkey Kong Country反编译：Luke Chase列出的未公开AI项目](cases/metalfox-donkey-kong-country-snes-ai-decompilation.md) — Luke Chase在用AI做过什么的讨论中列出SNES Donkey Kong Country反编译；未报告完成度、源码、移植或字节匹配。 **[其他 AI 逆向 · 进行中]**
+- [YO3 Revival：逆向原客户端的Rust私服，转述称近200次提交多有Claude署名](cases/yo3-revival-rust-claude-private-server.md) — Yuanchaoniann介绍Yu-Gi-Oh! Online 3私服与启动器，称以Rust重建服务器、EDOPro跑对战，最近200提交196有Claude Opus署名；未读仓库或运行。 **[其他 AI 逆向 · 待验证]**
+- [Outer Wilds新关卡：二手报告Astra两小时后因内部审核文件问题停工](cases/theo-outer-wilds-astra-level-agent-stall-report.md) — Marvin Tang转述Theo让Astra做Outer Wilds关卡，称模型因两个内部MP4名向人提问而停住；另报不同游戏关卡同名bellwether，未核会话或成品。 **[其他 AI 逆向 · 待验证]**
 - [Shadowrun Enhanced：Korbeyn以AI辅助逆向，将SNES赛博朋克RPG重建到浏览器](cases/shadowrun-enhanced-korbeyn-ai-javascript-browser-reimplementation.md) — The Gaming Emporium介绍Stefan Kubsch的非匹配反汇编与JavaScript重实现，称AI辅助研究和编程、全战役可玩；无触屏支持，未核代码或运行。 **[其他 AI 逆向 · 进行中]**
 - [Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars](cases/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。 **[其他 AI 逆向 · 进行中]**
 - [Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵](cases/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。 **[其他 AI 逆向 · 相关项目]**
@@ -750,6 +753,8 @@
 
 ### 硬件与设备互通
 
+- [Amazon Blink摄像头与同步模块：Danny Hallwood提出LLM逆向免月费idea](cases/danny-hallwood-blink-camera-sync-llm-idea.md) — Danny Hallwood问有没有人用LLM研究Blink摄像头和同步模块，希望查看图像及检测不必按月付费；无实现、协议或测试。 **[其他 AI 逆向 · 待验证]**
+- [父亲的打印机固件：Ben称Claude帮忙修好，不用买新机](cases/benstreeet-claude-dad-printer-firmware-repair.md) — Ben一手称用Claude修好父亲的打印机固件，避免换机；品牌、故障、修复方式和逆向深度均未说明。 **[其他 AI 逆向 · 待验证]**
 - [DMR固件修补idea：KF建议让LLM改.bin，再用QEMU无硬件验证](cases/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — KF在DMR帧重组漏洞讨论中建议LLM给固件二进制打补丁并在QEMU验证；没有提供模型、设备型号、补丁或模拟日志，不是已确认修复。 **[其他 AI 逆向 · 待验证]**
 - [Cherry MX 8.3接Mac：Codex检测Fn不上报，以右Ctrl模拟苹果功能键](cases/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang报告Codex检测键盘信号后发现Fn只在固件内处理，用右Ctrl与Karabiner模拟苹果Fn；保留机械键盘，未刷固件，也非恢复原Fn独立上报。 **[其他 AI 逆向 · 待验证]**
 - [MTT S80的Linux驱动：作者称用AI反编译修错，让Steam与少量游戏启动](cases/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i称因MTT S80 Linux驱动停止更新而借AI反编译修bug，已让此前无法启动的Steam和几款游戏运行；未给版本、补丁或测试日志。 **[其他 AI 逆向 · 待验证]**
@@ -1740,6 +1745,9 @@
 
 ### 应用与客户端
 
+- [REA研究Skydive再接入Siri：gun向Apple提出的Agent行为重建idea](cases/gun-skydive-rea-siri-behavior-integration-idea.md) — gun建议Apple以REA研究Skydive并把Agent行为加入Siri；只是具名功能迁移想法，未提供接口研究或实现。 **[REA · 待验证]**
+- [瓜纳巴拉湾潮流可视化：Aaron Becker从海军桌面应用取数据，Agent辅助Rust渲染](cases/brazilian-navy-desktop-data-agent-webgpu-rendering.md) — Aaron Becker称数据来自逆向的巴西海军桌面应用，Python预处理、Rust/WebGPU渲染并使用大量Agent代码；未确认AI承担原应用逆向。 **[其他 AI 逆向 · 待验证]**
+- [Blender 5.3内的Final Cut Pro克隆：Luke Chase纠正了原帖的Logic Pro名称](cases/metalfox-final-cut-pro-blender53-ai-clone.md) — Luke Chase在AI私下项目讨论中列出Blender 5.3内的编辑器克隆，随后纠正是Final Cut Pro而非Logic Pro；没有源码或功能对照。 **[其他 AI 逆向 · 进行中]**
 - [OpenSky：REA研究Codex Computer Use接口，再做不抢键盘的Mac控制层](cases/opensky-rea-codex-computer-use-mac-mcp.md) — Ihusan Adam称用REA研究Codex Computer Use、Astra构建OpenSky；固定文档说明本地MCP、后台Chrome与串行物理输入，不是恢复全部原生实现或全应用兼容。 **[REA · 进行中]**
 - [自己的本地Photoshop替代应用：Adan让Codex与Claude Code补功能](cases/local-photoshop-alternative-codex-claude-feature-rebuild.md) — Adan Avelar Islas自述正在做本地图像编辑应用，向Codex和Claude Code询问改进以补齐功能，个人使用已可减少Adobe依赖；未证明原版源码恢复或功能等价。 **[其他 AI 逆向 · 进行中]**
 - [EXA：Aymeric Rabot做受REA启发的应用间数据迁移SDK与Agent技能](cases/exa-aymeric-rabot-agent-skills-app-data-portability.md) — Aymeric Rabot自述开源TypeScript SDK加Agent skills，让数据在应用之间迁移，回应平台迁出困难；未给连接器、对照或真实迁移记录，不等于已逆向特定服务。 **[未确认使用 REA · 相关项目]**
@@ -3285,6 +3293,7 @@
 
 ### 算法与功能重建
 
+- [Theo的ts-rust编译器：二手报告Opus重写跑通，Astra优化11天无效且变慢](cases/theo-ts-rust-opus-astra-optimization-failure-report.md) — Marvin Tang转述Theo以Rust重写TypeScript，称Opus不到两周约2万美元跑通，Astra追体积反慢56%，改追速度后仍无进展；未核原始日志或基准。 **[其他 AI 逆向 · 待验证]**
 - [三六边形机械核心参考图到Blender：sundyme的可编辑三维重建idea](cases/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme分享将2048×8192参考图拆成机械组件、以Blender与Cycles重建的提示词；要求灰模叠加、真实线圈和斜视验证，没有已核工程或渲染结果。 **[其他 AI 逆向 · 待验证]**
 - [obfuscator-samples：Samuel Tulach以源码、干净版和保护版支持LLM反混淆对照](cases/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY推荐Windows反混淆数据集；固定README确认x86_64源码与多种保护版配对，但没有LLM成功率、评分或独立复现，不下载样本。 **[其他 AI 逆向 · 相关项目]**
 - [从交易哈希反推MEV策略：waynesun称Mythos辅助跑出两笔小额收益](cases/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun从他人闪电贷收益帖追到tx hash，以AI反推策略；两周后称出现两笔零点几美元正收益，100u/日是目标，净收益与策略未核。 **[其他 AI 逆向 · 待验证]**
