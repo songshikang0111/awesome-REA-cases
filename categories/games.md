@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Shadowrun Enhanced：Korbeyn以AI辅助逆向，将SNES赛博朋克RPG重建到浏览器](../cases/shadowrun-enhanced-korbeyn-ai-javascript-browser-reimplementation.md) — The Gaming Emporium介绍Stefan Kubsch的非匹配反汇编与JavaScript重实现，称AI辅助研究和编程、全战役可玩；无触屏支持，未核代码或运行。 **[其他 AI 逆向 · 进行中]**
 - [Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars](../cases/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。 **[其他 AI 逆向 · 进行中]**
 - [Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵](../cases/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。 **[其他 AI 逆向 · 相关项目]**
 - [Super Mario 64 DS移植v1.2：Claude辅助底层反编译，Tango报告32人联机](../cases/sm64ds-tango-v12-claude-decompilation-pc-port.md) — Tango及社区PC移植据介绍建立在字节匹配C/C++反编译上，底层使用Claude Code；v1.2报告32人联机与18人房间约30到111FPS，非本合集实测。 **[其他 AI 逆向 · 进行中]**

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [DMR固件修补idea：KF建议让LLM改.bin，再用QEMU无硬件验证](../cases/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — KF在DMR帧重组漏洞讨论中建议LLM给固件二进制打补丁并在QEMU验证；没有提供模型、设备型号、补丁或模拟日志，不是已确认修复。 **[其他 AI 逆向 · 待验证]**
 - [Cherry MX 8.3接Mac：Codex检测Fn不上报，以右Ctrl模拟苹果功能键](../cases/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang报告Codex检测键盘信号后发现Fn只在固件内处理，用右Ctrl与Karabiner模拟苹果Fn；保留机械键盘，未刷固件，也非恢复原Fn独立上报。 **[其他 AI 逆向 · 待验证]**
 - [MTT S80的Linux驱动：作者称用AI反编译修错，让Steam与少量游戏启动](../cases/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i称因MTT S80 Linux驱动停止更新而借AI反编译修bug，已让此前无法启动的Steam和几款游戏运行；未给版本、补丁或测试日志。 **[其他 AI 逆向 · 待验证]**
 - [拆成品后和AI对照：Material-to-Product Engine提出材料逆向课堂idea](../cases/material-to-product-engine-classroom-disassembly-idea.md) — @mp_engine建议学生拆解实物、手工识材，再用AI扫描对照与CAD输出做受约束重设计；是教学方案，不是已验证的材料识别、CAD精度或课堂成果。 **[其他 AI 逆向 · 待验证]**

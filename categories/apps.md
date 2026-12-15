@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [OpenSky：REA研究Codex Computer Use接口，再做不抢键盘的Mac控制层](../cases/opensky-rea-codex-computer-use-mac-mcp.md) — Ihusan Adam称用REA研究Codex Computer Use、Astra构建OpenSky；固定文档说明本地MCP、后台Chrome与串行物理输入，不是恢复全部原生实现或全应用兼容。 **[REA · 进行中]**
+- [自己的本地Photoshop替代应用：Adan让Codex与Claude Code补功能](../cases/local-photoshop-alternative-codex-claude-feature-rebuild.md) — Adan Avelar Islas自述正在做本地图像编辑应用，向Codex和Claude Code询问改进以补齐功能，个人使用已可减少Adobe依赖；未证明原版源码恢复或功能等价。 **[其他 AI 逆向 · 进行中]**
+- [EXA：Aymeric Rabot做受REA启发的应用间数据迁移SDK与Agent技能](../cases/exa-aymeric-rabot-agent-skills-app-data-portability.md) — Aymeric Rabot自述开源TypeScript SDK加Agent skills，让数据在应用之间迁移，回应平台迁出困难；未给连接器、对照或真实迁移记录，不等于已逆向特定服务。 **[未确认使用 REA · 相关项目]**
+- [从Instinct与bot到云原生助手：Ayush Dutta的沙箱与无头浏览器重建项目](../cases/ayush-dutta-cloud-native-instinct-bot-harness-rebuild.md) — Ayush Dutta称手动研究Instinct与bot后试建开源AI harness，以Google Cloud、沙箱与无头浏览器让手机发起远程工作；报告迁移、限流与高成本，不证明恢复产品内部架构。 **[未确认使用 REA · 进行中]**
 - [Hydra TV内部架构：Gabriel Alzate用REA研究模块、调用图与流媒体假说](../cases/gabriel-alzate-rea-hydra-tv-architecture-study.md) — Gabriel Alzate称用REA理解Hydra TV的APK模块与服务结构，推测Yandex广播与用户P2P节点；没有流量、代码或服务端验证，不将付费绕过转述当已实现成果。 **[REA · 待验证]**
 - [tsumugi-v2与DSH研究环境：部分反汇编交LLM，动态与内存分析主要靠人工](../cases/lvz3s-tsumugi-dsh-radare2-ida-hybrid-analysis.md) — @lvz3s描述微调Kimi的tsumugi-v2、DSH、自建skills与radare2/IDA环境，强调LLM只分担部分拆解；未给具体目标或反作弊验证。 **[其他 AI 逆向 · 相关项目]**
 - [猫照替换参考片主角：Leaf用Codex拆镜头，再让HappyWan保留节拍与动作](../cases/leaf-codex-happywan-pet-reference-video-reconstruction.md) — Leaf Yeah!称把原片与猫照给Codex/GPT-6.3，经听拍拆镜、双角度定妆照与HappyWan编辑得到复刻；附四步提示词，未独立逐帧检查。 **[其他 AI 逆向 · 待验证]**

@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3864 entries**, organized by use case, without a Top-N or popularity threshold.
+**3872 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (720)
-- [Hardware and interoperability](categories/en/hardware.md) (986)
-- [Applications and clients](categories/en/apps.md) (1538)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (620)
+- [Games and preservation](categories/en/games.md) (721)
+- [Hardware and interoperability](categories/en/hardware.md) (987)
+- [Applications and clients](categories/en/apps.md) (1542)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (622)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Shadowrun Enhanced: Korbeyn's AI-assisted reversing and browser reconstruction of the SNES cyberpunk RPG](cases/en/shadowrun-enhanced-korbeyn-ai-javascript-browser-reimplementation.md) — The Gaming Emporium describes Stefan Kubsch's non-matching disassembly and JavaScript reimplementation, crediting AI research/coding and claiming a playable campaign. Touch controls are absent; code and execution are unchecked. **[Other AI-assisted work · In progress]**
 - [Endless Wars: Pelikast directs Claude agents to rebuild three Advance Wars games in TypeScript](cases/en/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium introduces Endless Wars v0.1 Beta, crediting community decompilation and Claude-written code, with 655 maps and over 800 tests. Source and execution are unchecked; Safari/iPhone support is largely untested. **[Other AI-assisted work · In progress]**
 - [Caesar II HD: a reverse-engineering-based rendering remaster with Tripo AI building art aligned to original sprites](cases/en/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma's Caesar II HD v1.3-alpha reportedly preserves gameplay with patches and a custom renderer, using Tripo AI for building art. This is not evidence of AI decompilation; the battle interface remains incompletely tested. **[Other AI-assisted work · Related project]**
 - [Super Mario 64 DS PC port v1.2: Claude-assisted base decompilation and Tango's reported 32-player co-op](cases/en/sm64ds-tango-v12-claude-decompilation-pc-port.md) — Tango's community PC port reportedly builds on byte-matching C/C++ decompilation assisted by Claude Code. v1.2 claims 32-player co-op and about 30 to 111 FPS in an 18-player room, not measured here. **[Other AI-assisted work · In progress]**
@@ -751,6 +752,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [A DMR firmware repair idea: KF suggests LLM .bin patching and hardware-free QEMU checks](cases/en/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — In a DMR frame-reassembly discussion, KF suggests LLM binary patching and QEMU validation. No model, exact device, patch or emulator log is supplied; a working fix is not established. **[Other AI-assisted work · Needs verification]**
 - [Cherry MX 8.3 on Mac: Codex diagnoses a silent Fn key and maps right Ctrl to Apple's function key](cases/en/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang says Codex found Fn was handled only inside keyboard firmware, then used right Ctrl and Karabiner to emulate Apple's Fn. This keeps the mechanical keyboard without flashing firmware or making the original Fn emit an independent event. **[Other AI-assisted work · Needs verification]**
 - [MTT S80 Linux driver: an author reports AI-assisted decompilation to get Steam and a few games running](cases/en/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i says AI helped decompile an MTT S80 Linux driver after updates stopped, fixing bugs so Steam and a few games could run. No versions, patches or test logs are provided. **[Other AI-assisted work · Needs verification]**
 - [Disassemble a product, then challenge AI: a Material-to-Product Engine classroom reverse-engineering idea](cases/en/material-to-product-engine-classroom-disassembly-idea.md) — @mp_engine proposes disassembling objects, identifying materials by hand, comparing AI scans and using CAD outputs for constrained redesign. A teaching proposal, not validated material recognition, CAD accuracy or classroom results. **[Other AI-assisted work · Needs verification]**
@@ -1740,6 +1742,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [OpenSky: REA studies Codex Computer Use interfaces for a Mac control layer that yields the keyboard](cases/en/opensky-rea-codex-computer-use-mac-mcp.md) — Ihusan Adam credits REA research and Astra with OpenSky. Pinned docs describe local MCP, background Chrome and serialized physical input, not recovery of all native internals or compatibility with every app. **[REA · In progress]**
+- [A personal local Photoshop alternative: Adan asks Codex and Claude Code to fill feature gaps](cases/en/local-photoshop-alternative-codex-claude-feature-rebuild.md) — Adan Avelar Islas says he is building a local image editor, asking Codex and Claude Code for improvements. It reportedly serves his personal needs without continued Adobe payments, not recovered source or full equivalence. **[Other AI-assisted work · In progress]**
+- [EXA: Aymeric Rabot's REA-inspired SDK and agent skills for moving data between apps](cases/en/exa-aymeric-rabot-agent-skills-app-data-portability.md) — Aymeric Rabot reports an open-source TypeScript SDK and agent skills addressing difficult app-to-app migration. No connectors, comparisons or migration logs are supplied; reversing a particular service is not established. **[REA use unconfirmed · Related project]**
+- [From Instinct and bot to a cloud-native assistant: Ayush Dutta's sandbox and headless-browser rebuild](cases/en/ayush-dutta-cloud-native-instinct-bot-harness-rebuild.md) — Ayush Dutta reports manually studying Instinct and bot before building an open AI harness on Google Cloud, sandboxes and headless browsers for phone-initiated work. Migrations, rate limits and high costs are reported, not recovered internal architecture. **[REA use unconfirmed · In progress]**
 - [Inside Hydra TV: Gabriel Alzate uses REA to study modules, call graphs and streaming-architecture hypotheses](cases/en/gabriel-alzate-rea-hydra-tv-architecture-study.md) — Gabriel Alzate reports using REA to understand Hydra TV's APK modules and service structure, hypothesizing Yandex broadcasting and user P2P nodes. No traffic, source or server checks were obtained; payment-bypass retellings are not demonstrated results. **[REA · Needs verification]**
 - [A tsumugi-v2/DSH research setup: LLMs handle some disassembly while memory and dynamic analysis stay mostly manual](cases/en/lvz3s-tsumugi-dsh-radare2-ida-hybrid-analysis.md) — @lvz3s describes a Kimi-finetuned tsumugi-v2, DSH, custom skills and radare2/IDA setup, stressing that LLMs handle only part of the work. No concrete target or anti-cheat validation is supplied. **[Other AI-assisted work · Related project]**
 - [A cat photo replaces a reference video's lead: Leaf uses Codex shot analysis and HappyWan to retain timing and motion](cases/en/leaf-codex-happywan-pet-reference-video-reconstruction.md) — Leaf Yeah! reports giving Codex/GPT-6.3 a reference clip and cat photo, then using beat/shot analysis, two-angle character images and HappyWan editing. A four-step prompt is included; frames were not independently checked. **[Other AI-assisted work · Needs verification]**
@@ -3281,6 +3287,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Three hexagonal mechanical cores from a reference image: sundyme's editable Blender reconstruction idea](cases/en/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme shares a prompt to break a 2048×8192 reference into components and rebuild it in Blender/Cycles, with gray-model overlays, real coils and oblique checks. No project or rendered result was verified. **[Other AI-assisted work · Needs verification]**
+- [obfuscator-samples: Samuel Tulach's source, clean and protected builds for LLM deobfuscation comparisons](cases/en/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY recommends a Windows deobfuscation dataset. Pinned README confirms paired x86_64 source and protected builds, not LLM success rates, scores or independent reproduction. Samples were not downloaded. **[Other AI-assisted work · Related project]**
 - [Reconstructing an MEV strategy from a transaction hash: waynesun reports two small wins with Mythos](cases/en/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun traces a flash-loan profit post to a transaction hash and uses AI to infer the strategy. After two weeks, two small positive trades are reported; 100u/day is a goal, not audited net income. **[Other AI-assisted work · Needs verification]**
 - [Native 48MP portraits: enes reverses Apple Photos metadata and adds AI depth and matting](cases/en/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes reports studying hidden flags and REND, then using Depth Pro 2 and BiRefNet to rebuild editable 48MP Apple Photos portraits. The 65-photo formula comparison and image-quality multipliers remain author-reported. **[Other AI-assisted work · Needs verification]**
 - [Kazike's Yuanmingyuan reference video: an idea to infer prompts with Astra](cases/en/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — A reply proposes giving Kazike's Yuanmingyuan video to GPT-6.3 Astra to infer prompts. This is a reference-specific workflow suggestion without outputs or comparisons. **[Other AI-assisted work · Needs verification]**

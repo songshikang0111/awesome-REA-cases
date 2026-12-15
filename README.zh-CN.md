@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3864 个案例与项目
+# 3872 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 14 日 23:55 · **最近维护：**2026 年 12 月 15 日 00:21 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 15 日 03:35 · **最近维护：**2026 年 12 月 15 日 16:09 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器，让原机N64联网，读懂机床梯形图，也查清机械键盘的Fn为何传不到Mac。具体用途和可查看证据比自动化口号重要；样本通过不代表全输入兼容或机床安全。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器，让原机N64联网，读懂机床梯形图，也让多个Agent使用Mac时不必接管每次按键。具体用途和可查看证据比自动化口号重要；样本通过不代表全输入兼容或机床安全。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-14`介绍；`2026-12-13`固定GUI文档 — **Rust、分页MCP与桌面预览**把伪代码接回所引指令。Windows预览未签名，须匹配0.2.2引擎；**Ask Agent只复制提示**，不发消息。已读文档，未运行GUI；基准仍为项目口径，样本文本可注入Agent。`分析测试`
@@ -33,7 +33,7 @@
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 8. **[Mega Man DOS Duo：保存两部DOS洛克人](cases/mega-man-dos-duo-wootbeer-claude-decompilation.md)** · `2026-12-13`发布介绍 — wootbeer的**C／SDL2双游戏移植**归功Claude Code Opus 5.5辅助。汇编字节匹配与C对照是转述，未重跑；**存档状态绑定版本**，高刷新只插值画面，不提高原模拟速率。仍为beta，须自备原游戏文件。`进行中`
 9. **[Weavon：重建Pandoc行为，也说明来源边界](cases/weavon-pandoc-ai-blackbox-provenance.md)** · `2026-12-14`作者澄清与固定文档 — deyvium称是**AI辅助黑盒重实现**，不是输入GPL Haskell源码后翻译。v0.3.1自报**67041个基线测试单元匹配**，第三方清单列出宽松许可复用。样本不证明全输入兼容、跑分等语义或法律合规；作者不称严格净室。`进行中`
-10. **[Cherry MX 8.3：找出消失的Fn事件](cases/atang-cherry-mx83-codex-mac-fn-signal-mapping.md)** · `2026-12-14`作者报告 — Atang称**Codex检测出Fn只在键盘内部处理**，再用右Ctrl和Karabiner模拟MacBook的苹果Fn。这是主机侧适配，不是恢复固件或全部快捷键等价；未核事件日志和配置。`未独立核验`
+10. **[OpenSky：Agent用Mac，你继续打字](cases/opensky-rea-codex-computer-use-mac-mcp.md)** · `2026-12-15`作者报告；`2026-12-13`固定文档 — Ihusan Adam将本地MCP控制层归功**REA接口研究与Astra**。后台Chrome与依应用支持的Accessibility操作减少打断；**物理输入仍串行**。公开研究说明区分静态接口检查与未知原生内部实现。已读文档，未运行桌面测试。`进行中`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **720** |
-| [硬件与设备互通](categories/hardware.md) | **986** |
-| [应用与客户端](categories/apps.md) | **1538** |
-| [算法与功能重建](categories/algorithms.md) | **620** |
+| [游戏与游戏保存](categories/games.md) | **721** |
+| [硬件与设备互通](categories/hardware.md) | **987** |
+| [应用与客户端](categories/apps.md) | **1542** |
+| [算法与功能重建](categories/algorithms.md) | **622** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

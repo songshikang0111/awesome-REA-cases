@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [三六边形机械核心参考图到Blender：sundyme的可编辑三维重建idea](../cases/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme分享将2048×8192参考图拆成机械组件、以Blender与Cycles重建的提示词；要求灰模叠加、真实线圈和斜视验证，没有已核工程或渲染结果。 **[其他 AI 逆向 · 待验证]**
+- [obfuscator-samples：Samuel Tulach以源码、干净版和保护版支持LLM反混淆对照](../cases/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY推荐Windows反混淆数据集；固定README确认x86_64源码与多种保护版配对，但没有LLM成功率、评分或独立复现，不下载样本。 **[其他 AI 逆向 · 相关项目]**
 - [从交易哈希反推MEV策略：waynesun称Mythos辅助跑出两笔小额收益](../cases/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun从他人闪电贷收益帖追到tx hash，以AI反推策略；两周后称出现两笔零点几美元正收益，100u/日是目标，净收益与策略未核。 **[其他 AI 逆向 · 待验证]**
 - [48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图](../cases/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。 **[其他 AI 逆向 · 待验证]**
 - [卡兹克圆明园参考片：交给Astra反推提示词的idea](../cases/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — 回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。 **[其他 AI 逆向 · 待验证]**

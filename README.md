@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3864 cases & projects
+# 3872 cases & projects
 
-**Latest case source update:** December 14, 2026, 23:55 · **Last maintained:** December 15, 2026, 00:21 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 15, 2026, 03:35 · **Last maintained:** December 15, 2026, 16:09 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, inspect CNC ladder programs and diagnose why a keyboard's Fn key never reaches a Mac. Concrete uses and inspectable evidence matter more than automation claims; passing samples are not universal compatibility or machine safety. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, inspect CNC ladder programs and let agents share a Mac without taking over every keystroke. Concrete uses and inspectable evidence matter more than automation claims; passing samples are not universal compatibility or machine safety. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-14` report; `2026-12-13` pinned GUI docs — **Rust, paged MCP and a desktop preview** connect pseudocode to cited instructions. Windows preview is unsigned and needs the matching 0.2.2 engine; **Ask Agent copies a prompt**, not a message. Docs read, GUI not run; benchmarks remain project-scored and sample text can inject agents. `Analysis test`
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[Mega Man DOS Duo: preserve two DOS games](cases/en/mega-man-dos-duo-wootbeer-claude-decompilation.md)** · `2026-12-13` release introduction — wootbeer's **C/SDL2 dual-game port** credits Claude Code Opus 5.5 assistance. Byte-matching assembly and C comparisons are reported, not rerun here; **save states are version-bound**, and high-refresh graphics interpolate rather than speed up the original simulation. Still beta; original game files required. `In progress`
 9. **[Weavon: rebuild Pandoc behavior, disclose the provenance](cases/en/weavon-pandoc-ai-blackbox-provenance.md)** · `2026-12-14` author clarification and pinned docs — deyvium describes **AI-assisted black-box reimplementation**, not translation of GPL Haskell input. v0.3.1 reports **67,041 matching baseline test units**; the third-party inventory lists permissive reuse. Samples do not prove universal compatibility, benchmark equivalence or legal compliance; the author rejects a strict clean-room label. `In progress`
-10. **[Cherry MX 8.3: find the missing Fn event](cases/en/atang-cherry-mx83-codex-mac-fn-signal-mapping.md)** · `2026-12-14` author report — Atang says **Codex detected that Fn is handled inside the keyboard**, then used right Ctrl and Karabiner to emulate Apple's Fn on a MacBook. A host-side workaround, not firmware recovery or every-shortcut equivalence; no event logs or configuration checked here. `Unverified here`
+10. **[OpenSky: share the Mac, keep typing](cases/en/opensky-rea-codex-computer-use-mac-mcp.md)** · `2026-12-15` author report; `2026-12-13` pinned docs — Ihusan Adam credits **REA interface research and Astra** with a local MCP control layer. Background Chrome and app-dependent Accessibility actions reduce interruptions; **physical input remains serialized**. Public research notes distinguish static interface inspection from unknown native internals. Docs read, no desktop tests run here. `In progress`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **720** |
-| [Hardware & interoperability](categories/en/hardware.md) | **986** |
-| [Applications & clients](categories/en/apps.md) | **1538** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **620** |
+| [Games & preservation](categories/en/games.md) | **721** |
+| [Hardware & interoperability](categories/en/hardware.md) | **987** |
+| [Applications & clients](categories/en/apps.md) | **1542** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **622** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

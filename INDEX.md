@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3864 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3872 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（720）
-- [硬件与设备互通](categories/hardware.md)（986）
-- [应用与客户端](categories/apps.md)（1538）
-- [算法与功能重建](categories/algorithms.md)（620）
+- [游戏与游戏保存](categories/games.md)（721）
+- [硬件与设备互通](categories/hardware.md)（987）
+- [应用与客户端](categories/apps.md)（1542）
+- [算法与功能重建](categories/algorithms.md)（622）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Shadowrun Enhanced：Korbeyn以AI辅助逆向，将SNES赛博朋克RPG重建到浏览器](cases/shadowrun-enhanced-korbeyn-ai-javascript-browser-reimplementation.md) — The Gaming Emporium介绍Stefan Kubsch的非匹配反汇编与JavaScript重实现，称AI辅助研究和编程、全战役可玩；无触屏支持，未核代码或运行。 **[其他 AI 逆向 · 进行中]**
 - [Endless Wars：Pelikast指导Claude以TypeScript重建三部Advance Wars](cases/endless-wars-pelikast-claude-browser-reimplementation.md) — The Gaming Emporium介绍Endless Wars v0.1 Beta，以社区反编译为基础、Claude agents写代码，报告655地图及800余测试；未核源码或运行，Safari/iPhone大多未测。 **[其他 AI 逆向 · 进行中]**
 - [Caesar II HD：逆向背景的渲染层重制，用Tripo AI重绘建筑再对齐精灵](cases/caesar2-hd-geoenigma-tripo-ai-remaster.md) — Geoenigma的Caesar II HD v1.3-alpha据介绍以补丁和自定义渲染层保留原玩法，Tripo AI用于建筑美术；不是AI反编译证明，战斗界面仍未全程测试。 **[其他 AI 逆向 · 相关项目]**
 - [Super Mario 64 DS移植v1.2：Claude辅助底层反编译，Tango报告32人联机](cases/sm64ds-tango-v12-claude-decompilation-pc-port.md) — Tango及社区PC移植据介绍建立在字节匹配C/C++反编译上，底层使用Claude Code；v1.2报告32人联机与18人房间约30到111FPS，非本合集实测。 **[其他 AI 逆向 · 进行中]**
@@ -749,6 +750,7 @@
 
 ### 硬件与设备互通
 
+- [DMR固件修补idea：KF建议让LLM改.bin，再用QEMU无硬件验证](cases/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — KF在DMR帧重组漏洞讨论中建议LLM给固件二进制打补丁并在QEMU验证；没有提供模型、设备型号、补丁或模拟日志，不是已确认修复。 **[其他 AI 逆向 · 待验证]**
 - [Cherry MX 8.3接Mac：Codex检测Fn不上报，以右Ctrl模拟苹果功能键](cases/atang-cherry-mx83-codex-mac-fn-signal-mapping.md) — Atang报告Codex检测键盘信号后发现Fn只在固件内处理，用右Ctrl与Karabiner模拟苹果Fn；保留机械键盘，未刷固件，也非恢复原Fn独立上报。 **[其他 AI 逆向 · 待验证]**
 - [MTT S80的Linux驱动：作者称用AI反编译修错，让Steam与少量游戏启动](cases/pcalau12i-mtt-s80-linux-driver-ai-steam-repair.md) — @_pcalau12i称因MTT S80 Linux驱动停止更新而借AI反编译修bug，已让此前无法启动的Steam和几款游戏运行；未给版本、补丁或测试日志。 **[其他 AI 逆向 · 待验证]**
 - [拆成品后和AI对照：Material-to-Product Engine提出材料逆向课堂idea](cases/material-to-product-engine-classroom-disassembly-idea.md) — @mp_engine建议学生拆解实物、手工识材，再用AI扫描对照与CAD输出做受约束重设计；是教学方案，不是已验证的材料识别、CAD精度或课堂成果。 **[其他 AI 逆向 · 待验证]**
@@ -1738,6 +1740,10 @@
 
 ### 应用与客户端
 
+- [OpenSky：REA研究Codex Computer Use接口，再做不抢键盘的Mac控制层](cases/opensky-rea-codex-computer-use-mac-mcp.md) — Ihusan Adam称用REA研究Codex Computer Use、Astra构建OpenSky；固定文档说明本地MCP、后台Chrome与串行物理输入，不是恢复全部原生实现或全应用兼容。 **[REA · 进行中]**
+- [自己的本地Photoshop替代应用：Adan让Codex与Claude Code补功能](cases/local-photoshop-alternative-codex-claude-feature-rebuild.md) — Adan Avelar Islas自述正在做本地图像编辑应用，向Codex和Claude Code询问改进以补齐功能，个人使用已可减少Adobe依赖；未证明原版源码恢复或功能等价。 **[其他 AI 逆向 · 进行中]**
+- [EXA：Aymeric Rabot做受REA启发的应用间数据迁移SDK与Agent技能](cases/exa-aymeric-rabot-agent-skills-app-data-portability.md) — Aymeric Rabot自述开源TypeScript SDK加Agent skills，让数据在应用之间迁移，回应平台迁出困难；未给连接器、对照或真实迁移记录，不等于已逆向特定服务。 **[未确认使用 REA · 相关项目]**
+- [从Instinct与bot到云原生助手：Ayush Dutta的沙箱与无头浏览器重建项目](cases/ayush-dutta-cloud-native-instinct-bot-harness-rebuild.md) — Ayush Dutta称手动研究Instinct与bot后试建开源AI harness，以Google Cloud、沙箱与无头浏览器让手机发起远程工作；报告迁移、限流与高成本，不证明恢复产品内部架构。 **[未确认使用 REA · 进行中]**
 - [Hydra TV内部架构：Gabriel Alzate用REA研究模块、调用图与流媒体假说](cases/gabriel-alzate-rea-hydra-tv-architecture-study.md) — Gabriel Alzate称用REA理解Hydra TV的APK模块与服务结构，推测Yandex广播与用户P2P节点；没有流量、代码或服务端验证，不将付费绕过转述当已实现成果。 **[REA · 待验证]**
 - [tsumugi-v2与DSH研究环境：部分反汇编交LLM，动态与内存分析主要靠人工](cases/lvz3s-tsumugi-dsh-radare2-ida-hybrid-analysis.md) — @lvz3s描述微调Kimi的tsumugi-v2、DSH、自建skills与radare2/IDA环境，强调LLM只分担部分拆解；未给具体目标或反作弊验证。 **[其他 AI 逆向 · 相关项目]**
 - [猫照替换参考片主角：Leaf用Codex拆镜头，再让HappyWan保留节拍与动作](cases/leaf-codex-happywan-pet-reference-video-reconstruction.md) — Leaf Yeah!称把原片与猫照给Codex/GPT-6.3，经听拍拆镜、双角度定妆照与HappyWan编辑得到复刻；附四步提示词，未独立逐帧检查。 **[其他 AI 逆向 · 待验证]**
@@ -3279,6 +3285,8 @@
 
 ### 算法与功能重建
 
+- [三六边形机械核心参考图到Blender：sundyme的可编辑三维重建idea](cases/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme分享将2048×8192参考图拆成机械组件、以Blender与Cycles重建的提示词；要求灰模叠加、真实线圈和斜视验证，没有已核工程或渲染结果。 **[其他 AI 逆向 · 待验证]**
+- [obfuscator-samples：Samuel Tulach以源码、干净版和保护版支持LLM反混淆对照](cases/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY推荐Windows反混淆数据集；固定README确认x86_64源码与多种保护版配对，但没有LLM成功率、评分或独立复现，不下载样本。 **[其他 AI 逆向 · 相关项目]**
 - [从交易哈希反推MEV策略：waynesun称Mythos辅助跑出两笔小额收益](cases/waynesun-mev-txhash-mythos-strategy-reconstruction.md) — waynesun从他人闪电贷收益帖追到tx hash，以AI反推策略；两周后称出现两笔零点几美元正收益，100u/日是目标，净收益与策略未核。 **[其他 AI 逆向 · 待验证]**
 - [48MP原生人像：enes逆向Apple Photos元数据并接入AI深度与抠图](cases/apple-portrait-48mp-depth-pro2-rend-reconstruction.md) — enes称研究隐藏标志与REND，以Depth Pro 2和BiRefNet重建可在Apple Photos编辑的48MP人像；65张公式对照与画质倍数均仅作者报告。 **[其他 AI 逆向 · 待验证]**
 - [卡兹克圆明园参考片：交给Astra反推提示词的idea](cases/yuanmingyuan-reference-video-astra-prompt-reconstruction-idea.md) — 回复建议把卡兹克圆明园视频交给GPT-6.3 Astra逆推提示词；只是一条具体参考片工作流建议，没有输出或对照。 **[其他 AI 逆向 · 待验证]**
