@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3881 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3895 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（724）
-- [硬件与设备互通](categories/hardware.md)（989）
-- [应用与客户端](categories/apps.md)（1545）
-- [算法与功能重建](categories/algorithms.md)（623）
+- [游戏与游戏保存](categories/games.md)（727）
+- [硬件与设备互通](categories/hardware.md)（990）
+- [应用与客户端](categories/apps.md)（1549）
+- [算法与功能重建](categories/algorithms.md)（629）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [RecoPocket：Claude与MiniMax辅助NGPC静态重编译，116镜像只证明进入代码](cases/recopocket-ngpc-ai-static-recompilation-v010.md) — Chris Kincaid的Windows框架以文档和社区研究重建NGPC，明确归功Claude Sonnet 5.5与MiniMax-m3.1；116镜像启动和18项TCP测试不是全游戏、联机或真机一致性证明。 **[其他 AI 逆向 · 进行中]**
+- [Wave Race: Blue Storm原生重编译：Claude署名开发记录、VR与动感平台遥测](cases/wave-race-blue-storm-claude-gcn-static-recompilation.md) — Ethan Nicholas以gcn-recomp将GameCube水上竞速转成本机程序，文档支持PC、Quest 3与Vision Pro；Claude共同署名可见，但60fps限制与整游戏兼容未独立测试。 **[其他 AI 逆向 · 进行中]**
+- [PS1 Thrasher Skate and Destroy：Owl向AI项目作者提出反编译与教程idea](cases/owl-thrasher-ps1-ai-decompilation-request.md) — Owl希望@ongestalte下一步研究PS1滑板游戏Thrasher Skate and Destroy，或提供教程自己反编译；只是具名请求，无接单、实现或完成度。 **[其他 AI 逆向 · 待验证]**
 - [SNES Donkey Kong Country反编译：Luke Chase列出的未公开AI项目](cases/metalfox-donkey-kong-country-snes-ai-decompilation.md) — Luke Chase在用AI做过什么的讨论中列出SNES Donkey Kong Country反编译；未报告完成度、源码、移植或字节匹配。 **[其他 AI 逆向 · 进行中]**
 - [YO3 Revival：逆向原客户端的Rust私服，转述称近200次提交多有Claude署名](cases/yo3-revival-rust-claude-private-server.md) — Yuanchaoniann介绍Yu-Gi-Oh! Online 3私服与启动器，称以Rust重建服务器、EDOPro跑对战，最近200提交196有Claude Opus署名；未读仓库或运行。 **[其他 AI 逆向 · 待验证]**
 - [Outer Wilds新关卡：二手报告Astra两小时后因内部审核文件问题停工](cases/theo-outer-wilds-astra-level-agent-stall-report.md) — Marvin Tang转述Theo让Astra做Outer Wilds关卡，称模型因两个内部MP4名向人提问而停住；另报不同游戏关卡同名bellwether，未核会话或成品。 **[其他 AI 逆向 · 待验证]**
@@ -753,6 +756,7 @@
 
 ### 硬件与设备互通
 
+- [A9迷你Wi-Fi摄像头：vilson因缺连接说明让DeepSeek配合REA研究App](cases/a9-mini-wifi-camera-deepseek-rea-project.md) — vilson买到无连接说明的A9摄像头，找到可连接的App后让DeepSeek v4.1 Flash逆向；未报告协议、画面读取或替代客户端结果。 **[REA · 进行中]**
 - [Amazon Blink摄像头与同步模块：Danny Hallwood提出LLM逆向免月费idea](cases/danny-hallwood-blink-camera-sync-llm-idea.md) — Danny Hallwood问有没有人用LLM研究Blink摄像头和同步模块，希望查看图像及检测不必按月付费；无实现、协议或测试。 **[其他 AI 逆向 · 待验证]**
 - [父亲的打印机固件：Ben称Claude帮忙修好，不用买新机](cases/benstreeet-claude-dad-printer-firmware-repair.md) — Ben一手称用Claude修好父亲的打印机固件，避免换机；品牌、故障、修复方式和逆向深度均未说明。 **[其他 AI 逆向 · 待验证]**
 - [DMR固件修补idea：KF建议让LLM改.bin，再用QEMU无硬件验证](cases/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — KF在DMR帧重组漏洞讨论中建议LLM给固件二进制打补丁并在QEMU验证；没有提供模型、设备型号、补丁或模拟日志，不是已确认修复。 **[其他 AI 逆向 · 待验证]**
@@ -1745,6 +1749,10 @@
 
 ### 应用与客户端
 
+- [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](cases/antigravity-codex-logprogress-ssd-write-amplification.md) — 转述称Codex发现Antigravity按秒全量重写膨胀日志，造成大量磁盘写入；210TB与寿命下降20%缺少原始诊断记录，修复尚未核实。 **[其他 AI 逆向 · 待验证]**
+- [随机Windows驱动函数注释：Elias让Claude配合zwordsql反编译的演示](cases/zwordsql-claude-random-windows-driver-annotation-demo.md) — Elias Bachaalany让Claude从Windows驱动目录挑随机系统驱动及中等函数，用zwordsql反编译并完整注释；附图未核，未给函数、版本或语义测试。 **[其他 AI 逆向 · 分析测试]**
+- [描述现象后反编译Windows DLL：Chunxi Zhang称Neon找到了一个bug](cases/chunxi-zhang-neon-windows-dll-bug-report.md) — Chunxi Zhang一手称Neon直接反编译Windows DLL找到bug，只需描述现象；DLL、故障、修复与安全影响均未说明。 **[其他 AI 逆向 · 待验证]**
+- [鹈鹕骑行宣传片到17秒HTML：许可之用6.3 Astra在手机上做参考重建测试](cases/xuk512520-astra-pelican-promo-html-reconstruction.md) — 许可之给6.3 Astra/max鹈鹕骑行、Chat/Work合流的详细分镜，要求自包含HTML与录制下载；自评动画音效好、渲染不足，没有源码或客观相似度。 **[其他 AI 逆向 · 分析测试]**
 - [REA研究Skydive再接入Siri：gun向Apple提出的Agent行为重建idea](cases/gun-skydive-rea-siri-behavior-integration-idea.md) — gun建议Apple以REA研究Skydive并把Agent行为加入Siri；只是具名功能迁移想法，未提供接口研究或实现。 **[REA · 待验证]**
 - [瓜纳巴拉湾潮流可视化：Aaron Becker从海军桌面应用取数据，Agent辅助Rust渲染](cases/brazilian-navy-desktop-data-agent-webgpu-rendering.md) — Aaron Becker称数据来自逆向的巴西海军桌面应用，Python预处理、Rust/WebGPU渲染并使用大量Agent代码；未确认AI承担原应用逆向。 **[其他 AI 逆向 · 待验证]**
 - [Blender 5.3内的Final Cut Pro克隆：Luke Chase纠正了原帖的Logic Pro名称](cases/metalfox-final-cut-pro-blender53-ai-clone.md) — Luke Chase在AI私下项目讨论中列出Blender 5.3内的编辑器克隆，随后纠正是Final Cut Pro而非Logic Pro；没有源码或功能对照。 **[其他 AI 逆向 · 进行中]**
@@ -2536,7 +2544,7 @@
 - [Claude Desktop每日任务关不掉：Murat用Antigravity检查应用代码定位文件](cases/antigravity-claude-desktop-recurring-task-removal.md) — Murat Umutlu称Claude与Codex没能关掉每日任务，Antigravity通过研究Claude Desktop代码找到任务文件并删除；没有路径、代码或停跑日志。 **[其他 AI 逆向 · 待验证]**
 - [Merlin 1D手势演示：转述Perplexity从视频重建Web 3D交互](cases/perplexity-merlin1d-video-webcam-3d-reconstruction.md) — 谁是藏镜人称Perplexity研究2013年发动机演示，做出7677线段与WebCam旋转缩放；没有源码或几何对照，不是恢复真实发动机CAD。 **[其他 AI 逆向 · 待验证]**
 - [pumpfunbots-reverse：研究666个钱包后让Claude先读策略再配机器人](cases/pumpfunbots-reverse-wallet-study-agent-workflow.md) — zostaff公开七机器人与链上行为研究，帖子建议Claude先读strategy-research；固定README能核对文档与dry-run示例，不能证明收益或AI完成全部逆向。 **[其他 AI 逆向 · 进行中]**
-- [oh my hermes：HOPE称研究记忆系统以增强Hermes长期保留](cases/oh-my-hermes-memory-system-research-harness.md) — HOPE建议把oh-my-hermes仓库交给Agent拆读并移植所需功能；文档描述路由、记忆与验证门，零开销及长期保留改善仍未测。 **[其他 AI 逆向 · 进行中]**
+- [oh my hermes：HOPE称研究记忆系统以增强Hermes长期保留](cases/oh-my-hermes-memory-system-research-harness.md) — HOPE建议选择性研究oh-my-hermes，具体提出给Claude Code／Antigravity移植记忆系统、给本地模型harness提取优化、给技能仓库提取路由；均是迁移建议，未报告集成实测。 **[其他 AI 逆向 · 进行中]**
 - [android-ad-cleaner：让Agent关闭国产Android广告开关的可回滚流程](cases/android-ad-cleaner-agent-reversible-settings-workflow.md) — 候选介绍不用root、不刷固件的广告开关清理，提供桌面端和Agent执行路径；公开同名仓库匹配用途，但测试机型与回滚效果未独立验证。 **[未确认使用 REA · 相关项目]**
 - [XRP异常铸币漏洞：AI研究旧代码并写验证的未核验转述](cases/xrp-ai-agent-minting-bug-secondary-report.md) — VK_ROXy转述Agent研究XRP相关旧代码，称发现单笔可生成18万亿XRP的问题并写验证；未给团队、编号或测试环境，后接REA推广不证明用REA发现。 **[其他 AI 逆向 · 待验证]**
 - [GCSA Agent：CyberGym Level1达91.3%的安全研究转述](cases/gcsa-agent-cybergym-security-research-report.md) — GCSA Agent的91.3% CyberGym Level1成绩仍是转述；后帖补充漏洞版触发、修复版不触发的成功定义，以及调查与交易回放背景，未取得评测提交或日志。 **[其他 AI 逆向 · 待验证]**
@@ -3293,6 +3301,12 @@
 
 ### 算法与功能重建
 
+- [rustd：针对工作区编译缓慢的AI辅助Rust编译器原型转述](cases/rustd-ai-rust-compiler-prototype-report.md) — 文章转述以工作区编译慢解释rustd的动机；DioxusLabs文档确认人类指导的AI辅助编译守护进程，复用rust-analyzer，但明确没有借用检查，仍需要rustc。 **[其他 AI 逆向 · 进行中]**
+- [Blaze：Rust治理文章列出的AI辅助编译器原型](cases/blaze-ai-rust-compiler-prototype-report.md) — 美国攻略转述文章列出Blaze作为五个AI辅助Rust编译器原型之一；没有单独说明技术路线、目标性能或健全性。 **[其他 AI 逆向 · 进行中]**
+- [Relax：因Rust热重载推进缓慢而出现的AI辅助编译器原型转述](cases/relax-ai-rust-compiler-hot-reload-prototype.md) — 文章转述以热重载需求解释Relax；Makepad一手文档确认AI生成的Rust编译器／JIT重实现，支持运行中打补丁的项目自报，不自动继承Rust安全保证。 **[其他 AI 逆向 · 进行中]**
+- [rustc-php：文章列举的AI辅助Rust编译器概念验证](cases/rustc-php-ai-rust-compiler-prototype-report.md) — 转述把rustc-php列为AI辅助Rust重实现；mrconter1文档确认用PHP直接输出Linux x86-64 ELF，自报借用与所有权检查，不证明达到rustc健全性。 **[其他 AI 逆向 · 进行中]**
+- [Lust：Rust工具链分叉讨论中的AI辅助编译器原型](cases/lust-ai-rust-compiler-prototype-report.md) — 转述列出AI辅助Lust；t3dotgg/lust-lang文档以Rust子集、常驻daemon和开发构建不用LLVM探索快速编辑循环，明确多数crates不能编译，产物运行更慢。 **[其他 AI 逆向 · 进行中]**
+- [从好书与主角拆回写作Skill：Max的Gemini网文提炼插件](cases/max-gemini-novel-reference-extraction-skills.md) — Max称用审稿小工具、逆向提炼与主角插件，把参考写作和人物行为规则接入Gemini个人Skill；未给书目、插件源码或可复现效果。 **[其他 AI 逆向 · 进行中]**
 - [Theo的ts-rust编译器：二手报告Opus重写跑通，Astra优化11天无效且变慢](cases/theo-ts-rust-opus-astra-optimization-failure-report.md) — Marvin Tang转述Theo以Rust重写TypeScript，称Opus不到两周约2万美元跑通，Astra追体积反慢56%，改追速度后仍无进展；未核原始日志或基准。 **[其他 AI 逆向 · 待验证]**
 - [三六边形机械核心参考图到Blender：sundyme的可编辑三维重建idea](cases/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme分享将2048×8192参考图拆成机械组件、以Blender与Cycles重建的提示词；要求灰模叠加、真实线圈和斜视验证，没有已核工程或渲染结果。 **[其他 AI 逆向 · 待验证]**
 - [obfuscator-samples：Samuel Tulach以源码、干净版和保护版支持LLM反混淆对照](cases/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY推荐Windows反混淆数据集；固定README确认x86_64源码与多种保护版配对，但没有LLM成功率、评分或独立复现，不下载样本。 **[其他 AI 逆向 · 相关项目]**

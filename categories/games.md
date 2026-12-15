@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [RecoPocket：Claude与MiniMax辅助NGPC静态重编译，116镜像只证明进入代码](../cases/recopocket-ngpc-ai-static-recompilation-v010.md) — Chris Kincaid的Windows框架以文档和社区研究重建NGPC，明确归功Claude Sonnet 5.5与MiniMax-m3.1；116镜像启动和18项TCP测试不是全游戏、联机或真机一致性证明。 **[其他 AI 逆向 · 进行中]**
+- [Wave Race: Blue Storm原生重编译：Claude署名开发记录、VR与动感平台遥测](../cases/wave-race-blue-storm-claude-gcn-static-recompilation.md) — Ethan Nicholas以gcn-recomp将GameCube水上竞速转成本机程序，文档支持PC、Quest 3与Vision Pro；Claude共同署名可见，但60fps限制与整游戏兼容未独立测试。 **[其他 AI 逆向 · 进行中]**
+- [PS1 Thrasher Skate and Destroy：Owl向AI项目作者提出反编译与教程idea](../cases/owl-thrasher-ps1-ai-decompilation-request.md) — Owl希望@ongestalte下一步研究PS1滑板游戏Thrasher Skate and Destroy，或提供教程自己反编译；只是具名请求，无接单、实现或完成度。 **[其他 AI 逆向 · 待验证]**
 - [SNES Donkey Kong Country反编译：Luke Chase列出的未公开AI项目](../cases/metalfox-donkey-kong-country-snes-ai-decompilation.md) — Luke Chase在用AI做过什么的讨论中列出SNES Donkey Kong Country反编译；未报告完成度、源码、移植或字节匹配。 **[其他 AI 逆向 · 进行中]**
 - [YO3 Revival：逆向原客户端的Rust私服，转述称近200次提交多有Claude署名](../cases/yo3-revival-rust-claude-private-server.md) — Yuanchaoniann介绍Yu-Gi-Oh! Online 3私服与启动器，称以Rust重建服务器、EDOPro跑对战，最近200提交196有Claude Opus署名；未读仓库或运行。 **[其他 AI 逆向 · 待验证]**
 - [Outer Wilds新关卡：二手报告Astra两小时后因内部审核文件问题停工](../cases/theo-outer-wilds-astra-level-agent-stall-report.md) — Marvin Tang转述Theo让Astra做Outer Wilds关卡，称模型因两个内部MP4名向人提问而停住；另报不同游戏关卡同名bellwether，未核会话或成品。 **[其他 AI 逆向 · 待验证]**

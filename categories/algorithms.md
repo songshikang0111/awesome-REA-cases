@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [rustd：针对工作区编译缓慢的AI辅助Rust编译器原型转述](../cases/rustd-ai-rust-compiler-prototype-report.md) — 文章转述以工作区编译慢解释rustd的动机；DioxusLabs文档确认人类指导的AI辅助编译守护进程，复用rust-analyzer，但明确没有借用检查，仍需要rustc。 **[其他 AI 逆向 · 进行中]**
+- [Blaze：Rust治理文章列出的AI辅助编译器原型](../cases/blaze-ai-rust-compiler-prototype-report.md) — 美国攻略转述文章列出Blaze作为五个AI辅助Rust编译器原型之一；没有单独说明技术路线、目标性能或健全性。 **[其他 AI 逆向 · 进行中]**
+- [Relax：因Rust热重载推进缓慢而出现的AI辅助编译器原型转述](../cases/relax-ai-rust-compiler-hot-reload-prototype.md) — 文章转述以热重载需求解释Relax；Makepad一手文档确认AI生成的Rust编译器／JIT重实现，支持运行中打补丁的项目自报，不自动继承Rust安全保证。 **[其他 AI 逆向 · 进行中]**
+- [rustc-php：文章列举的AI辅助Rust编译器概念验证](../cases/rustc-php-ai-rust-compiler-prototype-report.md) — 转述把rustc-php列为AI辅助Rust重实现；mrconter1文档确认用PHP直接输出Linux x86-64 ELF，自报借用与所有权检查，不证明达到rustc健全性。 **[其他 AI 逆向 · 进行中]**
+- [Lust：Rust工具链分叉讨论中的AI辅助编译器原型](../cases/lust-ai-rust-compiler-prototype-report.md) — 转述列出AI辅助Lust；t3dotgg/lust-lang文档以Rust子集、常驻daemon和开发构建不用LLVM探索快速编辑循环，明确多数crates不能编译，产物运行更慢。 **[其他 AI 逆向 · 进行中]**
+- [从好书与主角拆回写作Skill：Max的Gemini网文提炼插件](../cases/max-gemini-novel-reference-extraction-skills.md) — Max称用审稿小工具、逆向提炼与主角插件，把参考写作和人物行为规则接入Gemini个人Skill；未给书目、插件源码或可复现效果。 **[其他 AI 逆向 · 进行中]**
 - [Theo的ts-rust编译器：二手报告Opus重写跑通，Astra优化11天无效且变慢](../cases/theo-ts-rust-opus-astra-optimization-failure-report.md) — Marvin Tang转述Theo以Rust重写TypeScript，称Opus不到两周约2万美元跑通，Astra追体积反慢56%，改追速度后仍无进展；未核原始日志或基准。 **[其他 AI 逆向 · 待验证]**
 - [三六边形机械核心参考图到Blender：sundyme的可编辑三维重建idea](../cases/sundyme-three-hex-core-blender-reference-reconstruction-idea.md) — sundyme分享将2048×8192参考图拆成机械组件、以Blender与Cycles重建的提示词；要求灰模叠加、真实线圈和斜视验证，没有已核工程或渲染结果。 **[其他 AI 逆向 · 待验证]**
 - [obfuscator-samples：Samuel Tulach以源码、干净版和保护版支持LLM反混淆对照](../cases/samuel-tulach-windows-obfuscation-comparison-dataset.md) — MATH FOURNITY推荐Windows反混淆数据集；固定README确认x86_64源码与多种保护版配对，但没有LLM成功率、评分或独立复现，不下载样本。 **[其他 AI 逆向 · 相关项目]**

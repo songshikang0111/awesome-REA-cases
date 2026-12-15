@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [A9迷你Wi-Fi摄像头：vilson因缺连接说明让DeepSeek配合REA研究App](../cases/a9-mini-wifi-camera-deepseek-rea-project.md) — vilson买到无连接说明的A9摄像头，找到可连接的App后让DeepSeek v4.1 Flash逆向；未报告协议、画面读取或替代客户端结果。 **[REA · 进行中]**
 - [Amazon Blink摄像头与同步模块：Danny Hallwood提出LLM逆向免月费idea](../cases/danny-hallwood-blink-camera-sync-llm-idea.md) — Danny Hallwood问有没有人用LLM研究Blink摄像头和同步模块，希望查看图像及检测不必按月付费；无实现、协议或测试。 **[其他 AI 逆向 · 待验证]**
 - [父亲的打印机固件：Ben称Claude帮忙修好，不用买新机](../cases/benstreeet-claude-dad-printer-firmware-repair.md) — Ben一手称用Claude修好父亲的打印机固件，避免换机；品牌、故障、修复方式和逆向深度均未说明。 **[其他 AI 逆向 · 待验证]**
 - [DMR固件修补idea：KF建议让LLM改.bin，再用QEMU无硬件验证](../cases/llm-firmware-bin-hotpatch-qemu-validation-idea.md) — KF在DMR帧重组漏洞讨论中建议LLM给固件二进制打补丁并在QEMU验证；没有提供模型、设备型号、补丁或模拟日志，不是已确认修复。 **[其他 AI 逆向 · 待验证]**

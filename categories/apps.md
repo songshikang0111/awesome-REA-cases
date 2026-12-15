@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](../cases/antigravity-codex-logprogress-ssd-write-amplification.md) — 转述称Codex发现Antigravity按秒全量重写膨胀日志，造成大量磁盘写入；210TB与寿命下降20%缺少原始诊断记录，修复尚未核实。 **[其他 AI 逆向 · 待验证]**
+- [随机Windows驱动函数注释：Elias让Claude配合zwordsql反编译的演示](../cases/zwordsql-claude-random-windows-driver-annotation-demo.md) — Elias Bachaalany让Claude从Windows驱动目录挑随机系统驱动及中等函数，用zwordsql反编译并完整注释；附图未核，未给函数、版本或语义测试。 **[其他 AI 逆向 · 分析测试]**
+- [描述现象后反编译Windows DLL：Chunxi Zhang称Neon找到了一个bug](../cases/chunxi-zhang-neon-windows-dll-bug-report.md) — Chunxi Zhang一手称Neon直接反编译Windows DLL找到bug，只需描述现象；DLL、故障、修复与安全影响均未说明。 **[其他 AI 逆向 · 待验证]**
+- [鹈鹕骑行宣传片到17秒HTML：许可之用6.3 Astra在手机上做参考重建测试](../cases/xuk512520-astra-pelican-promo-html-reconstruction.md) — 许可之给6.3 Astra/max鹈鹕骑行、Chat/Work合流的详细分镜，要求自包含HTML与录制下载；自评动画音效好、渲染不足，没有源码或客观相似度。 **[其他 AI 逆向 · 分析测试]**
 - [REA研究Skydive再接入Siri：gun向Apple提出的Agent行为重建idea](../cases/gun-skydive-rea-siri-behavior-integration-idea.md) — gun建议Apple以REA研究Skydive并把Agent行为加入Siri；只是具名功能迁移想法，未提供接口研究或实现。 **[REA · 待验证]**
 - [瓜纳巴拉湾潮流可视化：Aaron Becker从海军桌面应用取数据，Agent辅助Rust渲染](../cases/brazilian-navy-desktop-data-agent-webgpu-rendering.md) — Aaron Becker称数据来自逆向的巴西海军桌面应用，Python预处理、Rust/WebGPU渲染并使用大量Agent代码；未确认AI承担原应用逆向。 **[其他 AI 逆向 · 待验证]**
 - [Blender 5.3内的Final Cut Pro克隆：Luke Chase纠正了原帖的Logic Pro名称](../cases/metalfox-final-cut-pro-blender53-ai-clone.md) — Luke Chase在AI私下项目讨论中列出Blender 5.3内的编辑器克隆，随后纠正是Final Cut Pro而非Logic Pro；没有源码或功能对照。 **[其他 AI 逆向 · 进行中]**
@@ -793,7 +797,7 @@
 - [Claude Desktop每日任务关不掉：Murat用Antigravity检查应用代码定位文件](../cases/antigravity-claude-desktop-recurring-task-removal.md) — Murat Umutlu称Claude与Codex没能关掉每日任务，Antigravity通过研究Claude Desktop代码找到任务文件并删除；没有路径、代码或停跑日志。 **[其他 AI 逆向 · 待验证]**
 - [Merlin 1D手势演示：转述Perplexity从视频重建Web 3D交互](../cases/perplexity-merlin1d-video-webcam-3d-reconstruction.md) — 谁是藏镜人称Perplexity研究2013年发动机演示，做出7677线段与WebCam旋转缩放；没有源码或几何对照，不是恢复真实发动机CAD。 **[其他 AI 逆向 · 待验证]**
 - [pumpfunbots-reverse：研究666个钱包后让Claude先读策略再配机器人](../cases/pumpfunbots-reverse-wallet-study-agent-workflow.md) — zostaff公开七机器人与链上行为研究，帖子建议Claude先读strategy-research；固定README能核对文档与dry-run示例，不能证明收益或AI完成全部逆向。 **[其他 AI 逆向 · 进行中]**
-- [oh my hermes：HOPE称研究记忆系统以增强Hermes长期保留](../cases/oh-my-hermes-memory-system-research-harness.md) — HOPE建议把oh-my-hermes仓库交给Agent拆读并移植所需功能；文档描述路由、记忆与验证门，零开销及长期保留改善仍未测。 **[其他 AI 逆向 · 进行中]**
+- [oh my hermes：HOPE称研究记忆系统以增强Hermes长期保留](../cases/oh-my-hermes-memory-system-research-harness.md) — HOPE建议选择性研究oh-my-hermes，具体提出给Claude Code／Antigravity移植记忆系统、给本地模型harness提取优化、给技能仓库提取路由；均是迁移建议，未报告集成实测。 **[其他 AI 逆向 · 进行中]**
 - [android-ad-cleaner：让Agent关闭国产Android广告开关的可回滚流程](../cases/android-ad-cleaner-agent-reversible-settings-workflow.md) — 候选介绍不用root、不刷固件的广告开关清理，提供桌面端和Agent执行路径；公开同名仓库匹配用途，但测试机型与回滚效果未独立验证。 **[未确认使用 REA · 相关项目]**
 - [XRP异常铸币漏洞：AI研究旧代码并写验证的未核验转述](../cases/xrp-ai-agent-minting-bug-secondary-report.md) — VK_ROXy转述Agent研究XRP相关旧代码，称发现单笔可生成18万亿XRP的问题并写验证；未给团队、编号或测试环境，后接REA推广不证明用REA发现。 **[其他 AI 逆向 · 待验证]**
 - [GCSA Agent：CyberGym Level1达91.3%的安全研究转述](../cases/gcsa-agent-cybergym-security-research-report.md) — GCSA Agent的91.3% CyberGym Level1成绩仍是转述；后帖补充漏洞版触发、修复版不触发的成功定义，以及调查与交易回放背景，未取得评测提交或日志。 **[其他 AI 逆向 · 待验证]**
