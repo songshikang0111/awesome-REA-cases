@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Codex改键盘固件：Son Luong的进行中补丁报告](../cases/son-luong-codex-keyboard-firmware-patching.md) — Son Luong称Codex正在为自己的键盘打固件补丁；未给机型、改动内容或刷写测试，不认定已经成功运行。 **[其他 AI 逆向 · 待验证]**
+- [瓶盖大小的DJ唱盘：Fuse提出用Claude重做ESP32触觉划碟固件](../cases/esp32-haptic-mini-dj-turntable-claude-rebuild-idea.md) — Fuse以现有迷你唱盘为参考，建议让Claude写ESP32电机位置、屏幕唱片及音频划碟联动；未证明被引用原机由AI制作。 **[其他 AI 逆向 · 待验证]**
+- [Colossus RTOS复活：Claude与Qwen辅助模拟ColdFire并补回遗失ROM](../cases/colossus-rtos-mcf5307-claude-qwen-rom-reconstruction.md) — 长文转述Miron Vranjes用AI复活2008年课程RTOS，模拟MCF5307并从内核调用补ROM；浏览器故事生成与速度均未在此实测。 **[其他 AI 逆向 · 待验证]**
 - [Miniforum NAS替代固件：Marcelo让Claude做Arch系统与备份流程](../cases/miniforum-nas-claude-arch-firmware-backup.md) — 因不满意NAS原固件，Marcelo请Claude做Arch替代固件与主机备份流程；未报告型号、刷写或恢复测试。 **[其他 AI 逆向 · 待验证]**
 - [索尼相机循环重启：AI改造热潮中的二手失败报告](../cases/sony-camera-ai-firmware-bootloop-secondary-report.md) — 评论转述索尼改造项目11月28日安装未充分测试程序后不断重启；未给机型或原始文档，不认定永久变砖。 **[其他 AI 逆向 · 待验证]**
 - [键盘固件拆不开：Cande对Gemini的失败反馈](../cases/cande-gemini-keyboard-firmware-decomposition-failure.md) — Cande抱怨Gemini频繁宣称创新却拆不开键盘固件；未给设备、文件或报错，不推断加密或拒答。 **[其他 AI 逆向 · 待验证]**

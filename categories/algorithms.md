@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [LLM-GoAsm：从编译后的Go汇编反推模型作者，组合分类报告64.32%](../cases/llm-goasm-compiled-go-model-authorship-attribution.md) — Dubniczky等研究五类模型代码编译后的风格归因；摘要报告简化汇编上XGBoost加CodeT5达64.32%，不等于任意二进制作者识别。 **[其他 AI 逆向 · 分析测试]**
+- [《上岸这件小事》实拍转动画：檀奕的Astra参考重建路线](../cases/astra-shangan-live-action-reference-animation-idea.md) — Astra视频教程以《上岸这件小事》提出实拍转动画；让Codex读取参考或先抽关键帧，再以程序重做，未提供逐帧对照。 **[其他 AI 逆向 · 待验证]**
 - [Parkour重做WWDC24跑酷镜头：cpp-3d-styles的Astra代码动画转述](../cases/cpp-3d-styles-wwdc24-parkour-reference-rebuild.md) — 介绍者称Peter Gostev的Astra／审片工作流以纯C++和CPU重做WWDC24跑酷长镜头，未查看原片与重建对照。 **[其他 AI 逆向 · 待验证]**
 - [rustd：针对工作区编译缓慢的AI辅助Rust编译器原型转述](../cases/rustd-ai-rust-compiler-prototype-report.md) — 文章转述以工作区编译慢解释rustd的动机；DioxusLabs文档确认人类指导的AI辅助编译守护进程，复用rust-analyzer，但明确没有借用检查，仍需要rustc。 **[其他 AI 逆向 · 进行中]**
 - [Blaze：Rust治理文章列出的AI辅助编译器原型](../cases/blaze-ai-rust-compiler-prototype-report.md) — 美国攻略转述文章列出Blaze作为五个AI辅助Rust编译器原型之一；没有单独说明技术路线、目标性能或健全性。 **[其他 AI 逆向 · 进行中]**

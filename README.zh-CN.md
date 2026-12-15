@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3908 个案例与项目
+# 3915 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 15 日 15:54 · **最近维护：**2026 年 12 月 15 日 20:22 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 15 日 19:58 · **最近维护：**2026 年 12 月 16 日 00:02 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -25,7 +25,7 @@
 **10 个值得读的案例**：重建旧编译器，让原机N64联网，把GameCube水上竞速带进VR，读懂机床梯形图，也重做语音控屏交互。具体用途和可查看证据比自动化口号重要；样本通过不代表全输入兼容或机床安全。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
-2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-14`介绍；`2026-12-13`固定GUI文档 — **Rust、分页MCP与桌面预览**把伪代码接回所引指令。Windows预览未签名，须匹配0.2.2引擎；**Ask Agent只复制提示**，不发消息。已读文档，未运行GUI；基准仍为项目口径，样本文本可注入Agent。`分析测试`
+2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-15`试用摘要；`2026-12-13`固定GUI文档 — **Rust与分页MCP**把伪代码接回指令。tar 1.35试用转述**1038函数用1.12—1.17秒，其中29项partial**：速度不等于正确性。Windows GUI未签名，须匹配0.2.2；Ask Agent只复制提示。本合集未运行，样本文本可注入Agent。`分析测试`
 3. **[SC64 Link：让原机N64联网](cases/sc64-link-summercart64-claude-esp32-usb-wifi.md)** · `2026-12-12`作者串；`2026-12-05`固定文档 — Hudson Brendon将**SummerCart64逆向与新ESP32-S3固件归功Claude**，不用在主机旁留PC即可接Wi-Fi、成就与云存档。网战只试Mario Kart 64，成就采样可能漏帧，默认无密码须留意。已读文档，未测硬件。`进行中`
 4. **[USB Blaster克隆：追溯CPLD来自哪里](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06`作者文章；`2026-12-07`转述 — Doug Brown让**Claude迭代Quartus设计**，首次差90个熔丝，再由人提供ixo-jtag背景。作者报告**两款克隆各30682熔丝全匹配**，不等于唯一原始源码或GPL判决。已读文章，未重跑对照。`分析测试`
 5. **[CleverGit：更快，还是少做了工作？](cases/clevergit-llm-git-reimplementation-benchmark-audit.md)** · `2026-12-12`核对与回复 — Robert Penner称以**Astra、Claude与Neon**检查Git重实现，指出fsck、gc、archive工作量不同。**32335项上游测试通过**不证明同语义加速；回复称仍在扩测真实仓库。源码核对结论来自作者，本合集未复现。`分析测试`
@@ -52,9 +52,9 @@
 | 分类 | 数量 |
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **728** |
-| [硬件与设备互通](categories/hardware.md) | **995** |
-| [应用与客户端](categories/apps.md) | **1555** |
-| [算法与功能重建](categories/algorithms.md) | **630** |
+| [硬件与设备互通](categories/hardware.md) | **998** |
+| [应用与客户端](categories/apps.md) | **1557** |
+| [算法与功能重建](categories/algorithms.md) | **632** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

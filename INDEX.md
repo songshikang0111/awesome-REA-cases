@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3908 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3915 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（728）
-- [硬件与设备互通](categories/hardware.md)（995）
-- [应用与客户端](categories/apps.md)（1555）
-- [算法与功能重建](categories/algorithms.md)（630）
+- [硬件与设备互通](categories/hardware.md)（998）
+- [应用与客户端](categories/apps.md)（1557）
+- [算法与功能重建](categories/algorithms.md)（632）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -84,7 +84,7 @@
 - [GRG防AI游戏复制：Bobopig发布代码层防护，录屏视觉防御仍是研究idea](cases/bobopig-grg-ai-game-cloning-defense-project.md) — Bobopig称开源GRG阻止AI代码层逆向复制，回复区承认录屏重建是另一条路线，拟研究让AI看不清画面；未核代码或防护效果。 **[未确认使用 REA · 相关项目]**
 - [Samsung电视Xbox App搬到PC：用户建议Claude反编译串流客户端](cases/samsung-tv-xbox-app-claude-pc-streaming-idea.md) — 用户称Samsung电视Xbox App可串流GTA 6，提议Claude下载反编译并移植至PC等平台；没有执行记录，游戏可用性、协议与授权均未核。 **[其他 AI 逆向 · 待验证]**
 - [Mizzurna动画生成异常短评：反编译未完成，Claude已开始制作动画](cases/mizzurna-claude-animation-before-decompilation-report.md) — 回复者称Claude在Mizzurna反编译尚未完成时创建动画，形容结果令人不安；只见短评，未确定版本、作者分工或实际动画错误。 **[其他 AI 逆向 · 进行中]**
-- [Euphoria加密汉化补丁：人工加AI逆向六小时后，作者转向从日版重译](cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng称加密汉化补丁层层套娃，人工与AI逆向六个多小时后决定基于日版自己翻译并纠错；没有报告成功解密或完成新译本。 **[其他 AI 逆向 · 待验证]**
+- [Euphoria：汉化补丁逆向受阻后，作者拟用AI逐项研究HD版渲染差异](cases/euphoria-localization-patch-ai-reversing-abandoned.md) — Yufan Sheng此前称补丁保护令六个多小时人工与AI逆向受阻；12月15日又报告YU-RIS SDK与Euphoria HD同版本号下渲染实现不同，拟逐项交AI研究，未报告引擎恢复或新译本完成。 **[其他 AI 逆向 · 待验证]**
 - [Game Release Guard：用AI Skill与本地MCP审计五引擎游戏的逆向暴露面](cases/game-release-guard-ai-five-engine-exposure-audit.md) — 候选介绍grg v0.8.2；固定v0.8.5文档给五引擎AI审计与加固流程，报告Unity／Cocos／Godot结果，但UE真实打包未验证，GameMaker部分仅合成测试。 **[其他 AI 逆向 · 相关项目]**
 - [Doodle Jump clean-room重建推广：50输入对照从49到50通过的未核报告](cases/doodle-jump-opus-rea-fifty-input-clean-room-report.md) — 推广帖称Opus 5.5一晚重建Doodle Jump，REA分离观察、推断、规格与实现，50输入最终全匹配；无代码或测试记录，不视为独立核验。 **[REA · 待验证]**
 - [应对AI扒游戏包：剥离符号、外置Ed25519私钥与逐构建种子的防护idea](cases/game-build-antireversing-symbol-strip-ed25519-seed-idea.md) — 转述一个未具名开源防护项目，用不随包的信息、随机种子和服务端逻辑降低一键复用；未证明抵御AI或延缓多少时间。 **[未确认使用 REA · 待验证]**
@@ -757,6 +757,9 @@
 
 ### 硬件与设备互通
 
+- [Codex改键盘固件：Son Luong的进行中补丁报告](cases/son-luong-codex-keyboard-firmware-patching.md) — Son Luong称Codex正在为自己的键盘打固件补丁；未给机型、改动内容或刷写测试，不认定已经成功运行。 **[其他 AI 逆向 · 待验证]**
+- [瓶盖大小的DJ唱盘：Fuse提出用Claude重做ESP32触觉划碟固件](cases/esp32-haptic-mini-dj-turntable-claude-rebuild-idea.md) — Fuse以现有迷你唱盘为参考，建议让Claude写ESP32电机位置、屏幕唱片及音频划碟联动；未证明被引用原机由AI制作。 **[其他 AI 逆向 · 待验证]**
+- [Colossus RTOS复活：Claude与Qwen辅助模拟ColdFire并补回遗失ROM](cases/colossus-rtos-mcf5307-claude-qwen-rom-reconstruction.md) — 长文转述Miron Vranjes用AI复活2008年课程RTOS，模拟MCF5307并从内核调用补ROM；浏览器故事生成与速度均未在此实测。 **[其他 AI 逆向 · 待验证]**
 - [Miniforum NAS替代固件：Marcelo让Claude做Arch系统与备份流程](cases/miniforum-nas-claude-arch-firmware-backup.md) — 因不满意NAS原固件，Marcelo请Claude做Arch替代固件与主机备份流程；未报告型号、刷写或恢复测试。 **[其他 AI 逆向 · 待验证]**
 - [索尼相机循环重启：AI改造热潮中的二手失败报告](cases/sony-camera-ai-firmware-bootloop-secondary-report.md) — 评论转述索尼改造项目11月28日安装未充分测试程序后不断重启；未给机型或原始文档，不认定永久变砖。 **[其他 AI 逆向 · 待验证]**
 - [键盘固件拆不开：Cande对Gemini的失败反馈](cases/cande-gemini-keyboard-firmware-decomposition-failure.md) — Cande抱怨Gemini频繁宣称创新却拆不开键盘固件；未给设备、文件或报错，不推断加密或拒答。 **[其他 AI 逆向 · 待验证]**
@@ -1755,6 +1758,8 @@
 
 ### 应用与客户端
 
+- [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
+- [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
 - [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟研究Skydive并用Astra／Fable做Freefall；固定文档列macOS、分行执行和安全门，Live预览与OpenAI实时后端未实测边界仍在。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
@@ -1889,7 +1894,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；12月14日候选补充桌面GUI，固定0.2.2文档限定Windows未签名预览与Ask Agent只复制提示。旧基准保持各自口径，未运行或独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；12月15日试用转述tar 1.35的1038函数用1.12—1.17秒、29项partial。固定0.2.2文档限定Windows未签名GUI与Ask Agent只复制提示；速度不是正确性，未独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3313,6 +3318,8 @@
 
 ### 算法与功能重建
 
+- [LLM-GoAsm：从编译后的Go汇编反推模型作者，组合分类报告64.32%](cases/llm-goasm-compiled-go-model-authorship-attribution.md) — Dubniczky等研究五类模型代码编译后的风格归因；摘要报告简化汇编上XGBoost加CodeT5达64.32%，不等于任意二进制作者识别。 **[其他 AI 逆向 · 分析测试]**
+- [《上岸这件小事》实拍转动画：檀奕的Astra参考重建路线](cases/astra-shangan-live-action-reference-animation-idea.md) — Astra视频教程以《上岸这件小事》提出实拍转动画；让Codex读取参考或先抽关键帧，再以程序重做，未提供逐帧对照。 **[其他 AI 逆向 · 待验证]**
 - [Parkour重做WWDC24跑酷镜头：cpp-3d-styles的Astra代码动画转述](cases/cpp-3d-styles-wwdc24-parkour-reference-rebuild.md) — 介绍者称Peter Gostev的Astra／审片工作流以纯C++和CPU重做WWDC24跑酷长镜头，未查看原片与重建对照。 **[其他 AI 逆向 · 待验证]**
 - [rustd：针对工作区编译缓慢的AI辅助Rust编译器原型转述](cases/rustd-ai-rust-compiler-prototype-report.md) — 文章转述以工作区编译慢解释rustd的动机；DioxusLabs文档确认人类指导的AI辅助编译守护进程，复用rust-analyzer，但明确没有借用检查，仍需要rustc。 **[其他 AI 逆向 · 进行中]**
 - [Blaze：Rust治理文章列出的AI辅助编译器原型](cases/blaze-ai-rust-compiler-prototype-report.md) — 美国攻略转述文章列出Blaze作为五个AI辅助Rust编译器原型之一；没有单独说明技术路线、目标性能或健全性。 **[其他 AI 逆向 · 进行中]**
