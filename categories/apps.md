@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Muse云电脑里的逆向工人：Jegan用DSH沙箱接手机调度](../cases/muse-cloud-dsh-phone-reverse-engineering-sandbox.md) — Jegan称在Muse Linux云电脑沙箱安装DeepSeek Harness，再用DSH go手机配对；逆向工人与验收分开，隔离效果未测试。 **[其他 AI 逆向 · 相关项目]**
+- [DeepSeek配REA研究Skydive：Gianfranco P.的桌面端探索自述](../cases/gianpaj-deepseek-rea-skydive-desktop-study.md) — Gianfranco P.称用DeepSeek与REA逆向Skydive桌面端，只说自己理解了部分内容，未报告替代版或完整恢复。 **[REA · 进行中]**
+- [Obsidian补Agent运行能力：借REA研究Electron应用的集成idea](../cases/obsidian-rea-electron-agent-sandbox-integration-idea.md) — 一条回复建议Obsidian参考前沿AI Electron应用，加入沙箱／虚拟机及任务执行，并明确提REA；尚无实现。 **[REA · 待验证]**
+- [duper-cves：Agent对比iOS补丁定位修复点，区分指令证据与CVE形状匹配](../cases/duper-cves-ios-agent-patch-diff-maps.md) — 项目称十二Agent从iPhone17,5两版固件映射82条公告，约45条指令级确认；固定文档还给27.3后续与未定位项，非82个独立验证0day。 **[其他 AI 逆向 · 分析测试]**
+- [Argusic试装jadx：自报九分钟会话、1138测试与DEX／APK反编译](../cases/argusic-jadx-agent-install-decompilation-test.md) — 宣传帖称Agent在干净机器从aebeed5构建jadx，自动修一次错误并启动CLI／GUI；数字来自其日志转述，未核完整录像。 **[其他 AI 逆向 · 分析测试]**
+- [OpenCode逆向研究环境受限：Dodge称Claude生成规则影响本地Qwen](../cases/dodge-security-opencode-harness-claude-rule-restriction-report.md) — Dodge This Security称让Claude制作恶意样本研究harness时，生成的agents.MD限制了后续本地Qwen；未公开文件，不把故意破坏的指控当事实。 **[其他 AI 逆向 · 待验证]**
 - [Freefall的Windows分支：Chris Tabasco报告移植并增加专用界面](../cases/freefall-windows-fork-dedicated-ui.md) — Chris称从Skydive逆向替代项目再做Windows版，并回复Walid确认fork与专用UI；未核仓库、AI分工或运行。 **[未确认使用 REA · 待验证]**
 - [Skydive指挥Claude Code仿做Apple Notes：50分钟的录像转述](../cases/skydive-claude-apple-notes-50-minute-rebuild.md) — Mr. Next转述边做饭边让Skydive指挥Claude Code在50分钟仿做Apple Notes；没有功能覆盖或数据兼容证据。 **[其他 AI 逆向 · 待验证]**
 - [ShipArmor：Bobopig宣布防AI逆向与自动克隆的开源防护项目](../cases/shiparmor-ai-reverse-engineering-defense.md) — Bobopig宣布ShipArmor用于防AI逆向、未授权Agent与自动克隆；仅有发布自述，没有防护原理或攻防验证。 **[未确认使用 REA · 相关项目]**
@@ -299,7 +305,7 @@
 - [受限CPU制造软件：asapum_asidum提出逆向配AI模拟迭代重建的idea](../cases/ai-simulation-restricted-cpu-manufacturing-software-idea.md) — 作者假设由中国主导逆向与AI模拟重建受限CPU制造软件，再改进；未指定产品或技术路线，不是已启动项目。 **[其他 AI 逆向 · 待验证]**
 - [AppAutopsy：Pradeep Singh让AI研究应用流程与架构，区分确认与推断](../cases/appautopsy-evidence-based-ai-app-inspection-workflow.md) — 作者宣布Android、iOS与Web的开源研究工作流，要求报告区分Confirmed与Inferred，并解释推断依赖行为、API和交互；没有公开实测结果。 **[其他 AI 逆向 · 相关项目]**
 - [595万Token后仍失败：Mr. Rogers转述本地LLM研究Windows exe损坏二进制](../cases/maddenfilmroom-local-llm-windows-exe-failure.md) — 候选指向编译后二进制的Agent护栏讨论，父帖称595万本地LLM Token后出现二进制损坏、错误提交与npm test建议；目标与日志未取得。 **[其他 AI 逆向 · 待验证]**
-- [Clay的两条重建自述：REA／Artifact与Claude+Grok的Apollo交付](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 保留Cédric的REA／Claude Artifact与Cloudflare自述；另一用户称四月用Claude+Grok重建Clay、改进intent scraping并向Apollo作headless交付。两者未确认同项目，无等价测试。 **[REA · 待验证]**
+- [Clay重建自述：REA／Artifact、Apollo交付与Monid的Claude Code Agent版](../cases/clay-rea-claude-artifact-cloudflare-rebuild-project.md) — 保留旧REA／Artifact与Apollo交付说法；Monid新增Claude Code内客户画像、数据补全瀑布与外联自述。各实现未确认相同，零订阅不等于零成本或功能等价。 **[REA · 待验证]**
 - [Cap录屏故障：明子206称Gemini逆向exe与配置后改用CPU编码](../cases/cap-exe-gemini-carbon-encoder-fallback-repair-report.md) — Gemini 4 Carbon分析94MB Cap.exe和28天日志的作者报告：硬件编码失败且降级未触发，改JSON配置后恢复；没有反汇编或修复前后测试。 **[其他 AI 逆向 · 待验证]**
 - [没有API也能派活：haibyedream称本地Agent驱动AWS Quick审调用脚本](../cases/aws-quick-local-agent-no-api-self-audit-report.md) — 作者称在断网代码沙箱条件下，不开高危浏览器调试口驱动AWS Quick，首单80.39秒返回四个阻断bug；实现和bug未读。 **[其他 AI 逆向 · 待验证]**
 - [从参考视频复建可交互3D：端哥试YouArt／Fable，评论补述交互逻辑提取](../cases/youart-fable-interactive-3d-reference-video-rebuild-report.md) — ZC回复端哥的YouArt案例，提界面控件、动作触发与参数调节；原作者报告Fable 5.2分析和复刻，但未取得作品或交互测试。 **[其他 AI 逆向 · 待验证]**

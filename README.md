@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3930 cases & projects
+# 3942 cases & projects
 
-**Latest case source update:** December 15, 2026, 23:58 · **Last maintained:** December 16, 2026, 00:32 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 16, 2026, 03:57 · **Last maintained:** December 16, 2026, 04:10 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,13 +22,13 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, modernize GameCube controls, inspect CNC ladder programs and rebuild voice-driven desktop control. Concrete uses and inspectable evidence matter more than automation claims; passing samples are not universal compatibility or machine safety. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, map iOS patch sites, modernize GameCube controls and inspect CNC ladder programs. Concrete uses and inspectable evidence matter more than automation claims; a located check is not a validated exploit, and passing samples are not universal compatibility or machine safety. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-15` trial digest; `2026-12-13` pinned GUI docs — **Rust and paged MCP** connect pseudocode to instructions. A tar 1.35 trial reports **1,038 functions in 1.12–1.17 seconds, 29 partial**: speed is not correctness. The unsigned Windows GUI needs 0.2.2; Ask Agent only copies prompts. Not run here; sample text can inject agents. `Analysis test`
 3. **[SC64 Link: put an original N64 online](cases/en/sc64-link-summercart64-claude-esp32-usb-wifi.md)** · `2026-12-12` author thread; `2026-12-05` pinned docs — Hudson Brendon credits **Claude-assisted SummerCart64 research and new ESP32-S3 firmware** for Wi-Fi, achievements and cloud saves without a nearby PC. Netplay was tried only with Mario Kart 64; achievement sampling can miss frames, and password-free defaults need care. Docs read, hardware not tested here. `In progress`
 4. **[USB Blaster clones: trace the CPLD's origin](cases/en/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06` author article; `2026-12-07` retelling — Doug Brown has **Claude iterate Quartus designs**, then supplies ixo-jtag context after a first result misses 90 fuses. He reports **all 30,682 fuses matching on each of two clones**; not unique source recovery or a GPL ruling. Article read, comparison not rerun. `Analysis test`
-5. **[CleverGit: faster, but is it equivalent?](cases/en/clevergit-llm-git-reimplementation-benchmark-audit.md)** · `2026-12-12` audit and reply — Robert Penner credits **Astra, Claude and Neon** with checking a Git reimplementation: fsck, gc and archive reportedly do different work. **32,335 passing upstream tests** do not establish equal-semantics speedups; a reply describes broader real-repository testing underway. Source-level findings are the author's, not reproduced here. `Analysis test`
+5. **[duper-cves: map patches back to iOS code](cases/en/duper-cves-ios-agent-patch-diff-maps.md)** · `2026-12-16` report and pinned docs — The project credits **twelve agent sweeps** with mapping **82 advisory lines, about 45 at instruction level** on iPhone17,5. Its 27.3 follow-up retains shape matches and unmapped cases. AI-written reports can be wrong; localization is not an official CVE mapping or 82 verified zero-days. Docs read, no vulnerability tests here. `Analysis test`
 6. **[syntec-plc-ladder: read a machine's binary ladder program](cases/en/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14` introduction; `2026-11-04` pinned docs and CI — An MCP exposes **SYNTEC .lad topology and coil conditions** to AI clients while preserving untouched rows. Eleven public samples and four successful CI jobs are documented; private machine programs were not obtained. Offline validation is not production-machine safety. `In progress`
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[Star Fox Assault: modern aiming on a native PC port](cases/en/star-fox-assault-gcn-recomp-v020.md)** · `2026-12-15` report; `2026-12-14` v0.2.0 release (Beijing time) — bossman-CT's gcn-recomp port documents **120 fps game updates, free aiming and FSR1**. AI-assisted foundations are a commentator's attribution, not autonomous completion. Experimental bots get stuck and cannot use vehicles; no online play. Windows, own USA disc required; docs read, not played here. `In progress`
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **729** |
-| [Hardware & interoperability](categories/en/hardware.md) | **1000** |
-| [Applications & clients](categories/en/apps.md) | **1563** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **638** |
+| [Games & preservation](categories/en/games.md) | **731** |
+| [Hardware & interoperability](categories/en/hardware.md) | **1002** |
+| [Applications & clients](categories/en/apps.md) | **1569** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **640** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

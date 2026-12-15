@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](../cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](../cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](../cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
 - [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](../cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
 - [微信马赛克与Astra像素碰撞：缺少样本的隐私风险转述](../cases/astra-wechat-mosaic-pixel-collision-report.md) — 中文帖称Astra写代码碰撞像素、几分钟还原微信马赛克；没有样本或准确率，不认定能普遍恢复隐去信息。 **[其他 AI 逆向 · 待验证]**

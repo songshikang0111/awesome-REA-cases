@@ -1,7 +1,7 @@
-# Clay的两条重建自述：REA／Artifact与Claude+Grok的Apollo交付
+# Clay重建自述：REA／Artifact、Apollo交付与Monid的Claude Code Agent版
 
 分类：应用与客户端 · REA
-记录日期：2026-12-09
+记录日期：2026-12-16
 阶段：待验证
 
 2026年11月30日17:49:01（北京时间），Cédric（@flyingCedSeg）列出安装REA、指向现有软件、以Claude artifact重建的流程，明确写正在重建Clay；并建议Cloudflare MCP及5美元Worker的后端方案。Clay按原帖名称保留，具体产品版本及域名未确认。
@@ -14,13 +14,17 @@
 
 新帖还暗示将有更便宜的大规模sequencing替代，但没有实现或结果，不当作已完成的附加功能。没有源码、演示、抓取质量、业务覆盖清单或等价测试，整个平台和跨全部业务线仍是作者说法。本合集未运行目标或接触账号，保留unverified。
 
+12月16日03:30:00北京时间，Monid（@MonidHQ）另称逆向Clay并在Claude Code内做Agent版，列出由上下文定义理想客户画像（ICP）、用一句提示建数据补全瀑布、找社交购买信号与个性化外联，并称开源、零订阅。原帖补取确认署名和文字，未观看演示视频或取得源码与许可；零订阅不是零模型／数据费用，也不证明已取代Clay全部数据服务。未表明REA或与前述两种实现有关，各自归因，不拼接成果；没有发送外联、调用数据服务或验证线索质量。
+
 旧候选封存0赞、30浏览、0转发、1回复；12月1日候选0赞、25浏览、0转发、0回复；完成及全功能仅作者说法。
 2026-12-09新候选封存0赞、183浏览、0转发、0回复；四月是回溯实施时间，12月9日为公开报告时间，未核交付。
+2026-12-16候选封存91赞、11253浏览、12转发、31回复；传播快照不是数据服务等价测试。
 
 ## 来源
 
 - [flyingCedSeg的Clay重建与Cloudflare建议，2026-11-30 17:49:01北京时间](https://x.com/i/status/2127339106485096618)
 - [Cédric称复制Clay完成、后端在Cloudflare，2026-12-01 17:26:48北京时间](https://x.com/i/status/2127695902831763488)
 - [另一用户的Claude+Grok重建Clay与Apollo headless交付自述，2026-12-09 00:53:35北京时间](https://x.com/i/status/2130345055428788226)
+- [Monid的Claude Code内Clay Agent版自述，2026-12-16 03:30:00北京时间](https://x.com/i/status/2132921132311363942)
 
 [English](en/clay-rea-claude-artifact-cloudflare-rebuild-project.md) | [返回目录](../README.zh-CN.md)

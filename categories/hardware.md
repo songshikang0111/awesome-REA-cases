@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [拆焊加热器参考重做：Fuse提出让Claude写ESP32温控固件](../cases/fuse-esp32-transistor-desolder-heater-claude-rebuild-idea.md) — Fuse以视频装置为参考，提出Claude重做ESP32加热与显示固件；250°C和双18650来自介绍，不是安全验证或已运行的AI作品。 **[其他 AI 逆向 · 待验证]**
+- [十美元ESP32桌面钟改AI用量屏：Ahmed的Claude自定义固件idea](../cases/ahmed-esp32-desk-clock-claude-ai-usage-monitor-idea.md) — Ahmed Samir建议把廉价ESP32桌面钟改成AI用量监视器，并提开源项目；具体硬件、计量接口和刷机结果未核。 **[其他 AI 逆向 · 待验证]**
 - [MSI Raider 16的Linux EC支持：因变砖风险放弃Agent修复的idea](../cases/msi-raider16-ec-linux-agent-fix-declined-idea.md) — Jeffrey Sauer因Linux缺EC支持无法限充80%及切散热档，考虑让Agent修复但未敢冒险，转回Windows。 **[其他 AI 逆向 · 待验证]**
 - [Hexagon扫描转CAD：工业评论中的AI曲面重建更新](../cases/hexagon-ai-scan-to-cad-secondary-report.md) — 中文评论称Hexagon更新逆向软件，以AI加速三维扫描到CAD；产品名、版本、误差与样本未给，不能并入QUICKSURFACE。 **[其他 AI 逆向 · 相关项目]**
 - [Codex改键盘固件：Son Luong的进行中补丁报告](../cases/son-luong-codex-keyboard-firmware-patching.md) — Son Luong称Codex正在为自己的键盘打固件补丁；未给机型、改动内容或刷写测试，不认定已经成功运行。 **[其他 AI 逆向 · 待验证]**
@@ -541,7 +543,7 @@
 - [备用红米手机：明子206开始用Codex核查监控担忧](../cases/redmi-codex-monitoring-investigation-report.md) — 明子206看到红米监控指控后，称正用Codex逆向分析自用备用机；尚无型号、目标组件或调查结论，担忧不是监控证据。 **[其他 AI 逆向 · 进行中]**
 - [汽车OBD设置idea：想让AI研究原厂调试软件能改的选项](../cases/ai-obd-vendor-settings-research-idea.md) — 发帖者想用AI逆向OBD，因为部分设置能通过厂商调试软件修改；没有车型、选项、协议或实际实现。 **[其他 AI 逆向 · 待验证]**
 - [VideoCore II固件idea：先补SLEIGH解码，再让AI经MCP研究](../cases/onryo-videocore2-sleigh-ghidra-mcp-ai-pipeline-idea.md) — Onryo针对Ghidra缺少VideoCore II支持的讨论提出定制解码与AI迭代管线；独立验证是计划步骤，不是已经完成的验证。 **[其他 AI 逆向 · 待验证]**
-- [Tidbyt脱离原厂云：Sean Oliver用Claude迁移Tronbyt并处理固件备份](../cases/sean-oliver-tidbyt-tronbyt-claude-local-migration.md) — Sean称Claude帮助Tidbyt改用Home Assistant上的Tronbyt，显示日历倒计时与Things任务；原厂固件备份以256KB分块解决长读取失败，均未独立复核。 **[其他 AI 逆向 · 进行中]**
+- [Tidbyt迁Tronbyt：Sean的Claude备份排障与Meccanica的第一代设备指南](../cases/sean-oliver-tidbyt-tronbyt-claude-local-migration.md) — 保留Sean的Claude／Tronbyt迁移、256KB备份与日历应用自述；Meccanica另发布第一代设备的博客和Claude skill入口，指南与刷机均未核。 **[其他 AI 逆向 · 进行中]**
 - [チャレパ2改造：puyokura称用REA等AI逆向，已有初步结果](../cases/puyokura-charepa2-rea-ai-modification-report.md) — puyokura自述用REA等AI做逆向，当前チャレパ2改造已有结果；未解释缩写、改造功能或测试，不推定解锁和系统移植成功。 **[REA · 进行中]**
 - [Mika手机研究实验台：Android11结合Agent视觉、Root与抓包直读](../cases/mingzi206-mika-android11-reversing-testbed.md) — 明子206报告把定制Mika接入Android11真机的Root、Frida与HTTPS研究环境，双模操作并查只读SQLite；51单测与10HTTPS断言为作者自测。 **[其他 AI 逆向 · 进行中]**
 - [三星电视Home键：Matthias三问Claude后，称无root改键只适用旧固件](../cases/matthias-samsung-tv-home-remap-claude-research.md) — Matthias Förster报告Claude对同一无root改键问题先说不可能、再说容易，研究后才加旧固件限制；没有实际改键或版本验证材料。 **[其他 AI 逆向 · 分析测试]**

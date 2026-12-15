@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [初代Sonic重想象：Yang转述Claude反编译后重做风格、关卡与音乐](../cases/sonic-megadrive-claude-style-level-music-rebuild-report.md) — Yang称有人让Claude反编译Mega Drive初代Sonic再重新设计；没有作者、源码或完成度证据，不与Sonic 2等项目混同。 **[其他 AI 逆向 · 待验证]**
+- [Brianna Wu改SMB2：AI反编译与调代码，Bowsette和速通计时器仍在开发](../cases/brianna-wu-smb2-ai-decompilation-bowsette-timer.md) — Wu明确AI用于反编译和代码调整，精灵工具靠自身经验；串首报告Bowsette组合移动能力及支持存退的计时器，未提供代码或复测。 **[其他 AI 逆向 · 进行中]**
 - [Star Fox Assault v0.2.0：GameCube静态重编译到Windows，120fps与自由瞄准](../cases/star-fox-assault-gcn-recomp-v020.md) — The Gaming Emporium转述bossman-CT大量用AI建立移植基础；项目发布记录确认120fps选项、自由镜头及实验机器人，未在此运行。 **[其他 AI 逆向 · 进行中]**
 - [Stud Wars：Claude辅助《乐高星球大战》GameCube反编译到Windows](../cases/stud-wars-lego-star-wars-claude-gamecube-port.md) — dennis48326以非匹配反编译、Aurora和SDL3制作Windows移植；须自备美版GL5E4F，部分功能未移植，通关与高帧率可靠性未证。 **[其他 AI 逆向 · 进行中]**
 - [RecoPocket：Claude与MiniMax辅助NGPC静态重编译，116镜像只证明进入代码](../cases/recopocket-ngpc-ai-static-recompilation-v010.md) — Chris Kincaid的Windows框架以文档和社区研究重建NGPC，明确归功Claude Sonnet 5.5与MiniMax-m3.1；116镜像启动和18项TCP测试不是全游戏、联机或真机一致性证明。 **[其他 AI 逆向 · 进行中]**
