@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Parkour重做WWDC24跑酷镜头：cpp-3d-styles的Astra代码动画转述](../cases/cpp-3d-styles-wwdc24-parkour-reference-rebuild.md) — 介绍者称Peter Gostev的Astra／审片工作流以纯C++和CPU重做WWDC24跑酷长镜头，未查看原片与重建对照。 **[其他 AI 逆向 · 待验证]**
 - [rustd：针对工作区编译缓慢的AI辅助Rust编译器原型转述](../cases/rustd-ai-rust-compiler-prototype-report.md) — 文章转述以工作区编译慢解释rustd的动机；DioxusLabs文档确认人类指导的AI辅助编译守护进程，复用rust-analyzer，但明确没有借用检查，仍需要rustc。 **[其他 AI 逆向 · 进行中]**
 - [Blaze：Rust治理文章列出的AI辅助编译器原型](../cases/blaze-ai-rust-compiler-prototype-report.md) — 美国攻略转述文章列出Blaze作为五个AI辅助Rust编译器原型之一；没有单独说明技术路线、目标性能或健全性。 **[其他 AI 逆向 · 进行中]**
 - [Relax：因Rust热重载推进缓慢而出现的AI辅助编译器原型转述](../cases/relax-ai-rust-compiler-hot-reload-prototype.md) — 文章转述以热重载需求解释Relax；Makepad一手文档确认AI生成的Rust编译器／JIT重实现，支持运行中打补丁的项目自报，不自动继承Rust安全保证。 **[其他 AI 逆向 · 进行中]**
@@ -199,7 +200,7 @@
 - [从AI交易宣传反查实现：Codex拆开源架构、调用链与链上资金流的学习idea](../cases/codex-web3-trading-architecture-fund-flow-study-idea.md) — 作者提出把未具名AI链上交易项目当技术索引，找开源对应物再用Codex研究钱包授权、PDA、跨链和资金流，最后测试网验证；未报告完成或收益。 **[其他 AI 逆向 · 待验证]**
 - [TapeSwarm：AI写生成程序，工具验证等价电路与BCD层数压缩](../cases/tapeswarm-ai-equivalent-circuit-reconstruction.md) — Blonskr报告500单元协作重建功能等价电路，让AI提结构、工具生成和全输入验证；两位BCD转二进制的一个输出从9层到5层为作者实测自述，未取得网表与验证日志。 **[其他 AI 逆向 · 进行中]**
 - [MeetMoves：从八个购买问题追踪ChatGPT引用，再改页面争取推荐](../cases/meetmoves-chatgpt-citation-recommendation-observation.md) — Amrit Mirchandani称用ChatGPT问答与引用追踪优化Google Meet背景扩展的公开页面，约十周从0/8到两个选扩展问题首推；这是黑盒观察和作者增长报告，不是内部排序算法恢复或因果验证。 **[其他 AI 逆向 · 待验证]**
-- [Popost内测：让Agent从社媒链接重建视频与图文，再进编辑器修改](../cases/popost-agent-social-video-post-reconstruction.md) — 团队宣布Popost内测，称支持从10多个社媒平台链接重做视频图文、200多个模板及20多种Agent；是产品自述，不保证复刻热度或成功率。 **[其他 AI 逆向 · 进行中]**
+- [Popost参考重建：G哥实测首帧纠错、视频换主体与可编辑轮播](../cases/popost-agent-social-video-post-reconstruction.md) — G哥以Codex／popost重做键帽切割、微缩做菜、巨猫与Gemini轮播，记录首帧纠错和199积分；是使用者报告，非零成本或一键必成。 **[其他 AI 逆向 · 进行中]**
 - [Zelva／Rick风格短片：REA Video拆参数，Gemini写Style Bible与Three.js](../cases/antigravity-gemini-zelva-rick-threejs-style-bible.md) — 教程转述用Antigravity与Gemini Neon测参考3D短片的钩子、镜头、语速和反转时点，再固化风格规范、代码渲染并自查；未取得原教程或成片对照。 **[REA · 待验证]**
 - [参考图到步枪外观模型：Claude配无头Blender替代品的版权拒答测试](../cases/claude-headless-blender-rifle-image-reconstruction.md) — 作者称以参考图、Claude生成物和真实步枪作比较，试用无头Blender重实现时遇版权说教；未见附件、模型文件或几何精度测量。 **[其他 AI 逆向 · 分析测试]**
 - [CameraLogBench：去掉元数据，让模型从视频画面反推相机Log曲线](../cases/cameralogbench-video-log-curve-inference.md) — 日报转述MediaStormBench首个子集用330段真实未调色素材反推Log曲线；13模型最高25.9%，附规范也仅27%，不把识别结果当相机来源认证。 **[其他 AI 逆向 · 分析测试]**

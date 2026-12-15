@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Miniforum NAS替代固件：Marcelo让Claude做Arch系统与备份流程](../cases/miniforum-nas-claude-arch-firmware-backup.md) — 因不满意NAS原固件，Marcelo请Claude做Arch替代固件与主机备份流程；未报告型号、刷写或恢复测试。 **[其他 AI 逆向 · 待验证]**
+- [索尼相机循环重启：AI改造热潮中的二手失败报告](../cases/sony-camera-ai-firmware-bootloop-secondary-report.md) — 评论转述索尼改造项目11月28日安装未充分测试程序后不断重启；未给机型或原始文档，不认定永久变砖。 **[其他 AI 逆向 · 待验证]**
+- [键盘固件拆不开：Cande对Gemini的失败反馈](../cases/cande-gemini-keyboard-firmware-decomposition-failure.md) — Cande抱怨Gemini频繁宣称创新却拆不开键盘固件；未给设备、文件或报错，不推断加密或拒答。 **[其他 AI 逆向 · 待验证]**
+- [无资料摄像头接线：Brooks让Claude读ZOYI表并指导探针](../cases/brooks-claude-zoyi-zt703s-undocumented-webcam.md) — Brooks以ZOYI ZT703S、ESP32和开源固件让Claude经Wi-Fi读表，称接通无datasheet笔记本摄像头；未给针脚或电气验证。 **[其他 AI 逆向 · 待验证]**
+- [普通手机接Android Auto：bam_fei称Astra研究Pixel镜像并加高德支持](../cases/bamfei-astra-pixel-android-auto-amap-reconstruction.md) — AARE连车机失败后，作者称GPT研究Pixel镜像与Android Auto状态机协议并加高德支持；未明确最终连接成功。 **[其他 AI 逆向 · 待验证]**
 - [A9迷你Wi-Fi摄像头：vilson因缺连接说明让DeepSeek配合REA研究App](../cases/a9-mini-wifi-camera-deepseek-rea-project.md) — vilson买到无连接说明的A9摄像头，找到可连接的App后让DeepSeek v4.1 Flash逆向；未报告协议、画面读取或替代客户端结果。 **[REA · 进行中]**
 - [Amazon Blink摄像头与同步模块：Danny Hallwood提出LLM逆向免月费idea](../cases/danny-hallwood-blink-camera-sync-llm-idea.md) — Danny Hallwood问有没有人用LLM研究Blink摄像头和同步模块，希望查看图像及检测不必按月付费；无实现、协议或测试。 **[其他 AI 逆向 · 待验证]**
 - [父亲的打印机固件：Ben称Claude帮忙修好，不用买新机](../cases/benstreeet-claude-dad-printer-firmware-repair.md) — Ben一手称用Claude修好父亲的打印机固件，避免换机；品牌、故障、修复方式和逆向深度均未说明。 **[其他 AI 逆向 · 待验证]**

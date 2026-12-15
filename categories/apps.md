@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟研究Skydive并用Astra／Fable做Freefall；固定文档列macOS、分行执行和安全门，Live预览与OpenAI实时后端未实测边界仍在。 **[其他 AI 逆向 · 进行中]**
+- [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
+- [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
+- [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
+- [Arcus／Lighter面板入侵：作者让AI从日志还原接口与策略滥用链](../cases/arcus-lighter-ai-incident-log-reconstruction.md) — 作者称无密码对冲面板被控，AI读日志还原密钥探测和薄盘口交易；18轮、三小时多与17U损失是自述。 **[其他 AI 逆向 · 待验证]**
+- [Oneport：研究Claude Code harness与hooks，在Agent写仓库前检查](../cases/oneport-claude-code-harness-prewrite-security.md) — Bitan称六个月研究hooks与流量做写入前安全层；AI是目标工作流，未说明模型辅助逆向或检测率。 **[其他 AI 逆向 · 进行中]**
 - [Antigravity日志写放大：Chuck Bass转述Codex逆向LogProgress的SSD诊断](../cases/antigravity-codex-logprogress-ssd-write-amplification.md) — 转述称Codex发现Antigravity按秒全量重写膨胀日志，造成大量磁盘写入；210TB与寿命下降20%缺少原始诊断记录，修复尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [随机Windows驱动函数注释：Elias让Claude配合zwordsql反编译的演示](../cases/zwordsql-claude-random-windows-driver-annotation-demo.md) — Elias Bachaalany让Claude从Windows驱动目录挑随机系统驱动及中等函数，用zwordsql反编译并完整注释；附图未核，未给函数、版本或语义测试。 **[其他 AI 逆向 · 分析测试]**
 - [描述现象后反编译Windows DLL：Chunxi Zhang称Neon找到了一个bug](../cases/chunxi-zhang-neon-windows-dll-bug-report.md) — Chunxi Zhang一手称Neon直接反编译Windows DLL找到bug，只需描述现象；DLL、故障、修复与安全影响均未说明。 **[其他 AI 逆向 · 待验证]**
@@ -52,7 +58,7 @@
 - [Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码](../cases/kampus-ai-mvp-figma-token-reconstruction.md) — 作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。 **[未确认使用 REA · 进行中]**
 - [从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述](../cases/claude-code-hooks-harness-security-layer-report.md) — 作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。 **[未确认使用 REA · 进行中]**
 - [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](../cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
-- [GPT-code-video-skills：从参考片拆镜头、反推提示词再代码重建的技能包转述](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — GPT-code-video-skills据称从参考片拆镜头并代码重建；新帖说明662项是分类目录，SAFE只据README评级。rea-video基础、MIT与兼容性为转述，未审代码或运行。 **[其他 AI 逆向 · 相关项目]**
+- [GPT-code-video-skills本地探针：两片实测指出漏镜头与占位边界](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — XiamiToZero报告18.97秒片仅一镜，39秒片默认漏切、降阈值后由4到9镜；抽帧不花模型Token不等于免费出片，VIDEO.md只是骨架。 **[其他 AI 逆向 · 相关项目]**
 - [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](../cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**
 - [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](../cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
 - [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](../cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
@@ -217,7 +223,7 @@
 - [只重建用到的CRM：REA观察报价与开票流程，再用Laravel Rust实现](../cases/rea-laravel-rust-personal-crm-quotation-invoicing.md) — 作者称为摆脱只用两成功能的订阅，已开始重建含报价和开票的小CRM；提供只读观察、脱敏HAR、逐流程规范与导入测试的方法，未报告切换成功。 **[REA · 进行中]**
 - [Jibiki日法词典到macOS：Claude Code从XML和内置样本推原生格式](../cases/marcarea-jibiki-claude-macos-dictionary.md) — MarcArea作者称把Jibiki XML与内置词典样本交Claude Code，数天做出原生.dictionary，再迭代边界与单测；无源码、覆盖率或本合集复测。 **[其他 AI 逆向 · 待验证]**
 - [复活2011小罗贝尔词典：Claude Code逆向.DAT，恢复macOS词条与发音](../cases/marcarea-petit-robert-2011-claude-dat-recovery.md) — MarcArea作者报告从已不能运行的PowerPC/i386版Le Petit Robert提取二进制数据，恢复原生词典和音频；数天完成为自述，未提供转换器或完整性测试。 **[其他 AI 逆向 · 待验证]**
-- [Sculta（原Forma）：为Agent重建无头Blender工作流，保留多次尝试评测边界](../cases/forma-rust-headless-blender-agent-modeling.md) — 原Forma现为Sculta；Rust管道重建部分bpy工作流。旧67对照首次67.2%、三次95.5%；新固定文档增解析B-rep STEP与100场景检查，均为项目报告而非全Blender等价。 **[其他 AI 逆向 · 分析测试]**
+- [Sculta（原Forma）：为Agent重建无头Blender工作流，保留多次尝试评测边界](../cases/forma-rust-headless-blender-agent-modeling.md) — 原Forma现Sculta，重建部分bpy工作流；新转述补v0.4.7跨平台包、列表网格及打印配置。首次／多次通过率与各套件须区分，非完整Blender等价。 **[其他 AI 逆向 · 分析测试]**
 - [Oil Slide：把AI整页设计图量测重建为可编辑HTML和原生PPTX](../cases/oil-slide-image-editable-html-pptx-reconstruction.md) — 作者报告本机从设计图量配色与坐标，编译出11个原生文本框和独立插图；固定文档确认图到可编辑幻灯片工作流，时延与95项单测仍未在此重跑。 **[其他 AI 逆向 · 分析测试]**
 - [摆脱冥想计时器广告：Wired文章译文中的AI自制iOS替代品](../cases/wired-ai-meditation-timer-reimplementation-report.md) — 一篇Wired文章的中文转贴称，原文作者不懂Swift却借AI重做常用冥想计时器；仅为个人替代品自述，没有应用名或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [细化网络访问拦截：Wired译文作者称让AI另起SelfControl版本](../cases/wired-ai-selfcontrol-network-filter-fork-report.md) — Wired中文转贴中的原文作者称机器基于SelfControl代码另做版本，以更细地控制网络访问；未取得分支、规则或测试。 **[其他 AI 逆向 · 待验证]**
@@ -904,7 +910,7 @@
 - [Phison自有代码分析：转述新版Opus拒绝、旧版继续的受阻对照](../cases/phison-own-code-opus-refusal-secondary-report.md) — ZHU YAJUN转述Phison工程师研究自家代码遭Opus 5.5拒绝，切回4.8继续；没有工程师原帖、提示或二进制，不能证明具体政策因果或版本优劣。 **[其他 AI 逆向 · 待验证]**
 - [REA-VIDEO：逐镜制作研究、使用者反馈与竞争方比较边界](../cases/rea-video-shot-breakdown-rebuild-report.md) — REA-VIDEO逐镜研究制作方法；12月8日使用者补充Win11隔离环境的dual_role.mp4拆解与复核命令、OpenCV headless替换及首次模型下载。未重跑，不把可安装或7秒复核当准确率。 **[其他 AI 逆向 · 相关项目]**
 - [chameleon：Oracle自称在做oracle7驱动的REA卫星模型](../cases/chameleon-oracle7-rea-satellite-report.md) — Oracle把chameleon列为自己的satellite models之一，并称其为oracle7版REA；没有架构、代码、目标测试或可用接口。 **[REA · 进行中]**
-- [搜狗输入法：用AI研究断网、禁更新与禁广告脚本的转述idea](../cases/sogou-input-ai-offline-adblock-script-idea.md) — 三项AI话题清单点名研究搜狗输入法并制作一键脚本，发布者自承未核实功能；没有脚本、版本或测试，不宣称隐私与离线能力已实现。 **[其他 AI 逆向 · 待验证]**
+- [搜狗输入法广告组件：从脚本idea到DeepSeek列举组件的自述](../cases/sogou-input-ai-offline-adblock-script-idea.md) — 旧断网禁广告脚本idea新增DeepSeek-V4.1-Flash-1214／dsh-purge列组件报告；识破注入仍回答不等于已去广告，也不是法律合规证明。 **[其他 AI 逆向 · 待验证]**
 - [上海AI算力中转刑案：转述AI脚本与签名滥用的法律风险](../cases/shanghai-ai-api-signature-abuse-court-report.md) — 帖文转述宗某某借AI研究未公开接口、批量账号与伪造签名转售算力，被判三年缓刑；未取得判决或原始技术记录，只作风险案例，不提供绕过方法。 **[其他 AI 逆向 · 待验证]**
 - [zeroauthy：OccupySaaS的Auth0兼容身份服务，完整替代仍是目标](../cases/occupysaas-auth0-ai-cleanroom-report.md) — 公开zeroauthy按文档与开放标准重建Auth0身份服务；11月6日转述称已出rc.1并给Claude提交统计，仍早期预览，未证明全量兼容或生产可用。 **[其他 AI 逆向 · 进行中]**
 - [SalesCompel：OccupySaaS的Salesforce替代候选，文档明确未生产就绪](../cases/occupysaas-salesforce-ai-cleanroom-report.md) — AI重建Salesforce对应早期Go/PostgreSQL与Vue项目；11月6日新转述仍只谈账号和联系人，旧文档局部验收不等于完整兼容或生产可用。 **[其他 AI 逆向 · 进行中]**
@@ -1453,7 +1459,7 @@
 - [Codex 下一句预测：研究提示词与配置后移到 Pi](../cases/codex-pi-next-hint.md) — 作者称提取版本5的预测配置并实现 pi-next-hint，提示不自动发送。 **[未确认使用 REA · 待验证]**
 - [飞书：Codex + REA 分析客户端后实现双账号并行](../cases/feishu-dual-instance-codex-rea.md) — 研究飞书8.1.17的模块与单实例边界，在本机副本隔离数据目录。 **[REA · 待验证]**
 - [洛克输入法：研究 Typeless 后用苹果端侧能力做本地输入](../cases/rokoinput-apple-local-voice.md) — 作者报告 REA 辅助研究后制作 Roko Input，公开源码并强制端侧语音识别。 **[REA · 进行中]**
-- [ReaCut：研究剪映本地行为，制作独立视频编辑器](../cases/reacut-jianying-open-editor.md) — 作者新增Mac上ChatGPT登录、Codex剪片与可编辑字幕、本地TTS说明；固定README列预览版本和侧栏门槛，旧研究与项目测试不等于独立复现或商业剪映完整对等。 **[REA · 进行中]**
+- [ReaCut：研究剪映本地行为，制作独立视频编辑器](../cases/reacut-jianying-open-editor.md) — Argusic新增固定6efefab的Linux安装运行报告：8分钟首启、四错自修、575单测和13桌面套件；是该账号与Agent日志自述，不等于合集复现或剪映完整等价。 **[REA · 进行中]**
 - [REA + archify：把分析材料整理成可交互架构图](../cases/rea-archify-diagrams.md) — 作者报告将逆向结果交给架构图 Skill，生成独立 HTML 图示。 **[REA · 相关项目]**
 - [macOS 备忘录：REA三栏重建转述与Little Moments的同目标演示介绍](../cases/apple-notes-rea-swiftui-rebuild.md) — 较早转述称重建三栏SwiftUI笔记交互；Little Moments另介绍用REA制作类似Mac Notes应用的尝试，未给结果，不证明同一实现或同步兼容。 **[REA · 待验证]**
 - [Nuke / Houdini / Gurobi：让 AI 配合 Ghidra 研究替代品的 idea](../cases/industrial-tools-ai-ghidra-rebuild-idea.md) — 建议AI／Ghidra研究高价创作与求解软件；新增Houdini有用子集、REA辅助发现工具的观点，仍无实施或物理等价测试。 **[其他 AI 逆向 · 进行中]**

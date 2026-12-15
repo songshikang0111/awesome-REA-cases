@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Stud Wars：Claude辅助《乐高星球大战》GameCube反编译到Windows](../cases/stud-wars-lego-star-wars-claude-gamecube-port.md) — dennis48326以非匹配反编译、Aurora和SDL3制作Windows移植；须自备美版GL5E4F，部分功能未移植，通关与高帧率可靠性未证。 **[其他 AI 逆向 · 进行中]**
 - [RecoPocket：Claude与MiniMax辅助NGPC静态重编译，116镜像只证明进入代码](../cases/recopocket-ngpc-ai-static-recompilation-v010.md) — Chris Kincaid的Windows框架以文档和社区研究重建NGPC，明确归功Claude Sonnet 5.5与MiniMax-m3.1；116镜像启动和18项TCP测试不是全游戏、联机或真机一致性证明。 **[其他 AI 逆向 · 进行中]**
 - [Wave Race: Blue Storm原生重编译：Claude署名开发记录、VR与动感平台遥测](../cases/wave-race-blue-storm-claude-gcn-static-recompilation.md) — Ethan Nicholas以gcn-recomp将GameCube水上竞速转成本机程序，文档支持PC、Quest 3与Vision Pro；Claude共同署名可见，但60fps限制与整游戏兼容未独立测试。 **[其他 AI 逆向 · 进行中]**
 - [PS1 Thrasher Skate and Destroy：Owl向AI项目作者提出反编译与教程idea](../cases/owl-thrasher-ps1-ai-decompilation-request.md) — Owl希望@ongestalte下一步研究PS1滑板游戏Thrasher Skate and Destroy，或提供教程自己反编译；只是具名请求，无接单、实现或完成度。 **[其他 AI 逆向 · 待验证]**

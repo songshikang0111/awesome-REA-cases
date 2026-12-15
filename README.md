@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3895 cases & projects
+# 3908 cases & projects
 
-**Latest case source update:** December 15, 2026, 11:44 · **Last maintained:** December 15, 2026, 19:48 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 15, 2026, 15:54 · **Last maintained:** December 15, 2026, 20:22 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, bring a GameCube racer to VR, inspect CNC ladder programs and share a Mac with agents. Concrete uses and inspectable evidence matter more than automation claims; passing samples are not universal compatibility or machine safety. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, bring a GameCube racer to VR, inspect CNC ladder programs and rebuild voice-driven desktop control. Concrete uses and inspectable evidence matter more than automation claims; passing samples are not universal compatibility or machine safety. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-14` report; `2026-12-13` pinned GUI docs — **Rust, paged MCP and a desktop preview** connect pseudocode to cited instructions. Windows preview is unsigned and needs the matching 0.2.2 engine; **Ask Agent copies a prompt**, not a message. Docs read, GUI not run; benchmarks remain project-scored and sample text can inject agents. `Analysis test`
@@ -32,7 +32,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[syntec-plc-ladder: read a machine's binary ladder program](cases/en/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14` introduction; `2026-11-04` pinned docs and CI — An MCP exposes **SYNTEC .lad topology and coil conditions** to AI clients while preserving untouched rows. Eleven public samples and four successful CI jobs are documented; private machine programs were not obtained. Offline validation is not production-machine safety. `In progress`
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[Wave Race: Blue Storm: take the GameCube racer into VR](cases/en/wave-race-blue-storm-claude-gcn-static-recompilation.md)** · `2026-12-15` introduction; `2026-10-28` pinned docs and commit — Ethan Nicholas uses **PowerPC-to-C recompilation and virtual hardware** for native play, VR and motion-platform telemetry. Claude co-author tags support attribution, not autonomous completion. **Only USA GWRE01** is documented; 60 fps has known issues. Docs read, no game or headset tested here; own disc required. `In progress`
-9. **[Weavon: rebuild Pandoc behavior, disclose the provenance](cases/en/weavon-pandoc-ai-blackbox-provenance.md)** · `2026-12-14` author clarification and pinned docs — deyvium describes **AI-assisted black-box reimplementation**, not translation of GPL Haskell input. v0.3.1 reports **67,041 matching baseline test units**; the third-party inventory lists permissive reuse. Samples do not prove universal compatibility, benchmark equivalence or legal compliance; the author rejects a strict clean-room label. `In progress`
+9. **[Freefall: study Skydive, rebuild voice control](cases/en/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15` author report and pinned docs — Walid credits **Skydive research, Astra and Fable** with a macOS alternative that streams commands through a safety gate. **Thirty minutes is his claim**, not total development time; Live is a preview and OpenAI Realtime is untested against the live API. Docs read, no desktop run here. `In progress`
 10. **[OpenSky: share the Mac, keep typing](cases/en/opensky-rea-codex-computer-use-mac-mcp.md)** · `2026-12-15` author report; `2026-12-13` pinned docs — Ihusan Adam credits **REA interface research and Astra** with a local MCP control layer. Background Chrome and app-dependent Accessibility actions reduce interruptions; **physical input remains serialized**. Public research notes distinguish static interface inspection from unknown native internals. Docs read, no desktop tests run here. `In progress`
 
 ## Classic cases
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **727** |
-| [Hardware & interoperability](categories/en/hardware.md) | **990** |
-| [Applications & clients](categories/en/apps.md) | **1549** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **629** |
+| [Games & preservation](categories/en/games.md) | **728** |
+| [Hardware & interoperability](categories/en/hardware.md) | **995** |
+| [Applications & clients](categories/en/apps.md) | **1555** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **630** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

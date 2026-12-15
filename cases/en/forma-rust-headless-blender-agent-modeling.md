@@ -1,7 +1,7 @@
 # Sculta, formerly Forma: rebuilding headless Blender workflows with multi-attempt benchmark limits
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-10
+Record date: 2026-12-15
 Stage: Analysis test
 
 Candidates at 08:31:00 and 10:18:23 Beijing time on December 3, 2026 introduce Forma, a pure-Rust modeling engine. It lets AI agents avoid Blender's desktop stack and brittle bpy scripts through declarative Forma-Pipe, semantic edge/face selectors, booleans and local previews. The earlier post says 1.2MB and the later 1.7MB. Supplementary wrong-nebula/forma commit 2d6fa78ad0f27eba6f03ef04ba0444c97ddd0a7c, committed at 08:56:37 Beijing time that day, lists approximately 1.7–1.8MB native and 0.8MB WASM against a 953MB desktop installation. This reconstructs selected workflows, not Blender's complete plugins, animation, materials or formats, and does not prove AI independently wrote the engine.
@@ -14,8 +14,11 @@ At 14:26:17 Beijing time on December 10, why tree (@whytree2) introduces the pro
 
 The new README retains 67 paired trials at 67.2% first-attempt and 95.5% three-attempt success but says nine labs rather than the old ten. Separately it lists four models over twelve tasks and 144 trials at 81.2%/97.9%, 100/100 cross-native/WASM/trimesh scene checks, four MCP tools consuming 900 o200k tokens, and a five-run median of 15.25ms in an eight-model CSG suite. These are separate suites. The new header's 15.3ms or 3.9ms batch figure is not combined with the old 16.9ms as one cold-start measure. OpenCASCADE 8.0 validation and GPL-3.0-or-later are new README claims; license history and underlying implementation were not audited. Only docs/API were read: no dependencies, benchmarks, models or printers were run. Current functions and results remain project reports.
 
+Two candidates at 12:00:17 and 12:26 Beijing time on December 15, 2026 introduce the same Sculta, retaining the original ID. The first says December 14's v0.4.7 adds verified cross-platform native installation and list-mesh syntax; the second claims Mac/Linux/Windows packages, eighteen optional printer profiles and nine checks, plus 460 files, eight crates, 70.4% Rust and 26,100 stars. These remain new secondary reports without separate review of that version's source, release files or printing tests. Repeated 1.7 MB/0.8 MB, 15.3 ms and 3.49-fold figures do not override earlier suite distinctions, first-attempt rates or scene limits, or prove full CAD/Blender equivalence or physical-printing safety.
+
 The December 3 candidates were sealed at 5 likes/510 views and 0 likes/38 views. GitHub API retrieval at 12:04 Beijing time that day returned 1,355 stars, an old snapshot rather than validation of pass rates.
 December 10 candidate sealed snapshot: 0 likes, 56 views, 0 reposts, 2 replies. The post says 15.8K stars. Supplementary GitHub API retrieval returned the same repository as Sculta with 16,400 stars, a later retrieval snapshot that does not overwrite the candidate.
+December 15 candidates respectively: 4 likes/267 views/0 reposts/7 replies and 0 likes/43 views/0 reposts/2 replies. The 26,100 stars are a post's claim, not a new GitHub lookup.
 
 ## Sources
 
@@ -25,5 +28,7 @@ December 10 candidate sealed snapshot: 0 likes, 56 views, 0 reposts, 2 replies. 
 - [Verification docs at the same pinned commit, with older size/latency figures; not an outside reproduction](https://github.com/wrong-nebula/forma/blob/2d6fa78ad0f27eba6f03ef04ba0444c97ddd0a7c/docs/VERIFICATION_REPORT.md)
 - [why tree introduces Sculta, December 10, 2026 at 14:26:17 Beijing time](https://x.com/i/status/2130911965195514181)
 - [Supplementary pinned Sculta README, committed December 10, 2026 at 02:40:23 Beijing time, before the window; new STEP capabilities and separate benchmark suites](https://github.com/wrong-nebula/sculta/blob/00e82449f6bc806a746f0d839e329c84250fed1c/README.md)
+- [v0.4.7 installation/list-mesh retelling, December 15, 2026 at 12:00:17 Beijing time](https://x.com/i/status/2132687162936275202)
+- [Platform-package/printing-profile retelling, December 15, 2026 at 12:26 Beijing time](https://x.com/i/status/2132693634847838436)
 
 [中文](../forma-rust-headless-blender-agent-modeling.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

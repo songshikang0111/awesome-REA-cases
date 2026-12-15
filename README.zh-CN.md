@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3895 个案例与项目
+# 3908 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 15 日 11:44 · **最近维护：**2026 年 12 月 15 日 19:48 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 15 日 15:54 · **最近维护：**2026 年 12 月 15 日 20:22 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器，让原机N64联网，把GameCube水上竞速带进VR，读懂机床梯形图，也让Agent与你共用Mac。具体用途和可查看证据比自动化口号重要；样本通过不代表全输入兼容或机床安全。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器，让原机N64联网，把GameCube水上竞速带进VR，读懂机床梯形图，也重做语音控屏交互。具体用途和可查看证据比自动化口号重要；样本通过不代表全输入兼容或机床安全。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-14`介绍；`2026-12-13`固定GUI文档 — **Rust、分页MCP与桌面预览**把伪代码接回所引指令。Windows预览未签名，须匹配0.2.2引擎；**Ask Agent只复制提示**，不发消息。已读文档，未运行GUI；基准仍为项目口径，样本文本可注入Agent。`分析测试`
@@ -32,7 +32,7 @@
 6. **[syntec-plc-ladder：读懂机床的二进制梯形图](cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14`介绍；`2026-11-04`固定文档与CI — MCP向AI客户端提供**新代.lad拓扑与线圈动作条件**，未修改行保留原字节。文档列11个公开样本，四个CI任务成功；未取得私有机床程序。离线校验不等于生产设备安全。`进行中`
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 8. **[Wave Race: Blue Storm：把GameCube水上竞速带进VR](cases/wave-race-blue-storm-claude-gcn-static-recompilation.md)** · `2026-12-15`介绍；`2026-10-28`固定文档与提交 — Ethan Nicholas以**PowerPC转C与虚拟硬件层**实现本机运行、VR和动感平台遥测。Claude共同作者标签支持归因，不证明自主完成。文档**仅支持美版GWRE01**，60fps有已知问题。已读文档，未测游戏或头显；须自备原盘。`进行中`
-9. **[Weavon：重建Pandoc行为，也说明来源边界](cases/weavon-pandoc-ai-blackbox-provenance.md)** · `2026-12-14`作者澄清与固定文档 — deyvium称是**AI辅助黑盒重实现**，不是输入GPL Haskell源码后翻译。v0.3.1自报**67041个基线测试单元匹配**，第三方清单列出宽松许可复用。样本不证明全输入兼容、跑分等语义或法律合规；作者不称严格净室。`进行中`
+9. **[Freefall：研究Skydive，再做语音控屏](cases/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15`作者报告与固定文档 — Walid将macOS替代版归功**Skydive研究、Astra与Fable**，命令逐行经安全门执行。**30分钟是作者说法**，不是开发总工时；Live仍预览，OpenAI Realtime尚未接真实API测试。已读文档，未运行桌面。`进行中`
 10. **[OpenSky：Agent用Mac，你继续打字](cases/opensky-rea-codex-computer-use-mac-mcp.md)** · `2026-12-15`作者报告；`2026-12-13`固定文档 — Ihusan Adam将本地MCP控制层归功**REA接口研究与Astra**。后台Chrome与依应用支持的Accessibility操作减少打断；**物理输入仍串行**。公开研究说明区分静态接口检查与未知原生内部实现。已读文档，未运行桌面测试。`进行中`
 
 ## 经典案例
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **727** |
-| [硬件与设备互通](categories/hardware.md) | **990** |
-| [应用与客户端](categories/apps.md) | **1549** |
-| [算法与功能重建](categories/algorithms.md) | **629** |
+| [游戏与游戏保存](categories/games.md) | **728** |
+| [硬件与设备互通](categories/hardware.md) | **995** |
+| [应用与客户端](categories/apps.md) | **1555** |
+| [算法与功能重建](categories/algorithms.md) | **630** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
