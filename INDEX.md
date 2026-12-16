@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3979 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4002 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（734）
-- [硬件与设备互通](categories/hardware.md)（1011）
-- [应用与客户端](categories/apps.md)（1578）
-- [算法与功能重建](categories/algorithms.md)（656）
+- [游戏与游戏保存](categories/games.md)（735）
+- [硬件与设备互通](categories/hardware.md)（1014）
+- [应用与客户端](categories/apps.md)（1588）
+- [算法与功能重建](categories/algorithms.md)（665）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,7 +26,8 @@
 
 ### 游戏与游戏保存
 
-- [Star Wars Galaxies副本搬到VRChat：Claude辅助逆向与晚加入同步自述](cases/star-wars-galaxies-dungeons-claude-vrchat-port.md) — 作者称逆向并移植多个SWG副本到VRChat，基本完成且晚加入玩家也能同步；无副本清单、代码或联机验证。 **[其他 AI 逆向 · 进行中]**
+- [AI反编译去证书依赖、接自定义服务器：停服游戏保存idea](cases/ai-game-certificate-removal-user-server-preservation-idea.md) — default.xbe建议AI反编译游戏并解除证书依赖，让玩家自设服务器；父串确认保存背景，无具体游戏或实施。 **[其他 AI 逆向 · 待验证]**
+- [Star Wars Galaxies副本搬到VRChat：Claude辅助逆向与晚加入同步自述](cases/star-wars-galaxies-dungeons-claude-vrchat-port.md) — 作者称结合源代码、逆向与Claude将多个SWG副本搬到VRChat，基本完成并可晚加入同步；未给代码来源、授权或联机验证。 **[其他 AI 逆向 · 进行中]**
 - [未具名格斗游戏回滚网络代码：Mod参与者回顾见过AI反编译](cases/unnamed-fighting-game-ai-rollback-decompilation-witness.md) — 回复者称曾在自己做Mod的格斗游戏中见过AI用于反编译rollback代码；没有游戏名、代码或联机成果。 **[其他 AI 逆向 · 待验证]**
 - [DuskLight 3DS Beta03：Codex与Claude辅助把黄昏公主带到New 3DS](cases/dusklight-3ds-beta03-codex-claude-native-port.md) — EstebanPdN基于既有反编译与Dusklight做原生掌机移植；发布说明报告80房间平均25.3升至28fps，双屏界面与PICA200改造仍非全游戏稳定30fps。 **[其他 AI 逆向 · 进行中]**
 - [初代Sonic重想象：Yang转述Claude反编译后重做风格、关卡与音乐](cases/sonic-megadrive-claude-style-level-music-rebuild-report.md) — Yang称有人让Claude反编译Mega Drive初代Sonic再重新设计；没有作者、源码或完成度证据，不与Sonic 2等项目混同。 **[其他 AI 逆向 · 待验证]**
@@ -153,7 +154,7 @@
 - [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**
 - [ps5-mvfg到PS5固件11.00：JayCee称尝试让Codex移植却遭拒](cases/ps5-mvfg-codex-firmware-1100-port-refusal.md) — 作者请求ps5-mvfg适配11.00并愿意测试，称尝试移植时Codex拒绝。父帖识别帧生成项目，不证明这个适配已经可用。 **[其他 AI 逆向 · 进行中]**
 - [旧浏览器游戏：ignas称当前正投入REA研究](cases/moonsteroid-rea-old-browser-game-project.md) — ignas把REA研究一款旧浏览器游戏列为当前AI投入之一；没有游戏名、代码、重建或运行结果，不将其写成已完成保存。 **[REA · 进行中]**
-- [K-on Houkago Live!!：DavithosLab用REA与opencode启动匹配反编译](cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者招募协作，称以REA工具接opencode推进K-on Houkago Live!!匹配反编译；没有匹配比例、构建或游戏运行验证。 **[REA · 进行中]**
+- [K-on Houkago Live!!：REA／opencode匹配反编译报告到20%](cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者称PSP版匹配反编译达到20%，使用opencode、REA与Ghidra；比例分母、构建和游戏运行仍未核验。 **[REA · 进行中]**
 - [game_scarlett_master.exe：0xthe13准备让Gemini接IDA Pro MCP研究](cases/game-scarlett-master-gemini-ida-mcp-experiment.md) — 作者列出Gemini、IDA Pro MCP、IDA Pro与具体exe进行尝试，没有分析结果；不从文件名推定是哪部游戏。 **[其他 AI 逆向 · 进行中]**
 - [melonDS到真DS：TaylorGreen用AI研究Download Station第二阶段握手](cases/melonds-real-ds-download-station-ai-handshake-project.md) — 初始Download Play下载已能显示，实际传软件的后续握手仍未解；作者比较Claude护栏和DeepSeek推理困难，没有报告完整传输成功。 **[其他 AI 逆向 · 进行中]**
 - [把RDR2移植到NES？fungalmora给Claude的夸张反编译愿望](cases/rdr2-claude-nes-decompile-port-joking-idea.md) — 在Claude贡献者与拒绝提示的玩笑串中，作者要求将整部Red Dead Redemption 2反编译到NES；仅具体idea，不是项目启动或可行性证明。 **[其他 AI 逆向 · 待验证]**
@@ -763,6 +764,9 @@
 
 ### 硬件与设备互通
 
+- [CLICKDOPAMINE的汽车ECU：为涡轮改装正在做AI逆向的自述](cases/clickdopamine-ai-car-ecu-turbocharging-project.md) — 作者称正在研究自有汽车ECU以支持涡轮改装；没有车型、控制器、模型或标定验证，不认定已完成调校。 **[其他 AI 逆向 · 进行中]**
+- [让Claude扫描AMD已发布VBIOS并修补：用户向厂商提出的idea](cases/amd-published-vbios-claude-patch-idea.md) — 用户建议AMD利用本地Agent检查现有VBIOS、把已知修复回补固件；没有型号、漏洞、实现或测试。 **[其他 AI 逆向 · 待验证]**
+- [Eight Sleep固件交给AI检查：用户提出有线／Wi-Fi研究idea](cases/eight-sleep-ai-firmware-inspection-idea.md) — 回复者建议连接Eight Sleep设备后让AI找固件漏洞；尚无具体型号、访问路径、实现或发现。 **[其他 AI 逆向 · 待验证]**
 - [中兴G7615AV5光猫：AI研究闭源NPU、恢复OpenWrt硬件转发的转述](cases/zte-g7615av5-ai-npu-openwrt-report.md) — 帖子称40元二手FTTR主猫经AI辅助NPU逆向后支持OpenWrt与2.5G线速；无作者项目、驱动或吞吐实测可核。 **[其他 AI 逆向 · 待验证]**
 - [OriginShape机械零件逆向Agent：作者称内部studio已在运行](cases/mechanical-parts-ai-agent-internal-studio-report.md) — 作者向fdotinc介绍正在构建机械零件逆向AI Agent，称有内部studio演示及申请中专利；无项目名、输入方式、精度或加工验证。 **[其他 AI 逆向 · 进行中]**
 - [拆光刻机交AI研究制造？一个尚无设备与实验的逆向idea](cases/ai-lithography-machine-teardown-manufacturing-idea.md) — 中文帖问能否按当前AI水平拆解光刻机，逆向理解它如何制造；仅具体目标问题，无厂商型号、拆解、工艺或复建成果。 **[其他 AI 逆向 · 待验证]**
@@ -1777,6 +1781,16 @@
 
 ### 应用与客户端
 
+- [Peach：转述AI Agent在Linux以Swift重写139个苹果框架](cases/peach-linux-swift-apple-framework-ai-reimplementation.md) — 介绍者称浏览器工作台运行第三方iOS应用并直改界面，139框架与130应用等为转述数字，不是独立兼容性测试。 **[其他 AI 逆向 · 待验证]**
+- [Common Lisp做Android逆向Agent：作者回顾与千问讨论的架构idea](cases/common-lisp-android-reversing-agent-qwen-idea.md) — 作者看中Common Lisp冻结／恢复、宏和符号系统，曾以千问讨论Android逆向专用Agent；没有实现或样本。 **[其他 AI 逆向 · 待验证]**
+- [Glide：Context研究Skydive、Factory Droid实现跨平台桌面Agent的早期自述](cases/glide-context-droid-skydive-desktop-agent-rebuild.md) — TheCoderBTW称Windows／Linux预发布、404测试通过；Mac虽有ScreenCaptureKit代码但无机可测，通用应用控制和实时房间语音仍待做。 **[其他 AI 逆向 · 进行中]**
+- [Autolith：Agent自改工具以拆软件与固件的项目回复](cases/autolith-self-modifying-reversing-tools-project-report.md) — 回复者称有人以Autolith做逆向，Agent会修改工具与过程以更好分析程序／固件；没有具体样本或结果。 **[其他 AI 逆向 · 相关项目]**
+- [SuperProxy行为重建提示词：CodeNexus要求架构、协议与洁净室规格](cases/superproxy-codenexus-behavioral-reconstruction-prompt-idea.md) — 发布的提示文本指定SuperProxy架构图、握手／会话状态、重实现规格和核心代码；没有输入记录或执行结果，越权措辞不构成授权。 **[其他 AI 逆向 · 待验证]**
+- [从Skydive协议到Qwen／SGLang：Andrey提出持久流推理重建idea](cases/skydive-qwen-sglang-persistent-streaming-rebuild-idea.md) — 作者据逆向协议讨论WebRTC和紧凑动作，并提出开源多模态模型加持久会话重建；暖KV缓存、微批和26倍尚非实测证据。 **[其他 AI 逆向 · 待验证]**
+- [MP Manager：把APK／DEX编辑与MCP接入放进Android文件管理器的介绍](cases/mp-manager-android-apk-mcp-tool-report.md) — 介绍者称开源MP Manager可做APK反编译、DEX与资源编辑，并内置MCP让AI操作文件和APK；未提供模型分析实例。 **[其他 AI 逆向 · 相关项目]**
+- [DeepSeek1214配REA长上下文实战：作者报告85TPS均值的录屏试验](cases/deepseek1214-rea-xhigh-context-throughput-trial.md) — 作者称xhigh、1MB上下文逆向软件时平均85TPS、最高130TPS；没有软件名或计时日志，不能由吞吐推断逆向质量。 **[REA · 分析测试]**
+- [Skydive协调、Codex逆向、Aside查网页：未具名程序的多工具研究自述](cases/skydive-codex-aside-unnamed-program-analysis.md) — 作者称前夜与当晨研究程序如何工作，以Skydive统筹、Codex做逆向、Aside做浏览器研究；没有目标名称或恢复结果。 **[其他 AI 逆向 · 进行中]**
+- [GPT-6 Luna帖子分类：作者称以逆向接口每批处理30条](cases/gpt6-luna-reversed-api-post-tagging-workflow.md) — 作者称用某服务的逆向接口驱动GPT-6 Luna分类与打标签；服务身份、逆向方法与准确率未提供，不推断AI参与接口恢复。 **[未确认使用 REA · 相关项目]**
 - [IDA Pro接Claude Desktop：韩文作者报告MCP注释与代码解释试验](cases/ida-pro-mcp-claude-desktop-korean-analysis-trial.md) — 作者称约一小时配置VM与宿主的IDA Pro／MCP连接，指出重点后Claude添加注释并解释代码；目标样本与准确性未公开。 **[其他 AI 逆向 · 分析测试]**
 - [OpenDesign TV：作者称重建Higgsfield／LibTV工作流的开源Agent影视工作台](cases/opendesign-tv-higgsfield-libtv-agent-studio-rebuild.md) — 作者称把两款AI影视产品的画布、分镜、角色锁与版本管理整合为开源替代版；文档可读，未验证功能等价、完整逆向或成本承诺。 **[其他 AI 逆向 · 进行中]**
 - [Passenger：把.NET反编译库调试与MCP Agent入口放进同一IDE](cases/passenger-dotnet-ai-mcp-decompiled-library-debugging.md) — 介绍者称跨平台C# IDE同时提供反编译库调试、时序回放与MCP，可供Agent构建和断点分析；没有实际逆向样本。 **[其他 AI 逆向 · 相关项目]**
@@ -1800,7 +1814,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；Open-Skydive为其衍生。新增Gemini使用者报告中断与偏题，非同场景评测；普通／Live模式有别，本地程序仍可向云模型发屏。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；Gemini用户报告中断与偏题。补读v0.2.0确认Windows／Linux预览包，不覆盖旧版Mac限定或证明稳定；本地程序仍可发屏到云模型。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -1934,7 +1948,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；12月15日试用转述tar 1.35的1038函数用1.12—1.17秒、29项partial。固定0.2.2文档限定Windows未签名GUI与Ask Agent只复制提示；速度不是正确性，未独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；MacBook／OpenCode用户对照IDA时18函数中8项partial，回复仍在问Agent如何处理。旧tar速度和0.2.2 GUI限制保留；没有语义准确率或本合集复测。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**
@@ -3358,6 +3372,15 @@
 
 ### 算法与功能重建
 
+- [Astra6.3恢复马赛克文字：一条亲测有效但无样本的自述](cases/astra63-mosaic-text-personal-effective-report.md) — 作者称亲测GPT Astra6.3能逆向马赛克背后文字；没有原图、遮挡参数、输出或错误率，不能与其他聊天图实验合并。 **[其他 AI 逆向 · 待验证]**
+- [Market Brew：用粒子群优化拟合搜索结果、反推排名行为的项目介绍](cases/market-brew-search-ranking-particle-swarm-modeling.md) — 帖子称以观测排名调参通用搜索引擎，从黑盒结果建立模型；没有误差、搜索样本或原始算法恢复证据。 **[其他 AI 逆向 · 待验证]**
+- [马赛克地址题冷审计：作者称真实后缀并不在图中，区分搜索与像素恢复](cases/mosaic-address-challenge-false-suffix-cold-audit.md) — 作者称0.18秒找到六位后缀ec1321，又据像素检查指出原图用了假后缀；这是AI恢复主张的反例审查，不证明通用恢复。 **[未确认使用 REA · 分析测试]**
+- [数字世界提示词OS：Astra／Codex从合法3D源工程抽配方、灰盒校验再改题材](cases/digital-world-ue-unity-astra-reference-reconstruction-os.md) — 作者把UE／Unity制作拆成门控流程，R0至R3提参数、拆音视频、验证空间骨架再创新；源码研读不是实机完成，版本API主张未核。 **[其他 AI 逆向 · 进行中]**
+- [NNceptor：以分段CUDA Graph加速模型内部激活干预的研究转述](cases/nnceptor-white-box-model-serving-intervention-report.md) — 转述White-Box Model Serving at Scale：稀疏干预保留大部分vLLM吞吐，但80层逐token干预反而更慢；是模型机制分析设施，不是恢复模型源码。 **[其他 AI 逆向 · 分析测试]**
+- [mesh-2-hair：从AI角色实心发型反推可梳理发丝曲线的工作流](cases/mesh-2-hair-ai-mesh-groom-curve-reconstruction.md) — 介绍者称ptb_games的浏览器工具从涂色发区提取发丝曲线并导出Alembic，供Blender／UE5；省70%工时不是受控测量。 **[其他 AI 逆向 · 待验证]**
+- [看宣传片重做地形草地剔除：AI辅助三引擎实现的转述](cases/terrain-grass-horizon-culling-video-ai-rebuild.md) — 介绍者称开发者几小时从商业插件演示重建地平线遮挡剔除，并做Godot／Unity／Unreal版本；无源码或同条件性能对照。 **[其他 AI 逆向 · 待验证]**
+- [Kun Chen的REAV：拆iPhone发布片的艺术选择，再重做个人介绍视频](cases/kun-chen-reav-iphone-launch-personal-video-rebuild.md) — 转述REAV skill提炼参考片配方、用Blender与图像／语音模型合成；Astra需引导后换Fable，30分钟生成不含一天流程打磨。 **[其他 AI 逆向 · 进行中]**
+- [Fable5.2 Studio+：以rea-video拆片串联13仓库的制作管线转述](cases/fable52-studio-plus-thirteen-repo-video-rebuild-pipeline.md) — 转述把参考片分析、特效、生成、动画和Blender合成接在一起；无具体参考片或成片对照，6至12个月超越传统编辑只是预测。 **[其他 AI 逆向 · 待验证]**
 - [Unredacter加LLM上下文：缩小聊天马赛克搜索空间的idea](cases/unredacter-llm-context-mosaic-recovery-idea.md) — 作者提出把传统像素匹配与语言模型上下文结合，提高聊天文字恢复机会；没有实现、样本或成功率。 **[其他 AI 逆向 · 待验证]**
 - [《她死在分手那天》逐帧拆解：作者称整理88个镜头的AI短剧分析](cases/ai-short-drama-breakup-day-88-shot-analysis.md) — 作者称花几天与数亿token拆解具名短剧，整理88镜头的景别、运镜、光影与节奏；没有公开分析表或复拍对照。 **[其他 AI 逆向 · 分析测试]**
 - [Alpöge的混淆Lean档案：转述Cinna Davis与GPT Astra恢复可读名称](cases/serious-integers-lean-ai-deobfuscation-report.md) — 中文帖称Cinna Davis与社区用GPT Astra恢复十万余路径、44128模块与28万编号，重新编译通过；不等于数学主张已获验证。 **[其他 AI 逆向 · 待验证]**
@@ -3369,7 +3392,7 @@
 - [Qwen3.8-27B-OBLITERATED V3：拒绝方向研究与自测分数的内部矛盾](cases/qwen38-27b-obliterated-v3-refusal-direction-study.md) — 模型改版权重研究将SVD与LEACE混合并继续定向调整；帖文和模型卡自称MMLU损失约2.1pp，部分版本差值不自洽，不能当独立性能验证。 **[未确认使用 REA · 分析测试]**
 - [REA与Grok拆十个X账号：从Premium受众兴趣反推30天内容计划](cases/rea-grok-x-premium-audience-content-reconstruction.md) — 韩文作者称用REA与Grok Bot分析同类账号和Premium受众，定期更新兴趣并生成内容计划；收入变化不是工具效果的因果证据。 **[REA · 待验证]**
 - [open_solved_jepa：从公开线索重建机器人策略，固定文档更正传播数字](cases/open-solved-jepa-image-derived-robot-policy-report.md) — 第三方社区从SADL／INTACT-JEPA组件与公开线索重建模型；固定文档为20-shot LIBERO均值46.7%、孤立延迟1.62ms，非帖文的10-shot 57.5%或0.48ms。 **[未确认使用 REA · 分析测试]**
-- [DeepSeek1214配REA研究Google手写识别库：懒猫称不到一小时逆向](cases/deepseek1214-rea-google-handwriting-library-report.md) — manateelazycat报告DeepSeek1214与REA不到一小时研究Google手写识别库；没有库名、版本、重建实现或识别测试。 **[REA · 待验证]**
+- [DeepSeek1214配REA研究Google手写库：源码与跨平台主张仍缺对照](cases/deepseek1214-rea-google-handwriting-library-report.md) — manateelazycat新增称效果一致、源码可支持鸿蒙与PC；另一候选称2.5小时，token数字口径不一致。没有库名、版本、公开实现或识别对照。 **[REA · 待验证]**
 - [Rich的双角色视频反推：Astra拆参考片，Seedream首帧再交Kling](cases/astra-seedream-kling-two-character-video-prompt-test.md) — 作者报告让GPT-6.3 Astra看imhealmachine的视频并生成双角色提示，再由Seedream 5.5和Kling 4.5 Preview重做；冰淇淋与足球仍有问题。 **[其他 AI 逆向 · 分析测试]**
 - [HassJ10把量化接针策略交AI逆向：称回测较好，仍在模拟盘](cases/ai-crypto-dip-catching-strategy-paper-trading-report.md) — 作者认为币安公开记录延迟跟不上接针策略，称让AI逆向一个策略后回测优于现有几个，正在模拟盘；没有收益、回撤或实盘证据。 **[其他 AI 逆向 · 进行中]**
 - [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
@@ -3377,7 +3400,7 @@
 - [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
-- [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
+- [Greg动画重做与后续试验：Salman称1.85亿token后复杂运动仍不完美](cases/rea-video-greg-animation-reference-rebuild.md) — Salman新增Claude协调、Codex执行和Instabox沙箱分工，称1.85亿token、26活跃小时后复杂运动仍不足；不将这些总量当单片审计工时或质量分数。 **[其他 AI 逆向 · 待验证]**
 - [微信马赛克与Astra像素匹配：手工川试验的成功、局部命中与放弃转述](cases/astra-wechat-mosaic-pixel-collision-report.md) — 新转述点名手工川：Astra从5条微信打码消息恢复对话，另3条加测仅局部命中并有一条放弃；原样本与脚本未核读，不认定普遍可逆。 **[其他 AI 逆向 · 待验证]**
 - [Oyu_Noi的40秒动画作参考：大卫提出Midjourney到Kling重建路线](cases/oyu-noi-40second-animation-ai-reconstruction-idea.md) — 大卫从Oyu_Noi赛博朋克短片反推视觉、分镜和运动提示路线，明确多数是自己的推演，不是原作者已公开的完整流程。 **[其他 AI 逆向 · 待验证]**
 - [MrBeast／DOAC剪辑风格进Claude skills：Julien的参考重建与渲染账单](cases/creator-editing-style-claude-skills-agent37.md) — Julien称把喜爱创作者的切镜、音效、字幕与节奏转成Claude skills；agent37渲染0.000575美元是账单，e2b／Daytona对照是估算。 **[其他 AI 逆向 · 进行中]**

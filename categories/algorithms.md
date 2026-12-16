@@ -2,6 +2,15 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Astra6.3恢复马赛克文字：一条亲测有效但无样本的自述](../cases/astra63-mosaic-text-personal-effective-report.md) — 作者称亲测GPT Astra6.3能逆向马赛克背后文字；没有原图、遮挡参数、输出或错误率，不能与其他聊天图实验合并。 **[其他 AI 逆向 · 待验证]**
+- [Market Brew：用粒子群优化拟合搜索结果、反推排名行为的项目介绍](../cases/market-brew-search-ranking-particle-swarm-modeling.md) — 帖子称以观测排名调参通用搜索引擎，从黑盒结果建立模型；没有误差、搜索样本或原始算法恢复证据。 **[其他 AI 逆向 · 待验证]**
+- [马赛克地址题冷审计：作者称真实后缀并不在图中，区分搜索与像素恢复](../cases/mosaic-address-challenge-false-suffix-cold-audit.md) — 作者称0.18秒找到六位后缀ec1321，又据像素检查指出原图用了假后缀；这是AI恢复主张的反例审查，不证明通用恢复。 **[未确认使用 REA · 分析测试]**
+- [数字世界提示词OS：Astra／Codex从合法3D源工程抽配方、灰盒校验再改题材](../cases/digital-world-ue-unity-astra-reference-reconstruction-os.md) — 作者把UE／Unity制作拆成门控流程，R0至R3提参数、拆音视频、验证空间骨架再创新；源码研读不是实机完成，版本API主张未核。 **[其他 AI 逆向 · 进行中]**
+- [NNceptor：以分段CUDA Graph加速模型内部激活干预的研究转述](../cases/nnceptor-white-box-model-serving-intervention-report.md) — 转述White-Box Model Serving at Scale：稀疏干预保留大部分vLLM吞吐，但80层逐token干预反而更慢；是模型机制分析设施，不是恢复模型源码。 **[其他 AI 逆向 · 分析测试]**
+- [mesh-2-hair：从AI角色实心发型反推可梳理发丝曲线的工作流](../cases/mesh-2-hair-ai-mesh-groom-curve-reconstruction.md) — 介绍者称ptb_games的浏览器工具从涂色发区提取发丝曲线并导出Alembic，供Blender／UE5；省70%工时不是受控测量。 **[其他 AI 逆向 · 待验证]**
+- [看宣传片重做地形草地剔除：AI辅助三引擎实现的转述](../cases/terrain-grass-horizon-culling-video-ai-rebuild.md) — 介绍者称开发者几小时从商业插件演示重建地平线遮挡剔除，并做Godot／Unity／Unreal版本；无源码或同条件性能对照。 **[其他 AI 逆向 · 待验证]**
+- [Kun Chen的REAV：拆iPhone发布片的艺术选择，再重做个人介绍视频](../cases/kun-chen-reav-iphone-launch-personal-video-rebuild.md) — 转述REAV skill提炼参考片配方、用Blender与图像／语音模型合成；Astra需引导后换Fable，30分钟生成不含一天流程打磨。 **[其他 AI 逆向 · 进行中]**
+- [Fable5.2 Studio+：以rea-video拆片串联13仓库的制作管线转述](../cases/fable52-studio-plus-thirteen-repo-video-rebuild-pipeline.md) — 转述把参考片分析、特效、生成、动画和Blender合成接在一起；无具体参考片或成片对照，6至12个月超越传统编辑只是预测。 **[其他 AI 逆向 · 待验证]**
 - [Unredacter加LLM上下文：缩小聊天马赛克搜索空间的idea](../cases/unredacter-llm-context-mosaic-recovery-idea.md) — 作者提出把传统像素匹配与语言模型上下文结合，提高聊天文字恢复机会；没有实现、样本或成功率。 **[其他 AI 逆向 · 待验证]**
 - [《她死在分手那天》逐帧拆解：作者称整理88个镜头的AI短剧分析](../cases/ai-short-drama-breakup-day-88-shot-analysis.md) — 作者称花几天与数亿token拆解具名短剧，整理88镜头的景别、运镜、光影与节奏；没有公开分析表或复拍对照。 **[其他 AI 逆向 · 分析测试]**
 - [Alpöge的混淆Lean档案：转述Cinna Davis与GPT Astra恢复可读名称](../cases/serious-integers-lean-ai-deobfuscation-report.md) — 中文帖称Cinna Davis与社区用GPT Astra恢复十万余路径、44128模块与28万编号，重新编译通过；不等于数学主张已获验证。 **[其他 AI 逆向 · 待验证]**
@@ -13,7 +22,7 @@
 - [Qwen3.8-27B-OBLITERATED V3：拒绝方向研究与自测分数的内部矛盾](../cases/qwen38-27b-obliterated-v3-refusal-direction-study.md) — 模型改版权重研究将SVD与LEACE混合并继续定向调整；帖文和模型卡自称MMLU损失约2.1pp，部分版本差值不自洽，不能当独立性能验证。 **[未确认使用 REA · 分析测试]**
 - [REA与Grok拆十个X账号：从Premium受众兴趣反推30天内容计划](../cases/rea-grok-x-premium-audience-content-reconstruction.md) — 韩文作者称用REA与Grok Bot分析同类账号和Premium受众，定期更新兴趣并生成内容计划；收入变化不是工具效果的因果证据。 **[REA · 待验证]**
 - [open_solved_jepa：从公开线索重建机器人策略，固定文档更正传播数字](../cases/open-solved-jepa-image-derived-robot-policy-report.md) — 第三方社区从SADL／INTACT-JEPA组件与公开线索重建模型；固定文档为20-shot LIBERO均值46.7%、孤立延迟1.62ms，非帖文的10-shot 57.5%或0.48ms。 **[未确认使用 REA · 分析测试]**
-- [DeepSeek1214配REA研究Google手写识别库：懒猫称不到一小时逆向](../cases/deepseek1214-rea-google-handwriting-library-report.md) — manateelazycat报告DeepSeek1214与REA不到一小时研究Google手写识别库；没有库名、版本、重建实现或识别测试。 **[REA · 待验证]**
+- [DeepSeek1214配REA研究Google手写库：源码与跨平台主张仍缺对照](../cases/deepseek1214-rea-google-handwriting-library-report.md) — manateelazycat新增称效果一致、源码可支持鸿蒙与PC；另一候选称2.5小时，token数字口径不一致。没有库名、版本、公开实现或识别对照。 **[REA · 待验证]**
 - [Rich的双角色视频反推：Astra拆参考片，Seedream首帧再交Kling](../cases/astra-seedream-kling-two-character-video-prompt-test.md) — 作者报告让GPT-6.3 Astra看imhealmachine的视频并生成双角色提示，再由Seedream 5.5和Kling 4.5 Preview重做；冰淇淋与足球仍有问题。 **[其他 AI 逆向 · 分析测试]**
 - [HassJ10把量化接针策略交AI逆向：称回测较好，仍在模拟盘](../cases/ai-crypto-dip-catching-strategy-paper-trading-report.md) — 作者认为币安公开记录延迟跟不上接针策略，称让AI逆向一个策略后回测优于现有几个，正在模拟盘；没有收益、回撤或实盘证据。 **[其他 AI 逆向 · 进行中]**
 - [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](../cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
@@ -21,7 +30,7 @@
 - [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](../cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](../cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](../cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
-- [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](../cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
+- [Greg动画重做与后续试验：Salman称1.85亿token后复杂运动仍不完美](../cases/rea-video-greg-animation-reference-rebuild.md) — Salman新增Claude协调、Codex执行和Instabox沙箱分工，称1.85亿token、26活跃小时后复杂运动仍不足；不将这些总量当单片审计工时或质量分数。 **[其他 AI 逆向 · 待验证]**
 - [微信马赛克与Astra像素匹配：手工川试验的成功、局部命中与放弃转述](../cases/astra-wechat-mosaic-pixel-collision-report.md) — 新转述点名手工川：Astra从5条微信打码消息恢复对话，另3条加测仅局部命中并有一条放弃；原样本与脚本未核读，不认定普遍可逆。 **[其他 AI 逆向 · 待验证]**
 - [Oyu_Noi的40秒动画作参考：大卫提出Midjourney到Kling重建路线](../cases/oyu-noi-40second-animation-ai-reconstruction-idea.md) — 大卫从Oyu_Noi赛博朋克短片反推视觉、分镜和运动提示路线，明确多数是自己的推演，不是原作者已公开的完整流程。 **[其他 AI 逆向 · 待验证]**
 - [MrBeast／DOAC剪辑风格进Claude skills：Julien的参考重建与渲染账单](../cases/creator-editing-style-claude-skills-agent37.md) — Julien称把喜爱创作者的切镜、音效、字幕与节奏转成Claude skills；agent37渲染0.000575美元是账单，e2b／Daytona对照是估算。 **[其他 AI 逆向 · 进行中]**

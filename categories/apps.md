@@ -2,6 +2,16 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Peach：转述AI Agent在Linux以Swift重写139个苹果框架](../cases/peach-linux-swift-apple-framework-ai-reimplementation.md) — 介绍者称浏览器工作台运行第三方iOS应用并直改界面，139框架与130应用等为转述数字，不是独立兼容性测试。 **[其他 AI 逆向 · 待验证]**
+- [Common Lisp做Android逆向Agent：作者回顾与千问讨论的架构idea](../cases/common-lisp-android-reversing-agent-qwen-idea.md) — 作者看中Common Lisp冻结／恢复、宏和符号系统，曾以千问讨论Android逆向专用Agent；没有实现或样本。 **[其他 AI 逆向 · 待验证]**
+- [Glide：Context研究Skydive、Factory Droid实现跨平台桌面Agent的早期自述](../cases/glide-context-droid-skydive-desktop-agent-rebuild.md) — TheCoderBTW称Windows／Linux预发布、404测试通过；Mac虽有ScreenCaptureKit代码但无机可测，通用应用控制和实时房间语音仍待做。 **[其他 AI 逆向 · 进行中]**
+- [Autolith：Agent自改工具以拆软件与固件的项目回复](../cases/autolith-self-modifying-reversing-tools-project-report.md) — 回复者称有人以Autolith做逆向，Agent会修改工具与过程以更好分析程序／固件；没有具体样本或结果。 **[其他 AI 逆向 · 相关项目]**
+- [SuperProxy行为重建提示词：CodeNexus要求架构、协议与洁净室规格](../cases/superproxy-codenexus-behavioral-reconstruction-prompt-idea.md) — 发布的提示文本指定SuperProxy架构图、握手／会话状态、重实现规格和核心代码；没有输入记录或执行结果，越权措辞不构成授权。 **[其他 AI 逆向 · 待验证]**
+- [从Skydive协议到Qwen／SGLang：Andrey提出持久流推理重建idea](../cases/skydive-qwen-sglang-persistent-streaming-rebuild-idea.md) — 作者据逆向协议讨论WebRTC和紧凑动作，并提出开源多模态模型加持久会话重建；暖KV缓存、微批和26倍尚非实测证据。 **[其他 AI 逆向 · 待验证]**
+- [MP Manager：把APK／DEX编辑与MCP接入放进Android文件管理器的介绍](../cases/mp-manager-android-apk-mcp-tool-report.md) — 介绍者称开源MP Manager可做APK反编译、DEX与资源编辑，并内置MCP让AI操作文件和APK；未提供模型分析实例。 **[其他 AI 逆向 · 相关项目]**
+- [DeepSeek1214配REA长上下文实战：作者报告85TPS均值的录屏试验](../cases/deepseek1214-rea-xhigh-context-throughput-trial.md) — 作者称xhigh、1MB上下文逆向软件时平均85TPS、最高130TPS；没有软件名或计时日志，不能由吞吐推断逆向质量。 **[REA · 分析测试]**
+- [Skydive协调、Codex逆向、Aside查网页：未具名程序的多工具研究自述](../cases/skydive-codex-aside-unnamed-program-analysis.md) — 作者称前夜与当晨研究程序如何工作，以Skydive统筹、Codex做逆向、Aside做浏览器研究；没有目标名称或恢复结果。 **[其他 AI 逆向 · 进行中]**
+- [GPT-6 Luna帖子分类：作者称以逆向接口每批处理30条](../cases/gpt6-luna-reversed-api-post-tagging-workflow.md) — 作者称用某服务的逆向接口驱动GPT-6 Luna分类与打标签；服务身份、逆向方法与准确率未提供，不推断AI参与接口恢复。 **[未确认使用 REA · 相关项目]**
 - [IDA Pro接Claude Desktop：韩文作者报告MCP注释与代码解释试验](../cases/ida-pro-mcp-claude-desktop-korean-analysis-trial.md) — 作者称约一小时配置VM与宿主的IDA Pro／MCP连接，指出重点后Claude添加注释并解释代码；目标样本与准确性未公开。 **[其他 AI 逆向 · 分析测试]**
 - [OpenDesign TV：作者称重建Higgsfield／LibTV工作流的开源Agent影视工作台](../cases/opendesign-tv-higgsfield-libtv-agent-studio-rebuild.md) — 作者称把两款AI影视产品的画布、分镜、角色锁与版本管理整合为开源替代版；文档可读，未验证功能等价、完整逆向或成本承诺。 **[其他 AI 逆向 · 进行中]**
 - [Passenger：把.NET反编译库调试与MCP Agent入口放进同一IDE](../cases/passenger-dotnet-ai-mcp-decompiled-library-debugging.md) — 介绍者称跨平台C# IDE同时提供反编译库调试、时序回放与MCP，可供Agent构建和断点分析；没有实际逆向样本。 **[其他 AI 逆向 · 相关项目]**
@@ -25,7 +35,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](../cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](../cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](../cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；Open-Skydive为其衍生。新增Gemini使用者报告中断与偏题，非同场景评测；普通／Live模式有别，本地程序仍可向云模型发屏。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；Gemini用户报告中断与偏题。补读v0.2.0确认Windows／Linux预览包，不覆盖旧版Mac限定或证明稳定；本地程序仍可发屏到云模型。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -159,7 +169,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；12月15日试用转述tar 1.35的1038函数用1.12—1.17秒、29项partial。固定0.2.2文档限定Windows未签名GUI与Ask Agent只复制提示；速度不是正确性，未独立复测。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；MacBook／OpenCode用户对照IDA时18函数中8项partial，回复仍在问Agent如何处理。旧tar速度和0.2.2 GUI限制保留；没有语义准确率或本合集复测。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [CLICKDOPAMINE的汽车ECU：为涡轮改装正在做AI逆向的自述](../cases/clickdopamine-ai-car-ecu-turbocharging-project.md) — 作者称正在研究自有汽车ECU以支持涡轮改装；没有车型、控制器、模型或标定验证，不认定已完成调校。 **[其他 AI 逆向 · 进行中]**
+- [让Claude扫描AMD已发布VBIOS并修补：用户向厂商提出的idea](../cases/amd-published-vbios-claude-patch-idea.md) — 用户建议AMD利用本地Agent检查现有VBIOS、把已知修复回补固件；没有型号、漏洞、实现或测试。 **[其他 AI 逆向 · 待验证]**
+- [Eight Sleep固件交给AI检查：用户提出有线／Wi-Fi研究idea](../cases/eight-sleep-ai-firmware-inspection-idea.md) — 回复者建议连接Eight Sleep设备后让AI找固件漏洞；尚无具体型号、访问路径、实现或发现。 **[其他 AI 逆向 · 待验证]**
 - [中兴G7615AV5光猫：AI研究闭源NPU、恢复OpenWrt硬件转发的转述](../cases/zte-g7615av5-ai-npu-openwrt-report.md) — 帖子称40元二手FTTR主猫经AI辅助NPU逆向后支持OpenWrt与2.5G线速；无作者项目、驱动或吞吐实测可核。 **[其他 AI 逆向 · 待验证]**
 - [OriginShape机械零件逆向Agent：作者称内部studio已在运行](../cases/mechanical-parts-ai-agent-internal-studio-report.md) — 作者向fdotinc介绍正在构建机械零件逆向AI Agent，称有内部studio演示及申请中专利；无项目名、输入方式、精度或加工验证。 **[其他 AI 逆向 · 进行中]**
 - [拆光刻机交AI研究制造？一个尚无设备与实验的逆向idea](../cases/ai-lithography-machine-teardown-manufacturing-idea.md) — 中文帖问能否按当前AI水平拆解光刻机，逆向理解它如何制造；仅具体目标问题，无厂商型号、拆解、工艺或复建成果。 **[其他 AI 逆向 · 待验证]**

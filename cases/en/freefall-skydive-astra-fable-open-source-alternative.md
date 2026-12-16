@@ -20,14 +20,20 @@ The derivative's README lists macOS14+ Apple silicon installation and no notariz
 
 A new December 16 candidate at 18:19:00 reports another user's actual installation, with its short link confirming walidboulanouar/freefall. With Gemini connected, the user says the model knew to look on X for relevant AI tools, but interaction was not smooth, interruptions were frequent, tasks often stopped unfinished and results drifted from the intended goal. The candidate references a test video, not watched here. No Freefall revision, specific Gemini model, operating mode, task script or same-scene original-product timing is supplied. This is useful third-party negative usage testimony, not reproduction here, a performance verdict on every model combination or proof of a single root cause.
 
-Only public posts, READMEs and the license were read. No new defaults were tested, build performed, desktop permissions granted or model run.
+A December 16 candidate at 20:20:18 introduces v0.2.0's native Windows preview MSI and guide; another at 21:34:04 mentions Windows/Linux previews. To distinguish the parent from the independent Windows fork, the parent's official v0.2.0 notes and asset list were read. Published at 06:21:41 Beijing time on December 16, before this window, they are supplementary version evidence only. The list contains Freefall-windows-x64.msi, Freefall-linux-x86_64.AppImage and a macOS package; none was downloaded or run. Official notes call Windows unsigned and a preview. Both platforms have CI builds/tests but need real-machine testing; screen drawing is currently macOS-only. Mac remains unsigned/not notarized; automatic updating waits for publication of a signing key.
 
+Release notes describe Guide pointing without clicking, on-device push-to-talk transcription on Mac, single-app privacy, sensitive-action confirmations and double-Esc stopping. These are design claims, not safety tests here. Live remains a preview with real-model results still being measured. Packages do not establish Skydive parity; the older pinned README's lack of Windows/Linux does not describe every later revision. The earlier Gemini user supplied no commit, so no fix is inferred from this release. Only public posts, READMEs, license and release notes were read. No new defaults were tested, build performed, desktop permissions granted or model run.
+
+December 16 at 20:20 candidate: 1 like, 481 views, 0 reposts, 2 replies. 21:34 candidate: 9 likes, 399 views, 0 reposts, 4 replies. Only asset metadata was read; download counts do not validate features.
 Candidate snapshots: 1 like/154 views and 4 likes/677 views. Later December 15 original retrieval: 4,718 likes, 491,265 views, 387 reposts, 301 replies; this neither replaces candidate snapshots nor verifies features.
 December 16 at 14:45 candidate: 0 likes, 19 views, 0 reposts, 0 replies. Open-Skydive is a license-confirmed Freefall derivative, not an additional reversing case.
 December 16 at 18:19 candidate: 0 likes, 103 views, 0 reposts, 1 reply. The installation trial is third-party testimony; its video was not watched.
 
 ## Sources
 
+- [v0.2.0 Windows MSI and guide introduction, December 16, 2026 at 20:20:18 Beijing time](https://x.com/i/status/2133175381415035223)
+- [Windows/Linux preview retelling, December 16, 2026 at 21:34:04 Beijing time](https://x.com/i/status/2133193949246558405)
+- [Supplementary official v0.2.0 release notes/assets, published December 16, 2026 at 06:21:41 Beijing time, before the window](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0)
 - [yishan's retelling, December 15, 2026 at 13:26:34 Beijing time](https://x.com/i/status/2132708876751630537)
 - [Fu Sheng repeats 30 minutes, December 15, 2026 at 15:46:09 Beijing time](https://x.com/i/status/2132744002000838733)
 - [Supplementary Walid original, December 15, 2026 at 08:39:22 Beijing time, before the window](https://x.com/WalidBou07/status/2132636600739778992)

@@ -22,6 +22,9 @@ A December 14, 01:28:28 candidate promotes a new desktop GUI with side-by-side p
 
 At 18:51:02 Beijing time on December 15, 2026, a new candidate relays a Linux tar 1.35 trial: 1,038 functions processed in 1.12–1.17 seconds, with 29 still partial and other unreached regions. Its account that 0.2.1 fixed adjacent functions being mixed while labeled complete, and requires old sweeps to be regenerated, is the commentator's version description; it does not supersede the pinned 0.2.2 GUI docs above. Original samples, configuration and semantic comparisons are absent. Speed and zero-failure labels are not accuracy, and the trial is not added to older eight-target results. This trial was not rerun here.
 
+A new December 16 candidate at 21:20:04 thanks a user for comparing with IDA, preferring eight honestly partial results out of eighteen functions to confident errors, and asks whether OpenCode could work around incomplete output. Supplementary xreach reading checks parent 2133189779244171430, posted at 21:17:30 Beijing time that day: dr0pd34d/@st3ff3n_com tried Zword with OpenCode for macOS research on a MacBook and compared with IDA, finding eight of eighteen partial. The user praises speed and candid incompleteness but supplies no program, version or semantic comparison. The thread root from December 8 at 09:47:47 confirms Zword's identity only, not another candidate. Responder @TiagerBao is not established here as a maintainer; asking about agent usefulness is not evidence of a workaround. No accuracy rate is computed from eighteen or eight, and this sample is not combined with tar's 1,038 functions. No target was run or comparison repeated here.
+
+December 16, 2026 candidate: 0 likes, 7 views, 0 reposts, 0 replies. Eight of eighteen partial functions in the parent is not accuracy or a whole-application comparison.
 Sealed December 12, 2026 OHREN candidate: 0 likes, 4 views, 0 reposts, 1 reply; LauLauzhihao candidate: 0 likes, 1 view, 0 reposts, 0 replies. New timings and memory were not retested; sealed engagement is preserved.
 December 11, 2026 new candidate: 22 likes, 568 views, 2 reposts, 2 replies. DecBench and Kuna numbers are the poster's reports, not independent rankings.
 December 8, 2026 sealed candidates respectively: 0 likes/26 views/0 reposts/1 reply; 0/19/0/1; 0/25/0/0. Promotion is not independent validation.
@@ -35,6 +38,9 @@ Sealed December 15, 2026 at 18:51:02 candidate: 2 likes, 411 views, 0 reposts, 0
 
 ## Sources
 
+- [Reply on an IDA comparison and candid partial labels, December 16, 2026 at 21:20:04 Beijing time](https://x.com/i/status/2133190424437436857)
+- [Supplementary dr0pd34d MacBook/OpenCode parent, December 16, 2026 at 21:17:30 Beijing time](https://x.com/i/status/2133189779244171430)
+- [Supplementary thread root identifying Zword, December 8, 2026 at 09:47:47 Beijing time, before the window](https://x.com/i/status/2130117100656324929)
 - [Program digest introduces Zword's byte-grounded reversing, December 8, 2026 at 03:01:21 Beijing time](https://x.com/i/status/2130014819856056622)
 - [Zword formats, functions and diff-analysis promotion, December 8, 2026 at 03:03:38 Beijing time](https://x.com/i/status/2130015395566473400)
 - [Reply on MCP integration and security-research uses, December 8, 2026 at 03:03:55 Beijing time](https://x.com/i/status/2130015464437026829)

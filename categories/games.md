@@ -2,7 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
-- [Star Wars Galaxies副本搬到VRChat：Claude辅助逆向与晚加入同步自述](../cases/star-wars-galaxies-dungeons-claude-vrchat-port.md) — 作者称逆向并移植多个SWG副本到VRChat，基本完成且晚加入玩家也能同步；无副本清单、代码或联机验证。 **[其他 AI 逆向 · 进行中]**
+- [AI反编译去证书依赖、接自定义服务器：停服游戏保存idea](../cases/ai-game-certificate-removal-user-server-preservation-idea.md) — default.xbe建议AI反编译游戏并解除证书依赖，让玩家自设服务器；父串确认保存背景，无具体游戏或实施。 **[其他 AI 逆向 · 待验证]**
+- [Star Wars Galaxies副本搬到VRChat：Claude辅助逆向与晚加入同步自述](../cases/star-wars-galaxies-dungeons-claude-vrchat-port.md) — 作者称结合源代码、逆向与Claude将多个SWG副本搬到VRChat，基本完成并可晚加入同步；未给代码来源、授权或联机验证。 **[其他 AI 逆向 · 进行中]**
 - [未具名格斗游戏回滚网络代码：Mod参与者回顾见过AI反编译](../cases/unnamed-fighting-game-ai-rollback-decompilation-witness.md) — 回复者称曾在自己做Mod的格斗游戏中见过AI用于反编译rollback代码；没有游戏名、代码或联机成果。 **[其他 AI 逆向 · 待验证]**
 - [DuskLight 3DS Beta03：Codex与Claude辅助把黄昏公主带到New 3DS](../cases/dusklight-3ds-beta03-codex-claude-native-port.md) — EstebanPdN基于既有反编译与Dusklight做原生掌机移植；发布说明报告80房间平均25.3升至28fps，双屏界面与PICA200改造仍非全游戏稳定30fps。 **[其他 AI 逆向 · 进行中]**
 - [初代Sonic重想象：Yang转述Claude反编译后重做风格、关卡与音乐](../cases/sonic-megadrive-claude-style-level-music-rebuild-report.md) — Yang称有人让Claude反编译Mega Drive初代Sonic再重新设计；没有作者、源码或完成度证据，不与Sonic 2等项目混同。 **[其他 AI 逆向 · 待验证]**
@@ -129,7 +130,7 @@
 - [所谓GTA VI v0.3菜单：Kuzo提出Claude与运行时核对的函数映射流程](../cases/kuzo-gta6-mod-menu-ghidra-claude-workflow.md) — Kuzo围绕号称GTA VI的Mod菜单视频，描述Ghidra读函数、Claude猜名、x64dbg核对与hash映射；未确认视频版本或实际采用该流程。 **[其他 AI 逆向 · 待验证]**
 - [ps5-mvfg到PS5固件11.00：JayCee称尝试让Codex移植却遭拒](../cases/ps5-mvfg-codex-firmware-1100-port-refusal.md) — 作者请求ps5-mvfg适配11.00并愿意测试，称尝试移植时Codex拒绝。父帖识别帧生成项目，不证明这个适配已经可用。 **[其他 AI 逆向 · 进行中]**
 - [旧浏览器游戏：ignas称当前正投入REA研究](../cases/moonsteroid-rea-old-browser-game-project.md) — ignas把REA研究一款旧浏览器游戏列为当前AI投入之一；没有游戏名、代码、重建或运行结果，不将其写成已完成保存。 **[REA · 进行中]**
-- [K-on Houkago Live!!：DavithosLab用REA与opencode启动匹配反编译](../cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者招募协作，称以REA工具接opencode推进K-on Houkago Live!!匹配反编译；没有匹配比例、构建或游戏运行验证。 **[REA · 进行中]**
+- [K-on Houkago Live!!：REA／opencode匹配反编译报告到20%](../cases/kon-houkago-live-rea-opencode-matching-decompilation.md) — 作者称PSP版匹配反编译达到20%，使用opencode、REA与Ghidra；比例分母、构建和游戏运行仍未核验。 **[REA · 进行中]**
 - [game_scarlett_master.exe：0xthe13准备让Gemini接IDA Pro MCP研究](../cases/game-scarlett-master-gemini-ida-mcp-experiment.md) — 作者列出Gemini、IDA Pro MCP、IDA Pro与具体exe进行尝试，没有分析结果；不从文件名推定是哪部游戏。 **[其他 AI 逆向 · 进行中]**
 - [melonDS到真DS：TaylorGreen用AI研究Download Station第二阶段握手](../cases/melonds-real-ds-download-station-ai-handshake-project.md) — 初始Download Play下载已能显示，实际传软件的后续握手仍未解；作者比较Claude护栏和DeepSeek推理困难，没有报告完整传输成功。 **[其他 AI 逆向 · 进行中]**
 - [把RDR2移植到NES？fungalmora给Claude的夸张反编译愿望](../cases/rdr2-claude-nes-decompile-port-joking-idea.md) — 在Claude贡献者与拒绝提示的玩笑串中，作者要求将整部Red Dead Redemption 2反编译到NES；仅具体idea，不是项目启动或可行性证明。 **[其他 AI 逆向 · 待验证]**

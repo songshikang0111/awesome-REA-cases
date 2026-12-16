@@ -1,4 +1,4 @@
-# K-on Houkago Live!!: DavithosLab reports matching-decompilation work with REA and opencode
+# K-on Houkago Live!!: REA/opencode matching decompilation reportedly reaches 20%
 
 Category: Games and preservation · REA
 Record date: 2026-11-30
@@ -10,10 +10,14 @@ Matching decompilation here names the goal of recovering source that matches the
 
 Retrieval checked the post, visible thread, attribution and stage. No game was downloaded, code executed or REA run here. This is retained as an in-progress project with a named target and tool attribution; matching results still require evidence.
 
+At 22:25:51 Beijing time on December 16, 2026, a new candidate identifies the PSP K-On! Houkago Live! project and reports 20% completion using the opencode agent, REA and Ghidra. This updates the same target, not a separately counted port. Twenty percent is the poster's progress claim, without a function, code-byte or other denominator. The repository short link was not expanded and no build hash or match log is supplied. This adds the progress claim absent from the earlier post, not validation here of 20%, whole-game matching or playability. No game was downloaded, built or run.
+
+December 16, 2026 candidate: 0 likes, 8 views, 0 reposts, 0 replies. No denominator or build comparison for 20%.
 Sealed candidate: 1 like, 17 views, 0 reposts, 1 reply. Fast progress is the author's experience without timing or match-rate records.
 
 ## Sources
 
+- [PSP project reports 20% and Ghidra use, December 16, 2026 at 22:25:51 Beijing time](https://x.com/i/status/2133206980059607338)
 - [DavithosLab's K-on Houkago Live!!/REA/opencode matching-decompilation account, November 30, 2026 at 23:38:39 Beijing time](https://x.com/i/status/2127427092673695833)
 
 [中文](../kon-houkago-live-rea-opencode-matching-decompilation.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/games.md)
