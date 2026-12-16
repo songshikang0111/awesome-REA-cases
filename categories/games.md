@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [DuskLight 3DS Beta03：Codex与Claude辅助把黄昏公主带到New 3DS](../cases/dusklight-3ds-beta03-codex-claude-native-port.md) — EstebanPdN基于既有反编译与Dusklight做原生掌机移植；发布说明报告80房间平均25.3升至28fps，双屏界面与PICA200改造仍非全游戏稳定30fps。 **[其他 AI 逆向 · 进行中]**
 - [初代Sonic重想象：Yang转述Claude反编译后重做风格、关卡与音乐](../cases/sonic-megadrive-claude-style-level-music-rebuild-report.md) — Yang称有人让Claude反编译Mega Drive初代Sonic再重新设计；没有作者、源码或完成度证据，不与Sonic 2等项目混同。 **[其他 AI 逆向 · 待验证]**
 - [Brianna Wu改SMB2：AI反编译与调代码，Bowsette和速通计时器仍在开发](../cases/brianna-wu-smb2-ai-decompilation-bowsette-timer.md) — Wu明确AI用于反编译和代码调整，精灵工具靠自身经验；串首报告Bowsette组合移动能力及支持存退的计时器，未提供代码或复测。 **[其他 AI 逆向 · 进行中]**
 - [Star Fox Assault v0.2.0：GameCube静态重编译到Windows，120fps与自由瞄准](../cases/star-fox-assault-gcn-recomp-v020.md) — The Gaming Emporium转述bossman-CT大量用AI建立移植基础；项目发布记录确认120fps选项、自由镜头及实验机器人，未在此运行。 **[其他 AI 逆向 · 进行中]**
@@ -437,7 +438,7 @@
 - [Agent-PAL：让模型从DOS仙剑引擎研究走到全流程通关的基准报告](../cases/agent-pal-dos-pal-ai-engine-benchmark-report.md) — Jianming Liu报告模型自行研究1995 DOS仙剑并手写脚本，pure模式海外三模型通关、国内组未通关；无独立复核日志。 **[其他 AI 逆向 · 分析测试]**
 - [SM64桌面沙盘：Claude接Unity／PICO CLI的移植转述](../cases/sm64-pico-unity-claude-cli-port-report.md) — Xiao Tan转述Opus将已有SM64反编译接Unity、转换几何与MR控制，称一周末稳定90帧；原作者和代码未定位。 **[其他 AI 逆向 · 待验证]**
 - [2009 RuneScape变体：Justin称REA与Claude把世界移入Unreal](../cases/justin-runescape2009-rea-claude-unreal-report.md) — Justin称REA、Claude Code与Unreal MCP重建2009 RuneScape变体世界；第一人称与魂类玩法仍是下一步，未见完整逻辑验证。 **[REA · 进行中]**
-- [TOTK上PC：玩家把4K／240fps体验归于Claude与反编译的简短说法](../cases/totk-pc-claude-decompilation-player-report.md) — sephiwsh1感谢Claude和反编译带来TOTK的PC体验，但未给项目、配置、测量或实现链接。 **[其他 AI 逆向 · 待验证]**
+- [TotK Recomp v0.5.3：Claude辅助原生PC重编译，保留旧240fps说法的边界](../cases/totk-pc-claude-decompilation-player-report.md) — valentderah的TotK Recomp文档确认Claude Code在人类监督下写代码与文档；v0.5.3自测三场景提升9—21%，不验证旧玩家4K／240fps或全平台可靠性。 **[其他 AI 逆向 · 进行中]**
 - [Mass Effect Pinnacle Station：读者盼AI反编译重建缺失DLC](../cases/mass-effect-pinnacle-station-ai-rebuild-idea.md) — Bill在传奇版缺失Pinnacle Station的讨论下建议AI反编译与重建；仅为保存愿望，不是已恢复源码或成功移植。 **[其他 AI 逆向 · 待验证]**
 - [FM 27：Çağatay称Claude Code与REA研究未遇拒答](../cases/highsenberg-fm27-claude-rea-exploration.md) — Çağatay说已用Claude Code加REA进入FM 27研究，意外没被拒绝；未披露具体功能、输出或逆向成果。 **[REA · 进行中]**
 - [Stunt Car Racer：REA遇m68k瓶颈，作者转用Ghidra与Gemini](../cases/stunt-car-racer-amiga-rea-ghidra-gemini.md) — Scientific Brad研究1989年Amiga赛车，报告Ghidra反编译480函数并映射定点悬架与物理；Gemini继续处理，尚无完整重建验证。 **[REA · 进行中]**

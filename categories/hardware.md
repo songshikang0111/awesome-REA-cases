@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Brother打印机重新连Wi-Fi：Timothy回顾Claude Pro辅助固件排障](../cases/brother-printer-claude-pro-wifi-firmware-debug-report.md) — Timothy Van Heest说购买Claude Pro后调试Brother打印机固件问题，终于恢复约十年未成功的Wi-Fi连接；无型号、修改或复测记录。 **[其他 AI 逆向 · 待验证]**
+- [旧BIOS机器继续启动Windows？借GRUB引导AI编写UEFI层的idea](../cases/legacy-bios-grub-ai-uefi-layer-idea.md) — 作者提出先用GRUB2或Syslinux启动UEFI固件模拟层，再研究传统BIOS机器的Windows兼容；只有问题与设想，没有实现。 **[其他 AI 逆向 · 待验证]**
+- [电视固件认得RTINGS？AI辅助反编译与更换测试图的调查转述](../cases/rtings-ai-tv-firmware-test-pattern-investigation.md) — 中文帖称RTINGS借AI读LG、三星、TCL、海信固件，结合灰底与真实视频对照找评测图优化；本合集未读固件或复跑，品牌结论不能混同。 **[其他 AI 逆向 · 待验证]**
 - [Harmony Hub刷开源固件遇拒：作者转向DeepSeek与另一harness](../cases/logitech-harmony-hub-claude-refusal-deepseek-firmware.md) — 作者说Claude拒绝协助为Logitech Harmony Hub刷开源固件，因此学会使用DeepSeek和另一Agent框架；没有确认成功刷写或固件功能。 **[其他 AI 逆向 · 进行中]**
 - [教会PreSonus调音台接Agent：作者报告逆向ucnet协议](../cases/presonus-ucnet-church-mixer-agent-control-report.md) — 回复者说为教会逆向PreSonus调音台ucnet协议，以便Agent控制；未点名型号、模型或源码，也未证明协议研究由AI完成。 **[未确认使用 REA · 相关项目]**
 - [拆焊加热器参考重做：Fuse提出让Claude写ESP32温控固件](../cases/fuse-esp32-transistor-desolder-heater-claude-rebuild-idea.md) — Fuse以视频装置为参考，提出Claude重做ESP32加热与显示固件；250°C和双18650来自介绍，不是安全验证或已运行的AI作品。 **[其他 AI 逆向 · 待验证]**

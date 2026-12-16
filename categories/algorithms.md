@@ -8,7 +8,7 @@
 - [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](../cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](../cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
 - [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](../cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
-- [微信马赛克与Astra像素碰撞：缺少样本的隐私风险转述](../cases/astra-wechat-mosaic-pixel-collision-report.md) — 中文帖称Astra写代码碰撞像素、几分钟还原微信马赛克；没有样本或准确率，不认定能普遍恢复隐去信息。 **[其他 AI 逆向 · 待验证]**
+- [微信马赛克与Astra像素匹配：手工川试验的成功、局部命中与放弃转述](../cases/astra-wechat-mosaic-pixel-collision-report.md) — 新转述点名手工川：Astra从5条微信打码消息恢复对话，另3条加测仅局部命中并有一条放弃；原样本与脚本未核读，不认定普遍可逆。 **[其他 AI 逆向 · 待验证]**
 - [Oyu_Noi的40秒动画作参考：大卫提出Midjourney到Kling重建路线](../cases/oyu-noi-40second-animation-ai-reconstruction-idea.md) — 大卫从Oyu_Noi赛博朋克短片反推视觉、分镜和运动提示路线，明确多数是自己的推演，不是原作者已公开的完整流程。 **[其他 AI 逆向 · 待验证]**
 - [MrBeast／DOAC剪辑风格进Claude skills：Julien的参考重建与渲染账单](../cases/creator-editing-style-claude-skills-agent37.md) — Julien称把喜爱创作者的切镜、音效、字幕与节奏转成Claude skills；agent37渲染0.000575美元是账单，e2b／Daytona对照是估算。 **[其他 AI 逆向 · 进行中]**
 - [SpaceCut从参考视频教Claude剪辑品味：Théo访谈的效率自述](../cases/spacecut-reference-video-claude-editing-style.md) — 访谈介绍Théo的SpaceCut让Claude／Codex学参考视频风格；10至20分钟成片从一两天降到约两小时为本人说法，未对照复测。 **[其他 AI 逆向 · 进行中]**

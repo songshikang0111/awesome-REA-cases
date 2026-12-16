@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3950 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3956 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（731）
-- [硬件与设备互通](categories/hardware.md)（1004）
-- [应用与客户端](categories/apps.md)（1573）
+- [游戏与游戏保存](categories/games.md)（732）
+- [硬件与设备互通](categories/hardware.md)（1007）
+- [应用与客户端](categories/apps.md)（1575）
 - [算法与功能重建](categories/algorithms.md)（642）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [DuskLight 3DS Beta03：Codex与Claude辅助把黄昏公主带到New 3DS](cases/dusklight-3ds-beta03-codex-claude-native-port.md) — EstebanPdN基于既有反编译与Dusklight做原生掌机移植；发布说明报告80房间平均25.3升至28fps，双屏界面与PICA200改造仍非全游戏稳定30fps。 **[其他 AI 逆向 · 进行中]**
 - [初代Sonic重想象：Yang转述Claude反编译后重做风格、关卡与音乐](cases/sonic-megadrive-claude-style-level-music-rebuild-report.md) — Yang称有人让Claude反编译Mega Drive初代Sonic再重新设计；没有作者、源码或完成度证据，不与Sonic 2等项目混同。 **[其他 AI 逆向 · 待验证]**
 - [Brianna Wu改SMB2：AI反编译与调代码，Bowsette和速通计时器仍在开发](cases/brianna-wu-smb2-ai-decompilation-bowsette-timer.md) — Wu明确AI用于反编译和代码调整，精灵工具靠自身经验；串首报告Bowsette组合移动能力及支持存退的计时器，未提供代码或复测。 **[其他 AI 逆向 · 进行中]**
 - [Star Fox Assault v0.2.0：GameCube静态重编译到Windows，120fps与自由瞄准](cases/star-fox-assault-gcn-recomp-v020.md) — The Gaming Emporium转述bossman-CT大量用AI建立移植基础；项目发布记录确认120fps选项、自由镜头及实验机器人，未在此运行。 **[其他 AI 逆向 · 进行中]**
@@ -461,7 +462,7 @@
 - [Agent-PAL：让模型从DOS仙剑引擎研究走到全流程通关的基准报告](cases/agent-pal-dos-pal-ai-engine-benchmark-report.md) — Jianming Liu报告模型自行研究1995 DOS仙剑并手写脚本，pure模式海外三模型通关、国内组未通关；无独立复核日志。 **[其他 AI 逆向 · 分析测试]**
 - [SM64桌面沙盘：Claude接Unity／PICO CLI的移植转述](cases/sm64-pico-unity-claude-cli-port-report.md) — Xiao Tan转述Opus将已有SM64反编译接Unity、转换几何与MR控制，称一周末稳定90帧；原作者和代码未定位。 **[其他 AI 逆向 · 待验证]**
 - [2009 RuneScape变体：Justin称REA与Claude把世界移入Unreal](cases/justin-runescape2009-rea-claude-unreal-report.md) — Justin称REA、Claude Code与Unreal MCP重建2009 RuneScape变体世界；第一人称与魂类玩法仍是下一步，未见完整逻辑验证。 **[REA · 进行中]**
-- [TOTK上PC：玩家把4K／240fps体验归于Claude与反编译的简短说法](cases/totk-pc-claude-decompilation-player-report.md) — sephiwsh1感谢Claude和反编译带来TOTK的PC体验，但未给项目、配置、测量或实现链接。 **[其他 AI 逆向 · 待验证]**
+- [TotK Recomp v0.5.3：Claude辅助原生PC重编译，保留旧240fps说法的边界](cases/totk-pc-claude-decompilation-player-report.md) — valentderah的TotK Recomp文档确认Claude Code在人类监督下写代码与文档；v0.5.3自测三场景提升9—21%，不验证旧玩家4K／240fps或全平台可靠性。 **[其他 AI 逆向 · 进行中]**
 - [Mass Effect Pinnacle Station：读者盼AI反编译重建缺失DLC](cases/mass-effect-pinnacle-station-ai-rebuild-idea.md) — Bill在传奇版缺失Pinnacle Station的讨论下建议AI反编译与重建；仅为保存愿望，不是已恢复源码或成功移植。 **[其他 AI 逆向 · 待验证]**
 - [FM 27：Çağatay称Claude Code与REA研究未遇拒答](cases/highsenberg-fm27-claude-rea-exploration.md) — Çağatay说已用Claude Code加REA进入FM 27研究，意外没被拒绝；未披露具体功能、输出或逆向成果。 **[REA · 进行中]**
 - [Stunt Car Racer：REA遇m68k瓶颈，作者转用Ghidra与Gemini](cases/stunt-car-racer-amiga-rea-ghidra-gemini.md) — Scientific Brad研究1989年Amiga赛车，报告Ghidra反编译480函数并映射定点悬架与物理；Gemini继续处理，尚无完整重建验证。 **[REA · 进行中]**
@@ -760,6 +761,9 @@
 
 ### 硬件与设备互通
 
+- [Brother打印机重新连Wi-Fi：Timothy回顾Claude Pro辅助固件排障](cases/brother-printer-claude-pro-wifi-firmware-debug-report.md) — Timothy Van Heest说购买Claude Pro后调试Brother打印机固件问题，终于恢复约十年未成功的Wi-Fi连接；无型号、修改或复测记录。 **[其他 AI 逆向 · 待验证]**
+- [旧BIOS机器继续启动Windows？借GRUB引导AI编写UEFI层的idea](cases/legacy-bios-grub-ai-uefi-layer-idea.md) — 作者提出先用GRUB2或Syslinux启动UEFI固件模拟层，再研究传统BIOS机器的Windows兼容；只有问题与设想，没有实现。 **[其他 AI 逆向 · 待验证]**
+- [电视固件认得RTINGS？AI辅助反编译与更换测试图的调查转述](cases/rtings-ai-tv-firmware-test-pattern-investigation.md) — 中文帖称RTINGS借AI读LG、三星、TCL、海信固件，结合灰底与真实视频对照找评测图优化；本合集未读固件或复跑，品牌结论不能混同。 **[其他 AI 逆向 · 待验证]**
 - [Harmony Hub刷开源固件遇拒：作者转向DeepSeek与另一harness](cases/logitech-harmony-hub-claude-refusal-deepseek-firmware.md) — 作者说Claude拒绝协助为Logitech Harmony Hub刷开源固件，因此学会使用DeepSeek和另一Agent框架；没有确认成功刷写或固件功能。 **[其他 AI 逆向 · 进行中]**
 - [教会PreSonus调音台接Agent：作者报告逆向ucnet协议](cases/presonus-ucnet-church-mixer-agent-control-report.md) — 回复者说为教会逆向PreSonus调音台ucnet协议，以便Agent控制；未点名型号、模型或源码，也未证明协议研究由AI完成。 **[未确认使用 REA · 相关项目]**
 - [拆焊加热器参考重做：Fuse提出让Claude写ESP32温控固件](cases/fuse-esp32-transistor-desolder-heater-claude-rebuild-idea.md) — Fuse以视频装置为参考，提出Claude重做ESP32加热与显示固件；250°C和双18650来自介绍，不是安全验证或已运行的AI作品。 **[其他 AI 逆向 · 待验证]**
@@ -1767,6 +1771,8 @@
 
 ### 应用与客户端
 
+- [从Orca九个月Git历史学约束Agent：蓝哥AI转述MaiYangAI的工程拆解](cases/orca-git-history-ai-agent-constraints-study.md) — 转述分析Orca约3.3万条历史，对比文件行数工具硬限制与测试数量文档软限制，提出让AI逆向学习开源工程；不是闭源反编译或复跑统计。 **[其他 AI 逆向 · 待验证]**
+- [用逆向提示词自制ChatGPT替代壳：ParkK的可换模型harness计划](cases/parkk-chatgpt-multi-product-prompt-harness-rebuild-idea.md) — ParkK说试过ChatGPT、Muse、Claude、Gemini逆向提示词集合并觉得有效，准备打磨自有harness；没有提示词真伪或产品等价性测试。 **[其他 AI 逆向 · 进行中]**
 - [NGINX实时攻击回路：GPT-6 Cyber动态怪异机器研究的未核实转述](cases/nginx-dynamic-weird-machine-gpt6-cyber-report.md) — 中文帖称把GPT-6 Cyber放入高负载NGINX漏洞的实时反馈回路，脚本失败时由AI调整；没有论文、日志或版本核验，不采用其升级建议。 **[其他 AI 逆向 · 待验证]**
 - [Claude Code逆向实验室idea：分层工具接入，先写SPEC再验证重试](cases/claude-code-layered-reverse-engineering-lab-spec-workflow.md) — 帖子给出静态分析、AI桥接、分诊、动态调试及网络移动工具分层，提出binary→decompile→SPEC.md→verify→retry；未提供具体CTF运行记录。 **[其他 AI 逆向 · 相关项目]**
 - [试用23款同类产品重做Dashboard：作者称AI写了2000测试](cases/dashboard-23-product-trials-ai-2000-tests-report.md) — 作者称参考23个同类产品的免费试用并逆向自用看板，让AI写2000项测试；产品未具名，数量不是已通过测试或等价证明。 **[其他 AI 逆向 · 待验证]**
@@ -1785,7 +1791,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；固定文档的Live及实时API边界仍在，新评论补充全屏外发与可关闭确认的隐私风险。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；新评论区分普通ASR/抽帧与Live端到端模型，不将多模型桌面壳等同原厂模型、延迟或安全性。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -3349,7 +3355,7 @@
 - [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**
 - [Greg动画重做：Salman以rea-video分析参考，笔触与细节仍不足](cases/rea-video-greg-animation-reference-rebuild.md) — Salman Bareesh报告用JuneYaooo/rea-video重建Greg的一段动画，以参考和百分比反馈迭代；未公开完整工作流或量化相似度。 **[其他 AI 逆向 · 待验证]**
-- [微信马赛克与Astra像素碰撞：缺少样本的隐私风险转述](cases/astra-wechat-mosaic-pixel-collision-report.md) — 中文帖称Astra写代码碰撞像素、几分钟还原微信马赛克；没有样本或准确率，不认定能普遍恢复隐去信息。 **[其他 AI 逆向 · 待验证]**
+- [微信马赛克与Astra像素匹配：手工川试验的成功、局部命中与放弃转述](cases/astra-wechat-mosaic-pixel-collision-report.md) — 新转述点名手工川：Astra从5条微信打码消息恢复对话，另3条加测仅局部命中并有一条放弃；原样本与脚本未核读，不认定普遍可逆。 **[其他 AI 逆向 · 待验证]**
 - [Oyu_Noi的40秒动画作参考：大卫提出Midjourney到Kling重建路线](cases/oyu-noi-40second-animation-ai-reconstruction-idea.md) — 大卫从Oyu_Noi赛博朋克短片反推视觉、分镜和运动提示路线，明确多数是自己的推演，不是原作者已公开的完整流程。 **[其他 AI 逆向 · 待验证]**
 - [MrBeast／DOAC剪辑风格进Claude skills：Julien的参考重建与渲染账单](cases/creator-editing-style-claude-skills-agent37.md) — Julien称把喜爱创作者的切镜、音效、字幕与节奏转成Claude skills；agent37渲染0.000575美元是账单，e2b／Daytona对照是估算。 **[其他 AI 逆向 · 进行中]**
 - [SpaceCut从参考视频教Claude剪辑品味：Théo访谈的效率自述](cases/spacecut-reference-video-claude-editing-style.md) — 访谈介绍Théo的SpaceCut让Claude／Codex学参考视频风格；10至20分钟成片从一两天降到约两小时为本人说法，未对照复测。 **[其他 AI 逆向 · 进行中]**

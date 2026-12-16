@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3950 cases & projects
+# 3956 cases & projects
 
-**Latest case source update:** December 16, 2026, 06:42 · **Last maintained:** December 16, 2026, 08:11 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 16, 2026, 11:47 · **Last maintained:** December 16, 2026, 16:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, map iOS patch sites, modernize GameCube controls and inspect CNC ladder programs. These picks favor concrete uses and inspectable evidence over automation claims. Patch localization is not exploit validation; passing samples establish neither universal compatibility nor machine safety. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, map iOS patch sites, fit Twilight Princess onto a New 3DS and inspect CNC ladder programs. Concrete uses and inspectable evidence come before automation claims. Patch localization is not exploit validation; room averages are not whole-game guarantees. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-15` trial digest; `2026-12-13` pinned GUI docs — **Rust and paged MCP** connect pseudocode to instructions. A tar 1.35 trial reports **1,038 functions in 1.12–1.17 seconds, 29 partial**: speed is not correctness. The unsigned Windows GUI needs 0.2.2; Ask Agent only copies prompts. Not run here; sample text can inject agents. `Analysis test`
@@ -32,8 +32,8 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[syntec-plc-ladder: read a machine's binary ladder program](cases/en/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14` introduction; `2026-11-04` pinned docs and CI — An MCP exposes **SYNTEC .lad topology and coil conditions** to AI clients while preserving untouched rows. Eleven public samples and four successful CI jobs are documented; private machine programs were not obtained. Offline validation is not production-machine safety. `In progress`
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[Star Fox Assault: modern aiming on a native PC port](cases/en/star-fox-assault-gcn-recomp-v020.md)** · `2026-12-15` report; `2026-12-14` v0.2.0 release (Beijing time) — bossman-CT's gcn-recomp port documents **120 fps game updates, free aiming and FSR1**. AI-assisted foundations are a commentator's attribution, not autonomous completion. Experimental bots get stuck and cannot use vehicles; no online play. Windows, own USA disc required; docs read, not played here. `In progress`
-9. **[Wave Race: Blue Storm: take the GameCube racer into VR](cases/en/wave-race-blue-storm-claude-gcn-static-recompilation.md)** · `2026-12-15` introduction; `2026-10-28` pinned docs and commit — Ethan Nicholas uses **PowerPC-to-C recompilation and virtual hardware** for native play, VR and motion-platform telemetry. Claude co-author tags support attribution, not autonomous completion. **Only USA GWRE01** is documented; 60 fps has known issues. Docs read, no game or headset tested here; own disc required. `In progress`
-10. **[Freefall: study Skydive, rebuild voice control](cases/en/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15` author report, pinned docs and privacy commentary — Walid credits **Skydive research, Astra and Fable** with a macOS alternative. **Thirty minutes is his claim**, not total work; Live is a preview and OpenAI Realtime remains untested against the live API. A later commentary warns of full-display transmission and disableable confirmations. Open source is not offline; no desktop tests here. `In progress`
+9. **[DuskLight 3DS: fit Twilight Princess onto a handheld](cases/en/dusklight-3ds-beta03-codex-claude-native-port.md)** · `2026-12-16` introduction; `2026-12-14` Beta 03 release — EstebanPdN credits **Codex and Claude-assisted research and porting** atop existing decompilation. Release notes report **25.3 → 28 fps across the same 80 rooms**, plus a dual-screen UI; large areas still drop to 22–25 fps. New 3DS only, own disc required. Docs read, hardware not tested here. `In progress`
+10. **[Freefall: study Skydive, rebuild voice control](cases/en/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15` author report and pinned docs; `2026-12-16` technical commentary — Walid credits **Skydive research, Astra and Fable** with a macOS alternative. **Thirty minutes is his claim**, not total work. Ordinary ASR/frame sampling and preview Live mode are distinct: a rebuilt shell is not the private model or its latency. Screen transmission and disableable confirmations need care; no desktop tests here. `In progress`
 
 ## Classic cases
 
@@ -51,9 +51,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **731** |
-| [Hardware & interoperability](categories/en/hardware.md) | **1004** |
-| [Applications & clients](categories/en/apps.md) | **1573** |
+| [Games & preservation](categories/en/games.md) | **732** |
+| [Hardware & interoperability](categories/en/hardware.md) | **1007** |
+| [Applications & clients](categories/en/apps.md) | **1575** |
 | [Algorithms & feature recovery](categories/en/algorithms.md) | **642** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
