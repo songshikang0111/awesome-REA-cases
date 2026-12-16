@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Star Wars Galaxies副本搬到VRChat：Claude辅助逆向与晚加入同步自述](../cases/star-wars-galaxies-dungeons-claude-vrchat-port.md) — 作者称逆向并移植多个SWG副本到VRChat，基本完成且晚加入玩家也能同步；无副本清单、代码或联机验证。 **[其他 AI 逆向 · 进行中]**
+- [未具名格斗游戏回滚网络代码：Mod参与者回顾见过AI反编译](../cases/unnamed-fighting-game-ai-rollback-decompilation-witness.md) — 回复者称曾在自己做Mod的格斗游戏中见过AI用于反编译rollback代码；没有游戏名、代码或联机成果。 **[其他 AI 逆向 · 待验证]**
 - [DuskLight 3DS Beta03：Codex与Claude辅助把黄昏公主带到New 3DS](../cases/dusklight-3ds-beta03-codex-claude-native-port.md) — EstebanPdN基于既有反编译与Dusklight做原生掌机移植；发布说明报告80房间平均25.3升至28fps，双屏界面与PICA200改造仍非全游戏稳定30fps。 **[其他 AI 逆向 · 进行中]**
 - [初代Sonic重想象：Yang转述Claude反编译后重做风格、关卡与音乐](../cases/sonic-megadrive-claude-style-level-music-rebuild-report.md) — Yang称有人让Claude反编译Mega Drive初代Sonic再重新设计；没有作者、源码或完成度证据，不与Sonic 2等项目混同。 **[其他 AI 逆向 · 待验证]**
 - [Brianna Wu改SMB2：AI反编译与调代码，Bowsette和速通计时器仍在开发](../cases/brianna-wu-smb2-ai-decompilation-bowsette-timer.md) — Wu明确AI用于反编译和代码调整，精灵工具靠自身经验；串首报告Bowsette组合移动能力及支持存退的计时器，未提供代码或复测。 **[其他 AI 逆向 · 进行中]**

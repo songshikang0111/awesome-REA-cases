@@ -18,10 +18,13 @@ Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验�
 
 该衍生版README列macOS14+ Apple silicon安装，尚未公证；SwiftUI应用与Python brain使用变化门控截图、分行命令和安全门，支持Dry-run／Background／Drive／Guide及MCP。可接API、本地兼容服务器，或经Codex／Claude Code CLI用已有订阅；不需API key不等于没有额度或成本。README明确帧会发往用户选择的模型提供方，故本地不发数据宣传不成立。文档自称不发遥测、不读密码字段、敏感操作确认与双Esc急停，未实测安全。目录列Windows／Linux Rust客户端，不据此改变Freefall固定版平台支持，也不证明跨平台已可用。
 
+12月16日18:19:00的新候选是另一位使用者的实际安装报告，短链接确认仍为walidboulanouar/freefall。该用户称接Gemini后模型会去X寻找对应AI，但操作不流畅、频繁中断，常未完成任务，结果也偏离原意。候选说有实测视频，本轮未观看；没有Freefall提交、Gemini具体型号、操作模式、任务脚本或同场景原版计时。这是有用的第三方负面使用自述，不是本合集复现、所有模型组合的性能结论或单一根因证明。
+
 只读公开帖子、README与许可证，未测试新默认、构建、授权桌面或运行模型。
 
 两候选快照1赞／154浏览、4赞／677浏览；12月15日较晚补取原帖4718赞、491265浏览、387转发、301回复，不替换候选或证明功能。
 12月16日14:45候选0赞、19浏览、0转发、0回复；Open-Skydive是许可证确认的Freefall衍生，不累计为新逆向案例。
+12月16日18:19候选0赞、103浏览、0转发、1回复；安装试用为第三方自述，视频未观看。
 
 ## 来源
 
@@ -34,5 +37,6 @@ Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验�
 - [Open-Skydive宣传与Astra归因，2026-12-16 14:45:00北京时间](https://x.com/i/status/2133091001652990421)
 - [补充衍生版固定README，提交2026-12-16 02:17:38北京时间，窗口前](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/README.md)
 - [补充同固定版LICENSE，确认Freefall原作版权，窗口前](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/LICENSE)
+- [Gemini接入的安装试用负面自述，2026-12-16 18:19:00北京时间](https://x.com/i/status/2133144856092606490)
 
 [English](en/freefall-skydive-astra-fable-open-source-alternative.md) | [返回目录](../README.zh-CN.md)

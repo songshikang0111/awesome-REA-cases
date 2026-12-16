@@ -18,10 +18,13 @@ A December 16 candidate at 14:45:00 introduces an Indian developer's Open-Skydiv
 
 The derivative's README lists macOS14+ Apple silicon installation and no notarization yet. Its SwiftUI app and Python brain use change-gated screenshots, streamed line commands and a safety gate, with Dry-run/Background/Drive/Guide modes and MCP. It can use APIs, local compatible servers or existing subscriptions through Codex/Claude Code CLI; no API key does not mean no quotas or cost. The README explicitly sends frames to the selected model provider, contradicting the no-data-leaves claim. No telemetry, unread password fields, sensitive-action confirmations and double-Esc stopping are documentation claims, not safety tests. The layout lists Windows/Linux Rust clients; that neither changes the pinned Freefall revision's platform support nor proves working cross-platform availability.
 
+A new December 16 candidate at 18:19:00 reports another user's actual installation, with its short link confirming walidboulanouar/freefall. With Gemini connected, the user says the model knew to look on X for relevant AI tools, but interaction was not smooth, interruptions were frequent, tasks often stopped unfinished and results drifted from the intended goal. The candidate references a test video, not watched here. No Freefall revision, specific Gemini model, operating mode, task script or same-scene original-product timing is supplied. This is useful third-party negative usage testimony, not reproduction here, a performance verdict on every model combination or proof of a single root cause.
+
 Only public posts, READMEs and the license were read. No new defaults were tested, build performed, desktop permissions granted or model run.
 
 Candidate snapshots: 1 like/154 views and 4 likes/677 views. Later December 15 original retrieval: 4,718 likes, 491,265 views, 387 reposts, 301 replies; this neither replaces candidate snapshots nor verifies features.
 December 16 at 14:45 candidate: 0 likes, 19 views, 0 reposts, 0 replies. Open-Skydive is a license-confirmed Freefall derivative, not an additional reversing case.
+December 16 at 18:19 candidate: 0 likes, 103 views, 0 reposts, 1 reply. The installation trial is third-party testimony; its video was not watched.
 
 ## Sources
 
@@ -34,5 +37,6 @@ December 16 at 14:45 candidate: 0 likes, 19 views, 0 reposts, 0 replies. Open-Sk
 - [Open-Skydive promotion and Astra attribution, December 16, 2026 at 14:45:00 Beijing time](https://x.com/i/status/2133091001652990421)
 - [Supplementary derivative README, committed December 16, 2026 at 02:17:38 Beijing time, before the window](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/README.md)
 - [Supplementary LICENSE at the same revision, confirming Freefall original-work copyright, before the window](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/LICENSE)
+- [Negative installation report with Gemini, December 16, 2026 at 18:19:00 Beijing time](https://x.com/i/status/2133144856092606490)
 
 [中文](../freefall-skydive-astra-fable-open-source-alternative.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

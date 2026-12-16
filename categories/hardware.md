@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [中兴G7615AV5光猫：AI研究闭源NPU、恢复OpenWrt硬件转发的转述](../cases/zte-g7615av5-ai-npu-openwrt-report.md) — 帖子称40元二手FTTR主猫经AI辅助NPU逆向后支持OpenWrt与2.5G线速；无作者项目、驱动或吞吐实测可核。 **[其他 AI 逆向 · 待验证]**
 - [OriginShape机械零件逆向Agent：作者称内部studio已在运行](../cases/mechanical-parts-ai-agent-internal-studio-report.md) — 作者向fdotinc介绍正在构建机械零件逆向AI Agent，称有内部studio演示及申请中专利；无项目名、输入方式、精度或加工验证。 **[其他 AI 逆向 · 进行中]**
 - [拆光刻机交AI研究制造？一个尚无设备与实验的逆向idea](../cases/ai-lithography-machine-teardown-manufacturing-idea.md) — 中文帖问能否按当前AI水平拆解光刻机，逆向理解它如何制造；仅具体目标问题，无厂商型号、拆解、工艺或复建成果。 **[其他 AI 逆向 · 待验证]**
 - [CRT固件交AI反编译：恢复校准工具与隐藏参数的保存idea](../cases/crt-firmware-ai-decompile-calibration-preservation-idea.md) — 作者提出转储CRT电视／显示器固件，借AI恢复失传校准工具、研究禁用功能、隐藏参数与扫描范围；没有机型、固件样本或实测。 **[其他 AI 逆向 · 待验证]**

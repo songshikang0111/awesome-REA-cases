@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [IDA Pro接Claude Desktop：韩文作者报告MCP注释与代码解释试验](../cases/ida-pro-mcp-claude-desktop-korean-analysis-trial.md) — 作者称约一小时配置VM与宿主的IDA Pro／MCP连接，指出重点后Claude添加注释并解释代码；目标样本与准确性未公开。 **[其他 AI 逆向 · 分析测试]**
+- [OpenDesign TV：作者称重建Higgsfield／LibTV工作流的开源Agent影视工作台](../cases/opendesign-tv-higgsfield-libtv-agent-studio-rebuild.md) — 作者称把两款AI影视产品的画布、分镜、角色锁与版本管理整合为开源替代版；文档可读，未验证功能等价、完整逆向或成本承诺。 **[其他 AI 逆向 · 进行中]**
+- [Passenger：把.NET反编译库调试与MCP Agent入口放进同一IDE](../cases/passenger-dotnet-ai-mcp-decompiled-library-debugging.md) — 介绍者称跨平台C# IDE同时提供反编译库调试、时序回放与MCP，可供Agent构建和断点分析；没有实际逆向样本。 **[其他 AI 逆向 · 相关项目]**
 - [从Orca九个月Git历史学约束Agent：蓝哥AI转述MaiYangAI的工程拆解](../cases/orca-git-history-ai-agent-constraints-study.md) — 转述分析Orca约3.3万条历史，对比文件行数工具硬限制与测试数量文档软限制，提出让AI逆向学习开源工程；不是闭源反编译或复跑统计。 **[其他 AI 逆向 · 待验证]**
 - [用逆向提示词自制ChatGPT替代壳：ParkK的可换模型harness计划](../cases/parkk-chatgpt-multi-product-prompt-harness-rebuild-idea.md) — ParkK说试过ChatGPT、Muse、Claude、Gemini逆向提示词集合并觉得有效，准备打磨自有harness；没有提示词真伪或产品等价性测试。 **[其他 AI 逆向 · 进行中]**
 - [NGINX实时攻击回路：GPT-6 Cyber动态怪异机器研究的未核实转述](../cases/nginx-dynamic-weird-machine-gpt6-cyber-report.md) — 中文帖称把GPT-6 Cyber放入高负载NGINX漏洞的实时反馈回路，脚本失败时由AI调整；没有论文、日志或版本核验，不采用其升级建议。 **[其他 AI 逆向 · 待验证]**
@@ -22,7 +25,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](../cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](../cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](../cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；补读Open-Skydive许可证确认其源自Freefall，不另算自主逆向；本地程序仍可向所选云模型发屏，普通与Live模式有别。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；Open-Skydive为其衍生。新增Gemini使用者报告中断与偏题，非同场景评测；普通／Live模式有别，本地程序仍可向云模型发屏。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**

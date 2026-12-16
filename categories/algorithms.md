@@ -2,6 +2,18 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Unredacter加LLM上下文：缩小聊天马赛克搜索空间的idea](../cases/unredacter-llm-context-mosaic-recovery-idea.md) — 作者提出把传统像素匹配与语言模型上下文结合，提高聊天文字恢复机会；没有实现、样本或成功率。 **[其他 AI 逆向 · 待验证]**
+- [《她死在分手那天》逐帧拆解：作者称整理88个镜头的AI短剧分析](../cases/ai-short-drama-breakup-day-88-shot-analysis.md) — 作者称花几天与数亿token拆解具名短剧，整理88镜头的景别、运镜、光影与节奏；没有公开分析表或复拍对照。 **[其他 AI 逆向 · 分析测试]**
+- [Alpöge的混淆Lean档案：转述Cinna Davis与GPT Astra恢复可读名称](../cases/serious-integers-lean-ai-deobfuscation-report.md) — 中文帖称Cinna Davis与社区用GPT Astra恢复十万余路径、44128模块与28万编号，重新编译通过；不等于数学主张已获验证。 **[其他 AI 逆向 · 待验证]**
+- [Absolute shtukas与Serious Integers：Agent从已知数学结论反推共同框架](../cases/absolute-shtukas-agent-mathematical-reconstruction-audits.md) — 作者比较两个固定研究提交，提出交叉张量、有限位与和积检验；项目明确区分条件证明、AI审阅与Lean检查，完整共同理论仍未解决。 **[其他 AI 逆向 · 进行中]**
+- [cortex xray看Kimi K3.1 Pro权重改动：作者称按需读取而非下载全模型](../cases/cortex-xray-kimi-k31-pro-obliteration-weight-inspection.md) — 作者报告从单台笔记本按需读取Hugging Face上的模型权重片段，研究去限制修改；5分26秒是作者说法，不是整模型推理验证。 **[未确认使用 REA · 分析测试]**
+- [Opus5.5恢复策略PnL截图马赛克：作者强调上下文与文字限制](../cases/opus55-mosaic-trading-pnl-context-recovery-report.md) — 作者回顾用Opus5.5研究他人的打码交易截图，称文字与股票信息可缩小枚举范围；未公开原图、恢复文本或准确率。 **[其他 AI 逆向 · 待验证]**
+- [朋友的打码聊天图交Astra：作者报告文字、表情与时间基本吻合](../cases/astra63-friend-chat-mosaic-comparison-report.md) — 作者称用GPT-6.3 Astra读取朋友在电脑上打码的聊天图并与原图比较；没有图像、参数或逐项准确率。 **[其他 AI 逆向 · 待验证]**
+- [GPT6.3与Gemini4 Neon恢复微信马赛克：作者称一模型编译Swift穷举字库](../cases/gpt63-gemini4-wechat-mosaic-swift-enumeration-report.md) — 作者报告两张微信打码图交两模型后文字全对，一模型写十余Swift程序替代慢Python；未提供图片或运行记录。 **[其他 AI 逆向 · 待验证]**
+- [Qwen3.8-27B-OBLITERATED V3：拒绝方向研究与自测分数的内部矛盾](../cases/qwen38-27b-obliterated-v3-refusal-direction-study.md) — 模型改版权重研究将SVD与LEACE混合并继续定向调整；帖文和模型卡自称MMLU损失约2.1pp，部分版本差值不自洽，不能当独立性能验证。 **[未确认使用 REA · 分析测试]**
+- [REA与Grok拆十个X账号：从Premium受众兴趣反推30天内容计划](../cases/rea-grok-x-premium-audience-content-reconstruction.md) — 韩文作者称用REA与Grok Bot分析同类账号和Premium受众，定期更新兴趣并生成内容计划；收入变化不是工具效果的因果证据。 **[REA · 待验证]**
+- [open_solved_jepa：从公开线索重建机器人策略，固定文档更正传播数字](../cases/open-solved-jepa-image-derived-robot-policy-report.md) — 第三方社区从SADL／INTACT-JEPA组件与公开线索重建模型；固定文档为20-shot LIBERO均值46.7%、孤立延迟1.62ms，非帖文的10-shot 57.5%或0.48ms。 **[未确认使用 REA · 分析测试]**
+- [DeepSeek1214配REA研究Google手写识别库：懒猫称不到一小时逆向](../cases/deepseek1214-rea-google-handwriting-library-report.md) — manateelazycat报告DeepSeek1214与REA不到一小时研究Google手写识别库；没有库名、版本、重建实现或识别测试。 **[REA · 待验证]**
 - [Rich的双角色视频反推：Astra拆参考片，Seedream首帧再交Kling](../cases/astra-seedream-kling-two-character-video-prompt-test.md) — 作者报告让GPT-6.3 Astra看imhealmachine的视频并生成双角色提示，再由Seedream 5.5和Kling 4.5 Preview重做；冰淇淋与足球仍有问题。 **[其他 AI 逆向 · 分析测试]**
 - [HassJ10把量化接针策略交AI逆向：称回测较好，仍在模拟盘](../cases/ai-crypto-dip-catching-strategy-paper-trading-report.md) — 作者认为币安公开记录延迟跟不上接针策略，称让AI逆向一个策略后回测优于现有几个，正在模拟盘；没有收益、回撤或实盘证据。 **[其他 AI 逆向 · 进行中]**
 - [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](../cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
