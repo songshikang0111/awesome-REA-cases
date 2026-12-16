@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Rich的双角色视频反推：Astra拆参考片，Seedream首帧再交Kling](../cases/astra-seedream-kling-two-character-video-prompt-test.md) — 作者报告让GPT-6.3 Astra看imhealmachine的视频并生成双角色提示，再由Seedream 5.5和Kling 4.5 Preview重做；冰淇淋与足球仍有问题。 **[其他 AI 逆向 · 分析测试]**
+- [HassJ10把量化接针策略交AI逆向：称回测较好，仍在模拟盘](../cases/ai-crypto-dip-catching-strategy-paper-trading-report.md) — 作者认为币安公开记录延迟跟不上接针策略，称让AI逆向一个策略后回测优于现有几个，正在模拟盘；没有收益、回撤或实盘证据。 **[其他 AI 逆向 · 进行中]**
 - [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](../cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
 - [Unshred碎纸重建提示：Astra／Codex双面像素拼接与虚拟盲测idea](../cases/astra-codex-unshred-double-sided-pixel-reconstruction-prompt.md) — 作者从thijs展示反推Astra碎纸重建提示，要求双面配准、学习切刀规律、只移动真实像素及虚拟盲测；95%拼接正确、90%放置是目标而非成绩。 **[其他 AI 逆向 · 待验证]**
 - [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](../cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**

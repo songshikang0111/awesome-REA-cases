@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 3956 cases & projects
+# 3961 cases & projects
 
-**Latest case source update:** December 16, 2026, 11:47 · **Last maintained:** December 16, 2026, 16:13 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 16, 2026, 15:24 · **Last maintained:** December 16, 2026, 16:33 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[Star Fox Assault: modern aiming on a native PC port](cases/en/star-fox-assault-gcn-recomp-v020.md)** · `2026-12-15` report; `2026-12-14` v0.2.0 release (Beijing time) — bossman-CT's gcn-recomp port documents **120 fps game updates, free aiming and FSR1**. AI-assisted foundations are a commentator's attribution, not autonomous completion. Experimental bots get stuck and cannot use vehicles; no online play. Windows, own USA disc required; docs read, not played here. `In progress`
 9. **[DuskLight 3DS: fit Twilight Princess onto a handheld](cases/en/dusklight-3ds-beta03-codex-claude-native-port.md)** · `2026-12-16` introduction; `2026-12-14` Beta 03 release — EstebanPdN credits **Codex and Claude-assisted research and porting** atop existing decompilation. Release notes report **25.3 → 28 fps across the same 80 rooms**, plus a dual-screen UI; large areas still drop to 22–25 fps. New 3DS only, own disc required. Docs read, hardware not tested here. `In progress`
-10. **[Freefall: study Skydive, rebuild voice control](cases/en/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15` author report and pinned docs; `2026-12-16` technical commentary — Walid credits **Skydive research, Astra and Fable** with a macOS alternative. **Thirty minutes is his claim**, not total work. Ordinary ASR/frame sampling and preview Live mode are distinct: a rebuilt shell is not the private model or its latency. Screen transmission and disableable confirmations need care; no desktop tests here. `In progress`
+10. **[Freefall: study Skydive, rebuild voice control](cases/en/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15` author report; `2026-12-16` commentary and pinned derivative docs — Walid credits **Skydive research, Astra and Fable**; **thirty minutes is his claim**, not total work. Open-Skydive's license confirms Freefall ancestry, not another independent reversal. Ordinary and preview Live modes differ; local software can still send screens to cloud models. No desktop tests here. `In progress`
 
 ## Classic cases
 
@@ -52,9 +52,9 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 | Category | Entries |
 | :--- | ---: |
 | [Games & preservation](categories/en/games.md) | **732** |
-| [Hardware & interoperability](categories/en/hardware.md) | **1007** |
+| [Hardware & interoperability](categories/en/hardware.md) | **1010** |
 | [Applications & clients](categories/en/apps.md) | **1575** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **642** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **644** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

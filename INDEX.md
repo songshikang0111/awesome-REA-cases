@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3956 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3961 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（732）
-- [硬件与设备互通](categories/hardware.md)（1007）
+- [硬件与设备互通](categories/hardware.md)（1010）
 - [应用与客户端](categories/apps.md)（1575）
-- [算法与功能重建](categories/algorithms.md)（642）
+- [算法与功能重建](categories/algorithms.md)（644）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -761,6 +761,9 @@
 
 ### 硬件与设备互通
 
+- [OriginShape机械零件逆向Agent：作者称内部studio已在运行](cases/mechanical-parts-ai-agent-internal-studio-report.md) — 作者向fdotinc介绍正在构建机械零件逆向AI Agent，称有内部studio演示及申请中专利；无项目名、输入方式、精度或加工验证。 **[其他 AI 逆向 · 进行中]**
+- [拆光刻机交AI研究制造？一个尚无设备与实验的逆向idea](cases/ai-lithography-machine-teardown-manufacturing-idea.md) — 中文帖问能否按当前AI水平拆解光刻机，逆向理解它如何制造；仅具体目标问题，无厂商型号、拆解、工艺或复建成果。 **[其他 AI 逆向 · 待验证]**
+- [CRT固件交AI反编译：恢复校准工具与隐藏参数的保存idea](cases/crt-firmware-ai-decompile-calibration-preservation-idea.md) — 作者提出转储CRT电视／显示器固件，借AI恢复失传校准工具、研究禁用功能、隐藏参数与扫描范围；没有机型、固件样本或实测。 **[其他 AI 逆向 · 待验证]**
 - [Brother打印机重新连Wi-Fi：Timothy回顾Claude Pro辅助固件排障](cases/brother-printer-claude-pro-wifi-firmware-debug-report.md) — Timothy Van Heest说购买Claude Pro后调试Brother打印机固件问题，终于恢复约十年未成功的Wi-Fi连接；无型号、修改或复测记录。 **[其他 AI 逆向 · 待验证]**
 - [旧BIOS机器继续启动Windows？借GRUB引导AI编写UEFI层的idea](cases/legacy-bios-grub-ai-uefi-layer-idea.md) — 作者提出先用GRUB2或Syslinux启动UEFI固件模拟层，再研究传统BIOS机器的Windows兼容；只有问题与设想，没有实现。 **[其他 AI 逆向 · 待验证]**
 - [电视固件认得RTINGS？AI辅助反编译与更换测试图的调查转述](cases/rtings-ai-tv-firmware-test-pattern-investigation.md) — 中文帖称RTINGS借AI读LG、三星、TCL、海信固件，结合灰底与真实视频对照找评测图优化；本合集未读固件或复跑，品牌结论不能混同。 **[其他 AI 逆向 · 待验证]**
@@ -1549,7 +1552,7 @@
 - [Yeelight Station：REA研究Windows安装器，Swift重做Mac灯光客户端](cases/yeelight-station-rea-swift-mac.md) — Anuhas D.称因Yeelight Station只有Windows应用，用REA研究安装器后制作原生Swift Mac版，提供菜单栏、屏幕同步与音乐同步；未独立验证设备响应或签名。 **[REA · 待验证]**
 - [电水壶互通：REA与Opus的只读优先、现场确认控制提示词](cases/kettle-rea-evidence-first-control-idea.md) — vartekx给出研究自有电水壶接口并制作最小连接器的完整提示词，要求保留防干烧、人在现场逐次确认和状态回读；没有型号或实测，不把卧床烧水宣传当安全验证。 **[REA · 待验证]**
 - [廉价示波器固件：Claude辅助逆向并重写Rust的作者自述](cases/oscilloscope-claude-rust-firmware-report.md) — @asdhuqiwuhdais称前一天让Claude研究一台廉价示波器的固件并用Rust重写，认为更好用；没有型号、具体改善功能或测试，不当作已验证固件替代。 **[其他 AI 逆向 · 待验证]**
-- [Linux显卡驱动idea：从NVIDIA反编译到NVIDIA／AMD电源管理与144Hz](cases/nvidia-video-driver-ai-decompilation-idea.md) — 早期NVIDIA反编译与Linux／Rust稳定性提案，新增joachim以REA研究NVIDIA／AMD驱动、电源管理、144Hz及重启的愿望，均无实现。 **[其他 AI 逆向 · 待验证]**
+- [Linux显卡驱动idea：从NVIDIA反编译到NVIDIA／AMD电源管理与144Hz](cases/nvidia-video-driver-ai-decompilation-idea.md) — NVIDIA反编译与Linux／Rust稳定性idea，先后扩展到NVIDIA／AMD功耗、144Hz、重启，以及本地AI摆脱供应商锁定；仍无驱动实现。 **[其他 AI 逆向 · 待验证]**
 - [LG C1 OLED：Damos用Claude Code重做原生QML主页与系统行为](cases/lg-oled-damos-claude-qml-home.md) — Damos称在已root的webOS上用Claude Code制作QML主页，重映射HOME、关闭预加载并屏蔽广告域名；约80MB回收与350ms打开均为作者自报。 **[其他 AI 逆向 · 待验证]**
 - [芯片逆向工具自动化：长期手工研究者让AI Agent辅助构建](cases/ai-agents-chip-reverse-engineering-tools-project.md) — @RCAVictorCo称手工做芯片逆向多年，因时间不足转而用AI Agent构建自动化工具；这是进行中的工具项目，不是已恢复某款芯片。 **[其他 AI 逆向 · 进行中]**
 - [iPhone Duo代码模型：Opus逐部件重建与约束检查的作者报告](cases/iphone-duo-opus-parametric-model-report.md) — @andreysuperior称用Opus构建141部件的可折叠手机代码模型，逐项检查间隙与线缆弯曲；未提供真实尺寸来源或产物，不是已验证的iPhone硬件数字孪生。 **[其他 AI 逆向 · 待验证]**
@@ -1791,7 +1794,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；新评论区分普通ASR/抽帧与Live端到端模型，不将多模型桌面壳等同原厂模型、延迟或安全性。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；补读Open-Skydive许可证确认其源自Freefall，不另算自主逆向；本地程序仍可向所选云模型发屏，普通与Live模式有别。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -3331,7 +3334,7 @@
 - [LINE终端互通：Chrome JS制作TUI／API后，再设想模拟Android客户端](cases/line-chrome-js-ai-tui-api.md) — @cwh_tw此前称AI读Chrome版LINE的JS做TUI与消息API；11月19日又想研究Android版，在终端模拟客户端，避免一直放一台手机看消息。新路线仍为idea。 **[其他 AI 逆向 · 待验证]**
 - [Reverse Engineering Assistant：按文件生成离线分析报告的框架宣传](cases/kornas-reverse-engineering-assistant-report.md) — Dan Kornas 介绍一个同缩写 REA 的框架，称支持文件检测与 Markdown／PDF／JSON 报告；仓库身份未核实。 **[未确认使用 REA · 相关项目]**
 - [Zenith 多人编辑：读者询问能否用 REA 研究的 idea](cases/zenith-collaborative-ide-rea-idea.md) — 补读父帖将 this 识别为 Zenith 的多人编辑与 AI 项目上下文功能；目前只有 REA 适用性提问。 **[REA · 待验证]**
-- [Windows 内核：用 REA 研究免费操作系统的招募 idea](cases/windows-kernel-rea-free-os-idea.md) — 发帖者招募合作者逆向 Windows 内核并制作免费系统；没有源码恢复或系统构建成果。 **[REA · 待验证]**
+- [Windows 内核：用 REA 研究免费操作系统的招募 idea](cases/windows-kernel-rea-free-os-idea.md) — 早期招募REA研究Windows内核制作免费系统；新读者进一步提出参考Windows或Mac制作AI原生OS，仍无源码恢复、启动或兼容成果。 **[REA · 待验证]**
 - [Amazon Prime tvOS：研究 IPA 的 Universal Link，让自己的 App 跳到节目页](cases/prime-tvos-universal-link-ghidra-report.md) — Xiao 自述用 RAE + Ghidra 找到 tvOS IPA 的链接格式并接入自己的 App，同时报告磁盘占满使 Codex 受阻。 **[未确认使用 REA · 待验证]**
 - [Claude / Codex 额度：REA 辅助放进电脑顶栏的自述](cases/claude-codex-limits-topbar-rea-report.md) — Dhananjay_Tech 称把两种 Agent 的实时额度和正在进行的工作放进顶栏，未公开数据链路与代码。 **[REA · 待验证]**
 - [LLVM ABI：gingerBill 用 LLM 研究未文档化内部的自述](cases/llvm-abi-llm-research-report.md) — 补读父串识别目标为 LLVM 的调用约定和 IR 之外内部；作者称 LLM 有帮助，但大量上下文仍不足以免除困难。 **[其他 AI 逆向 · 进行中]**
@@ -3349,6 +3352,8 @@
 
 ### 算法与功能重建
 
+- [Rich的双角色视频反推：Astra拆参考片，Seedream首帧再交Kling](cases/astra-seedream-kling-two-character-video-prompt-test.md) — 作者报告让GPT-6.3 Astra看imhealmachine的视频并生成双角色提示，再由Seedream 5.5和Kling 4.5 Preview重做；冰淇淋与足球仍有问题。 **[其他 AI 逆向 · 分析测试]**
+- [HassJ10把量化接针策略交AI逆向：称回测较好，仍在模拟盘](cases/ai-crypto-dip-catching-strategy-paper-trading-report.md) — 作者认为币安公开记录延迟跟不上接针策略，称让AI逆向一个策略后回测优于现有几个，正在模拟盘；没有收益、回撤或实盘证据。 **[其他 AI 逆向 · 进行中]**
 - [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
 - [Unshred碎纸重建提示：Astra／Codex双面像素拼接与虚拟盲测idea](cases/astra-codex-unshred-double-sided-pixel-reconstruction-prompt.md) — 作者从thijs展示反推Astra碎纸重建提示，要求双面配准、学习切刀规律、只移动真实像素及虚拟盲测；95%拼接正确、90%放置是目标而非成绩。 **[其他 AI 逆向 · 待验证]**
 - [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**

@@ -12,9 +12,16 @@ Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验�
 
 同日21:00:03的评论称所选显示器全部窗口默认送模型、敏感动作确认可关闭，建议单应用隐私模式或本地模型；约1500星只是该帖快照。此二手解读不证明所有版本默认相同、遮罩无泄漏或本地模型绝不联网，开源不等于离线。
 
-12月16日09:54:16的新评论进一步区分：普通模式仍采用ASR与视频抽帧，Live模式依赖Gemini、OpenAI、Qwen的实时端到端模型。它质疑把桌面控制工具重做称为完全逆向Skydive的叙述，并认为控制质量尚有差距。模式区分与先前固定文档的预览边界相符，但质量比较没有同场景计时或准确率，仍归评论者，不作为性能判决。重建交互壳不等于恢复私有模型或达到原厂延迟；没有用新评论刷新旧版本平台支持。只读帖子与既有固定文档，未测试新默认、构建、授权桌面或运行模型。
+12月16日09:54:16的新评论进一步区分：普通模式仍采用ASR与视频抽帧，Live模式依赖Gemini、OpenAI、Qwen的实时端到端模型。它质疑把桌面控制工具重做称为完全逆向Skydive的叙述，并认为控制质量尚有差距。模式区分与先前固定文档的预览边界相符，但质量比较没有同场景计时或准确率，仍归评论者，不作为性能判决。重建交互壳不等于恢复私有模型或达到原厂延迟；没有用新评论刷新旧版本平台支持。
+
+12月16日14:45:00候选另介绍印度开发者的Open-Skydive，称Astra逆向、免费无限用且本地不发数据。补读Anil-matcha/open-skydive的README与LICENSE，固定于e6b7af6dabd70ba81b14d096725f147a3d99dc8f，提交12月16日02:17:38北京时间、窗口前，用于身份与功能边界核对。许可证明确保留Freefall contributors原作版权，因此作为Freefall衍生入口追加，不把它算成第二次独立逆向。Astra参与是介绍者归因，文档未证明其自主恢复Skydive。
+
+该衍生版README列macOS14+ Apple silicon安装，尚未公证；SwiftUI应用与Python brain使用变化门控截图、分行命令和安全门，支持Dry-run／Background／Drive／Guide及MCP。可接API、本地兼容服务器，或经Codex／Claude Code CLI用已有订阅；不需API key不等于没有额度或成本。README明确帧会发往用户选择的模型提供方，故本地不发数据宣传不成立。文档自称不发遥测、不读密码字段、敏感操作确认与双Esc急停，未实测安全。目录列Windows／Linux Rust客户端，不据此改变Freefall固定版平台支持，也不证明跨平台已可用。
+
+只读公开帖子、README与许可证，未测试新默认、构建、授权桌面或运行模型。
 
 两候选快照1赞／154浏览、4赞／677浏览；12月15日较晚补取原帖4718赞、491265浏览、387转发、301回复，不替换候选或证明功能。
+12月16日14:45候选0赞、19浏览、0转发、0回复；Open-Skydive是许可证确认的Freefall衍生，不累计为新逆向案例。
 
 ## 来源
 
@@ -24,5 +31,8 @@ Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验�
 - [补充固定README，提交2026-12-15 10:43:48北京时间，窗口前](https://github.com/walidboulanouar/freefall/blob/dc2e9f454c8125ddbcc7c9828c68d53159d7dcc0/README.md)
 - [全屏外发、隐私模式和确认设置的评论，2026-12-15 21:00:03北京时间](https://x.com/i/status/2132822998570914076)
 - [普通ASR/抽帧与Live端到端模型的区别评论，2026-12-16 09:54:16北京时间](https://x.com/i/status/2133017838541791617)
+- [Open-Skydive宣传与Astra归因，2026-12-16 14:45:00北京时间](https://x.com/i/status/2133091001652990421)
+- [补充衍生版固定README，提交2026-12-16 02:17:38北京时间，窗口前](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/README.md)
+- [补充同固定版LICENSE，确认Freefall原作版权，窗口前](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/LICENSE)
 
 [English](en/freefall-skydive-astra-fable-open-source-alternative.md) | [返回目录](../README.zh-CN.md)

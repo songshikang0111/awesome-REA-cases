@@ -22,7 +22,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](../cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](../cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](../cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；新评论区分普通ASR/抽帧与Live端到端模型，不将多模型桌面壳等同原厂模型、延迟或安全性。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable做Skydive替代版；补读Open-Skydive许可证确认其源自Freefall，不另算自主逆向；本地程序仍可向所选云模型发屏，普通与Live模式有别。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -1562,7 +1562,7 @@
 - [LINE终端互通：Chrome JS制作TUI／API后，再设想模拟Android客户端](../cases/line-chrome-js-ai-tui-api.md) — @cwh_tw此前称AI读Chrome版LINE的JS做TUI与消息API；11月19日又想研究Android版，在终端模拟客户端，避免一直放一台手机看消息。新路线仍为idea。 **[其他 AI 逆向 · 待验证]**
 - [Reverse Engineering Assistant：按文件生成离线分析报告的框架宣传](../cases/kornas-reverse-engineering-assistant-report.md) — Dan Kornas 介绍一个同缩写 REA 的框架，称支持文件检测与 Markdown／PDF／JSON 报告；仓库身份未核实。 **[未确认使用 REA · 相关项目]**
 - [Zenith 多人编辑：读者询问能否用 REA 研究的 idea](../cases/zenith-collaborative-ide-rea-idea.md) — 补读父帖将 this 识别为 Zenith 的多人编辑与 AI 项目上下文功能；目前只有 REA 适用性提问。 **[REA · 待验证]**
-- [Windows 内核：用 REA 研究免费操作系统的招募 idea](../cases/windows-kernel-rea-free-os-idea.md) — 发帖者招募合作者逆向 Windows 内核并制作免费系统；没有源码恢复或系统构建成果。 **[REA · 待验证]**
+- [Windows 内核：用 REA 研究免费操作系统的招募 idea](../cases/windows-kernel-rea-free-os-idea.md) — 早期招募REA研究Windows内核制作免费系统；新读者进一步提出参考Windows或Mac制作AI原生OS，仍无源码恢复、启动或兼容成果。 **[REA · 待验证]**
 - [Amazon Prime tvOS：研究 IPA 的 Universal Link，让自己的 App 跳到节目页](../cases/prime-tvos-universal-link-ghidra-report.md) — Xiao 自述用 RAE + Ghidra 找到 tvOS IPA 的链接格式并接入自己的 App，同时报告磁盘占满使 Codex 受阻。 **[未确认使用 REA · 待验证]**
 - [Claude / Codex 额度：REA 辅助放进电脑顶栏的自述](../cases/claude-codex-limits-topbar-rea-report.md) — Dhananjay_Tech 称把两种 Agent 的实时额度和正在进行的工作放进顶栏，未公开数据链路与代码。 **[REA · 待验证]**
 - [LLVM ABI：gingerBill 用 LLM 研究未文档化内部的自述](../cases/llvm-abi-llm-research-report.md) — 补读父串识别目标为 LLVM 的调用约定和 IR 之外内部；作者称 LLM 有帮助，但大量上下文仍不足以免除困难。 **[其他 AI 逆向 · 进行中]**

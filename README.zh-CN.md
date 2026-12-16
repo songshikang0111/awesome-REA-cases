@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 3956 个案例与项目
+# 3961 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 16 日 11:47 · **最近维护：**2026 年 12 月 16 日 16:13 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 16 日 15:24 · **最近维护：**2026 年 12 月 16 日 16:33 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -33,7 +33,7 @@
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 8. **[Star Fox Assault：原生PC版重做现代瞄准](cases/star-fox-assault-gcn-recomp-v020.md)** · `2026-12-15`介绍；`2026-12-14` v0.2.0发布（北京时间） — bossman-CT的gcn-recomp移植文档列**120fps游戏逻辑更新、自由瞄准与FSR1**。AI辅助基础来自介绍者归因，不是自主完成证明。实验机器人会卡墙、不能用载具，未实现网战。Windows须自备美版原盘；已读文档，未运行。`进行中`
 9. **[DuskLight 3DS：把黄昏公主装进掌机](cases/dusklight-3ds-beta03-codex-claude-native-port.md)** · `2026-12-16`介绍；`2026-12-14` Beta03发布 — EstebanPdN将既有反编译之上的研究与移植归功**Codex和Claude辅助**。发布说明报告**相同80房间平均25.3 → 28fps**，并重做双屏界面；大地图仍降至22—25fps。仅New 3DS系列，须自备原盘；已读文档，未测硬件。`进行中`
-10. **[Freefall：研究Skydive，再做语音控屏](cases/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15`作者报告与固定文档；`2026-12-16`技术评论 — Walid将macOS替代版归功**Skydive研究、Astra与Fable**。**30分钟是作者说法**，非总工时。普通ASR/抽帧与预览Live模式须区分，重做交互壳不等于恢复私有模型或原厂延迟。屏幕外发与可关闭确认须留意；未运行桌面。`进行中`
+10. **[Freefall：研究Skydive，再做语音控屏](cases/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-15`作者报告；`2026-12-16`评论与衍生版固定文档 — Walid归功**Skydive研究、Astra与Fable**；**30分钟是作者说法**，非总工时。Open-Skydive许可证确认源自Freefall，不是又一次独立逆向。普通与预览Live模式有别，本地程序仍可能向云模型发屏。未运行桌面。`进行中`
 
 ## 经典案例
 
@@ -52,9 +52,9 @@
 | 分类 | 数量 |
 | :--- | ---: |
 | [游戏与游戏保存](categories/games.md) | **732** |
-| [硬件与设备互通](categories/hardware.md) | **1007** |
+| [硬件与设备互通](categories/hardware.md) | **1010** |
 | [应用与客户端](categories/apps.md) | **1575** |
-| [算法与功能重建](categories/algorithms.md) | **642** |
+| [算法与功能重建](categories/algorithms.md) | **644** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

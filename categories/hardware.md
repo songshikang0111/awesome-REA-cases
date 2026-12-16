@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [OriginShape机械零件逆向Agent：作者称内部studio已在运行](../cases/mechanical-parts-ai-agent-internal-studio-report.md) — 作者向fdotinc介绍正在构建机械零件逆向AI Agent，称有内部studio演示及申请中专利；无项目名、输入方式、精度或加工验证。 **[其他 AI 逆向 · 进行中]**
+- [拆光刻机交AI研究制造？一个尚无设备与实验的逆向idea](../cases/ai-lithography-machine-teardown-manufacturing-idea.md) — 中文帖问能否按当前AI水平拆解光刻机，逆向理解它如何制造；仅具体目标问题，无厂商型号、拆解、工艺或复建成果。 **[其他 AI 逆向 · 待验证]**
+- [CRT固件交AI反编译：恢复校准工具与隐藏参数的保存idea](../cases/crt-firmware-ai-decompile-calibration-preservation-idea.md) — 作者提出转储CRT电视／显示器固件，借AI恢复失传校准工具、研究禁用功能、隐藏参数与扫描范围；没有机型、固件样本或实测。 **[其他 AI 逆向 · 待验证]**
 - [Brother打印机重新连Wi-Fi：Timothy回顾Claude Pro辅助固件排障](../cases/brother-printer-claude-pro-wifi-firmware-debug-report.md) — Timothy Van Heest说购买Claude Pro后调试Brother打印机固件问题，终于恢复约十年未成功的Wi-Fi连接；无型号、修改或复测记录。 **[其他 AI 逆向 · 待验证]**
 - [旧BIOS机器继续启动Windows？借GRUB引导AI编写UEFI层的idea](../cases/legacy-bios-grub-ai-uefi-layer-idea.md) — 作者提出先用GRUB2或Syslinux启动UEFI固件模拟层，再研究传统BIOS机器的Windows兼容；只有问题与设想，没有实现。 **[其他 AI 逆向 · 待验证]**
 - [电视固件认得RTINGS？AI辅助反编译与更换测试图的调查转述](../cases/rtings-ai-tv-firmware-test-pattern-investigation.md) — 中文帖称RTINGS借AI读LG、三星、TCL、海信固件，结合灰底与真实视频对照找评测图优化；本合集未读固件或复跑，品牌结论不能混同。 **[其他 AI 逆向 · 待验证]**
@@ -790,7 +793,7 @@
 - [Yeelight Station：REA研究Windows安装器，Swift重做Mac灯光客户端](../cases/yeelight-station-rea-swift-mac.md) — Anuhas D.称因Yeelight Station只有Windows应用，用REA研究安装器后制作原生Swift Mac版，提供菜单栏、屏幕同步与音乐同步；未独立验证设备响应或签名。 **[REA · 待验证]**
 - [电水壶互通：REA与Opus的只读优先、现场确认控制提示词](../cases/kettle-rea-evidence-first-control-idea.md) — vartekx给出研究自有电水壶接口并制作最小连接器的完整提示词，要求保留防干烧、人在现场逐次确认和状态回读；没有型号或实测，不把卧床烧水宣传当安全验证。 **[REA · 待验证]**
 - [廉价示波器固件：Claude辅助逆向并重写Rust的作者自述](../cases/oscilloscope-claude-rust-firmware-report.md) — @asdhuqiwuhdais称前一天让Claude研究一台廉价示波器的固件并用Rust重写，认为更好用；没有型号、具体改善功能或测试，不当作已验证固件替代。 **[其他 AI 逆向 · 待验证]**
-- [Linux显卡驱动idea：从NVIDIA反编译到NVIDIA／AMD电源管理与144Hz](../cases/nvidia-video-driver-ai-decompilation-idea.md) — 早期NVIDIA反编译与Linux／Rust稳定性提案，新增joachim以REA研究NVIDIA／AMD驱动、电源管理、144Hz及重启的愿望，均无实现。 **[其他 AI 逆向 · 待验证]**
+- [Linux显卡驱动idea：从NVIDIA反编译到NVIDIA／AMD电源管理与144Hz](../cases/nvidia-video-driver-ai-decompilation-idea.md) — NVIDIA反编译与Linux／Rust稳定性idea，先后扩展到NVIDIA／AMD功耗、144Hz、重启，以及本地AI摆脱供应商锁定；仍无驱动实现。 **[其他 AI 逆向 · 待验证]**
 - [LG C1 OLED：Damos用Claude Code重做原生QML主页与系统行为](../cases/lg-oled-damos-claude-qml-home.md) — Damos称在已root的webOS上用Claude Code制作QML主页，重映射HOME、关闭预加载并屏蔽广告域名；约80MB回收与350ms打开均为作者自报。 **[其他 AI 逆向 · 待验证]**
 - [芯片逆向工具自动化：长期手工研究者让AI Agent辅助构建](../cases/ai-agents-chip-reverse-engineering-tools-project.md) — @RCAVictorCo称手工做芯片逆向多年，因时间不足转而用AI Agent构建自动化工具；这是进行中的工具项目，不是已恢复某款芯片。 **[其他 AI 逆向 · 进行中]**
 - [iPhone Duo代码模型：Opus逐部件重建与约束检查的作者报告](../cases/iphone-duo-opus-parametric-model-report.md) — @andreysuperior称用Opus构建141部件的可折叠手机代码模型，逐项检查间隙与线缆弯曲；未提供真实尺寸来源或产物，不是已验证的iPhone硬件数字孪生。 **[其他 AI 逆向 · 待验证]**
