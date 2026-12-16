@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](../cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**
+- [参考片到输出目录：作者自述用rea-video等学习AI视频风格重建](../cases/ai-video-style-clone-rea-reference-raw-output-workflow.md) — 作者列架构、动效、剪辑与风格克隆工具及/reference、/raw、/output目录，没有具名参考片或输出对比。 **[其他 AI 逆向 · 进行中]**
+- [从运动经验反推控制方向：Burny介绍RL隐藏激活steering vectors](../cases/burny-rl-locomotion-activation-steering-vectors.md) — 收集无干预rollout、提取对比激活均值并加向量改变侧向速度；没有策略、代码或量化验证。 **[其他 AI 逆向 · 分析测试]**
 - [Astra6.3恢复马赛克文字：一条亲测有效但无样本的自述](../cases/astra63-mosaic-text-personal-effective-report.md) — 作者称亲测GPT Astra6.3能逆向马赛克背后文字；没有原图、遮挡参数、输出或错误率，不能与其他聊天图实验合并。 **[其他 AI 逆向 · 待验证]**
 - [Market Brew：用粒子群优化拟合搜索结果、反推排名行为的项目介绍](../cases/market-brew-search-ranking-particle-swarm-modeling.md) — 帖子称以观测排名调参通用搜索引擎，从黑盒结果建立模型；没有误差、搜索样本或原始算法恢复证据。 **[其他 AI 逆向 · 待验证]**
 - [马赛克地址题冷审计：作者称真实后缀并不在图中，区分搜索与像素恢复](../cases/mosaic-address-challenge-false-suffix-cold-audit.md) — 作者称0.18秒找到六位后缀ec1321，又据像素检查指出原图用了假后缀；这是AI恢复主张的反例审查，不证明通用恢复。 **[未确认使用 REA · 分析测试]**

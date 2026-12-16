@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4002 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4012 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（735）
-- [硬件与设备互通](categories/hardware.md)（1014）
-- [应用与客户端](categories/apps.md)（1588）
-- [算法与功能重建](categories/algorithms.md)（665）
+- [游戏与游戏保存](categories/games.md)（737）
+- [硬件与设备互通](categories/hardware.md)（1016）
+- [应用与客户端](categories/apps.md)（1591）
+- [算法与功能重建](categories/algorithms.md)（668）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Prototype到Switch：Reticent转述ruje以AI辅助逆向引擎并用C重建](cases/ruje-prototype-switch-c-ai-native-port-report.md) — 转述称原生Switch NRO在默认1GHz下20+fps，稳定30fps是目标且尚未发布；AI分工与性能未核。 **[其他 AI 逆向 · 进行中]**
+- [先反编译武器Blueprint再交Claude：Dreddsy的UEFN上下文准备](cases/dreddsy-uefn-weapon-blueprint-claude-grounding.md) — 两条回复称把UEFN武器蓝图反编译结果交Claude，避免猜测；没有具名武器、输出或修改效果。 **[其他 AI 逆向 · 进行中]**
 - [AI反编译去证书依赖、接自定义服务器：停服游戏保存idea](cases/ai-game-certificate-removal-user-server-preservation-idea.md) — default.xbe建议AI反编译游戏并解除证书依赖，让玩家自设服务器；父串确认保存背景，无具体游戏或实施。 **[其他 AI 逆向 · 待验证]**
 - [Star Wars Galaxies副本搬到VRChat：Claude辅助逆向与晚加入同步自述](cases/star-wars-galaxies-dungeons-claude-vrchat-port.md) — 作者称结合源代码、逆向与Claude将多个SWG副本搬到VRChat，基本完成并可晚加入同步；未给代码来源、授权或联机验证。 **[其他 AI 逆向 · 进行中]**
 - [未具名格斗游戏回滚网络代码：Mod参与者回顾见过AI反编译](cases/unnamed-fighting-game-ai-rollback-decompilation-witness.md) — 回复者称曾在自己做Mod的格斗游戏中见过AI用于反编译rollback代码；没有游戏名、代码或联机成果。 **[其他 AI 逆向 · 待验证]**
@@ -667,7 +669,7 @@
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
 - [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](cases/battlefield-frostbite-ai-open-idea.md) — Battlefield／Frostbite开放实现猜想新增AI反汇编、提升C++的建议；没有游戏版本、代码或执行证明。 **[其他 AI 逆向 · 待验证]**
-- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — GTA6社区移植又有上万仓库下架与Windows11／RTX5070启动转述，后者仍卡着色器；无具名构建、通知或日志，不将这些传闻拼成可玩PC版证据。 **[其他 AI 逆向 · 待验证]**
+- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — 新增匿名三人团队、212美元Claude会话与11秒快艇画面的转述，文案称10fps／99.7ms；没有认证构建、账单或帧时间日志，仍不证明可玩PC移植。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**
@@ -764,6 +766,8 @@
 
 ### 硬件与设备互通
 
+- [圣诞老人机械装置接AI：AnimeDayTrader准备以REA研究可配置App](cases/santa-animatronic-rea-ai-integration-idea.md) — 作者看到Home Depot半价的圣诞装置，计划研究可配置App后接AI；没有型号、协议或已实施证据。 **[REA · 待验证]**
+- [Neon修补漏输入键盘：Sxlvia穷尽非固件设置后的自述](cases/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — 作者在模型比较中称Neon修补了会丢输入的键盘固件，没有型号、补丁或修复率证据。 **[其他 AI 逆向 · 待验证]**
 - [CLICKDOPAMINE的汽车ECU：为涡轮改装正在做AI逆向的自述](cases/clickdopamine-ai-car-ecu-turbocharging-project.md) — 作者称正在研究自有汽车ECU以支持涡轮改装；没有车型、控制器、模型或标定验证，不认定已完成调校。 **[其他 AI 逆向 · 进行中]**
 - [让Claude扫描AMD已发布VBIOS并修补：用户向厂商提出的idea](cases/amd-published-vbios-claude-patch-idea.md) — 用户建议AMD利用本地Agent检查现有VBIOS、把已知修复回补固件；没有型号、漏洞、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [Eight Sleep固件交给AI检查：用户提出有线／Wi-Fi研究idea](cases/eight-sleep-ai-firmware-inspection-idea.md) — 回复者建议连接Eight Sleep设备后让AI找固件漏洞；尚无具体型号、访问路径、实现或发现。 **[其他 AI 逆向 · 待验证]**
@@ -1781,6 +1785,9 @@
 
 ### 应用与客户端
 
+- [Mandiant独立程序重建：Titanium的99.05%字节一致未核转述](cases/titanium-mandiant-standalone-program-byte-rebuild-report.md) — 帖子称Titanium按字节重建一个独立程序近99.05%，旧模型不足1%；不是SRE-Bench的99.2%，没有原始比对记录。 **[其他 AI 逆向 · 待验证]**
+- [Telegram获客客户端协议漂移：作者称AI从异常反馈到热更新闭环](cases/telegram-client-ai-protocol-drift-hot-update-report.md) — 作者宣传Coding Agent比对平台协议变化、生成补丁并回归热分发；一天三更与十分钟适配均无独立记录。 **[其他 AI 逆向 · 待验证]**
+- [Archive的34行Astra／REA规则：只读追踪App功能并隔离猜测](cases/archive-astra-rea-34-line-feature-trace-workflow.md) — 主帖与完整AGENTS文本提出局部读取、视频对齐调用链、file:line或符号证据及GUESSES；没有目标或对照，不证明自动可靠。 **[REA · 相关项目]**
 - [Peach：转述AI Agent在Linux以Swift重写139个苹果框架](cases/peach-linux-swift-apple-framework-ai-reimplementation.md) — 介绍者称浏览器工作台运行第三方iOS应用并直改界面，139框架与130应用等为转述数字，不是独立兼容性测试。 **[其他 AI 逆向 · 待验证]**
 - [Common Lisp做Android逆向Agent：作者回顾与千问讨论的架构idea](cases/common-lisp-android-reversing-agent-qwen-idea.md) — 作者看中Common Lisp冻结／恢复、宏和符号系统，曾以千问讨论Android逆向专用Agent；没有实现或样本。 **[其他 AI 逆向 · 待验证]**
 - [Glide：Context研究Skydive、Factory Droid实现跨平台桌面Agent的早期自述](cases/glide-context-droid-skydive-desktop-agent-rebuild.md) — TheCoderBTW称Windows／Linux预发布、404测试通过；Mac虽有ScreenCaptureKit代码但无机可测，通用应用控制和实时房间语音仍待做。 **[其他 AI 逆向 · 进行中]**
@@ -3372,6 +3379,9 @@
 
 ### 算法与功能重建
 
+- [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**
+- [参考片到输出目录：作者自述用rea-video等学习AI视频风格重建](cases/ai-video-style-clone-rea-reference-raw-output-workflow.md) — 作者列架构、动效、剪辑与风格克隆工具及/reference、/raw、/output目录，没有具名参考片或输出对比。 **[其他 AI 逆向 · 进行中]**
+- [从运动经验反推控制方向：Burny介绍RL隐藏激活steering vectors](cases/burny-rl-locomotion-activation-steering-vectors.md) — 收集无干预rollout、提取对比激活均值并加向量改变侧向速度；没有策略、代码或量化验证。 **[其他 AI 逆向 · 分析测试]**
 - [Astra6.3恢复马赛克文字：一条亲测有效但无样本的自述](cases/astra63-mosaic-text-personal-effective-report.md) — 作者称亲测GPT Astra6.3能逆向马赛克背后文字；没有原图、遮挡参数、输出或错误率，不能与其他聊天图实验合并。 **[其他 AI 逆向 · 待验证]**
 - [Market Brew：用粒子群优化拟合搜索结果、反推排名行为的项目介绍](cases/market-brew-search-ranking-particle-swarm-modeling.md) — 帖子称以观测排名调参通用搜索引擎，从黑盒结果建立模型；没有误差、搜索样本或原始算法恢复证据。 **[其他 AI 逆向 · 待验证]**
 - [马赛克地址题冷审计：作者称真实后缀并不在图中，区分搜索与像素恢复](cases/mosaic-address-challenge-false-suffix-cold-audit.md) — 作者称0.18秒找到六位后缀ec1321，又据像素检查指出原图用了假后缀；这是AI恢复主张的反例审查，不证明通用恢复。 **[未确认使用 REA · 分析测试]**

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Mandiant独立程序重建：Titanium的99.05%字节一致未核转述](../cases/titanium-mandiant-standalone-program-byte-rebuild-report.md) — 帖子称Titanium按字节重建一个独立程序近99.05%，旧模型不足1%；不是SRE-Bench的99.2%，没有原始比对记录。 **[其他 AI 逆向 · 待验证]**
+- [Telegram获客客户端协议漂移：作者称AI从异常反馈到热更新闭环](../cases/telegram-client-ai-protocol-drift-hot-update-report.md) — 作者宣传Coding Agent比对平台协议变化、生成补丁并回归热分发；一天三更与十分钟适配均无独立记录。 **[其他 AI 逆向 · 待验证]**
+- [Archive的34行Astra／REA规则：只读追踪App功能并隔离猜测](../cases/archive-astra-rea-34-line-feature-trace-workflow.md) — 主帖与完整AGENTS文本提出局部读取、视频对齐调用链、file:line或符号证据及GUESSES；没有目标或对照，不证明自动可靠。 **[REA · 相关项目]**
 - [Peach：转述AI Agent在Linux以Swift重写139个苹果框架](../cases/peach-linux-swift-apple-framework-ai-reimplementation.md) — 介绍者称浏览器工作台运行第三方iOS应用并直改界面，139框架与130应用等为转述数字，不是独立兼容性测试。 **[其他 AI 逆向 · 待验证]**
 - [Common Lisp做Android逆向Agent：作者回顾与千问讨论的架构idea](../cases/common-lisp-android-reversing-agent-qwen-idea.md) — 作者看中Common Lisp冻结／恢复、宏和符号系统，曾以千问讨论Android逆向专用Agent；没有实现或样本。 **[其他 AI 逆向 · 待验证]**
 - [Glide：Context研究Skydive、Factory Droid实现跨平台桌面Agent的早期自述](../cases/glide-context-droid-skydive-desktop-agent-rebuild.md) — TheCoderBTW称Windows／Linux预发布、404测试通过；Mac虽有ScreenCaptureKit代码但无机可测，通用应用控制和实时房间语音仍待做。 **[其他 AI 逆向 · 进行中]**

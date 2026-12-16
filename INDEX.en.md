@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4002 entries**, organized by use case, without a Top-N or popularity threshold.
+**4012 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (735)
-- [Hardware and interoperability](categories/en/hardware.md) (1014)
-- [Applications and clients](categories/en/apps.md) (1588)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (665)
+- [Games and preservation](categories/en/games.md) (737)
+- [Hardware and interoperability](categories/en/hardware.md) (1016)
+- [Applications and clients](categories/en/apps.md) (1591)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (668)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [Prototype on Switch: Reticent reports ruje's AI-assisted engine reversal and C rebuild](cases/en/ruje-prototype-switch-c-ai-native-port-report.md) — A native Switch NRO reportedly runs above 20 fps at the default 1 GHz, targeting stable 30 fps and remaining unreleased. AI roles and performance are unchecked. **[Other AI-assisted work · In progress]**
+- [Decompile the weapon Blueprint before Claude: Dreddsy's UEFN context preparation](cases/en/dreddsy-uefn-weapon-blueprint-claude-grounding.md) — Two replies describe giving Claude decompiled UEFN weapon Blueprints to avoid guesses. The weapon, output and modification results are unspecified. **[Other AI-assisted work · In progress]**
 - [AI decompilation to remove certificate dependencies and enable user servers: a game-preservation idea](cases/en/ai-game-certificate-removal-user-server-preservation-idea.md) — default.xbe proposes AI decompilation and removing certificate dependencies so players can host servers. Parent posts establish preservation context, not a named game or implementation. **[Other AI-assisted work · Needs verification]**
 - [Star Wars Galaxies dungeons in VRChat: a Claude-assisted port and late-join synchronization claim](cases/en/star-wars-galaxies-dungeons-claude-vrchat-port.md) — A poster says source code, reverse engineering and Claude support nearly completed SWG dungeon ports to VRChat with late joining. Code provenance, permissions and multiplayer validation are absent. **[Other AI-assisted work · In progress]**
 - [Rollback code in an unnamed fighting game: a modder recalls seeing AI-assisted decompilation](cases/en/unnamed-fighting-game-ai-rollback-decompilation-witness.md) — A reply recalls AI decompiling rollback networking in a fighting game the poster used to mod. No game name, code or multiplayer result is supplied. **[Other AI-assisted work · Needs verification]**
@@ -669,7 +671,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Slay The Spire: reported Claude-assisted gameplay changes on top of a decompilation](cases/en/slay-spire-claude-gameplay-report.md) — Maya reports new bosses, visuals, UI and deckbuilding using an existing decompilation, not confirmed Claude involvement in the original decompilation. **[Other AI-assisted work · Needs verification]**
 - [New Vegas: hoping AI reverse engineering leads to a moddable remaster](cases/en/new-vegas-ai-moddable-remaster-idea.md) — A reader wants a moddable New Vegas remaster rather than more streamed games; no project or result is reported. **[Other AI-assisted work · Needs verification]**
 - [Battlefield / Frostbite: an AI-reversing idea for a player-oriented open implementation](cases/en/battlefield-frostbite-ai-open-idea.md) — The Battlefield/Frostbite open-implementation idea gains a proposed AI disassembly-to-C++ route. A game revision, code and execution evidence remain absent. **[Other AI-assisted work · Needs verification]**
-- [GTA 6 port wishes and a claimed file recompilation: still no evidence of a playable PC version](cases/en/gta6-ai-decompile-prediction.md) — Further GTA6 port retellings claim over ten thousand repository removals and a Windows 11/RTX 5070 boot that still stalls on shaders. No named build, notices or logs support them; these rumors do not establish a playable PC version. **[Other AI-assisted work · Needs verification]**
+- [GTA 6 port wishes and a claimed file recompilation: still no evidence of a playable PC version](cases/en/gta6-ai-decompile-prediction.md) — A new retelling claims three modders, $212 in Claude sessions and eleven seconds of boat footage labeled 10 fps/99.7 ms. No authenticated build, bill or frame-time logs establish a playable PC port. **[Other AI-assisted work · Needs verification]**
 - [Pre-CU Star Wars Galaxies: an idea to accelerate emulator reverse engineering with AI](cases/en/swg-precu-ai-emulator-idea.md) — A reader asks whether AI could shorten years of reverse engineering for an early Star Wars Galaxies emulator; no implementation is reported. **[Other AI-assisted work · Needs verification]**
 - [Animal Jam / Burrow: an unconfirmed account of Claude-assisted decompilation](cases/en/animal-jam-burrow-claude-report.md) — Community readers limit AI's reported role to Animal Jam reversing rather than generating the whole game; developer confirmation and a formal security audit remain absent. **[Other AI-assisted work · Needs verification]**
 - [LittleBigPlanet: an AI-decompilation idea for a moddable native PC port](cases/en/littlebigplanet-ai-native-port-idea.md) — Duggsby wants AI decompilation to enable a moddable native PC version; a same-thread claim of an LBP1 artifact still supplies no project source. **[Other AI-assisted work · Needs verification]**
@@ -766,6 +768,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [AI in a Santa animatronic: AnimeDayTrader proposes REA research into its configurable app](cases/en/santa-animatronic-rea-ai-integration-idea.md) — The author sees a half-price Home Depot Santa and plans to study its configurable app and add AI. Model, protocol and implementation are absent. **[REA · Needs verification]**
+- [Neon patches a keyboard dropping inputs: Sxlvia's report after exhausting non-firmware settings](cases/en/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — In a model comparison, the author says Neon patched a keyboard dropping inputs. Device, patch and repair-rate evidence are absent. **[Other AI-assisted work · Needs verification]**
 - [CLICKDOPAMINE's car ECU: reported AI reversing toward a turbo conversion](cases/en/clickdopamine-ai-car-ecu-turbocharging-project.md) — The author says an AI project is investigating their own car's ECU for turbocharging. Vehicle, controller, model and calibration tests are absent; completed tuning is not established. **[Other AI-assisted work · In progress]**
 - [Have Claude inspect and patch AMD's published VBIOS files: a user's proposal](cases/en/amd-published-vbios-claude-patch-idea.md) — A user asks AMD to run local agents over existing VBIOS releases and backport a known fix. No GPU, flaw, implementation or test is identified. **[Other AI-assisted work · Needs verification]**
 - [AI inspection of Eight Sleep firmware: a wired/Wi-Fi research idea](cases/en/eight-sleep-ai-firmware-inspection-idea.md) — A reply suggests connecting to an Eight Sleep device and having AI look for firmware vulnerabilities. Model, access path, implementation and findings are absent. **[Other AI-assisted work · Needs verification]**
@@ -1783,6 +1787,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Mandiant standalone-program reconstruction: an unverified report of Titanium's 99.05% byte match](cases/en/titanium-mandiant-standalone-program-byte-rebuild-report.md) — A post claims nearly 99.05% byte-for-byte program reconstruction versus under 1% for a prior model. This is not SRE-Bench's 99.2%; original comparisons are absent. **[Other AI-assisted work · Needs verification]**
+- [Protocol drift in a Telegram acquisition client: a claimed AI feedback-to-hot-update loop](cases/en/telegram-client-ai-protocol-drift-hot-update-report.md) — A vendor describes Coding Agents comparing protocol changes, generating patches and regression-testing hot updates. Three updates daily and ten-minute adaptation lack independent records. **[Other AI-assisted work · Needs verification]**
+- [Archive's 34-line Astra/REA rules: read-only app-feature tracing with guesses separate](cases/en/archive-astra-rea-34-line-feature-trace-workflow.md) — A post and complete AGENTS text propose scoped reads, video/call-chain alignment, file:line or symbol evidence and GUESSES. No target or controlled comparison proves reliability. **[REA · Related project]**
 - [Peach: a report of AI agents rebuilding 139 Apple frameworks in Swift on Linux](cases/en/peach-linux-swift-apple-framework-ai-reimplementation.md) — A digest describes browser-based execution and direct UI editing of third-party iOS apps. The 139-framework and 130-app counts are reported claims, not independent compatibility tests. **[Other AI-assisted work · Needs verification]**
 - [A Common Lisp Android-reversing agent: an author recalls an architecture idea discussed with Qwen](cases/en/common-lisp-android-reversing-agent-qwen-idea.md) — A poster values Common Lisp's freeze/resume, macros and symbols for an Android-reversing agent discussed with Qwen. No implementation or sample is supplied. **[Other AI-assisted work · Needs verification]**
 - [Glide: Context-assisted Skydive research and a Factory Droid cross-platform desktop-agent rebuild](cases/en/glide-context-droid-skydive-desktop-agent-rebuild.md) — TheCoderBTW reports early Windows/Linux releases and 404 passing tests. Mac ScreenCaptureKit code is untested without a Mac; general app control and live room voice remain unfinished. **[Other AI-assisted work · In progress]**
@@ -3374,6 +3381,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [A Totalis fair-price bot: helicerat asks Claude to rebuild Polymarket buy-and-hold behavior](cases/en/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — A prompt transfers observed coin-price contract logic to Totalis. The reported +5.8% over 242 trades came entirely from five trades; the author calls it unproven. **[Other AI-assisted work · Needs verification]**
+- [Reference clips to output folders: a reported AI video-style workflow with rea-video](cases/en/ai-video-style-clone-rea-reference-raw-output-workflow.md) — A poster lists architecture, motion, editing and style-cloning tools plus /reference, /raw and /output, without a named reference or output comparison. **[Other AI-assisted work · In progress]**
+- [Inferring control directions from locomotion: Burny describes RL hidden-activation steering vectors](cases/en/burny-rl-locomotion-activation-steering-vectors.md) — Unsteered rollouts supply contrasting activation means, with added vectors altering sideways velocity. Policy, code and quantitative validation are absent. **[Other AI-assisted work · Analysis test]**
 - [Astra 6.3 mosaic-text recovery: a personal success claim without a sample](cases/en/astra63-mosaic-text-personal-effective-report.md) — A poster says GPT Astra 6.3 recovered text beneath a mosaic. No source image, masking parameters, output or error rate is supplied; it is not merged with other chat-image trials. **[Other AI-assisted work · Needs verification]**
 - [Market Brew: modeling search-ranking behavior with particle swarm optimization](cases/en/market-brew-search-ranking-particle-swarm-modeling.md) — A post describes tuning a generic search engine against observed rankings to model black-box behavior. Error metrics, search samples and evidence of original-algorithm recovery are absent. **[Other AI-assisted work · Needs verification]**
 - [Cold audit of a mosaicked address challenge: finding a real suffix is not recovering its pixels](cases/en/mosaic-address-challenge-false-suffix-cold-audit.md) — A poster claims a six-character suffix, ec1321, was found in 0.18 seconds, then says pixel inspection shows a fake suffix in the image. This audits an AI-recovery claim, not general recovery ability. **[REA use unconfirmed · Analysis test]**

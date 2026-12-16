@@ -1,8 +1,10 @@
 # GTA 6 port wishes and a claimed file recompilation: still no evidence of a playable PC version
 
 Category: Games and preservation · Other AI-assisted work
-Record date: 2026-12-05
+Record date: 2026-12-17
 Stage: Needs verification
+
+At 02:23:37 Beijing time on December 17, 2026, a new retelling links Cyberleek files to three modders using Claude Code to decompile and rewire a rendering loop. It claims $212 in sessions and an eleven-second boat video whose 00:06 overlay reads FPS 10.0, FRAME 99.7 MS, VRAM 12.1 GB IN MEMORY and FRAME GEN OFF. These are the post's interpretations, not footage, bills, builds or telemetry watched or authenticated here. No team name, target hash, code or execution logs are supplied. This is not assigned to Leonida/AnyPS5 or joined to previous 60 fps or 8K240FPS rumors as continuous progress. Eleven crash-free seconds do not establish full-game playability, complete costs or autonomous completion. No game was downloaded or run; status remains unverified. Earlier sources and their individual limits follow.
 
 At 14:59 Beijing time on October 18, 2026, a poster bets AI agents can reverse about 50% of GTA 6 in three months after an executable dump, speculating the disc requires PS5 firmware that blocks current jailbreaks and delays binary access. No sample or started agent is reported. Fifty percent has no defined function, byte, system or gameplay scope; three months is not measured effort and firmware behavior is speculation, not a leak or PS5 compromise.
 
@@ -56,5 +58,6 @@ At 09:21:06 Beijing time on November 29, 2026, another quote post claims a move 
 - [Unverified private-Linux, 96GB Blackwell and 8K240FPS claim, November 29, 2026 at 09:21:06 Beijing time](https://x.com/i/status/2126848897255706957)
 - [Secondary retelling of a two-week AI port and over ten thousand repository removals, December 5, 2026 at 18:23:22 Beijing time](https://x.com/i/status/2129159688843579786)
 - [Unverified Windows 11/RTX 5070 boot retelling, still stalled on shaders, December 5, 2026 at 18:41:01 Beijing time](https://x.com/i/status/2129164129600733632)
+- [Unverified three-modder/$212 Claude and 10 fps boat-footage retelling, December 17, 2026 at 02:23:37 Beijing time](https://x.com/i/status/2133266815765586148)
 
 [中文](../gta6-ai-decompile-prediction.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/games.md)

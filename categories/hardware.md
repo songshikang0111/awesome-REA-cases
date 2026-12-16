@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [圣诞老人机械装置接AI：AnimeDayTrader准备以REA研究可配置App](../cases/santa-animatronic-rea-ai-integration-idea.md) — 作者看到Home Depot半价的圣诞装置，计划研究可配置App后接AI；没有型号、协议或已实施证据。 **[REA · 待验证]**
+- [Neon修补漏输入键盘：Sxlvia穷尽非固件设置后的自述](../cases/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — 作者在模型比较中称Neon修补了会丢输入的键盘固件，没有型号、补丁或修复率证据。 **[其他 AI 逆向 · 待验证]**
 - [CLICKDOPAMINE的汽车ECU：为涡轮改装正在做AI逆向的自述](../cases/clickdopamine-ai-car-ecu-turbocharging-project.md) — 作者称正在研究自有汽车ECU以支持涡轮改装；没有车型、控制器、模型或标定验证，不认定已完成调校。 **[其他 AI 逆向 · 进行中]**
 - [让Claude扫描AMD已发布VBIOS并修补：用户向厂商提出的idea](../cases/amd-published-vbios-claude-patch-idea.md) — 用户建议AMD利用本地Agent检查现有VBIOS、把已知修复回补固件；没有型号、漏洞、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [Eight Sleep固件交给AI检查：用户提出有线／Wi-Fi研究idea](../cases/eight-sleep-ai-firmware-inspection-idea.md) — 回复者建议连接Eight Sleep设备后让AI找固件漏洞；尚无具体型号、访问路径、实现或发现。 **[其他 AI 逆向 · 待验证]**
