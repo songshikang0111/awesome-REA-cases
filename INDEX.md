@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **3942 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **3950 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（731）
-- [硬件与设备互通](categories/hardware.md)（1002）
-- [应用与客户端](categories/apps.md)（1569）
-- [算法与功能重建](categories/algorithms.md)（640）
+- [硬件与设备互通](categories/hardware.md)（1004）
+- [应用与客户端](categories/apps.md)（1573）
+- [算法与功能重建](categories/algorithms.md)（642）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -760,6 +760,8 @@
 
 ### 硬件与设备互通
 
+- [Harmony Hub刷开源固件遇拒：作者转向DeepSeek与另一harness](cases/logitech-harmony-hub-claude-refusal-deepseek-firmware.md) — 作者说Claude拒绝协助为Logitech Harmony Hub刷开源固件，因此学会使用DeepSeek和另一Agent框架；没有确认成功刷写或固件功能。 **[其他 AI 逆向 · 进行中]**
+- [教会PreSonus调音台接Agent：作者报告逆向ucnet协议](cases/presonus-ucnet-church-mixer-agent-control-report.md) — 回复者说为教会逆向PreSonus调音台ucnet协议，以便Agent控制；未点名型号、模型或源码，也未证明协议研究由AI完成。 **[未确认使用 REA · 相关项目]**
 - [拆焊加热器参考重做：Fuse提出让Claude写ESP32温控固件](cases/fuse-esp32-transistor-desolder-heater-claude-rebuild-idea.md) — Fuse以视频装置为参考，提出Claude重做ESP32加热与显示固件；250°C和双18650来自介绍，不是安全验证或已运行的AI作品。 **[其他 AI 逆向 · 待验证]**
 - [十美元ESP32桌面钟改AI用量屏：Ahmed的Claude自定义固件idea](cases/ahmed-esp32-desk-clock-claude-ai-usage-monitor-idea.md) — Ahmed Samir建议把廉价ESP32桌面钟改成AI用量监视器，并提开源项目；具体硬件、计量接口和刷机结果未核。 **[其他 AI 逆向 · 待验证]**
 - [MSI Raider 16的Linux EC支持：因变砖风险放弃Agent修复的idea](cases/msi-raider16-ec-linux-agent-fix-declined-idea.md) — Jeffrey Sauer因Linux缺EC支持无法限充80%及切散热档，考虑让Agent修复但未敢冒险，转回Windows。 **[其他 AI 逆向 · 待验证]**
@@ -1765,6 +1767,10 @@
 
 ### 应用与客户端
 
+- [NGINX实时攻击回路：GPT-6 Cyber动态怪异机器研究的未核实转述](cases/nginx-dynamic-weird-machine-gpt6-cyber-report.md) — 中文帖称把GPT-6 Cyber放入高负载NGINX漏洞的实时反馈回路，脚本失败时由AI调整；没有论文、日志或版本核验，不采用其升级建议。 **[其他 AI 逆向 · 待验证]**
+- [Claude Code逆向实验室idea：分层工具接入，先写SPEC再验证重试](cases/claude-code-layered-reverse-engineering-lab-spec-workflow.md) — 帖子给出静态分析、AI桥接、分诊、动态调试及网络移动工具分层，提出binary→decompile→SPEC.md→verify→retry；未提供具体CTF运行记录。 **[其他 AI 逆向 · 相关项目]**
+- [试用23款同类产品重做Dashboard：作者称AI写了2000测试](cases/dashboard-23-product-trials-ai-2000-tests-report.md) — 作者称参考23个同类产品的免费试用并逆向自用看板，让AI写2000项测试；产品未具名，数量不是已通过测试或等价证明。 **[其他 AI 逆向 · 待验证]**
+- [让REA调用Ghidra提高反编译精度：日文帖的集成idea](cases/rea-calls-ghidra-decompilation-accuracy-idea.md) — 作者设想搭建REA调用Ghidra的方案，或许能改善反编译精度；尚无实现、目标样本或对照测量。 **[REA · 待验证]**
 - [Muse云电脑里的逆向工人：Jegan用DSH沙箱接手机调度](cases/muse-cloud-dsh-phone-reverse-engineering-sandbox.md) — Jegan称在Muse Linux云电脑沙箱安装DeepSeek Harness，再用DSH go手机配对；逆向工人与验收分开，隔离效果未测试。 **[其他 AI 逆向 · 相关项目]**
 - [DeepSeek配REA研究Skydive：Gianfranco P.的桌面端探索自述](cases/gianpaj-deepseek-rea-skydive-desktop-study.md) — Gianfranco P.称用DeepSeek与REA逆向Skydive桌面端，只说自己理解了部分内容，未报告替代版或完整恢复。 **[REA · 进行中]**
 - [Obsidian补Agent运行能力：借REA研究Electron应用的集成idea](cases/obsidian-rea-electron-agent-sandbox-integration-idea.md) — 一条回复建议Obsidian参考前沿AI Electron应用，加入沙箱／虚拟机及任务执行，并明确提REA；尚无实现。 **[REA · 待验证]**
@@ -3337,6 +3343,8 @@
 
 ### 算法与功能重建
 
+- [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
+- [Unshred碎纸重建提示：Astra／Codex双面像素拼接与虚拟盲测idea](cases/astra-codex-unshred-double-sided-pixel-reconstruction-prompt.md) — 作者从thijs展示反推Astra碎纸重建提示，要求双面配准、学习切刀规律、只移动真实像素及虚拟盲测；95%拼接正确、90%放置是目标而非成绩。 **[其他 AI 逆向 · 待验证]**
 - [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**

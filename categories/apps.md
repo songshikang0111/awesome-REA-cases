@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [NGINX实时攻击回路：GPT-6 Cyber动态怪异机器研究的未核实转述](../cases/nginx-dynamic-weird-machine-gpt6-cyber-report.md) — 中文帖称把GPT-6 Cyber放入高负载NGINX漏洞的实时反馈回路，脚本失败时由AI调整；没有论文、日志或版本核验，不采用其升级建议。 **[其他 AI 逆向 · 待验证]**
+- [Claude Code逆向实验室idea：分层工具接入，先写SPEC再验证重试](../cases/claude-code-layered-reverse-engineering-lab-spec-workflow.md) — 帖子给出静态分析、AI桥接、分诊、动态调试及网络移动工具分层，提出binary→decompile→SPEC.md→verify→retry；未提供具体CTF运行记录。 **[其他 AI 逆向 · 相关项目]**
+- [试用23款同类产品重做Dashboard：作者称AI写了2000测试](../cases/dashboard-23-product-trials-ai-2000-tests-report.md) — 作者称参考23个同类产品的免费试用并逆向自用看板，让AI写2000项测试；产品未具名，数量不是已通过测试或等价证明。 **[其他 AI 逆向 · 待验证]**
+- [让REA调用Ghidra提高反编译精度：日文帖的集成idea](../cases/rea-calls-ghidra-decompilation-accuracy-idea.md) — 作者设想搭建REA调用Ghidra的方案，或许能改善反编译精度；尚无实现、目标样本或对照测量。 **[REA · 待验证]**
 - [Muse云电脑里的逆向工人：Jegan用DSH沙箱接手机调度](../cases/muse-cloud-dsh-phone-reverse-engineering-sandbox.md) — Jegan称在Muse Linux云电脑沙箱安装DeepSeek Harness，再用DSH go手机配对；逆向工人与验收分开，隔离效果未测试。 **[其他 AI 逆向 · 相关项目]**
 - [DeepSeek配REA研究Skydive：Gianfranco P.的桌面端探索自述](../cases/gianpaj-deepseek-rea-skydive-desktop-study.md) — Gianfranco P.称用DeepSeek与REA逆向Skydive桌面端，只说自己理解了部分内容，未报告替代版或完整恢复。 **[REA · 进行中]**
 - [Obsidian补Agent运行能力：借REA研究Electron应用的集成idea](../cases/obsidian-rea-electron-agent-sandbox-integration-idea.md) — 一条回复建议Obsidian参考前沿AI Electron应用，加入沙箱／虚拟机及任务执行，并明确提REA；尚无实现。 **[REA · 待验证]**

@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**3942 entries**, organized by use case, without a Top-N or popularity threshold.
+**3950 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (731)
-- [Hardware and interoperability](categories/en/hardware.md) (1002)
-- [Applications and clients](categories/en/apps.md) (1569)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (640)
+- [Hardware and interoperability](categories/en/hardware.md) (1004)
+- [Applications and clients](categories/en/apps.md) (1573)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (642)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -762,6 +762,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Open firmware for a Harmony Hub: a Claude refusal and a move to DeepSeek](cases/en/logitech-harmony-hub-claude-refusal-deepseek-firmware.md) — A poster says Claude refused help flashing open-source firmware on a Logitech Harmony Hub, prompting a switch to DeepSeek and another harness. Successful flashing or firmware features are not established. **[Other AI-assisted work · In progress]**
+- [A church's PreSonus mixer under agent control: a reported ucnet protocol study](cases/en/presonus-ucnet-church-mixer-agent-control-report.md) — A reply reports reverse-engineering a PreSonus mixer's ucnet protocol for agent control at a church. No model, code or AI role in the protocol research is established. **[REA use unconfirmed · Related project]**
 - [Rebuilding a reference desoldering heater: Fuse proposes Claude-written ESP32 control firmware](cases/en/fuse-esp32-transistor-desolder-heater-claude-rebuild-idea.md) — Using a demonstrated device as reference, Fuse proposes Claude firmware for ESP32 heating and display control. The 250°C and two-18650 claims are not safety validation or a tested AI-built device. **[Other AI-assisted work · Needs verification]**
 - [A $10 ESP32 desk clock as an AI-usage display: Ahmed's Claude/custom-firmware idea](cases/en/ahmed-esp32-desk-clock-claude-ai-usage-monitor-idea.md) — Ahmed Samir proposes repurposing a cheap ESP32 desk clock as an AI-usage monitor and mentions an open-source project. Hardware, metering interfaces and flashing results remain unchecked. **[Other AI-assisted work · Needs verification]**
 - [Linux EC support for an MSI Raider 16: an agent-fix idea declined over bricking risk](cases/en/msi-raider16-ec-linux-agent-fix-declined-idea.md) — Jeffrey Sauer says missing Linux EC support prevents an 80% charge limit and cooling profiles. He considered an agent fix but declined the risk and returned to Windows. **[Other AI-assisted work · Needs verification]**
@@ -1767,6 +1769,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [NGINX in a live feedback loop: an unverified GPT-6 Cyber dynamic weird-machine report](cases/en/nginx-dynamic-weird-machine-gpt6-cyber-report.md) — A Chinese post says GPT-6 Cyber adapted in a loaded NGINX vulnerability experiment where fixed scripts failed. No paper, logs or versions were verified; its upgrade advice is not adopted. **[Other AI-assisted work · Needs verification]**
+- [A Claude Code reversing-lab idea: layered tools, then SPEC, verification and retry](cases/en/claude-code-layered-reverse-engineering-lab-spec-workflow.md) — A post groups static analysis, AI bridges, triage, debugging and network/mobile tools into a binary-to-SPEC.md verification loop. It supplies no actual CTF run. **[Other AI-assisted work · Related project]**
+- [A dashboard rebuilt from 23 product trials: an author reports 2,000 AI-written tests](cases/en/dashboard-23-product-trials-ai-2000-tests-report.md) — A poster says they studied 23 similar free trials for a personal dashboard and had AI write 2,000 tests. Products are unnamed; the number is not passing tests or equivalence proof. **[Other AI-assisted work · Needs verification]**
+- [Having REA call Ghidra: a proposed decompilation-accuracy integration](cases/en/rea-calls-ghidra-decompilation-accuracy-idea.md) — A Japanese post proposes a mechanism for REA to call Ghidra, hoping to improve decompilation accuracy. No implementation, target sample or comparative measurement is supplied. **[REA · Needs verification]**
 - [A reversing worker inside Muse's cloud computer: Jegan's DSH sandbox and phone control](cases/en/muse-cloud-dsh-phone-reverse-engineering-sandbox.md) — Jegan reports installing DeepSeek Harness in a Muse Linux sandbox and pairing DSH go on a phone. Reversing and acceptance review are separated; isolation was not tested. **[Other AI-assisted work · Related project]**
 - [DeepSeek and REA on Skydive: Gianfranco P.'s desktop-client exploration](cases/en/gianpaj-deepseek-rea-skydive-desktop-study.md) — Gianfranco P. reports studying the Skydive desktop app with DeepSeek and REA, qualifying his understanding as partial. No alternative implementation or complete recovery is reported. **[REA · In progress]**
 - [Adding agent execution to Obsidian: an REA/Electron integration idea](cases/en/obsidian-rea-electron-agent-sandbox-integration-idea.md) — A reply proposes studying frontier AI Electron apps with REA to add sandbox/VM and task-execution features to Obsidian. No implementation is supplied. **[REA · Needs verification]**
@@ -3339,6 +3345,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Goodfire's proposed Qwen study: agents and research into neural-network mechanisms](cases/en/goodfire-qwen-agent-model-interpretability-plan.md) — A Chinese report says Goodfire plans to spend at least $10 million studying Qwen's internals and cites modern agents for inspecting networks. No experiment or safety result is verified here. **[Other AI-assisted work · Needs verification]**
+- [Unshred prompt: an Astra/Codex idea for double-sided pixel reconstruction and a virtual blind test](cases/en/astra-codex-unshred-double-sided-pixel-reconstruction-prompt.md) — A poster derives a shredded-document reconstruction prompt from a thijs demonstration, requiring two-sided alignment, cutter-pattern inference, real pixels only and a virtual blind test. The 95%/90% thresholds are goals, not results. **[Other AI-assisted work · Needs verification]**
 - [QQ screenshot blur at level 10, then Astra: Ayaka's text-prediction test](cases/en/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka reports applying QQ blur level 10 to an old personal post and having Astra recognize almost all its text. A thread reply confirms QQ screenshot masking; no character-level accuracy or independent retest is available. **[Other AI-assisted work · Analysis test]**
 - [AI transcription from a song: Ayaka reports a quick rough score and admits inaccuracies](cases/en/ayaka-astra-song-to-score-transcription-test.md) — In an Astra discussion, Ayaka reports quickly obtaining a rough score from a song while explicitly admitting many inaccuracies. No song title, score or timing is supplied. **[Other AI-assisted work · Analysis test]**
 - [Recovering ComfyUI production parameters: KenFish and Gemini turn PNG nodes into Excel scripts](cases/en/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish credits Gemini with a tool extracting prompts, dimensions and LoRA switches from embedded PNG nodes into page-ordered Excel scripts. Quality checks and masking remain error-prone. **[Other AI-assisted work · Needs verification]**

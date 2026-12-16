@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划](../cases/goodfire-qwen-agent-model-interpretability-plan.md) — 中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。 **[其他 AI 逆向 · 待验证]**
+- [Unshred碎纸重建提示：Astra／Codex双面像素拼接与虚拟盲测idea](../cases/astra-codex-unshred-double-sided-pixel-reconstruction-prompt.md) — 作者从thijs展示反推Astra碎纸重建提示，要求双面配准、学习切刀规律、只移动真实像素及虚拟盲测；95%拼接正确、90%放置是目标而非成绩。 **[其他 AI 逆向 · 待验证]**
 - [QQ截图十级模糊后交Astra：Ayaka的文字预测试验](../cases/ayaka-astra-qq-blurred-text-recovery-test.md) — Ayaka称将自己的旧帖用QQ模糊到10后交Astra，几乎识别全部文字；同串确认是QQ截图打码，无逐字准确率或独立复测。 **[其他 AI 逆向 · 分析测试]**
 - [把歌曲交AI扒谱：Ayaka报告很快得到粗略谱面，也承认不准](../cases/ayaka-astra-song-to-score-transcription-test.md) — Ayaka在Astra能力讨论中报告歌曲转谱试验，称很快能出大概，同时明确很多地方不准；没有曲名、谱面或计时。 **[其他 AI 逆向 · 分析测试]**
 - [从ComfyUI成图找回制作参数：KenFish与Gemini把PNG节点转成Excel剧本](../cases/gemini-comfyui-png-workflow-excel-recovery.md) — KenFish称与Gemini写工具，从满意PNG的内嵌节点提取提示、尺寸及LoRA开关，按页导出Excel；品管与打码仍易误判。 **[其他 AI 逆向 · 待验证]**

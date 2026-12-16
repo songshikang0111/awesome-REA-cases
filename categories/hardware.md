@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Harmony Hub刷开源固件遇拒：作者转向DeepSeek与另一harness](../cases/logitech-harmony-hub-claude-refusal-deepseek-firmware.md) — 作者说Claude拒绝协助为Logitech Harmony Hub刷开源固件，因此学会使用DeepSeek和另一Agent框架；没有确认成功刷写或固件功能。 **[其他 AI 逆向 · 进行中]**
+- [教会PreSonus调音台接Agent：作者报告逆向ucnet协议](../cases/presonus-ucnet-church-mixer-agent-control-report.md) — 回复者说为教会逆向PreSonus调音台ucnet协议，以便Agent控制；未点名型号、模型或源码，也未证明协议研究由AI完成。 **[未确认使用 REA · 相关项目]**
 - [拆焊加热器参考重做：Fuse提出让Claude写ESP32温控固件](../cases/fuse-esp32-transistor-desolder-heater-claude-rebuild-idea.md) — Fuse以视频装置为参考，提出Claude重做ESP32加热与显示固件；250°C和双18650来自介绍，不是安全验证或已运行的AI作品。 **[其他 AI 逆向 · 待验证]**
 - [十美元ESP32桌面钟改AI用量屏：Ahmed的Claude自定义固件idea](../cases/ahmed-esp32-desk-clock-claude-ai-usage-monitor-idea.md) — Ahmed Samir建议把廉价ESP32桌面钟改成AI用量监视器，并提开源项目；具体硬件、计量接口和刷机结果未核。 **[其他 AI 逆向 · 待验证]**
 - [MSI Raider 16的Linux EC支持：因变砖风险放弃Agent修复的idea](../cases/msi-raider16-ec-linux-agent-fix-declined-idea.md) — Jeffrey Sauer因Linux缺EC支持无法限充80%及切散热档，考虑让Agent修复但未敢冒险，转回Windows。 **[其他 AI 逆向 · 待验证]**

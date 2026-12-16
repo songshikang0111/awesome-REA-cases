@@ -1,5 +1,159 @@
 [
   {
+    "id": "goodfire-qwen-agent-model-interpretability-plan",
+    "title": "Goodfire拟拆解Qwen：Agent辅助观察神经网络的机理研究计划",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "中文报道转述Goodfire拟投入至少1000万美元研究Qwen内部机理，并引述现代Agent观察网络的说法；尚无本条可核的实验或安全结果。",
+    "description": "2026年12月16日04:04:16（北京时间），一条中文帖子援引Semafor报道，称AI可解释性公司Goodfire计划投入至少1000万美元，拆解阿里Qwen开放权重模型的内部运作机理。其目标不是克隆聊天界面，而是理解模型内部概念如何组织，并探索能否在训练阶段约束模型学到的能力。帖子引述CTO Daniel Balsam对大模型概念组织的解释，并转述Nick Cammarata关于用现代Agent工具细看神经网络的评论。因此以更广义AI辅助机理研究计划保留，不视为传统软件反编译。\n\n同帖称公司完成2亿美元融资、估值21亿美元，计划买算力和招聘；这些是二手商业报道，不是技术验证。没有给出Qwen具体版本、Agent配置、神经元分析结果、代码、实验指标或避免越狱的测试。原报道未在本条核读，候选作者署名未提供；不把计划投入当实际支出，不把理解概念的主张当已成功移除危险能力，也不将未来训练愿景当外部护栏的已验证替代方案。REA未提及，本合集未运行模型或复现实验。",
+    "sources": [{"label": "Goodfire／Qwen机理研究计划的中文转述，2026-12-16 04:04:16北京时间", "url": "https://x.com/i/status/2132929755205050486"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": ["至少1000万美元是计划投入；本条没有模型实验结果，融资不代表技术验证。"],
+    "en": {
+      "title": "Goodfire's proposed Qwen study: agents and research into neural-network mechanisms",
+      "summary": "A Chinese report says Goodfire plans to spend at least $10 million studying Qwen's internals and cites modern agents for inspecting networks. No experiment or safety result is verified here.",
+      "description": "At 04:04:16 Beijing time on December 16, 2026, a Chinese post citing Semafor says AI interpretability company Goodfire plans to spend at least $10 million studying the internal mechanisms of Alibaba's open-weight Qwen models. The target is not a cloned chat interface: it is understanding how concepts are organized inside a model and exploring whether training can constrain the capabilities it learns. The post quotes CTO Daniel Balsam's explanation of concept organization in larger models and relays Nick Cammarata's comments about inspecting neural networks with modern agent tools. It is retained as a broader AI-assisted mechanistic research plan, not conventional software decompilation.\n\nThe same post reports $200 million in funding at a $2.1 billion valuation, with compute purchases and hiring planned. These are secondary business claims, not technical validation. No specific Qwen version, agent configuration, neuron-analysis results, code, experimental metrics or jailbreak-prevention tests are supplied. The underlying article was not read for this entry and the candidate supplies no author identity. Planned spending is not treated as expenditure, claimed concept understanding as successful removal of dangerous capabilities, or a future training ambition as a validated replacement for external guardrails. REA is not mentioned; no models or experiments were run here.",
+      "metadata": ["At least $10 million is planned spending; this entry has no model-experiment results, and funding is not technical validation."],
+      "source_labels": ["Chinese retelling of Goodfire's Qwen mechanism-research plan, December 16, 2026 at 04:04:16 Beijing time"]
+    }
+  },
+  {
+    "id": "nginx-dynamic-weird-machine-gpt6-cyber-report",
+    "title": "NGINX实时攻击回路：GPT-6 Cyber动态怪异机器研究的未核实转述",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "中文帖称把GPT-6 Cyber放入高负载NGINX漏洞的实时反馈回路，脚本失败时由AI调整；没有论文、日志或版本核验，不采用其升级建议。",
+    "description": "2026年12月16日04:24:12（北京时间），一条中文帖子称OpenAI发布动态怪异机器编程研究，将GPT-6 Cyber置于实时攻击反馈回路，目标是高负载NGINX中的堆溢出。帖子把传统固定脚本失败与AI临场调整后取得远程代码执行作对照。其研究意义在于依据目标运行反馈调整分析与利用路径，而不是一次性生成静态脚本；这里仅记录转述所指的具体实验目标，不声称本合集掌握或验证了该机制。\n\n候选使用CVE-2026-123007这个标识，并建议升级到1.31.9／1.30.7；这些标识和版本均未核验，不能作为安全公告或维护建议。正文未提供论文标题原文、原始实验、样本数量、负载条件或成功率分母，所谓次次成功不能推广为稳定能力。候选作者未具名，短链接原文未核读；没有执行代码、访问NGINX目标或验证漏洞。保持未验证二手报告，不提供触发步骤、载荷或对外攻击方法，REA使用未说明。",
+    "sources": [{"label": "GPT-6 Cyber与NGINX动态反馈研究的中文转述，2026-12-16 04:24:12北京时间", "url": "https://x.com/i/status/2132934772095852884"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": [],
+    "en": {
+      "title": "NGINX in a live feedback loop: an unverified GPT-6 Cyber dynamic weird-machine report",
+      "summary": "A Chinese post says GPT-6 Cyber adapted in a loaded NGINX vulnerability experiment where fixed scripts failed. No paper, logs or versions were verified; its upgrade advice is not adopted.",
+      "description": "At 04:24:12 Beijing time on December 16, 2026, a Chinese post says OpenAI published dynamic weird-machine programming research that put GPT-6 Cyber into a live attack-feedback loop targeting a heap overflow in heavily loaded NGINX. It contrasts failing fixed scripts with AI adaptations reportedly achieving remote code execution. The proposed research use is adapting analysis and exploitation paths to runtime feedback rather than generating one static script. This entry records only the concrete experiment described by the retelling, not a mechanism inspected or validated by this collection.\n\nThe candidate uses the identifier CVE-2026-123007 and recommends versions 1.31.9/1.30.7. Neither the identifier nor these versions was verified; this is not a security advisory or maintenance recommendation. No original paper title, experiment, sample count, load conditions or success-rate denominator is supplied. The claim of succeeding every time cannot establish general reliability. The candidate supplies no author identity and its linked original was not read. No code was executed, NGINX target accessed or vulnerability tested. Kept as an unverified secondary report without trigger instructions, payloads or methods for attacking external systems. REA use is unspecified.",
+      "metadata": [],
+      "source_labels": ["Chinese retelling of GPT-6 Cyber/NGINX dynamic-feedback research, December 16, 2026 at 04:24:12 Beijing time"]
+    }
+  },
+
+  {
+    "id": "logitech-harmony-hub-claude-refusal-deepseek-firmware",
+    "title": "Harmony Hub刷开源固件遇拒：作者转向DeepSeek与另一harness",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "in-progress",
+    "summary": "作者说Claude拒绝协助为Logitech Harmony Hub刷开源固件，因此学会使用DeepSeek和另一Agent框架；没有确认成功刷写或固件功能。",
+    "description": "2026年12月16日05:05:48（北京时间），一条回复报告个人设备改造任务：希望为Logitech Harmony Hub刷入开源固件，但Claude拒绝协助。作者接着说，如今因此知道如何使用DeepSeek及另一种harness。具体问题是为既有家居控制设备更换固件时，AI助手的拒绝阻断了原有工作流；这是设备改造的进行中尝试和工具迁移自述，不是开源固件已经适配或完成刷机的证据。\n\n材料未给作者署名、硬件修订、开源固件项目、拒绝原话、DeepSeek版本或另一harness名称，也没有说明之后的刷写结果、协议研究、恢复手段或功能测试。不能断言拒绝原因，不能把换模型等同于成功绕过限制或安全改装。REA未提及；本合集没有下载固件、连接Hub、执行刷写或评估变砖风险。",
+    "sources": [{"label": "Harmony Hub固件任务与Claude拒绝的作者回复，2026-12-16 05:05:48北京时间", "url": "https://x.com/i/status/2132945241825259844"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": [],
+    "en": {
+      "title": "Open firmware for a Harmony Hub: a Claude refusal and a move to DeepSeek",
+      "summary": "A poster says Claude refused help flashing open-source firmware on a Logitech Harmony Hub, prompting a switch to DeepSeek and another harness. Successful flashing or firmware features are not established.",
+      "description": "At 05:05:48 Beijing time on December 16, 2026, a reply describes a personal device-modification task: flashing open-source firmware on a Logitech Harmony Hub, for which Claude reportedly refused assistance. The author then says this led to learning DeepSeek and another harness. The concrete problem is an AI assistant interrupting a workflow for replacing firmware on an existing home-control device. This is an in-progress modification attempt and tool-migration account, not evidence that the firmware was adapted or successfully flashed.\n\nThe material supplies no author identity, hardware revision, firmware project, exact refusal, DeepSeek version or name for the other harness. No subsequent flashing result, protocol research, recovery process or functional tests are described. The reason for refusal is not inferred, and switching models does not establish a successful bypass or safe modification. REA is not mentioned. No firmware was downloaded, Hub connected, flashing performed or bricking risk assessed here.",
+      "metadata": [],
+      "source_labels": ["Author reply about Harmony Hub firmware and a Claude refusal, December 16, 2026 at 05:05:48 Beijing time"]
+    }
+  },
+  {
+    "id": "claude-code-layered-reverse-engineering-lab-spec-workflow",
+    "title": "Claude Code逆向实验室idea：分层工具接入，先写SPEC再验证重试",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "related-project",
+    "summary": "帖子给出静态分析、AI桥接、分诊、动态调试及网络移动工具分层，提出binary→decompile→SPEC.md→verify→retry；未提供具体CTF运行记录。",
+    "description": "2026年12月16日05:29:03（北京时间），一条英文课程宣传帖提出以Opus 5.5、Claude Code和免费开源逆向工具组成研究实验室。它把Ghidra、radare2、rizin、ImHex、ILSpy、dnSpyEx归入静态层；GhidraMCP、ida-pro-mcp、binja MCP、x64dbg MCP作为AI桥接；capa与binwalk用于分诊；另列x64dbg、pwndbg、Frida、angr，以及mitmproxy、Wireshark、jadx和Apktool。用途是让编程Agent串联不同分析阶段，而非让单个模型替代所有工具。\n\n帖子提出从二进制分诊、反编译到SPEC.md，再验证并重试的流程，并声称可以让任意CTF二进制解释自己。这里只保留具体分层与验证循环的idea，不采纳任意目标都有效的宣传。作者称20个仓库，但未给逐项固定版本、桥接配置、CTF样本、SPEC内容、实际调用或验收日志；点名工具不证明已互通，也不证明每个工具支持同一模型。作者署名及所引课程内容未核，本合集未安装组件、连接MCP或运行二进制，REA未提及。",
+    "sources": [{"label": "Claude Code分层逆向实验室与SPEC工作流建议，2026-12-16 05:29:03北京时间", "url": "https://x.com/i/status/2132951093437149544"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": [],
+    "en": {
+      "title": "A Claude Code reversing-lab idea: layered tools, then SPEC, verification and retry",
+      "summary": "A post groups static analysis, AI bridges, triage, debugging and network/mobile tools into a binary-to-SPEC.md verification loop. It supplies no actual CTF run.",
+      "description": "At 05:29:03 Beijing time on December 16, 2026, an English course-promotion post proposes a research lab combining Opus 5.5, Claude Code and free open-source reversing tools. Its static layer lists Ghidra, radare2, rizin, ImHex, ILSpy and dnSpyEx; AI bridges include GhidraMCP, ida-pro-mcp, binja MCP and x64dbg MCP; capa and binwalk handle triage. It also lists x64dbg, pwndbg, Frida and angr, plus mitmproxy, Wireshark, jadx and Apktool. The proposed use is for a coding agent to connect analysis stages, not for one model to replace all tools.\n\nThe proposed workflow moves from binary triage and decompilation to SPEC.md, then verification and retry. It claims any CTF binary can be made to explain itself. This entry retains the concrete layering and verification-loop idea without accepting universal effectiveness. The author calls it twenty repositories but supplies no pinned component versions, bridge configuration, CTF sample, SPEC content, actual calls or acceptance logs. Listing tools does not establish interoperability or support for the same model. The author identity and linked course were not verified. No components were installed, MCP connected or binaries executed here. REA is not mentioned.",
+      "metadata": [],
+      "source_labels": ["Claude Code layered reversing-lab and SPEC workflow proposal, December 16, 2026 at 05:29:03 Beijing time"]
+    }
+  },
+  {
+    "id": "astra-codex-unshred-double-sided-pixel-reconstruction-prompt",
+    "title": "Unshred碎纸重建提示：Astra／Codex双面像素拼接与虚拟盲测idea",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "作者从thijs展示反推Astra碎纸重建提示，要求双面配准、学习切刀规律、只移动真实像素及虚拟盲测；95%拼接正确、90%放置是目标而非成绩。",
+    "description": "2026年12月16日05:56:26（北京时间），一条英文长帖称thijs展示了Astra 6.3重建碎纸，发帖者据此反推了一份给GPT-6.3 Astra／Codex的测试提示。具体目标是从同一布局的上下两张照片，重建数量未知、可能双面的自有碎纸文档。输入约定P-4横切碎纸约4×38毫米、透明板和四个彩色配准点；输出要求页面图、逐片位置与置信度、未放置及不确定项报告和拼接回放。这是可执行研究规格的idea，不是该作者已经完成扫描或程序的记录。\n\n提示先要求构造带隐藏真值的虚拟碎纸测试，模拟照片、表单、发票和卡片；再镜像配准背面、分割与校光、利用切刀齿形校正方向和高度，学习相邻列偏移。接缝评分利用碎片内部的人工切口学习邻接概率，结合正反面证据，从相互一致的三角邻接扩张，冲突则撤销；最后由模型阅读候选页面提出接缝，但仍要求像素确认。它禁止生成补画、重新打字或用空白片冒充证据，不确定片应留空。\n\n半像素配准误差、至少95%接缝正确和90%印刷碎片放置都是提示规定的验收条件，不是已测数值。候选没有扫描、代码、测试分母、输出或实测报告；thijs原始展示与所附链接未核读，作者署名未提供。不能把反推提示当原作者算法、独立复现或任意碎纸都可恢复。本合集未处理文档、执行提示或安装依赖，REA未提及。",
+    "sources": [{"label": "从thijs展示反推的Unshred测试提示，2026-12-16 05:56:26北京时间", "url": "https://x.com/i/status/2132957982648340509"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": ["候选封存快照：25赞、2930浏览、2转发、7回复；不代表提示已经运行。"],
+    "en": {
+      "title": "Unshred prompt: an Astra/Codex idea for double-sided pixel reconstruction and a virtual blind test",
+      "summary": "A poster derives a shredded-document reconstruction prompt from a thijs demonstration, requiring two-sided alignment, cutter-pattern inference, real pixels only and a virtual blind test. The 95%/90% thresholds are goals, not results.",
+      "description": "At 05:56:26 Beijing time on December 16, 2026, a long English post says thijs demonstrated Astra 6.3 reconstructing shredded documents and derives a test prompt for GPT-6.3 Astra in Codex from that demonstration. The target is reconstructing an unknown number of potentially double-sided personal documents from top and bottom photos of one shred layout. The specified input uses P-4 cross-cut shreds roughly 4 by 38 mm, a transparent sheet and four colored alignment dots. Requested outputs are page images, per-shred positions and confidence, a report of leftovers and uncertainty, and an assembly replay. This is a research-specification idea, not a record of scans or software completed by the poster.\n\nThe prompt first calls for a virtual shredder test with hidden ground truth using a photo, form, invoice and card. It then mirrors and aligns the back image, segments pieces, corrects lighting and uses cutter-tooth shape to estimate orientation and height before learning offsets between neighboring columns. Join scoring learns adjacency probabilities from artificial cuts inside intact pieces and combines front/back evidence. Assembly grows from mutually consistent triangular neighbors and undoes conflicting merges. Finally, the model reads candidate pages to suggest joins, but pixels must confirm them. Generative filling, retyping and treating blank pieces as evidence are forbidden; uncertain pieces should leave gaps.\n\nSub-half-pixel alignment error, at least 95% correct joins and placement of 90% of printed shreds are requested acceptance conditions, not measured outcomes. The candidate supplies no scans, code, test denominator, outputs or actual report. The thijs demonstration and linked material were not read and the poster's identity is not supplied. A derived prompt is not the original author's algorithm, an independent reproduction or proof that arbitrary shredded documents can be recovered. No documents were processed, prompt executed or dependencies installed here. REA is not mentioned.",
+      "metadata": ["Supplied snapshot: 25 likes, 2,930 views, 2 reposts and 7 replies; this does not establish that the prompt was run."],
+      "source_labels": ["Unshred test prompt derived from a thijs demonstration, December 16, 2026 at 05:56:26 Beijing time"]
+    }
+  },
+  {
+    "id": "presonus-ucnet-church-mixer-agent-control-report",
+    "title": "教会PreSonus调音台接Agent：作者报告逆向ucnet协议",
+    "category": "hardware",
+    "rea": "unknown",
+    "status": "related-project",
+    "summary": "回复者说为教会逆向PreSonus调音台ucnet协议，以便Agent控制；未点名型号、模型或源码，也未证明协议研究由AI完成。",
+    "description": "2026年12月16日06:08:29（北京时间），一位回复者向Jake Gosselin说，自己为教会做了类似项目，逆向PreSonus调音台的ucnet协议，让它可以由Agent完全控制。具体用途是把已有音频设备的控制能力接入Agent，而非换掉调音台本身。作者报告的是自己的实现；所称完全可控并未拆成可验证的通道、推子、场景或其他功能清单，不替原文补写这些功能已实现。\n\n候选没有作者署名、调音台型号、固件版本、协议抓包、代码、Agent框架、模型或测试记录；被回复项目未核读。文字没有确认AI参与ucnet逆向本身，因此REA／模型归属保持unknown，以逆向后的Agent互通相关项目收录，不升级成自主AI破解。没有现场演示、音频质量或安全控制验证，本合集未连接调音台、发送命令或复现实验。",
+    "sources": [{"label": "教会PreSonus／ucnet逆向与Agent控制的作者回复，2026-12-16 06:08:29北京时间", "url": "https://x.com/i/status/2132961015889534995"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": [],
+    "en": {
+      "title": "A church's PreSonus mixer under agent control: a reported ucnet protocol study",
+      "summary": "A reply reports reverse-engineering a PreSonus mixer's ucnet protocol for agent control at a church. No model, code or AI role in the protocol research is established.",
+      "description": "At 06:08:29 Beijing time on December 16, 2026, a reply to Jake Gosselin says the author built something similar for a church, reverse-engineering the ucnet protocol for a PreSonus mixer to make it fully controllable by an agent. The use is bringing an existing audio device's controls into an agent workflow, not replacing the mixer. This is the author's own implementation claim. Fully controllable is not broken down into a verifiable list of channels, faders, scenes or other functions; those features are not invented as completed work.\n\nThe candidate supplies no author identity, mixer model, firmware, protocol captures, code, agent framework, AI model or test records. The project being replied to was not inspected. The wording does not confirm AI involvement in reversing ucnet itself, so REA/model attribution remains unknown. It is retained as a related project connecting protocol research to agent interoperability, not autonomous AI cracking. No live demonstration, audio-quality or control-safety validation is available. No mixer was connected, commands sent or experiment reproduced here.",
+      "metadata": [],
+      "source_labels": ["Author reply about a church's PreSonus/ucnet study and agent control, December 16, 2026 at 06:08:29 Beijing time"]
+    }
+  },
+  {
+    "id": "dashboard-23-product-trials-ai-2000-tests-report",
+    "title": "试用23款同类产品重做Dashboard：作者称AI写了2000测试",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "作者称参考23个同类产品的免费试用并逆向自用看板，让AI写2000项测试；产品未具名，数量不是已通过测试或等价证明。",
+    "description": "2026年12月16日06:17:48（北京时间），一条英文帖子称作者使用23个同类产品的免费试用，逆向后用于自己的dashboard，并让AI为看板写了2000项测试。目标是参考已有产品来重建自用应用行为，而不是从零讨论通用AI开发效率。看板领域、被参考产品名称以及观察界面还是分析二进制均未交代；不能把23个试用推定为23套完整克隆。\n\n帖子没有可确认作者署名、AI模型、仓库、测试源码、运行记录或完成状态。2000是作者报告的生成测试数量，不是通过数、覆盖率或语义等价验证；关于软件价值将快速下降的后半段是观点，不是结果。本合集未登录试用产品、检查任何账户或运行测试，也不判断相关使用的授权范围。REA未说明，以未经核实的具体应用重建自述保留。",
+    "sources": [{"label": "23个产品试用与2000项AI测试的看板重建自述，2026-12-16 06:17:48北京时间", "url": "https://x.com/i/status/2132963363030524058"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": [],
+    "en": {
+      "title": "A dashboard rebuilt from 23 product trials: an author reports 2,000 AI-written tests",
+      "summary": "A poster says they studied 23 similar free trials for a personal dashboard and had AI write 2,000 tests. Products are unnamed; the number is not passing tests or equivalence proof.",
+      "description": "At 06:17:48 Beijing time on December 16, 2026, an English post says the author used free trials of 23 similar products, reverse-engineered them for a personal dashboard and had AI write 2,000 tests for it. The target is rebuilding application behavior from existing products for personal use, not merely discussing generic AI development productivity. The dashboard domain, reference products and whether the work involved observing interfaces or analyzing binaries are unspecified. Twenty-three trials do not establish twenty-three complete clones.\n\nThe post establishes no author identity, AI model, repository, test source, execution records or completion state. The 2,000 figure is a reported count of generated tests, not passes, coverage or semantic-equivalence validation. The prediction that software value will fall quickly is opinion, not a result. This collection did not log into trial products, inspect accounts or run tests, and makes no determination about usage permissions. REA use is unspecified. Retained as an unverified account of a concrete application rebuild.",
+      "metadata": [],
+      "source_labels": ["Dashboard rebuild account citing 23 product trials and 2,000 AI tests, December 16, 2026 at 06:17:48 Beijing time"]
+    }
+  },
+
+  {
+    "id": "rea-calls-ghidra-decompilation-accuracy-idea",
+    "title": "让REA调用Ghidra提高反编译精度：日文帖的集成idea",
+    "category": "apps",
+    "rea": "REA",
+    "status": "unverified",
+    "summary": "作者设想搭建REA调用Ghidra的方案，或许能改善反编译精度；尚无实现、目标样本或对照测量。",
+    "description": "2026年12月16日06:42:39（北京时间），一条日文帖子设想，如果搭起由REA调用Ghidra的机制，反编译精度可能明显提高。具体目标是整合AI逆向流程与传统反编译器，让分析结果更准确；这里的可能是作者提出的假设，不是已经测到的改善。帖子没有指明现有REA集成是否不足，也没有说明拟新增CLI、MCP或其他接口，因此不把它写成新的已实现桥接项目。\n\n候选没有可确认作者署名、REA或Ghidra版本、模型、测试二进制、精度定义、基线或代码，引用材料未核读。它与本窗口另一位作者把REA用在Ghidra自身的研究目标不同：本条Ghidra是被调用的分析工具，不是被研究的软件。本合集未运行工具或比较输出，以未验证集成idea保留，不宣称新功能发布。",
+    "sources": [{"label": "REA调用Ghidra与精度改善的日文设想，2026-12-16 06:42:39北京时间", "url": "https://x.com/i/status/2132969615697555890"}],
+    "snapshot_date": "2026-12-16",
+    "metadata": [],
+    "en": {
+      "title": "Having REA call Ghidra: a proposed decompilation-accuracy integration",
+      "summary": "A Japanese post proposes a mechanism for REA to call Ghidra, hoping to improve decompilation accuracy. No implementation, target sample or comparative measurement is supplied.",
+      "description": "At 06:42:39 Beijing time on December 16, 2026, a Japanese post suggests that arranging for REA to call Ghidra might substantially improve decompilation accuracy. The concrete goal is combining an AI reversing workflow with a conventional decompiler for more accurate analysis. Might is the author's hypothesis, not a measured improvement. The post does not identify a deficiency in existing REA integration or specify a proposed CLI, MCP or other interface, so it is not described as a newly implemented bridge.\n\nThe candidate establishes no author identity, REA or Ghidra version, model, test binary, definition of accuracy, baseline or code. Quoted material was not inspected. This differs from another author's attempt in this window to run REA on Ghidra itself: here Ghidra is the analysis tool being called, not the software being studied. No tools were run or outputs compared here. Retained as an unverified integration idea, not a feature release.",
+      "metadata": [],
+      "source_labels": ["Japanese proposal for REA-to-Ghidra calls and improved accuracy, December 16, 2026 at 06:42:39 Beijing time"]
+    }
+  },
+  {
     "id":"muse-cloud-dsh-phone-reverse-engineering-sandbox",
     "title":"Muse云电脑里的逆向工人：Jegan用DSH沙箱接手机调度",
     "category":"apps", "rea":"other-ai", "status":"related-project",
