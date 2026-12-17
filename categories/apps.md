@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](../cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
+- [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](../cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
+- [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](../cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
 - [Mandiant独立程序重建：Titanium的99.05%字节一致未核转述](../cases/titanium-mandiant-standalone-program-byte-rebuild-report.md) — 帖子称Titanium按字节重建一个独立程序近99.05%，旧模型不足1%；不是SRE-Bench的99.2%，没有原始比对记录。 **[其他 AI 逆向 · 待验证]**
 - [Telegram获客客户端协议漂移：作者称AI从异常反馈到热更新闭环](../cases/telegram-client-ai-protocol-drift-hot-update-report.md) — 作者宣传Coding Agent比对平台协议变化、生成补丁并回归热分发；一天三更与十分钟适配均无独立记录。 **[其他 AI 逆向 · 待验证]**
 - [Archive的34行Astra／REA规则：只读追踪App功能并隔离猜测](../cases/archive-astra-rea-34-line-feature-trace-workflow.md) — 主帖与完整AGENTS文本提出局部读取、视频对齐调用链、file:line或符号证据及GUESSES；没有目标或对照，不证明自动可靠。 **[REA · 相关项目]**

@@ -1,5 +1,103 @@
 [
   {
+    "id": "trident-3dimage-blade3d-rea-driver-source-iterations",
+    "title": "Trident旧显卡驱动：作者称用REA从公开API逐层重建到寄存器位操作",
+    "category": "hardware",
+    "rea": "REA",
+    "status": "in-progress",
+    "summary": "作者报告用REA反编译3DImage与Blade3D驱动，将Ghidra输出整理为可读源码需要数十轮迭代，而非几个提示。",
+    "description": "2026年12月17日05:23:11（北京时间），一条回复以第一人称报告用REA反编译Trident 3DImage和Blade3D驱动。这两种旧显卡的驱动是同一研究叙述中的目标；作者要把Ghidra输出变为可读源码，从公开API逐层向下重建到硬件寄存器的位操作。\n\n作者强调远不止几个提示，而是数十轮迭代。没有给出驱动版本、操作系统、模型、仓库、重建文件、迭代记录或硬件测试，不能据此推断驱动已可编译、能驱动显卡、恢复原始源码或字节一致；数十轮不是工时测量。按进行中的驱动研究自述收录。封存材料缺作者署名，未确认身份；未取得或执行驱动，也未独立复现。",
+    "sources": [{"label": "作者回复：REA反编译Trident驱动与数十轮迭代，2026-12-17 05:23:11北京时间", "url": "https://x.com/i/status/2133312002978119683"}],
+    "snapshot_date": "2026-12-17",
+    "metadata": ["2026-12-17封存快照：0赞、14浏览、0转发、1回复；传播量不是验证。"],
+    "en": {
+      "title": "Legacy Trident GPU drivers: an author reports rebuilding from public APIs down to register bits with REA",
+      "summary": "A poster reports REA decompilation of 3DImage and Blade3D drivers, requiring dozens of iterations to turn Ghidra output into readable source, not a few prompts.",
+      "description": "At 05:23:11 Beijing time on December 17, 2026, a reply gives a first-person account of using REA to decompile Trident 3DImage and Blade3D drivers. These legacy GPU drivers are targets within one research account. The author aims to turn Ghidra output into readable source, rebuilding down from public APIs to hardware-register bit manipulation.\n\nThe author stresses that this took dozens of iterations, far more than a few prompts. No driver version, operating system, model, repository, reconstructed files, iteration logs or hardware tests are provided. This does not establish compilability, working GPU support, original-source recovery or byte identity; iteration count is not measured working time. Retained as an in-progress driver-research report. The sealed material lacks the poster's name and identity is unconfirmed. No driver was obtained or executed and the work was not independently reproduced here.",
+      "metadata": ["Sealed December 17, 2026 snapshot: 0 likes, 14 views, 0 reposts and 1 reply; engagement is not validation."],
+      "source_labels": ["Author reply on REA decompilation of Trident drivers and dozens of iterations, December 17, 2026 at 05:23:11 Beijing time"]
+    }
+  },
+  {
+    "id": "amazon-ml-kem-opus55-eleven-binary-proof-report",
+    "title": "ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。",
+    "description": "2026年12月17日06:29:06（北京时间），中文帖子转述Amazon让Claude Opus5.5验证ML-KEM机器码，而非只检查C源码。ML-KEM是后量子密钥封装算法；这里的具体用途是把正确性验收对象移到编译器最终交付的二进制，属于AI辅助机器码分析／验证报告，不是声称恢复原始源码。\n\n帖子称逐个证明GCC和Clang编译出的11个二进制功能正确，最慢的一个花三天。未取得所链原文、二进制、证明工件、规格、编译选项或验证器记录；模型版本、数量和耗时均仅归因该转述，不能确认是完整形式化证明、覆盖所有输入、实现安全或恒定时间。最慢三天不是总工时。本合集没有运行算法、模型或验证器，未独立复现；REA未说明，保持待验证。",
+    "sources": [{"label": "Amazon／Opus5.5验证ML-KEM的中文转述，2026-12-17 06:29:06北京时间", "url": "https://x.com/i/status/2133328592847167716"}],
+    "snapshot_date": "2026-12-17",
+    "metadata": [],
+    "en": {
+      "title": "ML-KEM machine-code acceptance: a post says Amazon used Opus 5.5 to verify eleven binaries",
+      "summary": "A retelling claims Claude Opus 5.5 proved functional correctness of eleven GCC/Clang ML-KEM binaries, the slowest taking three days. Proofs and the original article were not obtained.",
+      "description": "At 06:29:06 Beijing time on December 17, 2026, a Chinese post says Amazon had Claude Opus 5.5 verify ML-KEM machine code rather than only C source. ML-KEM is a post-quantum key-encapsulation algorithm. The concrete purpose is to move correctness acceptance to the compiler's delivered binaries. This is a report of AI-assisted machine-code analysis/verification, not a claim of original-source recovery.\n\nThe post says eleven binaries compiled by GCC and Clang were individually proved functionally correct, with the slowest taking three days. The linked original, binaries, proof artifacts, specification, compiler options and verifier records were not obtained. Model version, count and time remain attributed only to this retelling. It does not establish complete formal proofs, all-input coverage, implementation security or constant-time behavior. Three days for the slowest item is not total working time. No algorithm, model or verifier was run here and there was no independent reproduction. REA use is unspecified; the report remains unverified.",
+      "metadata": [],
+      "source_labels": ["Chinese retelling of Amazon/Opus 5.5 ML-KEM verification, December 17, 2026 at 06:29:06 Beijing time"]
+    }
+  },
+  {
+    "id": "whatsapp-ai-decompile-observe-privacy-audit-idea",
+    "title": "反编译并观察WhatsApp：读者建议用通用AI核查应用行为",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。",
+    "description": "2026年12月17日06:40:38（北京时间），读者回复Jack Rhysider与MiaAI_lab，建议订阅ChatGPT、Claude或Gemini，让它帮助反编译并观察WhatsApp，以核查应用实际检查什么、是否符合其说法。目标明确是既有通信应用的行为审计，与去除AI功能或制作简化桌面客户端的旧idea不同。\n\n帖子没有实施、版本、具体隐私声明、分析结果、网络记录或模型输出；不能将其措辞解读成WhatsApp已被证明撒谎，亦不保证模型会协助或能可靠完成审计。仅保存可归因的具体想法，没有恢复源码或发现数据收集的证据。未运行应用或模型，REA未说明。",
+    "sources": [{"label": "建议AI反编译与观察WhatsApp的回复，2026-12-17 06:40:38北京时间", "url": "https://x.com/i/status/2133331496865841589"}],
+    "snapshot_date": "2026-12-17",
+    "metadata": [],
+    "en": {
+      "title": "Decompile and observe WhatsApp: a reader proposes an AI-assisted behavior audit",
+      "summary": "A reply suggests ChatGPT, Claude or Gemini for decompiling and observing WhatsApp to check its claims. This is an audit idea without implementation or findings.",
+      "description": "At 06:40:38 Beijing time on December 17, 2026, a reader replying to Jack Rhysider and MiaAI_lab suggests subscribing to ChatGPT, Claude or Gemini and asking it to help decompile and observe WhatsApp, checking what the app actually checks and whether that matches its claims. The target is a behavior audit of an existing messaging app, distinct from the older idea of removing AI features or building a simpler desktop client.\n\nThe post supplies no implementation, version, specific privacy claim, findings, network traces or model outputs. Its wording is not evidence that WhatsApp has been caught lying, nor a guarantee that models will assist or reliably complete an audit. Retained only as an attributable concrete idea, without evidence of source recovery or discovered data collection. No app or model was run here; REA use is unspecified.",
+      "metadata": [],
+      "source_labels": ["Reply proposing AI-assisted WhatsApp decompilation and observation, December 17, 2026 at 06:40:38 Beijing time"]
+    }
+  },
+  {
+    "id": "rea-website-playwright-real-frontend-agent-grounding",
+    "title": "REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计",
+    "category": "apps",
+    "rea": "unknown",
+    "status": "related-project",
+    "summary": "作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。",
+    "description": "2026年12月17日07:11:59（北京时间），作者介绍REA-website：在Chrome中实际运行页面，记录Playwright产生的请求并保存浏览器加载的真实前端文件。作者自述用这些文件给编程Agent提供喜欢的设计，避免仅给截图后输出又回到通用紫色渐变界面。捕获步骤明确不用AI，相关性来自其为AI提供既有网页的具体实现材料；名称不证明它属于morluto/rea。\n\n帖子把它与Ctrl+S和HTTrack对比，称可保留懒加载JS块、CSS引用字体、视频及运行时获取的数据，支持React／Next／Vue站本地运行。ANY website、20秒与100倍更好均是宣传，没有具名参考站、源码、捕获清单、离线测试、计时或对照。浏览器加载的文件不等于后端源码、完整业务、认证服务或所有交互都可恢复；不推断离线镜像能替代原站。没有安装、访问目标站、运行捕获或复现，按相关项目介绍收录，能力待核。",
+    "sources": [{"label": "REA-website作者介绍与Agent设计参考用途，2026-12-17 07:11:59北京时间", "url": "https://x.com/i/status/2133339382773956880"}],
+    "snapshot_date": "2026-12-17",
+    "metadata": ["2026-12-17封存快照：8赞、251浏览、1转发、6回复；不把传播量或20秒宣传当性能测试。"],
+    "en": {
+      "title": "REA-website: capture real browser-loaded frontend files to ground coding agents in a design",
+      "summary": "The author describes Playwright page execution and request capture for JS, fonts and runtime assets, not AI regeneration, supplying agents with real HTML/CSS design references.",
+      "description": "At 07:11:59 Beijing time on December 17, 2026, a poster introduces REA-website: run a page in Chrome, record Playwright requests and save the real frontend files loaded by the browser. The author reports using these files to ground coding agents in designs they like, instead of screenshot-only references that drift back toward generic purple-gradient interfaces. Capture explicitly uses no AI; relevance comes from supplying AI with concrete implementation material from existing websites. The name does not establish affiliation with morluto/rea.\n\nCompared with Ctrl+S and HTTrack, the post claims capture of lazy-loaded JS chunks, CSS-referenced fonts, video and runtime-fetched data, allowing React/Next/Vue sites to run locally. ANY website, twenty seconds and 100 times better are promotional claims without a named reference site, source, capture inventory, offline test, timing or comparison. Browser-loaded files are not backend source, complete business behavior, authenticated services or recovery of every interaction; an offline mirror is not assumed to replace the original service. Nothing was installed, no target site visited or capture run, and the workflow was not reproduced here. Retained as a related-project introduction with capabilities unchecked.",
+      "metadata": ["Sealed December 17, 2026 snapshot: 8 likes, 251 views, 1 repost and 6 replies; engagement and the twenty-second claim are not performance tests."],
+      "source_labels": ["Author introduces REA-website and design grounding for agents, December 17, 2026 at 07:11:59 Beijing time"]
+    }
+  },
+  {
+    "id": "notino-checkpoint-ai-dotnet-binary-workshop-demo",
+    "title": "Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "analysis-test",
+    "summary": "同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。",
+    "description": "2026年12月17日07:29:48及07:29:49（北京时间），同串第2／4与4／4帖以第一人称回顾代表Check Point／CPR为Notino开展的培训。课程从Native PE与.NET PE内部结构和Sunburst后门开始，再介绍防御用途的Claude Opus、OpenAI和本地LLM，配合MCP、IDA、dnSpy、ILSpy、JEB、Burp及内部CPR工具。具体背景是让开发、基础设施、安全和数据团队理解：只有编译二进制时，外部人员仍能看到应用的什么。\n\n结尾报告现场逆向演示无源码提取逻辑、移除混淆，并分享应用加固方法。两帖共同确立AI课程与二进制演示背景，但没有说明每个模型在演示中的分工；Sunburst是课程主题，不据此认定它就是现场样本或已由AI破解。没有样本名称、文件、工具记录、模型输出、去混淆前后对比或量化效果，也未取得照片回顾短链内容。保留为培训／分析演示报告，署名未核，未运行样本或独立复现，不宣称通用自动去混淆能力。",
+    "sources": [
+      {"label": "培训串2／4：PE、Sunburst与AI工具链，2026-12-17 07:29:48北京时间", "url": "https://x.com/i/status/2133343868615614519"},
+      {"label": "培训串4／4：Notino现场逻辑提取与去混淆演示，2026-12-17 07:29:49北京时间", "url": "https://x.com/i/status/2133343873803887069"}
+    ],
+    "snapshot_date": "2026-12-17",
+    "metadata": [],
+    "en": {
+      "title": "A Notino reversing workshop: a Check Point presenter describes an AI toolchain and live deobfuscation demo",
+      "summary": "One thread covers native/.NET PE, Sunburst and Claude/OpenAI/local-LLM tooling, then reports extracting logic from a source-free binary and deobfuscating it. The sample is unnamed.",
+      "description": "At 07:29:48 and 07:29:49 Beijing time on December 17, 2026, posts 2/4 and 4/4 in one thread give a first-person recap of training delivered to Notino while representing Check Point/CPR. It starts with native PE and .NET PE internals and the Sunburst backdoor, then covers Claude Opus, OpenAI and local LLMs for defense alongside MCP, IDA, dnSpy, ILSpy, JEB, Burp and internal CPR tools. The concrete context is helping development, infrastructure, security and data teams understand what outsiders can see when they possess only an app's compiled binary.\n\nThe closing post reports a live reversing demo extracting logic without source, removing obfuscation and sharing application-hardening methods. Together the posts establish an AI-training and binary-demo context, but do not specify each model's role in the demo. Sunburst is a course topic, not established as the live sample or as AI-cracked. No sample name, files, tool traces, model output, before/after comparison or quantitative effects are supplied, and the linked photo recap was not obtained. Retained as a training/analysis-demo report with poster identity unchecked. No sample was run or independently reproduced and no general automatic-deobfuscation capability is claimed.",
+      "metadata": [],
+      "source_labels": ["Workshop thread 2/4: PE, Sunburst and AI tooling, December 17, 2026 at 07:29:48 Beijing time", "Workshop thread 4/4: Notino live logic extraction and deobfuscation demo, December 17, 2026 at 07:29:49 Beijing time"]
+    }
+  },
+  {
     "id":"totalis-claude-polymarket-fair-price-bot-rebuild-idea","title":"Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑","category":"algorithms","rea":"other-ai","status":"unverified",
     "summary":"作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。",
     "description":"2026年12月17日01:42:20（北京时间），helicerat（@helicerat0x）发布完整Claude Code提示，要求把其称从Polymarket机器人逆向观察到的币价合约策略迁往Hyperliquid上的Totalis：估计概率、低于估值时买入、持有到结算而不卖出。这是黑盒行为重建，不是恢复私有源码；xreach核对署名全文。\n\n方案用Python 3.11+组织fairbot，先核官方数据，以波动率公式与历史区间频率交叉估值，偏差超过10个百分点就跳过；要求不使用未来信息、计手续费、保留亏损和校准表。回放过去10天后每60秒扫描模拟盘、单题10美元，200笔结算且扣费为正才考虑人工开实盘。这些是提示的验收要求，非已执行结果。作者自报简化版242笔+5.8%，但五笔贡献全部利润，自己也标not proven。没有仓库、交易记录、观察对象地址、日志或已迁移证据。帖子有注册奖励推广；本合集未访问账户、交易链接或Key，未发单或执行提示，不把收益当持续盈利建议。与其既有Polymarket月度BTC期权skill不同，REA未说明。",

@@ -2,6 +2,7 @@
 
 [Editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [中文](../hardware.md)
 
+- [Legacy Trident GPU drivers: an author reports rebuilding from public APIs down to register bits with REA](../../cases/en/trident-3dimage-blade3d-rea-driver-source-iterations.md) — A poster reports REA decompilation of 3DImage and Blade3D drivers, requiring dozens of iterations to turn Ghidra output into readable source, not a few prompts. **[REA · In progress]**
 - [AI in a Santa animatronic: AnimeDayTrader proposes REA research into its configurable app](../../cases/en/santa-animatronic-rea-ai-integration-idea.md) — The author sees a half-price Home Depot Santa and plans to study its configurable app and add AI. Model, protocol and implementation are absent. **[REA · Needs verification]**
 - [Neon patches a keyboard dropping inputs: Sxlvia's report after exhausting non-firmware settings](../../cases/en/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — In a model comparison, the author says Neon patched a keyboard dropping inputs. Device, patch and repair-rate evidence are absent. **[Other AI-assisted work · Needs verification]**
 - [CLICKDOPAMINE's car ECU: reported AI reversing toward a turbo conversion](../../cases/en/clickdopamine-ai-car-ecu-turbocharging-project.md) — The author says an AI project is investigating their own car's ECU for turbocharging. Vehicle, controller, model and calibration tests are absent; completed tuning is not established. **[Other AI-assisted work · In progress]**

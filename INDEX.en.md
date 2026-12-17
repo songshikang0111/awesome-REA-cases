@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4012 entries**, organized by use case, without a Top-N or popularity threshold.
+**4017 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (737)
-- [Hardware and interoperability](categories/en/hardware.md) (1016)
-- [Applications and clients](categories/en/apps.md) (1591)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (668)
+- [Hardware and interoperability](categories/en/hardware.md) (1017)
+- [Applications and clients](categories/en/apps.md) (1594)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (669)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -768,6 +768,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Legacy Trident GPU drivers: an author reports rebuilding from public APIs down to register bits with REA](cases/en/trident-3dimage-blade3d-rea-driver-source-iterations.md) — A poster reports REA decompilation of 3DImage and Blade3D drivers, requiring dozens of iterations to turn Ghidra output into readable source, not a few prompts. **[REA · In progress]**
 - [AI in a Santa animatronic: AnimeDayTrader proposes REA research into its configurable app](cases/en/santa-animatronic-rea-ai-integration-idea.md) — The author sees a half-price Home Depot Santa and plans to study its configurable app and add AI. Model, protocol and implementation are absent. **[REA · Needs verification]**
 - [Neon patches a keyboard dropping inputs: Sxlvia's report after exhausting non-firmware settings](cases/en/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — In a model comparison, the author says Neon patched a keyboard dropping inputs. Device, patch and repair-rate evidence are absent. **[Other AI-assisted work · Needs verification]**
 - [CLICKDOPAMINE's car ECU: reported AI reversing toward a turbo conversion](cases/en/clickdopamine-ai-car-ecu-turbocharging-project.md) — The author says an AI project is investigating their own car's ECU for turbocharging. Vehicle, controller, model and calibration tests are absent; completed tuning is not established. **[Other AI-assisted work · In progress]**
@@ -1787,6 +1788,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [Decompile and observe WhatsApp: a reader proposes an AI-assisted behavior audit](cases/en/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — A reply suggests ChatGPT, Claude or Gemini for decompiling and observing WhatsApp to check its claims. This is an audit idea without implementation or findings. **[Other AI-assisted work · Needs verification]**
+- [REA-website: capture real browser-loaded frontend files to ground coding agents in a design](cases/en/rea-website-playwright-real-frontend-agent-grounding.md) — The author describes Playwright page execution and request capture for JS, fonts and runtime assets, not AI regeneration, supplying agents with real HTML/CSS design references. **[REA use unconfirmed · Related project]**
+- [A Notino reversing workshop: a Check Point presenter describes an AI toolchain and live deobfuscation demo](cases/en/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — One thread covers native/.NET PE, Sunburst and Claude/OpenAI/local-LLM tooling, then reports extracting logic from a source-free binary and deobfuscating it. The sample is unnamed. **[Other AI-assisted work · Analysis test]**
 - [Mandiant standalone-program reconstruction: an unverified report of Titanium's 99.05% byte match](cases/en/titanium-mandiant-standalone-program-byte-rebuild-report.md) — A post claims nearly 99.05% byte-for-byte program reconstruction versus under 1% for a prior model. This is not SRE-Bench's 99.2%; original comparisons are absent. **[Other AI-assisted work · Needs verification]**
 - [Protocol drift in a Telegram acquisition client: a claimed AI feedback-to-hot-update loop](cases/en/telegram-client-ai-protocol-drift-hot-update-report.md) — A vendor describes Coding Agents comparing protocol changes, generating patches and regression-testing hot updates. Three updates daily and ten-minute adaptation lack independent records. **[Other AI-assisted work · Needs verification]**
 - [Archive's 34-line Astra/REA rules: read-only app-feature tracing with guesses separate](cases/en/archive-astra-rea-34-line-feature-trace-workflow.md) — A post and complete AGENTS text propose scoped reads, video/call-chain alignment, file:line or symbol evidence and GUESSES. No target or controlled comparison proves reliability. **[REA · Related project]**
@@ -3381,6 +3385,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [ML-KEM machine-code acceptance: a post says Amazon used Opus 5.5 to verify eleven binaries](cases/en/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — A retelling claims Claude Opus 5.5 proved functional correctness of eleven GCC/Clang ML-KEM binaries, the slowest taking three days. Proofs and the original article were not obtained. **[Other AI-assisted work · Needs verification]**
 - [A Totalis fair-price bot: helicerat asks Claude to rebuild Polymarket buy-and-hold behavior](cases/en/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — A prompt transfers observed coin-price contract logic to Totalis. The reported +5.8% over 242 trades came entirely from five trades; the author calls it unproven. **[Other AI-assisted work · Needs verification]**
 - [Reference clips to output folders: a reported AI video-style workflow with rea-video](cases/en/ai-video-style-clone-rea-reference-raw-output-workflow.md) — A poster lists architecture, motion, editing and style-cloning tools plus /reference, /raw and /output, without a named reference or output comparison. **[Other AI-assisted work · In progress]**
 - [Inferring control directions from locomotion: Burny describes RL hidden-activation steering vectors](cases/en/burny-rl-locomotion-activation-steering-vectors.md) — Unsteered rollouts supply contrasting activation means, with added vectors altering sideways velocity. Policy, code and quantitative validation are absent. **[Other AI-assisted work · Analysis test]**

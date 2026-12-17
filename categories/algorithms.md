@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制](../cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](../cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**
 - [参考片到输出目录：作者自述用rea-video等学习AI视频风格重建](../cases/ai-video-style-clone-rea-reference-raw-output-workflow.md) — 作者列架构、动效、剪辑与风格克隆工具及/reference、/raw、/output目录，没有具名参考片或输出对比。 **[其他 AI 逆向 · 进行中]**
 - [从运动经验反推控制方向：Burny介绍RL隐藏激活steering vectors](../cases/burny-rl-locomotion-activation-steering-vectors.md) — 收集无干预rollout、提取对比激活均值并加向量改变侧向速度；没有策略、代码或量化验证。 **[其他 AI 逆向 · 分析测试]**

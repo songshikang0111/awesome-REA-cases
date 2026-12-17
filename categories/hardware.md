@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Trident旧显卡驱动：作者称用REA从公开API逐层重建到寄存器位操作](../cases/trident-3dimage-blade3d-rea-driver-source-iterations.md) — 作者报告用REA反编译3DImage与Blade3D驱动，将Ghidra输出整理为可读源码需要数十轮迭代，而非几个提示。 **[REA · 进行中]**
 - [圣诞老人机械装置接AI：AnimeDayTrader准备以REA研究可配置App](../cases/santa-animatronic-rea-ai-integration-idea.md) — 作者看到Home Depot半价的圣诞装置，计划研究可配置App后接AI；没有型号、协议或已实施证据。 **[REA · 待验证]**
 - [Neon修补漏输入键盘：Sxlvia穷尽非固件设置后的自述](../cases/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — 作者在模型比较中称Neon修补了会丢输入的键盘固件，没有型号、补丁或修复率证据。 **[其他 AI 逆向 · 待验证]**
 - [CLICKDOPAMINE的汽车ECU：为涡轮改装正在做AI逆向的自述](../cases/clickdopamine-ai-car-ecu-turbocharging-project.md) — 作者称正在研究自有汽车ECU以支持涡轮改装；没有车型、控制器、模型或标定验证，不认定已完成调校。 **[其他 AI 逆向 · 进行中]**

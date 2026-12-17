@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4012 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4017 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（737）
-- [硬件与设备互通](categories/hardware.md)（1016）
-- [应用与客户端](categories/apps.md)（1591）
-- [算法与功能重建](categories/algorithms.md)（668）
+- [硬件与设备互通](categories/hardware.md)（1017）
+- [应用与客户端](categories/apps.md)（1594）
+- [算法与功能重建](categories/algorithms.md)（669）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -766,6 +766,7 @@
 
 ### 硬件与设备互通
 
+- [Trident旧显卡驱动：作者称用REA从公开API逐层重建到寄存器位操作](cases/trident-3dimage-blade3d-rea-driver-source-iterations.md) — 作者报告用REA反编译3DImage与Blade3D驱动，将Ghidra输出整理为可读源码需要数十轮迭代，而非几个提示。 **[REA · 进行中]**
 - [圣诞老人机械装置接AI：AnimeDayTrader准备以REA研究可配置App](cases/santa-animatronic-rea-ai-integration-idea.md) — 作者看到Home Depot半价的圣诞装置，计划研究可配置App后接AI；没有型号、协议或已实施证据。 **[REA · 待验证]**
 - [Neon修补漏输入键盘：Sxlvia穷尽非固件设置后的自述](cases/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — 作者在模型比较中称Neon修补了会丢输入的键盘固件，没有型号、补丁或修复率证据。 **[其他 AI 逆向 · 待验证]**
 - [CLICKDOPAMINE的汽车ECU：为涡轮改装正在做AI逆向的自述](cases/clickdopamine-ai-car-ecu-turbocharging-project.md) — 作者称正在研究自有汽车ECU以支持涡轮改装；没有车型、控制器、模型或标定验证，不认定已完成调校。 **[其他 AI 逆向 · 进行中]**
@@ -1785,6 +1786,9 @@
 
 ### 应用与客户端
 
+- [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
+- [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
+- [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
 - [Mandiant独立程序重建：Titanium的99.05%字节一致未核转述](cases/titanium-mandiant-standalone-program-byte-rebuild-report.md) — 帖子称Titanium按字节重建一个独立程序近99.05%，旧模型不足1%；不是SRE-Bench的99.2%，没有原始比对记录。 **[其他 AI 逆向 · 待验证]**
 - [Telegram获客客户端协议漂移：作者称AI从异常反馈到热更新闭环](cases/telegram-client-ai-protocol-drift-hot-update-report.md) — 作者宣传Coding Agent比对平台协议变化、生成补丁并回归热分发；一天三更与十分钟适配均无独立记录。 **[其他 AI 逆向 · 待验证]**
 - [Archive的34行Astra／REA规则：只读追踪App功能并隔离猜测](cases/archive-astra-rea-34-line-feature-trace-workflow.md) — 主帖与完整AGENTS文本提出局部读取、视频对齐调用链、file:line或符号证据及GUESSES；没有目标或对照，不证明自动可靠。 **[REA · 相关项目]**
@@ -3379,6 +3383,7 @@
 
 ### 算法与功能重建
 
+- [ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制](cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**
 - [参考片到输出目录：作者自述用rea-video等学习AI视频风格重建](cases/ai-video-style-clone-rea-reference-raw-output-workflow.md) — 作者列架构、动效、剪辑与风格克隆工具及/reference、/raw、/output目录，没有具名参考片或输出对比。 **[其他 AI 逆向 · 进行中]**
 - [从运动经验反推控制方向：Burny介绍RL隐藏激活steering vectors](cases/burny-rl-locomotion-activation-steering-vectors.md) — 收集无干预rollout、提取对比激活均值并加向量改变侧向速度；没有策略、代码或量化验证。 **[其他 AI 逆向 · 分析测试]**
