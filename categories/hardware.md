@@ -7,7 +7,7 @@
 - [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](../cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**
 - [旧主板上的双V100：don lee想用REA研究TP2不能运行的原因](../cases/donlee-v100-old-motherboard-rea-tp2-idea.md) — don lee将两张32GB V100装进2017年旧机，称旧CPU／主板使TP2无法工作，打算用REA研究或换硬件；尚无诊断与修复结果。 **[REA · 待验证]**
 - [Echo内核研究：Ryan Weddle让Gemini Neon自己做硬件测试](../cases/ryan-weddle-gemini-neon-echo-kernel-hardware-tests.md) — Ryan称给Gemini Neon接上Wi-Fi、蓝牙、扬声器、麦克风与摄像头，让Agent为Echo的Linux内核逆向自行测试；没有报告驱动或内核已完成。 **[其他 AI 逆向 · 进行中]**
-- [Phob式GameCube手柄：Claude比较提取固件，解释按键重映射缺失](../cases/obzdn-phob-controller-claude-firmware-version-remap.md) — o_b_z_d_n称用Claude协助提取并比较新购手柄固件，识别为0.29，建议刷到0.31并校准以重映射按键；未给实际升级后的测试。 **[其他 AI 逆向 · 待验证]**
+- [Phob式GameCube手柄：Claude比较提取固件，解释按键重映射缺失](../cases/obzdn-phob-controller-claude-firmware-version-remap.md) — o_b_z_d_n称Claude比较提取固件并识别0.29；12月18日回复明确称已升级到0.31，但未给重映射测试或主板来源鉴定。 **[其他 AI 逆向 · 待验证]**
 - [Trident旧显卡驱动：作者称用REA从公开API逐层重建到寄存器位操作](../cases/trident-3dimage-blade3d-rea-driver-source-iterations.md) — 作者报告用REA反编译3DImage与Blade3D驱动，将Ghidra输出整理为可读源码需要数十轮迭代，而非几个提示。 **[REA · 进行中]**
 - [圣诞老人机械装置接AI：AnimeDayTrader准备以REA研究可配置App](../cases/santa-animatronic-rea-ai-integration-idea.md) — 作者看到Home Depot半价的圣诞装置，计划研究可配置App后接AI；没有型号、协议或已实施证据。 **[REA · 待验证]**
 - [Neon修补漏输入键盘：Sxlvia穷尽非固件设置后的自述](../cases/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — 作者在模型比较中称Neon修补了会丢输入的键盘固件，没有型号、补丁或修复率证据。 **[其他 AI 逆向 · 待验证]**

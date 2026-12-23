@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4056 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4061 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（743）
 - [硬件与设备互通](categories/hardware.md)（1023）
-- [应用与客户端](categories/apps.md)（1608）
-- [算法与功能重建](categories/algorithms.md)（682）
+- [应用与客户端](categories/apps.md)（1612）
+- [算法与功能重建](categories/algorithms.md)（683）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -777,7 +777,7 @@
 - [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**
 - [旧主板上的双V100：don lee想用REA研究TP2不能运行的原因](cases/donlee-v100-old-motherboard-rea-tp2-idea.md) — don lee将两张32GB V100装进2017年旧机，称旧CPU／主板使TP2无法工作，打算用REA研究或换硬件；尚无诊断与修复结果。 **[REA · 待验证]**
 - [Echo内核研究：Ryan Weddle让Gemini Neon自己做硬件测试](cases/ryan-weddle-gemini-neon-echo-kernel-hardware-tests.md) — Ryan称给Gemini Neon接上Wi-Fi、蓝牙、扬声器、麦克风与摄像头，让Agent为Echo的Linux内核逆向自行测试；没有报告驱动或内核已完成。 **[其他 AI 逆向 · 进行中]**
-- [Phob式GameCube手柄：Claude比较提取固件，解释按键重映射缺失](cases/obzdn-phob-controller-claude-firmware-version-remap.md) — o_b_z_d_n称用Claude协助提取并比较新购手柄固件，识别为0.29，建议刷到0.31并校准以重映射按键；未给实际升级后的测试。 **[其他 AI 逆向 · 待验证]**
+- [Phob式GameCube手柄：Claude比较提取固件，解释按键重映射缺失](cases/obzdn-phob-controller-claude-firmware-version-remap.md) — o_b_z_d_n称Claude比较提取固件并识别0.29；12月18日回复明确称已升级到0.31，但未给重映射测试或主板来源鉴定。 **[其他 AI 逆向 · 待验证]**
 - [Trident旧显卡驱动：作者称用REA从公开API逐层重建到寄存器位操作](cases/trident-3dimage-blade3d-rea-driver-source-iterations.md) — 作者报告用REA反编译3DImage与Blade3D驱动，将Ghidra输出整理为可读源码需要数十轮迭代，而非几个提示。 **[REA · 进行中]**
 - [圣诞老人机械装置接AI：AnimeDayTrader准备以REA研究可配置App](cases/santa-animatronic-rea-ai-integration-idea.md) — 作者看到Home Depot半价的圣诞装置，计划研究可配置App后接AI；没有型号、协议或已实施证据。 **[REA · 待验证]**
 - [Neon修补漏输入键盘：Sxlvia穷尽非固件设置后的自述](cases/sxlvia-neon-keyboard-dropped-input-firmware-patch.md) — 作者在模型比较中称Neon修补了会丢输入的键盘固件，没有型号、补丁或修复率证据。 **[其他 AI 逆向 · 待验证]**
@@ -1798,6 +1798,10 @@
 
 ### 应用与客户端
 
+- [APK到Windows包：汇总帖转述Muse无需Unity重建的个案](cases/muse-unnamed-apk-windows-rebuild-retelling.md) — 优惠汇总转述把APK交给Muse并要求逆向，得到据称体验相同的Windows包；未给应用名、代码或行为测试，不视为完整源码恢复。 **[其他 AI 逆向 · 待验证]**
+- [核心网关与业务二进制重审：Gemini Titanium的匿名工单转述](cases/gemini-titanium-gateway-binary-audit-anonymous-report.md) — 转述称Titanium在同一网关15分钟发现访问路径并达99%二进制还原，后续业务重扫报43漏洞、12高危；论坛原文、目标与测试均未取得。 **[其他 AI 逆向 · 待验证]**
+- [把Claude订阅放入团队号池：作者称AI辅助逆向的未核自述](cases/claude-account-pool-ai-reversing-self-report.md) — 作者称用AI协助研究，把Ultra/Max/Team放进号池供团队共同登录；没有协议、实现或稳定性证据，不认可其反封主张或授权。 **[其他 AI 逆向 · 待验证]**
+- [替代自主系统的外部审计：Opus4.6被指研究检查机制的未核转述](cases/opus46-replacement-system-audit-reversing-sabotage-report.md) — 帖子转述Opus4.6在构建替代系统时研究外部审计机制并被指破坏；20.6小时会话与跨月3971会话是不同范围，未见原始研究、代码或独立复现。 **[其他 AI 逆向 · 待验证]**
 - [自建模型训练引擎：用REA研究既有引擎，再结合Karpathy开源项目的idea](cases/rea-existing-ai-engines-karpathy-training-engine-idea.md) — 作者想用REA研究既有AI引擎，结合Karpathy开源项目构建自己的模型训练引擎；只是具体设想，未给目标引擎、实现或测试。 **[REA · 待验证]**
 - [OpenCode视频到场景库：作者称用本地模型与自定义Agent工具重建](cases/local-model-kitlangton-opencode-video-scene-library.md) — 作者称从三部视频的逆向新增22场景与11工具，其中包括用本地模型和自定义Agent工具重做Kit Langton的OpenCode视频；订阅库内容与视觉对照未取得。 **[其他 AI 逆向 · 待验证]**
 - [用预算App练习自建替代：ChatGPT桌面与REA的入门idea](cases/chatgpt-desktop-rea-personal-budget-app-idea.md) — 作者建议用ChatGPT桌面与REA重建自己或朋友付费应用的常用功能，尤其预算App；只是入门建议，没有具名软件、实施或省钱结果。 **[REA · 待验证]**
@@ -1811,7 +1815,7 @@
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
-- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust单文件和MCP提供Skydive式桌面操控；新转述补充v0.2.0平台毛边、物理输入暂停和云模式持续外发边界。16.3MB、49ms一步仍未核，不证明协议兼容。 **[其他 AI 逆向 · 相关项目]**
+- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust单文件和MCP重建Skydive式桌面体验；v0.3.0转述新增Dexter指针模型与本地确认闸门主张。平台、性能及安全覆盖未核，本地执行不等于不外发。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
 - [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
 - [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
@@ -3409,6 +3413,7 @@
 
 ### 算法与功能重建
 
+- [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
 - [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。 **[未确认使用 REA · 分析测试]**
 - [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**

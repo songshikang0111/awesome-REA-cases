@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](../cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](../cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
 - [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](../cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。 **[未确认使用 REA · 分析测试]**
 - [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](../cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**

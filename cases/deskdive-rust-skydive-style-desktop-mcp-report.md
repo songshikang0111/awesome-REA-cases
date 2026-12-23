@@ -1,7 +1,7 @@
 # DeskDive：Rust单文件重建Skydive式桌面操控的介绍
 
 分类：应用与客户端 · 其他 AI 逆向
-记录日期：2026-12-17
+记录日期：2026-12-18
 阶段：相关项目
 
 2026年12月17日10:49:47（北京时间），CARV1N（@BonoDJblack）介绍DeskDive，定位为Rust实现的Skydive式开源桌面控制替代项目。它宣称不用Electron、单二进制16.3MB，可接DeepSeek、Gemini Live或本地Ollama，也能作为MCP供Claude Code／Codex观察真实浏览器和操作桌面。按重建既有桌面Agent体验的相关项目保留，不声称已经反编译Skydive或兼容其私有协议。
@@ -12,10 +12,12 @@
 
 12月17日封存快照：0赞、39浏览、0转发、0回复；1264仓库星为帖内快照，不是本合集补查。
 17:32候选封存0赞、89浏览、0转发、4回复；1447星与精确毫秒数是转述，不覆盖早期快照或证明真实任务性能。
+12月18日08:30转述v0.3.0：约17MB，Windows x64、macOS两种芯片、Linux x86_64/ARM64，Rust 1.89+；称1080p截图5.74ms、点击及急停10.74ms、控制环49ms，RTX4090上Dexter-1-0.8B指针模型每步不足25ms。宣称破坏性操作冻结在Reviewing、必须本地Confirm且MCP或合成输入不能绕过；双击Escape或HUD Stop释放按键，物理输入暂停。均未审源码或实测，不能视作防绕过证明或端到端延迟。该帖称本地Ollama加Whisper不外发、云模式发去悬浮层的截图及文字，但未解释与此前Gemini Live音频持续外发的模式区别，不将新文案当隐私边界已缩小。三天2168星为转述；候选0赞、40浏览、0转发、2回复。
 
 ## 来源
 
 - [CARV1N介绍DeskDive Rust／MCP桌面替代项目，2026-12-17 10:49:47北京时间](https://x.com/i/status/2133394195314553249)
 - [DeskDive v0.2.0平台、暂停与云数据边界转述，2026-12-17 17:32:11北京时间](https://x.com/i/status/2133495463156539403)
+- [v0.3.0、确认闸门与Dexter指针模型转述，2026-12-18 08:30:00北京时间](https://x.com/i/status/2133721406382940224)
 
 [English](en/deskdive-rust-skydive-style-desktop-mcp-report.md) | [返回目录](../README.zh-CN.md)
