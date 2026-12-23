@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](../cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**
+- [从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照](../cases/gemini-banana3-fresh-chat-image-prompt-comparison.md) — 作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。 **[其他 AI 逆向 · 分析测试]**
+- [把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写](../cases/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — 回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。 **[未确认使用 REA · 待验证]**
 - [heimdall-rs接Agent：从未验证合约字节码到伪代码，再用执行轨迹互查](../cases/heimdall-rs-llm-bytecode-trace-crosscheck-workflow.md) — 安全工具介绍建议把heimdall-rs的EVM反编译和trace交Claude Code／Codex，称支持可选LLM后处理；没有实际合约或测试，不把伪代码当原源码。 **[其他 AI 逆向 · 相关项目]**
 - [Wasm反编译对照：先让Claude改工具，再给模型测试反馈](../cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md) — Massidda等报告Claude辅助的静态阶段将测试通过率从13.8%升至88.1%；单轮LLM降至84.7%，测试反馈升至97.1%，不是原源码或全程序等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [拆解Pleiades发现候选生物标记：Goodfire从模型特征回到小队列验证](../cases/goodfire-prima-mente-epigenetic-model-biomarker-report.md) — Goodfire研究Prima Mente的Pleiades，用探针与SAE定位cfDNA长度特征；项目报告在25人独立队列上代理模型AUROC 0.78、混合特征0.84，非临床验证。 **[其他 AI 逆向 · 分析测试]**
@@ -10,7 +13,7 @@
 - [同一打码图的模型对照：用户称Gemini Neon可以、6.2 sol不行](../cases/gemini-neon-sol-mosaic-personal-comparison.md) — 用户报告在同一马赛克图片上Gemini Neon恢复有效、6.2 sol无效；没有输入、期望答案、输出或评分，不能推导模型普遍优劣。 **[其他 AI 逆向 · 待验证]**
 - [先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化](../cases/hiwise-rea-video-ai-video-replica-dog-localization.md) — 作者介绍Muse先以rea-video拆镜、再用ai-video-replica保持形象逐镜生成，给出吉娃娃换法斗与本地化示例；视频未作对照，不保证任意片都能复刻。 **[其他 AI 逆向 · 待验证]**
 - [OpenSSL客户端Wasm验收：转述Axiom以AI与Lean证明TLS1.3参考实现等价](../cases/axiom-openssl41-tls13-wasm-lean-equivalence-report.md) — ice转述Axiom将OpenSSL4.1.0客户端编译成Wasm，与约1.4万行Lean参考实现作等价证明；1100万行证明和三周均未核，不涵盖原生二进制或侧信道。 **[其他 AI 逆向 · 待验证]**
-- [ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制](../cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。 **[其他 AI 逆向 · 待验证]**
+- [后量子库机器码验收：转述Amazon以Opus5.5验证11个二进制并优化](../cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 新转述将范围扩至mlkem-native／mldsa-native，称11个二进制逐个验收最多三天、机器码优化后快1.2—1.6倍；库与规格的对应不清，未取得证明或基准。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](../cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**
 - [参考片到输出目录：作者自述用rea-video等学习AI视频风格重建](../cases/ai-video-style-clone-rea-reference-raw-output-workflow.md) — 作者列架构、动效、剪辑与风格克隆工具及/reference、/raw、/output目录，没有具名参考片或输出对比。 **[其他 AI 逆向 · 进行中]**
 - [从运动经验反推控制方向：Burny介绍RL隐藏激活steering vectors](../cases/burny-rl-locomotion-activation-steering-vectors.md) — 收集无干预rollout、提取对比激活均值并加向量改变侧向速度；没有策略、代码或量化验证。 **[其他 AI 逆向 · 分析测试]**

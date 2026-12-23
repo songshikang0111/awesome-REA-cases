@@ -1,5 +1,170 @@
 [
   {
+    "id": "rea-web-context-dev-agent-visual-behavior-rebuild",
+    "title": "REA-Web：先捕获公开网页，再让Agent对照画面与交互重建",
+    "category": "apps", "rea": "other-ai", "status": "related-project",
+    "summary": "REA-Web以Context.dev捕获网页，让Agent重建响应式界面、探测动效并逐块对照；后续固定文档明确不重建后端、账号或支付，未在此运行。",
+    "description": "2026年12月17日22:29:14（北京时间），候选发布Atharvsinh-codez/REA-Web，称把URL交给支持skills的Agent，经Context.dev捕获页面，再重建响应式网页、微动效和交互。具体目标是从可见页面研究设计与行为，而不是恢复服务器源码；名称带REA不证明调用morluto/rea工具，按other-ai相关项目收录。\n\n补读固定c34aeaa319d54a38890b4b67e3852bce2b35d211的README，原提交2026年12月19日15:46:38北京时间，晚于候选窗口，仅用作后续项目说明，不反推所有功能在12月17日已存在。文档描述桌面／移动全页截图、文字与图片捕获，浏览器探测载入、滚动、悬停及标签页等状态，再用design-to-code写真实页面，逐块比较截图、每视口至少两轮修正，最后比较交互并给准备度判断。默认推荐Next.js，也可选其他栈。项目提供一张自称真实运行的对照图；本合集未查看图像或重跑。\n\n文档要求支持skills的Agent、Node.js20+、浏览器与Context.dev API key；滚动捕获需付费计划，不把开源等同全部免费。单URL只对应一页，仅研究公开页面，不绕过登录、付费墙或机器人挑战。Canvas／WebGL／Lottie／视频和无ARIA控件存在探测盲点；推断应标注，商业字体采用获许可替代。不重建后端、真实表单服务、账号或支付，只能使用有权复用的品牌、文案与图片。探测器加载后阻止非GET和不提交表单是文档设计，不是本合集安全审计。未安装、提供凭据、捕获目标站或执行代码，通用网页还原效果未经独立验证。",
+    "sources": [
+      {"label": "REA-Web与Context.dev网页重建发布帖，2026-12-17 22:29:14北京时间", "url": "https://x.com/i/status/2133570219733901330"},
+      {"label": "补充固定README：原提交2026-12-19 15:46:38北京时间，晚于窗口，流程与限制", "url": "https://github.com/Atharvsinh-codez/REA-Web/blob/c34aeaa319d54a38890b4b67e3852bce2b35d211/README.md"},
+      {"label": "补充同一提交的日期记录，非窗口内候选或运行验证", "url": "https://github.com/Atharvsinh-codez/REA-Web/commit/c34aeaa319d54a38890b4b67e3852bce2b35d211"}
+    ],
+    "snapshot_date": "2026-12-17",
+    "metadata": ["候选封存71赞、3144浏览、4转发、22回复；这是传播快照，不是对照准确率。"],
+    "en": {
+      "title": "REA-Web: capture public pages, then have an agent compare and rebuild visuals and interactions",
+      "summary": "REA-Web uses Context.dev captures, agent-written responsive interfaces, motion probes and tiled comparisons. Later pinned docs exclude backends, accounts and payments. Nothing was run here.",
+      "description": "At 22:29:14 Beijing time on December 17, 2026, the candidate introduces Atharvsinh-codez/REA-Web: give a URL to a skills-capable agent, capture it through Context.dev and rebuild a responsive page with micro-animations and interactions. Its target is observable design and behavior, not server-source recovery. The REA name does not establish use of morluto/rea; this is retained as an other-AI related project.\n\nSupplementary reading pins the README to c34aeaa319d54a38890b4b67e3852bce2b35d211, originally committed December 19, 2026 at 15:46:38 Beijing time, after the candidate window. It supplies later project documentation, not proof that every feature existed on December 17. The docs describe desktop/mobile full-page screenshots, text and image capture, browser probes for load, scroll, hover and tab states, and design-to-code implementation of real pages. Screenshot tiles are compared and corrected at least twice per viewport, followed by interaction comparison and an honest readiness verdict. Next.js is recommended, but other stacks are possible. The project presents a comparison image described as a real run; the image was not inspected and the run was not repeated here.\n\nRequirements are a skills-capable agent, Node.js 20+, a browser and a Context.dev API key. Scrolling capture needs a paid plan; open source does not mean all usage is free. One URL represents one page, and only public pages are in scope, with no bypass of logins, paywalls or bot challenges. Canvas/WebGL/Lottie/video and controls without ARIA roles create probe blind spots; inferences should be labeled and commercial fonts replaced with licensed alternatives. Backends, real form services, accounts and payments are not reconstructed. Brands, copy and images require reuse rights. Blocking non-GET requests after page load and never submitting forms are documented probe designs, not a safety audit here. No installation, credentials, target capture or code execution occurred, and general reconstruction quality is not independently verified.",
+      "metadata": ["Sealed candidate: 71 likes, 3,144 views, 4 reposts, 22 replies. This is circulation, not comparison accuracy."],
+      "source_labels": ["REA-Web and Context.dev reconstruction announcement, December 17, 2026 at 22:29:14 Beijing time", "Supplementary pinned README, originally committed December 19, 2026 at 15:46:38 Beijing time, after the window: workflow and limits", "Supplementary date record for the same commit, not an in-window candidate or execution verification"]
+    }
+  },
+  {
+    "id": "oura-ring5-codex-claude-mac-companion",
+    "title": "Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究",
+    "category": "hardware", "rea": "REA", "status": "in-progress",
+    "summary": "作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。",
+    "description": "2026年12月17日20:49:21（北京时间），中文候选称在深圳GEO大会被AJ（@AAAAAAAJtoy）推荐Oura Ring 5，但发现没有官方Mac App，因此让Codex和Claude调研方案。作者报告约20分钟做出初稿，之后结合官方API与REA的蓝牙协议研究做成自己的App，加入个人需要的功能并持续完善。这里的具体用途是Mac与自有智能戒指互通，不是反推Oura健康评分，也不是既有Ring 4到Grok项目。\n\n20分钟仅为初稿自述，不包括后续协议工作、全部功能或验证。帖子没有App名称、源码、戒指固件、蓝牙字段、API权限、实际读数或测试记录，不能推断已完全离线、无官方服务依赖或兼容全部戒指。产品代数沿用作者说法，未独立核查；AJ是被提及的推荐者，不当作开发者。封存作者为空，补查原帖受X账号锁限制；未连接设备、访问个人健康数据、安装软件或运行模型，结果仅归因作者，保持进行中。",
+    "sources": [{"label": "Oura Ring 5的Codex／Claude与REA Mac App自述，2026-12-17 20:49:21北京时间", "url": "https://x.com/i/status/2133545080317419971"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存2赞、604浏览、0转发、5回复；20分钟是初稿时间，不是完整项目工时。"],
+    "en": {
+      "title": "An Oura Ring 5 Mac companion: Codex/Claude research, official APIs and REA Bluetooth work",
+      "summary": "An author reports asking Codex/Claude to investigate a missing Oura Ring 5 Mac app, making a draft in twenty minutes and later combining official APIs with REA Bluetooth research. Work continues; code and device comparisons are absent.",
+      "description": "At 20:49:21 Beijing time on December 17, 2026, a Chinese candidate says AJ (@AAAAAAAJtoy) recommended Oura Ring 5 at a Shenzhen GEO conference. Finding no official Mac app, the author asked Codex and Claude to investigate a solution. They report a draft in about twenty minutes, then combining official APIs with REA Bluetooth-protocol research to build a personal app, add desired features and continue improving it. The concrete purpose is Mac interoperability with an owned smart ring, not inference of Oura health scores or the existing Ring 4-to-Grok project.\n\nTwenty minutes describes the draft, not later protocol work, every feature or validation. No app name, code, ring firmware, Bluetooth fields, API permissions, readings or tests are supplied. Fully offline operation, independence from official services and compatibility with all rings are not inferred. The product generation is the author's designation, not independently checked; AJ is the recommender mentioned, not identified as the developer. Sealed attribution is empty and X account locking prevents supplementary retrieval. No device connection, private health-data access, installation or model execution occurred. Outcomes remain author-reported and in progress.",
+      "metadata": ["Sealed candidate: 2 likes, 604 views, 0 reposts, 5 replies. Twenty minutes is draft time, not total project effort."],
+      "source_labels": ["Author report of an Oura Ring 5 Mac app using Codex/Claude and REA, December 17, 2026 at 20:49:21 Beijing time"]
+    }
+  },
+  {
+    "id": "own-c-cpp-agent-binary-source-comparison-idea",
+    "title": "自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。",
+    "description": "2026年12月17日21:01:00（北京时间），英文候选的作者称自己有多年逆向经验，想用自有旧C/C++项目做一个受控实验：仅向自主AI Agent提供编译后的可执行文件，不给原始源码，让它重建应用行为、识别重要函数、解释数据结构并记录发现。再把报告与自己保留的原实现和实际运行行为比较。\n\n实验还计划改变编译优化设置、保留或去掉调试符号，重点观察模型准确恢复了多少、漏了什么，以及是否承认未知。这是具体的逆向质量评估idea，不是已完成的基准或证明模型没见过该软件。帖子未给项目名、程序、模型、工具、编译器、评分标准或输出，不能添加成功率和工时。封存作者为空；未运行任何可执行文件或Agent，REA未说明。",
+    "sources": [{"label": "用自有旧C/C++程序对照Agent逆向结论的实验提案，2026-12-17 21:01:00北京时间", "url": "https://x.com/i/status/2133548013549449501"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、41浏览、0转发、1回复；所有比较均为计划，尚未给数据。"],
+    "en": {
+      "title": "A blind test on owned C/C++ projects: give an agent binaries, then compare source and behavior",
+      "summary": "An experienced reverser proposes giving agents only compiled versions of personal C/C++ projects, then checking inferred behavior, functions and structures against source and execution across optimization/symbol settings. No results yet.",
+      "description": "At 21:01:00 Beijing time on December 17, 2026, an English candidate's author says they have years of reverse-engineering experience and want a controlled experiment using their old C/C++ projects. An autonomous AI agent would receive only a compiled executable, without original source, and reconstruct application behavior, identify important functions, explain data structures and document findings. Its conclusions would then be compared with the retained original implementation and actual runtime behavior.\n\nThe plan varies compiler optimization settings and the presence of debugging symbols, focusing on how accurately the agent reconstructs the program, what it misses and whether it recognizes uncertainty. This is a concrete evaluation idea, not a completed benchmark or proof the model has never seen the software. No project, executable, model, tools, compiler, scoring criteria or outputs are supplied, so success rates and working time are not added. Sealed attribution is empty. No executable or agent was run; REA use is unspecified.",
+      "metadata": ["Sealed candidate: 0 likes, 41 views, 0 reposts, 1 reply. All comparisons are planned, with no data yet."],
+      "source_labels": ["Proposal to compare agent conclusions against owned C/C++ programs, December 17, 2026 at 21:01:00 Beijing time"]
+    }
+  },
+  {
+    "id": "gemini-banana3-fresh-chat-image-prompt-comparison",
+    "title": "从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照",
+    "category": "algorithms", "rea": "other-ai", "status": "analysis-test",
+    "summary": "作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。",
+    "description": "2026年12月17日21:13:15（北京时间），中文候选发起文生图挑战：从图1研究提示词，不许垫图或图生图，必须另开对话生成以避免原图上下文干扰。作者称图2是Gemini反推提示词后在香蕉3新窗口生成，图3来自ChatGPT，多次尝试效果仍不理想。这是对一张具体参考图的可见内容／提示词重建试验，不是恢复模型内部参数或证明找回原始Prompt。\n\n候选附图链接，但本合集未观看三张图、取得提示词、模型精确版本、尝试次数或相似度评价。香蕉3沿用原文称呼，不自行展开供应商；作者的效果判断不是独立或公平预算评测，也不能推广为模型普遍排名。封存署名为空，未运行生成器或使用他人素材，REA未提及。",
+    "sources": [{"label": "Gemini反推提示词、香蕉3新窗口与ChatGPT图像对照自述，2026-12-17 21:13:15北京时间", "url": "https://x.com/i/status/2133551098048975021"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存7赞、432浏览、0转发、11回复；未据点赞或作者偏好认定还原准确率。"],
+    "en": {
+      "title": "Infer a prompt, then start a fresh chat: a Gemini/Banana 3 image reconstruction comparison",
+      "summary": "An author uses Gemini to infer a reference-image prompt, then Banana 3 in a fresh window, reporting unsatisfactory ChatGPT attempts. Reference-image conditioning is excluded; images and prompts were not independently inspected.",
+      "description": "At 21:13:15 Beijing time on December 17, 2026, a Chinese candidate proposes a text-to-image challenge: infer a prompt from image 1, use neither reference conditioning nor image-to-image, and generate in a new conversation to avoid carrying over the original. The author says image 2 was generated in a fresh Banana 3 window from Gemini's inferred prompt, while image 3 came from ChatGPT, with several unsatisfactory attempts. This is a concrete visible-content/prompt reconstruction test on one reference image, not recovery of model parameters or proof of finding the original prompt.\n\nThe candidate links images, but the three images, prompts, precise model versions, number of attempts and similarity criteria were not inspected here. Banana 3 preserves the author's designation without guessing a vendor. Their quality judgment is neither an independent nor equal-budget evaluation and cannot establish a general model ranking. Sealed attribution is empty. No generator was run or third-party assets used; REA is not mentioned.",
+      "metadata": ["Sealed candidate: 7 likes, 432 views, 0 reposts, 11 replies. Likes and author preference do not establish reconstruction accuracy."],
+      "source_labels": ["Author's Gemini prompt inference, fresh-window Banana 3 and ChatGPT image comparison, December 17, 2026 at 21:13:15 Beijing time"]
+    }
+  },
+  {
+    "id": "codex-protocol-mcp-claude-muse-shared-pc",
+    "title": "逆向Codex协议写MCP：让Claude Code与Muse访问同一台PC",
+    "category": "apps", "rea": "unknown", "status": "unverified",
+    "summary": "回复者自述研究Codex协议并写MCP插件，让Claude Code和Muse跨Agent访问同一PC；未给代码或调用验证，AI明确为互通客户端，不证明AI自主逆向。",
+    "description": "2026年12月17日22:00:49（北京时间），一位回复@enocxzlw的用户称自己直接写了MCP插件，逆向Codex协议，使其跨Agent运行，让Claude Code与Muse可以一起访问同一台PC。具体用途是给不同AI客户端复用电脑访问能力，按AI工具互通的相关逆向项目报告收录，不是泛称任何协议都能接入。\n\n帖子未说明所研究Codex组件、协议版本、操作系统、读写范围、并发规则、权限或会话隔离，也没有源码、请求记录、演示或测试。AI在原文中明确是插件使用方，不能声称它编写插件或自主完成逆向；REA未提，标unknown。封存作者为空，未访问PC、凭据或客户端，也未运行插件，互通结果仅为作者自述。",
+    "sources": [{"label": "Codex协议MCP插件连接Claude Code与Muse的回复自述，2026-12-17 22:00:49北京时间", "url": "https://x.com/i/status/2133563068244246932"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、31浏览、0转发、0回复；同一PC访问不等于已验证的安全共享或同时操作。"],
+    "en": {
+      "title": "A Codex-protocol MCP bridge for Claude Code and Muse to access the same PC",
+      "summary": "A reply claims a custom MCP plugin reverse-engineers a Codex protocol for cross-agent PC access by Claude Code and Muse. No code or calls are verified; AI is explicitly the client, not proven autonomous reverser.",
+      "description": "At 22:00:49 Beijing time on December 17, 2026, a user replying to @enocxzlw says they wrote an MCP plugin, reverse-engineered a Codex protocol and made it operate across agents, allowing Claude Code and Muse to access the same PC. Its concrete purpose is reusing computer-access capabilities across AI clients. Retained as a related AI-tool interoperability reversing report, not a claim to bridge any protocol.\n\nThe post does not identify the Codex component, protocol version, operating system, read/write scope, concurrency rules, permissions or session isolation. Code, request traces, demonstrations and tests are absent. AI is explicitly the plugin's consumer; neither AI authorship nor autonomous reverse engineering is inferred. REA is unmentioned and marked unknown. Sealed attribution is empty. No PC, credentials or client were accessed and no plugin was run. Interoperability remains an author claim.",
+      "metadata": ["Sealed candidate: 0 likes, 31 views, 0 reposts, 0 replies. Access to one PC is not verified safe sharing or concurrent operation."],
+      "source_labels": ["Reply reporting a Codex-protocol MCP bridge for Claude Code and Muse, December 17, 2026 at 22:00:49 Beijing time"]
+    }
+  },
+  {
+    "id": "quickbooks-desktop-ai-preservation-cloud-gap-idea",
+    "title": "保留QuickBooks桌面工作流：读者提出AI逆向填补云迁移缺口",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "作者希望AI逆向或重写QuickBooks桌面版，理由是其所称停止支持并推用户上云；只是一项具体替代idea，不确认全部桌面版本停售或已有实现。",
+    "description": "2026年12月17日22:16:01（北京时间），英文候选在AI逆向与软件重写讨论中，提出应有人针对QuickBooks的Desktop版本填补缺口。作者称它已经停止支持、正把所有人推向云端，因此想保留桌面会计软件用途。这里记录的是一位读者的具体保存／替代idea，不冒充既有Ledger Reborn实现，也不把其他作者的一周开发或财务信任评论归给此人。\n\n帖子没有国家、版本、支持公告、所需账务功能、文件格式、迁移方法、模型、代码或执行结果。停止支持与云迁移均只归因作者，不能由此认定所有QuickBooks桌面版本状态相同。没有证明可以安全处理真实账本、兼容税务规则或替代生产财务系统；封存作者为空，未访问账号、账本或运行模型，REA未说明。",
+    "sources": [{"label": "QuickBooks桌面版AI逆向／重写保存idea，2026-12-17 22:16:01北京时间", "url": "https://x.com/i/status/2133566890786332762"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、2浏览、0转发、0回复；没有项目实施或功能正确性证据。"],
+    "en": {
+      "title": "Preserving QuickBooks desktop workflows: an AI reversing idea for a perceived cloud-migration gap",
+      "summary": "A reader calls for AI reversing or rewriting of QuickBooks Desktop, citing claimed discontinued support and pressure to move to the cloud. It is an unimplemented alternative idea, not a finding about every desktop edition.",
+      "description": "At 22:16:01 Beijing time on December 17, 2026, an English candidate discussing AI-based reverse engineering and rewrites asks someone to target the desktop version of QuickBooks. The author says support has ended and users are being pushed to the cloud, motivating a replacement for desktop accounting use. This records one reader's concrete preservation/alternative idea, not the existing Ledger Reborn implementation or other authors' one-week development and financial-trust commentary.\n\nNo country, edition, support announcement, accounting feature list, file format, migration method, model, code or execution results are supplied. Discontinued support and cloud migration remain the author's claims, not findings about every QuickBooks desktop version. Safe handling of real books, tax-rule compatibility and production financial replacement are unestablished. Sealed attribution is empty. No account, books or model were accessed or run; REA use is unspecified.",
+      "metadata": ["Sealed candidate: 0 likes, 2 views, 0 reposts, 0 replies. No implementation or functional-correctness evidence is supplied."],
+      "source_labels": ["Idea for AI reverse engineering/rewriting to preserve QuickBooks Desktop, December 17, 2026 at 22:16:01 Beijing time"]
+    }
+  },
+  {
+    "id": "cosmetics-team-rea-product-detail-page-study",
+    "title": "化妆品设计团队研究商品详情页：GPT／Claude工作流中的REA分析",
+    "category": "apps", "rea": "unknown", "status": "unverified",
+    "summary": "韩文帖子称化妆品设计团队用REA方法分析别家详情页优势，并将工作扩展到产品规划、制作与网站；具体网页、分析工件和REA工具身份未给。",
+    "description": "2026年12月17日22:17:36（北京时间），韩文候选回顾一家化妆品公司设计团队的工作变化：五个月前主要开Adobe和Figma，如今屏幕多为终端、GPT App和Claude App，Slack中汇报以REA方法分析其他商品详情页的优势。其用途是学习参考页的设计与呈现，用于自家商品企划和内容制作，而非研究电商服务器。\n\n作者称成员以Project Designer身份，各负责4—5项产品，从规划、设计、量产到内容，并有人主动做网站、加动效。这是团队工作范围的自述，不是REA完成4—5次逆向或AI单独完成量产的计数。没有公司、参考页、报告、模型版本、调用记录或前后对照；REA可能只是方法称呼，不能确认使用morluto/rea，标unknown。封存署名为空，未读Slack截图或实际页面、运行工具；不能把团队变化全归因逆向或计算效率提升。",
+    "sources": [{"label": "化妆品团队用REA方法分析详情页的韩文工作流自述，2026-12-17 22:17:36北京时间", "url": "https://x.com/i/status/2133567289928884421"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、22浏览、0转发、0回复；五个月与每人4—5品项均为作者描述，不是效率测试。"],
+    "en": {
+      "title": "A cosmetics design team studies product-detail pages with REA in a GPT/Claude workflow",
+      "summary": "A Korean post describes a cosmetics team using REA methods to study competing product pages, alongside wider planning, production and website work. Reference pages, analysis artifacts and REA-tool identity are absent.",
+      "description": "At 22:17:36 Beijing time on December 17, 2026, a Korean candidate describes changes in a cosmetics company's design team. Five months earlier their screens mainly showed Adobe and Figma; now terminals, GPT App and Claude App predominate, with Slack reports describing REA-method analysis of strengths in other product-detail pages. The purpose is to learn reference-page design and presentation for their own product planning and content, not investigate commerce servers.\n\nThe author says members now work as Project Designers, each handling four or five products from planning and design through mass production and content, with some independently creating websites and adding motion effects. These are claims about team responsibilities, not four or five completed REA reversals or AI-only manufacturing. No company, reference page, report, model version, calls or before/after comparison is supplied. REA may denote a method rather than morluto/rea, so use is marked unknown. Sealed attribution is empty. Slack images and actual pages were not inspected and no tool was run. The team's changes are not wholly attributed to reversing, nor is a productivity gain calculated.",
+      "metadata": ["Sealed candidate: 0 likes, 22 views, 0 reposts, 0 replies. Five months and four or five products per person are author descriptions, not efficiency tests."],
+      "source_labels": ["Korean workflow report of a cosmetics team studying product pages with REA methods, December 17, 2026 at 22:17:36 Beijing time"]
+    }
+  },
+  {
+    "id": "claude-linux-rust-illustrator-curve-fitting-python-idea",
+    "title": "把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写",
+    "category": "algorithms", "rea": "unknown", "status": "unverified",
+    "summary": "回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。",
+    "description": "2026年12月17日22:18:08（北京时间），回复@GeringerAdam与@herbiehancuck的用户提出，想告诉Claude在Linux上取一个开源Rust版Illustrator重写，尝试REA其中的曲线拟合，再放入Python脚本。具体问题是把已有矢量绘图实现里的曲线处理能力用于自己的脚本，不是重建Adobe完整应用。\n\n这是尚未执行的算法研究／互通idea。帖子没有Rust项目名、源码链接、曲线类型、拟合误差、绑定方式、脚本或测试；不能猜成某个熟悉的开源绘图工具，也不推断已恢复Adobe专有算法。REA是动词式说法，实际工具调用未确认；封存作者为空，未下载或运行任何项目、模型，状态保持待验证。",
+    "sources": [{"label": "Claude研究Rust绘图实现的曲线拟合并用于Python的idea，2026-12-17 22:18:08北京时间", "url": "https://x.com/i/status/2133567424410890498"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、12浏览、0转发、0回复；没有拟合质量或互通验证。"],
+    "en": {
+      "title": "Bring curve fitting to Python: a Claude idea for a Rust Illustrator rewrite on Linux",
+      "summary": "A reply proposes having Claude study curve fitting in an open-source Rust Illustrator rewrite on Linux and bring it into Python scripts. The project, algorithms and execution results are unspecified.",
+      "description": "At 22:18:08 Beijing time on December 17, 2026, a user replying to @GeringerAdam and @herbiehancuck says they want to ask Claude on Linux to take an open-source Rust rewrite of Illustrator, try to REA some curve fitting and add it to Python scripts. The concrete purpose is reusing curve-processing capabilities from an existing vector-drawing implementation in personal scripts, not rebuilding all of Adobe's application.\n\nThis is an unexecuted algorithm-study/interoperability idea. No Rust project, source link, curve type, fitting error, binding approach, script or tests are supplied. No familiar open-source drawing tool is guessed, and recovery of Adobe's proprietary algorithm is not inferred. REA is used as a verb and actual tool use is unconfirmed. Sealed attribution is empty. No project was downloaded or run and no model executed; the idea remains unverified.",
+      "metadata": ["Sealed candidate: 0 likes, 12 views, 0 reposts, 0 replies. No fitting-quality or interoperability validation is supplied."],
+      "source_labels": ["Idea for Claude to study curve fitting in a Rust drawing implementation for Python, December 17, 2026 at 22:18:08 Beijing time"]
+    }
+  },
+  {
+    "id": "adrianpunk115-website-deepseek-rea-report",
+    "title": "AdrianPunk115网页设计重建：作者称使用DeepSeek与REA",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "作者称用DeepSeek与REA完全逆向AdrianPunk115的网页；具体URL、实现和视觉／交互对照未取得，不认可完全还原或软件已死的结论。",
+    "description": "2026年12月17日23:02:41（北京时间），中文候选称自己用deepseek越狱版加rea，完全逆向了@AdrianPunk115一个有设计感的网页。目标通过被提及的设计者定位，属于AI辅助参考网页设计／行为研究的项目自述，不能因为没有源码就否定它存在，也不能把完全一词当独立验证。\n\n帖子没有目标URL、网页名、DeepSeek精确版本、REA调用、产物、视觉误差或交互测试。本合集未打开链接演示或查看附件，不能确认是否仅截图重做、恢复前端逻辑或已部署，更不推断服务器源码已恢复。越狱版是作者的模型称呼，不说明或推荐绕过模型约束。封存署名为空，未运行模型、访问目标或执行代码，保留为待验证报告。",
+    "sources": [{"label": "DeepSeek与REA研究AdrianPunk115网页的自述，2026-12-17 23:02:41北京时间", "url": "https://x.com/i/status/2133578635433197908"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存3赞、606浏览、1转发、1回复；完全逆向仅为作者主张。"],
+    "en": {
+      "title": "Rebuilding an AdrianPunk115 web design: an author credits DeepSeek and REA",
+      "summary": "An author claims complete reverse engineering of an AdrianPunk115 page with DeepSeek and REA. The URL, implementation and visual/interaction comparisons are unavailable; completeness and 'software is dead' are not endorsed.",
+      "description": "At 23:02:41 Beijing time on December 17, 2026, a Chinese candidate says they used a 'jailbroken DeepSeek' with rea to completely reverse-engineer a design-rich page by @AdrianPunk115. The mentioned designer provides a target reference. This is a concrete author report of AI-assisted page-design/behavior research: missing code neither disproves the project nor makes 'complete' independently verified.\n\nNo target URL, page name, precise DeepSeek version, REA calls, artifacts, visual error or interaction tests are supplied. The linked demonstration and attachments were not inspected here. Screenshot-only reconstruction, frontend-logic recovery and deployment cannot be distinguished, and server-source recovery is not inferred. 'Jailbroken' preserves the author's model designation without explaining or recommending safeguard bypass. Sealed attribution is empty. No model, target access or code execution occurred; the report remains unverified.",
+      "metadata": ["Sealed candidate: 3 likes, 606 views, 1 repost, 1 reply. Complete reverse engineering is only the author's claim."],
+      "source_labels": ["Author report of DeepSeek/REA research on an AdrianPunk115 page, December 17, 2026 at 23:02:41 Beijing time"]
+    }
+  },
+  {
+    "id": "unnamed-website-rea-opus55-attribution-correction",
+    "title": "未具名网站的REA试验：回复者明确纠正是Opus5.5而非Astra",
+    "category": "apps", "rea": "REA", "status": "in-progress",
+    "summary": "作者说正用REA与Opus5.5研究一个漂亮网站，并纠正先前Astra归因；目标、代码和效果未给，不与别人的网站项目合并。",
+    "description": "2026年12月17日23:10:46（北京时间），英文回复@buildwithrajath与@grok称，自己实际正在用REA并借助Opus5.5逆向一个碰到的漂亮网站；同时明确认可对方纠正：是Opus而非Astra。这里保留具体使用自述与模型归因修正，不沿用回复上文中未取得的错误模型说法。\n\n网页没有名字或URL，附链内容未读，也未给源码、操作记录、截图对照或功能结果。能确认的仅是作者报告正在研究网页以及所称工具组合，不能升级为成功克隆、完整交互或原始源码恢复。封存作者为空，不能据同一REA工具就与AdrianPunk115或REA-Web项目合并。未运行工具、模型或访问目标，状态为进行中而非独立核验。",
+    "sources": [{"label": "REA网页研究与Opus5.5而非Astra的归因纠正，2026-12-17 23:10:46北京时间", "url": "https://x.com/i/status/2133580669066559648"}],
+    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、251浏览、0转发、0回复；模型归因按作者修正，未从热度推断质量。"],
+    "en": {
+      "title": "REA on an unnamed website: a reply corrects the model to Opus 5.5, not Astra",
+      "summary": "An author says they are studying a fancy website with REA and Opus 5.5, explicitly correcting an Astra attribution. The target, code and results are absent; it is not merged with other authors' page projects.",
+      "description": "At 23:10:46 Beijing time on December 17, 2026, an English reply to @buildwithrajath and @grok says the author was actually reverse-engineering a fancy website they found using REA with Opus 5.5. They explicitly accept a correction: Opus, not Astra. This entry preserves both the concrete usage report and the model-attribution correction rather than carrying forward a mistaken model from unavailable preceding context.\n\nThe website has no name or URL, the attached link was not read, and no code, actions, screenshot comparisons or functional results are provided. Only the reported ongoing website study and tool combination are established as testimony, not successful cloning, complete interactions or original-source recovery. Sealed attribution is empty; sharing the REA tool does not justify merging it with AdrianPunk115 or REA-Web projects. No tool or model was run and no target accessed. Status is in progress, not independently verified.",
+      "metadata": ["Sealed candidate: 0 likes, 251 views, 0 reposts, 0 replies. Model attribution follows the author's correction; engagement does not establish quality."],
+      "source_labels": ["REA website study and correction to Opus 5.5 rather than Astra, December 17, 2026 at 23:10:46 Beijing time"]
+    }
+  },
+  {
     "id": "unnamed-genesis-claude-68000-c-nb3-hd-rebuild",
     "title": "未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画",
     "category": "games", "rea": "other-ai", "status": "unverified",
@@ -414,21 +579,25 @@
   },
   {
     "id": "amazon-ml-kem-opus55-eleven-binary-proof-report",
-    "title": "ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制",
+    "title": "后量子库机器码验收：转述Amazon以Opus5.5验证11个二进制并优化",
     "category": "algorithms",
     "rea": "other-ai",
     "status": "unverified",
-    "summary": "转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。",
-    "description": "2026年12月17日06:29:06（北京时间），中文帖子转述Amazon让Claude Opus5.5验证ML-KEM机器码，而非只检查C源码。ML-KEM是后量子密钥封装算法；这里的具体用途是把正确性验收对象移到编译器最终交付的二进制，属于AI辅助机器码分析／验证报告，不是声称恢复原始源码。\n\n帖子称逐个证明GCC和Clang编译出的11个二进制功能正确，最慢的一个花三天。未取得所链原文、二进制、证明工件、规格、编译选项或验证器记录；模型版本、数量和耗时均仅归因该转述，不能确认是完整形式化证明、覆盖所有输入、实现安全或恒定时间。最慢三天不是总工时。本合集没有运行算法、模型或验证器，未独立复现；REA未说明，保持待验证。",
-    "sources": [{"label": "Amazon／Opus5.5验证ML-KEM的中文转述，2026-12-17 06:29:06北京时间", "url": "https://x.com/i/status/2133328592847167716"}],
+    "summary": "新转述将范围扩至mlkem-native／mldsa-native，称11个二进制逐个验收最多三天、机器码优化后快1.2—1.6倍；库与规格的对应不清，未取得证明或基准。",
+    "description": "2026年12月17日06:29:06（北京时间），中文帖子转述Amazon让Claude Opus5.5验证ML-KEM机器码，而非只检查C源码。ML-KEM是后量子密钥封装算法；具体用途是把功能正确性验收对象移到编译器最终交付的二进制，属于AI辅助机器码分析／验证报告，不是恢复原始源码或密码分析。原帖称GCC与Clang编译的11个二进制逐个证明功能正确，最慢一个三天。\n\n同日20:20:43候选明确点名mlkem-native与mldsa-native两个库，提出对模型证明可信度的疑问，未提供新的验证工件。22:30:01候选进一步转述多个优化级别、每份最多三天，以及LLM直接在机器码层做跨函数优化，称新二进制速度为高度优化基线的1.2—1.6倍且保留正确性证明。它另称手工验证mlkem-native例程耗一年多，AI辅助mldsa-native不到一个季度；这些比较没有工作范围、硬件、人员或测试条件，不能当等工作量提速。\n\n新帖一面列两个库，一面把规格统称ML-KEM，没有给11份构建的分配或对应规格；ML-DSA是签名标准，不等于ML-KEM，故不替作者补造规格映射，也不把旧帖的11份全为ML-KEM说法扩大成已核整库证明。每份最多三天不是总工时，一周是标题主张而非给出完整日程。未取得原始文章、二进制、证明工件、规格、编译选项、优化基准或验证器记录。所有模型版本、数量、周期与性能均仅归因转述，不确认全输入覆盖、实现安全或恒定时间。本合集仅整理功能正确性与实现性能报告，不研究密码保护弱点；未运行算法、模型或验证器，REA未说明，保持待验证。",
+    "sources": [
+      {"label": "Amazon／Opus5.5验证ML-KEM的中文转述，2026-12-17 06:29:06北京时间", "url": "https://x.com/i/status/2133328592847167716"},
+      {"label": "点名mlkem-native与mldsa-native并质疑证明责任的转述，2026-12-17 20:20:43北京时间", "url": "https://x.com/i/status/2133537877963506124"},
+      {"label": "机器码功能验证、优化与周期数字的转述，2026-12-17 22:30:01北京时间", "url": "https://x.com/i/status/2133570416459628669"}
+    ],
     "snapshot_date": "2026-12-17",
-    "metadata": [],
+    "metadata": ["20:20候选封存0赞、27浏览、0转发、1回复；22:30候选0赞、16浏览、0转发、0回复；两篇转述不是两次独立验证。"],
     "en": {
-      "title": "ML-KEM machine-code acceptance: a post says Amazon used Opus 5.5 to verify eleven binaries",
-      "summary": "A retelling claims Claude Opus 5.5 proved functional correctness of eleven GCC/Clang ML-KEM binaries, the slowest taking three days. Proofs and the original article were not obtained.",
-      "description": "At 06:29:06 Beijing time on December 17, 2026, a Chinese post says Amazon had Claude Opus 5.5 verify ML-KEM machine code rather than only C source. ML-KEM is a post-quantum key-encapsulation algorithm. The concrete purpose is to move correctness acceptance to the compiler's delivered binaries. This is a report of AI-assisted machine-code analysis/verification, not a claim of original-source recovery.\n\nThe post says eleven binaries compiled by GCC and Clang were individually proved functionally correct, with the slowest taking three days. The linked original, binaries, proof artifacts, specification, compiler options and verifier records were not obtained. Model version, count and time remain attributed only to this retelling. It does not establish complete formal proofs, all-input coverage, implementation security or constant-time behavior. Three days for the slowest item is not total working time. No algorithm, model or verifier was run here and there was no independent reproduction. REA use is unspecified; the report remains unverified.",
-      "metadata": [],
-      "source_labels": ["Chinese retelling of Amazon/Opus 5.5 ML-KEM verification, December 17, 2026 at 06:29:06 Beijing time"]
+      "title": "Post-quantum library machine-code acceptance: reports of Amazon using Opus 5.5 to verify and optimize eleven binaries",
+      "summary": "New retellings name mlkem-native/mldsa-native, claiming eleven binaries verified in at most three days each and 1.2–1.6-fold speed after machine-code optimization. Library/specification mapping is unclear; proofs and benchmarks were not obtained.",
+      "description": "At 06:29:06 Beijing time on December 17, 2026, a Chinese post says Amazon had Claude Opus 5.5 verify ML-KEM machine code rather than only C source. ML-KEM is a post-quantum key-encapsulation algorithm. The concrete purpose is functional-correctness acceptance of the compiler's delivered binaries: AI-assisted machine-code analysis/verification, not original-source recovery or cryptanalysis. The earlier post says eleven GCC/Clang binaries were individually proved functionally correct, the slowest taking three days.\n\nA candidate at 20:20:43 that day explicitly names both mlkem-native and mldsa-native and questions responsibility for model-generated proofs, without new verification artifacts. At 22:30:01 another candidate relays multiple optimization levels, at most three days per binary, and LLM cross-function optimization directly in machine code, claiming binaries 1.2–1.6 times as fast as a highly optimized baseline while retaining correctness proofs. It also compares over a year of manual mlkem-native routine verification with less than a quarter for AI-assisted mldsa-native. Work scopes, hardware, staffing and test conditions are absent, so these are not equal-work productivity comparisons.\n\nThe newer post names two libraries but calls the specification ML-KEM without allocating the eleven builds or mapping specifications. ML-DSA is a signature standard, not ML-KEM, so no mapping is invented and the earlier eleven-ML-KEM claim is not expanded into verified whole-library proofs. At most three days each is not total effort; one week is a headline claim without a complete schedule. The original article, binaries, proof artifacts, specifications, compiler options, optimization benchmarks and verifier records were not obtained. Model versions, counts, durations and performance remain attributed retellings, not established all-input coverage, implementation security or constant-time behavior. This entry records functional correctness and implementation performance, not research into weaknesses in cryptographic protections. No algorithm, model or verifier was run. REA use is unspecified and the report remains unverified.",
+      "metadata": ["Sealed 20:20 candidate: 0 likes, 27 views, 0 reposts, 1 reply; 22:30 candidate: 0 likes, 16 views, 0 reposts, 0 replies. Two retellings are not two independent verifications."],
+      "source_labels": ["Chinese retelling of Amazon/Opus 5.5 ML-KEM verification, December 17, 2026 at 06:29:06 Beijing time", "Retelling naming mlkem-native/mldsa-native and questioning proof responsibility, December 17, 2026 at 20:20:43 Beijing time", "Retelling of machine-code functional verification, optimization and durations, December 17, 2026 at 22:30:01 Beijing time"]
     }
   },
   {

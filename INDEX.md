@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4039 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4049 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（742）
-- [硬件与设备互通](categories/hardware.md)（1021）
-- [应用与客户端](categories/apps.md)（1599）
-- [算法与功能重建](categories/algorithms.md)（677）
+- [硬件与设备互通](categories/hardware.md)（1022）
+- [应用与客户端](categories/apps.md)（1605）
+- [算法与功能重建](categories/algorithms.md)（680）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -771,6 +771,7 @@
 
 ### 硬件与设备互通
 
+- [Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究](cases/oura-ring5-codex-claude-mac-companion.md) — 作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。 **[REA · 进行中]**
 - [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**
 - [旧主板上的双V100：don lee想用REA研究TP2不能运行的原因](cases/donlee-v100-old-motherboard-rea-tp2-idea.md) — don lee将两张32GB V100装进2017年旧机，称旧CPU／主板使TP2无法工作，打算用REA研究或换硬件；尚无诊断与修复结果。 **[REA · 待验证]**
 - [Echo内核研究：Ryan Weddle让Gemini Neon自己做硬件测试](cases/ryan-weddle-gemini-neon-echo-kernel-hardware-tests.md) — Ryan称给Gemini Neon接上Wi-Fi、蓝牙、扬声器、麦克风与摄像头，让Agent为Echo的Linux内核逆向自行测试；没有报告驱动或内核已完成。 **[其他 AI 逆向 · 进行中]**
@@ -1795,6 +1796,12 @@
 
 ### 应用与客户端
 
+- [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面、探测动效并逐块对照；后续固定文档明确不重建后端、账号或支付，未在此运行。 **[其他 AI 逆向 · 相关项目]**
+- [逆向Codex协议写MCP：让Claude Code与Muse访问同一台PC](cases/codex-protocol-mcp-claude-muse-shared-pc.md) — 回复者自述研究Codex协议并写MCP插件，让Claude Code和Muse跨Agent访问同一PC；未给代码或调用验证，AI明确为互通客户端，不证明AI自主逆向。 **[未确认使用 REA · 待验证]**
+- [保留QuickBooks桌面工作流：读者提出AI逆向填补云迁移缺口](cases/quickbooks-desktop-ai-preservation-cloud-gap-idea.md) — 作者希望AI逆向或重写QuickBooks桌面版，理由是其所称停止支持并推用户上云；只是一项具体替代idea，不确认全部桌面版本停售或已有实现。 **[其他 AI 逆向 · 待验证]**
+- [化妆品设计团队研究商品详情页：GPT／Claude工作流中的REA分析](cases/cosmetics-team-rea-product-detail-page-study.md) — 韩文帖子称化妆品设计团队用REA方法分析别家详情页优势，并将工作扩展到产品规划、制作与网站；具体网页、分析工件和REA工具身份未给。 **[未确认使用 REA · 待验证]**
+- [AdrianPunk115网页设计重建：作者称使用DeepSeek与REA](cases/adrianpunk115-website-deepseek-rea-report.md) — 作者称用DeepSeek与REA完全逆向AdrianPunk115的网页；具体URL、实现和视觉／交互对照未取得，不认可完全还原或软件已死的结论。 **[REA · 待验证]**
+- [未具名网站的REA试验：回复者明确纠正是Opus5.5而非Astra](cases/unnamed-website-rea-opus55-attribution-correction.md) — 作者说正用REA与Opus5.5研究一个漂亮网站，并纠正先前Astra归因；目标、代码和效果未给，不与别人的网站项目合并。 **[REA · 进行中]**
 - [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目称读取language_server内嵌资源，以回环桥接启用6957条官方中文文案；AI负责受确认约束的配置，不证明AI发现这些资源，也不等于无系统改动。 **[其他 AI 逆向 · 相关项目]**
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
@@ -3397,6 +3404,9 @@
 
 ### 算法与功能重建
 
+- [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**
+- [从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照](cases/gemini-banana3-fresh-chat-image-prompt-comparison.md) — 作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。 **[其他 AI 逆向 · 分析测试]**
+- [把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写](cases/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — 回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。 **[未确认使用 REA · 待验证]**
 - [heimdall-rs接Agent：从未验证合约字节码到伪代码，再用执行轨迹互查](cases/heimdall-rs-llm-bytecode-trace-crosscheck-workflow.md) — 安全工具介绍建议把heimdall-rs的EVM反编译和trace交Claude Code／Codex，称支持可选LLM后处理；没有实际合约或测试，不把伪代码当原源码。 **[其他 AI 逆向 · 相关项目]**
 - [Wasm反编译对照：先让Claude改工具，再给模型测试反馈](cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md) — Massidda等报告Claude辅助的静态阶段将测试通过率从13.8%升至88.1%；单轮LLM降至84.7%，测试反馈升至97.1%，不是原源码或全程序等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [拆解Pleiades发现候选生物标记：Goodfire从模型特征回到小队列验证](cases/goodfire-prima-mente-epigenetic-model-biomarker-report.md) — Goodfire研究Prima Mente的Pleiades，用探针与SAE定位cfDNA长度特征；项目报告在25人独立队列上代理模型AUROC 0.78、混合特征0.84，非临床验证。 **[其他 AI 逆向 · 分析测试]**
@@ -3405,7 +3415,7 @@
 - [同一打码图的模型对照：用户称Gemini Neon可以、6.2 sol不行](cases/gemini-neon-sol-mosaic-personal-comparison.md) — 用户报告在同一马赛克图片上Gemini Neon恢复有效、6.2 sol无效；没有输入、期望答案、输出或评分，不能推导模型普遍优劣。 **[其他 AI 逆向 · 待验证]**
 - [先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化](cases/hiwise-rea-video-ai-video-replica-dog-localization.md) — 作者介绍Muse先以rea-video拆镜、再用ai-video-replica保持形象逐镜生成，给出吉娃娃换法斗与本地化示例；视频未作对照，不保证任意片都能复刻。 **[其他 AI 逆向 · 待验证]**
 - [OpenSSL客户端Wasm验收：转述Axiom以AI与Lean证明TLS1.3参考实现等价](cases/axiom-openssl41-tls13-wasm-lean-equivalence-report.md) — ice转述Axiom将OpenSSL4.1.0客户端编译成Wasm，与约1.4万行Lean参考实现作等价证明；1100万行证明和三周均未核，不涵盖原生二进制或侧信道。 **[其他 AI 逆向 · 待验证]**
-- [ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制](cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。 **[其他 AI 逆向 · 待验证]**
+- [后量子库机器码验收：转述Amazon以Opus5.5验证11个二进制并优化](cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 新转述将范围扩至mlkem-native／mldsa-native，称11个二进制逐个验收最多三天、机器码优化后快1.2—1.6倍；库与规格的对应不清，未取得证明或基准。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**
 - [参考片到输出目录：作者自述用rea-video等学习AI视频风格重建](cases/ai-video-style-clone-rea-reference-raw-output-workflow.md) — 作者列架构、动效、剪辑与风格克隆工具及/reference、/raw、/output目录，没有具名参考片或输出对比。 **[其他 AI 逆向 · 进行中]**
 - [从运动经验反推控制方向：Burny介绍RL隐藏激活steering vectors](cases/burny-rl-locomotion-activation-steering-vectors.md) — 收集无干预rollout、提取对比激活均值并加向量改变侧向速度；没有策略、代码或量化验证。 **[其他 AI 逆向 · 分析测试]**

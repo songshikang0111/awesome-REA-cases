@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](../cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面、探测动效并逐块对照；后续固定文档明确不重建后端、账号或支付，未在此运行。 **[其他 AI 逆向 · 相关项目]**
+- [逆向Codex协议写MCP：让Claude Code与Muse访问同一台PC](../cases/codex-protocol-mcp-claude-muse-shared-pc.md) — 回复者自述研究Codex协议并写MCP插件，让Claude Code和Muse跨Agent访问同一PC；未给代码或调用验证，AI明确为互通客户端，不证明AI自主逆向。 **[未确认使用 REA · 待验证]**
+- [保留QuickBooks桌面工作流：读者提出AI逆向填补云迁移缺口](../cases/quickbooks-desktop-ai-preservation-cloud-gap-idea.md) — 作者希望AI逆向或重写QuickBooks桌面版，理由是其所称停止支持并推用户上云；只是一项具体替代idea，不确认全部桌面版本停售或已有实现。 **[其他 AI 逆向 · 待验证]**
+- [化妆品设计团队研究商品详情页：GPT／Claude工作流中的REA分析](../cases/cosmetics-team-rea-product-detail-page-study.md) — 韩文帖子称化妆品设计团队用REA方法分析别家详情页优势，并将工作扩展到产品规划、制作与网站；具体网页、分析工件和REA工具身份未给。 **[未确认使用 REA · 待验证]**
+- [AdrianPunk115网页设计重建：作者称使用DeepSeek与REA](../cases/adrianpunk115-website-deepseek-rea-report.md) — 作者称用DeepSeek与REA完全逆向AdrianPunk115的网页；具体URL、实现和视觉／交互对照未取得，不认可完全还原或软件已死的结论。 **[REA · 待验证]**
+- [未具名网站的REA试验：回复者明确纠正是Opus5.5而非Astra](../cases/unnamed-website-rea-opus55-attribution-correction.md) — 作者说正用REA与Opus5.5研究一个漂亮网站，并纠正先前Astra归因；目标、代码和效果未给，不与别人的网站项目合并。 **[REA · 进行中]**
 - [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](../cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目称读取language_server内嵌资源，以回环桥接启用6957条官方中文文案；AI负责受确认约束的配置，不证明AI发现这些资源，也不等于无系统改动。 **[其他 AI 逆向 · 相关项目]**
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](../cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](../cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
