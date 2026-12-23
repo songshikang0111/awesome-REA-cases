@@ -10,15 +10,15 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4052 entries**, organized by use case, without a Top-N or popularity threshold.
+**4056 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (742)
+- [Games and preservation](categories/en/games.md) (743)
 - [Hardware and interoperability](categories/en/hardware.md) (1023)
-- [Applications and clients](categories/en/apps.md) (1605)
+- [Applications and clients](categories/en/apps.md) (1608)
 - [Algorithms and feature recovery](categories/en/algorithms.md) (682)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
@@ -28,6 +28,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [An Ocarina of Time remake on Linux: an author delegates the required decompilation step to DeepSeek](cases/en/ocarina-remake-linux-deepseek-personal-port-report.md) — An author reports using AI to port an Ocarina of Time remake to Linux, pointing DeepSeek at a required user-side decompilation step. The upstream project, revision, build and play tests are absent; this is not merged with Hookshot retellings. **[Other AI-assisted work · Needs verification]**
 - [An unnamed Genesis game: Claude turns a 68000 ROM into C, NB3 redraws animation sequences](cases/en/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — A reply credits Claude Code with ROM logic reconstruction and frame comparisons, then NB3 with sequence-wide HD artwork, preserving physics and timing. Native Mac, Apple TV and iPhone play is reported, but the title, code and comparisons are absent. **[Other AI-assisted work · Needs verification]**
 - [OpenSARAC: Claude Code writes an underwater game's new engine, with release-date and account caveats](cases/en/opensarac-claude-code-underwater-game-reimplementation.md) — The project credits Claude Code with most code, tests and docs under human direction and review. Its single/multiplayer SARAC engine needs owned assets. v1.0.0 was actually released December 19 and initially has no account passwords. **[Other AI-assisted work · In progress]**
 - [Wii Fit U model files: a reader proposes AI analysis of a reportedly unresolved format](cases/en/wii-fit-u-model-format-ai-analysis-idea.md) — A reply suggests AI decompilation of Wii Fit U's reportedly unresolved model format. No format name, sample, tools, model or success is provided; the community's actual progress is not established. **[Other AI-assisted work · Needs verification]**
@@ -1799,6 +1800,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [A personal model-training engine: an idea to study existing engines with REA and build on Karpathy's projects](cases/en/rea-existing-ai-engines-karpathy-training-engine-idea.md) — An author wants to use REA to study existing AI engines and combine the findings with Karpathy's open-source projects to build a model-training engine. No target engine, implementation or test is supplied. **[REA · Needs verification]**
+- [An OpenCode video becomes a scene library: reported reconstruction with local models and custom agent tools](cases/en/local-model-kitlangton-opencode-video-scene-library.md) — An author reports 22 scenes and 11 tools from reverse-engineering three videos, including a recreation of Kit Langton's OpenCode video using local models and custom agent tools. Subscriber content and visual comparisons were not obtained. **[Other AI-assisted work · Needs verification]**
+- [Practice with a personal budget app: a ChatGPT Desktop and REA starter idea](cases/en/chatgpt-desktop-rea-personal-budget-app-idea.md) — An author suggests using ChatGPT Desktop and REA to recreate useful features of subscriptions paid by oneself or a friend, especially a budget app. No named product, implementation or savings are reported. **[REA · Needs verification]**
 - [REA-Web: capture public pages, then have an agent compare and rebuild visuals and interactions](cases/en/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web uses Context.dev captures, agent-written responsive interfaces, motion probes and tiled comparisons. Later pinned docs exclude backends, accounts and payments. Nothing was run here. **[Other AI-assisted work · Related project]**
 - [A Codex-protocol MCP bridge for Claude Code and Muse to access the same PC](cases/en/codex-protocol-mcp-claude-muse-shared-pc.md) — A reply claims a custom MCP plugin reverse-engineers a Codex protocol for cross-agent PC access by Claude Code and Muse. No code or calls are verified; AI is explicitly the client, not proven autonomous reverser. **[REA use unconfirmed · Needs verification]**
 - [Preserving QuickBooks desktop workflows: an AI reversing idea for a perceived cloud-migration gap](cases/en/quickbooks-desktop-ai-preservation-cloud-gap-idea.md) — A reader calls for AI reversing or rewriting of QuickBooks Desktop, citing claimed discontinued support and pressure to move to the cloud. It is an unimplemented alternative idea, not a finding about every desktop edition. **[Other AI-assisted work · Needs verification]**
@@ -3026,7 +3030,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Addy's recursive self-learning REA skill: an author report of a continued-building tool](cases/en/addy-recursive-self-learning-rea-skill.md) — Addy again introduces a REA-inspired skill, now linked to Speedrunlab's public project. Its documentation defines written parity checklists, two consecutive passing reviews and budget/stall stops. Learning means operator-approved notes, not weight training. Not run here. **[REA · Related project]**
 - [Visual Chess.com review: Tjay reports a Claude rebuild paired with local Qwen](cases/en/tjay-chesscom-local-qwen-visual-review.md) — Tjay says a Chess.com review-engine investigation, Claude and local quantized Qwen provide visual board explanations and game-history synchronization. Mac, Windows and browser availability are claimed; open sourcing remains a promise. **[Other AI-assisted work · Needs verification]**
 - [STICH FAIXI SiX: AdyLovelace's report of a REA/Ghidra Tiny Client](cases/en/ady-stich-faixi-six-tiny-client.md) — AdyLovelace says REA, AI Assist and Ghidra helped create an experimental Tiny Client for a target called STICH FAIXI SiX. No code or checkable feature set is supplied. **[REA · Needs verification]**
-- [Ablation: an LLM tool loop linking binary context and analysis modules](cases/en/ablation-tool-ai-reverse-engineering-framework.md) — Ablation organizes binary analysis with an LLM loop. Nicholas now explains GEM's shared Lab UI and the split between AI proposals, deterministic execution/recording/verification and human judgment. No efficiency or analysis-quality tests were run here. **[Other AI-assisted work · Related project]**
+- [Ablation: an LLM tool loop linking binary context and analysis modules](cases/en/ablation-tool-ai-reverse-engineering-framework.md) — Ablation organizes binary analysis with an LLM loop and GEM's shared investigation UI. On December 18 a self-described developer claims multi-agent support, a token-saving native AI and accessibility optimization without MCP/Ghidra/IDA. Compatibility and efficiency were not tested. **[Other AI-assisted work · Related project]**
 - [Hermes examines REA itself: Charles's brief local-model report](cases/en/hermes-local-llm-rea-self-analysis.md) — Charles Bonetti says Hermes is reverse-engineering the REA repository with a local LLM; no model, analysis scope or resulting changes are supplied. **[Other AI-assisted work · Needs verification]**
 - [Crawlbot: a reported multi-agent product workflow with REA competitor research](cases/en/west-crawlbot-rea-competitor-workflow.md) — Trog describes west's Crawlbot: Grok finds demand, REA researches competitors and prices, Opus builds, and other tools test, write copy and retain memory. Implementation and acceptance evidence were not obtained. **[REA · Related project]**
 - [Four REA roles on Grok Bots: a proposal for observation, specification, isolated rebuilding and verification](cases/en/grok-bots-rea-four-role-cleanroom-proposal.md) — francescofaenzi adapts a four-agent clean-room workflow to Grok Bots' shared computer, with a team lead and roughly three feedback rounds. No specific target or enforced-isolation test is shown. **[REA · Related project]**

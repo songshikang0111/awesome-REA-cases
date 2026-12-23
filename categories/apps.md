@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [自建模型训练引擎：用REA研究既有引擎，再结合Karpathy开源项目的idea](../cases/rea-existing-ai-engines-karpathy-training-engine-idea.md) — 作者想用REA研究既有AI引擎，结合Karpathy开源项目构建自己的模型训练引擎；只是具体设想，未给目标引擎、实现或测试。 **[REA · 待验证]**
+- [OpenCode视频到场景库：作者称用本地模型与自定义Agent工具重建](../cases/local-model-kitlangton-opencode-video-scene-library.md) — 作者称从三部视频的逆向新增22场景与11工具，其中包括用本地模型和自定义Agent工具重做Kit Langton的OpenCode视频；订阅库内容与视觉对照未取得。 **[其他 AI 逆向 · 待验证]**
+- [用预算App练习自建替代：ChatGPT桌面与REA的入门idea](../cases/chatgpt-desktop-rea-personal-budget-app-idea.md) — 作者建议用ChatGPT桌面与REA重建自己或朋友付费应用的常用功能，尤其预算App；只是入门建议，没有具名软件、实施或省钱结果。 **[REA · 待验证]**
 - [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](../cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面、探测动效并逐块对照；后续固定文档明确不重建后端、账号或支付，未在此运行。 **[其他 AI 逆向 · 相关项目]**
 - [逆向Codex协议写MCP：让Claude Code与Muse访问同一台PC](../cases/codex-protocol-mcp-claude-muse-shared-pc.md) — 回复者自述研究Codex协议并写MCP插件，让Claude Code和Muse跨Agent访问同一PC；未给代码或调用验证，AI明确为互通客户端，不证明AI自主逆向。 **[未确认使用 REA · 待验证]**
 - [保留QuickBooks桌面工作流：读者提出AI逆向填补云迁移缺口](../cases/quickbooks-desktop-ai-preservation-cloud-gap-idea.md) — 作者希望AI逆向或重写QuickBooks桌面版，理由是其所称停止支持并推用户上云；只是一项具体替代idea，不确认全部桌面版本停售或已有实现。 **[其他 AI 逆向 · 待验证]**
@@ -1229,7 +1232,7 @@
 - [Addy的递归自学习REA skill：持续构建工具的作者自述](../cases/addy-recursive-self-learning-rea-skill.md) — Addy再介绍REA衍生skill，链接确认Speedrunlab公开项目；文档定义书面功能清单、连续两次验收与预算/停滞停止规则，自学习是待人工批准的经验记录，不是权重训练。未运行。 **[REA · 相关项目]**
 - [Chess.com可视化复盘：Tjay报告Claude重建分析并接本地Qwen](../cases/tjay-chesscom-local-qwen-visual-review.md) — Tjay称研究Chess.com复盘引擎，用Claude与本地量化Qwen实现棋盘上的走法解释和历史对局同步；宣称Mac、Windows及浏览器可用，开源仍为承诺。 **[其他 AI 逆向 · 待验证]**
 - [STICH FAIXI SiX：AdyLovelace用REA与Ghidra制作Tiny Client的自述](../cases/ady-stich-faixi-six-tiny-client.md) — AdyLovelace称用REA、AI Assist与Ghidra为其称为STICH FAIXI SiX的目标制作实验性Tiny Client；未公开代码或可核查功能。 **[REA · 待验证]**
-- [Ablation：由LLM工具循环连接二进制上下文与分析模块的框架](../cases/ablation-tool-ai-reverse-engineering-framework.md) — Ablation以LLM循环组织二进制分析；Nicholas新解释GEM共享Lab UI及AI提案、确定性执行记录验证、人工判断的分工。仍无本合集效率或分析效果测试。 **[其他 AI 逆向 · 相关项目]**
+- [Ablation：由LLM工具循环连接二进制上下文与分析模块的框架](../cases/ablation-tool-ai-reverse-engineering-framework.md) — Ablation以LLM循环组织二进制分析与GEM共享调查界面；12月18日作者新称可接多种Agent、自带节省token的AI并优化无障碍，不依赖MCP／Ghidra／IDA。兼容性和效率未测试。 **[其他 AI 逆向 · 相关项目]**
 - [Hermes研究REA自身：Charles的本地模型简短报告](../cases/hermes-local-llm-rea-self-analysis.md) — Charles Bonetti称Hermes正在本地LLM上逆向REA仓库；没有模型、分析范围或改动结果。 **[其他 AI 逆向 · 待验证]**
 - [Crawlbot：REA负责竞品研究的多Agent产品流程转述](../cases/west-crawlbot-rea-competitor-workflow.md) — Trog转述west的Crawlbot：Grok找需求，REA研究竞品价格，Opus写产品，其他工具测试、写文案与记忆；未取得实现或验收。 **[REA · 相关项目]**
 - [Grok Bots四角色REA流程：观察、规格、隔离重建与验证的提案](../cases/grok-bots-rea-four-role-cleanroom-proposal.md) — francescofaenzi把四Agent clean-room方法移到Grok Bots共享电脑，加入Team Lead与最多约三轮反馈；未展示具体目标或权限隔离测试。 **[REA · 相关项目]**
