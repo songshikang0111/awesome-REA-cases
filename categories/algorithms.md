@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Wasm反编译对照：先让Claude改工具，再给模型测试反馈](../cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md) — Massidda等报告Claude辅助的静态阶段将测试通过率从13.8%升至88.1%；单轮LLM降至84.7%，测试反馈升至97.1%，不是原源码或全程序等价证明。 **[其他 AI 逆向 · 分析测试]**
+- [拆解Pleiades发现候选生物标记：Goodfire从模型特征回到小队列验证](../cases/goodfire-prima-mente-epigenetic-model-biomarker-report.md) — Goodfire研究Prima Mente的Pleiades，用探针与SAE定位cfDNA长度特征；项目报告在25人独立队列上代理模型AUROC 0.78、混合特征0.84，非临床验证。 **[其他 AI 逆向 · 分析测试]**
+- [定位内部组件再重训：Goodfire让LLM幻觉减半的未核回顾](../cases/goodfire-llm-hallucination-internal-retraining-report.md) — Goodfire融资回顾称其定位LLM内部相关组件后定向重训，令幻觉减半；未命名模型、基准或绝对错误率，不能当成通用减幻觉保证。 **[其他 AI 逆向 · 待验证]**
+- [C6S14的视频引擎：Antigravity把参考片重建为Remotion工程](../cases/c6s14-antigravity-remotion-reference-video-engine.md) — C6S14报告用Antigravity剪视频，介绍信号探针、多模态分析与Remotion代码重绘流程；未给参考片或输出工程，-14 LUFS与七维对账均未核。 **[其他 AI 逆向 · 待验证]**
+- [同一打码图的模型对照：用户称Gemini Neon可以、6.2 sol不行](../cases/gemini-neon-sol-mosaic-personal-comparison.md) — 用户报告在同一马赛克图片上Gemini Neon恢复有效、6.2 sol无效；没有输入、期望答案、输出或评分，不能推导模型普遍优劣。 **[其他 AI 逆向 · 待验证]**
+- [先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化](../cases/hiwise-rea-video-ai-video-replica-dog-localization.md) — 作者介绍Muse先以rea-video拆镜、再用ai-video-replica保持形象逐镜生成，给出吉娃娃换法斗与本地化示例；视频未作对照，不保证任意片都能复刻。 **[其他 AI 逆向 · 待验证]**
 - [OpenSSL客户端Wasm验收：转述Axiom以AI与Lean证明TLS1.3参考实现等价](../cases/axiom-openssl41-tls13-wasm-lean-equivalence-report.md) — ice转述Axiom将OpenSSL4.1.0客户端编译成Wasm，与约1.4万行Lean参考实现作等价证明；1100万行证明和三周均未核，不涵盖原生二进制或侧信道。 **[其他 AI 逆向 · 待验证]**
 - [ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制](../cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](../cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**

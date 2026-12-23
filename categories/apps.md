@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](../cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](../cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
 - [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](../cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — CARV1N介绍DeskDive以Rust单文件和MCP提供Skydive式多模型桌面操控；16.3MB与49ms一步均为未核宣传，不证明协议兼容。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](../cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
@@ -141,7 +142,7 @@
 - [热量App接Muse：Adam Rosler称用Codex与REA做出CLI API](../cases/adam-rosler-calorie-app-rea-codex-muse-cli.md) — Adam称把自己使用的热量记录App用Codex与REA接出命令行API，再连到Muse；App未命名，支持操作、认证和结果未核。 **[REA · 待验证]**
 - [Mac本地REA与Qwen4：Bresai报告两个离线客户端的未具名逆向实验](../cases/bresai-mac-rea-qwen4-two-offline-clients.md) — Bresai称Mac本地REA配Qwen4-35B-A3B，一句指令处理两个离线客户端；100%仅对应作者这两次主张，未见目标名称、日志或成功标准。 **[REA · 待验证]**
 - [Crashlytics暴增不是业务崩溃？转述waylybaye用AI排查破解触发异常](../cases/waylybaye-crashlytics-ai-reverse-tamper-diagnosis.md) — 转述称waylybaye先用Opus/Neon未果，再让Fable 5.2追异常特征，归因为有人逆向App；无App名称或日志，15%周配额非可比成本。 **[其他 AI 逆向 · 待验证]**
-- [卖鱼佬看图王：转述Rust解析DWG/DXF，给Agent查图而非看截图](../cases/maiyulao-cad-rust-dwg-dxf-agent-analysis.md) — David Alex介绍maiyulao-cad以约19MB Rust内核解析CAD实体，七种MCP工具供Agent查层、量尺寸和审图；格式覆盖、精度与安全算量未核。 **[其他 AI 逆向 · 相关项目]**
+- [卖鱼佬看图王：从CAD实体查图到MCP绘图、算量与差异审查的转述](../cases/maiyulao-cad-rust-dwg-dxf-agent-analysis.md) — maiyulao-cad的Rust／MCP实体读取已有介绍；Larry补充空白绘图、BOM、红线对比与HATCH写回等声明，未核图纸兼容、精度或工程安全。 **[其他 AI 逆向 · 相关项目]**
 - [romtopsy：Tomasz称Claude在指导下把旧查看器做成浏览器ROM分析工具](../cases/romtopsy-tomasz-slanina-claude-browser-binary-viewer.md) — Tomasz Slanina报告基于旧C++/Java数据查看器、由Claude主要编写romtopsy，用于模拟器、ROM、固件和恶意软件分析；本地文件不上传与解码范围均未实测。 **[其他 AI 逆向 · 相关项目]**
 - [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](../cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
 - [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](../cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**

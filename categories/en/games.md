@@ -2,6 +2,7 @@
 
 [Editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [中文](../games.md)
 
+- [A Qwen4 web mc rebuild: Guo reports deployment, with entities and some events still missing](../../cases/en/guo-qwen4-minecraft-web-rebuild-report.md) — Guo reports using an unmoderated Qwen4 variant and REA to rebuild mc for the web, describing near-local smoothness. Entities and some events remain absent; no frame-rate or compatibility comparison is supplied. **[REA · In progress]**
 - [A GTA VI shader-library idea: Raphy_Arch suggests REA with a frontier AI](../../cases/en/raphy-arch-gta6-rea-shader-library-idea.md) — During a disputed GTA6 PC-port discussion, Raphy_Arch suggests using REA and a frontier AI to organize game shaders into a library. No execution or artifact is reported. **[REA · Needs verification]**
 - [Prototype on Switch: Reticent reports ruje's AI-assisted engine reversal and C rebuild](../../cases/en/ruje-prototype-switch-c-ai-native-port-report.md) — A native Switch NRO reportedly runs above 20 fps at the default 1 GHz, targeting stable 30 fps and remaining unreleased. AI roles and performance are unchecked. **[Other AI-assisted work · In progress]**
 - [Decompile the weapon Blueprint before Claude: Dreddsy's UEFN context preparation](../../cases/en/dreddsy-uefn-weapon-blueprint-claude-grounding.md) — Two replies describe giving Claude decompiled UEFN weapon Blueprints to avoid guesses. The weapon, output and modification results are unspecified. **[Other AI-assisted work · In progress]**

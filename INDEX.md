@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4023 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4033 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（738）
-- [硬件与设备互通](categories/hardware.md)（1019）
-- [应用与客户端](categories/apps.md)（1596）
-- [算法与功能重建](categories/algorithms.md)（670）
+- [游戏与游戏保存](categories/games.md)（739）
+- [硬件与设备互通](categories/hardware.md)（1021）
+- [应用与客户端](categories/apps.md)（1597）
+- [算法与功能重建](categories/algorithms.md)（676）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Qwen4重做网页mc：Guo报告已部署，实体与部分事件仍缺](cases/guo-qwen4-minecraft-web-rebuild-report.md) — Guo自述用Qwen4无审核版REA重做mc并部署网页，称流畅近本地；实体与一些事件尚未实现，没有帧率或兼容性对照。 **[REA · 进行中]**
 - [GTA VI着色器库idea：Raphy_Arch建议REA配前沿AI提取整理](cases/raphy-arch-gta6-rea-shader-library-idea.md) — 在所谓GTA6 PC移植争论中，Raphy_Arch提出让REA与前沿AI把游戏着色器整理成库；没有报告自己做过或提供产物。 **[REA · 待验证]**
 - [Prototype到Switch：Reticent转述ruje以AI辅助逆向引擎并用C重建](cases/ruje-prototype-switch-c-ai-native-port-report.md) — 转述称原生Switch NRO在默认1GHz下20+fps，稳定30fps是目标且尚未发布；AI分工与性能未核。 **[其他 AI 逆向 · 进行中]**
 - [先反编译武器Blueprint再交Claude：Dreddsy的UEFN上下文准备](cases/dreddsy-uefn-weapon-blueprint-claude-grounding.md) — 两条回复称把UEFN武器蓝图反编译结果交Claude，避免猜测；没有具名武器、输出或修改效果。 **[其他 AI 逆向 · 进行中]**
@@ -767,6 +768,8 @@
 
 ### 硬件与设备互通
 
+- [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**
+- [旧主板上的双V100：don lee想用REA研究TP2不能运行的原因](cases/donlee-v100-old-motherboard-rea-tp2-idea.md) — don lee将两张32GB V100装进2017年旧机，称旧CPU／主板使TP2无法工作，打算用REA研究或换硬件；尚无诊断与修复结果。 **[REA · 待验证]**
 - [Echo内核研究：Ryan Weddle让Gemini Neon自己做硬件测试](cases/ryan-weddle-gemini-neon-echo-kernel-hardware-tests.md) — Ryan称给Gemini Neon接上Wi-Fi、蓝牙、扬声器、麦克风与摄像头，让Agent为Echo的Linux内核逆向自行测试；没有报告驱动或内核已完成。 **[其他 AI 逆向 · 进行中]**
 - [Phob式GameCube手柄：Claude比较提取固件，解释按键重映射缺失](cases/obzdn-phob-controller-claude-firmware-version-remap.md) — o_b_z_d_n称用Claude协助提取并比较新购手柄固件，识别为0.29，建议刷到0.31并校准以重映射按键；未给实际升级后的测试。 **[其他 AI 逆向 · 待验证]**
 - [Trident旧显卡驱动：作者称用REA从公开API逐层重建到寄存器位操作](cases/trident-3dimage-blade3d-rea-driver-source-iterations.md) — 作者报告用REA反编译3DImage与Blade3D驱动，将Ghidra输出整理为可读源码需要数十轮迭代，而非几个提示。 **[REA · 进行中]**
@@ -1789,6 +1792,7 @@
 
 ### 应用与客户端
 
+- [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
 - [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — CARV1N介绍DeskDive以Rust单文件和MCP提供Skydive式多模型桌面操控；16.3MB与49ms一步均为未核宣传，不证明协议兼容。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
@@ -1928,7 +1932,7 @@
 - [热量App接Muse：Adam Rosler称用Codex与REA做出CLI API](cases/adam-rosler-calorie-app-rea-codex-muse-cli.md) — Adam称把自己使用的热量记录App用Codex与REA接出命令行API，再连到Muse；App未命名，支持操作、认证和结果未核。 **[REA · 待验证]**
 - [Mac本地REA与Qwen4：Bresai报告两个离线客户端的未具名逆向实验](cases/bresai-mac-rea-qwen4-two-offline-clients.md) — Bresai称Mac本地REA配Qwen4-35B-A3B，一句指令处理两个离线客户端；100%仅对应作者这两次主张，未见目标名称、日志或成功标准。 **[REA · 待验证]**
 - [Crashlytics暴增不是业务崩溃？转述waylybaye用AI排查破解触发异常](cases/waylybaye-crashlytics-ai-reverse-tamper-diagnosis.md) — 转述称waylybaye先用Opus/Neon未果，再让Fable 5.2追异常特征，归因为有人逆向App；无App名称或日志，15%周配额非可比成本。 **[其他 AI 逆向 · 待验证]**
-- [卖鱼佬看图王：转述Rust解析DWG/DXF，给Agent查图而非看截图](cases/maiyulao-cad-rust-dwg-dxf-agent-analysis.md) — David Alex介绍maiyulao-cad以约19MB Rust内核解析CAD实体，七种MCP工具供Agent查层、量尺寸和审图；格式覆盖、精度与安全算量未核。 **[其他 AI 逆向 · 相关项目]**
+- [卖鱼佬看图王：从CAD实体查图到MCP绘图、算量与差异审查的转述](cases/maiyulao-cad-rust-dwg-dxf-agent-analysis.md) — maiyulao-cad的Rust／MCP实体读取已有介绍；Larry补充空白绘图、BOM、红线对比与HATCH写回等声明，未核图纸兼容、精度或工程安全。 **[其他 AI 逆向 · 相关项目]**
 - [romtopsy：Tomasz称Claude在指导下把旧查看器做成浏览器ROM分析工具](cases/romtopsy-tomasz-slanina-claude-browser-binary-viewer.md) — Tomasz Slanina报告基于旧C++/Java数据查看器、由Claude主要编写romtopsy，用于模拟器、ROM、固件和恶意软件分析；本地文件不上传与解码范围均未实测。 **[其他 AI 逆向 · 相关项目]**
 - [REA_Skill提示库：Layen转述21技能与500提示，未核二进制还原能力](cases/rea-skill-antigravity-cursor-prompt-library-report.md) — Layen清单称REA_Skill给Antigravity/Cursor提供21个技能和500个Prompt，可研究二进制；仓库、数量、实际集成与源码恢复能力均未核。 **[未确认使用 REA · 相关项目]**
 - [antigravity-android移动逆向IDE：Layen称内置Rust与Ghidra，未核APK或真机](cases/antigravity-android-ghidra-mobile-ide-report.md) — Layen称antigravity-android可在手机跑AI IDE，内置Rust/Ghidra、语音及市场；仅有短链与ARM64/Bionic描述，没有实现或目标分析记录，非Google官方性证明。 **[其他 AI 逆向 · 相关项目]**
@@ -3388,6 +3392,12 @@
 
 ### 算法与功能重建
 
+- [Wasm反编译对照：先让Claude改工具，再给模型测试反馈](cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md) — Massidda等报告Claude辅助的静态阶段将测试通过率从13.8%升至88.1%；单轮LLM降至84.7%，测试反馈升至97.1%，不是原源码或全程序等价证明。 **[其他 AI 逆向 · 分析测试]**
+- [拆解Pleiades发现候选生物标记：Goodfire从模型特征回到小队列验证](cases/goodfire-prima-mente-epigenetic-model-biomarker-report.md) — Goodfire研究Prima Mente的Pleiades，用探针与SAE定位cfDNA长度特征；项目报告在25人独立队列上代理模型AUROC 0.78、混合特征0.84，非临床验证。 **[其他 AI 逆向 · 分析测试]**
+- [定位内部组件再重训：Goodfire让LLM幻觉减半的未核回顾](cases/goodfire-llm-hallucination-internal-retraining-report.md) — Goodfire融资回顾称其定位LLM内部相关组件后定向重训，令幻觉减半；未命名模型、基准或绝对错误率，不能当成通用减幻觉保证。 **[其他 AI 逆向 · 待验证]**
+- [C6S14的视频引擎：Antigravity把参考片重建为Remotion工程](cases/c6s14-antigravity-remotion-reference-video-engine.md) — C6S14报告用Antigravity剪视频，介绍信号探针、多模态分析与Remotion代码重绘流程；未给参考片或输出工程，-14 LUFS与七维对账均未核。 **[其他 AI 逆向 · 待验证]**
+- [同一打码图的模型对照：用户称Gemini Neon可以、6.2 sol不行](cases/gemini-neon-sol-mosaic-personal-comparison.md) — 用户报告在同一马赛克图片上Gemini Neon恢复有效、6.2 sol无效；没有输入、期望答案、输出或评分，不能推导模型普遍优劣。 **[其他 AI 逆向 · 待验证]**
+- [先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化](cases/hiwise-rea-video-ai-video-replica-dog-localization.md) — 作者介绍Muse先以rea-video拆镜、再用ai-video-replica保持形象逐镜生成，给出吉娃娃换法斗与本地化示例；视频未作对照，不保证任意片都能复刻。 **[其他 AI 逆向 · 待验证]**
 - [OpenSSL客户端Wasm验收：转述Axiom以AI与Lean证明TLS1.3参考实现等价](cases/axiom-openssl41-tls13-wasm-lean-equivalence-report.md) — ice转述Axiom将OpenSSL4.1.0客户端编译成Wasm，与约1.4万行Lean参考实现作等价证明；1100万行证明和三周均未核，不涵盖原生二进制或侧信道。 **[其他 AI 逆向 · 待验证]**
 - [ML-KEM机器码验收：帖子转述Amazon让Opus5.5验证11个二进制](cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 转述称Claude Opus5.5逐个证明GCC／Clang编译的11个ML-KEM二进制功能正确，最慢三天；未取得证明或原始文章。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**

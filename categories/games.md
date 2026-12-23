@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Qwen4重做网页mc：Guo报告已部署，实体与部分事件仍缺](../cases/guo-qwen4-minecraft-web-rebuild-report.md) — Guo自述用Qwen4无审核版REA重做mc并部署网页，称流畅近本地；实体与一些事件尚未实现，没有帧率或兼容性对照。 **[REA · 进行中]**
 - [GTA VI着色器库idea：Raphy_Arch建议REA配前沿AI提取整理](../cases/raphy-arch-gta6-rea-shader-library-idea.md) — 在所谓GTA6 PC移植争论中，Raphy_Arch提出让REA与前沿AI把游戏着色器整理成库；没有报告自己做过或提供产物。 **[REA · 待验证]**
 - [Prototype到Switch：Reticent转述ruje以AI辅助逆向引擎并用C重建](../cases/ruje-prototype-switch-c-ai-native-port-report.md) — 转述称原生Switch NRO在默认1GHz下20+fps，稳定30fps是目标且尚未发布；AI分工与性能未核。 **[其他 AI 逆向 · 进行中]**
 - [先反编译武器Blueprint再交Claude：Dreddsy的UEFN上下文准备](../cases/dreddsy-uefn-weapon-blueprint-claude-grounding.md) — 两条回复称把UEFN武器蓝图反编译结果交Claude，避免猜测；没有具名武器、输出或修改效果。 **[其他 AI 逆向 · 进行中]**

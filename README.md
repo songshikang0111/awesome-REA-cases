@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 4023 cases & projects
+# 4033 cases & projects
 
-**Latest case source update:** December 17, 2026, 11:49 · **Last maintained:** December 23, 2026, 15:41 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
+**Latest case source update:** December 17, 2026, 15:41 · **Last maintained:** December 23, 2026, 16:04 · Beijing time (UTC+8). Counts as of this maintenance; source dates and the continuous evidence cutoff are separate.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,16 +22,16 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, inspect CNC ladder programs, and bring a 3DS adventure to ordinary PCs and phones. A video-tool trial also separates shot extraction from actual prompt reconstruction. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, inspect CNC ladder programs, and carry Switch haptics to other controllers. A Wasm study shows why cleaner-looking code still needs behavioral tests. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-17` report; `2026-12-16` pinned 0.2.3 release notes — **Rust and paged MCP** connect pseudocode to instructions. The project reports **1,233/1,600 native replays**, with preliminary 68000/NE support and old sweeps needing regeneration. A user's **8 of 18 partial functions** still cautions against equating speed with correctness. Docs read, not run; sample text can inject agents. `Analysis test`
 3. **[SC64 Link: put an original N64 online](cases/en/sc64-link-summercart64-claude-esp32-usb-wifi.md)** · `2026-12-12` author thread; `2026-12-05` pinned docs — Hudson Brendon credits **Claude-assisted SummerCart64 research and new ESP32-S3 firmware** for Wi-Fi, achievements and cloud saves without a nearby PC. Netplay was tried only with Mario Kart 64; achievement sampling can miss frames, and password-free defaults need care. Docs read, hardware not tested here. `In progress`
 4. **[USB Blaster clones: trace the CPLD's origin](cases/en/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06` author article; `2026-12-07` retelling — Doug Brown has **Claude iterate Quartus designs**, then supplies ixo-jtag context after a first result misses 90 fuses. He reports **all 30,682 fuses matching on each of two clones**; not unique source recovery or a GPL ruling. Article read, comparison not rerun. `Analysis test`
-5. **[duper-cves: map patches back to iOS code](cases/en/duper-cves-ios-agent-patch-diff-maps.md)** · `2026-12-16` report and pinned docs — The project credits **twelve agent sweeps** with mapping **82 advisory lines, about 45 at instruction level** on iPhone17,5. Its 27.3 follow-up retains shape matches and unmapped cases. AI-written reports can be wrong; localization is not an official CVE mapping or 82 verified zero-days. Docs read, no vulnerability tests here. `Analysis test`
+5. **[Wasm decompilation: improve the tools before polishing the code](cases/en/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md)** · `2026-12-17` report; `2026-12-16` paper — Claude-assisted static tools reportedly raise **test passing from 13.8% to 88.1%**. One LLM pass drops it to 84.7%; test feedback reaches 97.1%. Small benchmark functions and available tests limit transfer to real targets. Paper read, not rerun. `Analysis test`
 6. **[syntec-plc-ladder: read a machine's binary ladder program](cases/en/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14` introduction; `2026-11-04` pinned docs and CI — An MCP exposes **SYNTEC .lad topology and coil conditions** to AI clients while preserving untouched rows. Eleven public samples and four successful CI jobs are documented; private machine programs were not obtained. Offline validation is not production-machine safety. `In progress`
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
-8. **[GPT-code-video-skills: what does the video probe actually do?](cases/en/gpt-code-video-skills-reference-video-reconstruction.md)** · `2026-12-17` user trial and correction — A user reports **three shots found in a nine-second test**, but no end-to-end agent or prompt-quality test. **662 entries are a link catalog**, not bundled source; visual prompts still need a multimodal AI. Older missed-cut samples remain. User reports, not tests by this collection. `Related project`
+8. **[RenHDrum: keep the texture of Switch rumble](cases/en/renhdrum-switch-haptics-claude-gemini-controller-bridge.md)** · `2026-12-17` introduction; `2026-12-11` v0.8.0 release — Three-Dola credits **Claude, Gemini and prior community research** for a Rust bridge to DualSense, Xbox and other pads. Old 0.5 hosts need their old library; Linux/macOS still need physical-controller testing. Docs read, feel and timing not tested. `In progress`
 9. **[A Link Between Worlds: from AI-assisted decompilation to native play](cases/en/albw-llm-function-matching-decomp.md)** · `2026-12-17` v0.6.2 introduction — spacestate1's port builds on **albw-decomp-ai**, adding single-screen play and rebuilt menus. Developer tests reportedly improve demanding Pixel 6 areas **30–48 → 59–60 fps**; two post-boss cinematic crashes remain. Own European game required; native playability does not validate older USA function-match rates. Not run here. `In progress`
 10. **[Freefall: study Skydive, rebuild voice control](cases/en/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-16` reports and v0.2.0 release notes — Walid credits **Skydive research, Astra and Fable**; thirty minutes is not total work. Official notes now list **Windows MSI and Linux AppImage previews**, still needing real-machine testing. A Gemini user reports interruptions and drift, not a controlled comparison. Local software can send screens to cloud models; Live remains a preview. Notes read, no desktop tests here. `In progress`
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **738** |
-| [Hardware & interoperability](categories/en/hardware.md) | **1019** |
-| [Applications & clients](categories/en/apps.md) | **1596** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **670** |
+| [Games & preservation](categories/en/games.md) | **739** |
+| [Hardware & interoperability](categories/en/hardware.md) | **1021** |
+| [Applications & clients](categories/en/apps.md) | **1597** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **676** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 
