@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 4017 个案例与项目
+# 4023 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 17 日 07:29 · **最近维护：**2026 年 12 月 17 日 12:04 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 17 日 11:49 · **最近维护：**2026 年 12 月 23 日 15:41 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,17 +22,17 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器，让原机N64联网，定位iOS补丁修复点，读懂机床梯形图，也看看投入大量工时后仍未解决复杂运动的视频重做。精选重视具体用途与可查看的对照证据，不以发布宣传或自动化跑分替代项目本身。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器，让原机N64联网，读懂机床梯形图，把3DS冒险带到普通电脑和手机上；再看一次视频工具试用，分清切镜抽帧与真正的提示词反推。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
-2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-16`使用者与回复；`2026-12-13`固定GUI文档 — **Rust与分页MCP**把伪代码接回指令。MacBook／OpenCode用户对照IDA时报告**18函数中8项partial**，不是准确率，也未证明Agent已能绕过。Windows GUI未签名，须匹配0.2.2；Ask Agent只复制提示。本合集未运行，样本文本可注入Agent。`分析测试`
+2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-17`介绍；`2026-12-16`固定0.2.3发布说明 — **Rust与分页MCP**把伪代码接回指令。项目报告**1233／1600原生回放通过**，68000／NE仍初步支持，旧sweep须重建。用户**18函数中8项partial**的限制仍在，速度不是正确率。已读文档未运行，样本文本可注入Agent。`分析测试`
 3. **[SC64 Link：让原机N64联网](cases/sc64-link-summercart64-claude-esp32-usb-wifi.md)** · `2026-12-12`作者串；`2026-12-05`固定文档 — Hudson Brendon将**SummerCart64逆向与新ESP32-S3固件归功Claude**，不用在主机旁留PC即可接Wi-Fi、成就与云存档。网战只试Mario Kart 64，成就采样可能漏帧，默认无密码须留意。已读文档，未测硬件。`进行中`
 4. **[USB Blaster克隆：追溯CPLD来自哪里](cases/doug-brown-usb-blaster-cpld-fuse-identical-claude.md)** · `2026-12-06`作者文章；`2026-12-07`转述 — Doug Brown让**Claude迭代Quartus设计**，首次差90个熔丝，再由人提供ixo-jtag背景。作者报告**两款克隆各30682熔丝全匹配**，不等于唯一原始源码或GPL判决。已读文章，未重跑对照。`分析测试`
 5. **[duper-cves：把补丁映射回iOS代码](cases/duper-cves-ios-agent-patch-diff-maps.md)** · `2026-12-16`介绍与固定文档 — 项目称**十二Agent扫查**在iPhone17,5上定位**82条公告，约45条到指令级**；27.3后续仍保留形状匹配与未定位项。AI撰写可能出错，修复点不是官方CVE归因，更非82个已验证0day。已读文档，未测漏洞。`分析测试`
 6. **[syntec-plc-ladder：读懂机床的二进制梯形图](cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14`介绍；`2026-11-04`固定文档与CI — MCP向AI客户端提供**新代.lad拓扑与线圈动作条件**，未修改行保留原字节。文档列11个公开样本，四个CI任务成功；未取得私有机床程序。离线校验不等于生产设备安全。`进行中`
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
-8. **[Salman的视频重做：复杂运动仍没过关](cases/rea-video-greg-animation-reference-rebuild.md)** · `2026-12-16`作者更新 — 继Greg动画重做后，Salman补充**Claude协调、Codex执行、Instabox内跑rea-video**，自报**1.85亿token与约26小时活跃工作**后运动仍不完美；这些总量未经审计，也不能全算在单片上。本合集未做逐帧对照或流程复现。`未独立核验`
-9. **[DuskLight 3DS：把黄昏公主装进掌机](cases/dusklight-3ds-beta03-codex-claude-native-port.md)** · `2026-12-16`介绍；`2026-12-14` Beta03发布 — EstebanPdN将既有反编译之上的研究与移植归功**Codex和Claude辅助**。发布说明报告**相同80房间平均25.3 → 28fps**，并重做双屏界面；大地图仍降至22—25fps。仅New 3DS系列，须自备原盘；已读文档，未测硬件。`进行中`
+8. **[GPT-code-video-skills：视频探针到底做了什么？](cases/gpt-code-video-skills-reference-video-reconstruction.md)** · `2026-12-17`试用与更正 — 试用者报告**9秒测试片找全3镜**，但未跑完整Agent或测提示质量。**662项是链接目录**，不含各项目源码，真正画面提示仍靠多模态AI。旧漏镜样本保留；均为使用者报告，非合集测试。`相关项目`
+9. **[众神的三角力量2：AI反编译基础上的原生移植](cases/albw-llm-function-matching-decomp.md)** · `2026-12-17` v0.6.2介绍 — spacestate1承接**albw-decomp-ai**，加入单屏与重做菜单。开发者测试据称让Pixel 6重负荷区域**30—48 → 59—60fps**，两处Boss后过场仍崩溃。须自备欧版游戏，原生可玩性不倒证旧美版单函数匹配率；本合集未运行。`进行中`
 10. **[Freefall：研究Skydive，再做语音控屏](cases/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-16`介绍与v0.2.0发布说明 — Walid归功**Skydive研究、Astra与Fable**，30分钟不是总工时。官方现列**Windows MSI与Linux AppImage预览**，仍需真实机器测试。Gemini用户曾报告中断与偏题，非同条件对照；本地程序仍可向云模型发屏，Live仍是预览。已读发布说明，未运行桌面。`进行中`
 
 ## 经典案例
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **737** |
-| [硬件与设备互通](categories/hardware.md) | **1017** |
-| [应用与客户端](categories/apps.md) | **1594** |
-| [算法与功能重建](categories/algorithms.md) | **669** |
+| [游戏与游戏保存](categories/games.md) | **738** |
+| [硬件与设备互通](categories/hardware.md) | **1019** |
+| [应用与客户端](categories/apps.md) | **1596** |
+| [算法与功能重建](categories/algorithms.md) | **670** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](../cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
+- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](../cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — CARV1N介绍DeskDive以Rust单文件和MCP提供Skydive式多模型桌面操控；16.3MB与49ms一步均为未核宣传，不证明协议兼容。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](../cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
 - [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](../cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
 - [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](../cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
@@ -97,7 +99,7 @@
 - [Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码](../cases/kampus-ai-mvp-figma-token-reconstruction.md) — 作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。 **[未确认使用 REA · 进行中]**
 - [从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述](../cases/claude-code-hooks-harness-security-layer-report.md) — 作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。 **[未确认使用 REA · 进行中]**
 - [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](../cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
-- [GPT-code-video-skills本地探针：两片实测指出漏镜头与占位边界](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — XiamiToZero报告18.97秒片仅一镜，39秒片默认漏切、降阈值后由4到9镜；抽帧不花模型Token不等于免费出片，VIDEO.md只是骨架。 **[其他 AI 逆向 · 相关项目]**
+- [GPT-code-video-skills：切镜测试与662项清单、提示占位的更正](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — 新试用者报告9秒拼接片找全3镜、252秒片约45秒处理，但未跑完整Agent流程或测反推质量；662项是链接清单，所谓融合源码被更正为文档改写与新脚本。旧漏镜测试仍保留。 **[其他 AI 逆向 · 相关项目]**
 - [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](../cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**
 - [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](../cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
 - [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](../cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
@@ -175,7 +177,7 @@
 - [逆向Paper Mac应用添加组件与着色器：作者称扩展可经MCP供AI操作](../cases/paper-mac-custom-components-shaders-mcp-extension.md) — 作者称逆向Paper Mac应用，添加原生属性控制的自定义组件与着色器，并兼容Paper MCP由AI创建更新；逆向阶段是否使用AI未说明。 **[未确认使用 REA · 相关项目]**
 - [百度网盘绿色版idea：读者因AI逆向进展提出自己写客户端](../cases/baidu-netdisk-ai-clean-client-idea.md) — 作者问何时有绿色版百度网盘，并说没有就自己写；只记录具体客户端方向，不猜测下载提速、会员绕过或已实现功能。 **[其他 AI 逆向 · 待验证]**
 - [Hyperliquid节点与撮合服务器：作者称派DeepSeek v4 flash多Agent反编译](../cases/hyperliquid-deepseek-agent-node-matching-server-decompile.md) — 作者自述已启动Agent群研究Hyperliquid节点和撮合服务器，希望fork、去费并将终局降到5ms；目标不是已测成果。 **[其他 AI 逆向 · 进行中]**
-- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword把Agent答案接回字节证据；MacBook／OpenCode用户对照IDA时18函数中8项partial，回复仍在问Agent如何处理。旧tar速度和0.2.2 GUI限制保留；没有语义准确率或本合集复测。 **[其他 AI 逆向 · 分析测试]**
+- [Zword让Agent追到原始字节：Rust逆向引擎、分页MCP与有边界的回放评测](../cases/zword-agent-binary-evidence-reverse-engineering-engine.md) — Zword 0.2.3扩展68000、NE与Cortex-M，项目报告原生回放1233/1600对旧版1203；旧sweep须重建。保留用户18函数8项partial的限制，不把complete或速度当语义正确。 **[其他 AI 逆向 · 分析测试]**
 - [等Mac版Voicemeeter六年：用户向VB_Audio提出AI与REA重建请求](../cases/voicemeeter-mac-ai-rea-rebuild-request.md) — 用户明确提Voicemeeter、Mac、AI和REA，希望补上跨平台音频工具；没有作者开始开发、兼容性或实现证据。 **[REA · 待验证]**
 - [Apereo CAS入侵中的加密类逆向：调查转述称Agent仅用主机工具、不足六分钟](../cases/apereo-cas-agent-proprietary-encryption-class-incident.md) — CrowdStrike调查转述称人引导LLM Agent不足六分钟研究专有加密类；后续帖称用于解密凭据，并明确模型只是猜测。未读原调查或样本，不把事件速度当评测。 **[其他 AI 逆向 · 待验证]**
 - [停更iSee图片工具重建：作者提出AI逆向后用Rust重写](../cases/isee-ai-rust-image-editor-rewrite.md) — 作者因iSee轻便无广告而长期使用，称AI让逆向并用Rust重写更容易；没有实现或兼容性证据，完成程度不明。 **[其他 AI 逆向 · 待验证]**

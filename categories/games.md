@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [GTA VI着色器库idea：Raphy_Arch建议REA配前沿AI提取整理](../cases/raphy-arch-gta6-rea-shader-library-idea.md) — 在所谓GTA6 PC移植争论中，Raphy_Arch提出让REA与前沿AI把游戏着色器整理成库；没有报告自己做过或提供产物。 **[REA · 待验证]**
 - [Prototype到Switch：Reticent转述ruje以AI辅助逆向引擎并用C重建](../cases/ruje-prototype-switch-c-ai-native-port-report.md) — 转述称原生Switch NRO在默认1GHz下20+fps，稳定30fps是目标且尚未发布；AI分工与性能未核。 **[其他 AI 逆向 · 进行中]**
 - [先反编译武器Blueprint再交Claude：Dreddsy的UEFN上下文准备](../cases/dreddsy-uefn-weapon-blueprint-claude-grounding.md) — 两条回复称把UEFN武器蓝图反编译结果交Claude，避免猜测；没有具名武器、输出或修改效果。 **[其他 AI 逆向 · 进行中]**
 - [AI反编译去证书依赖、接自定义服务器：停服游戏保存idea](../cases/ai-game-certificate-removal-user-server-preservation-idea.md) — default.xbe建议AI反编译游戏并解除证书依赖，让玩家自设服务器；父串确认保存背景，无具体游戏或实施。 **[其他 AI 逆向 · 待验证]**
@@ -572,7 +573,7 @@
 - [ROM到Zig／SDL：icpolicy称Codex重建游戏后加上像素法线光照](../cases/icpolicy-codex-rom-zig-sdl-pixel-lighting.md) — icpolicy称以ROM为参考让Codex反编译到Zig／SDL，再用Rust像素法线库增加光照；游戏未命名，作者明确不能分发。 **[其他 AI 逆向 · 待验证]**
 - [Stefan 3D AI：REA提取平台游戏跑跳参数，交Claude Code制作新游戏](../cases/stefan-platformer-rea-run-jump-targets.md) — Stefan称用Opus 5.5与REA从一款未命名的3D平台游戏提取跑跳数值，作为Claude Code制作自己游戏的目标；未给参数、原游戏名或逐帧对照。 **[REA · 待验证]**
 - [Vice City浏览器版：基于reVC既有逆向引擎的AI辅助移植转述](../cases/vice-city-wasm-revc-ai-browser-port-report.md) — Shivansh Gupta介绍oalanicolas基于reVC/wasm-revc把2002年Vice City移到浏览器，归因Codex集成测试、Claude界面及Gemini优化；性能与token数尚属转述。 **[其他 AI 逆向 · 待验证]**
-- [塞尔达传说：众神的三角力量2：逐函数重建边界与v0.2.26原生移植转述](../cases/albw-llm-function-matching-decomp.md) — 保留albw-decomp-ai的美版单函数匹配与hack边界，新增spacestate1的v0.2.26原生移植转述；移植需欧版自有ROM，不能用可玩性倒证旧匹配指标。 **[其他 AI 逆向 · 进行中]**
+- [众神的三角力量2：AI反编译基础上的v0.6.2原生移植与旧匹配边界](../cases/albw-llm-function-matching-decomp.md) — v0.6.2介绍称Pixel 6的重负荷区域由30—48升到59—60fps，支持单屏与重做菜单；两处Boss后过场仍崩溃。承接albw-decomp-ai，不把原生可玩性当旧美版单函数匹配的验证。 **[其他 AI 逆向 · 进行中]**
 - [《怪物史莱克2》：研究重制版性能与反编译原作放大画面的两种 AI 愿望](../cases/shrek2-ai-decompile-upscale-ideas.md) — 两条补审回复分别建议Claude首日反编译重制版，以及AI反编译原作并提升画面；父帖确认Shrek 2，但没有实施成果。 **[其他 AI 逆向 · 待验证]**
 - [Anthem：REA 研究客户端、移入 Unreal 的建议与缺失掉落表边界](../cases/anthem-rea-unreal-client-loot-boundary.md) — Reddit Lies建议用REA反编译Anthem并把资产带入Unreal，后续称自己的反编译找不到服务器下发的掉落表；不证明完整游戏或后端已恢复。 **[REA · 进行中]**
 - [Reflex：用 AI 反编译研究旧代码、再制作续作的愿望](../cases/reflex-ai-decompile-sequel-idea.md) — swaguley询问Rainbow Studios能否用AI反编译Reflex，为Reflex 2找回实现依据；没有开发或代码恢复结果。 **[其他 AI 逆向 · 待验证]**
