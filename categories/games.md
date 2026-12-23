@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画](../cases/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — 回复者称Claude Code分解Genesis ROM逻辑并逐帧对照，再用NB3整段重画素材，保留物理和动画时序；报告Mac、Apple TV与iPhone原生运行，但游戏名、源码和对照未提供。 **[其他 AI 逆向 · 待验证]**
+- [OpenSARAC：Claude Code主写水下旧游戏引擎，发布日与账号限制须分开看](../cases/opensarac-claude-code-underwater-game-reimplementation.md) — 项目承认Claude Code编写多数代码、测试和文档，人类指导审查；重建The SARAC Project单人及多人引擎，须自有资产。v1.0.0实际发布12月19日，初版账号无密码。 **[其他 AI 逆向 · 进行中]**
+- [Wii Fit U模型格式：读者建议让AI研究尚未解开的文件](../cases/wii-fit-u-model-format-ai-analysis-idea.md) — 回复者认为Wii Fit U模型文件尚未被解析，提出用AI反编译的idea；无格式名、样本、工具、模型或成功报告，不认定社区确实无人解决。 **[其他 AI 逆向 · 待验证]**
 - [Qwen4重做网页mc：Guo报告已部署，实体与部分事件仍缺](../cases/guo-qwen4-minecraft-web-rebuild-report.md) — Guo自述用Qwen4无审核版REA重做mc并部署网页，称流畅近本地；实体与一些事件尚未实现，没有帧率或兼容性对照。 **[REA · 进行中]**
 - [GTA VI着色器库idea：Raphy_Arch建议REA配前沿AI提取整理](../cases/raphy-arch-gta6-rea-shader-library-idea.md) — 在所谓GTA6 PC移植争论中，Raphy_Arch提出让REA与前沿AI把游戏着色器整理成库；没有报告自己做过或提供产物。 **[REA · 待验证]**
 - [Prototype到Switch：Reticent转述ruje以AI辅助逆向引擎并用C重建](../cases/ruje-prototype-switch-c-ai-native-port-report.md) — 转述称原生Switch NRO在默认1GHz下20+fps，稳定30fps是目标且尚未发布；AI分工与性能未核。 **[其他 AI 逆向 · 进行中]**

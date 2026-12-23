@@ -1,7 +1,7 @@
 # Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版
 
 分类：应用与客户端 · 其他 AI 逆向
-记录日期：2026-12-16
+记录日期：2026-12-17
 阶段：进行中
 
 2026年12月15日13:26:34的yishan（@tspy）与15:46:09的傅盛（@FuSheng_0306）转述Freefall。旧补取定位Walid（@WalidBou07）同日08:39:22原帖：用Skydive研究自身，30分钟后有替代版，归因Astra6.3与Fable5.2。原帖早于当时窗口，为定位补证；REA只见评论，作者调用未确认。
@@ -24,10 +24,13 @@ Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验�
 
 发布说明列Guide只指点不点击、Mac本地按键语音转写、单App隐私、敏感操作确认及双Esc停止，均为设计主张而非本合集安全测试。Live仍为预览、真实模型结果仍在测量。安装包存在不等于追平Skydive，旧固定README无Windows／Linux也不代表后续版本都不支持；旧Gemini报告没有提交，不能据新版推断问题已修复。只读公开帖子、README、许可证与发布说明，未测试新默认、构建、授权桌面或运行模型。
 
+12月17日18:04:48的新候选转述一位V2EX使用者接DeepSeek4.1flash后连基本页面点击也未完成，用户猜测找不到点击位置。转述同时说明用户未体验原版Skydive，不能做直接对照；评论中的专用模型、全双工成本与服务端重要性均是推测。未取得V2EX原文、截图、日志、模型设置或Freefall版本，不确认根因，也不把这次失败外推所有模型和模式。保留它作为较弱的二手负面使用证据，与此前Gemini报告分开，不声称独立复现。
+
 12月16日20:20候选1赞、481浏览、0转发、2回复；21:34候选9赞、399浏览、0转发、4回复；只读资产元数据，不以下载量验证功能。
 两候选快照1赞／154浏览、4赞／677浏览；12月15日较晚补取原帖4718赞、491265浏览、387转发、301回复，不替换候选或证明功能。
 12月16日14:45候选0赞、19浏览、0转发、0回复；Open-Skydive是许可证确认的Freefall衍生，不累计为新逆向案例。
 12月16日18:19候选0赞、103浏览、0转发、1回复；安装试用为第三方自述，视频未观看。
+12月17日18:04候选封存1赞、111浏览、0转发、1回复；DeepSeek4.1flash点击失败为二手转述，V2EX原文未取得。
 
 ## 来源
 
@@ -44,5 +47,6 @@ Live约1fps仍预览，OpenAI Realtime未接真实API测试，Qwen实时实验�
 - [补充衍生版固定README，提交2026-12-16 02:17:38北京时间，窗口前](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/README.md)
 - [补充同固定版LICENSE，确认Freefall原作版权，窗口前](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/LICENSE)
 - [Gemini接入的安装试用负面自述，2026-12-16 18:19:00北京时间](https://x.com/i/status/2133144856092606490)
+- [DeepSeek4.1flash基本点击失败的V2EX体验转述，2026-12-17 18:04:48北京时间](https://x.com/i/status/2133503670063120406)
 
 [English](en/freefall-skydive-astra-fable-open-source-alternative.md) | [返回目录](../README.zh-CN.md)

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [heimdall-rs接Agent：从未验证合约字节码到伪代码，再用执行轨迹互查](../cases/heimdall-rs-llm-bytecode-trace-crosscheck-workflow.md) — 安全工具介绍建议把heimdall-rs的EVM反编译和trace交Claude Code／Codex，称支持可选LLM后处理；没有实际合约或测试，不把伪代码当原源码。 **[其他 AI 逆向 · 相关项目]**
 - [Wasm反编译对照：先让Claude改工具，再给模型测试反馈](../cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md) — Massidda等报告Claude辅助的静态阶段将测试通过率从13.8%升至88.1%；单轮LLM降至84.7%，测试反馈升至97.1%，不是原源码或全程序等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [拆解Pleiades发现候选生物标记：Goodfire从模型特征回到小队列验证](../cases/goodfire-prima-mente-epigenetic-model-biomarker-report.md) — Goodfire研究Prima Mente的Pleiades，用探针与SAE定位cfDNA长度特征；项目报告在25人独立队列上代理模型AUROC 0.78、混合特征0.84，非临床验证。 **[其他 AI 逆向 · 分析测试]**
 - [定位内部组件再重训：Goodfire让LLM幻觉减半的未核回顾](../cases/goodfire-llm-hallucination-internal-retraining-report.md) — Goodfire融资回顾称其定位LLM内部相关组件后定向重训，令幻觉减半；未命名模型、基准或绝对错误率，不能当成通用减幻觉保证。 **[其他 AI 逆向 · 待验证]**

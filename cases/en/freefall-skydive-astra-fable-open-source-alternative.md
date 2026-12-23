@@ -1,7 +1,7 @@
 # Freefall: Walid studies Skydive with itself, then builds a voice-and-screen alternative with Astra and Fable
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-16
+Record date: 2026-12-17
 Stage: In progress
 
 At 13:26:34 and 15:46:09 Beijing time on December 15, 2026, yishan (@tspy) and Fu Sheng (@FuSheng_0306) relay Freefall. Earlier retrieval identifies Walid's (@WalidBou07) original at 08:39:22: he says he studied Skydive with itself and had an alternative thirty minutes later, crediting Astra6.3 and Fable5.2. The original predates that window and serves identification. REA appears only in commentary, not confirmed author use.
@@ -24,10 +24,13 @@ A December 16 candidate at 20:20:18 introduces v0.2.0's native Windows preview M
 
 Release notes describe Guide pointing without clicking, on-device push-to-talk transcription on Mac, single-app privacy, sensitive-action confirmations and double-Esc stopping. These are design claims, not safety tests here. Live remains a preview with real-model results still being measured. Packages do not establish Skydive parity; the older pinned README's lack of Windows/Linux does not describe every later revision. The earlier Gemini user supplied no commit, so no fix is inferred from this release. Only public posts, READMEs, license and release notes were read. No new defaults were tested, build performed, desktop permissions granted or model run.
 
+A new candidate at 18:04:48 on December 17 relays a V2EX user's report that even basic page clicking failed with DeepSeek4.1flash, with that user guessing the click location could not be found. The retelling also says the user had not tried original Skydive and could not compare it directly. Comments about specialized models, full-duplex costs and server-side importance are speculation. The V2EX original, screenshots, logs, model settings and Freefall revision were not obtained. No root cause is established, nor does this failure generalize to every model or mode. It is retained as weaker, second-hand negative usage evidence, separately from the earlier Gemini report, not independent reproduction.
+
 December 16 at 20:20 candidate: 1 like, 481 views, 0 reposts, 2 replies. 21:34 candidate: 9 likes, 399 views, 0 reposts, 4 replies. Only asset metadata was read; download counts do not validate features.
 Candidate snapshots: 1 like/154 views and 4 likes/677 views. Later December 15 original retrieval: 4,718 likes, 491,265 views, 387 reposts, 301 replies; this neither replaces candidate snapshots nor verifies features.
 December 16 at 14:45 candidate: 0 likes, 19 views, 0 reposts, 0 replies. Open-Skydive is a license-confirmed Freefall derivative, not an additional reversing case.
 December 16 at 18:19 candidate: 0 likes, 103 views, 0 reposts, 1 reply. The installation trial is third-party testimony; its video was not watched.
+Sealed December 17 at 18:04 candidate: 1 like, 111 views, 0 reposts, 1 reply. DeepSeek4.1flash clicking failure is second-hand; the V2EX original was not obtained.
 
 ## Sources
 
@@ -44,5 +47,6 @@ December 16 at 18:19 candidate: 0 likes, 103 views, 0 reposts, 1 reply. The inst
 - [Supplementary derivative README, committed December 16, 2026 at 02:17:38 Beijing time, before the window](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/README.md)
 - [Supplementary LICENSE at the same revision, confirming Freefall original-work copyright, before the window](https://github.com/Anil-matcha/open-skydive/blob/e6b7af6dabd70ba81b14d096725f147a3d99dc8f/LICENSE)
 - [Negative installation report with Gemini, December 16, 2026 at 18:19:00 Beijing time](https://x.com/i/status/2133144856092606490)
+- [Retelling of a V2EX user's basic clicking failure with DeepSeek4.1flash, December 17, 2026 at 18:04:48 Beijing time](https://x.com/i/status/2133503670063120406)
 
 [中文](../freefall-skydive-astra-fable-open-source-alternative.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

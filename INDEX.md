@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4033 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4039 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（739）
+- [游戏与游戏保存](categories/games.md)（742）
 - [硬件与设备互通](categories/hardware.md)（1021）
-- [应用与客户端](categories/apps.md)（1597）
-- [算法与功能重建](categories/algorithms.md)（676）
+- [应用与客户端](categories/apps.md)（1599）
+- [算法与功能重建](categories/algorithms.md)（677）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画](cases/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — 回复者称Claude Code分解Genesis ROM逻辑并逐帧对照，再用NB3整段重画素材，保留物理和动画时序；报告Mac、Apple TV与iPhone原生运行，但游戏名、源码和对照未提供。 **[其他 AI 逆向 · 待验证]**
+- [OpenSARAC：Claude Code主写水下旧游戏引擎，发布日与账号限制须分开看](cases/opensarac-claude-code-underwater-game-reimplementation.md) — 项目承认Claude Code编写多数代码、测试和文档，人类指导审查；重建The SARAC Project单人及多人引擎，须自有资产。v1.0.0实际发布12月19日，初版账号无密码。 **[其他 AI 逆向 · 进行中]**
+- [Wii Fit U模型格式：读者建议让AI研究尚未解开的文件](cases/wii-fit-u-model-format-ai-analysis-idea.md) — 回复者认为Wii Fit U模型文件尚未被解析，提出用AI反编译的idea；无格式名、样本、工具、模型或成功报告，不认定社区确实无人解决。 **[其他 AI 逆向 · 待验证]**
 - [Qwen4重做网页mc：Guo报告已部署，实体与部分事件仍缺](cases/guo-qwen4-minecraft-web-rebuild-report.md) — Guo自述用Qwen4无审核版REA重做mc并部署网页，称流畅近本地；实体与一些事件尚未实现，没有帧率或兼容性对照。 **[REA · 进行中]**
 - [GTA VI着色器库idea：Raphy_Arch建议REA配前沿AI提取整理](cases/raphy-arch-gta6-rea-shader-library-idea.md) — 在所谓GTA6 PC移植争论中，Raphy_Arch提出让REA与前沿AI把游戏着色器整理成库；没有报告自己做过或提供产物。 **[REA · 待验证]**
 - [Prototype到Switch：Reticent转述ruje以AI辅助逆向引擎并用C重建](cases/ruje-prototype-switch-c-ai-native-port-report.md) — 转述称原生Switch NRO在默认1GHz下20+fps，稳定30fps是目标且尚未发布；AI分工与性能未核。 **[其他 AI 逆向 · 进行中]**
@@ -1792,9 +1795,11 @@
 
 ### 应用与客户端
 
+- [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目称读取language_server内嵌资源，以回环桥接启用6957条官方中文文案；AI负责受确认约束的配置，不证明AI发现这些资源，也不等于无系统改动。 **[其他 AI 逆向 · 相关项目]**
+- [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
-- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — CARV1N介绍DeskDive以Rust单文件和MCP提供Skydive式多模型桌面操控；16.3MB与49ms一步均为未核宣传，不证明协议兼容。 **[其他 AI 逆向 · 相关项目]**
+- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust单文件和MCP提供Skydive式桌面操控；新转述补充v0.2.0平台毛边、物理输入暂停和云模式持续外发边界。16.3MB、49ms一步仍未核，不证明协议兼容。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
 - [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
 - [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
@@ -1834,7 +1839,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；Gemini用户报告中断与偏题。补读v0.2.0确认Windows／Linux预览包，不覆盖旧版Mac限定或证明稳定；本地程序仍可发屏到云模型。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；Gemini用户曾报告中断，新转述称DeepSeek4.1flash基本点击失败。v0.2.0有Windows／Linux预览包，但不是原版能力或稳定性证明，本地程序仍可发屏到云模型。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -3392,6 +3397,7 @@
 
 ### 算法与功能重建
 
+- [heimdall-rs接Agent：从未验证合约字节码到伪代码，再用执行轨迹互查](cases/heimdall-rs-llm-bytecode-trace-crosscheck-workflow.md) — 安全工具介绍建议把heimdall-rs的EVM反编译和trace交Claude Code／Codex，称支持可选LLM后处理；没有实际合约或测试，不把伪代码当原源码。 **[其他 AI 逆向 · 相关项目]**
 - [Wasm反编译对照：先让Claude改工具，再给模型测试反馈](cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md) — Massidda等报告Claude辅助的静态阶段将测试通过率从13.8%升至88.1%；单轮LLM降至84.7%，测试反馈升至97.1%，不是原源码或全程序等价证明。 **[其他 AI 逆向 · 分析测试]**
 - [拆解Pleiades发现候选生物标记：Goodfire从模型特征回到小队列验证](cases/goodfire-prima-mente-epigenetic-model-biomarker-report.md) — Goodfire研究Prima Mente的Pleiades，用探针与SAE定位cfDNA长度特征；项目报告在25人独立队列上代理模型AUROC 0.78、混合特征0.84，非临床验证。 **[其他 AI 逆向 · 分析测试]**
 - [定位内部组件再重训：Goodfire让LLM幻觉减半的未核回顾](cases/goodfire-llm-hallucination-internal-retraining-report.md) — Goodfire融资回顾称其定位LLM内部相关组件后定向重训，令幻觉减半；未命名模型、基准或绝对错误率，不能当成通用减幻觉保证。 **[其他 AI 逆向 · 待验证]**

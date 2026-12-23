@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 4033 个案例与项目
+# 4039 个案例与项目
 
-**最近案例来源更新：**2026 年 12 月 17 日 15:41 · **最近维护：**2026 年 12 月 23 日 16:04 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
+**最近案例来源更新：**2026 年 12 月 19 日 14:18（补充发布说明）· **最近维护：**2026 年 12 月 23 日 20:16 · 北京时间（UTC+8）；数量统计截至此次维护，来源日期与连续证据截止另行标明。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建旧编译器，让原机N64联网，读懂机床梯形图，把Switch细腻振动带到其他手柄上；再看Wasm研究，理解为什么代码变好读后仍要测行为。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建旧编译器，让原机N64联网，读懂机床梯形图，重做水下旧游戏引擎；再看Wasm研究，理解为什么代码变好读后仍要测行为。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-17`介绍；`2026-12-16`固定0.2.3发布说明 — **Rust与分页MCP**把伪代码接回指令。项目报告**1233／1600原生回放通过**，68000／NE仍初步支持，旧sweep须重建。用户**18函数中8项partial**的限制仍在，速度不是正确率。已读文档未运行，样本文本可注入Agent。`分析测试`
@@ -33,7 +33,7 @@
 7. **[Lawnbreak：换掉云模块，保留喷灌控制器](cases/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06`作者文章；`2026-12-07`介绍 — Nicholas Page将本地ESP-Me3替代方案归功**Claude、社区先行握手研究与自己的硬件测试**，报告**57条消息吻合并实际开阀**，也记录整流器引脚错误；只测自己的控制器，App仍在审核。已读文章，未复现。`进行中`
 8. **[RenHDrum：保留Switch振动的细节](cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md)** · `2026-12-17`介绍；`2026-12-11` v0.8.0发布 — Three-Dola归功**Claude、Gemini与社区先行研究**，用Rust把信号接到DualSense、Xbox等手柄。旧0.5宿主须用旧库，Linux／macOS仍待真手柄验证；已读文档，未测手感或时序。`进行中`
 9. **[众神的三角力量2：AI反编译基础上的原生移植](cases/albw-llm-function-matching-decomp.md)** · `2026-12-17` v0.6.2介绍 — spacestate1承接**albw-decomp-ai**，加入单屏与重做菜单。开发者测试据称让Pixel 6重负荷区域**30—48 → 59—60fps**，两处Boss后过场仍崩溃。须自备欧版游戏，原生可玩性不倒证旧美版单函数匹配率；本合集未运行。`进行中`
-10. **[Freefall：研究Skydive，再做语音控屏](cases/freefall-skydive-astra-fable-open-source-alternative.md)** · `2026-12-16`介绍与v0.2.0发布说明 — Walid归功**Skydive研究、Astra与Fable**，30分钟不是总工时。官方现列**Windows MSI与Linux AppImage预览**，仍需真实机器测试。Gemini用户曾报告中断与偏题，非同条件对照；本地程序仍可向云模型发屏，Live仍是预览。已读发布说明，未运行桌面。`进行中`
+10. **[OpenSARAC：找回水下贸易与战斗](cases/opensarac-claude-code-underwater-game-reimplementation.md)** · `2026-12-17`介绍；`2026-12-19`补充v1.0.0发布 — 项目将多数代码、测试与文档归功**人类审查下的Claude Code**，单人引擎与多人服务器须**自备原游戏资产**。德文数据为项目已测，英文未测、日文未完整，初版服务器账号无密码。正式发布晚于介绍；已读文档，未运行游戏。`进行中`
 
 ## 经典案例
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **739** |
+| [游戏与游戏保存](categories/games.md) | **742** |
 | [硬件与设备互通](categories/hardware.md) | **1021** |
-| [应用与客户端](categories/apps.md) | **1597** |
-| [算法与功能重建](categories/algorithms.md) | **676** |
+| [应用与客户端](categories/apps.md) | **1599** |
+| [算法与功能重建](categories/algorithms.md) | **677** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
