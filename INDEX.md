@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4049 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4052 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（742）
-- [硬件与设备互通](categories/hardware.md)（1022）
+- [硬件与设备互通](categories/hardware.md)（1023）
 - [应用与客户端](categories/apps.md)（1605）
-- [算法与功能重建](categories/algorithms.md)（680）
+- [算法与功能重建](categories/algorithms.md)（682）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -771,6 +771,7 @@
 
 ### 硬件与设备互通
 
+- [停产Amazon Dash按钮：作者称Claude相关替代固件接近完成](cases/amazon-dash-buttons-claude-replacement-firmware-report.md) — 作者称为停产Amazon Dash按钮编写全新固件已接近完成，随后因Claude遇阻抱怨；未给硬件代次、源码或真机结果，不认定已完成刷写。 **[其他 AI 逆向 · 进行中]**
 - [Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究](cases/oura-ring5-codex-claude-mac-companion.md) — 作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。 **[REA · 进行中]**
 - [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**
 - [旧主板上的双V100：don lee想用REA研究TP2不能运行的原因](cases/donlee-v100-old-motherboard-rea-tp2-idea.md) — don lee将两张32GB V100装进2017年旧机，称旧CPU／主板使TP2无法工作，打算用REA研究或换硬件；尚无诊断与修复结果。 **[REA · 待验证]**
@@ -827,7 +828,7 @@
 - [HTC One M8旧机恢复：日报转述本地Qwen与Hermes编写刷机工具](cases/htc-one-m8-hermes-qwen-local-firmware-recovery-report.md) — 日报称Reddit用户以本地Qwen4-35B-A3B配Hermes Agent救回OTA后循环启动的HTC One M8，AI写刷机工具、人按组合键；未取得原串或日志。 **[其他 AI 逆向 · 待验证]**
 - [B02N与EKD01电助力车显示器：两年逆向后以Gemini／qwen3.5完成Android应用](cases/b02n-ekd01-ebike-display-android-gemini-qwen.md) — 法语作者称为Bafang与Tongsheng电机用B02N/EKD01显示器开发Android应用，断续逆向两年，以Gemini和本地qwen3.5收尾并征反馈；未核协议或真机兼容。 **[其他 AI 逆向 · 进行中]**
 - [GateCam：AI研究小米摄像头流，区分家人与陌生人](cases/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani称用AI取得摄像头RTSP；后续GateCam回复补充Xiaomi 360、家用笔记本CPU识别与语音问候家人，未有准确率或完整型号。 **[其他 AI 逆向 · 待验证]**
-- [deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测](cases/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。 **[其他 AI 逆向 · 相关项目]**
+- [deftory仪器盒：从仪器互通到Codex修正ESP32的PWM复测转述](cases/deftory-agent-lab-instrument-firmware-loop.md) — 仪器盒连接Agent与示波器等设备；新帖转述Codex测量故意刷错固件的ESP32引脚，修正PWM后重刷复测。无波形、固件或独立验证，预售与审批保护仍是报告。 **[其他 AI 逆向 · 相关项目]**
 - [mt_wifi闭源驱动：AI发现无线认证漏洞的二手报告](cases/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — 新转述明确GL-MT6000固件4.11.4与mt_wifi 7.6.7.1，区分8项无线实测问题和另47项模拟/二进制发现；多数发现借助LLM仍为研究者归因，未核原始披露。 **[其他 AI 逆向 · 待验证]**
 - [家用路由器断流后：王德芙转述AI分析固件并取得临时root shell](cases/v2ex-home-router-ai-firmware-root-shell-report.md) — 王德芙转述V2EX用户让AI分析固件、配置与管理后端，取得路由器root shell；未具名型号或模型，SSH重启失效，不代表断流已修好。 **[其他 AI 逆向 · 待验证]**
 - [Glove80反复断连：Derek称Neon查UF2固件差异并补丁键位](cases/derek-glove80-neon-uf2-zmk-repair.md) — Derek称AI检查macOS/BLE日志、做bootloader A/B与UF2逆向，找到不匹配的2024 ZMK构建，刷v26.09并补丁键位；未给修复后稳定时长。 **[其他 AI 逆向 · 待验证]**
@@ -3404,6 +3405,8 @@
 
 ### 算法与功能重建
 
+- [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
+- [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。 **[未确认使用 REA · 分析测试]**
 - [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**
 - [从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照](cases/gemini-banana3-fresh-chat-image-prompt-comparison.md) — 作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。 **[其他 AI 逆向 · 分析测试]**
 - [把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写](cases/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — 回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。 **[未确认使用 REA · 待验证]**

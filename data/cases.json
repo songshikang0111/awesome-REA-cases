@@ -1,5 +1,56 @@
 [
   {
+    "id": "colab-open-model-selection-captcha-parameter-tracing",
+    "title": "Colab上的验证码参数回溯：作者尝试开源模型辅助研究",
+    "category": "algorithms", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。",
+    "description": "2026年12月18日01:51:06（北京时间），中文帖作者称尝试在Colab部署开源未审查模型，用于‘选择验证码参数回溯逆向’。具体目标是理解某类选择验证码的参数，而非仅讨论模型是否愿意回答。作者感叹这一步过去要几天甚至一周，但没有提供本次实际耗时或完成比例，不能改写成等量工时节省。\n\n帖子未给出验证码服务、站点、参数名称、模型名称和版本、输入输出或测试记录。‘未审查’是作者对模型的描述，不代表本合集确认其训练、能力或许可。没有报告完整验证流程成功，不推定验证码可被自动求解、权限被绕过或已用于真实站点。本条仅记录进行中的AI辅助参数研究，不提供绕过步骤。作者署名在封存材料中为空；未运行模型、访问验证码或取得附件内容，短链未核，REA未提及。",
+    "sources": [{"label": "Colab部署模型并回溯选择验证码参数的自述，2026-12-18 01:51:06北京时间", "url": "https://x.com/i/status/2133621020775084490"}],
+    "snapshot_date": "2026-12-18",
+    "metadata": ["封存快照0赞、22浏览、0转发、0回复；‘几天甚至一周’是作者对以往工作的回顾，不是本次计时。"],
+    "en": {
+      "title": "Tracing CAPTCHA parameters in Colab: an author tries open-model assistance",
+      "summary": "An author reports deploying an open, supposedly uncensored model in Colab to trace selection-CAPTCHA parameters. The service, model, parameters and validation records are absent; no CAPTCHA bypass is established.",
+      "description": "At 01:51:06 Beijing time on December 18, 2026, a Chinese post reports trying an open, supposedly uncensored model deployed in Colab for reverse tracing of selection-CAPTCHA parameters. The concrete target is understanding parameters in a type of selection CAPTCHA, not merely discussing whether a model will answer. The author remarks that this step used to take days or even a week, but provides neither the current elapsed time nor completion percentage. That retrospective is not converted into an equivalent labor-saving claim.\n\nThe post supplies no CAPTCHA provider, site, parameter names, model name/version, inputs/outputs or test records. Uncensored is the author's characterization, not confirmation here of training, capability or licensing. There is no report of a successful full verification flow, and automatic solving, authorization bypass or real-site deployment is not inferred. This records ongoing AI-assisted parameter research only, without bypass instructions. Sealed author attribution is empty. No model was run, CAPTCHA accessed or attachment content obtained; short links were not verified and REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 0 likes, 22 views, 0 reposts, 0 replies. Days or even a week is the author's recollection of earlier work, not a timed result for this attempt."],
+      "source_labels": ["Author report of deploying a model in Colab to trace selection-CAPTCHA parameters, December 18, 2026 at 01:51:06 Beijing time"]
+    }
+  },
+  {
+    "id": "astra-video-compression-token-count-blackbox-report",
+    "title": "Astra视频压缩黑箱研究：作者称token预测匹配全部测试片",
+    "category": "algorithms", "rea": "unknown", "status": "analysis-test",
+    "summary": "作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。",
+    "description": "2026年12月18日02:21:19（北京时间），英文帖作者称自己可能逆向出了GPT-6.3 Astra的视频压缩机制。其假说是从左到右贪心配对相邻帧，第一帧完整保留，第二帧按32×32图块计算SSIM（结构相似度），丢弃相似度高于0.95的块，但始终保留左上和右下角块。作者认为与DIVE-Bench的GRT类似，并称自己对每个测试视频的token数量预测都精确匹配。\n\n这是对AI视频输入处理和计量行为的黑箱研究报告，不是官方公开的压缩规格或原始源码恢复。帖子链接博客、伪代码与边界案例，但这些内容未取得；没有测试视频数、尺寸、采样设置、完整计量记录或独立复验，不能由token数相同推出压缩实现唯一或适用于所有视频。产品名称沿用作者说法，未核官方版本；作者与被@的研究者不能混同。是否使用AI辅助分析未说明，REA记unknown。未调用模型、上传视频或执行代码，结果仅归因作者。",
+    "sources": [{"label": "Astra视频压缩规则与token预测对照自述，2026-12-18 02:21:19北京时间", "url": "https://x.com/i/status/2133628622401601651"}],
+    "snapshot_date": "2026-12-18",
+    "metadata": ["封存快照53赞、3410浏览、2转发、4回复；全部测试片匹配为作者自述，测试片数量未知。"],
+    "en": {
+      "title": "Black-box Astra video compression: an author reports exact token predictions on every test clip",
+      "summary": "An author proposes adjacent-frame redundancy removal in GPT-6.3 Astra, specifying 32×32 patches, a 0.95 SSIM threshold and retained corner patches, and reports exact token predictions on all test videos. The test set and logs were not obtained.",
+      "description": "At 02:21:19 Beijing time on December 18, 2026, an English post says its author may have reverse-engineered GPT-6.3 Astra's video compression. The proposed rule greedily pairs adjacent frames from left to right, keeps the first intact and computes SSIM (structural similarity) over 32×32 patches in the second. Patches scoring above 0.95 are dropped, but the top-left and bottom-right patches are always retained. The author compares this with DIVE-Bench's GRT and says token-count predictions matched every test video exactly.\n\nThis is a black-box investigation of AI video-input processing and metering, not an official compression specification or recovered original source. The post links a blog, pseudocode and corner cases, but these were not obtained. It gives no test-video count, dimensions, sampling settings, complete metering records or independent reproduction. Equal token counts do not uniquely identify an implementation or establish coverage of all videos. The product name follows the author's wording without official-version verification; the author is not conflated with the researchers tagged. AI assistance in the analysis is unspecified and REA is unknown. No model was called, videos uploaded or code executed. Outcomes are attributed only to the author.",
+      "metadata": ["Sealed snapshot: 53 likes, 3,410 views, 2 reposts, 4 replies. Exact matches across all test clips are author-reported; the number of clips is unknown."],
+      "source_labels": ["Author's Astra video-compression rules and token-prediction comparison, December 18, 2026 at 02:21:19 Beijing time"]
+    }
+  },
+  {
+    "id": "amazon-dash-buttons-claude-replacement-firmware-report",
+    "title": "停产Amazon Dash按钮：作者称Claude相关替代固件接近完成",
+    "category": "hardware", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者称为停产Amazon Dash按钮编写全新固件已接近完成，随后因Claude遇阻抱怨；未给硬件代次、源码或真机结果，不认定已完成刷写。",
+    "description": "2026年12月18日03:17:00（北京时间），英文帖作者称正为已无用／停产的Amazon Dash按钮编写全新固件，而且原本已经接近完成。Dash按钮在这里是被重新利用的旧设备目标，不是Amazon Blink摄像头或ESP32替代Echo的既有案例。作者紧接着问‘Why Claude?’，并表示需要网络安全模型访问权；结合上下文保守记录为Claude相关固件研究遭遇阻碍，不推定具体拒答原因或已取得其他模型。\n\n帖子没有说明按钮代次、芯片、固件功能、逆向方法、源码、刷写日志、测试结果或遇阻原文。不能声称按钮已经恢复联网、控制家居、摆脱云依赖或绕过设备保护。接近完成只是作者对进度的自述，保持in-progress；未取得引用帖与附件内容，封存署名为空。未下载、执行或刷写固件，也未连接设备；REA未提及。",
+    "sources": [{"label": "为停产Amazon Dash按钮编写固件及Claude遇阻的自述，2026-12-18 03:17:00北京时间", "url": "https://x.com/i/status/2133642635868811344"}],
+    "snapshot_date": "2026-12-18",
+    "metadata": ["封存快照3赞、131浏览、1转发、1回复；‘接近完成’不是已完成或通过硬件测试。"],
+    "en": {
+      "title": "Discontinued Amazon Dash buttons: an author reports nearly finished Claude-related replacement firmware",
+      "summary": "An author says new firmware for discontinued Amazon Dash buttons was nearly finished before a Claude-related obstacle. Hardware revisions, source and device results are absent; completed flashing is not established.",
+      "description": "At 03:17:00 Beijing time on December 18, 2026, an English post says its author was nearly done writing brand-new firmware for useless/discontinued Amazon Dash buttons. The target is reuse of an old device, not the existing Amazon Blink camera or ESP32 Echo-replacement cases. The author immediately asks 'Why Claude?' and says they need access to cybersecurity models. In context this is conservatively recorded as an obstacle during Claude-related firmware research, without inferring a specific refusal cause or access to another model.\n\nThe post does not identify the button generation, chip, firmware functionality, reversing method, source, flashing logs, test results or exact blocking response. Restored connectivity, home control, cloud independence and bypassed device protections are not claimed. Nearly finished is only the author's progress assessment, so status remains in-progress. The quoted post and attachments were not obtained; sealed author attribution is empty. No firmware was downloaded, executed or flashed and no device connected. REA is unmentioned.",
+      "metadata": ["Sealed snapshot: 3 likes, 131 views, 1 repost, 1 reply. Nearly finished does not mean completed or hardware-tested."],
+      "source_labels": ["Author report of firmware for discontinued Amazon Dash buttons and a Claude-related obstacle, December 18, 2026 at 03:17:00 Beijing time"]
+    }
+  },
+  {
     "id": "rea-web-context-dev-agent-visual-behavior-rebuild",
     "title": "REA-Web：先捕获公开网页，再让Agent对照画面与交互重建",
     "category": "apps", "rea": "other-ai", "status": "related-project",
@@ -3748,13 +3799,19 @@
   },
   {
     "id":"deftory-agent-lab-instrument-firmware-loop",
-    "title":"deftory仪器盒：把Agent接示波器、电源与J-Link做固件复测",
+    "title":"deftory仪器盒：从仪器互通到Codex修正ESP32的PWM复测转述",
     "category":"hardware", "rea":"other-ai", "status":"related-project",
-    "summary":"Omar Hernández转述Maker Faire所见deftory，称可测板、改刷固件再测，电压/电流改变须批准；349美元预售、2027年3月发货是报告非核验。",
-    "description":"2026年12月13日19:30:28（北京时间），Omar Hernández（@ohernandezdev）转述@ichirowo在深圳Maker Faire看到的deftory盒子：连接Claude Code、Codex或Cursor与桌上已有示波器、电源和J-Link，让AI测量电路板、改固件、刷写再测。它是AI研究硬件与固件的工具闭环，不是已展示某具名板卡被完整逆向。\n\n帖子称改变电压或限流前等待用户同意，预售价349美元、2027年3月发货。未核官方产品页、协议支持、型号矩阵、固件日志、硬件隔离或审批实现，不能把安全承诺写成验证过的保护，也不称已经发货。补取确认转述者及完整文字，未访问设备、刷固件、安装或运行Agent。与Jan个人实验室案例无共同实现证据，不合并；REA未说明。",
-    "sources":[{"label":"Omar Hernández转述deftory仪器盒，2026-12-13 19:30:28北京时间","url":"https://x.com/i/status/2132075678665232668"}],
-    "snapshot_date":"2026-12-13", "metadata":[],
-    "en":{"title":"deftory's instrument box: connecting agents to a scope, PSU and J-Link for firmware retesting","summary":"Omar Hernández relays a Maker Faire deftory device for measuring boards, modifying/flashing firmware and remeasuring, with approval before voltage/current changes. A $349 preorder and March 2027 shipping are unverified reports.","description":"At 19:30:28 Beijing time on December 13, 2026, Omar Hernández (@ohernandezdev) relays @ichirowo's sighting of a deftory box at Shenzhen Maker Faire: connect Claude Code, Codex or Cursor to an existing oscilloscope, PSU and J-Link so AI measures a board, changes firmware, flashes and measures again. It is an AI hardware/firmware investigation loop, not demonstrated full reversing of a named board.\n\nThe post says voltage/current-limit changes await user approval, with a $349 preorder and March 2027 shipping. Official product pages, protocols, model coverage, firmware logs, hardware isolation and approval implementation were not checked. Safety promises are not validated protection and shipping is not completed. Retrieval confirmed the reteller and complete wording. No device was accessed, firmware flashed or agent installed/run. Implementation identity with Jan's personal lab is unestablished, so the cases are not merged. REA use is unspecified.","metadata":[],"source_labels":["Omar Hernández relays the deftory instrument box, December 13, 2026 at 19:30:28 Beijing time"]}
+    "summary":"仪器盒连接Agent与示波器等设备；新帖转述Codex测量故意刷错固件的ESP32引脚，修正PWM后重刷复测。无波形、固件或独立验证，预售与审批保护仍是报告。",
+    "description":"2026年12月13日19:30:28（北京时间），Omar Hernández（@ohernandezdev）转述@ichirowo在深圳Maker Faire看到的deftory盒子：连接Claude Code、Codex或Cursor与桌上已有示波器、电源和J-Link，让AI测量电路板、改固件、刷写再测。它是AI研究硬件与固件的工具闭环，不是已展示某具名板卡被完整逆向。\n\n帖子称改变电压或限流前等待用户同意，预售价349美元、2027年3月发货。此前补取确认转述者及完整文字，但未核官方产品页、协议支持、型号矩阵、固件日志、硬件隔离或审批实现，不能把安全承诺写成验证过的保护，也不称已经发货。\n\n12月18日02:05:49的新候选回复@framesag并归因@deftoryhq，称演示者故意给ESP32刷入错误固件，再要求Codex输出指定PWM信号；Codex测引脚实际输出、修正代码、重刷板卡并用示波器再检查。新信息把通用仪器互通具体到一个已知错误注入的测量反馈情境，但仍为转述，不是从未知固件恢复源码。未给板型、PWM频率或占空比、原始波形、修改前后固件、执行记录或验收误差，不能确认信号是否达标、完全自主或安全。\n\n未取得新帖所引原演示，未访问设备、刷固件、安装或运行Agent，也未独立复测。与Jan个人实验室案例无共同实现证据，不合并；REA未说明，保留related-project状态。",
+    "sources":[{"label":"Omar Hernández转述deftory仪器盒，2026-12-13 19:30:28北京时间","url":"https://x.com/i/status/2132075678665232668"},{"label":"Codex修正ESP32 PWM并以示波器复测的转述，2026-12-18 02:05:49北京时间","url":"https://x.com/i/status/2133624723129225338"}],
+    "snapshot_date":"2026-12-18", "metadata":["12月18日候选封存0赞、48浏览、0转发、1回复；反馈闭环为转述，没有取得波形或运行日志。"],
+    "en": {
+      "title":"deftory's instrument box: from agent instrument access to a reported Codex/ESP32 PWM correction loop",
+      "summary":"The box connects agents to scopes and other instruments. A new post relays Codex measuring an ESP32 with deliberately wrong firmware, correcting PWM, reflashing and rechecking. Waveforms, firmware and independent verification are absent; preorder and approval protections remain reports.",
+      "description":"At 19:30:28 Beijing time on December 13, 2026, Omar Hernández (@ohernandezdev) relays @ichirowo's sighting of a deftory box at Shenzhen Maker Faire: connect Claude Code, Codex or Cursor to an existing oscilloscope, PSU and J-Link so AI measures a board, changes firmware, flashes and measures again. It is an AI hardware/firmware investigation loop, not demonstrated full reversing of a named board.\n\nThe post says voltage/current-limit changes await user approval, with a $349 preorder and March 2027 shipping. Earlier retrieval confirmed the reteller and complete wording, but official product pages, protocols, model coverage, firmware logs, hardware isolation and approval implementation were not checked. Safety promises are not validated protection and shipping is not completed.\n\nA new candidate at 02:05:49 on December 18 replies to @framesag and credits @deftoryhq. It says the demonstrator deliberately flashed incorrect firmware onto an ESP32, then asked Codex for a specific PWM signal. Codex reportedly measured the actual pin output, corrected the code, reflashed the board and checked again with the oscilloscope. This turns general instrument access into a concrete measurement-feedback scenario with an injected known error, but remains a retelling, not recovery of source from unknown firmware. The board model, PWM frequency or duty cycle, original waveforms, before/after firmware, execution records and acceptance tolerance are absent. Signal compliance, full autonomy and safety are not confirmed.\n\nThe original demonstration linked by the new post was not obtained. No device was accessed, firmware flashed or agent installed/run, and the test was not independently repeated. Implementation identity with Jan's personal lab is unestablished, so the cases are not merged. REA use is unspecified and status remains related-project.",
+      "metadata":["December 18 sealed candidate: 0 likes, 48 views, 0 reposts, 1 reply. The feedback loop is a retelling; waveforms and execution logs were not obtained."],
+      "source_labels":["Omar Hernández relays the deftory instrument box, December 13, 2026 at 19:30:28 Beijing time","Retelling of Codex correcting ESP32 PWM and rechecking with an oscilloscope, December 18, 2026 at 02:05:49 Beijing time"]
+    }
   },
   {
     "id":"mediatek-mt-wifi-ai-vulnerability-secondary-report",

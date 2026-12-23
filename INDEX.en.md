@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4049 entries**, organized by use case, without a Top-N or popularity threshold.
+**4052 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (742)
-- [Hardware and interoperability](categories/en/hardware.md) (1022)
+- [Hardware and interoperability](categories/en/hardware.md) (1023)
 - [Applications and clients](categories/en/apps.md) (1605)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (680)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (682)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -773,6 +773,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Discontinued Amazon Dash buttons: an author reports nearly finished Claude-related replacement firmware](cases/en/amazon-dash-buttons-claude-replacement-firmware-report.md) — An author says new firmware for discontinued Amazon Dash buttons was nearly finished before a Claude-related obstacle. Hardware revisions, source and device results are absent; completed flashing is not established. **[Other AI-assisted work · In progress]**
 - [An Oura Ring 5 Mac companion: Codex/Claude research, official APIs and REA Bluetooth work](cases/en/oura-ring5-codex-claude-mac-companion.md) — An author reports asking Codex/Claude to investigate a missing Oura Ring 5 Mac app, making a draft in twenty minutes and later combining official APIs with REA Bluetooth research. Work continues; code and device comparisons are absent. **[REA · In progress]**
 - [RenHDrum: Claude/Gemini-assisted Switch haptics across different controllers](cases/en/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola's Rust engine reconstructs Switch HD Rumble for DualSense, Xbox and other pads. v0.8.0 docs are available, but old 0.5 bridges are incompatible and Linux/macOS still need physical-controller testing. **[Other AI-assisted work · In progress]**
 - [Two V100s on an old motherboard: don lee proposes REA research into failed TP2](cases/en/donlee-v100-old-motherboard-rea-tp2-idea.md) — don lee reports two 32 GB V100s in a 2017 machine whose old CPU/motherboard supposedly prevents TP2, proposing REA research or a hardware upgrade. No diagnosis or fix is reported. **[REA · Needs verification]**
@@ -829,7 +830,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 - [Recovering an HTC One M8: a roundup credits local Qwen and Hermes with a custom flashing tool](cases/en/htc-one-m8-hermes-qwen-local-firmware-recovery-report.md) — A roundup says a Reddit user paired local Qwen4-35B-A3B with Hermes Agent to recover an OTA-bootlooped HTC One M8, with AI writing a flasher and a human pressing buttons. Original thread and logs were not obtained. **[Other AI-assisted work · Needs verification]**
 - [B02N and EKD01 e-bike displays: two years of reversing followed by Gemini/qwen3.5 Android-app assistance](cases/en/b02n-ekd01-ebike-display-android-gemini-qwen.md) — A French-language author reports an Android app for B02N/EKD01 displays used with Bafang and Tongsheng motors, after two years of intermittent reversing and finalization with Gemini and local qwen3.5. Protocol and device compatibility were not checked. **[Other AI-assisted work · In progress]**
 - [GateCam: AI research of a Xiaomi camera stream for recognizing familiar people](cases/en/gatecam-xiaomi-ai-rtsp-family-recognition.md) — Abdul Ghani reports AI-assisted RTSP access; a later GateCam reply adds Xiaomi 360, home-laptop CPU recognition and spoken family greetings, without accuracy results or a complete model identifier. **[Other AI-assisted work · Needs verification]**
-- [deftory's instrument box: connecting agents to a scope, PSU and J-Link for firmware retesting](cases/en/deftory-agent-lab-instrument-firmware-loop.md) — Omar Hernández relays a Maker Faire deftory device for measuring boards, modifying/flashing firmware and remeasuring, with approval before voltage/current changes. A $349 preorder and March 2027 shipping are unverified reports. **[Other AI-assisted work · Related project]**
+- [deftory's instrument box: from agent instrument access to a reported Codex/ESP32 PWM correction loop](cases/en/deftory-agent-lab-instrument-firmware-loop.md) — The box connects agents to scopes and other instruments. A new post relays Codex measuring an ESP32 with deliberately wrong firmware, correcting PWM, reflashing and rechecking. Waveforms, firmware and independent verification are absent; preorder and approval protections remain reports. **[Other AI-assisted work · Related project]**
 - [Closed-source mt_wifi: version-specific secondary reports of AI-discovered wireless flaws](cases/en/mediatek-mt-wifi-ai-vulnerability-secondary-report.md) — A new retelling names GL-MT6000 firmware 4.11.4 and mt_wifi 7.6.7.1, separating eight over-the-air findings from 47 emulation/binary findings. LLM involvement remains attributed to the researcher; original disclosure is unread. **[Other AI-assisted work · Needs verification]**
 - [After home-router dropouts: Wonderful relays AI firmware analysis and temporary root-shell access](cases/en/v2ex-home-router-ai-firmware-root-shell-report.md) — Wonderful relays a V2EX user's AI analysis of firmware, configuration and the admin backend to obtain a router root shell. Model and device are unnamed; SSH disappears after reboot and the dropouts are not shown fixed. **[Other AI-assisted work · Needs verification]**
 - [Glove80 disconnects: Derek credits Neon with UF2 firmware diagnosis and a keymap patch](cases/en/derek-glove80-neon-uf2-zmk-repair.md) — Derek says AI inspected macOS/BLE logs, ran bootloader A/B tests and reversed UF2 dumps, finding mismatched 2024 ZMK builds before flashing v26.09 and patching the keymap. Post-repair stable runtime is unspecified. **[Other AI-assisted work · Needs verification]**
@@ -3406,6 +3407,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Tracing CAPTCHA parameters in Colab: an author tries open-model assistance](cases/en/colab-open-model-selection-captcha-parameter-tracing.md) — An author reports deploying an open, supposedly uncensored model in Colab to trace selection-CAPTCHA parameters. The service, model, parameters and validation records are absent; no CAPTCHA bypass is established. **[Other AI-assisted work · In progress]**
+- [Black-box Astra video compression: an author reports exact token predictions on every test clip](cases/en/astra-video-compression-token-count-blackbox-report.md) — An author proposes adjacent-frame redundancy removal in GPT-6.3 Astra, specifying 32×32 patches, a 0.95 SSIM threshold and retained corner patches, and reports exact token predictions on all test videos. The test set and logs were not obtained. **[REA use unconfirmed · Analysis test]**
 - [A blind test on owned C/C++ projects: give an agent binaries, then compare source and behavior](cases/en/own-c-cpp-agent-binary-source-comparison-idea.md) — An experienced reverser proposes giving agents only compiled versions of personal C/C++ projects, then checking inferred behavior, functions and structures against source and execution across optimization/symbol settings. No results yet. **[Other AI-assisted work · Needs verification]**
 - [Infer a prompt, then start a fresh chat: a Gemini/Banana 3 image reconstruction comparison](cases/en/gemini-banana3-fresh-chat-image-prompt-comparison.md) — An author uses Gemini to infer a reference-image prompt, then Banana 3 in a fresh window, reporting unsatisfactory ChatGPT attempts. Reference-image conditioning is excluded; images and prompts were not independently inspected. **[Other AI-assisted work · Analysis test]**
 - [Bring curve fitting to Python: a Claude idea for a Rust Illustrator rewrite on Linux](cases/en/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — A reply proposes having Claude study curve fitting in an open-source Rust Illustrator rewrite on Linux and bring it into Python scripts. The project, algorithms and execution results are unspecified. **[REA use unconfirmed · Needs verification]**

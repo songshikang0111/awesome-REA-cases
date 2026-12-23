@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](../cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
+- [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](../cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。 **[未确认使用 REA · 分析测试]**
 - [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](../cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**
 - [从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照](../cases/gemini-banana3-fresh-chat-image-prompt-comparison.md) — 作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。 **[其他 AI 逆向 · 分析测试]**
 - [把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写](../cases/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — 回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。 **[未确认使用 REA · 待验证]**
