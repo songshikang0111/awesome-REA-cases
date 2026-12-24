@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [为中国鼠标补Hypershift式模式：作者正在让Claude反编译固件](../cases/claude-chinese-mouse-firmware-hypershift-attempt.md) — 作者怀念旧Razer鼠标的Hypershift模式，称Claude正在反编译自己中国鼠标的固件；没有设备型号、修改代码或成功测试。 **[其他 AI 逆向 · 进行中]**
 - [停产Amazon Dash按钮：作者称Claude相关替代固件接近完成](../cases/amazon-dash-buttons-claude-replacement-firmware-report.md) — 作者称为停产Amazon Dash按钮编写全新固件已接近完成，随后因Claude遇阻抱怨；未给硬件代次、源码或真机结果，不认定已完成刷写。 **[其他 AI 逆向 · 进行中]**
 - [Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究](../cases/oura-ring5-codex-claude-mac-companion.md) — 作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。 **[REA · 进行中]**
 - [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](../cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**

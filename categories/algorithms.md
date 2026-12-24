@@ -2,9 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Argusic试跑rea-video：固定版本安装与88项测试，不等于拆片准确率](../cases/argusic-rea-video-c6cbc91-install-smoke-test.md) — Argusic称Agent在干净机器5分钟装好c6cbc91版rea-video，18子命令响应、88测试通过，测试输入的decompose/probe/summary可用；未重跑或核验视频分析质量。 **[其他 AI 逆向 · 分析测试]**
+- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](../cases/rea-video-muse-video2-video-md-remake-workflow.md) — 两帖称把rea-video装进Muse，先拆参考片成VIDEO.md与图文报告，再以Muse Video 2换人物或产品生成；没有具体成片对照，99.6—100%准确率无测试依据。 **[其他 AI 逆向 · 待验证]**
+- [平潭蓝眼泪合成图：反推同一提示词再给四种模型对照](../cases/pingtan-blue-tears-image-prompt-four-model-comparison.md) — 作者从本地模型合成的蓝眼泪人像反推提示，再给Midjourney V9、ChatGPT、grok、Seedream5.5生成；原背景为自摄照片，没有评分或独立新会话信息。 **[其他 AI 逆向 · 分析测试]**
 - [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](../cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](../cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
-- [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](../cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。 **[未确认使用 REA · 分析测试]**
+- [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](../cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出Astra相邻帧去冗余假说，称32×32块与0.95 SSIM阈值可预测全部测试片token；后续中文帖另称能构造稳定误判的视频，但没有样本或复验。 **[未确认使用 REA · 分析测试]**
 - [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](../cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**
 - [从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照](../cases/gemini-banana3-fresh-chat-image-prompt-comparison.md) — 作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。 **[其他 AI 逆向 · 分析测试]**
 - [把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写](../cases/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — 回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。 **[未确认使用 REA · 待验证]**

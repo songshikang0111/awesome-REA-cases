@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](../cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
+- [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](../cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**
 - [APK到Windows包：汇总帖转述Muse无需Unity重建的个案](../cases/muse-unnamed-apk-windows-rebuild-retelling.md) — 优惠汇总转述把APK交给Muse并要求逆向，得到据称体验相同的Windows包；未给应用名、代码或行为测试，不视为完整源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [核心网关与业务二进制重审：Gemini Titanium的匿名工单转述](../cases/gemini-titanium-gateway-binary-audit-anonymous-report.md) — 转述称Titanium在同一网关15分钟发现访问路径并达99%二进制还原，后续业务重扫报43漏洞、12高危；论坛原文、目标与测试均未取得。 **[其他 AI 逆向 · 待验证]**
 - [把Claude订阅放入团队号池：作者称AI辅助逆向的未核自述](../cases/claude-account-pool-ai-reversing-self-report.md) — 作者称用AI协助研究，把Ultra/Max/Team放进号池供团队共同登录；没有协议、实现或稳定性证据，不认可其反封主张或授权。 **[其他 AI 逆向 · 待验证]**
@@ -9,13 +11,13 @@
 - [自建模型训练引擎：用REA研究既有引擎，再结合Karpathy开源项目的idea](../cases/rea-existing-ai-engines-karpathy-training-engine-idea.md) — 作者想用REA研究既有AI引擎，结合Karpathy开源项目构建自己的模型训练引擎；只是具体设想，未给目标引擎、实现或测试。 **[REA · 待验证]**
 - [OpenCode视频到场景库：作者称用本地模型与自定义Agent工具重建](../cases/local-model-kitlangton-opencode-video-scene-library.md) — 作者称从三部视频的逆向新增22场景与11工具，其中包括用本地模型和自定义Agent工具重做Kit Langton的OpenCode视频；订阅库内容与视觉对照未取得。 **[其他 AI 逆向 · 待验证]**
 - [用预算App练习自建替代：ChatGPT桌面与REA的入门idea](../cases/chatgpt-desktop-rea-personal-budget-app-idea.md) — 作者建议用ChatGPT桌面与REA重建自己或朋友付费应用的常用功能，尤其预算App；只是入门建议，没有具名软件、实施或省钱结果。 **[REA · 待验证]**
-- [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](../cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面、探测动效并逐块对照；后续固定文档明确不重建后端、账号或支付，未在此运行。 **[其他 AI 逆向 · 相关项目]**
+- [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](../cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面并对照；新回复提醒两个skill的审计标签不同，免key基础抓取说法也不能替代后续文档的API key要求。 **[其他 AI 逆向 · 相关项目]**
 - [逆向Codex协议写MCP：让Claude Code与Muse访问同一台PC](../cases/codex-protocol-mcp-claude-muse-shared-pc.md) — 回复者自述研究Codex协议并写MCP插件，让Claude Code和Muse跨Agent访问同一PC；未给代码或调用验证，AI明确为互通客户端，不证明AI自主逆向。 **[未确认使用 REA · 待验证]**
 - [保留QuickBooks桌面工作流：读者提出AI逆向填补云迁移缺口](../cases/quickbooks-desktop-ai-preservation-cloud-gap-idea.md) — 作者希望AI逆向或重写QuickBooks桌面版，理由是其所称停止支持并推用户上云；只是一项具体替代idea，不确认全部桌面版本停售或已有实现。 **[其他 AI 逆向 · 待验证]**
 - [化妆品设计团队研究商品详情页：GPT／Claude工作流中的REA分析](../cases/cosmetics-team-rea-product-detail-page-study.md) — 韩文帖子称化妆品设计团队用REA方法分析别家详情页优势，并将工作扩展到产品规划、制作与网站；具体网页、分析工件和REA工具身份未给。 **[未确认使用 REA · 待验证]**
 - [AdrianPunk115网页设计重建：作者称使用DeepSeek与REA](../cases/adrianpunk115-website-deepseek-rea-report.md) — 作者称用DeepSeek与REA完全逆向AdrianPunk115的网页；具体URL、实现和视觉／交互对照未取得，不认可完全还原或软件已死的结论。 **[REA · 待验证]**
 - [未具名网站的REA试验：回复者明确纠正是Opus5.5而非Astra](../cases/unnamed-website-rea-opus55-attribution-correction.md) — 作者说正用REA与Opus5.5研究一个漂亮网站，并纠正先前Astra归因；目标、代码和效果未给，不与别人的网站项目合并。 **[REA · 进行中]**
-- [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](../cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目称读取language_server内嵌资源，以回环桥接启用6957条官方中文文案；AI负责受确认约束的配置，不证明AI发现这些资源，也不等于无系统改动。 **[其他 AI 逆向 · 相关项目]**
+- [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](../cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目以回环HTTP桥接启用内置中文资源；新候选另给Agent配置启动器与本机CDP的方案。两者机制不同，均不等于无系统改动或已独立验证。 **[其他 AI 逆向 · 相关项目]**
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](../cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](../cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](../cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**

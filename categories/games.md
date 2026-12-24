@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](../cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**
 - [时之笛重制版移到Linux：作者称把自行反编译步骤交给DeepSeek](../cases/ocarina-remake-linux-deepseek-personal-port-report.md) — 作者称用AI把时之笛重制版移到Linux，原移植要求自行反编译，因此交给DeepSeek；未给上游名称、构建、版本或游玩测试，不并入Hookshot等转述。 **[其他 AI 逆向 · 待验证]**
 - [未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画](../cases/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — 回复者称Claude Code分解Genesis ROM逻辑并逐帧对照，再用NB3整段重画素材，保留物理和动画时序；报告Mac、Apple TV与iPhone原生运行，但游戏名、源码和对照未提供。 **[其他 AI 逆向 · 待验证]**
 - [OpenSARAC：Claude Code主写水下旧游戏引擎，发布日与账号限制须分开看](../cases/opensarac-claude-code-underwater-game-reimplementation.md) — 项目承认Claude Code编写多数代码、测试和文档，人类指导审查；重建The SARAC Project单人及多人引擎，须自有资产。v1.0.0实际发布12月19日，初版账号无密码。 **[其他 AI 逆向 · 进行中]**

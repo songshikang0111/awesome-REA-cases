@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4061 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4068 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（743）
-- [硬件与设备互通](categories/hardware.md)（1023）
-- [应用与客户端](categories/apps.md)（1612）
-- [算法与功能重建](categories/algorithms.md)（683）
+- [游戏与游戏保存](categories/games.md)（744）
+- [硬件与设备互通](categories/hardware.md)（1024）
+- [应用与客户端](categories/apps.md)（1614）
+- [算法与功能重建](categories/algorithms.md)（686）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**
 - [时之笛重制版移到Linux：作者称把自行反编译步骤交给DeepSeek](cases/ocarina-remake-linux-deepseek-personal-port-report.md) — 作者称用AI把时之笛重制版移到Linux，原移植要求自行反编译，因此交给DeepSeek；未给上游名称、构建、版本或游玩测试，不并入Hookshot等转述。 **[其他 AI 逆向 · 待验证]**
 - [未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画](cases/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — 回复者称Claude Code分解Genesis ROM逻辑并逐帧对照，再用NB3整段重画素材，保留物理和动画时序；报告Mac、Apple TV与iPhone原生运行，但游戏名、源码和对照未提供。 **[其他 AI 逆向 · 待验证]**
 - [OpenSARAC：Claude Code主写水下旧游戏引擎，发布日与账号限制须分开看](cases/opensarac-claude-code-underwater-game-reimplementation.md) — 项目承认Claude Code编写多数代码、测试和文档，人类指导审查；重建The SARAC Project单人及多人引擎，须自有资产。v1.0.0实际发布12月19日，初版账号无密码。 **[其他 AI 逆向 · 进行中]**
@@ -772,6 +773,7 @@
 
 ### 硬件与设备互通
 
+- [为中国鼠标补Hypershift式模式：作者正在让Claude反编译固件](cases/claude-chinese-mouse-firmware-hypershift-attempt.md) — 作者怀念旧Razer鼠标的Hypershift模式，称Claude正在反编译自己中国鼠标的固件；没有设备型号、修改代码或成功测试。 **[其他 AI 逆向 · 进行中]**
 - [停产Amazon Dash按钮：作者称Claude相关替代固件接近完成](cases/amazon-dash-buttons-claude-replacement-firmware-report.md) — 作者称为停产Amazon Dash按钮编写全新固件已接近完成，随后因Claude遇阻抱怨；未给硬件代次、源码或真机结果，不认定已完成刷写。 **[其他 AI 逆向 · 进行中]**
 - [Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究](cases/oura-ring5-codex-claude-mac-companion.md) — 作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。 **[REA · 进行中]**
 - [RenHDrum：Claude／Gemini辅助把Switch细腻振动带到不同手柄](cases/renhdrum-switch-haptics-claude-gemini-controller-bridge.md) — Three-Dola的Rust引擎重建Switch HD Rumble并适配DualSense、Xbox等；v0.8.0文档可查，旧0.5桥接不兼容，Linux／macOS仍需真手柄验证。 **[其他 AI 逆向 · 进行中]**
@@ -1798,6 +1800,8 @@
 
 ### 应用与客户端
 
+- [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
+- [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**
 - [APK到Windows包：汇总帖转述Muse无需Unity重建的个案](cases/muse-unnamed-apk-windows-rebuild-retelling.md) — 优惠汇总转述把APK交给Muse并要求逆向，得到据称体验相同的Windows包；未给应用名、代码或行为测试，不视为完整源码恢复。 **[其他 AI 逆向 · 待验证]**
 - [核心网关与业务二进制重审：Gemini Titanium的匿名工单转述](cases/gemini-titanium-gateway-binary-audit-anonymous-report.md) — 转述称Titanium在同一网关15分钟发现访问路径并达99%二进制还原，后续业务重扫报43漏洞、12高危；论坛原文、目标与测试均未取得。 **[其他 AI 逆向 · 待验证]**
 - [把Claude订阅放入团队号池：作者称AI辅助逆向的未核自述](cases/claude-account-pool-ai-reversing-self-report.md) — 作者称用AI协助研究，把Ultra/Max/Team放进号池供团队共同登录；没有协议、实现或稳定性证据，不认可其反封主张或授权。 **[其他 AI 逆向 · 待验证]**
@@ -1805,13 +1809,13 @@
 - [自建模型训练引擎：用REA研究既有引擎，再结合Karpathy开源项目的idea](cases/rea-existing-ai-engines-karpathy-training-engine-idea.md) — 作者想用REA研究既有AI引擎，结合Karpathy开源项目构建自己的模型训练引擎；只是具体设想，未给目标引擎、实现或测试。 **[REA · 待验证]**
 - [OpenCode视频到场景库：作者称用本地模型与自定义Agent工具重建](cases/local-model-kitlangton-opencode-video-scene-library.md) — 作者称从三部视频的逆向新增22场景与11工具，其中包括用本地模型和自定义Agent工具重做Kit Langton的OpenCode视频；订阅库内容与视觉对照未取得。 **[其他 AI 逆向 · 待验证]**
 - [用预算App练习自建替代：ChatGPT桌面与REA的入门idea](cases/chatgpt-desktop-rea-personal-budget-app-idea.md) — 作者建议用ChatGPT桌面与REA重建自己或朋友付费应用的常用功能，尤其预算App；只是入门建议，没有具名软件、实施或省钱结果。 **[REA · 待验证]**
-- [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面、探测动效并逐块对照；后续固定文档明确不重建后端、账号或支付，未在此运行。 **[其他 AI 逆向 · 相关项目]**
+- [REA-Web：先捕获公开网页，再让Agent对照画面与交互重建](cases/rea-web-context-dev-agent-visual-behavior-rebuild.md) — REA-Web以Context.dev捕获网页，让Agent重建响应式界面并对照；新回复提醒两个skill的审计标签不同，免key基础抓取说法也不能替代后续文档的API key要求。 **[其他 AI 逆向 · 相关项目]**
 - [逆向Codex协议写MCP：让Claude Code与Muse访问同一台PC](cases/codex-protocol-mcp-claude-muse-shared-pc.md) — 回复者自述研究Codex协议并写MCP插件，让Claude Code和Muse跨Agent访问同一PC；未给代码或调用验证，AI明确为互通客户端，不证明AI自主逆向。 **[未确认使用 REA · 待验证]**
 - [保留QuickBooks桌面工作流：读者提出AI逆向填补云迁移缺口](cases/quickbooks-desktop-ai-preservation-cloud-gap-idea.md) — 作者希望AI逆向或重写QuickBooks桌面版，理由是其所称停止支持并推用户上云；只是一项具体替代idea，不确认全部桌面版本停售或已有实现。 **[其他 AI 逆向 · 待验证]**
 - [化妆品设计团队研究商品详情页：GPT／Claude工作流中的REA分析](cases/cosmetics-team-rea-product-detail-page-study.md) — 韩文帖子称化妆品设计团队用REA方法分析别家详情页优势，并将工作扩展到产品规划、制作与网站；具体网页、分析工件和REA工具身份未给。 **[未确认使用 REA · 待验证]**
 - [AdrianPunk115网页设计重建：作者称使用DeepSeek与REA](cases/adrianpunk115-website-deepseek-rea-report.md) — 作者称用DeepSeek与REA完全逆向AdrianPunk115的网页；具体URL、实现和视觉／交互对照未取得，不认可完全还原或软件已死的结论。 **[REA · 待验证]**
 - [未具名网站的REA试验：回复者明确纠正是Opus5.5而非Astra](cases/unnamed-website-rea-opus55-attribution-correction.md) — 作者说正用REA与Opus5.5研究一个漂亮网站，并纠正先前Astra归因；目标、代码和效果未给，不与别人的网站项目合并。 **[REA · 进行中]**
-- [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目称读取language_server内嵌资源，以回环桥接启用6957条官方中文文案；AI负责受确认约束的配置，不证明AI发现这些资源，也不等于无系统改动。 **[其他 AI 逆向 · 相关项目]**
+- [Antigravity-Chinese-GUI：读内置语言资源，再让Agent配置本地桥接](cases/antigravity-chinese-gui-agent-local-resource-bridge.md) — math-fournity项目以回环HTTP桥接启用内置中文资源；新候选另给Agent配置启动器与本机CDP的方案。两者机制不同，均不等于无系统改动或已独立验证。 **[其他 AI 逆向 · 相关项目]**
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
@@ -3413,9 +3417,12 @@
 
 ### 算法与功能重建
 
+- [Argusic试跑rea-video：固定版本安装与88项测试，不等于拆片准确率](cases/argusic-rea-video-c6cbc91-install-smoke-test.md) — Argusic称Agent在干净机器5分钟装好c6cbc91版rea-video，18子命令响应、88测试通过，测试输入的decompose/probe/summary可用；未重跑或核验视频分析质量。 **[其他 AI 逆向 · 分析测试]**
+- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](cases/rea-video-muse-video2-video-md-remake-workflow.md) — 两帖称把rea-video装进Muse，先拆参考片成VIDEO.md与图文报告，再以Muse Video 2换人物或产品生成；没有具体成片对照，99.6—100%准确率无测试依据。 **[其他 AI 逆向 · 待验证]**
+- [平潭蓝眼泪合成图：反推同一提示词再给四种模型对照](cases/pingtan-blue-tears-image-prompt-four-model-comparison.md) — 作者从本地模型合成的蓝眼泪人像反推提示，再给Midjourney V9、ChatGPT、grok、Seedream5.5生成；原背景为自摄照片，没有评分或独立新会话信息。 **[其他 AI 逆向 · 分析测试]**
 - [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
-- [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出GPT-6.3 Astra相邻帧去冗余假说，给出32×32块、SSIM阈值0.95及保留角块的规则，称token预测与所有测试视频一致；未取得测试集或日志。 **[未确认使用 REA · 分析测试]**
+- [Astra视频压缩黑箱研究：作者称token预测匹配全部测试片](cases/astra-video-compression-token-count-blackbox-report.md) — 作者提出Astra相邻帧去冗余假说，称32×32块与0.95 SSIM阈值可预测全部测试片token；后续中文帖另称能构造稳定误判的视频，但没有样本或复验。 **[未确认使用 REA · 分析测试]**
 - [自有C/C++程序的盲测idea：只给Agent二进制，再与源码和行为对照](cases/own-c-cpp-agent-binary-source-comparison-idea.md) — 有逆向经验的作者计划用自己的旧C/C++项目测试Agent：只给可执行文件，恢复行为、函数与结构，再跨优化和符号设置对照源码及运行；尚无结果。 **[其他 AI 逆向 · 待验证]**
 - [从原图反推提示词再开新对话：Gemini与香蕉3的图像重建对照](cases/gemini-banana3-fresh-chat-image-prompt-comparison.md) — 作者用Gemini从原图提提示词，在新窗口用香蕉3生成，称ChatGPT多次尝试不理想；不垫图以免原图影响，图片与提示词未独立检查。 **[其他 AI 逆向 · 分析测试]**
 - [把曲线拟合带到Python：让Claude研究Linux上的Rust版Illustrator重写](cases/claude-linux-rust-illustrator-curve-fitting-python-idea.md) — 回复者想让Claude在Linux研究一个开源Rust Illustrator重写中的曲线拟合，再接到Python脚本；未给项目名、算法或实施结果。 **[未确认使用 REA · 待验证]**
