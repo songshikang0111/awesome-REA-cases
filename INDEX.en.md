@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4098 entries**, organized by use case, without a Top-N or popularity threshold.
+**4104 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (746)
+- [Games and preservation](categories/en/games.md) (750)
 - [Hardware and interoperability](categories/en/hardware.md) (1032)
 - [Applications and clients](categories/en/apps.md) (1622)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (698)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (700)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,10 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [A misplaced quest marker: an AI-decompilation repair idea in a METRO 33 discussion](cases/en/metro-33-quest-marker-ai-decompile-repair-idea.md) — rbpea recalls losing more than two hours to a misplaced quest marker and asks whether AI decompilation could fix progression-blocking bugs. The thread calls the game METRO 33; no edition or started project is confirmed. **[Other AI-assisted work · Needs verification]**
+- [Polygonizer: Claude Code-assisted PC replacements for aging Namco boards with cabinet LAN play](cases/en/polygonizer-claude-namco-arcade-cabinet-lan.md) — LuKa-86's Polygonizer combines upstream rebuilding and new ports for preservation of linked cabinets. The v0.14.0 report claims 37 games; later documentation reaches 0.17.1, with real Linux hardware and complete arcade installations still untested. **[Other AI-assisted work · In progress]**
+- [Phantasy Star Nova on Apple Silicon: an AI-assisted Vita static-recompilation preview](cases/en/phantasy-star-nova-ai-research-arm64-macos-recomp.md) — Myu-Unix lifts Phantasy Star Nova's ARMv7 program to C and compiles it for arm64 macOS. The candidate credits AI-assisted research; playable gameplay remains project-reported, with crashes and missing pieces and an owned Japanese copy required. **[Other AI-assisted work · In progress]**
+- [Rage Tools VI: an agent-collaborative RPF9 resource index and read-back-verified workbench](cases/en/rage-tools-vi-rpf9-agent-resource-workbench.md) — Fu Shu relays indexing of 22 archives and 4,415,868 ranges. Public project documents add Codex collaboration and a Rust core and correct the extraction-only claim; resource writes and coverage remain project-reported. **[Other AI-assisted work · In progress]**
 - [A fifa-street decision-model bench: fyzan says a Helium swarm cleared reversing-optimization backlog](cases/en/fyzan-fifa-street-decision-model-bench-helium-swarm.md) — fyzan is building a fifa-street benchmark for decision models and says a Helium swarm completed a reversing backlog. Versions, tasks and results are absent; $20 describes an Antigravity subscription. **[Other AI-assisted work · In progress]**
 - [Kling2Game: a retelling of a red-caped character video rebuilt as an interactive Three.js prototype](cases/en/kling2game-video-threejs-motion-reconstruction.md) — An introduction links Kling video, a Tripo character, recovered motion and model-written Three.js, claiming a two-minute comparison. It also describes visual degradation and occlusion/clipping risks; source and demos were not checked. **[Other AI-assisted work · In progress]**
 - [Phone video to Godot animation: three AI-reconstructed motions and a Muse/Codex cleanup-tool idea](cases/en/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — An author proposes filming walking, turning and squatting, reconstructing motion with monocular AI, correcting it in Blender and importing it into Godot, with Muse/Codex tooling for bad frames, foot locking and bone mapping. No implementation or measurements are reported. **[Other AI-assisted work · Needs verification]**
@@ -3437,6 +3441,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [Break down an ad, then change the product: a rea-video and Video Shotcraft integration idea](cases/en/rea-video-shotcraft-product-ad-rebuild-idea.md) — Baseta Tube proposes analyzing a reference ad with rea-video, then using Video Shotcraft to rebuild it for one's own product. No specific reference or finished-output comparison is supplied. **[Other AI-assisted work · Needs verification]**
+- [Undertow: a retelling of reconstructing an interactive underwater browser scene from AI whale video](cases/en/undertow-astra-video-underwater-browser-scene-rebuild.md) — Not In Your Feed says Astra 6.3 rebuilt a Muse Video 2 whale clip as an underwater 3D scene with an airliner wreck and octopus. One-shot generation, extracted textures and ray tracing are untested here; the reteller notes single-view and editability limits. **[Other AI-assisted work · Needs verification]**
 - [nop's personal reversing benchmark platform: testing subscription models instead of accepting vendor rankings](cases/en/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop says a small platform is open sourced and has been used for frontier-model reversing challenges ahead of a blog post. No task set, model list or results establish an independent ranking. **[Other AI-assisted work · In progress]**
 - [An unnamed Google neural-network library: Andy Stewart recalls four-machine DeepSeek 1214 reversing](cases/en/andy-deepseek1214-google-neural-library-reversing-report.md) — Andy Stewart says DeepSeek 1214 and four compute appliances successfully reversed a Google neural-network library two days earlier. The library name, recovered material and correctness evidence are absent. **[Other AI-assisted work · Needs verification]**
 - [Astra 6.3 fracture motion graphics: an author's account of inferring geometry, lighting and animation timing from a reference](cases/en/astra63-fracture-motion-graphic-reference-rebuild.md) — An author says Astra 6.3 recreated a reference effect's fracture geometry, lighting and timing in its own renderer. No reference title or checkable output was obtained. **[Other AI-assisted work · Needs verification]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [先拆广告再换产品：rea-video接Video Shotcraft的组合idea](../cases/rea-video-shotcraft-product-ad-rebuild-idea.md) — Baseta Tube建议用rea-video拆解参考广告，再接Video Shotcraft重做自己的产品片；这是工具组合建议，没有具体参考片或成片对照。 **[其他 AI 逆向 · 待验证]**
+- [Undertow水下场景：从AI鲸鱼视频反推可交互浏览器3D演示的转述](../cases/undertow-astra-video-underwater-browser-scene-rebuild.md) — Not In Your Feed称Astra6.3从Muse Video2鲸鱼片重建水下3D场景，含沉机与章鱼；one-shot、纹理提取和光追均未实测，转述者也指出单视角与可编辑性限制。 **[其他 AI 逆向 · 待验证]**
 - [nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单](../cases/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。 **[其他 AI 逆向 · 进行中]**
 - [Google未具名神经网络库：Andy Stewart回顾DeepSeek 1214四机逆向](../cases/andy-deepseek1214-google-neural-library-reversing-report.md) — Andy Stewart称前天用DeepSeek 1214与四台算力舱成功逆向Google手写神经网络库；库名、恢复内容与正确性证据缺失。 **[其他 AI 逆向 · 待验证]**
 - [Astra6.3重做断裂动效：从参考效果反推几何、灯光与动画时序的自述](../cases/astra63-fracture-motion-graphic-reference-rebuild.md) — 作者称把喜欢的动效交给Astra6.3，在模型自己的渲染器里重做断裂几何、灯光和动画时序；没有参考片名称或可核对的输出。 **[其他 AI 逆向 · 待验证]**

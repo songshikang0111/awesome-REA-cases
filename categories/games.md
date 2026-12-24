@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [任务标记放错位置怎么办：METRO 33讨论串中的AI反编译修bug想法](../cases/metro-33-quest-marker-ai-decompile-repair-idea.md) — rbpea回忆任务标记错位让自己耗费两小时以上，提出能否用AI反编译修阻断bug；同串称游戏METRO 33，未确认版本或启动项目。 **[其他 AI 逆向 · 待验证]**
+- [Polygonizer：Claude Code辅助把南梦宫老机板替换为PC，保留机柜联机](../cases/polygonizer-claude-namco-arcade-cabinet-lan.md) — LuKa-86的Polygonizer整合上游重建与新移植，面向真实街机柜LAN保存；v0.14.0介绍称37游戏，较晚文档已至0.17.1，Linux真机与完整机厅配置仍未验证。 **[其他 AI 逆向 · 进行中]**
+- [梦幻之星Nova接Apple Silicon：AI辅助研究的Vita静态重编译预览](../cases/phantasy-star-nova-ai-research-arm64-macos-recomp.md) — Myu-Unix把Phantasy Star Nova的ARMv7程序提升为C，再编译到arm64 macOS；候选称AI辅助研究，项目报告已进入游戏，仍有崩溃与缺项，须自备日版。 **[其他 AI 逆向 · 进行中]**
+- [Rage Tools VI：Agent协作下的RPF9资源索引与可读回校验工作台](../cases/rage-tools-vi-rpf9-agent-resource-workbench.md) — 福叔转述22档案、4415868区间索引；公开项目文档补出Codex协作及Rust核心，并纠正只提取的说法，资源写回与覆盖数量仍属项目自报。 **[其他 AI 逆向 · 进行中]**
 - [fifa-street决策模型基准：fyzan称Helium swarm完成积压逆向优化](../cases/fyzan-fifa-street-decision-model-bench-helium-swarm.md) — fyzan正在建fifa-street决策模型评测，称Helium群体完成逆向优化积压；未给版本、优化清单或结果，20美元是Antigravity订阅价。 **[其他 AI 逆向 · 进行中]**
 - [Kling2Game：把红斗篷少女视频拆成Three.js可交互原型的转述](../cases/kling2game-video-threejs-motion-reconstruction.md) — 介绍帖将Kling视频、Tripo角色、动作反推和模型写Three.js接成链路，称有两分钟对照；同时描述外观缩水与遮挡穿模风险，未核源码或演示。 **[其他 AI 逆向 · 进行中]**
 - [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](../cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**

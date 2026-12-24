@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4098 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4104 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（746）
+- [游戏与游戏保存](categories/games.md)（750）
 - [硬件与设备互通](categories/hardware.md)（1032）
 - [应用与客户端](categories/apps.md)（1622）
-- [算法与功能重建](categories/algorithms.md)（698）
+- [算法与功能重建](categories/algorithms.md)（700）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,10 @@
 
 ### 游戏与游戏保存
 
+- [任务标记放错位置怎么办：METRO 33讨论串中的AI反编译修bug想法](cases/metro-33-quest-marker-ai-decompile-repair-idea.md) — rbpea回忆任务标记错位让自己耗费两小时以上，提出能否用AI反编译修阻断bug；同串称游戏METRO 33，未确认版本或启动项目。 **[其他 AI 逆向 · 待验证]**
+- [Polygonizer：Claude Code辅助把南梦宫老机板替换为PC，保留机柜联机](cases/polygonizer-claude-namco-arcade-cabinet-lan.md) — LuKa-86的Polygonizer整合上游重建与新移植，面向真实街机柜LAN保存；v0.14.0介绍称37游戏，较晚文档已至0.17.1，Linux真机与完整机厅配置仍未验证。 **[其他 AI 逆向 · 进行中]**
+- [梦幻之星Nova接Apple Silicon：AI辅助研究的Vita静态重编译预览](cases/phantasy-star-nova-ai-research-arm64-macos-recomp.md) — Myu-Unix把Phantasy Star Nova的ARMv7程序提升为C，再编译到arm64 macOS；候选称AI辅助研究，项目报告已进入游戏，仍有崩溃与缺项，须自备日版。 **[其他 AI 逆向 · 进行中]**
+- [Rage Tools VI：Agent协作下的RPF9资源索引与可读回校验工作台](cases/rage-tools-vi-rpf9-agent-resource-workbench.md) — 福叔转述22档案、4415868区间索引；公开项目文档补出Codex协作及Rust核心，并纠正只提取的说法，资源写回与覆盖数量仍属项目自报。 **[其他 AI 逆向 · 进行中]**
 - [fifa-street决策模型基准：fyzan称Helium swarm完成积压逆向优化](cases/fyzan-fifa-street-decision-model-bench-helium-swarm.md) — fyzan正在建fifa-street决策模型评测，称Helium群体完成逆向优化积压；未给版本、优化清单或结果，20美元是Antigravity订阅价。 **[其他 AI 逆向 · 进行中]**
 - [Kling2Game：把红斗篷少女视频拆成Three.js可交互原型的转述](cases/kling2game-video-threejs-motion-reconstruction.md) — 介绍帖将Kling视频、Tripo角色、动作反推和模型写Three.js接成链路，称有两分钟对照；同时描述外观缩水与遮挡穿模风险，未核源码或演示。 **[其他 AI 逆向 · 进行中]**
 - [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**
@@ -3435,6 +3439,8 @@
 
 ### 算法与功能重建
 
+- [先拆广告再换产品：rea-video接Video Shotcraft的组合idea](cases/rea-video-shotcraft-product-ad-rebuild-idea.md) — Baseta Tube建议用rea-video拆解参考广告，再接Video Shotcraft重做自己的产品片；这是工具组合建议，没有具体参考片或成片对照。 **[其他 AI 逆向 · 待验证]**
+- [Undertow水下场景：从AI鲸鱼视频反推可交互浏览器3D演示的转述](cases/undertow-astra-video-underwater-browser-scene-rebuild.md) — Not In Your Feed称Astra6.3从Muse Video2鲸鱼片重建水下3D场景，含沉机与章鱼；one-shot、纹理提取和光追均未实测，转述者也指出单视角与可编辑性限制。 **[其他 AI 逆向 · 待验证]**
 - [nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单](cases/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。 **[其他 AI 逆向 · 进行中]**
 - [Google未具名神经网络库：Andy Stewart回顾DeepSeek 1214四机逆向](cases/andy-deepseek1214-google-neural-library-reversing-report.md) — Andy Stewart称前天用DeepSeek 1214与四台算力舱成功逆向Google手写神经网络库；库名、恢复内容与正确性证据缺失。 **[其他 AI 逆向 · 待验证]**
 - [Astra6.3重做断裂动效：从参考效果反推几何、灯光与动画时序的自述](cases/astra63-fracture-motion-graphic-reference-rebuild.md) — 作者称把喜欢的动效交给Astra6.3，在模型自己的渲染器里重做断裂几何、灯光和动画时序；没有参考片名称或可核对的输出。 **[其他 AI 逆向 · 待验证]**
