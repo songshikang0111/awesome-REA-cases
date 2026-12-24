@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4084 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4090 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（745）
-- [硬件与设备互通](categories/hardware.md)（1028）
-- [应用与客户端](categories/apps.md)（1617）
-- [算法与功能重建](categories/algorithms.md)（694）
+- [硬件与设备互通](categories/hardware.md)（1030）
+- [应用与客户端](categories/apps.md)（1619）
+- [算法与功能重建](categories/algorithms.md)（696）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -774,6 +774,8 @@
 
 ### 硬件与设备互通
 
+- [Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证](cases/bitsight-mercusys-local-qwen27b-ghidra-comparison.md) — 西语帖转述Bitsight用Ghidra比较Opus5和Mac本地Qwen3.8-27B：都定位同一固件缺陷，但本地模型给出的所谓已确认利用并不工作。 **[其他 AI 逆向 · 待验证]**
+- [Incase人体工学鼠标补回支持：GPT5.6协助修改微软Mouse and Keyboard Center](cases/incase-ergonomic-mouse-gpt56-microsoft-center-patch.md) — 作者称Incase接手微软鼠标产品线后失去配套软件支持，几个月前把软件文件交GPT5.6，经往返修改后让Mouse and Keyboard Center识别新鼠标。 **[其他 AI 逆向 · 待验证]**
 - [BEACON公开固件研究：Finite State的无真机AI分析数字转述](cases/finite-state-beacon-public-firmware-ai-study-retelling.md) — 帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。 **[其他 AI 逆向 · 待验证]**
 - [GTG-10007设备固件研究：威胁报告摘要中的AI反编译滥用观察](cases/gtg10007-ai-appliance-firmware-analysis-threat-report.md) — 威胁报告摘要称GTG-10007用AI反复反编译设备固件和二进制、提出漏洞假说并作实验室测试；为二手滥用观察，非本合集复验或攻击指南。 **[其他 AI 逆向 · 待验证]**
 - [ic7300mk2固件的签名检查：回复者称AI分析后判断存在验证](cases/icom-ic7300mk2-ai-firmware-signature-check.md) — 回复者称让AI下载分析ic7300mk2固件，模型认为有签名验证；未提供固件版本、偏移或日志，不研究绕过。 **[其他 AI 逆向 · 待验证]**
@@ -1805,6 +1807,8 @@
 
 ### 应用与客户端
 
+- [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**
+- [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
 - [9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下](cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — 软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。 **[其他 AI 逆向 · 待验证]**
 - [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
@@ -2919,7 +2923,7 @@
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
-- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](cases/bla-counter-rea-budget-decoy-validation.md) — 新转述称shell Agent仍过12项重建检查；BLA分析器预算与app.js体积膨胀不保证阻断逆向。旧VerifiedIDA计时与210文件非感染数的边界保留。 **[REA · 分析测试]**
+- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](cases/bla-counter-rea-budget-decoy-validation.md) — 12月18日帖子称BLA诱饵和堆耗尽让REA输出格式合法但空的报告；无版本与日志，不能据此推翻旧shell Agent及VerifiedIDA测试，也不证明不可逆向。 **[REA · 分析测试]**
 - [Rustify：用REA证据、产品规格与分片验证组织二进制到Rust重建](cases/rustify-rea-binary-to-rust-agent-skills.md) — Runchao Han介绍Rustify跨Agent重建工作流，又提出用REA执行轨迹验证保真度；规格、Rust实现与缺口台账公开，但完整产品等价与轨迹验证仍需目标实测。 **[REA · 进行中]**
 - [REA/IDA双Agent隔离：规划者只接规格，专员保留原始分析的提案](cases/annabel-rea-ida-dual-agent-isolation-proposal.md) — Annabel等提出分离规划者与REA/IDA专员；Cloud Whisperer另报告IDA片段受限和本地模型复杂推理不足。均未给受控对照，不能保证隔离或账号安全。 **[REA · 待验证]**
 - [Claude Code状态摘要：遥测成本研究与Bun定时器拦截的转述](cases/claude-code-agent-summary-telemetry-timer-research.md) — 爆裂队长NEXT转述Flamerix的agent_summary成本与非官方Bun钩子；公开issue支持一次四小时会话及bundle分析，不证明所有用户成本相同，也未说明研究是否由AI辅助。 **[未确认使用 REA · 相关项目]**
@@ -3425,6 +3429,8 @@
 
 ### 算法与功能重建
 
+- [Astra6.3重做断裂动效：从参考效果反推几何、灯光与动画时序的自述](cases/astra63-fracture-motion-graphic-reference-rebuild.md) — 作者称把喜欢的动效交给Astra6.3，在模型自己的渲染器里重做断裂几何、灯光和动画时序；没有参考片名称或可核对的输出。 **[其他 AI 逆向 · 待验证]**
+- [本地工具站的视频拆解：作者称33.53秒拆六镜，上线与推荐流量仍待测](cases/local-ai-toolsite-3353second-six-shot-video-breakdown.md) — 作者将视频逆向拆解工具收进面向AI检索的静态站，报告“33.53秒拆6镜”，未明确时长口径；21项校验是站点检查，不是拆镜准确率。 **[未确认使用 REA · 待验证]**
 - [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [联盟网站为何不被引用：作者用Codex比较三模型的品牌选择](cases/codex-affiliate-listicle-ai-citation-brand-experiment.md) — 作者用Codex研究自有消费品联盟网站的AI搜索引用，认为产品品牌可能影响引用；已修改清单，尚待下周复测。 **[其他 AI 逆向 · 进行中]**
 - [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](cases/codex-astra-local-reference-product-film-skill-idea.md) — 作者给Codex具体提示：选本地工具，以REA Video拆参考，先做5秒测试，再做30秒1080P产品片并存成Skill；不是已完成的影视工作室。 **[其他 AI 逆向 · 待验证]**
@@ -3434,7 +3440,7 @@
 - [财道Muse技能商城：新增拆镜和换主体重做入口的作者自述](cases/caidao-muse-skill-store-video-reconstruction-entry.md) — 作者称xykevinai/caidao-skill-store增至81技能，加入视频逆向拆解与AI复刻；提供Muse按需求找、检查再安装的入口，未有具体成片或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [地址采集与逐帧对齐：用AI反推交易策略痛点的系统化idea](cases/ai-frame-aligned-trading-address-strategy-study-idea.md) — 作者建议多维采集地址并录制对齐时间戳的数据，交AI逐帧分析策略与痛点；没有目标、实现、回测或收益，不是盈利系统。 **[其他 AI 逆向 · 待验证]**
 - [Argusic试跑rea-video：固定版本安装与88项测试，不等于拆片准确率](cases/argusic-rea-video-c6cbc91-install-smoke-test.md) — Argusic称Agent在干净机器5分钟装好c6cbc91版rea-video，18子命令响应、88测试通过，测试输入的decompose/probe/summary可用；未重跑或核验视频分析质量。 **[其他 AI 逆向 · 分析测试]**
-- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](cases/rea-video-muse-video2-video-md-remake-workflow.md) — 三帖介绍rea-video拆片接Muse Video 2换主体；新帖明确尚待装好实测，不能与较早安装自述混成已完成对照，99.6—100%准确率仍无依据。 **[其他 AI 逆向 · 待验证]**
+- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](cases/rea-video-muse-video2-video-md-remake-workflow.md) — rea-video拆片接Muse Video 2换主体；英文补链回复重申先提取镜头、运镜和声音线索，再生成，补出capsule-cinema名称，但未新增成片对照，准确率宣传仍无依据。 **[其他 AI 逆向 · 待验证]**
 - [平潭蓝眼泪合成图：反推同一提示词再给四种模型对照](cases/pingtan-blue-tears-image-prompt-four-model-comparison.md) — 作者从本地模型合成的蓝眼泪人像反推提示，再给Midjourney V9、ChatGPT、grok、Seedream5.5生成；原背景为自摄照片，没有评分或独立新会话信息。 **[其他 AI 逆向 · 分析测试]**
 - [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证](../cases/bitsight-mercusys-local-qwen27b-ghidra-comparison.md) — 西语帖转述Bitsight用Ghidra比较Opus5和Mac本地Qwen3.8-27B：都定位同一固件缺陷，但本地模型给出的所谓已确认利用并不工作。 **[其他 AI 逆向 · 待验证]**
+- [Incase人体工学鼠标补回支持：GPT5.6协助修改微软Mouse and Keyboard Center](../cases/incase-ergonomic-mouse-gpt56-microsoft-center-patch.md) — 作者称Incase接手微软鼠标产品线后失去配套软件支持，几个月前把软件文件交GPT5.6，经往返修改后让Mouse and Keyboard Center识别新鼠标。 **[其他 AI 逆向 · 待验证]**
 - [BEACON公开固件研究：Finite State的无真机AI分析数字转述](../cases/finite-state-beacon-public-firmware-ai-study-retelling.md) — 帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。 **[其他 AI 逆向 · 待验证]**
 - [GTG-10007设备固件研究：威胁报告摘要中的AI反编译滥用观察](../cases/gtg10007-ai-appliance-firmware-analysis-threat-report.md) — 威胁报告摘要称GTG-10007用AI反复反编译设备固件和二进制、提出漏洞假说并作实验室测试；为二手滥用观察，非本合集复验或攻击指南。 **[其他 AI 逆向 · 待验证]**
 - [ic7300mk2固件的签名检查：回复者称AI分析后判断存在验证](../cases/icom-ic7300mk2-ai-firmware-signature-check.md) — 回复者称让AI下载分析ic7300mk2固件，模型认为有签名验证；未提供固件版本、偏移或日志，不研究绕过。 **[其他 AI 逆向 · 待验证]**

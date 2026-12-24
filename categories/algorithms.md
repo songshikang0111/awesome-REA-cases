@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Astra6.3重做断裂动效：从参考效果反推几何、灯光与动画时序的自述](../cases/astra63-fracture-motion-graphic-reference-rebuild.md) — 作者称把喜欢的动效交给Astra6.3，在模型自己的渲染器里重做断裂几何、灯光和动画时序；没有参考片名称或可核对的输出。 **[其他 AI 逆向 · 待验证]**
+- [本地工具站的视频拆解：作者称33.53秒拆六镜，上线与推荐流量仍待测](../cases/local-ai-toolsite-3353second-six-shot-video-breakdown.md) — 作者将视频逆向拆解工具收进面向AI检索的静态站，报告“33.53秒拆6镜”，未明确时长口径；21项校验是站点检查，不是拆镜准确率。 **[未确认使用 REA · 待验证]**
 - [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](../cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [联盟网站为何不被引用：作者用Codex比较三模型的品牌选择](../cases/codex-affiliate-listicle-ai-citation-brand-experiment.md) — 作者用Codex研究自有消费品联盟网站的AI搜索引用，认为产品品牌可能影响引用；已修改清单，尚待下周复测。 **[其他 AI 逆向 · 进行中]**
 - [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](../cases/codex-astra-local-reference-product-film-skill-idea.md) — 作者给Codex具体提示：选本地工具，以REA Video拆参考，先做5秒测试，再做30秒1080P产品片并存成Skill；不是已完成的影视工作室。 **[其他 AI 逆向 · 待验证]**
@@ -11,7 +13,7 @@
 - [财道Muse技能商城：新增拆镜和换主体重做入口的作者自述](../cases/caidao-muse-skill-store-video-reconstruction-entry.md) — 作者称xykevinai/caidao-skill-store增至81技能，加入视频逆向拆解与AI复刻；提供Muse按需求找、检查再安装的入口，未有具体成片或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [地址采集与逐帧对齐：用AI反推交易策略痛点的系统化idea](../cases/ai-frame-aligned-trading-address-strategy-study-idea.md) — 作者建议多维采集地址并录制对齐时间戳的数据，交AI逐帧分析策略与痛点；没有目标、实现、回测或收益，不是盈利系统。 **[其他 AI 逆向 · 待验证]**
 - [Argusic试跑rea-video：固定版本安装与88项测试，不等于拆片准确率](../cases/argusic-rea-video-c6cbc91-install-smoke-test.md) — Argusic称Agent在干净机器5分钟装好c6cbc91版rea-video，18子命令响应、88测试通过，测试输入的decompose/probe/summary可用；未重跑或核验视频分析质量。 **[其他 AI 逆向 · 分析测试]**
-- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](../cases/rea-video-muse-video2-video-md-remake-workflow.md) — 三帖介绍rea-video拆片接Muse Video 2换主体；新帖明确尚待装好实测，不能与较早安装自述混成已完成对照，99.6—100%准确率仍无依据。 **[其他 AI 逆向 · 待验证]**
+- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](../cases/rea-video-muse-video2-video-md-remake-workflow.md) — rea-video拆片接Muse Video 2换主体；英文补链回复重申先提取镜头、运镜和声音线索，再生成，补出capsule-cinema名称，但未新增成片对照，准确率宣传仍无依据。 **[其他 AI 逆向 · 待验证]**
 - [平潭蓝眼泪合成图：反推同一提示词再给四种模型对照](../cases/pingtan-blue-tears-image-prompt-four-model-comparison.md) — 作者从本地模型合成的蓝眼泪人像反推提示，再给Midjourney V9、ChatGPT、grok、Seedream5.5生成；原背景为自摄照片，没有评分或独立新会话信息。 **[其他 AI 逆向 · 分析测试]**
 - [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](../cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](../cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**

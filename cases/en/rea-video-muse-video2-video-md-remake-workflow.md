@@ -14,11 +14,13 @@ The first post claims seven video classes, twelve lighting styles and 99.6–100
 
 Sealed candidates respectively: 56 likes/6,517 views/5 reposts/5 replies; 1 like/32 views/0 reposts/0 replies. Engagement is neither accuracy nor finished-output validation.
 Sealed 18:48:59 candidate: 0 likes, 54 views, 0 reposts, 3 replies. The trial is explicitly pending, not a completed comparison.
+An English reply at 20:50:26 Beijing time on December 18, 2026 says X auto-translation dropped the original post's final links and supplies two short links for the breakdown repository and capsule-cinema subject-swap/remake pipeline. It proposes giving the repository and reference video to Muse/Codex, extracting shot timing, camera movement and audio cues before generation with Muse Video 2. The reply claims 20K repository stars and free offline VIDEO.md breakdown; these are author claims, not a refreshed star count or a guarantee that the entire workflow is free. The candidate author field is empty, so identity links to the three older writers are not independently established. It is merged as additional explanation of the same workflow, without changing anyone's completion status. Short links were not expanded; no additional source-code review, VIDEO.md, reference clip or generated comparison was obtained, and no audio/video was processed or generated. Reply snapshot: 0 likes, 184 views, 0 reposts, 0 replies.
 
 ## Sources
 
 - [Self-report of a rea-video, Muse Video 2 and VIDEO.md workflow, December 18, 2026 at 13:07:02 Beijing time](https://x.com/i/status/2133791125815349449)
 - [Later installation self-report for the same combination, December 18, 2026 at 15:51:37 Beijing time](https://x.com/i/status/2133832542101160363)
 - [Same-combination plan explicitly awaiting installation and testing, December 18, 2026 at 18:48:59 Beijing time](https://x.com/i/status/2133877176382672970)
+- [Link-restoration reply for English readers and capsule-cinema workflow explanation, December 18, 2026 at 20:50:26 Beijing time](https://x.com/i/status/2133907740355690530)
 
 [中文](../rea-video-muse-video2-video-md-remake-workflow.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/algorithms.md)

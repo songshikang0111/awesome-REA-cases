@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](../cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**
+- [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](../cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](../cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
 - [9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下](../cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — 软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。 **[其他 AI 逆向 · 待验证]**
 - [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](../cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
@@ -1116,7 +1118,7 @@
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](../cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](../cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](../cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
-- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](../cases/bla-counter-rea-budget-decoy-validation.md) — 新转述称shell Agent仍过12项重建检查；BLA分析器预算与app.js体积膨胀不保证阻断逆向。旧VerifiedIDA计时与210文件非感染数的边界保留。 **[REA · 分析测试]**
+- [BLA对抗REA：公开诱饵与预算边界测试，不是不可逆向保证](../cases/bla-counter-rea-budget-decoy-validation.md) — 12月18日帖子称BLA诱饵和堆耗尽让REA输出格式合法但空的报告；无版本与日志，不能据此推翻旧shell Agent及VerifiedIDA测试，也不证明不可逆向。 **[REA · 分析测试]**
 - [Rustify：用REA证据、产品规格与分片验证组织二进制到Rust重建](../cases/rustify-rea-binary-to-rust-agent-skills.md) — Runchao Han介绍Rustify跨Agent重建工作流，又提出用REA执行轨迹验证保真度；规格、Rust实现与缺口台账公开，但完整产品等价与轨迹验证仍需目标实测。 **[REA · 进行中]**
 - [REA/IDA双Agent隔离：规划者只接规格，专员保留原始分析的提案](../cases/annabel-rea-ida-dual-agent-isolation-proposal.md) — Annabel等提出分离规划者与REA/IDA专员；Cloud Whisperer另报告IDA片段受限和本地模型复杂推理不足。均未给受控对照，不能保证隔离或账号安全。 **[REA · 待验证]**
 - [Claude Code状态摘要：遥测成本研究与Bun定时器拦截的转述](../cases/claude-code-agent-summary-telemetry-timer-research.md) — 爆裂队长NEXT转述Flamerix的agent_summary成本与非官方Bun钩子；公开issue支持一次四小时会话及bundle分析，不证明所有用户成本相同，也未说明研究是否由AI辅助。 **[未确认使用 REA · 相关项目]**
