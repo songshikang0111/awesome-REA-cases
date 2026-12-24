@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单](../cases/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。 **[其他 AI 逆向 · 进行中]**
+- [Google未具名神经网络库：Andy Stewart回顾DeepSeek 1214四机逆向](../cases/andy-deepseek1214-google-neural-library-reversing-report.md) — Andy Stewart称前天用DeepSeek 1214与四台算力舱成功逆向Google手写神经网络库；库名、恢复内容与正确性证据缺失。 **[其他 AI 逆向 · 待验证]**
 - [Astra6.3重做断裂动效：从参考效果反推几何、灯光与动画时序的自述](../cases/astra63-fracture-motion-graphic-reference-rebuild.md) — 作者称把喜欢的动效交给Astra6.3，在模型自己的渲染器里重做断裂几何、灯光和动画时序；没有参考片名称或可核对的输出。 **[其他 AI 逆向 · 待验证]**
 - [本地工具站的视频拆解：作者称33.53秒拆六镜，上线与推荐流量仍待测](../cases/local-ai-toolsite-3353second-six-shot-video-breakdown.md) — 作者将视频逆向拆解工具收进面向AI检索的静态站，报告“33.53秒拆6镜”，未明确时长口径；21项校验是站点检查，不是拆镜准确率。 **[未确认使用 REA · 待验证]**
 - [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](../cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**

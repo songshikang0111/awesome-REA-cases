@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](../cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
+- [LG不修的BMS固件：用户向Claude Code提出的维护请求](../cases/lg-bms-firmware-claude-code-repair-request.md) — 用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。 **[其他 AI 逆向 · 待验证]**
 - [Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证](../cases/bitsight-mercusys-local-qwen27b-ghidra-comparison.md) — 西语帖转述Bitsight用Ghidra比较Opus5和Mac本地Qwen3.8-27B：都定位同一固件缺陷，但本地模型给出的所谓已确认利用并不工作。 **[其他 AI 逆向 · 待验证]**
 - [Incase人体工学鼠标补回支持：GPT5.6协助修改微软Mouse and Keyboard Center](../cases/incase-ergonomic-mouse-gpt56-microsoft-center-patch.md) — 作者称Incase接手微软鼠标产品线后失去配套软件支持，几个月前把软件文件交GPT5.6，经往返修改后让Mouse and Keyboard Center识别新鼠标。 **[其他 AI 逆向 · 待验证]**
 - [BEACON公开固件研究：Finite State的无真机AI分析数字转述](../cases/finite-state-beacon-public-firmware-ai-study-retelling.md) — 帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。 **[其他 AI 逆向 · 待验证]**

@@ -1,5 +1,133 @@
 [
   {
+    "id": "rea-ecapture-graphify-app-traffic-code-attribution-idea",
+    "title": "从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。",
+    "description": "2026年12月19日01:00:47（北京时间），英文帖提出一个针对应用外发数据的调查工作流：在自有Linux或Android测试设备上用ecapture记录流量，将记录交给Codex，再以REA和graphify研究二进制结构，尝试把携带数据的请求对应到发送逻辑。作者希望回答的不只是是否联网，还包括发送了什么、去了哪里及哪段代码构造请求；其所提模型名是GPT-6.3 Astra。\n\n这是具体工具整合idea，不是已完成隐私审计。帖子给出安装和提示建议，但未命名受测App、版本或设备，也没有抓包、REA证据、graphify输出、调试符号或请求到函数的对应表。作者所称可精确指到file:line与不受证书固定影响，不能由建议本身确认；二进制分析也不保证恢复原始文件名与行号。未核当前工具的输入支持、适配环境或整合效果，不宣称自动证明应用泄露私密数据。封存作者字段为空；本合集未安装工具、提权采集流量或运行目标。",
+    "sources": [{"label": "作者提出REA／ecapture／graphify应用流量归因工作流，2026-12-19 01:00:47北京时间", "url": "https://x.com/i/status/2133970743461372313"}],
+    "snapshot_date": "2026-12-19", "metadata": ["本窗口封存快照33赞、1648浏览、5转发、0回复；精确归因能力为作者主张，无实际样本。"],
+    "en": {
+      "title": "From application traffic to implementation: an REA, ecapture and graphify privacy-investigation idea",
+      "summary": "A writer proposes capturing application traffic on owned Linux/Android devices, then using Codex with REA and graphify to explain the sending logic. No actual target, request sample or code correlation is shown.",
+      "description": "At 01:00:47 Beijing time on December 19, 2026, an English post proposes investigating application data transmissions: record traffic with ecapture on an owned Linux or Android test device, give the recording to Codex, and use REA plus graphify to examine binary structure and try to connect data-bearing requests to their sending logic. The intended questions are not just whether an application connects, but what it sends, where it goes and which code constructs the request. The model is named by the writer as GPT-6.3 Astra.\n\nThis is a concrete integration idea, not a completed privacy audit. Installation and prompting suggestions are provided, but no application, version or device is named, and no capture, REA evidence, graphify output, debug symbols or request-to-function mapping is shown. The writer's claims of exact file:line attribution and independence from certificate pinning are not established by the suggestion itself; binary analysis does not guarantee recovery of original filenames and line numbers. Current tool input support, environmental compatibility and integration results were not checked. Automatic proof of private-data leakage is not claimed here. The sealed author field is empty. No tools were installed, privileged traffic captured or target run by this collection.",
+      "metadata": ["Sealed window snapshot: 33 likes, 1,648 views, 5 reposts, 0 replies. Exact attribution is the writer's claim, without an actual sample."],
+      "source_labels": ["Writer proposes an REA/ecapture/graphify application-traffic attribution workflow, December 19, 2026 at 01:00:47 Beijing time"]
+    }
+  },
+  {
+    "id": "family-whatsapp-style-app-reverse-engineering-bot-report",
+    "title": "给家人重做WhatsApp式应用：逆向bot辅助的第8周构建自述",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称用逆向bot为家人做了WhatsApp式应用，带私聊、家庭群和视频通话；未给实现或运行证据，不认定兼容WhatsApp网络。",
+    "description": "2026年12月19日01:32:00（北京时间），英文BuiltWithAI Friday帖以公开构建第8周为背景，称自己借助逆向bot做了一款供家人使用的WhatsApp式应用，列出私聊、家庭群与视频通话。目标是为家庭重建熟悉的通信体验，而不是帖子已证明恢复了WhatsApp源码或服务器协议。\n\nAI参与来自作者的逆向bot表述，未说明bot名称、模型、所研究的客户端、抓包或界面参考。没有仓库、部署地址、演示内容、端到端通话测试、加密设计或隐私审查；链接未展开，封存作者字段为空。列出的三项功能只作为作者报告，不能推断接入WhatsApp账号、与官方客户端互通、端到端加密或真实家人已使用。第8周是公开构建系列阶段，不是该应用工时。本合集未安装、发消息或发起通话，REA未提及。",
+    "sources": [{"label": "作者报告逆向bot辅助的家庭WhatsApp式应用，2026-12-19 01:32:00北京时间", "url": "https://x.com/i/status/2133978600445710847"}],
+    "snapshot_date": "2026-12-19", "metadata": ["本窗口封存快照2赞、33浏览、0转发、1回复；功能与AI参与均为作者自述。"],
+    "en": {
+      "title": "A WhatsApp-style app for the family: a week-eight account of building with a reverse-engineering bot",
+      "summary": "An author says a reverse-engineering bot helped build a family WhatsApp-style app with private chats, a family group and video calls. No implementation or runtime evidence establishes compatibility with WhatsApp's network.",
+      "description": "At 01:32:00 Beijing time on December 19, 2026, an English BuiltWithAI Friday post describes week eight of building in public. The writer says a reverse-engineering bot helped make a WhatsApp-style application for their family, listing private chats, a family group and video calls. The goal is rebuilding a familiar communication experience for a family, not established recovery of WhatsApp source or server protocols.\n\nAI involvement rests on the author's reverse-engineering-bot wording. The bot, model, examined client, traffic captures and interface references are unspecified. No repository, deployment address, demonstration content, end-to-end call test, encryption design or privacy review was obtained. The link was not expanded, and the sealed author field is empty. The three features remain author-reported; WhatsApp account access, interoperability with the official client, end-to-end encryption and actual family use are not inferred. Week eight describes the public-building series, not labor spent on this application. Nothing was installed, messaged or called here. REA is not mentioned.",
+      "metadata": ["Sealed window snapshot: 2 likes, 33 views, 0 reposts, 1 reply. Features and AI involvement are author-reported."],
+      "source_labels": ["Author reports a family WhatsApp-style application built with a reverse-engineering bot, December 19, 2026 at 01:32:00 Beijing time"]
+    }
+  },
+  {
+    "id": "nop-personal-frontier-ai-reversing-benchmark-platform",
+    "title": "nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单",
+    "category": "algorithms", "rea": "other-ai", "status": "in-progress",
+    "summary": "nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。",
+    "description": "2026年12月19日02:09:44（北京时间），nop（@0x90sec）说自己不信一些接近99%以上的宣传基准，于是用AI编程做了一个小型评测平台并称已开源，用于即将发布的前沿AI逆向评测博客。他表示使用当时可通过订阅取得的模型，选择对自己确实有难度的挑战，目的在于判断哪个模型适合自己的工作，并鼓励读者做小型自测。\n\n这是具体研究工具与已报告开展的个人实验，作者也明确不追求完美无偏基准。原帖未给平台名、展开仓库地址、样本二进制、挑战数、模型和harness配置、预算或成绩表；本合集补取只确认署名与同一文字，没有取得代码或博客，不根据即将发布推断文章已经上线。不能据此宣布某模型胜出、泛化逆向准确率或复现性；REA未说明，未运行平台或目标。",
+    "sources": [{"label": "nop介绍开源个人逆向评测平台与待发博客，2026-12-19 02:09:44北京时间", "url": "https://x.com/i/status/2133988094764634151"}],
+    "snapshot_date": "2026-12-19", "metadata": ["本窗口封存快照2赞、117浏览、0转发、0回复；补取署名后的较晚热度不替换此快照。"],
+    "en": {
+      "title": "nop's personal reversing benchmark platform: testing subscription models instead of accepting vendor rankings",
+      "summary": "nop says a small platform is open sourced and has been used for frontier-model reversing challenges ahead of a blog post. No task set, model list or results establish an independent ranking.",
+      "description": "At 02:09:44 Beijing time on December 19, 2026, nop (@0x90sec) says distrust of promotional benchmarks approaching or exceeding 99% led them to build a small benchmarking platform with AI coding and open source it. It has reportedly been used for an upcoming blog post evaluating frontier AI in reverse engineering. The writer says they used models then available through subscriptions and challenges genuinely difficult for their work, aiming to identify the best model for themselves and encourage readers to run small tests.\n\nThis records a concrete research tool and reported personal experimentation. The author explicitly does not claim a perfectly unbiased benchmark. The post supplies no platform name, expanded repository address, sample binaries, challenge count, model/harness configurations, budget or result table. Supplementary retrieval confirmed attribution and the same wording only; code and the blog were not obtained, and upcoming is not treated as already published. No winning model, general reversing accuracy or reproducibility is established. REA use is unspecified. Neither platform nor target was run here.",
+      "metadata": ["Sealed window snapshot: 2 likes, 117 views, 0 reposts, 0 replies. Later engagement from the attribution lookup does not replace this snapshot."],
+      "source_labels": ["nop introduces a personal open-source reversing benchmark platform and upcoming blog, December 19, 2026 at 02:09:44 Beijing time"]
+    }
+  },
+  {
+    "id": "fyzan-fifa-street-decision-model-bench-helium-swarm",
+    "title": "fifa-street决策模型基准：fyzan称Helium swarm完成积压逆向优化",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "fyzan正在建fifa-street决策模型评测，称Helium群体完成逆向优化积压；未给版本、优化清单或结果，20美元是Antigravity订阅价。",
+    "description": "2026年12月19日02:27:41（北京时间），fyzan（@fyzanshaik）称正在创建fifa-street bench，用于评测决策模型，积压了一批逆向工程优化，而Helium swarm已全部做完。帖子将使用场景放在Antigravity订阅中，作者认为这种方式比自己的Codex／Claude额度更耐用。保留作者的小写项目写法；目标指向足球游戏环境，但具体游戏代次、平台、二进制与基准实现未说明。\n\n这是进行中的游戏研究与优化自述，全部完成指该作者的积压任务，不代表游戏已完整反编译、基准已发布或决策模型表现达标。没有代码、任务数量、前后对照、帧率、正确性测试、token记录或计费账单；补取只确认署名、文字和一张图片附件，未查看图片。20美元是作者所称Antigravity订阅价格，不是本任务成本；对Codex／Claude用量的比较是反事实个人评价，不作受控效率基准。REA未提及，本合集未运行游戏或模型。",
+    "sources": [{"label": "fyzan报告fifa-street基准与Helium swarm逆向优化，2026-12-19 02:27:41北京时间", "url": "https://x.com/i/status/2133992613741252796"}],
+    "snapshot_date": "2026-12-19", "metadata": ["本窗口封存快照5赞、167浏览、0转发、0回复；未以补取后的热度刷新，也不将订阅价格当单次费用。"],
+    "en": {
+      "title": "A fifa-street decision-model bench: fyzan says a Helium swarm cleared reversing-optimization backlog",
+      "summary": "fyzan is building a fifa-street benchmark for decision models and says a Helium swarm completed a reversing backlog. Versions, tasks and results are absent; $20 describes an Antigravity subscription.",
+      "description": "At 02:27:41 Beijing time on December 19, 2026, fyzan (@fyzanshaik) says they are creating a fifa-street bench for decision models. They report a backlog of reverse-engineering optimizations, all completed by a Helium swarm. The setting is an Antigravity subscription, which the author considers more generous than their Codex/Claude usage limits. The author's lowercase project wording is retained. The target points to a football-game environment, but the game installment, platform, binary and benchmark implementation are unspecified.\n\nThis is ongoing game research and an optimization account. All completed refers to that author's backlog, not a completely decompiled game, published benchmark or successful decision-model evaluation. No code, task count, before/after comparison, frame rate, correctness tests, token records or bills are supplied. Supplementary retrieval confirmed attribution, text and one image attachment, which was not viewed. Twenty dollars is the reported Antigravity subscription price, not this task's cost. The Codex/Claude usage comparison is a personal counterfactual, not a controlled efficiency benchmark. REA is not mentioned. Neither game nor model was run here.",
+      "metadata": ["Sealed window snapshot: 5 likes, 167 views, 0 reposts, 0 replies. Later lookup engagement is not substituted, and subscription pricing is not treated as a per-run charge."],
+      "source_labels": ["fyzan reports a fifa-street benchmark and Helium-swarm reversing optimizations, December 19, 2026 at 02:27:41 Beijing time"]
+    }
+  },
+  {
+    "id": "486-win31-antigravity-rs232-legacy-agent-bridge-retelling",
+    "title": "486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。",
+    "description": "2026年12月19日02:40:00（北京时间），Daydreamer（@poullzwm）转述一位玩家让1997年的486电脑接入Antigravity CLI：设备被描述为18公斤、Windows 3.1、16MB内存，通过USB软驱研究授权盘，再手工制作RS232交叉线桥接现代主机。背景是让旧设备利用现代编程Agent，而非将现代LLM推理直接装进旧机内存。\n\n帖子还称Codex看到SS#7（七号信令）字样后拒绝，Antigravity接手完成；具体授权盘目标、Agent实际改写内容、拒绝原文、现代主机任务与完成标准都未说明。补取仅确认转述者和图片附件，没有原作者、工程、代码、设备日志或实际演示核对。不能把硬件桥接、授权盘研究和CLI成功合并成已证明的完整逆向，也不将SS#7字样推成实际通信网络操作。29年是帖中年代比较，不是工时。REA未提及；本合集未操作设备、读取软盘或运行程序。",
+    "sources": [{"label": "Daydreamer转述486／Win3.1接Antigravity与RS232桥接，2026-12-19 02:40:00北京时间", "url": "https://x.com/i/status/2133995712371171647"}],
+    "snapshot_date": "2026-12-19", "metadata": ["本窗口封存快照3赞、205浏览、1转发、4回复；1997年、18公斤、16MB和模型接手均为转述。"],
+    "en": {
+      "title": "A modern agent on a 486: a Win3.1, floppy-investigation and RS232-bridge retelling",
+      "summary": "Daydreamer relays a 1997 486 connected to Antigravity CLI through license-floppy investigation and an RS232 bridge to a modern host. The original project was not obtained; native LLM inference in 16 MB is not claimed.",
+      "description": "At 02:40:00 Beijing time on December 19, 2026, Daydreamer (@poullzwm) relays a hobbyist connecting a 1997 486 computer to Antigravity CLI. The machine is described as weighing 18 kg and running Windows 3.1 with 16 MB of memory. A USB floppy drive was reportedly used to investigate a license disk, and a handmade RS232 crossover cable bridged the old machine to a modern host. The goal is access to modern coding agents from legacy equipment, not placing modern LLM inference directly in the old machine's memory.\n\nThe post also says Codex refused after encountering SS#7, a signaling-system reference, and Antigravity took over and completed the work. The license-disk target, what the agent actually changed, refusal text, modern-host tasks and completion criteria are unspecified. Retrieval confirms the reteller and an image attachment only; the original author, project, code, device logs and a checked demonstration were not obtained. Hardware bridging, license-disk research and CLI success are not combined into a verified end-to-end reverse-engineering result, nor does an SS#7 string establish operation on a real communications network. Twenty-nine years is a comparison of eras in the post, not labor time. REA is not mentioned. No equipment, floppies or programs were operated here.",
+      "metadata": ["Sealed window snapshot: 3 likes, 205 views, 1 repost, 4 replies. The 1997 date, 18 kg, 16 MB and model handoff are relayed claims."],
+      "source_labels": ["Daydreamer relays a 486/Win3.1 Antigravity setup and RS232 bridge, December 19, 2026 at 02:40:00 Beijing time"]
+    }
+  },
+  {
+    "id": "andy-deepseek1214-google-neural-library-reversing-report",
+    "title": "Google未具名神经网络库：Andy Stewart回顾DeepSeek 1214四机逆向",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "Andy Stewart称前天用DeepSeek 1214与四台算力舱成功逆向Google手写神经网络库；库名、恢复内容与正确性证据缺失。",
+    "description": "2026年12月19日02:43:59（北京时间），Andy Stewart（@manateelazycat）在介绍当夜迅雷协议尝试时，另外回顾前天用“DeepSeek 1214满血版＋4台算力舱”成功逆向Google手写神经网络库。它是不同于迅雷的独立算法／库目标，保留作者的目标称呼，不擅自认作TensorFlow、手写识别库或某个具体Google发布项目。\n\n这条能确认的是作者声称做过且成功，不是本合集确认恢复了原始源码、架构或等价实现。帖子未给库名、版本、二进制或源码来源、逆向目的细分、恢复产物、测试和独立比较。前天是发帖中的相对时间，不把补取日当实验日期；四台是这项旧尝试的设备数量，不借用当夜迅雷两台设置的256GB、吞吐或量化参数。补取只核署名和文字，未观看所附视频、取得旧帖或运行模型；REA未说明。",
+    "sources": [{"label": "Andy Stewart回顾DeepSeek1214研究Google神经网络库，同帖另一独立目标，2026-12-19 02:43:59北京时间", "url": "https://x.com/i/status/2133996714927481239"}],
+    "snapshot_date": "2026-12-19", "metadata": ["共享候选封存快照5赞、342浏览、0转发、1回复；同一帖子另记录迅雷目标，不计第二条候选。"],
+    "en": {
+      "title": "An unnamed Google neural-network library: Andy Stewart recalls four-machine DeepSeek 1214 reversing",
+      "summary": "Andy Stewart says DeepSeek 1214 and four compute appliances successfully reversed a Google neural-network library two days earlier. The library name, recovered material and correctness evidence are absent.",
+      "description": "At 02:43:59 Beijing time on December 19, 2026, Andy Stewart (@manateelazycat), while introducing that night's Xunlei-protocol attempt, separately recalls successfully reversing what he calls Google's handwritten neural-network library two days earlier with full-version DeepSeek 1214 and four compute appliances. This is an independent algorithm/library target, distinct from Xunlei. The wording is retained without identifying it as TensorFlow, a handwriting-recognition library or a specific Google release.\n\nThe supported fact is an author's claim of completed, successful work, not confirmation here of recovered original source, architecture or equivalent implementation. No library name, version, binary/source provenance, narrower purpose, recovered artifact, test or independent comparison is given. Two days earlier is relative to the post, not the later retrieval date. Four appliances belongs to this earlier attempt; the 256 GB, throughput and quantization details for that night's two-machine Xunlei setup are not transferred to it. Retrieval confirmed attribution and text only. The video was not watched, the earlier post was not obtained, and no model was run. REA use is unspecified.",
+      "metadata": ["Shared sealed candidate snapshot: 5 likes, 342 views, 0 reposts, 1 reply. Xunlei is recorded separately from the same post, not counted as another candidate."],
+      "source_labels": ["Andy Stewart recalls DeepSeek 1214 work on a Google neural-network library, a separate target in the same post, December 19, 2026 at 02:43:59 Beijing time"]
+    }
+  },
+  {
+    "id": "andy-deepseek1214-xunlei-download-protocol-attempt",
+    "title": "DeepSeek 1214研究迅雷下载协议：Andy Stewart的两台算力舱过夜尝试",
+    "category": "apps", "rea": "other-ai", "status": "in-progress",
+    "summary": "Andy Stewart称用两台懒猫算力舱启动迅雷下载协议逆向，明早再看结果；量化、显存和吞吐是设置自述，未报告协议恢复或下载成功。",
+    "description": "2026年12月19日02:43:59（北京时间），Andy Stewart（@manateelazycat）称当夜开始用DeepSeek 1214和两台懒猫AI算力舱挑战迅雷下载协议，结尾明确说等明早查看成果。目标是下载客户端相关协议的研究，而不是已完成的兼容客户端。2026年12月24日补读迅雷官方首页，只确认其有下载与存储客户端及下载SDK；页面无明确发布日期，不验证作者研究，亦不指定其受测版本。\n\n作者将所用模型称为95%满血版，称MoE中间38层用2.8bit量化，其余所列模块保持官方精度且不裁专家；两台设备列256GB显存、4140T FP4、单流平均解码95 TPS与Prefill 5600 TPS。这些是作者配置和吞吐说法，不是逆向正确率或相对云模型的受控基准。其98%降到2%的拒绝率没有题集、样本量或方法，不视为能力验证，也不在这里研究降低限制的方法。\n\n没有客户端版本、协议样本、分析日志、实现、互通下载测试、耗时或费用，无法判断过夜任务完成度。同帖此前四台研究Google库的成功说法另列独立目标，不移作本项结果。补取确认署名与文字，未观看视频或运行目标、安装模型、下载客户端，REA未提及。",
+    "sources": [{"label": "Andy Stewart启动DeepSeek1214迅雷协议尝试，结果待翌日，2026-12-19 02:43:59北京时间", "url": "https://x.com/i/status/2133996714927481239"}, {"label": "补充迅雷官网：下载客户端与SDK背景，无明确发布日期，2026-12-24查阅", "url": "https://www.xunlei.com/"}],
+    "snapshot_date": "2026-12-19", "metadata": ["共享候选封存快照5赞、342浏览、0转发、1回复；明早待看不代表此轮取得了后续成果。", "官方产品页仅补目标背景，不作为协议恢复、AI使用或性能证据，不推进案例来源日期。"],
+    "en": {
+      "title": "DeepSeek 1214 on Xunlei's download protocol: Andy Stewart's overnight two-appliance attempt",
+      "summary": "Andy Stewart says two LazyCat compute appliances are starting a Xunlei download-protocol investigation, with results to inspect the next morning. Quantization, memory and throughput are setup claims, not recovered protocols or working downloads.",
+      "description": "At 02:43:59 Beijing time on December 19, 2026, Andy Stewart (@manateelazycat) says he is beginning a Xunlei download-protocol challenge with DeepSeek 1214 and two LazyCat AI compute appliances. He explicitly ends by saying he will inspect results the next morning. The target is research into download-client protocols, not an already completed compatible client. Supplementary reading of Xunlei's official homepage on December 24, 2026 confirms download/storage clients and a download SDK only. The page has no clear publication date, does not validate this investigation and does not identify the tested version.\n\nThe author calls the model 95% full strength, saying the middle 38 MoE layers use 2.8-bit quantization while the other listed modules retain official precision and no experts are pruned. The two-machine setup is listed with 256 GB of memory, 4,140 T FP4, average single-stream decoding at 95 TPS and prefill at 5,600 TPS. These are author-reported configuration and throughput, not reversing accuracy or a controlled comparison with cloud models. A claimed refusal-rate reduction from 98% to 2% lacks a task set, sample count or method. It is not capability validation; methods for reducing restrictions are not investigated here.\n\nNo client version, protocol sample, analysis log, implementation, interoperable download test, elapsed time or cost is supplied, so completion cannot be determined. The same post's earlier four-machine Google-library success claim is recorded separately, not transferred to this target. Retrieval confirmed attribution and wording. No video was watched, target run, model installed or client downloaded. REA is not mentioned.",
+      "metadata": ["Shared sealed candidate snapshot: 5 likes, 342 views, 0 reposts, 1 reply. Inspecting results tomorrow does not mean follow-up results were obtained in this review.", "The official product page supplies target context only, not evidence of protocol recovery, AI use or performance, and does not refresh the case's dated source update."],
+      "source_labels": ["Andy Stewart begins a DeepSeek 1214 Xunlei-protocol attempt, awaiting next-day results, December 19, 2026 at 02:43:59 Beijing time", "Supplementary Xunlei homepage: download-client and SDK context, no clear publication date, read December 24, 2026"]
+    }
+  },
+  {
+    "id": "lg-bms-firmware-claude-code-repair-request",
+    "title": "LG不修的BMS固件：用户向Claude Code提出的维护请求",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。",
+    "description": "2026年12月19日03:18:35（北京时间），英文帖向@AnthropicAI发问：既然Claude Code很强，为何不能帮助修复自己的BMS固件，而LG又不修。这里的具体用途是厂商未解决问题时借AI维护已有设备固件。BMS通常指电池管理系统，但作者没有展开缩写或给设备名称，不能据此认定电池、车辆、储能产品型号或厂商责任。\n\n这是一项未解决的修补请求／idea，不是已展示的固件逆向或明确模型拒绝记录。没有故障症状、固件文件、版本、分析方法、提示、Claude答复、补丁或真机测试；无法判断卡在政策、能力、硬件访问还是缺少资料。封存作者字段为空，不把被@账号当实施者。未下载或刷写固件，不给设备安全性结论，REA未提及。",
+    "sources": [{"label": "用户请求Claude Code帮助修复LG未修的BMS固件，2026-12-19 03:18:35北京时间", "url": "https://x.com/i/status/2134005423971639752"}],
+    "snapshot_date": "2026-12-19", "metadata": ["本窗口封存快照0赞、11浏览、0转发、0回复；LG不修与Claude不能帮忙均为提问者表述。"],
+    "en": {
+      "title": "BMS firmware LG will not fix: a user's maintenance request to Claude Code",
+      "summary": "A user asks why Claude Code cannot help repair their BMS firmware when LG will not. Device, fault, analysis and refusal reason are unspecified; this remains an unresolved request.",
+      "description": "At 03:18:35 Beijing time on December 19, 2026, an English post asks @AnthropicAI why, if Claude Code is so capable, it cannot help fix the user's BMS firmware when LG will not fix it. The concrete use is AI-assisted maintenance of existing device firmware when a vendor has not resolved the issue. BMS commonly means battery management system, but the author does not expand the acronym or name the equipment. No battery, vehicle or storage-product model, or vendor responsibility, is established from this alone.\n\nThis is an unresolved repair request/idea, not a demonstrated firmware investigation or explicit model-refusal record. No fault symptoms, firmware file, version, analysis method, prompt, Claude response, patch or hardware test is supplied. Policy, capability, hardware access and missing information cannot be distinguished as the blocker. The sealed author field is empty; the mentioned account is not assumed to be the researcher. No firmware was downloaded or flashed, and no device-safety conclusion is made. REA is not mentioned.",
+      "metadata": ["Sealed window snapshot: 0 likes, 11 views, 0 reposts, 0 replies. LG not fixing it and Claude being unable to help are the questioner's statements."],
+      "source_labels": ["User asks Claude Code to help repair BMS firmware LG has not fixed, December 19, 2026 at 03:18:35 Beijing time"]
+    }
+  },
+  {
     "id": "bitsight-mercusys-local-qwen27b-ghidra-comparison",
     "title": "Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证",
     "category": "hardware", "rea": "other-ai", "status": "unverified",
@@ -225,18 +353,18 @@
   },
   {
     "id": "deepseek-unnamed-daypass-app-reversing-blocked-report",
-    "title": "9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下",
+    "title": "DeepSeek批量下载尝试被封：Mint的两篇日卡逆向叙述，价格仍有差异",
     "category": "apps", "rea": "other-ai", "status": "unverified",
-    "summary": "软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。",
-    "description": "2026年12月18日17:48:01（北京时间），中文帖作者称自己的软件吸引了一名用户购买9.9的日卡、用DeepSeek做逆向，并讽刺其两分钟被风控脚本处理。帖子还说该用户表示会去各渠道宣传，但没有提供可核的对话内容。目标是作者未具名的软件，AI参与由目标方而非实施者报告。\n\n日卡9.9没有币种，不能擅自记人民币或模型费用；两分钟只指目标方所称风控反应，不是完整逆向耗时。软件类别、版本、DeepSeek型号、输入、授权范围、风控判据与实际阻断日志都缺失，不能判断用户是否恢复过任何逻辑，亦不认定软件无法逆向。封存作者字段为空，附件未查看，未下载软件或重试操作；REA未说明。",
-    "sources": [{"label": "软件作者报告DeepSeek日卡用户的受阻尝试，2026-12-18 17:48:01北京时间", "url": "https://x.com/i/status/2133861836810588422"}],
-    "snapshot_date": "2026-12-18", "metadata": ["封存快照28赞、5667浏览、0转发、3回复；失败原因和两分钟为目标方自述。"],
+    "summary": "Mint称自己软件的日卡用户用DeepSeek写批量下载脚本后被封；新帖增加音色与接口调查说法，但前帖9.9、新帖39.9未获解释，不能认定同一用户或已成功逆向。",
+    "description": "2026年12月18日17:48:01（北京时间），Mint（@Ryusoohow）称自己的未具名软件吸引了一名用户买9.9日卡、用DeepSeek做逆向，被风控脚本两分钟处理，还说该用户表示要去各渠道宣传。原封存作者字段为空；本次补取两帖确认均为Mint，但没有独立阻断记录。AI参与由目标方而非实施者报告。\n\n12月19日00:57:38的新候选，Mint以Vibe Cracking为题描述一名买39.9天卡的用户几分钟后被网盾自动封号，并按三轮客服对话转述：用户最初解释一分钟试20个音色，后来承认直链下载失败后让DeepSeek写批量下载脚本，最后说自己不懂代码、不知AI为何逆向密钥。Mint另称检查日志发现每3秒抓取内存密钥、假手机号与脚本研究密钥接口。这里仅记录目标方的叙述，不公开操作方法，也不将接口调查升级为已突破密码保护或取得可用密钥。\n\n两帖相近且作者相同，合并在既有ID保留来源；但9.9与39.9价格不一致，均未给币种，不能静默更正前帖、断定同一购买者／事件或将其当模型费用。两分钟与几分钟是各帖所称封禁反应，不是逆向总工时。音色一词提供功能线索，但软件名、版本、DeepSeek型号、提示和代码、授权范围、检测判据与原始日志仍缺失。补取确认署名、文字及图片附件，未查看图片或核对完整客服记录。无法判断实际恢复了哪些逻辑、是否下载成功，也不证明软件不可逆向。未下载软件、运行脚本、研究密码破解或重试操作；REA未说明。",
+    "sources": [{"label": "Mint报告9.9日卡DeepSeek用户受阻，2026-12-18 17:48:01北京时间", "url": "https://x.com/i/status/2133861836810588422"}, {"label": "同作者新增39.9天卡、音色与批量下载申诉叙述，2026-12-19 00:57:38北京时间", "url": "https://x.com/i/status/2133969950868173175"}],
+    "snapshot_date": "2026-12-19", "metadata": ["12月18日前帖封存28赞、5667浏览、0转发、3回复；失败原因和两分钟为目标方自述。", "12月19日新候选封存8赞、2561浏览、0转发、2回复；保留原快照，不用补查后较高热度替换。两帖价格差异未解释，不计为独立复现。"],
     "en": {
-      "title": "A 9.9 day-pass reversing attempt: the software author says a DeepSeek user was blocked",
-      "summary": "A software author says someone bought a 9.9 day pass to reverse it with DeepSeek and was blocked by a risk-control script within two minutes. This is the target owner's failure account; software, method and currency are unknown.",
-      "description": "At 17:48:01 Beijing time on December 18, 2026, a Chinese post says the author's software attracted a user who bought a day pass for 9.9 and used DeepSeek for reverse engineering, sarcastically adding that a risk-control script handled the attempt in two minutes. It also says the user offered to publicize the software through multiple channels, without a checkable conversation transcript. The target is the author's unnamed software; AI involvement is reported by the target owner rather than the person attempting analysis.\n\nThe 9.9 price has no currency and is not assumed to mean RMB or model costs. Two minutes refers only to the claimed risk-control response, not total reversing time. Software type/version, DeepSeek model, inputs, authorization, detection criteria and blocking logs are absent. Whether any logic was recovered is unknown, and this does not establish resistance to reversing. The sealed author field is empty and the attachment was not viewed. No software was downloaded or attempt repeated here. REA use is unspecified.",
-      "metadata": ["Sealed snapshot: 28 likes, 5,667 views, 0 reposts, 3 replies. The failure explanation and two minutes are target-owner claims."],
-      "source_labels": ["Software author reports a blocked DeepSeek day-pass attempt, December 18, 2026 at 17:48:01 Beijing time"]
+      "title": "A blocked DeepSeek bulk-download attempt: Mint's two day-pass reversing accounts retain conflicting prices",
+      "summary": "Mint says a day-pass user was blocked after asking DeepSeek for a bulk-download script. A new post adds voice and interface-investigation claims, but 9.9 versus 39.9 remains unexplained; neither the same user nor successful reversing is established.",
+      "description": "At 17:48:01 Beijing time on December 18, 2026, Mint (@Ryusoohow) says a user bought a 9.9 day pass for the author's unnamed software, used DeepSeek for reverse engineering and was handled by a risk-control script in two minutes. Mint also says the user offered to publicize the software through several channels. The original sealed author field was empty; supplementary retrieval now confirms both posts are by Mint, without an independent blocking record. AI involvement is reported by the target owner, not the person performing analysis.\n\nIn the new candidate at 00:57:38 on December 19, Mint describes Vibe Cracking: a user bought a 39.9 day pass and was automatically banned within minutes, then appealed through three reported customer-service exchanges. The user first allegedly explained trying twenty voices in one minute, then admitted asking DeepSeek for a bulk-download script after direct-link downloads failed, and finally said they did not understand the code or know why AI was investigating keys. Mint additionally claims logs showed memory-key collection every three seconds, a false phone number and a script investigating a key interface. These remain the target owner's statements. No operational method is provided, and interface investigation is not upgraded into defeating cryptographic protection or obtaining usable keys.\n\nThe posts are close in time and share an author, so they are retained under the existing ID with both sources. However, the 9.9 and 39.9 prices conflict and neither specifies currency. The earlier post is not silently corrected; the same buyer/event or model expense is not assumed. Two minutes and a few minutes are each post's claimed blocking response, not total reversing time. Voices supplies a functional clue, but software name/version, DeepSeek model, prompts/code, authorization, detection criteria and original logs remain absent. Retrieval confirmed attribution, text and image attachments, not a viewing of the images or a complete customer-service transcript. Recovered logic and successful downloads cannot be determined, nor does this prove the software resists reversing. No software was downloaded, script run, cryptographic attack researched or attempt repeated here. REA use is unspecified.",
+      "metadata": ["Earlier December 18 sealed post: 28 likes, 5,667 views, 0 reposts, 3 replies. The failure explanation and two minutes are target-owner claims.", "New December 19 sealed candidate: 8 likes, 2,561 views, 0 reposts, 2 replies. Original snapshots are retained rather than replaced with higher later engagement. The price discrepancy is unresolved; the two posts are not independent reproductions."],
+      "source_labels": ["Mint reports a blocked 9.9-day-pass DeepSeek user, December 18, 2026 at 17:48:01 Beijing time", "Same author adds a 39.9 day pass, voices and a bulk-download appeal account, December 19, 2026 at 00:57:38 Beijing time"]
     }
   },
   {

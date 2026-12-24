@@ -2,10 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](../cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
+- [给家人重做WhatsApp式应用：逆向bot辅助的第8周构建自述](../cases/family-whatsapp-style-app-reverse-engineering-bot-report.md) — 作者称用逆向bot为家人做了WhatsApp式应用，带私聊、家庭群和视频通话；未给实现或运行证据，不认定兼容WhatsApp网络。 **[其他 AI 逆向 · 待验证]**
+- [DeepSeek 1214研究迅雷下载协议：Andy Stewart的两台算力舱过夜尝试](../cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart称用两台懒猫算力舱启动迅雷下载协议逆向，明早再看结果；量化、显存和吞吐是设置自述，未报告协议恢复或下载成功。 **[其他 AI 逆向 · 进行中]**
 - [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](../cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**
 - [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](../cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](../cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
-- [9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下](../cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — 软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。 **[其他 AI 逆向 · 待验证]**
+- [DeepSeek批量下载尝试被封：Mint的两篇日卡逆向叙述，价格仍有差异](../cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — Mint称自己软件的日卡用户用DeepSeek写批量下载脚本后被封；新帖增加音色与接口调查说法，但前帖9.9、新帖39.9未获解释，不能认定同一用户或已成功逆向。 **[其他 AI 逆向 · 待验证]**
 - [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](../cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
 - [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](../cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
 - [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](../cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**

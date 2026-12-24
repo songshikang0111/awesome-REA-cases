@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4090 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4098 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（745）
-- [硬件与设备互通](categories/hardware.md)（1030）
-- [应用与客户端](categories/apps.md)（1619）
-- [算法与功能重建](categories/algorithms.md)（696）
+- [游戏与游戏保存](categories/games.md)（746）
+- [硬件与设备互通](categories/hardware.md)（1032）
+- [应用与客户端](categories/apps.md)（1622）
+- [算法与功能重建](categories/algorithms.md)（698）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [fifa-street决策模型基准：fyzan称Helium swarm完成积压逆向优化](cases/fyzan-fifa-street-decision-model-bench-helium-swarm.md) — fyzan正在建fifa-street决策模型评测，称Helium群体完成逆向优化积压；未给版本、优化清单或结果，20美元是Antigravity订阅价。 **[其他 AI 逆向 · 进行中]**
 - [Kling2Game：把红斗篷少女视频拆成Three.js可交互原型的转述](cases/kling2game-video-threejs-motion-reconstruction.md) — 介绍帖将Kling视频、Tripo角色、动作反推和模型写Three.js接成链路，称有两分钟对照；同时描述外观缩水与遮挡穿模风险，未核源码或演示。 **[其他 AI 逆向 · 进行中]**
 - [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**
 - [时之笛重制版移到Linux：作者称把自行反编译步骤交给DeepSeek](cases/ocarina-remake-linux-deepseek-personal-port-report.md) — 作者称用AI把时之笛重制版移到Linux，原移植要求自行反编译，因此交给DeepSeek；未给上游名称、构建、版本或游玩测试，不并入Hookshot等转述。 **[其他 AI 逆向 · 待验证]**
@@ -774,6 +775,8 @@
 
 ### 硬件与设备互通
 
+- [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
+- [LG不修的BMS固件：用户向Claude Code提出的维护请求](cases/lg-bms-firmware-claude-code-repair-request.md) — 用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。 **[其他 AI 逆向 · 待验证]**
 - [Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证](cases/bitsight-mercusys-local-qwen27b-ghidra-comparison.md) — 西语帖转述Bitsight用Ghidra比较Opus5和Mac本地Qwen3.8-27B：都定位同一固件缺陷，但本地模型给出的所谓已确认利用并不工作。 **[其他 AI 逆向 · 待验证]**
 - [Incase人体工学鼠标补回支持：GPT5.6协助修改微软Mouse and Keyboard Center](cases/incase-ergonomic-mouse-gpt56-microsoft-center-patch.md) — 作者称Incase接手微软鼠标产品线后失去配套软件支持，几个月前把软件文件交GPT5.6，经往返修改后让Mouse and Keyboard Center识别新鼠标。 **[其他 AI 逆向 · 待验证]**
 - [BEACON公开固件研究：Finite State的无真机AI分析数字转述](cases/finite-state-beacon-public-firmware-ai-study-retelling.md) — 帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。 **[其他 AI 逆向 · 待验证]**
@@ -1807,10 +1810,13 @@
 
 ### 应用与客户端
 
+- [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
+- [给家人重做WhatsApp式应用：逆向bot辅助的第8周构建自述](cases/family-whatsapp-style-app-reverse-engineering-bot-report.md) — 作者称用逆向bot为家人做了WhatsApp式应用，带私聊、家庭群和视频通话；未给实现或运行证据，不认定兼容WhatsApp网络。 **[其他 AI 逆向 · 待验证]**
+- [DeepSeek 1214研究迅雷下载协议：Andy Stewart的两台算力舱过夜尝试](cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart称用两台懒猫算力舱启动迅雷下载协议逆向，明早再看结果；量化、显存和吞吐是设置自述，未报告协议恢复或下载成功。 **[其他 AI 逆向 · 进行中]**
 - [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**
 - [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
-- [9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下](cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — 软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。 **[其他 AI 逆向 · 待验证]**
+- [DeepSeek批量下载尝试被封：Mint的两篇日卡逆向叙述，价格仍有差异](cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — Mint称自己软件的日卡用户用DeepSeek写批量下载脚本后被封；新帖增加音色与接口调查说法，但前帖9.9、新帖39.9未获解释，不能认定同一用户或已成功逆向。 **[其他 AI 逆向 · 待验证]**
 - [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
 - [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
 - [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**
@@ -3429,6 +3435,8 @@
 
 ### 算法与功能重建
 
+- [nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单](cases/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。 **[其他 AI 逆向 · 进行中]**
+- [Google未具名神经网络库：Andy Stewart回顾DeepSeek 1214四机逆向](cases/andy-deepseek1214-google-neural-library-reversing-report.md) — Andy Stewart称前天用DeepSeek 1214与四台算力舱成功逆向Google手写神经网络库；库名、恢复内容与正确性证据缺失。 **[其他 AI 逆向 · 待验证]**
 - [Astra6.3重做断裂动效：从参考效果反推几何、灯光与动画时序的自述](cases/astra63-fracture-motion-graphic-reference-rebuild.md) — 作者称把喜欢的动效交给Astra6.3，在模型自己的渲染器里重做断裂几何、灯光和动画时序；没有参考片名称或可核对的输出。 **[其他 AI 逆向 · 待验证]**
 - [本地工具站的视频拆解：作者称33.53秒拆六镜，上线与推荐流量仍待测](cases/local-ai-toolsite-3353second-six-shot-video-breakdown.md) — 作者将视频逆向拆解工具收进面向AI检索的静态站，报告“33.53秒拆6镜”，未明确时长口径；21项校验是站点检查，不是拆镜准确率。 **[未确认使用 REA · 待验证]**
 - [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**
