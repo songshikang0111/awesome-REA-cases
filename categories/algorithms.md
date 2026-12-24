@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Secret Level战锤片段：Astra从44秒战斗视频重建自由视角3D的转述](../cases/astra63-warhammer-secret-level-free-camera-reconstruction.md) — Not In Your Feed转述GPT-6.3 Astra从Secret Level战斗镜头重建Blender场景；同时指出薄片投影失败和烟尘遮挡限制，未取得工程或观看对照。 **[其他 AI 逆向 · 待验证]**
+- [从Suno成品回到Logic：justinblau称Skydive与Codex提取可编辑管弦乐](../cases/justinblau-suno-skydive-codex-logic-editable-orchestra.md) — justinblau称先把自己视频的音频清理后交Suno6.1生成，再用Skydive/Codex分轨与提MIDI转为Logic可编辑管弦乐；未提供工程或转写准确率。 **[其他 AI 逆向 · 待验证]**
+- [先拆自己的高低播放视频：rea-video对照20条与留存曲线的idea](../cases/rea-video-twenty-own-videos-retention-comparison-idea.md) — Aly12138建议从自己视频选高低播放各10条，用rea-video拆开场、产品出现与切镜节奏，再与后台留存比较；未执行或证明流量因果。 **[其他 AI 逆向 · 待验证]**
+- [六种地牢技能特效：Muse Video原型经Astra重建为实时VFX的转述](../cases/astra63-muse-video-six-dungeon-realtime-vfx-rebuild.md) — BeyondTheBoxCN转述Muse Video2动态原型交GPT6.3 Astra重建六类实时游戏特效；保留剪影与节奏而非逐像素一致，没有引擎、源码或帧预算验证。 **[其他 AI 逆向 · 待验证]**
+- [AI动漫与角色PV拉片：saber_kurama使用rea-video研究运镜转场的自述](../cases/saber-kurama-rea-video-anime-pv-reference-study.md) — saber_kurama称自己制作AI动漫短片与角色PV时用rea-video拆参考片节奏、运镜与转场；没有具名片子、报告或可量化省时对照。 **[其他 AI 逆向 · 待验证]**
 - [先拆广告再换产品：rea-video接Video Shotcraft的组合idea](../cases/rea-video-shotcraft-product-ad-rebuild-idea.md) — Baseta Tube建议用rea-video拆解参考广告，再接Video Shotcraft重做自己的产品片；这是工具组合建议，没有具体参考片或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [Undertow水下场景：从AI鲸鱼视频反推可交互浏览器3D演示的转述](../cases/undertow-astra-video-underwater-browser-scene-rebuild.md) — Not In Your Feed称Astra6.3从Muse Video2鲸鱼片重建水下3D场景，含沉机与章鱼；one-shot、纹理提取和光追均未实测，转述者也指出单视角与可编辑性限制。 **[其他 AI 逆向 · 待验证]**
 - [nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单](../cases/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。 **[其他 AI 逆向 · 进行中]**

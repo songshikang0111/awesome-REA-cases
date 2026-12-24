@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4104 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4112 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（750）
-- [硬件与设备互通](categories/hardware.md)（1032）
-- [应用与客户端](categories/apps.md)（1622）
-- [算法与功能重建](categories/algorithms.md)（700）
+- [硬件与设备互通](categories/hardware.md)（1033）
+- [应用与客户端](categories/apps.md)（1624）
+- [算法与功能重建](categories/algorithms.md)（705）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -209,7 +209,7 @@
 - [想弄懂游戏渲染：Yote用Claude与Ghidra研究未具名游戏](cases/pneumatic-yote-claude-ghidra-game-rendering-study.md) — Yote称一直用Claude、Ghidra等工具研究一款游戏的渲染，目前没遇到拒绝；游戏与研究发现未公开。 **[其他 AI 逆向 · 进行中]**
 - [GTA6断网反编译：Shadow称使用Claude，也警告别把传闻当正式版](cases/shadowfr94-gta6-claude-offline-decompilation-report.md) — Shadow在GTA6 PC运行讨论下称用Claude、在断网PC上反编译，并批评代码质量；未给样本、过程或测试，不能确认恶意代码或硬件损坏。 **[其他 AI 逆向 · 待验证]**
 - [Halo Wars接Halo 3：AI辅助重写引擎、实现太空到地面战役的idea](cases/halo-wars-halo3-ai-orbit-to-ground-campaign-idea.md) — @outofwritings设想AI继续辅助反编译并重写引擎，把Halo Wars接入Halo 3，形成Battlefront 2式轨道到地面战役；没有实施。 **[其他 AI 逆向 · 待验证]**
-- [PortWatch VI：让Claude辅助读仓库与标记GTA VI移植宣称的追踪站](cases/portwatch-vi-claude-reverse-project-evidence-tracker.md) — Kaiku介绍GTA VI社区移植追踪站；固定文档描述Claude读README与提交、辅助筛候选和评分。它追踪逆向进展，不反编译游戏，分数和倒计时不是可玩性验证。 **[其他 AI 逆向 · 相关项目]**
+- [PortWatch VI：让Claude辅助读仓库与标记GTA VI移植宣称的追踪站](cases/portwatch-vi-claude-reverse-project-evidence-tracker.md) — PortWatch VI以Claude辅助追踪GTA VI社区项目；12月19日候选转述Linux 30FPS传言，但没有运行记录。追踪站、编辑评分与游戏移植成果仍须区分。 **[其他 AI 逆向 · 相关项目]**
 - [把GTA VI重写成Rust再开源：Jhoan给Claude／REA的愿望式idea](cases/jhoan-gta-vi-claude-rea-rust-rewrite-idea.md) — Jhoan H. Magno以命令式玩笑提出Claude用REA重写GTA VI为Rust并开源；没有报告已运行Agent、恢复源码或完成移植。 **[REA · 待验证]**
 - [SF2X Online：ESPARTACO披露AI辅助反编译，推出Windows对战beta](cases/sf2x-online-espartaco-ai-assisted-decompilation-beta.md) — Gisleno ESPARTACO称SF2X Online基于其AI辅助反编译，发布免费Windows beta，介绍回滚网络与TURBO 3；多人模式及训练功能须区分目标与验收。 **[其他 AI 逆向 · 进行中]**
 - [Emerald NX：AI辅助Switch原生移植的介绍，首次真机启动仍待测](cases/emerald-nx-ai-assisted-switch-native-port.md) — The Gaming Emporium介绍eonlynx的Emerald NX v0.5.0并转述大量AI辅助；公开README与审计报告构建和静态检查完成，但明确首次Switch真机启动待测。 **[其他 AI 逆向 · 进行中]**
@@ -779,6 +779,7 @@
 
 ### 硬件与设备互通
 
+- [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
 - [LG不修的BMS固件：用户向Claude Code提出的维护请求](cases/lg-bms-firmware-claude-code-repair-request.md) — 用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。 **[其他 AI 逆向 · 待验证]**
 - [Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证](cases/bitsight-mercusys-local-qwen27b-ghidra-comparison.md) — 西语帖转述Bitsight用Ghidra比较Opus5和Mac本地Qwen3.8-27B：都定位同一固件缺陷，但本地模型给出的所谓已确认利用并不工作。 **[其他 AI 逆向 · 待验证]**
@@ -1814,9 +1815,11 @@
 
 ### 应用与客户端
 
+- [HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍](cases/hexstrike-ai-mcp-binary-reversing-tool-platform.md) — 候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
+- [参考网站的过滤条件怎么生效：REA观察、VS Code调试与LangChain接搜索的idea](cases/rea-reference-site-search-filter-behavior-idea.md) — goodtek_xyz建议REA研究参考网站筛选行为，VS Code追自家代码，再用LangChain把搜索接给Agent；没有指定网站或可复现过滤测试。 **[REA · 待验证]**
 - [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
 - [给家人重做WhatsApp式应用：逆向bot辅助的第8周构建自述](cases/family-whatsapp-style-app-reverse-engineering-bot-report.md) — 作者称用逆向bot为家人做了WhatsApp式应用，带私聊、家庭群和视频通话；未给实现或运行证据，不认定兼容WhatsApp网络。 **[其他 AI 逆向 · 待验证]**
-- [DeepSeek 1214研究迅雷下载协议：Andy Stewart的两台算力舱过夜尝试](cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart称用两台懒猫算力舱启动迅雷下载协议逆向，明早再看结果；量化、显存和吞吐是设置自述，未报告协议恢复或下载成功。 **[其他 AI 逆向 · 进行中]**
+- [DeepSeek 1214研究迅雷下载协议：Andy Stewart报告REA辅助与十文件下载测试](cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart从过夜尝试更新为结果自述：称DeepSeek1214配REA/Ghidra用5小时28分完成协议研究，Demo下载10个专用协议文件；没有代码、日志或独立互通验证。 **[REA · 待验证]**
 - [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**
 - [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
@@ -3439,6 +3442,11 @@
 
 ### 算法与功能重建
 
+- [Secret Level战锤片段：Astra从44秒战斗视频重建自由视角3D的转述](cases/astra63-warhammer-secret-level-free-camera-reconstruction.md) — Not In Your Feed转述GPT-6.3 Astra从Secret Level战斗镜头重建Blender场景；同时指出薄片投影失败和烟尘遮挡限制，未取得工程或观看对照。 **[其他 AI 逆向 · 待验证]**
+- [从Suno成品回到Logic：justinblau称Skydive与Codex提取可编辑管弦乐](cases/justinblau-suno-skydive-codex-logic-editable-orchestra.md) — justinblau称先把自己视频的音频清理后交Suno6.1生成，再用Skydive/Codex分轨与提MIDI转为Logic可编辑管弦乐；未提供工程或转写准确率。 **[其他 AI 逆向 · 待验证]**
+- [先拆自己的高低播放视频：rea-video对照20条与留存曲线的idea](cases/rea-video-twenty-own-videos-retention-comparison-idea.md) — Aly12138建议从自己视频选高低播放各10条，用rea-video拆开场、产品出现与切镜节奏，再与后台留存比较；未执行或证明流量因果。 **[其他 AI 逆向 · 待验证]**
+- [六种地牢技能特效：Muse Video原型经Astra重建为实时VFX的转述](cases/astra63-muse-video-six-dungeon-realtime-vfx-rebuild.md) — BeyondTheBoxCN转述Muse Video2动态原型交GPT6.3 Astra重建六类实时游戏特效；保留剪影与节奏而非逐像素一致，没有引擎、源码或帧预算验证。 **[其他 AI 逆向 · 待验证]**
+- [AI动漫与角色PV拉片：saber_kurama使用rea-video研究运镜转场的自述](cases/saber-kurama-rea-video-anime-pv-reference-study.md) — saber_kurama称自己制作AI动漫短片与角色PV时用rea-video拆参考片节奏、运镜与转场；没有具名片子、报告或可量化省时对照。 **[其他 AI 逆向 · 待验证]**
 - [先拆广告再换产品：rea-video接Video Shotcraft的组合idea](cases/rea-video-shotcraft-product-ad-rebuild-idea.md) — Baseta Tube建议用rea-video拆解参考广告，再接Video Shotcraft重做自己的产品片；这是工具组合建议，没有具体参考片或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [Undertow水下场景：从AI鲸鱼视频反推可交互浏览器3D演示的转述](cases/undertow-astra-video-underwater-browser-scene-rebuild.md) — Not In Your Feed称Astra6.3从Muse Video2鲸鱼片重建水下3D场景，含沉机与章鱼；one-shot、纹理提取和光追均未实测，转述者也指出单视角与可编辑性限制。 **[其他 AI 逆向 · 待验证]**
 - [nop的个人逆向评测平台：用订阅模型自行挑战，而非照收厂商榜单](cases/nop-personal-frontier-ai-reversing-benchmark-platform.md) — nop称已开源小型评测平台并用前沿订阅模型研究逆向挑战，博客将发；没有题集、模型清单或成绩，不能当独立排名。 **[其他 AI 逆向 · 进行中]**

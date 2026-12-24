@@ -1,5 +1,141 @@
 [
   {
+    "id": "astra63-warhammer-secret-level-free-camera-reconstruction",
+    "title": "Secret Level战锤片段：Astra从44秒战斗视频重建自由视角3D的转述",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "Not In Your Feed转述GPT-6.3 Astra从Secret Level战斗镜头重建Blender场景；同时指出薄片投影失败和烟尘遮挡限制，未取得工程或观看对照。",
+    "description": "2026年12月19日08:15:00（北京时间），Not In Your Feed（@NotInYourFeed）转述一位创作者以Secret Level的Warhammer 40,000篇章And They Shall Know No Fear中44秒战斗镜头为唯一参考，让GPT-6.3 Astra重建可自由移动相机的3D场景。目标是把单相机成片转为可编辑的空间与动作参考，不是恢复原电影资产或游戏源码。\n\n据帖子，演示先说明普通深度投影为何失败：换到侧面，星际战士变成纸片；随后在Blender展示完整模型、骨架、关节动画与3D灯光，再将重建画面叠到烟尘战斗原片上。转述者同时指出快速切镜、人物互相遮挡、仅拍上半身和浓尘让四肢及背面几何无法从单一角度可靠恢复。建议另配转面参考图是改进设想，不是已完成的准确率实验。\n\n补取原帖确认署名与相同正文，未展开媒体链接、观看视频、取得Blender工程、源码或几何与动作误差数据。模型、骨架及自由相机能力仍是转述，不把重建称为原始完整场景或独立复现；没有生成或处理音视频。REA未提及。",
+    "sources": [{"label": "Not In Your Feed转述44秒Secret Level重建及遮挡局限，2026-12-19 08:15:00北京时间", "url": "https://x.com/i/status/2134080018259304456"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存0赞、57浏览、0转发、0回复；44秒为帖内参考片长度，不是处理耗时。"],
+    "en": {
+      "title": "Secret Level's Warhammer sequence: a report of Astra rebuilding 44 seconds as free-camera 3D",
+      "summary": "Not In Your Feed describes GPT-6.3 Astra reconstructing a Secret Level battle in Blender, while noting failed cutout projection and smoky occlusion. No project or visual comparison was examined here.",
+      "description": "At 08:15:00 Beijing time on December 19, 2026, Not In Your Feed (@NotInYourFeed) relays a creator's use of GPT-6.3 Astra to rebuild a free-camera 3D scene from a 44-second combat sequence in Secret Level's Warhammer 40,000 episode And They Shall Know No Fear, reportedly using the original footage alone. The goal is editable spatial and motion reference from single-camera footage, not recovery of original film assets or game source.\n\nAccording to the post, the demonstration first explains why naive depth projection fails: viewed from the side, the Space Marines become paper-thin cutouts. It then shows complete models, skeletal rigs, joint animation and 3D lighting in Blender before overlaying the reconstruction on the smoky original. The reteller also notes that rapid cuts, character occlusion, upper-body framing and thick dust prevent reliable recovery of limbs and back-facing geometry from one view. Adding turnaround reference sheets is a suggested improvement, not a completed accuracy experiment.\n\nSupplementary retrieval confirmed attribution and the same text. Media links were not expanded, footage was not watched, and no Blender project, source or geometry/motion error measurements were obtained. Models, rigs and free-camera behavior remain reported rather than a recovered original complete scene or independent reproduction. No audio/video was generated or processed. REA is not mentioned.",
+      "metadata": ["Sealed window snapshot: 0 likes, 57 views, 0 reposts, 0 replies. Forty-four seconds is the reported reference duration, not processing time."],
+      "source_labels": ["Not In Your Feed describes the 44-second Secret Level reconstruction and occlusion limits, December 19, 2026 at 08:15:00 Beijing time"]
+    }
+  },
+  {
+    "id": "lenovo-windows-scheduling-claude-fedora-report",
+    "title": "联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。",
+    "description": "2026年12月19日08:34:00（北京时间），m0ch0n（@koeri0721）承接配置Fedora新电脑的帖子，称让AI把联想在Windows上的调度优化逆向迁入Fedora，又按本机工作流优化调度，并让核显与独显切换更智能、更流畅。作者说代码均由Claude编写，自己仍心里没底，虽想到给Linux提交PR，但没有声称已提交或合并。\n\n同日10:37:27，作者在同串进一步提出研究硬件功耗管理、Intel EPP（能效与性能偏好）以及显示器和外设，让AI通过实验选更省电参数。这里保留为同一设备工作流的扩展idea，不视为已逆向EPP、已实施实验或已节电。\n\n补取两帖确认同一作者和回复关系。未给电脑型号、受分析的联想程序名或版本、调度机制、驱动补丁、代码仓库、功耗、帧率、延迟或对照测试；“全逆向”和“丝滑”是作者主观自述，不证明内核可用性、上游认可或跨设备兼容。本合集未运行代码、改调度或测试硬件；REA未提及。",
+    "sources": [{"label": "m0ch0n称Claude把联想调度优化迁入Fedora，2026-12-19 08:34:00北京时间", "url": "https://x.com/i/status/2134084802093457848"}, {"label": "同作者提出Intel EPP与外设节能实验idea，2026-12-19 10:37:27北京时间", "url": "https://x.com/i/status/2134115865863811259"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["08:34封存1赞、105浏览、0转发、1回复；10:37封存0赞、30浏览、0转发、0回复。补取的较晚浏览量不替换窗口快照。"],
+    "en": {
+      "title": "Lenovo Windows scheduling on Fedora: m0ch0n's Claude migration report and power-saving extension idea",
+      "summary": "m0ch0n says Claude reversed Lenovo's Windows scheduling optimizations for Fedora and improved integrated/discrete GPU switching. The thread proposes Intel EPP and peripheral energy studies, without code, timings or power measurements.",
+      "description": "At 08:34:00 Beijing time on December 19, 2026, m0ch0n (@koeri0721), continuing a post about configuring a new Fedora computer, says AI reverse-engineered Lenovo's Windows scheduling optimizations and moved them to Fedora. The author also reports workload-specific scheduling changes and more intelligent, smoother integrated/discrete GPU switching. All code is credited to Claude, and the author explicitly remains uncertain about it. A Linux pull request is contemplated, not reported submitted or merged.\n\nAt 10:37:27 that day, the same author proposes investigating hardware power management, Intel EPP (energy/performance preference), displays and peripherals, with AI experiments to choose more energy-efficient parameters. This is retained as an extension idea for the same device workflow, not completed EPP reversing, executed experiments or demonstrated energy savings.\n\nRetrieval confirmed both posts' common author and reply relationship. No computer model, Lenovo program name/version, scheduling mechanism, driver patch, repository, power reading, frame rate, latency or comparison test is provided. Complete reversing and smoothness are the author's subjective claims, not evidence of kernel suitability, upstream acceptance or cross-device compatibility. No code was run, scheduler changed or hardware tested here. REA is not mentioned.",
+      "metadata": ["08:34 sealed snapshot: 1 like, 105 views, 0 reposts, 1 reply. 10:37: 0 likes, 30 views, 0 reposts, 0 replies. Later retrieved views do not replace window snapshots."],
+      "source_labels": ["m0ch0n credits Claude with moving Lenovo scheduling optimizations to Fedora, December 19, 2026 at 08:34:00 Beijing time", "The same author's Intel EPP and peripheral energy-experiment idea, December 19, 2026 at 10:37:27 Beijing time"]
+    }
+  },
+  {
+    "id": "justinblau-suno-skydive-codex-logic-editable-orchestra",
+    "title": "从Suno成品回到Logic：justinblau称Skydive与Codex提取可编辑管弦乐",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "justinblau称先把自己视频的音频清理后交Suno6.1生成，再用Skydive/Codex分轨与提MIDI转为Logic可编辑管弦乐；未提供工程或转写准确率。",
+    "description": "2026年12月19日09:27:09（北京时间），justinblau（@justinblau）回复称，团队从自己的视频提取并清理音频，交给Suno v6.1生成电影感管弦乐，再用Skydive／Codex逆向输出，以分轨和MIDI提取在Logic中构建可编辑管弦乐。这里具体目标是把已渲染的音乐还原成可修改的轨道与演奏信息，而不是反编译Suno或恢复其模型。\n\n补取只确认作者与相同文字。帖子没有参考视频名称、时长、声部数量、分离或转写工具、Logic工程、音符与节奏误差、人工修订量或对照试听，无法确认分轨完整性、MIDI准确性及全流程自动化。所谓可编辑是作者报告，不代表原始乐器、编曲或源工程被唯一恢复。这里只作不再现音乐的流程分析，未下载、播放、生成或处理任何音频、MIDI或乐谱。REA未提及。",
+    "sources": [{"label": "justinblau报告Suno输出经Skydive/Codex分轨与MIDI提取进入Logic，2026-12-19 09:27:09北京时间", "url": "https://x.com/i/status/2134098176965779715"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存9赞、614浏览、1转发、1回复；未以热度证明音频重建准确性。"],
+    "en": {
+      "title": "From Suno output back to Logic: justinblau reports Skydive/Codex extraction of an editable orchestra",
+      "summary": "justinblau says cleaned audio from the author's video went through Suno 6.1, then Skydive/Codex stem and MIDI extraction to build editable orchestration in Logic. No project or transcription accuracy is supplied.",
+      "description": "At 09:27:09 Beijing time on December 19, 2026, justinblau (@justinblau) says in a reply that the team extracted and cleaned audio from the author's own video, fed it to Suno v6.1 for cinematic orchestration, then used Skydive/Codex to reverse-engineer the output through stem splitting and MIDI extraction, constructing an editable orchestra in Logic. The concrete target is recovering modifiable tracks and performance information from rendered music, not decompiling Suno or recovering its model.\n\nRetrieval confirmed attribution and the same wording only. No reference title, duration, part count, separation/transcription tools, Logic project, pitch/rhythm errors, manual correction amount or listening comparison is supplied. Stem completeness, MIDI accuracy and end-to-end automation cannot be established. Editability is the author's report, not uniquely recovered original instruments, arrangement or source project. This is non-reproducing workflow analysis only: no audio, MIDI or score was downloaded, played, generated or processed. REA is not mentioned.",
+      "metadata": ["Sealed window snapshot: 9 likes, 614 views, 1 repost, 1 reply. Engagement does not establish audio-reconstruction accuracy."],
+      "source_labels": ["justinblau reports Suno output entering Logic through Skydive/Codex stem and MIDI extraction, December 19, 2026 at 09:27:09 Beijing time"]
+    }
+  },
+  {
+    "id": "rea-video-twenty-own-videos-retention-comparison-idea",
+    "title": "先拆自己的高低播放视频：rea-video对照20条与留存曲线的idea",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "Aly12138建议从自己视频选高低播放各10条，用rea-video拆开场、产品出现与切镜节奏，再与后台留存比较；未执行或证明流量因果。",
+    "description": "2026年12月19日10:40:00（北京时间），Aly12138（@Aly12138）介绍rea-video的VIDEO.md和HTML／PDF报告后，提出面向内容创作者的具体用法：从自己过去发布的视频中选播放量最高与最低各10条，共20条，交给AI对照前3秒交代什么、产品效果首次出现时间、切镜间隔及铺垫，再结合后台留存曲线查找观众流失线索。目标是从自己的成片和表现反推剪辑结构，不是简单复制别人的画面。\n\n这是建议而非已完成对照。帖子没有20条样本、报告、留存数据、模型版本、控制变量或改片后结果；8秒问候是举例，不是测量出的普遍原因。播放量受分发等因素影响，不能从这条idea推出缩短开场必然增加流量。补取只核署名与文字，未查看视频、访问后台、安装工具或生成内容；rea-video不等于morluto/rea核心，记other-ai。",
+    "sources": [{"label": "Aly12138提出20条自有视频与留存对照idea，2026-12-19 10:40:00北京时间", "url": "https://x.com/i/status/2134116508884496855"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存4赞、141浏览、0转发、5回复；20条是建议样本量，不是已分析数量。"],
+    "en": {
+      "title": "Analyze one's own high- and low-view videos: a 20-video rea-video retention-comparison idea",
+      "summary": "Aly12138 proposes comparing ten high-view and ten low-view personal videos with rea-video, checking openings, product reveals and cuts against retention curves. No execution or traffic causality is demonstrated.",
+      "description": "At 10:40:00 Beijing time on December 19, 2026, Aly12138 (@Aly12138), after introducing rea-video's VIDEO.md and HTML/PDF reports, proposes a specific content-creator workflow: select ten highest-view and ten lowest-view videos from one's own back catalogue, twenty total. Ask AI to compare what the first three seconds communicate, when product results first appear, cut intervals and prolonged setup, then examine backend retention curves for audience-loss clues. The goal is inferring editing structure from one's own finished videos and performance, not merely copying another creator's imagery.\n\nThis is a proposal, not a completed comparison. No twenty-video sample, reports, retention data, model revision, controlled variables or post-edit results are supplied. An eight-second greeting is an illustrative possibility, not a measured general cause. Distribution and other factors influence views; this idea does not establish that shorter openings necessarily improve traffic. Retrieval confirmed attribution and text only. No video was watched, backend accessed, tool installed or content generated. rea-video is not equated with the morluto/rea core and is classified other-ai.",
+      "metadata": ["Sealed window snapshot: 4 likes, 141 views, 0 reposts, 5 replies. Twenty is the proposed sample count, not a completed analysis count."],
+      "source_labels": ["Aly12138 proposes comparing twenty personal videos with retention data, December 19, 2026 at 10:40:00 Beijing time"]
+    }
+  },
+  {
+    "id": "hexstrike-ai-mcp-binary-reversing-tool-platform",
+    "title": "HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍",
+    "category": "apps", "rea": "other-ai", "status": "related-project",
+    "summary": "候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。",
+    "description": "2026年12月19日10:49:12（北京时间），候选介绍GitHub项目0x4m4/hexstrike-ai，称其为面向AI Agent的安全自动化MCP平台，工具范围包含二进制逆向，并可接Claude Desktop、Cursor、VS Code Copilot与Roo Code。对本合集有用的具体目标是让AI通过统一入口选择与调用既有分析工具，不是某个二进制已经成功恢复。\n\n介绍者称平台有150余工具、12余自主Agent、决策引擎和可视化看板，许可MIT、仓库15311星。这些是帖子里的项目功能及热度快照，不是本合集核实的工具覆盖、许可、攻击链能力或测试通过数。没有受测二进制、反编译输出、版本、模型会话、人工干预或正确性比较，按相关项目而非已验证案例收录；也不因清单包含安全工具就把它们逐个算成独立逆向案例。\n\n未补取署名、展开项目短链、审源码、安装依赖、扫描目标或运行工具。描述仅限平台定位与证据限制，不提供利用、密码攻击或规避保护的方法，REA使用未说明。",
+    "sources": [{"label": "候选介绍0x4m4/hexstrike-ai的AI MCP与二进制逆向入口，2026-12-19 10:49:12北京时间", "url": "https://x.com/i/status/2134118826199429602"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存0赞、12浏览、0转发、0回复；15311星为帖内仓库数字，未另核。"],
+    "en": {
+      "title": "HexStrike AI: an introduction to an MCP platform connecting agents to binary-reversing and other security tools",
+      "summary": "The candidate describes 0x4m4/hexstrike-ai connecting AI to security tools, including binary reversing, through MCP. Its 150+ tools, 12+ agents and 15,311 stars are reported claims, without source review or execution here.",
+      "description": "At 10:49:12 Beijing time on December 19, 2026, the candidate introduces GitHub project 0x4m4/hexstrike-ai as an AI-agent security-automation MCP platform. Its stated tool scope includes binary reverse engineering, with clients including Claude Desktop, Cursor, VS Code Copilot and Roo Code. The concrete relevance here is a unified route for AI to select and invoke existing analysis tools, not a successfully recovered target binary.\n\nThe commentator claims more than 150 tools, more than twelve autonomous agents, a decision engine, a visual dashboard, MIT licensing and 15,311 repository stars. These are the post's feature and engagement claims, not independently checked coverage, licensing, attack-chain capability or passing-test counts. No tested binary, decompilation output, revision, model session, human intervention or correctness comparison is provided. The entry is a related project rather than a validated case. Listed security tools are not each counted as independent reversing cases.\n\nAttribution was not retrieved, the project short link was not expanded, and no source was reviewed, dependencies installed, target scanned or tool run. This description is limited to platform positioning and evidence limitations; no exploitation, password-attack or protection-circumvention methods are supplied. REA use is unspecified.",
+      "metadata": ["Sealed window snapshot: 0 likes, 12 views, 0 reposts, 0 replies. The 15,311 repository stars are quoted by the post, not separately checked."],
+      "source_labels": ["Candidate introduction to 0x4m4/hexstrike-ai's AI MCP and binary-reversing entry points, December 19, 2026 at 10:49:12 Beijing time"]
+    }
+  },
+  {
+    "id": "rea-reference-site-search-filter-behavior-idea",
+    "title": "参考网站的过滤条件怎么生效：REA观察、VS Code调试与LangChain接搜索的idea",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "goodtek_xyz建议REA研究参考网站筛选行为，VS Code追自家代码，再用LangChain把搜索接给Agent；没有指定网站或可复现过滤测试。",
+    "description": "2026年12月19日11:05:13（北京时间），goodtek_xyz（@goodtek_xyz）以韩文向开发AI应用搜索功能的读者介绍三工具分工：REA观察其他网站搜索条件如何应用并找证据，VS Code追踪自己应用的搜索代码、定位结果差异，LangChain把搜索工具连接到模型。示例请求是让REA说明启用过滤后哪些条目留下，并给出依据。\n\n帖子还建议比较演示里的Find全部结果与Filter后高亮结果，把Scan的列表扫过动作理解为调查范围。这里保留为具体行为研究与重建工作流idea，不把这些视觉标记当真正解析了网站实现。没有命名参考站、URL、查询词、过滤规则、代码、测试结果或已完成应用；更不能推断三个工具之间已经实现自动联动。\n\n补取确认署名与正文，未展开工具短链或观看演示、访问目标网站、安装工具或运行代码。REA是帖子明确建议使用的工具，不代表已实际调用或已恢复后端搜索算法。",
+    "sources": [{"label": "goodtek_xyz提出REA参考网站过滤行为研究工作流，2026-12-19 11:05:13北京时间", "url": "https://x.com/i/status/2134122856468595039"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存0赞、23浏览、0转发、0回复；为教学idea，非实测搜索正确率。"],
+    "en": {
+      "title": "How a reference site's filters behave: an idea combining REA observation, VS Code debugging and LangChain search access",
+      "summary": "goodtek_xyz proposes studying reference-site filtering with REA, tracing one's own code in VS Code and connecting agent search through LangChain. No site or reproducible filtering test is specified.",
+      "description": "At 11:05:13 Beijing time on December 19, 2026, goodtek_xyz (@goodtek_xyz) addresses AI-app search developers in Korean, assigning three roles: REA observes how another site's search conditions apply and gathers evidence; VS Code traces the developer's own search code to locate result differences; LangChain connects a search tool to a model. The example request asks REA to explain which items remain after enabling a filter and show supporting evidence.\n\nThe post also suggests comparing all Find results with the items highlighted after Filter in its demonstration, interpreting the Scan movement through the list as investigative scope. This is a concrete behavior-study and rebuilding workflow idea, not evidence that visual markers actually expose a site's implementation. No reference site, URL, search terms, filter rules, code, test results or completed app is named. Automatic integration between the three tools is not established.\n\nRetrieval confirmed attribution and text. Tool short links were not expanded, the demonstration was not watched, no target website was visited and no tools or code were installed or run. REA is explicitly proposed by the post; this does not establish actual invocation or recovery of a backend search algorithm.",
+      "metadata": ["Sealed window snapshot: 0 likes, 23 views, 0 reposts, 0 replies. This is a teaching idea, not measured search accuracy."],
+      "source_labels": ["goodtek_xyz proposes studying reference-site filter behavior with REA, December 19, 2026 at 11:05:13 Beijing time"]
+    }
+  },
+  {
+    "id": "astra63-muse-video-six-dungeon-realtime-vfx-rebuild",
+    "title": "六种地牢技能特效：Muse Video原型经Astra重建为实时VFX的转述",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "BeyondTheBoxCN转述Muse Video2动态原型交GPT6.3 Astra重建六类实时游戏特效；保留剪影与节奏而非逐像素一致，没有引擎、源码或帧预算验证。",
+    "description": "2026年12月19日11:30:01（北京时间），BeyondTheBoxCN（@BeyondTheBoxCN）转述一个左右对照演示：作者先用Meta Muse Video 2制作动态VFX原型，再让GPT-6.3 Astra逆向写成可进游戏运行的实时特效。在同一地牢石板背景展示六类技能：猩红火焰斩、机械环中的青色激光、紫金法阵与白色千纸鹤、熔岩符文上的岩浆块、开红花的荆棘藤蔓，以及蓝光半透明幻影魔鬼鱼。它们是同一参考视频到实时特效工作流的六个例子，不拆成六个独立项目。\n\n转述者认为重建舍弃无法直接落地的像素细节，保留剪影、色彩层级与起手—爆发—消散节奏；建议把生成视频当动态情绪板，而非逐像素验收合同。关于烟雾、花瓣和过绘的解释是评论者的制作判断，不是本合集测得显卡负载；10分钟对齐团队想法是建议场景，不是该演示实测耗时。\n\n补取确认署名与文字，未展开演示短链、观看对照、取得源码、引擎、着色器、运行平台、帧率或GPU时间。因此实时与可进游戏是转述主张，不证明可直接部署、视觉等价或节省了特定工时。本合集未生成视频、执行目标或处理媒体；REA未提及。",
+    "sources": [{"label": "BeyondTheBoxCN转述Muse Video2到Astra六类实时VFX对照，2026-12-19 11:30:01北京时间", "url": "https://x.com/i/status/2134129097362022619"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存4赞、170浏览、0转发、2回复；六类效果来自文字枚举，不是本合集视觉或性能测试。"],
+    "en": {
+      "title": "Six dungeon abilities: a report of rebuilding Muse Video prototypes as real-time VFX with Astra",
+      "summary": "BeyondTheBoxCN describes GPT-6.3 Astra turning Muse Video 2 prototypes into six real-time game effects, retaining silhouettes and timing rather than pixel identity. Engine, source and frame-budget validation are absent.",
+      "description": "At 11:30:01 Beijing time on December 19, 2026, BeyondTheBoxCN (@BeyondTheBoxCN) relays a side-by-side demonstration: a creator first makes dynamic VFX prototypes with Meta Muse Video 2, then asks GPT-6.3 Astra to reverse-engineer them into real-time effects reportedly suitable for a game. Against the same dungeon-stone floor, six abilities are described: a crimson flaming slash, a cyan laser through mechanical rings, white paper cranes around a purple-and-gold magic circle, lava blocks over molten runes, thorn vines blooming with red flowers, and translucent blue spectral manta rays. They are six examples in one video-to-real-time-effects workflow, not six independent projects.\n\nThe reteller argues that the reconstruction discards impractical pixel details while preserving silhouettes, color hierarchy and anticipation–burst–dissipation timing, recommending generated video as an animated mood board rather than a pixel-perfect acceptance contract. Explanations about smoke, petals and overdraw are the commentator's production judgments, not GPU load measured here. Aligning a team's ideas in ten minutes is an illustrative suggestion, not the demonstration's measured duration.\n\nRetrieval confirmed attribution and text. The demo short link was not expanded, the comparison was not watched, and no source, engine, shader, platform, frame rate or GPU timings were obtained. Real-time operation and game suitability remain reported claims, not established deployability, visual equivalence or specific labor savings. No video was generated, target executed or media processed here. REA is not mentioned.",
+      "metadata": ["Sealed window snapshot: 4 likes, 170 views, 0 reposts, 2 replies. Six effects come from the textual enumeration, not visual or performance testing here."],
+      "source_labels": ["BeyondTheBoxCN relays a six-effect Muse Video 2 to Astra real-time VFX comparison, December 19, 2026 at 11:30:01 Beijing time"]
+    }
+  },
+  {
+    "id": "saber-kurama-rea-video-anime-pv-reference-study",
+    "title": "AI动漫与角色PV拉片：saber_kurama使用rea-video研究运镜转场的自述",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "saber_kurama称自己制作AI动漫短片与角色PV时用rea-video拆参考片节奏、运镜与转场；没有具名片子、报告或可量化省时对照。",
+    "description": "2026年12月19日11:45:00（北京时间），saber_kurama（@saber_kurama）介绍rea-video，并说自己平时制作AI动漫短片与角色PV，会拿它拆参考片运镜节奏和转场卡点，省下拉片时间。PV在这里指角色宣传短片；目标是从成片分析镜头设计，辅助自己的制作，不是二进制反编译。\n\n帖子还介绍逐镜分析、VIDEO.md、HTML／PDF报告和按视频模型制作重建方案，称项目1.9万余星、Apache-2.0许可。本条收录的是个人使用报告；这些通用功能、许可与仓库热度未审源码或历史核实，不当作者这次已运行全部功能的证据。开头半小时仅拆十秒的痛点叙述不是有控制条件的工具前后计时。\n\n没有参考片名称、样本时长、具体模型、报告、输出PV、费用或视觉对照，不能证明实拍／AI／代码动效自动判别准确，也不证明语义分析全程离线免费。补取只确认作者与文字，未安装或运行工具、观看或生成媒体；rea-video的名称不证明调用morluto/rea核心。",
+    "sources": [{"label": "saber_kurama称用rea-video研究AI动漫与角色PV参考片，2026-12-19 11:45:00北京时间", "url": "https://x.com/i/status/2134132867215061076"}],
+    "snapshot_date": "2026-12-19",
+    "metadata": ["窗口封存1赞、43浏览、0转发、0回复；1.9万余仓库星为帖内主张，未另核。"],
+    "en": {
+      "title": "AI anime and character promos: saber_kurama reports studying camera moves and transitions with rea-video",
+      "summary": "saber_kurama says rea-video helps analyze reference pacing, camera moves and transition timing for AI anime shorts and character promos. No named clips, reports or measured time-saving comparison are provided.",
+      "description": "At 11:45:00 Beijing time on December 19, 2026, saber_kurama (@saber_kurama) introduces rea-video and says the tool is used to break down reference camera pacing and transition timing while making AI anime shorts and character PVs, saving manual shot-study time. PV here means a character promotional video. The target is inferring shot design from finished footage to support the author's own production, not binary decompilation.\n\nThe post also describes per-shot analysis, VIDEO.md, HTML/PDF reports and model-specific reconstruction plans, quoting more than 19,000 stars and Apache-2.0 licensing. This entry records personal usage testimony. Generic feature descriptions, licensing and repository popularity were not checked against source or historical records and do not establish that all functions were used in this instance. The opening complaint about spending half an hour analyzing ten seconds is not a controlled before/after tool timing.\n\nNo reference title, sample duration, model, report, output PV, costs or visual comparison is supplied. Accuracy of automatic live-action/AI/code-animation classification is not established, nor is wholly offline, free semantic analysis. Retrieval confirmed attribution and text only. No tools were installed or run and no media watched or generated. The rea-video name does not establish use of the morluto/rea core.",
+      "metadata": ["Sealed window snapshot: 1 like, 43 views, 0 reposts, 0 replies. More than 19,000 repository stars is quoted by the post, not separately checked."],
+      "source_labels": ["saber_kurama reports using rea-video to study references for AI anime and character promos, December 19, 2026 at 11:45:00 Beijing time"]
+    }
+  },
+  {
     "id": "rea-video-shotcraft-product-ad-rebuild-idea",
     "title": "先拆广告再换产品：rea-video接Video Shotcraft的组合idea",
     "category": "algorithms", "rea": "other-ai", "status": "unverified",
@@ -199,18 +335,18 @@
   },
   {
     "id": "andy-deepseek1214-xunlei-download-protocol-attempt",
-    "title": "DeepSeek 1214研究迅雷下载协议：Andy Stewart的两台算力舱过夜尝试",
-    "category": "apps", "rea": "other-ai", "status": "in-progress",
-    "summary": "Andy Stewart称用两台懒猫算力舱启动迅雷下载协议逆向，明早再看结果；量化、显存和吞吐是设置自述，未报告协议恢复或下载成功。",
-    "description": "2026年12月19日02:43:59（北京时间），Andy Stewart（@manateelazycat）称当夜开始用DeepSeek 1214和两台懒猫AI算力舱挑战迅雷下载协议，结尾明确说等明早查看成果。目标是下载客户端相关协议的研究，而不是已完成的兼容客户端。2026年12月24日补读迅雷官方首页，只确认其有下载与存储客户端及下载SDK；页面无明确发布日期，不验证作者研究，亦不指定其受测版本。\n\n作者将所用模型称为95%满血版，称MoE中间38层用2.8bit量化，其余所列模块保持官方精度且不裁专家；两台设备列256GB显存、4140T FP4、单流平均解码95 TPS与Prefill 5600 TPS。这些是作者配置和吞吐说法，不是逆向正确率或相对云模型的受控基准。其98%降到2%的拒绝率没有题集、样本量或方法，不视为能力验证，也不在这里研究降低限制的方法。\n\n没有客户端版本、协议样本、分析日志、实现、互通下载测试、耗时或费用，无法判断过夜任务完成度。同帖此前四台研究Google库的成功说法另列独立目标，不移作本项结果。补取确认署名与文字，未观看视频或运行目标、安装模型、下载客户端，REA未提及。",
-    "sources": [{"label": "Andy Stewart启动DeepSeek1214迅雷协议尝试，结果待翌日，2026-12-19 02:43:59北京时间", "url": "https://x.com/i/status/2133996714927481239"}, {"label": "补充迅雷官网：下载客户端与SDK背景，无明确发布日期，2026-12-24查阅", "url": "https://www.xunlei.com/"}],
-    "snapshot_date": "2026-12-19", "metadata": ["共享候选封存快照5赞、342浏览、0转发、1回复；明早待看不代表此轮取得了后续成果。", "官方产品页仅补目标背景，不作为协议恢复、AI使用或性能证据，不推进案例来源日期。"],
+    "title": "DeepSeek 1214研究迅雷下载协议：Andy Stewart报告REA辅助与十文件下载测试",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "Andy Stewart从过夜尝试更新为结果自述：称DeepSeek1214配REA/Ghidra用5小时28分完成协议研究，Demo下载10个专用协议文件；没有代码、日志或独立互通验证。",
+    "description": "2026年12月19日02:43:59（北京时间），Andy Stewart（@manateelazycat）称用DeepSeek 1214与两台懒猫AI算力舱开始挑战迅雷下载协议，当时结尾仍是等明早看结果。此前四台设备研究Google库的说法属于另一目标，不移作本项成果。基线于12月24日补读迅雷官网，只确认下载／存储客户端和SDK背景；无明确发布日期，不验证研究或指定受测版本。\n\n初始帖称模型为95%满血版，MoE中间38层用2.8bit量化，其余所列模块保持官方精度、不裁专家；设备列256GB显存、4140T FP4、单流解码平均95 TPS与Prefill 5600 TPS。其98%降至2%的拒绝率没有题集、样本量或方法，不视为能力验证，也不研究降低限制的方法。配置和吞吐不是协议正确率或云模型对照。\n\n同日11:23:37的新候选由同一作者明确归因DeepSeek 1214、REA与Ghidra，并报告静态、反编译及内存分析后做了独立下载Demo，下载10个专用协议文件。这里只保留非操作性结果摘要，不追查或公布密钥、解密机制及规避保护方法。作者列5小时28分、输入55.9万token、输出36万、缓存重读1.58亿、合计1.59亿；数字按原文近似口径，不自行重算成精确费用或效率。仍是两台设备、256GB显存与4140T；四台可能两小时完成是估算，没有实验支持。全程无人参与和零拒绝是作者主张，不是日志核验。\n\n新帖改变了原先仅启动任务、REA未说明的判断，但没有客户端版本、协议样本、源码、分析日志、十文件列表、哈希、互通测试记录或费用，不能独立确认下载完整性、普遍兼容或协议完整恢复。补取核实署名与相同文字；未观看视频、下载客户端或文件、安装模型、运行Demo或进行密码分析。状态由进行中改为结果自述待核验，不当独立复现。",
+    "sources": [{"label": "Andy Stewart启动DeepSeek1214迅雷协议尝试，结果待翌日，2026-12-19 02:43:59北京时间", "url": "https://x.com/i/status/2133996714927481239"}, {"label": "补充迅雷官网：下载客户端与SDK背景，无明确发布日期，2026-12-24查阅", "url": "https://www.xunlei.com/"}, {"label": "Andy Stewart报告REA/Ghidra参与、5小时28分与十文件下载测试，2026-12-19 11:23:37北京时间", "url": "https://x.com/i/status/2134127486896353581"}],
+    "snapshot_date": "2026-12-19", "metadata": ["初始共享候选封存5赞、342浏览、0转发、1回复；新结果候选封存6赞、556浏览、2转发、1回复，较晚补取不替换热度。", "官方产品页仅补目标背景，不是协议恢复、AI使用或性能证据，无日期页面不推进案例来源日期。"],
     "en": {
-      "title": "DeepSeek 1214 on Xunlei's download protocol: Andy Stewart's overnight two-appliance attempt",
-      "summary": "Andy Stewart says two LazyCat compute appliances are starting a Xunlei download-protocol investigation, with results to inspect the next morning. Quantization, memory and throughput are setup claims, not recovered protocols or working downloads.",
-      "description": "At 02:43:59 Beijing time on December 19, 2026, Andy Stewart (@manateelazycat) says he is beginning a Xunlei download-protocol challenge with DeepSeek 1214 and two LazyCat AI compute appliances. He explicitly ends by saying he will inspect results the next morning. The target is research into download-client protocols, not an already completed compatible client. Supplementary reading of Xunlei's official homepage on December 24, 2026 confirms download/storage clients and a download SDK only. The page has no clear publication date, does not validate this investigation and does not identify the tested version.\n\nThe author calls the model 95% full strength, saying the middle 38 MoE layers use 2.8-bit quantization while the other listed modules retain official precision and no experts are pruned. The two-machine setup is listed with 256 GB of memory, 4,140 T FP4, average single-stream decoding at 95 TPS and prefill at 5,600 TPS. These are author-reported configuration and throughput, not reversing accuracy or a controlled comparison with cloud models. A claimed refusal-rate reduction from 98% to 2% lacks a task set, sample count or method. It is not capability validation; methods for reducing restrictions are not investigated here.\n\nNo client version, protocol sample, analysis log, implementation, interoperable download test, elapsed time or cost is supplied, so completion cannot be determined. The same post's earlier four-machine Google-library success claim is recorded separately, not transferred to this target. Retrieval confirmed attribution and wording. No video was watched, target run, model installed or client downloaded. REA is not mentioned.",
-      "metadata": ["Shared sealed candidate snapshot: 5 likes, 342 views, 0 reposts, 1 reply. Inspecting results tomorrow does not mean follow-up results were obtained in this review.", "The official product page supplies target context only, not evidence of protocol recovery, AI use or performance, and does not refresh the case's dated source update."],
-      "source_labels": ["Andy Stewart begins a DeepSeek 1214 Xunlei-protocol attempt, awaiting next-day results, December 19, 2026 at 02:43:59 Beijing time", "Supplementary Xunlei homepage: download-client and SDK context, no clear publication date, read December 24, 2026"]
+      "title": "DeepSeek 1214 on Xunlei's download protocol: Andy Stewart reports REA assistance and a ten-file download test",
+      "summary": "Andy Stewart updates an overnight attempt with claimed results: DeepSeek 1214, REA and Ghidra took 5 hours 28 minutes, and a demo downloaded ten special-protocol files. Code, logs and independent interoperability verification are absent.",
+      "description": "At 02:43:59 Beijing time on December 19, 2026, Andy Stewart (@manateelazycat) says he is beginning a Xunlei download-protocol challenge with DeepSeek 1214 and two LazyCat AI compute appliances, ending with a plan to inspect results next morning. Earlier four-appliance Google-library claims concern a separate target and are not transferred here. The baseline's supplementary reading of Xunlei's homepage on December 24 confirms download/storage clients and SDK context only. Its undated page neither validates this investigation nor identifies a tested version.\n\nThe initial post calls the model 95% full strength, with 2.8-bit quantization for the middle 38 MoE layers, official precision for the other listed modules and no expert pruning. Hardware claims are 256 GB of memory, 4,140 T FP4, average single-stream decoding at 95 TPS and prefill at 5,600 TPS. A claimed refusal-rate reduction from 98% to 2% lacks a task set, sample count or method. It is not capability validation, and methods for reducing restrictions are not investigated here. Configuration and throughput are not protocol accuracy or a cloud-model comparison.\n\nA new candidate at 11:23:37 that day explicitly credits DeepSeek 1214, REA and Ghidra. The same author reports static, decompilation and memory analysis followed by an independent download demo that downloaded ten special-protocol files. Only a non-operational result summary is retained; keys, decryption mechanisms and protection-circumvention methods are neither investigated nor published. The author lists 5 hours 28 minutes, 559,000 input tokens, 360,000 output tokens, 158 million cache-reread tokens and 159 million total. These retain the original approximate reporting, not recalculated precise costs or efficiency. The setup remains two appliances, 256 GB and 4,140 T. A suggested two-hour completion with four appliances is an untested estimate. No human participation and zero refusals are author claims, not verified logs.\n\nThe follow-up changes the earlier assessment of a merely started task with unspecified REA use, but supplies no client revision, protocol samples, source, analysis logs, ten-file list, hashes, interoperability records or costs. Download integrity, general compatibility and complete protocol recovery cannot be independently established. Retrieval confirmed attribution and the same text. No video was watched, client or files downloaded, model installed, demo run or cryptanalysis conducted. Status changes from in-progress to an unverified result report, not independent reproduction.",
+      "metadata": ["Initial shared candidate: 5 likes, 342 views, 0 reposts, 1 reply. New result candidate: 6 likes, 556 views, 2 reposts, 1 reply. Later retrieval does not replace engagement snapshots.", "The official product page supplies context only, not evidence of protocol recovery, AI use or performance. An undated page does not advance the case's dated source update."],
+      "source_labels": ["Andy Stewart begins a DeepSeek 1214 Xunlei-protocol attempt, awaiting next-day results, December 19, 2026 at 02:43:59 Beijing time", "Supplementary Xunlei homepage: download-client and SDK context, no clear publication date, read December 24, 2026", "Andy Stewart reports REA/Ghidra participation, 5 hours 28 minutes and a ten-file download test, December 19, 2026 at 11:23:37 Beijing time"]
     }
   },
   {
@@ -17268,28 +17404,32 @@
     "category": "games",
     "rea": "other-ai",
     "status": "related-project",
-    "summary": "Kaiku介绍GTA VI社区移植追踪站；固定文档描述Claude读README与提交、辅助筛候选和评分。它追踪逆向进展，不反编译游戏，分数和倒计时不是可玩性验证。",
+    "summary": "PortWatch VI以Claude辅助追踪GTA VI社区项目；12月19日候选转述Linux 30FPS传言，但没有运行记录。追踪站、编辑评分与游戏移植成果仍须区分。",
     "description": "2026年11月27日15:00:01（北京时间），Kaiku（@kaikubuilds）在工具清单中介绍4lwayz/portwatch-vi：把GTA VI社区重编译、模拟与PC移植努力放在同一进度阶梯，减少读者反复翻仓库、把假安装包或作者宣称误当成果的问题。同帖的CLI-Anything已有独立记录，其余抓取、下载和剪辑工具不据此当成逆向项目。PortWatch VI作为AI辅助逆向研究的信息整理相关项目收录，不是新游戏移植成果。\n\n补充阅读固定提交54eb2fa8091ee27f47f584c066821825b45c9bb3的README；该提交为2026年11月27日15:37:54北京时间，晚于候选帖子，是补充项目文档而非第二条窗口候选。文档称静态GitHub Pages站每三小时刷新仓库、README变动与公开线索，显示各项目的已做工作、阻碍、候选名单和假下载警告。它将可执行文件运行、首帧、菜单、进入游戏、30FPS和稳定运行分别放在25、40、55、70、85和100的阶梯上；这些是编辑评分定义，不是相应里程碑已经通过。\n\n具体AI环节在文档中是可选的Claude review：有API配置时，Claude（文档模型名claude-opus-5-5）读取变动README和最近提交，重评已追踪项目、接纳或拒绝新候选。文档声称只有能引用仓库中实际存在文字的GTA VI里程碑才计分，基础工作每次最多增加0.3，每次最多12项review，单次费用粗估0.05至0.20美元。没有配置时仍能抓取免密钥来源，但新候选等待复核；因此不能把站点自动刷新等同于每次都做了AI审核。另有Claude搜索并写短新闻及维护者电脑上日常编辑的文档路径，均未在此执行。\n\n项目明确说分数只是根据公开README、提交与issue作出的编辑估计，作者自报宣称会标记未核验；倒计时是预期，不保证发布日期、可执行文件存在或可玩性。README承诺不托管或链接游戏文件、密钥和可执行文件，但本合集未审完整站点输出或逐一检查外链，不能把承诺写成已完成安全审计。本次仅核作者文字与固定文档，未审scout实现、模型会话、评分准确性或追踪项目的实际启动，也未运行网站、安装依赖、下载游戏或配置API。候选所说5754星、单日新增1314星未核GitHub历史，不当质量或逆向成功证据。",
     "sources": [
       {"label": "Kaiku的工具清单：PortWatch VI追踪目标与里程碑阶梯，2026-11-27 15:00:01北京时间", "url": "https://x.com/i/status/2126209413086388717"},
-      {"label": "补充固定README：Claude审核、候选筛选及编辑评分限制，提交2026-11-27 15:37:54北京时间；非执行验证", "url": "https://github.com/4lwayz/portwatch-vi/blob/54eb2fa8091ee27f47f584c066821825b45c9bb3/README.md"}
+      {"label": "补充固定README：Claude审核、候选筛选及编辑评分限制，提交2026-11-27 15:37:54北京时间；非执行验证", "url": "https://github.com/4lwayz/portwatch-vi/blob/54eb2fa8091ee27f47f584c066821825b45c9bb3/README.md"},
+      {"label": "PortWatch VI的Linux 30FPS说法之未核转述，2026-12-19 10:16:19北京时间", "url": "https://x.com/i/status/2134110550431039852"}
     ],
-    "snapshot_date": "2026-11-27",
+    "snapshot_date": "2026-12-19",
     "metadata": [
       "候选封存0赞、618浏览、0转发、1回复；为整条五工具清单热度，不是PortWatch VI单独热度或使用测试。",
-      "Claude参与及限制依据固定项目文档，未核部署是否开启AI审核；未确认调用morluto/rea。"
+      "Claude参与及限制依据固定项目文档，未核部署是否开启AI审核；未确认调用morluto/rea。",
+      "2026年12月19日10:16:19候选称PortWatch-VI报告GTA VI可在Linux以30FPS运行，且引发Hacker News讨论；该帖自己注明来自第三方、尚未获官方确认。没有给被追踪移植项目名、仓库版本、视频、硬件、可执行文件或测试记录，未补读站点或讨论。本条只记录未核传言及传播，不判定它属实或虚假，也不把追踪站变成游戏移植作者。既有固定文档中30FPS是85分里程碑定义，不能单靠这条转述证明已经达成。新候选封存1赞、35浏览、0转发、2回复，未运行或下载游戏。"
     ],
     "en": {
       "title": "PortWatch VI: Claude-assisted repository reading and claim tracking for GTA VI ports",
-      "summary": "Kaiku introduces a tracker for community GTA VI port efforts. Pinned docs describe Claude reading READMEs and commits to help review candidates and scores. It tracks reverse-engineering work, not decompiles the game; scores and countdowns do not verify playability.",
+      "summary": "PortWatch VI uses Claude to help track community GTA VI efforts. A December 19 candidate relays a Linux 30 FPS claim without execution records. A tracker, editorial scores and an actual game port remain distinct.",
       "description": "At 15:00:01 Beijing time on November 27, 2026, Kaiku (@kaikubuilds) introduces 4lwayz/portwatch-vi in a tool roundup: a common progress ladder for community GTA VI recompilation, emulation and PC-port efforts. Its purpose is to reduce repeated repository checking and confusion between fake installers, author claims and demonstrated progress. CLI-Anything from the same roundup already has its own record; the other scraping, downloading and editing tools are not thereby reverse-engineering projects. PortWatch VI is included as a related information-organizing project for AI-assisted reverse-engineering research, not a new game-port accomplishment.\n\nSupplementary reading pins README to commit 54eb2fa8091ee27f47f584c066821825b45c9bb3, dated November 27, 2026 at 15:37:54 Beijing time. It postdates the candidate and is supplementary project documentation, not a second window candidate. The docs describe a static GitHub Pages site refreshing repositories, README changes and public leads every three hours, with groundwork, blockers, candidates and fake-download warnings. Executable runs, first frame, menu, in-game, 30 FPS and stability occupy ladder positions 25, 40, 55, 70, 85 and 100. These define editorial scoring; they do not show that those milestones have been achieved.\n\nThe documented AI component is optional Claude review: with API configuration, Claude, named claude-opus-5-5 in the docs, reads changed READMEs and recent commits, re-scores tracked efforts and promotes or rejects new candidates. The project says GTA VI milestones count only when backed by quotations actually present in the repository, groundwork can rise at most 0.3 per run, and reviews are capped at twelve per run, with a rough cost estimate of $0.05–$0.20 each. Without configuration, keyless discovery still runs but candidates wait for review; automatic refreshing must not be equated with AI review on every run. Docs also describe Claude searching and writing short news articles and a daily editing route on the maintainer's PC. None was executed here.\n\nThe project explicitly calls scores editorial estimates based on public READMEs, commits and issues and labels self-reported claims unverified. The countdown expresses an expectation, not a guaranteed release date, an existing executable or verified playability. README promises not to host or link game files, keys or executables, but this collection did not audit the complete site output or every external link; that promise is not a completed security audit. Review was limited to the attributed post and pinned docs. The scout implementation, model sessions, scoring accuracy and actual launches of tracked projects were not checked. No site was run, dependencies installed, game downloaded or API configured. The candidate's 5,754 stars and 1,314 added in one day were not checked against GitHub history and are not evidence of quality or successful reverse engineering.",
       "metadata": [
         "Sealed candidate: 0 likes, 618 views, 0 reposts, 1 reply. This measures the whole five-tool roundup, not engagement or a usage test specific to PortWatch VI.",
-        "Claude participation and limitations come from pinned project docs; whether deployment enables AI review was not checked. Actual morluto/rea use is unconfirmed."
+        "Claude participation and limitations come from pinned project docs; whether deployment enables AI review was not checked. Actual morluto/rea use is unconfirmed.",
+        "A candidate at 10:16:19 Beijing time on December 19, 2026 says PortWatch-VI reports GTA VI running on Linux at 30 FPS and that this prompted Hacker News discussion. The post itself calls this a third-party report without official confirmation. No tracked port name, repository revision, video, hardware, executable or test record is provided, and neither the site nor discussion was additionally read. This records an unverified claim and its circulation, declaring it neither true nor false and not assigning game-port authorship to the tracker. In the existing pinned docs, 30 FPS defines the 85-point milestone; this retelling alone cannot establish its achievement. New sealed candidate: 1 like, 35 views, 0 reposts, 2 replies. No game was run or downloaded."
       ],
       "source_labels": [
         "Kaiku's tool roundup: PortWatch VI's tracking target and milestone ladder, November 27, 2026 at 15:00:01 Beijing time",
-        "Supplementary pinned README: Claude review, candidate filtering and editorial-score limits, committed November 27, 2026 at 15:37:54 Beijing time; not execution validation"
+        "Supplementary pinned README: Claude review, candidate filtering and editorial-score limits, committed November 27, 2026 at 15:37:54 Beijing time; not execution validation",
+        "Unverified retelling of PortWatch VI's Linux 30 FPS claim, December 19, 2026 at 10:16:19 Beijing time"
       ]
     }
   },

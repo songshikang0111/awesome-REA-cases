@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](../cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](../cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
 - [LG不修的BMS固件：用户向Claude Code提出的维护请求](../cases/lg-bms-firmware-claude-code-repair-request.md) — 用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。 **[其他 AI 逆向 · 待验证]**
 - [Mercusys固件对照：Bitsight的Opus与本地Qwen分析转述，RCE自信不等于验证](../cases/bitsight-mercusys-local-qwen27b-ghidra-comparison.md) — 西语帖转述Bitsight用Ghidra比较Opus5和Mac本地Qwen3.8-27B：都定位同一固件缺陷，但本地模型给出的所谓已确认利用并不工作。 **[其他 AI 逆向 · 待验证]**

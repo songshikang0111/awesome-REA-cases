@@ -1,7 +1,7 @@
 # PortWatch VI：让Claude辅助读仓库与标记GTA VI移植宣称的追踪站
 
 分类：游戏与游戏保存 · 其他 AI 逆向
-记录日期：2026-11-27
+记录日期：2026-12-19
 阶段：相关项目
 
 2026年11月27日15:00:01（北京时间），Kaiku（@kaikubuilds）在工具清单中介绍4lwayz/portwatch-vi：把GTA VI社区重编译、模拟与PC移植努力放在同一进度阶梯，减少读者反复翻仓库、把假安装包或作者宣称误当成果的问题。同帖的CLI-Anything已有独立记录，其余抓取、下载和剪辑工具不据此当成逆向项目。PortWatch VI作为AI辅助逆向研究的信息整理相关项目收录，不是新游戏移植成果。
@@ -14,10 +14,12 @@
 
 候选封存0赞、618浏览、0转发、1回复；为整条五工具清单热度，不是PortWatch VI单独热度或使用测试。
 Claude参与及限制依据固定项目文档，未核部署是否开启AI审核；未确认调用morluto/rea。
+2026年12月19日10:16:19候选称PortWatch-VI报告GTA VI可在Linux以30FPS运行，且引发Hacker News讨论；该帖自己注明来自第三方、尚未获官方确认。没有给被追踪移植项目名、仓库版本、视频、硬件、可执行文件或测试记录，未补读站点或讨论。本条只记录未核传言及传播，不判定它属实或虚假，也不把追踪站变成游戏移植作者。既有固定文档中30FPS是85分里程碑定义，不能单靠这条转述证明已经达成。新候选封存1赞、35浏览、0转发、2回复，未运行或下载游戏。
 
 ## 来源
 
 - [Kaiku的工具清单：PortWatch VI追踪目标与里程碑阶梯，2026-11-27 15:00:01北京时间](https://x.com/i/status/2126209413086388717)
 - [补充固定README：Claude审核、候选筛选及编辑评分限制，提交2026-11-27 15:37:54北京时间；非执行验证](https://github.com/4lwayz/portwatch-vi/blob/54eb2fa8091ee27f47f584c066821825b45c9bb3/README.md)
+- [PortWatch VI的Linux 30FPS说法之未核转述，2026-12-19 10:16:19北京时间](https://x.com/i/status/2134110550431039852)
 
 [English](en/portwatch-vi-claude-reverse-project-evidence-tracker.md) | [返回目录](../README.zh-CN.md)

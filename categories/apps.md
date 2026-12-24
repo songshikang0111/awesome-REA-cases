@@ -2,9 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍](../cases/hexstrike-ai-mcp-binary-reversing-tool-platform.md) — 候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
+- [参考网站的过滤条件怎么生效：REA观察、VS Code调试与LangChain接搜索的idea](../cases/rea-reference-site-search-filter-behavior-idea.md) — goodtek_xyz建议REA研究参考网站筛选行为，VS Code追自家代码，再用LangChain把搜索接给Agent；没有指定网站或可复现过滤测试。 **[REA · 待验证]**
 - [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](../cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
 - [给家人重做WhatsApp式应用：逆向bot辅助的第8周构建自述](../cases/family-whatsapp-style-app-reverse-engineering-bot-report.md) — 作者称用逆向bot为家人做了WhatsApp式应用，带私聊、家庭群和视频通话；未给实现或运行证据，不认定兼容WhatsApp网络。 **[其他 AI 逆向 · 待验证]**
-- [DeepSeek 1214研究迅雷下载协议：Andy Stewart的两台算力舱过夜尝试](../cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart称用两台懒猫算力舱启动迅雷下载协议逆向，明早再看结果；量化、显存和吞吐是设置自述，未报告协议恢复或下载成功。 **[其他 AI 逆向 · 进行中]**
+- [DeepSeek 1214研究迅雷下载协议：Andy Stewart报告REA辅助与十文件下载测试](../cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart从过夜尝试更新为结果自述：称DeepSeek1214配REA/Ghidra用5小时28分完成协议研究，Demo下载10个专用协议文件；没有代码、日志或独立互通验证。 **[REA · 待验证]**
 - [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](../cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**
 - [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](../cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](../cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
