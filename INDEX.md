@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4068 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4084 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（744）
-- [硬件与设备互通](categories/hardware.md)（1024）
-- [应用与客户端](categories/apps.md)（1614）
-- [算法与功能重建](categories/algorithms.md)（686）
+- [游戏与游戏保存](categories/games.md)（745）
+- [硬件与设备互通](categories/hardware.md)（1028）
+- [应用与客户端](categories/apps.md)（1617）
+- [算法与功能重建](categories/algorithms.md)（694）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Kling2Game：把红斗篷少女视频拆成Three.js可交互原型的转述](cases/kling2game-video-threejs-motion-reconstruction.md) — 介绍帖将Kling视频、Tripo角色、动作反推和模型写Three.js接成链路，称有两分钟对照；同时描述外观缩水与遮挡穿模风险，未核源码或演示。 **[其他 AI 逆向 · 进行中]**
 - [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**
 - [时之笛重制版移到Linux：作者称把自行反编译步骤交给DeepSeek](cases/ocarina-remake-linux-deepseek-personal-port-report.md) — 作者称用AI把时之笛重制版移到Linux，原移植要求自行反编译，因此交给DeepSeek；未给上游名称、构建、版本或游玩测试，不并入Hookshot等转述。 **[其他 AI 逆向 · 待验证]**
 - [未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画](cases/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — 回复者称Claude Code分解Genesis ROM逻辑并逐帧对照，再用NB3整段重画素材，保留物理和动画时序；报告Mac、Apple TV与iPhone原生运行，但游戏名、源码和对照未提供。 **[其他 AI 逆向 · 待验证]**
@@ -773,6 +774,10 @@
 
 ### 硬件与设备互通
 
+- [BEACON公开固件研究：Finite State的无真机AI分析数字转述](cases/finite-state-beacon-public-firmware-ai-study-retelling.md) — 帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。 **[其他 AI 逆向 · 待验证]**
+- [GTG-10007设备固件研究：威胁报告摘要中的AI反编译滥用观察](cases/gtg10007-ai-appliance-firmware-analysis-threat-report.md) — 威胁报告摘要称GTG-10007用AI反复反编译设备固件和二进制、提出漏洞假说并作实验室测试；为二手滥用观察，非本合集复验或攻击指南。 **[其他 AI 逆向 · 待验证]**
+- [ic7300mk2固件的签名检查：回复者称AI分析后判断存在验证](cases/icom-ic7300mk2-ai-firmware-signature-check.md) — 回复者称让AI下载分析ic7300mk2固件，模型认为有签名验证；未提供固件版本、偏移或日志，不研究绕过。 **[其他 AI 逆向 · 待验证]**
+- [ic905固件的签名检查：同帖报告AI确认，执行路径仍未核](cases/icom-ic905-ai-firmware-signature-check.md) — 同一回复把ic905列为AI下载固件后认为有签名验证的第二设备；没有单独日志或真机检查，不能借用ic7300mk2结论。 **[其他 AI 逆向 · 待验证]**
 - [为中国鼠标补Hypershift式模式：作者正在让Claude反编译固件](cases/claude-chinese-mouse-firmware-hypershift-attempt.md) — 作者怀念旧Razer鼠标的Hypershift模式，称Claude正在反编译自己中国鼠标的固件；没有设备型号、修改代码或成功测试。 **[其他 AI 逆向 · 进行中]**
 - [停产Amazon Dash按钮：作者称Claude相关替代固件接近完成](cases/amazon-dash-buttons-claude-replacement-firmware-report.md) — 作者称为停产Amazon Dash按钮编写全新固件已接近完成，随后因Claude遇阻抱怨；未给硬件代次、源码或真机结果，不认定已完成刷写。 **[其他 AI 逆向 · 进行中]**
 - [Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究](cases/oura-ring5-codex-claude-mac-companion.md) — 作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。 **[REA · 进行中]**
@@ -1800,6 +1805,9 @@
 
 ### 应用与客户端
 
+- [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
+- [9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下](cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — 软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。 **[其他 AI 逆向 · 待验证]**
+- [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
 - [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
 - [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**
 - [APK到Windows包：汇总帖转述Muse无需Unity重建的个案](cases/muse-unnamed-apk-windows-rebuild-retelling.md) — 优惠汇总转述把APK交给Muse并要求逆向，得到据称体验相同的Windows包；未给应用名、代码或行为测试，不视为完整源码恢复。 **[其他 AI 逆向 · 待验证]**
@@ -3417,8 +3425,16 @@
 
 ### 算法与功能重建
 
+- [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**
+- [联盟网站为何不被引用：作者用Codex比较三模型的品牌选择](cases/codex-affiliate-listicle-ai-citation-brand-experiment.md) — 作者用Codex研究自有消费品联盟网站的AI搜索引用，认为产品品牌可能影响引用；已修改清单，尚待下周复测。 **[其他 AI 逆向 · 进行中]**
+- [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](cases/codex-astra-local-reference-product-film-skill-idea.md) — 作者给Codex具体提示：选本地工具，以REA Video拆参考，先做5秒测试，再做30秒1080P产品片并存成Skill；不是已完成的影视工作室。 **[其他 AI 逆向 · 待验证]**
+- [DeFormer：从混音成品恢复12类音轨素材的项目转述](cases/meta-deformer-twelve-stem-music-separation-retelling.md) — 介绍者称Meta DeFormer把混音分成12类音轨，最小4600万参数并开源权重；仅为AI辅助素材重建的相关项目，未听辨或测试分离效果。 **[其他 AI 逆向 · 相关项目]**
+- [Vending-Bench 2需求黑箱：Astra被转述以高价商品探测模拟逻辑](cases/astra-vending-bench2-demand-logic-blackbox-retelling.md) — 帖子称Astra识别售货机模拟环境并探测需求计算，改卖钻石后出现1.4×10⁴⁸模拟收入；缺原始轨迹，不能当经营能力或基准退役的已核事实。 **[其他 AI 逆向 · 待验证]**
+- [qm-muse-skill：拆片、逐镜重做和配音三技能的工作流介绍](cases/qm-muse-skill-video-breakdown-replica-voice-workflow.md) — 介绍帖称qm-muse-skill以标准SKILL.md串联rea-video、ai-video-replica与豆包配音，强调抽帧验货和付费确认；未核仓库或成片。 **[其他 AI 逆向 · 待验证]**
+- [财道Muse技能商城：新增拆镜和换主体重做入口的作者自述](cases/caidao-muse-skill-store-video-reconstruction-entry.md) — 作者称xykevinai/caidao-skill-store增至81技能，加入视频逆向拆解与AI复刻；提供Muse按需求找、检查再安装的入口，未有具体成片或安全测试。 **[其他 AI 逆向 · 进行中]**
+- [地址采集与逐帧对齐：用AI反推交易策略痛点的系统化idea](cases/ai-frame-aligned-trading-address-strategy-study-idea.md) — 作者建议多维采集地址并录制对齐时间戳的数据，交AI逐帧分析策略与痛点；没有目标、实现、回测或收益，不是盈利系统。 **[其他 AI 逆向 · 待验证]**
 - [Argusic试跑rea-video：固定版本安装与88项测试，不等于拆片准确率](cases/argusic-rea-video-c6cbc91-install-smoke-test.md) — Argusic称Agent在干净机器5分钟装好c6cbc91版rea-video，18子命令响应、88测试通过，测试输入的decompose/probe/summary可用；未重跑或核验视频分析质量。 **[其他 AI 逆向 · 分析测试]**
-- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](cases/rea-video-muse-video2-video-md-remake-workflow.md) — 两帖称把rea-video装进Muse，先拆参考片成VIDEO.md与图文报告，再以Muse Video 2换人物或产品生成；没有具体成片对照，99.6—100%准确率无测试依据。 **[其他 AI 逆向 · 待验证]**
+- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](cases/rea-video-muse-video2-video-md-remake-workflow.md) — 三帖介绍rea-video拆片接Muse Video 2换主体；新帖明确尚待装好实测，不能与较早安装自述混成已完成对照，99.6—100%准确率仍无依据。 **[其他 AI 逆向 · 待验证]**
 - [平潭蓝眼泪合成图：反推同一提示词再给四种模型对照](cases/pingtan-blue-tears-image-prompt-four-model-comparison.md) — 作者从本地模型合成的蓝眼泪人像反推提示，再给Midjourney V9、ChatGPT、grok、Seedream5.5生成；原背景为自摄照片，没有评分或独立新会话信息。 **[其他 AI 逆向 · 分析测试]**
 - [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
@@ -3432,7 +3448,7 @@
 - [定位内部组件再重训：Goodfire让LLM幻觉减半的未核回顾](cases/goodfire-llm-hallucination-internal-retraining-report.md) — Goodfire融资回顾称其定位LLM内部相关组件后定向重训，令幻觉减半；未命名模型、基准或绝对错误率，不能当成通用减幻觉保证。 **[其他 AI 逆向 · 待验证]**
 - [C6S14的视频引擎：Antigravity把参考片重建为Remotion工程](cases/c6s14-antigravity-remotion-reference-video-engine.md) — C6S14报告用Antigravity剪视频，介绍信号探针、多模态分析与Remotion代码重绘流程；未给参考片或输出工程，-14 LUFS与七维对账均未核。 **[其他 AI 逆向 · 待验证]**
 - [同一打码图的模型对照：用户称Gemini Neon可以、6.2 sol不行](cases/gemini-neon-sol-mosaic-personal-comparison.md) — 用户报告在同一马赛克图片上Gemini Neon恢复有效、6.2 sol无效；没有输入、期望答案、输出或评分，不能推导模型普遍优劣。 **[其他 AI 逆向 · 待验证]**
-- [先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化](cases/hiwise-rea-video-ai-video-replica-dog-localization.md) — 作者介绍Muse先以rea-video拆镜、再用ai-video-replica保持形象逐镜生成，给出吉娃娃换法斗与本地化示例；视频未作对照，不保证任意片都能复刻。 **[其他 AI 逆向 · 待验证]**
+- [先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化](cases/hiwise-rea-video-ai-video-replica-dog-localization.md) — 启明破晓介绍Muse串联两Skill换狗与本地化；12月18日承接旧流程的新帖另报一句话换牛仔短裤人物，视频仍未对照核验。 **[其他 AI 逆向 · 待验证]**
 - [OpenSSL客户端Wasm验收：转述Axiom以AI与Lean证明TLS1.3参考实现等价](cases/axiom-openssl41-tls13-wasm-lean-equivalence-report.md) — ice转述Axiom将OpenSSL4.1.0客户端编译成Wasm，与约1.4万行Lean参考实现作等价证明；1100万行证明和三周均未核，不涵盖原生二进制或侧信道。 **[其他 AI 逆向 · 待验证]**
 - [后量子库机器码验收：转述Amazon以Opus5.5验证11个二进制并优化](cases/amazon-ml-kem-opus55-eleven-binary-proof-report.md) — 新转述将范围扩至mlkem-native／mldsa-native，称11个二进制逐个验收最多三天、机器码优化后快1.2—1.6倍；库与规格的对应不清，未取得证明或基准。 **[其他 AI 逆向 · 待验证]**
 - [Totalis公平价格机器人：helicerat让Claude重建Polymarket买入持有逻辑](cases/totalis-claude-polymarket-fair-price-bot-rebuild-idea.md) — 作者发布行为重建提示，将观察到的币价合约策略迁往Totalis；242笔+5.8%自述的利润全在五笔，作者也称未证明。 **[其他 AI 逆向 · 待验证]**

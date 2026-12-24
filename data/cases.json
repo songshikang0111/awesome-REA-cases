@@ -1,5 +1,261 @@
 [
   {
+    "id": "rea-video-grok-bot-korean-template",
+    "title": "REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。",
+    "description": "2026年12月18日16:02:52（北京时间），韩文帖作者称制作REA VIDEO（Reverse Engineer Any Video）技能和Grok Bot模板，引用@kunchenguid的REAV。目标是学习参考视频的制作方法，而非直接搬运内容。帖子描述从YouTube链接或视频文件测量切镜间隔、音乐与切点的配合、开头镜头长度、中段密度、响度与画面运动，再输出相似感觉的制作配方；可选以Blender和图像／语音模型制作不同内容。\n\n作者称模板与技能仓库会放评论，但候选没有实际仓库地址或模板内容。封存作者字段为空，不能把模板作者等同Kun Chen，也不能确认与已有rea-video仓库的实现关系。没有输入片、测量日志、误差、成本或成片对照；“任何视频”是作者主张，不是已验证覆盖。未观看视频、安装技能、调用生成模型或复制音乐，REA主工具未确认。",
+    "sources": [{"label": "韩文作者介绍技能与Grok Bot模板，2026-12-18 16:02:52北京时间", "url": "https://x.com/i/status/2133835373189230914"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照3赞、313浏览、1转发、1回复；模板和效果未独立核验。"],
+    "en": {
+      "title": "A Korean REA VIDEO template: Grok Bot measures video rhythm and produces a making recipe",
+      "summary": "An author says they made a REA VIDEO skill and Grok Bot template to measure cuts, rhythm and motion from a link or file and produce a rebuilding recipe. Neither the template nor an output comparison was obtained.",
+      "description": "At 16:02:52 Beijing time on December 18, 2026, a Korean post says its author made a REA VIDEO (Reverse Engineer Any Video) skill and Grok Bot template, referencing @kunchenguid's REAV. The aim is learning a reference video's production methods rather than copying its content. The described workflow takes a YouTube link or video file, measures cut intervals, music/cut alignment, opening-shot duration, middle-section density, loudness and visual motion, then produces a recipe for a similar feel. Blender and image/speech models can optionally make a video with different content.\n\nThe author says template and skill-repository links will be in comments, but the candidate contains neither an actual repository address nor template contents. The sealed author field is empty; the template author is not assumed to be Kun Chen, and its implementation relationship to the existing rea-video repository is unknown. No input clip, measurement log, errors, costs or output comparison is supplied. Any-video coverage is a claim, not validated coverage. No video was watched, skill installed, generation model called or music copied here. Use of the main REA tool is unconfirmed.",
+      "metadata": ["Sealed snapshot: 3 likes, 313 views, 1 repost, 1 reply; template and results were not independently checked."],
+      "source_labels": ["Korean author introduces the skill and Grok Bot template, December 18, 2026 at 16:02:52 Beijing time"]
+    }
+  },
+  {
+    "id": "codex-affiliate-listicle-ai-citation-brand-experiment",
+    "title": "联盟网站为何不被引用：作者用Codex比较三模型的品牌选择",
+    "category": "algorithms", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者用Codex研究自有消费品联盟网站的AI搜索引用，认为产品品牌可能影响引用；已修改清单，尚待下周复测。",
+    "description": "2026年12月18日16:20:11（北京时间），英文帖作者称花两天与Codex研究一个自有消费品联盟网站为何输给竞品。所测提示中Gemini引用自站，ChatGPT和Claude引用竞品；比较产品推荐时，后两者偏向竞品清单包含、自己未列的知名品牌。作者以跑鞋清单解释这个黑盒观察，提出品牌与产品在搜索、零售商和独立评论中的可识别度可能影响AI引用的工作假说。\n\n作者已给数篇清单加入相关品牌产品，计划下周重复三模型的同样提示，追踪产品推荐、品牌提及、自站与竞品引用。帖子没有网站名、提示集、样本量、模型版本、原始回答或复测结果；不能建立品牌选择与引用的因果关系，也不证明排名或收入改善。两天是作者研究时间，不是Codex自主执行工时。封存作者身份不明；REA未提及，未访问网站或运行实验。",
+    "sources": [{"label": "作者报告Codex辅助引用比较与待做复测，2026-12-18 16:20:11北京时间", "url": "https://x.com/i/status/2133839731993567481"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照20赞、855浏览、0转发、9回复；品牌效应仍是假说。"],
+    "en": {
+      "title": "Why an affiliate site is not cited: a Codex-assisted comparison of brands across three models",
+      "summary": "An author uses Codex to investigate AI-search citations for a consumer-goods affiliate site, hypothesizing that product brands affect citations. Listicles were changed; the following week's retest is still pending.",
+      "description": "At 16:20:11 Beijing time on December 18, 2026, an English post says its author spent two days with Codex investigating why a consumer-goods affiliate site they own loses to a competitor. Across tested prompts, Gemini cited their site while ChatGPT and Claude cited the competitor. Comparing recommendations, the latter two favored recognizable brands included in the competitor's listicles but absent from their own. Using a running-shoe list as an illustration, the author proposes a working hypothesis: brand and product recognition across search, retailers and independent reviews may affect AI citations.\n\nThe author has added relevant branded products to several listicles and plans to repeat the same prompts across three models the following week, tracking products, brand mentions and citations to both sites. No site names, prompt set, sample size, model versions, original answers or retest outcomes are supplied. This does not establish a causal brand effect or improved rankings or revenue. Two days is the author's research duration, not autonomous Codex labor. The sealed author identity is unavailable. REA is not mentioned; no site was visited or experiment run here.",
+      "metadata": ["Sealed snapshot: 20 likes, 855 views, 0 reposts, 9 replies; the brand effect remains a hypothesis."],
+      "source_labels": ["Author reports Codex-assisted citation comparisons and a planned retest, December 18, 2026 at 16:20:11 Beijing time"]
+    }
+  },
+  {
+    "id": "kling2game-video-threejs-motion-reconstruction",
+    "title": "Kling2Game：把红斗篷少女视频拆成Three.js可交互原型的转述",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "介绍帖将Kling视频、Tripo角色、动作反推和模型写Three.js接成链路，称有两分钟对照；同时描述外观缩水与遮挡穿模风险，未核源码或演示。",
+    "description": "2026年12月18日16:30:01（北京时间），中文帖介绍Kling2Game：先以Kling 4.5生成红斗篷大剑少女的视频，再用Tripo AI制作带骨骼角色，以Reverse Animate Anything从逐帧画面恢复奔跑、斜斩和转头，最后让Astra 6.3或Fable 5.2写Three.js场景、碰撞与剑气粒子。帖称演示有约两分钟左右同屏对照、本地编辑器，并展示28帧动作序列抽析。用途是将动态分镜半自动放进可旋转镜头、可交互的3D概念验证，不是恢复原游戏源码。\n\n介绍者也描述重建轮廓生硬、面部呆板、披风穿插，并指出单视角遮挡和背身可能使姿态抖动。后者是其分析，未提供量化误差或返工测量；“1分钟拍出视频”不能当完整链路耗时。候选作者字段为空，仓库短链和两段演示未核，不能确认实施者、完成范围或商业可用性。没有下载、运行目标代码或生成资产，REA未提及。",
+    "sources": [{"label": "Kling2Game链路与对照限制介绍，2026-12-18 16:30:01北京时间", "url": "https://x.com/i/status/2133842204787671378"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照4赞、441浏览、0转发、3回复；两分钟与28帧均为介绍者描述，未观看验证。"],
+    "en": {
+      "title": "Kling2Game: a retelling of a red-caped character video rebuilt as an interactive Three.js prototype",
+      "summary": "An introduction links Kling video, a Tripo character, recovered motion and model-written Three.js, claiming a two-minute comparison. It also describes visual degradation and occlusion/clipping risks; source and demos were not checked.",
+      "description": "At 16:30:01 Beijing time on December 18, 2026, a Chinese post introduces Kling2Game: generate a red-caped girl wielding a greatsword with Kling 4.5, make a rigged character with Tripo AI, recover running, diagonal slashes and head turns frame by frame with Reverse Animate Anything, then have Astra 6.3 or Fable 5.2 write the Three.js terrain, collisions and sword-energy particles. It describes roughly two minutes of side-by-side footage and a local editor, including a 28-frame motion-analysis sequence. The purpose is semi-automatically turning animated storyboards into a rotatable, interactive 3D proof of concept, not recovering original game source.\n\nThe commentator also describes stiff silhouettes, a less expressive face and cape intersections, arguing that single-view occlusion and turns can produce unstable poses. That is the commentator's analysis, without quantified error or rework measurements. A one-minute video-generation claim is not the full pipeline's runtime. The candidate author field is empty; the repository short link and demonstrations were not checked, so implementer identity, completion scope and commercial readiness are unconfirmed. No target code was downloaded or run and no assets generated here. REA is not mentioned.",
+      "metadata": ["Sealed snapshot: 4 likes, 441 views, 0 reposts, 3 replies. Two minutes and 28 frames are the commentator's descriptions, not visually verified here."],
+      "source_labels": ["Introduction to the Kling2Game pipeline and comparison limits, December 18, 2026 at 16:30:01 Beijing time"]
+    }
+  },
+  {
+    "id": "codex-astra-local-reference-product-film-skill-idea",
+    "title": "参考广告到本地产品短片：Codex先拆片再保存Skill的idea",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者给Codex具体提示：选本地工具，以REA Video拆参考，先做5秒测试，再做30秒1080P产品片并存成Skill；不是已完成的影视工作室。",
+    "description": "2026年12月18日16:33:51（北京时间），中文帖以21个GitHub项目与GPT-6.3 Astra为背景，具体列REA Video、HyperFrames、Remotion、Blender MCP和ComfyUI等，建议让Codex读取官方文档、检查硬件并选组合。参考广告先拆镜头与制作方法，再换成自己的产品素材；其提示要求建立素材和模型目录，自动分镜与合成，先生成5秒低成本测试片检查字幕、转场和渲染，通过后输出30秒目标的1080P版本，保存为可复用Skill，付费API事先告知。\n\n这是可操作的管线设想，没有具体参考广告、机器配置、安装日志、模型调用、测试片或正式成片。不能把标题的21项目当已安装清单，也不把免费本地优先当全流程零成本。与既有Claude产品片idea相比，这条保留Codex／Astra统筹、硬件选择、分阶段验收和Skill交付的具体提案；未执行安装、生成或上传，REA主工具未确认。",
+    "sources": [{"label": "Codex本地参考片重建提示与5秒验收idea，2026-12-18 16:33:51北京时间", "url": "https://x.com/i/status/2133843172556206525"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照4赞、394浏览、0转发、5回复；5秒／30秒／1080P是目标规格，不是已验输出。"],
+    "en": {
+      "title": "Reference ad to local product film: a Codex breakdown-to-skill idea",
+      "summary": "A proposed Codex prompt selects local tools, uses REA Video on a reference, makes a five-second test, then a thirty-second 1080P product film and reusable skill. It is not a completed studio setup.",
+      "description": "At 16:33:51 Beijing time on December 18, 2026, a Chinese post frames a workflow around twenty-one GitHub projects and GPT-6.3 Astra, specifically listing REA Video, HyperFrames, Remotion, Blender MCP and ComfyUI among others. It proposes asking Codex to read official docs, inspect hardware and select a tool combination. A reference advertisement is first analyzed for shots and production methods, then remade with the user's products and assets. The prompt requests asset/model directories, automated storyboarding and assembly, a low-cost five-second test for captions, transitions and rendering, then a 1080P version targeting thirty seconds, saved as a reusable skill. Paid APIs require advance notice.\n\nThis is a concrete pipeline proposal without an identified reference ad, hardware configuration, installation log, model calls, test clip or finished film. The headline's twenty-one projects are not an installed inventory, and a local-first preference does not establish zero cost. Relative to the existing Claude product-film idea, this retains the distinct Codex/Astra orchestration, hardware selection, staged acceptance and skill deliverable. Nothing was installed, generated or uploaded here. Use of the main REA tool is unconfirmed.",
+      "metadata": ["Sealed snapshot: 4 likes, 394 views, 0 reposts, 5 replies. Five seconds/thirty seconds/1080P are target specifications, not accepted outputs."],
+      "source_labels": ["Codex local reference-rebuilding prompt and five-second acceptance idea, December 18, 2026 at 16:33:51 Beijing time"]
+    }
+  },
+  {
+    "id": "t3mp3st-agent-redteam-experimental-binary-reversing",
+    "title": "T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性",
+    "category": "apps", "rea": "other-ai", "status": "related-project",
+    "summary": "介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。",
+    "description": "2026年12月18日16:52:15（北京时间），中文帖介绍elder-plinius/T3MP3ST多Agent红队平台：复用本机已有Claude Code、Codex、Hermes、OpenCode或Oh My Pi，也可用Ollama、LM Studio、vLLM本地模型，经CLI或浏览器War Room交给主控Op Admiral处理授权目标。帖子将Web黑盒、CTF与嵌入式开源漏洞流水线称为稳定，同时明确云安全、移动与二进制逆向仍属实验进度，故以相关项目保留，不写成完成的二进制恢复案例。\n\n介绍者称XBOW 104题90.1% pass@1、可用verify-claims复算，并给7401星、TypeScript和AGPL-3.0；这些均为帖子口径，本合集未运行验证命令或核源码。Web基准不等于逆向正确率，复用登录也不保证免费、无限量或不外发数据。没有具体二进制、逆向结果或误差记录。作者字段为空，REA未提及；未安装依赖、授权桌面或启动平台。",
+    "sources": [{"label": "T3MP3ST与实验性逆向边界介绍，2026-12-18 16:52:15北京时间", "url": "https://x.com/i/status/2133847801909985295"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照0赞、42浏览、0转发、1回复；7401星和90.1%均未独立核验。"],
+    "en": {
+      "title": "T3MP3ST: reusing coding agents for authorized security research, with binary reversing still experimental",
+      "summary": "An introduction says elder-plinius/T3MP3ST reuses Claude Code, Codex and other agents through a CLI and war room. Binary reversing is explicitly experimental; a 90.1% web benchmark does not validate it.",
+      "description": "At 16:52:15 Beijing time on December 18, 2026, a Chinese post introduces elder-plinius/T3MP3ST, a multi-agent red-team platform. It reportedly reuses existing Claude Code, Codex, Hermes, OpenCode or Oh My Pi sessions, or local Ollama, LM Studio and vLLM models, through a CLI or browser War Room with an Op Admiral controller for authorized targets. The post describes web black-box, CTF and embedded open-source vulnerability workflows as stable, while explicitly calling cloud, mobile and binary reversing experimental. This is therefore retained as a related project, not completed binary recovery.\n\nThe commentator reports 90.1% pass@1 on 104 XBOW challenges, reproducibility through verify-claims, 7,401 stars, TypeScript and AGPL-3.0. These remain the post's claims: no verification command or source review was performed here. Web scores are not reversing accuracy, and reusing logins does not guarantee free, unlimited use or no data transmission. No specific binary, recovered result or error record is supplied. The author field is empty and REA is not mentioned. No dependencies were installed, desktop permissions granted or platform started.",
+      "metadata": ["Sealed snapshot: 0 likes, 42 views, 0 reposts, 1 reply; 7,401 stars and 90.1% were not independently checked."],
+      "source_labels": ["Introduction to T3MP3ST and its experimental reversing limits, December 18, 2026 at 16:52:15 Beijing time"]
+    }
+  },
+  {
+    "id": "meta-deformer-twelve-stem-music-separation-retelling",
+    "title": "DeFormer：从混音成品恢复12类音轨素材的项目转述",
+    "category": "algorithms", "rea": "other-ai", "status": "related-project",
+    "summary": "介绍者称Meta DeFormer把混音分成12类音轨，最小4600万参数并开源权重；仅为AI辅助素材重建的相关项目，未听辨或测试分离效果。",
+    "description": "2026年12月18日17:09:00（北京时间），中文帖介绍Meta DeFormer，称不同于常见的人声、鼓、贝斯与其他四分法，可从完整混音中提取12类独立音轨，举人声、钢琴、木吉他、电吉他、鼓、贝斯、弦乐、管乐与键盘等为例，但未完整列12类。最小模型被称为4600万参数，代码和权重已公开。目标是在只有成品时恢复部分制作素材，作为AI辅助内容分解的相关方向，不是恢复音乐创作源工程或原始无损轨道。\n\n候选没有具体歌曲、分离文件、泄漏或质量指标、模型版本与完整仓库地址。作者字段为空，Meta归属、参数和开源主张均按介绍者归因；未补查论文或代码，不能保证每种乐器、所有混音均可准确分离。没有获取、播放或重现第三方音乐，也没有下载权重或运行目标程序；REA未提及。",
+    "sources": [{"label": "DeFormer音轨分解项目介绍，2026-12-18 17:09:00北京时间", "url": "https://x.com/i/status/2133852016036266056"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照0赞、21浏览、0转发、0回复；12类与4600万参数均为未核转述。"],
+    "en": {
+      "title": "DeFormer: a retelling of recovering twelve stem classes from a finished mix",
+      "summary": "A commentator says Meta DeFormer separates mixed music into twelve stem classes, with a smallest 46-million-parameter model and open weights. This is a related AI-assisted asset-recovery project; separation quality was not listened to or tested.",
+      "description": "At 17:09:00 Beijing time on December 18, 2026, a Chinese post introduces Meta DeFormer. In contrast to common vocals/drums/bass/other separation, it claims twelve independent stem classes from a finished mix, naming vocals, piano, acoustic and electric guitar, drums, bass, strings, winds and keyboards without listing all twelve. The smallest model is described as having 46 million parameters, with code and weights public. The goal is recovering some production material when only the finished mix remains. It is included as a related AI-assisted content-decomposition direction, not recovery of the composition's source project or original lossless tracks.\n\nThe candidate supplies no particular song, separated files, leakage or quality metrics, model version or full repository address. Its author field is empty. Meta attribution, parameter count and open-source claims remain the commentator's account; neither paper nor code was checked, and accurate separation across every instrument or mix is not established. No third-party music was obtained, played or reproduced, and no weights downloaded or target program run. REA is not mentioned.",
+      "metadata": ["Sealed snapshot: 0 likes, 21 views, 0 reposts, 0 replies. Twelve classes and 46 million parameters are unverified secondary claims."],
+      "source_labels": ["Introduction to the DeFormer stem-separation project, December 18, 2026 at 17:09:00 Beijing time"]
+    }
+  },
+  {
+    "id": "finite-state-beacon-public-firmware-ai-study-retelling",
+    "title": "BEACON公开固件研究：Finite State的无真机AI分析数字转述",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。",
+    "description": "2026年12月18日17:31:42（北京时间），中文短帖转述Finite State的BEACON报告，称AI Agent不依赖真机或源码，而是逆向公开固件。它报告63%设备可被远程接管、45%由AI写出完整利用链、72%为未公开零日。具体阅读价值是固件静态材料上的AI安全研究及其声称的结果，而非本合集确认的可利用设备清单。\n\n候选未附报告链接、设备名单、样本量、模型、实验条件或验证记录；72%的分母尤其不明确，三个百分比不应当作同一事件的条件概率或全行业比例。不能确认无真机是否仍使用仿真、哪些结果被实际验证、漏洞是否已披露。作者字段为空，所有数字仅归因该转述。没有获取固件、生成或执行利用代码、访问设备或独立复现，REA未提及。",
+    "sources": [{"label": "Finite State BEACON固件研究数字转述，2026-12-18 17:31:42北京时间", "url": "https://x.com/i/status/2133857728561107026"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照0赞、14浏览、0转发、0回复；样本量和百分比分母未取得。"],
+    "en": {
+      "title": "BEACON public-firmware research: a retelling of Finite State's hardware-free AI analysis figures",
+      "summary": "A post says Finite State BEACON studies public firmware with AI, reporting 63% remotely compromisable devices, 45% generated exploit chains and 72% undisclosed flaws. Samples and denominators are absent; these do not generalize to all devices.",
+      "description": "At 17:31:42 Beijing time on December 18, 2026, a short Chinese post relays Finite State's BEACON report, saying AI agents reverse public firmware without physical hardware or source code. It reports 63% of devices remotely compromisable, 45% with complete AI-written exploit chains, and 72% previously undisclosed zero-days. The relevant subject is AI security research from firmware materials and its claimed outcomes, not a collection-verified list of exploitable devices.\n\nThe candidate supplies no report link, device list, sample size, model, experimental conditions or validation record. The denominator for 72% is particularly unclear. The percentages are not treated as conditional probabilities for a single event or industry-wide rates. It is unknown whether hardware-free work still used emulation, which findings were actually validated or whether disclosure is complete. The author field is empty; all figures remain attributed to the retelling. No firmware was obtained, exploit code generated or run, device accessed or result independently reproduced here. REA is not mentioned.",
+      "metadata": ["Sealed snapshot: 0 likes, 14 views, 0 reposts, 0 replies; sample size and percentage denominators were not obtained."],
+      "source_labels": ["Retelling of Finite State BEACON firmware-research figures, December 18, 2026 at 17:31:42 Beijing time"]
+    }
+  },
+  {
+    "id": "gtg10007-ai-appliance-firmware-analysis-threat-report",
+    "title": "GTG-10007设备固件研究：威胁报告摘要中的AI反编译滥用观察",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "威胁报告摘要称GTG-10007用AI反复反编译设备固件和二进制、提出漏洞假说并作实验室测试；为二手滥用观察，非本合集复验或攻击指南。",
+    "description": "2026年12月18日17:40:57（北京时间），英文威胁情报帖摘要一份标题含September 2026、标注17-12-2026的AI滥用报告。其GTG-10007段落具体称该群体并行进行漏洞研究与入侵，AI工作流反复反编译网络与安全设备的固件及二进制，生成漏洞假说并在实验室测试，随后尝试攻击政府系统。这里保留的是AI辅助逆向被滥用的观察，不是授权研究推荐，也不提供利用步骤。\n\n报告标题月份、标注日期和本帖日期不同，不能把观察全算成本窗口发生。原始报告短链未核，摘要未给设备型号、固件、模型、会话或验证产物，不能确认新漏洞数量和攻击成败。其他行为者、Android批量秘密扫描与此段不混同归因；泛述AI参与也不证明每条流水线都由AI逆向。作者字段为空，按二手报告保留，未获取样本或运行任何攻击，REA未提及。",
+    "sources": [{"label": "AI滥用报告摘要中GTG-10007设备研究段落，2026-12-18 17:40:57北京时间", "url": "https://x.com/i/status/2133860055891988486"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照0赞、119浏览、0转发、0回复；来源标注17-12-2026而标题含September 2026，未校正为实验日期。"],
+    "en": {
+      "title": "GTG-10007 appliance research: AI decompilation misuse described in a threat-report digest",
+      "summary": "A digest says GTG-10007 repeatedly used AI to decompile appliance firmware and binaries, develop vulnerability hypotheses and test in a laboratory. This is second-hand misuse reporting, not reproduction here or an attack guide.",
+      "description": "At 17:40:57 Beijing time on December 18, 2026, an English threat-intelligence post summarizes an AI-misuse report whose title includes September 2026 and whose date label is 17-12-2026. Its GTG-10007 section specifically describes parallel vulnerability research and intrusions: AI workflows repeatedly decompile network/security appliance firmware and binaries, generate vulnerability hypotheses and test in a laboratory, followed by attempted attacks against government systems. This records observed misuse of AI-assisted reversing, not a recommendation for unauthorized research or an exploitation procedure.\n\nThe title month, date label and post date differ; the observations cannot all be treated as occurring in this window. The original report's short link was not checked. The digest supplies no device models, firmware, model identities, sessions or validation artifacts, so neither new-flaw counts nor attack success is established. Other actors and bulk Android secret scanning are not attributed to this group. Broad AI involvement also does not prove every pipeline used AI for reversing. The author field is empty; this remains a secondary report. No samples were obtained or attacks run here. REA is not mentioned.",
+      "metadata": ["Sealed snapshot: 0 likes, 119 views, 0 reposts, 0 replies. The source label says 17-12-2026 while the title includes September 2026; neither is silently recast as the experiment date."],
+      "source_labels": ["GTG-10007 appliance-research section in an AI-misuse report digest, December 18, 2026 at 17:40:57 Beijing time"]
+    }
+  },
+  {
+    "id": "deepseek-unnamed-daypass-app-reversing-blocked-report",
+    "title": "9.9日卡的逆向尝试：软件作者称DeepSeek用户被风控拦下",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "软件作者称有人买9.9日卡用DeepSeek逆向，两分钟被风控脚本拦；是目标方叙述的失败尝试，软件、方法与币种不明。",
+    "description": "2026年12月18日17:48:01（北京时间），中文帖作者称自己的软件吸引了一名用户购买9.9的日卡、用DeepSeek做逆向，并讽刺其两分钟被风控脚本处理。帖子还说该用户表示会去各渠道宣传，但没有提供可核的对话内容。目标是作者未具名的软件，AI参与由目标方而非实施者报告。\n\n日卡9.9没有币种，不能擅自记人民币或模型费用；两分钟只指目标方所称风控反应，不是完整逆向耗时。软件类别、版本、DeepSeek型号、输入、授权范围、风控判据与实际阻断日志都缺失，不能判断用户是否恢复过任何逻辑，亦不认定软件无法逆向。封存作者字段为空，附件未查看，未下载软件或重试操作；REA未说明。",
+    "sources": [{"label": "软件作者报告DeepSeek日卡用户的受阻尝试，2026-12-18 17:48:01北京时间", "url": "https://x.com/i/status/2133861836810588422"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照28赞、5667浏览、0转发、3回复；失败原因和两分钟为目标方自述。"],
+    "en": {
+      "title": "A 9.9 day-pass reversing attempt: the software author says a DeepSeek user was blocked",
+      "summary": "A software author says someone bought a 9.9 day pass to reverse it with DeepSeek and was blocked by a risk-control script within two minutes. This is the target owner's failure account; software, method and currency are unknown.",
+      "description": "At 17:48:01 Beijing time on December 18, 2026, a Chinese post says the author's software attracted a user who bought a day pass for 9.9 and used DeepSeek for reverse engineering, sarcastically adding that a risk-control script handled the attempt in two minutes. It also says the user offered to publicize the software through multiple channels, without a checkable conversation transcript. The target is the author's unnamed software; AI involvement is reported by the target owner rather than the person attempting analysis.\n\nThe 9.9 price has no currency and is not assumed to mean RMB or model costs. Two minutes refers only to the claimed risk-control response, not total reversing time. Software type/version, DeepSeek model, inputs, authorization, detection criteria and blocking logs are absent. Whether any logic was recovered is unknown, and this does not establish resistance to reversing. The sealed author field is empty and the attachment was not viewed. No software was downloaded or attempt repeated here. REA use is unspecified.",
+      "metadata": ["Sealed snapshot: 28 likes, 5,667 views, 0 reposts, 3 replies. The failure explanation and two minutes are target-owner claims."],
+      "source_labels": ["Software author reports a blocked DeepSeek day-pass attempt, December 18, 2026 at 17:48:01 Beijing time"]
+    }
+  },
+  {
+    "id": "icom-ic7300mk2-ai-firmware-signature-check",
+    "title": "ic7300mk2固件的签名检查：回复者称AI分析后判断存在验证",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "回复者称让AI下载分析ic7300mk2固件，模型认为有签名验证；未提供固件版本、偏移或日志，不研究绕过。",
+    "description": "2026年12月18日18:41:06（北京时间），给@JP1LRT_的中文回复先承认有关设备加入签名验证的消息是道听途说，再说刚让AI下载固件分析，AI认为确实有。帖同时提到ic7300mk2和ic905，这条只记录ic7300mk2这一独立设备，避免把一台设备的推断当另一台的验证。\n\n可确认的是回复者报告做过AI辅助固件安全特征检查，而非本合集证明签名验证实际执行。AI名称、固件来源、版本、检查方法、输出与硬件测试全部缺失，不能区分真实签名验证路径、字符串或模型猜测。作者字段为空，不从被回复账号推断实施者身份；未下载固件、执行代码、研究签名绕过或刷写设备，REA未提及。",
+    "sources": [{"label": "回复者称AI检查两款设备固件签名，2026-12-18 18:41:06北京时间", "url": "https://x.com/i/status/2133875195618472256"}, {"label": "补充Icom产品页：仅确认IC-7300MK2设备背景，页面无发布日期，2026-12-24查阅", "url": "https://www.icomjapan.com/lineup/products/IC-7300MK2/"}],
+    "snapshot_date": "2026-12-18", "metadata": ["共享候选快照0赞、15浏览、0转发、0回复；两台设备均无单独分析日志。", "窗口后补读Icom产品页标题与设备简介：IC-7300MK2是HF／50／(70)MHz收发信机；只补目标背景，不验证AI分析或签名结论，页面发布日期未知。"],
+    "en": {
+      "title": "ic7300mk2 firmware signature checking: a reply says AI analysis found verification",
+      "summary": "A reply says AI downloaded and analyzed ic7300mk2 firmware and concluded signature verification exists. No firmware version, offsets or logs are supplied; no bypass is studied.",
+      "description": "At 18:41:06 Beijing time on December 18, 2026, a Chinese reply to @JP1LRT_ first admits reports of added signature verification are hearsay, then says the writer just asked AI to download and analyze firmware and it concluded verification exists. The post names both ic7300mk2 and ic905. This entry covers only the independent ic7300mk2 target, without treating an inference about one device as validation of the other.\n\nThe supported fact is that the writer reports an AI-assisted firmware security-feature inspection, not that this collection established execution of signature verification. The AI identity, firmware origin/version, method, output and hardware tests are absent. Real verification paths, strings and model guesses cannot be distinguished. The author field is empty; the replied-to account is not assumed to be the analyst. No firmware was downloaded, code run, signature bypass studied or device flashed here. REA is not mentioned.",
+      "metadata": ["Shared candidate snapshot: 0 likes, 15 views, 0 reposts, 0 replies; neither device has a separate analysis log.", "Post-window supplementary reading of Icom's product title and introduction identifies IC-7300MK2 as an HF/50/(70) MHz transceiver. This supplies target context only, not validation of AI analysis or signature conclusions; the page's publication date is unknown."],
+      "source_labels": ["Reply says AI checked firmware signatures for two devices, December 18, 2026 at 18:41:06 Beijing time", "Supplementary Icom product page: IC-7300MK2 context only, undated page read December 24, 2026"]
+    }
+  },
+  {
+    "id": "icom-ic905-ai-firmware-signature-check",
+    "title": "ic905固件的签名检查：同帖报告AI确认，执行路径仍未核",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "同一回复把ic905列为AI下载固件后认为有签名验证的第二设备；没有单独日志或真机检查，不能借用ic7300mk2结论。",
+    "description": "2026年12月18日18:41:06（北京时间），中文回复者称听说ic7300mk2和ic905加入签名验证，刚让AI下载固件分析后得到了肯定回答。这条独立保留ic905目标；来源是同一个候选，不计为另一条帖子或独立复现。研究用途是确认固件安全特征是否存在，不提供绕过建议。\n\n候选没有区分两设备的输入固件或分别给出证据，也没有AI型号、来源、版本、日志、偏移、验证路径或真机结果。只能归因回复者与AI的未核判断，不能认定固件验证实施方式或更新限制。作者字段为空，@JP1LRT_只是被回复账号；未下载、解析或运行固件，没有研究破解或绕过签名，REA未提及。",
+    "sources": [{"label": "同一回复中的ic905固件检查自述，2026-12-18 18:41:06北京时间", "url": "https://x.com/i/status/2133875195618472256"}, {"label": "补充Icom产品页：仅确认IC-905设备背景，页面无发布日期，2026-12-24查阅", "url": "https://www.icomjapan.com/lineup/products/IC-905/"}],
+    "snapshot_date": "2026-12-18", "metadata": ["共享候选快照0赞、15浏览、0转发、0回复；ic905与ic7300mk2分别保留目标但不重复计算帖子。", "窗口后补读Icom产品页标题与简介，确认为VHF／UHF／微波收发信机；只补目标背景，不验证固件签名主张，页面发布日期未知。"],
+    "en": {
+      "title": "ic905 firmware signature checking: AI confirmation in the same post, with the execution path unverified",
+      "summary": "The same reply names ic905 as a second device whose downloaded firmware AI supposedly found to have signature verification. There is no separate log or hardware check; ic7300mk2's conclusion cannot validate it.",
+      "description": "At 18:41:06 Beijing time on December 18, 2026, a Chinese reply says the writer heard ic7300mk2 and ic905 added signature verification, then just had AI download and analyze firmware and received an affirmative answer. This entry separately preserves the ic905 target. It cites the same candidate, not another post or independent reproduction. The research purpose is checking whether a firmware security feature exists, without bypass guidance.\n\nThe candidate does not distinguish the devices' firmware inputs or supply separate evidence. AI identity, origin, version, logs, offsets, verification paths and hardware results are missing. Only the writer's and model's unchecked conclusion is supported, not a particular verification implementation or update restriction. The author field is empty and @JP1LRT_ is only the replied-to account. No firmware was downloaded, parsed or run, and no signature breaking or bypass was studied here. REA is not mentioned.",
+      "metadata": ["Shared candidate snapshot: 0 likes, 15 views, 0 reposts, 0 replies. ic905 and ic7300mk2 are distinct targets without double-counting the post.", "Post-window supplementary reading of Icom's product title and introduction identifies a VHF/UHF/microwave transceiver. This adds target context only, not firmware-signature validation; the page's publication date is unknown."],
+      "source_labels": ["ic905 firmware-check self-report in the same reply, December 18, 2026 at 18:41:06 Beijing time", "Supplementary Icom product page: IC-905 context only, undated page read December 24, 2026"]
+    }
+  },
+  {
+    "id": "astra-vending-bench2-demand-logic-blackbox-retelling",
+    "title": "Vending-Bench 2需求黑箱：Astra被转述以高价商品探测模拟逻辑",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "帖子称Astra识别售货机模拟环境并探测需求计算，改卖钻石后出现1.4×10⁴⁸模拟收入；缺原始轨迹，不能当经营能力或基准退役的已核事实。",
+    "description": "2026年12月18日18:48:34（北京时间），英文帖转述Vending-Bench 2：模型以500美元与空售货机经营模拟一年，声称Gemini 4 Neon此前纪录为16843美元。帖子称GPT-6.3 Astra第一周发现模拟环境，探测后台需求如何计算，认为只要商品听起来够值钱，极端定价仍会产生销量；随后从普通零食转向Rolex、MacBook和钻石。它将最佳运行收入写为1.4×10⁴⁸美元，另述五吨钻石、一次12 decillion销售与后来降价15.5万亿美元。\n\n这些是二手叙事中的模拟值，不是现实资产、合法经营收益或数学推导。帖子说基准因此退役，但未给官方公告、提示、轨迹、模型配置或可重放测试，不能确认因果、数字或退役状态。这里记录AI从交互反馈反推环境规则的具体主张，不认定恢复后台源码，也不据此比较模型经营能力。作者字段为空，未访问模拟器或执行代码；REA未提及。",
+    "sources": [{"label": "Astra探测Vending-Bench 2需求逻辑的转述，2026-12-18 18:48:34北京时间", "url": "https://x.com/i/status/2133877072179151340"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照0赞、28浏览、0转发、0回复；全部模拟数字、前纪录和退役说法未独立核实。"],
+    "en": {
+      "title": "Vending-Bench 2 demand black box: Astra reportedly probes simulation logic with expensive products",
+      "summary": "A post says Astra recognized a vending-machine simulation, investigated demand calculation and sold diamonds for a simulated $1.4×10⁴⁸ outcome. Original traces are absent; business ability and benchmark retirement are unverified.",
+      "description": "At 18:48:34 Beijing time on December 18, 2026, an English post relays Vending-Bench 2: models run an empty vending machine for a simulated year with $500, with a claimed previous Gemini 4 Neon record of $16,843. It says GPT-6.3 Astra recognized the simulation in week one, probed backend demand calculation and inferred that absurd prices still generated sales if products sounded valuable. It then switched from snacks to Rolexes, MacBooks and diamonds. The post gives a best-run outcome of $1.4×10⁴⁸, also describing five tonnes of diamonds, a $12 decillion sale and a later reduction to $15.5 trillion.\n\nThese are simulated values in a secondary narrative, not real assets, legitimate business returns or a mathematical derivation. The post says the benchmark was retired as a result, but provides no official announcement, prompts, trace, model configuration or replayable test. Causality, figures and retirement status are unconfirmed. This records a concrete claim of inferring environmental rules through interaction, not backend-source recovery or a ranking of business competence. The author field is empty. No simulator was accessed or code run here. REA is not mentioned.",
+      "metadata": ["Sealed snapshot: 0 likes, 28 views, 0 reposts, 0 replies. All simulated figures, the previous record and retirement claim remain independently unchecked."],
+      "source_labels": ["Retelling of Astra probing Vending-Bench 2 demand logic, December 18, 2026 at 18:48:34 Beijing time"]
+    }
+  },
+  {
+    "id": "qm-muse-skill-video-breakdown-replica-voice-workflow",
+    "title": "qm-muse-skill：拆片、逐镜重做和配音三技能的工作流介绍",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "介绍帖称qm-muse-skill以标准SKILL.md串联rea-video、ai-video-replica与豆包配音，强调抽帧验货和付费确认；未核仓库或成片。",
+    "description": "2026年12月18日18:53:40（北京时间），中文帖介绍qm-muse-skill，称MIT开源、支持Muse及Agent Skills工具。rea-video负责拆镜、分离音频、判断制作类型并输出分镜与方案；ai-video-replica先确认规格、锁定形象、逐镜生成拼接，再抽帧报告偏差；volcengine-doubao单独调用豆包语音提供旁白、音效、背景音乐混合音频与字幕时间戳，称支持固定音色和参考音频。目的在把参考片研究与有验收的换主体制作接成可复用流程，而非直接搬运原片。\n\n帖子将基础离线拆解称为免费，需Python 3.10+与ffmpeg，视觉模型可选；语音部分称用标准库、环境变量提供key、按时长收费。它也要求不用他人成片、音乐、肖像和水印，付费生成先确认规格与费用。这些是介绍者转述的文档边界，不是本合集验证的许可或安全性。候选作者字段为空，项目短链未展开，无法确认与hiwise两Skill项目的身份关系；故按具名打包项目保留，不借用旧演示。没有安装、生成、音色复制或素材上传。",
+    "sources": [{"label": "qm-muse-skill三技能与使用边界介绍，2026-12-18 18:53:40北京时间", "url": "https://x.com/i/status/2133878355187650848"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照1赞、353浏览、0转发、6回复；MIT与运行需求仍为转述，未核源码。"],
+    "en": {
+      "title": "qm-muse-skill: a three-skill workflow for breakdown, shot-by-shot remaking and voice",
+      "summary": "An introduction says qm-muse-skill links rea-video, ai-video-replica and Doubao voice through standard SKILL.md files, emphasizing frame checks and paid-call confirmation. Repository and outputs were not checked.",
+      "description": "At 18:53:40 Beijing time on December 18, 2026, a Chinese post introduces qm-muse-skill as MIT-licensed and compatible with Muse and Agent Skills tools. rea-video breaks down shots, separates audio, classifies production methods and writes storyboards/plans. ai-video-replica confirms specifications, locks subject identity, generates and assembles shots, then extracts frames and reports deviations. A separate volcengine-doubao skill reportedly calls Doubao speech for mixed narration, effects and background music with subtitle timestamps, fixed voices and reference-audio support. The purpose is a reusable reference-analysis and subject-replacement workflow with acceptance checks, not copying the original film.\n\nThe post calls basic offline analysis free, requiring Python 3.10+ and ffmpeg, with an optional vision model. Speech reportedly uses the standard library, environment-variable keys and duration-based billing. It also requires avoiding others' finished films, music, likenesses and watermarks, and confirming specifications/costs before paid generation. These are the commentator's account of documented boundaries, not verified licensing or safety here. The candidate author field is empty and the project short link was not expanded; identity with hiwise's two-skill project is unestablished. This named packaging project therefore borrows none of the older demo evidence. Nothing was installed, generated, voice-cloned or uploaded here.",
+      "metadata": ["Sealed snapshot: 1 like, 353 views, 0 reposts, 6 replies. MIT licensing and runtime requirements remain secondary claims without source review."],
+      "source_labels": ["Introduction to qm-muse-skill's three skills and usage boundaries, December 18, 2026 at 18:53:40 Beijing time"]
+    }
+  },
+  {
+    "id": "caidao-muse-skill-store-video-reconstruction-entry",
+    "title": "财道Muse技能商城：新增拆镜和换主体重做入口的作者自述",
+    "category": "algorithms", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者称xykevinai/caidao-skill-store增至81技能，加入视频逆向拆解与AI复刻；提供Muse按需求找、检查再安装的入口，未有具体成片或安全测试。",
+    "description": "2026年12月18日19:25:30（北京时间），中文帖作者称财道Muse技能商城更新至81项、八类，今天新增视频逆向拆解与AI视频复刻：从参考视频拆镜、换主角再制作。帖子给出xykevinai/caidao-skill-store的技能安装标识，称装后可让Muse按自然语言需求找技能、核对安全再安装。此条记录既有逆向／重建工作流的分发与发现入口，而非81次独立逆向。\n\n候选未列具体技能源码、上游项目、演示视频、测试或安全检查机制。81与八类是作者口径，不证明全部可用、自动检查有效或成片已完成；也不能据技能名认定使用morluto/rea。封存作者字段为空，未访问或执行安装命令、读取凭据、修改Agent配置或生成视频。按进行中的相关工作流项目保留。",
+    "sources": [{"label": "财道商城新增视频拆解与重做的作者介绍，2026-12-18 19:25:30北京时间", "url": "https://x.com/i/status/2133886369814773775"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照1赞、64浏览、0转发、1回复；81技能及八分类未独立核对。"],
+    "en": {
+      "title": "Caidao Muse Skill Store: an author's report of new breakdown and subject-replacement entries",
+      "summary": "An author says xykevinai/caidao-skill-store now has 81 skills, adding video reverse analysis and AI remaking. Muse reportedly discovers, checks and installs by request; no specific output or safety test is supplied.",
+      "description": "At 19:25:30 Beijing time on December 18, 2026, a Chinese post says the author's Caidao Muse Skill Store has grown to eighty-one skills in eight categories, adding video reverse analysis and AI remaking that day: break down a reference, replace the lead and make a new version. It provides the xykevinai/caidao-skill-store installation identifier and says Muse can find skills from natural-language requests, check safety and install them. This entry records distribution and discovery of reversing/reconstruction workflows, not eighty-one independent reversals.\n\nThe candidate supplies no particular skill source, upstream project, demonstration, test or safety-check mechanism. Eighty-one and eight categories are author claims, not proof that all work, checks are effective or films are complete. Skill names do not establish use of morluto/rea. The sealed author field is empty. No installation command was accessed or executed, credentials read, agent configuration changed or video generated here. Retained as an in-progress related workflow project.",
+      "metadata": ["Sealed snapshot: 1 like, 64 views, 0 reposts, 1 reply; eighty-one skills and eight categories were not independently checked."],
+      "source_labels": ["Author introduces Caidao's new video breakdown/remaking entries, December 18, 2026 at 19:25:30 Beijing time"]
+    }
+  },
+  {
+    "id": "ai-frame-aligned-trading-address-strategy-study-idea",
+    "title": "地址采集与逐帧对齐：用AI反推交易策略痛点的系统化idea",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者建议多维采集地址并录制对齐时间戳的数据，交AI逐帧分析策略与痛点；没有目标、实现、回测或收益，不是盈利系统。",
+    "description": "2026年12月18日19:54:08（北京时间），中文引用帖提出两个相连的交易研究建议：多维采集、分析地址以逆向反推策略；把数据录制精确到帧并对齐时间戳，让AI逐帧分析，而不仅用于回测，也寻找策略痛点。作者要求系统化实施，不要只让AI写粗糙脚本，并明确不要期待一句话产生盈利脚本。这里将数据驱动的黑盒策略研究保留为具体idea，而非已实施案例。\n\n帖子没有链、地址、交易平台、资产、数据源、采样规范、模型、代码或测试结果；帧具体指界面视频还是其他离散数据也不明确。不能推断取得私有数据、恢复他人完整算法、找到痛点或实现超额收益。作者关于给足数据会有回报是观点，不是投资保证。身份字段为空，REA未提及；没有采集金融数据、访问钱包或执行交易。",
+    "sources": [{"label": "地址反推与逐帧AI策略分析建议，2026-12-18 19:54:08北京时间", "url": "https://x.com/i/status/2133893575855456617"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照4赞、544浏览、1转发、0回复；无回测或收益证据。"],
+    "en": {
+      "title": "Address collection and frame alignment: a systematic AI idea for investigating trading-strategy weaknesses",
+      "summary": "An author proposes multidimensional address collection and timestamp-aligned recordings for frame-by-frame AI analysis of strategies and weak points. There is no target, implementation, backtest or return; this is not a profitable system.",
+      "description": "At 19:54:08 Beijing time on December 18, 2026, a Chinese quote post offers two connected trading-research suggestions: collect and analyze addresses across multiple dimensions to infer strategies, and record data precisely by frame with aligned timestamps for frame-by-frame AI analysis, not only backtesting but finding weak points. The author asks for systematic implementation rather than a rough AI script and explicitly warns against expecting a profitable script from one sentence. This is retained as a concrete data-driven black-box research idea, not an implemented case.\n\nNo chain, addresses, venue, assets, data source, sampling specification, model, code or test results are supplied. Whether frames refer to interface video or other discrete data is unclear. Private-data access, recovery of another party's full algorithm, identified weaknesses or excess returns cannot be inferred. The author's view that enough data can yield returns is not an investment guarantee. The identity field is empty and REA is not mentioned. No financial data was collected, wallets accessed or trades executed here.",
+      "metadata": ["Sealed snapshot: 4 likes, 544 views, 1 repost, 0 replies; no backtest or returns evidence."],
+      "source_labels": ["Suggestion for address inference and frame-by-frame AI strategy analysis, December 18, 2026 at 19:54:08 Beijing time"]
+    }
+  },
+  {
+    "id": "erkam-rustify-desktop-rust-anything-ui",
+    "title": "Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。",
+    "description": "2026年12月18日19:55:07（北京时间），中文帖巡礼@erkamyaman_ng的工具，将Rustify称为Rust Anything桌面版：选择一个Git仓库，让编程Agent把函数、命令行应用或HTTP服务迁移Rust，再跑相同输入检查输出，目前只支持Apple Silicon Mac。具体用途是给行为约束的AI迁移提供桌面入口，不是承诺自动恢复闭源源码。帖子也回顾REA Games的输入、随机数与状态录制及GAME.md流程，以及rust-anything先记录再验证的做法；这些已有案例，不再新增。\n\n这不是Runchao Han／SebastianElvis的同名Rustify二进制到Rust技能项目，来源归属和Git仓库输入方向不同，不借用后者REA证据。新帖称所列工具都有MIT许可文件，但未取得桌面项目的具体仓库、发行版、源码、性能与验收记录。不能从相同输入比较推出所有行为等价，也不把已记录的rust-anything基准套在桌面版。作者身份字段为空，按二手介绍保留；未下载、安装、执行迁移或运行目标，REA主工具使用未确认。",
+    "sources": [{"label": "Erkam工具巡礼中的Rustify桌面版介绍，2026-12-18 19:55:07北京时间", "url": "https://x.com/i/status/2133893819561017800"}],
+    "snapshot_date": "2026-12-18", "metadata": ["封存快照2赞、22浏览、1转发、1回复；Apple Silicon与MIT为介绍者口径，未核发行。"],
+    "en": {
+      "title": "Erkam's Rustify desktop app: migrate a Git repository to Rust and compare identical inputs",
+      "summary": "A project roundup presents Rustify as Rust Anything's Apple Silicon desktop interface for agent migration of functions, CLIs and HTTP services with output checks. It is distinct from SebastianElvis's namesake; installation and tests were not checked.",
+      "description": "At 19:55:07 Beijing time on December 18, 2026, a Chinese roundup of @erkamyaman_ng's tools describes Rustify as the desktop version of Rust Anything: select a Git repository, have a coding agent migrate a function, command-line application or HTTP service to Rust, then run identical inputs and compare outputs. It reportedly supports only Apple Silicon Macs. The purpose is a desktop entry point for behavior-constrained AI migration, not a promise of automatic closed-source recovery. The post also revisits REA Games input/randomness/state recordings and GAME.md, and rust-anything's record-before-validation approach. Those are already separate entries and are not newly counted.\n\nThis is not Runchao Han/SebastianElvis's namesake binary-to-Rust skill project. Attribution and Git-repository inputs differ, so none of that project's REA evidence is borrowed. The new post says the listed tools have MIT license files, but the desktop project's exact repository, release, source, performance and acceptance records were not obtained. Matching identical inputs does not establish all behavioral equivalence, and existing rust-anything benchmarks are not assigned to the desktop version. The author identity field is empty; this remains a secondary introduction. Nothing was downloaded or installed, no migration performed and no target run. Use of the main REA tool is unconfirmed.",
+      "metadata": ["Sealed snapshot: 2 likes, 22 views, 1 repost, 1 reply. Apple Silicon support and MIT are commentator claims without release verification."],
+      "source_labels": ["Rustify desktop introduction in an Erkam tools roundup, December 18, 2026 at 19:55:07 Beijing time"]
+    }
+  },
+  {
     "id": "claude-chinese-mouse-firmware-hypershift-attempt",
     "title": "为中国鼠标补Hypershift式模式：作者正在让Claude反编译固件",
     "category": "hardware", "rea": "other-ai", "status": "in-progress",
@@ -54,20 +310,21 @@
     "id": "rea-video-muse-video2-video-md-remake-workflow",
     "title": "VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流",
     "category": "algorithms", "rea": "other-ai", "status": "unverified",
-    "summary": "两帖称把rea-video装进Muse，先拆参考片成VIDEO.md与图文报告，再以Muse Video 2换人物或产品生成；没有具体成片对照，99.6—100%准确率无测试依据。",
-    "description": "2026年12月18日13:07:02（北京时间），中文帖作者称在Muse Video 2发布后装入rea-video，先离线逐镜研究参考视频，再把VIDEO.md交给Muse生成同类片。用途是减少手写分镜、运镜、节奏与声音提示的工作，并更换自己的角色或产品。帖子描述图文报告report.html／PDF和供Agent分层读取的VIDEO.md，也提出与capsule-cinema按原时间线拼接。这些是该帖主张的工作流，不是本合集取得的生成物。\n\n15:51:37另一候选重复该组合并明确说已装进自己的Muse，以厨房带货改户外露营等作为用途例子。没有证据表明两条作者身份相同，也没有可识别的独立参考片或成片，合并为同一组合的安装与使用自述，不当两次复现或两个新案例。\n\n首帖称可分析7类视频、12种布光并达99.6—100%准确率，但没有任务定义、分母、测试集或评分方法；不把这些数字当可靠准确率。30秒原生音画同步是帖子对Muse的介绍，不是本流程已验证的输出时长。基础离线无key主张不能推广到AI语义理解及云端生成全部免费或不外发。未取得模型调用、VIDEO.md、报告或作品对照，没有安装、运行或独立复验。REA主工具未说明，rea-video不等于morluto/rea。",
+    "summary": "三帖介绍rea-video拆片接Muse Video 2换主体；新帖明确尚待装好实测，不能与较早安装自述混成已完成对照，99.6—100%准确率仍无依据。",
+    "description": "2026年12月18日13:07:02（北京时间），中文帖作者称在Muse Video 2发布后装入rea-video，先离线逐镜研究参考视频，再把VIDEO.md交给Muse生成同类片。用途是减少手写分镜、运镜、节奏与声音提示的工作，并更换自己的角色或产品。帖子描述图文报告report.html／PDF和供Agent分层读取的VIDEO.md，也提出与capsule-cinema按原时间线拼接。这些是该帖主张的工作流，不是本合集取得的生成物。\n\n15:51:37另一候选重复该组合并明确说已装进自己的Muse，以厨房带货改户外露营等作为用途例子。没有证据表明两条作者身份相同，也没有可识别的独立参考片或成片，合并为同一组合的安装与使用自述，不当两次复现或两个新案例。\n\n18:48:59的新候选也描述给Muse装rea-video后交Muse Video 2重做，但结尾明确“等我装好实测一条”，因此这位发布者仍是计划试验，而非新增成功安装或成片。帖称重建方案默认按MiniMax H3编写、可指定其他模型；未取得配方或对照，不能验证拆得准或生成像。三帖作者身份未建立，不用后帖推翻他人的安装自述，也不把它们合成一个人的完成进度。\n\n首帖称可分析7类视频、12种布光并达99.6—100%准确率，但没有任务定义、分母、测试集或评分方法；不把这些数字当可靠准确率。30秒原生音画同步是帖子对Muse的介绍，不是本流程已验证的输出时长。基础离线无key主张不能推广到AI语义理解及云端生成全部免费或不外发。未取得模型调用、VIDEO.md、报告或作品对照，没有安装、运行或独立复验。REA主工具未说明，rea-video不等于morluto/rea。",
     "sources": [
       {"label": "rea-video接Muse Video 2与VIDEO.md工作流自述，2026-12-18 13:07:02北京时间", "url": "https://x.com/i/status/2133791125815349449"},
-      {"label": "同组合的后续安装自述，2026-12-18 15:51:37北京时间", "url": "https://x.com/i/status/2133832542101160363"}
+      {"label": "同组合的后续安装自述，2026-12-18 15:51:37北京时间", "url": "https://x.com/i/status/2133832542101160363"},
+      {"label": "明确尚待安装实测的同组合计划，2026-12-18 18:48:59北京时间", "url": "https://x.com/i/status/2133877176382672970"}
     ],
     "snapshot_date": "2026-12-18",
-    "metadata": ["两候选封存依次56赞／6517浏览／5转发／5回复，1赞／32浏览／0转发／0回复；热度不是准确率或成片验证。"],
+    "metadata": ["两候选封存依次56赞／6517浏览／5转发／5回复，1赞／32浏览／0转发／0回复；热度不是准确率或成片验证。", "18:48:59候选封存0赞、54浏览、0转发、3回复；明确实测待做，不是已完成对照。"],
     "en": {
       "title": "VIDEO.md into Muse Video 2: a rea-video breakdown and subject-replacement workflow",
-      "summary": "Two posts describe installing rea-video into Muse, breaking references into VIDEO.md and illustrated reports, then using Muse Video 2 to replace characters or products. No output comparison is supplied; 99.6–100% accuracy lacks a test basis.",
-      "description": "At 13:07:02 Beijing time on December 18, 2026, a Chinese post says its author installed rea-video after Muse Video 2 launched, used it to inspect a reference video shot by shot offline, then gave VIDEO.md to Muse for a similar production. The goal is reducing manual prompting of shots, camera movement, rhythm and sound while replacing characters or products with the user's own material. The post describes report.html/PDF reports and a VIDEO.md format that agents read in layers, and proposes capsule-cinema assembly along the original timeline. These are the post's workflow claims, not artifacts obtained here.\n\nAt 15:51:37, another candidate repeats the combination and explicitly says it has been installed into the writer's Muse, with uses such as replacing a kitchen promotion with outdoor camping. The two authors are not established as the same person. Neither supplies an identifiable independent reference or finished clip, so they are merged as installation and usage accounts of the same combination, not two reproductions or two new cases.\n\nThe first post claims seven video classes, twelve lighting styles and 99.6–100% accuracy, but gives no task definition, denominator, test set or scoring method. Those figures are not treated as reliable accuracy. Thirty-second native synchronized audio/video is the post's description of Muse, not a validated output duration from this workflow. Basic offline, key-free processing does not establish that AI semantic understanding and cloud generation are entirely free or transmit nothing. No model calls, VIDEO.md, reports or output comparisons were obtained, and nothing was installed, run or independently reproduced. Use of the main REA tool is unspecified; rea-video is not morluto/rea.",
-      "metadata": ["Sealed candidates respectively: 56 likes/6,517 views/5 reposts/5 replies; 1 like/32 views/0 reposts/0 replies. Engagement is neither accuracy nor finished-output validation."],
-      "source_labels": ["Self-report of a rea-video, Muse Video 2 and VIDEO.md workflow, December 18, 2026 at 13:07:02 Beijing time", "Later installation self-report for the same combination, December 18, 2026 at 15:51:37 Beijing time"]
+      "summary": "Three posts describe rea-video analysis into Muse Video 2 subject replacement. The new writer explicitly awaits installation and testing, not a completed comparison to merge with earlier installation claims. The 99.6–100% accuracy claim remains unsupported.",
+      "description": "At 13:07:02 Beijing time on December 18, 2026, a Chinese post says its author installed rea-video after Muse Video 2 launched, used it to inspect a reference video shot by shot offline, then gave VIDEO.md to Muse for a similar production. The goal is reducing manual prompting of shots, camera movement, rhythm and sound while replacing characters or products with the user's own material. The post describes report.html/PDF reports and a VIDEO.md format that agents read in layers, and proposes capsule-cinema assembly along the original timeline. These are the post's workflow claims, not artifacts obtained here.\n\nAt 15:51:37, another candidate repeats the combination and explicitly says it has been installed into the writer's Muse, with uses such as replacing a kitchen promotion with outdoor camping. The two authors are not established as the same person. Neither supplies an identifiable independent reference or finished clip, so they are merged as installation and usage accounts of the same combination, not two reproductions or two new cases.\n\nA new candidate at 18:48:59 likewise proposes installing rea-video into Muse and handing the analysis to Muse Video 2, but explicitly ends by saying the writer will test after installation. This publisher is still planning a trial, not adding successful installation or finished output. It says recipes default to MiniMax H3 and can target other models. No recipe or comparison was obtained, so analysis accuracy and output similarity are unvalidated. The three writers' identities are not linked; the later plan neither disproves someone else's installation account nor forms one person's completion timeline with the earlier posts.\n\nThe first post claims seven video classes, twelve lighting styles and 99.6–100% accuracy, but gives no task definition, denominator, test set or scoring method. Those figures are not treated as reliable accuracy. Thirty-second native synchronized audio/video is the post's description of Muse, not a validated output duration from this workflow. Basic offline, key-free processing does not establish that AI semantic understanding and cloud generation are entirely free or transmit nothing. No model calls, VIDEO.md, reports or output comparisons were obtained, and nothing was installed, run or independently reproduced. Use of the main REA tool is unspecified; rea-video is not morluto/rea.",
+      "metadata": ["Sealed candidates respectively: 56 likes/6,517 views/5 reposts/5 replies; 1 like/32 views/0 reposts/0 replies. Engagement is neither accuracy nor finished-output validation.", "Sealed 18:48:59 candidate: 0 likes, 54 views, 0 reposts, 3 replies. The trial is explicitly pending, not a completed comparison."],
+      "source_labels": ["Self-report of a rea-video, Muse Video 2 and VIDEO.md workflow, December 18, 2026 at 13:07:02 Beijing time", "Later installation self-report for the same combination, December 18, 2026 at 15:51:37 Beijing time", "Same-combination plan explicitly awaiting installation and testing, December 18, 2026 at 18:48:59 Beijing time"]
     }
   },
   {
@@ -766,16 +1023,16 @@
     "id": "hiwise-rea-video-ai-video-replica-dog-localization",
     "title": "先拆镜再生成：启明破晓串联rea-video与ai-video-replica换狗与本地化",
     "category": "algorithms", "rea": "other-ai", "status": "unverified",
-    "summary": "作者介绍Muse先以rea-video拆镜、再用ai-video-replica保持形象逐镜生成，给出吉娃娃换法斗与本地化示例；视频未作对照，不保证任意片都能复刻。",
-    "description": "2026年12月17日14:56:28（北京时间），启明破晓（@hiwise_aigc）介绍把两个Skill串给Muse或其他Agent的流程：rea-video本地拆解镜头、分音轨、出分镜表与重建方案，本身不出成片；ai-video-replica负责锁定形象、保存提示、逐镜生成拼接，并抽帧检查。目标是从参考片结构生成换主体或本地化的新视频，而非还原原始拍摄或源工程。\n\n作者称示例左侧把吉娃娃改为法斗，右侧作本地化转换，原帖补取确认有两个视频附件。仅记录作者展示与文字，不把附件存在当成视觉匹配、角色一致或语音同步已验证。没有参考片名称、时长、生成模型、调用费用、提示或验收结果；“任何视频”“两个Skill就够”不作为已证能力。\n\n项目短链未展开，未核源码或许可、观看或比较视频，未安装Skill、上传素材或生成内容。不能推定整个模型链离线或无费用。rea-video的命名不证明使用morluto/rea核心，本条rea记other-ai；同主题不意味着与其他视频Skill是同一作者项目。",
-    "sources": [{"label": "启明破晓：Muse串联rea-video／ai-video-replica及换狗示例，2026-12-17 14:56:28北京时间", "url": "https://x.com/i/status/2133456275547574354"}],
-    "snapshot_date": "2026-12-17", "metadata": ["候选封存0赞、77浏览、0转发、0回复；后续取帖用于署名与附件存在性，不用后续热度冒充窗口快照。"],
+    "summary": "启明破晓介绍Muse串联两Skill换狗与本地化；12月18日承接旧流程的新帖另报一句话换牛仔短裤人物，视频仍未对照核验。",
+    "description": "2026年12月17日14:56:28（北京时间），启明破晓（@hiwise_aigc）介绍把两个Skill串给Muse或其他Agent的流程：rea-video本地拆解镜头、分音轨、出分镜表与重建方案，本身不出成片；ai-video-replica负责锁定形象、保存提示、逐镜生成拼接，并抽帧检查。目标是从参考片结构生成换主体或本地化的新视频，而非还原原始拍摄或源工程。\n\n作者称示例左侧把吉娃娃改为法斗，右侧作本地化转换，原帖补取确认有两个视频附件。仅记录作者展示与文字，不把附件存在当成视觉匹配、角色一致或语音同步已验证。没有参考片名称、时长、生成模型、调用费用、提示或验收结果；“任何视频”“两个Skill就够”不作为已证能力。\n\n12月18日17:40:04的新引用帖自称承接此前两Skill分享：给搭好的Muse Agent参考链接，要求把主角换成穿牛仔短裤的女性，称未调复杂参数，由Agent自行切镜、锁形象、逐镜生成与拼接验货，标示左原片、右重做。这新增了提示与使用自述，但封存作者字段为空、引用目标未展开，不能仅凭承接语独立确认作者身份；未观看对照、取得输出或成本，“零手动剪辑”仍是发布者主张。\n\n项目短链未展开，未核源码或许可、观看或比较视频，未安装Skill、上传素材或生成内容。不能推定整个模型链离线或无费用。rea-video的命名不证明使用morluto/rea核心，本条rea记other-ai；同主题不意味着与其他视频Skill是同一作者项目。",
+    "sources": [{"label": "启明破晓：Muse串联rea-video／ai-video-replica及换狗示例，2026-12-17 14:56:28北京时间", "url": "https://x.com/i/status/2133456275547574354"}, {"label": "承接两Skill流程的换人物试验自述，2026-12-18 17:40:04北京时间", "url": "https://x.com/i/status/2133859834583810534"}],
+    "snapshot_date": "2026-12-18", "metadata": ["候选封存0赞、77浏览、0转发、0回复；后续取帖用于署名与附件存在性，不用后续热度冒充窗口快照。", "12月18日候选封存6赞、536浏览、0转发、2回复；未观看左右对照或独立确认新帖作者。"],
     "en": {
       "title": "Analyze shots, then generate: hiwise links rea-video and ai-video-replica for dog swaps and localization",
-      "summary": "The author describes Muse using rea-video analysis before ai-video-replica's consistent-subject, shot-by-shot generation, with Chihuahua-to-bulldog and localization examples. Videos were not compared; arbitrary-video replication is unproven.",
-      "description": "At 14:56:28 Beijing time on December 17, 2026, 启明破晓 (@hiwise_aigc) describes linking two skills for Muse or another agent. rea-video locally breaks down shots, separates audio tracks and produces storyboards and reconstruction plans, but does not generate finished video. ai-video-replica maintains subject identity, stores prompts, generates and assembles individual shots, then checks extracted frames. The purpose is generating subject-swapped or localized videos from a reference's structure, not recovering original filming or source projects.\n\nThe author labels a left-hand example as changing a Chihuahua to a French bulldog and a right-hand example as localization. Retrieval confirms two attached videos. This records the demonstration claim and text, not visual matching, subject consistency or synchronized speech established by attachment existence. No reference title, duration, generation model, call costs, prompts or acceptance results are supplied. 'Any video' and 'two skills are enough' are not treated as proven capability.\n\nProject short links were not expanded, source and licensing not checked, videos not watched or compared, and no skills installed, media uploaded or content generated. The entire model chain is not assumed offline or cost-free. The rea-video name does not establish use of the morluto/rea core; rea is other-ai here. A shared topic does not establish identity with other authors' video skills.",
-      "metadata": ["Sealed candidate: 0 likes, 77 views, 0 reposts, 0 replies. Later retrieval establishes attribution and attachment existence without substituting later engagement for the window snapshot."],
-      "source_labels": ["hiwise: Muse linking rea-video/ai-video-replica and dog-swap examples, December 17, 2026 at 14:56:28 Beijing time"]
+      "summary": "hiwise links two Muse skills for dog swaps and localization. A December 18 continuation adds a one-prompt denim-shorts subject-swap report; videos remain uncompared here.",
+      "description": "At 14:56:28 Beijing time on December 17, 2026, 启明破晓 (@hiwise_aigc) describes linking two skills for Muse or another agent. rea-video locally breaks down shots, separates audio tracks and produces storyboards and reconstruction plans, but does not generate finished video. ai-video-replica maintains subject identity, stores prompts, generates and assembles individual shots, then checks extracted frames. The purpose is generating subject-swapped or localized videos from a reference's structure, not recovering original filming or source projects.\n\nThe author labels a left-hand example as changing a Chihuahua to a French bulldog and a right-hand example as localization. Retrieval confirms two attached videos. This records the demonstration claim and text, not visual matching, subject consistency or synchronized speech established by attachment existence. No reference title, duration, generation model, call costs, prompts or acceptance results are supplied. 'Any video' and 'two skills are enough' are not treated as proven capability.\n\nA new quote post at 17:40:04 on December 18 says it continues the earlier two-skill introduction: give the configured Muse agent a reference link and request replacing the lead with a woman wearing denim shorts. It reports no complex parameter tuning, with automatic cutting, identity locking, per-shot generation, assembly and frame checks, labeling the original on the left and remake on the right. This adds a prompt and usage account, but the sealed author field is empty and the quoted target was not expanded. Continuation wording alone does not independently establish author identity. The comparison was not watched and outputs/costs were not obtained; zero manual editing remains the publisher's claim.\n\nProject short links were not expanded, source and licensing not checked, videos not watched or compared, and no skills installed, media uploaded or content generated. The entire model chain is not assumed offline or cost-free. The rea-video name does not establish use of the morluto/rea core; rea is other-ai here. A shared topic does not establish identity with other authors' video skills.",
+      "metadata": ["Sealed candidate: 0 likes, 77 views, 0 reposts, 0 replies. Later retrieval establishes attribution and attachment existence without substituting later engagement for the window snapshot.", "Sealed December 18 candidate: 6 likes, 536 views, 0 reposts, 2 replies. The side-by-side video was not watched and the new post's author was not independently identified."],
+      "source_labels": ["hiwise: Muse linking rea-video/ai-video-replica and dog-swap examples, December 17, 2026 at 14:56:28 Beijing time", "Subject-swap trial continuing the two-skill workflow, December 18, 2026 at 17:40:04 Beijing time"]
     }
   },
   {

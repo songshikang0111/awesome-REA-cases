@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [BEACON公开固件研究：Finite State的无真机AI分析数字转述](../cases/finite-state-beacon-public-firmware-ai-study-retelling.md) — 帖子称Finite State BEACON用AI仅研究公开固件，报告63%设备可远程接管、45%生成利用链和72%未公开漏洞；样本与分母未给，不外推所有设备。 **[其他 AI 逆向 · 待验证]**
+- [GTG-10007设备固件研究：威胁报告摘要中的AI反编译滥用观察](../cases/gtg10007-ai-appliance-firmware-analysis-threat-report.md) — 威胁报告摘要称GTG-10007用AI反复反编译设备固件和二进制、提出漏洞假说并作实验室测试；为二手滥用观察，非本合集复验或攻击指南。 **[其他 AI 逆向 · 待验证]**
+- [ic7300mk2固件的签名检查：回复者称AI分析后判断存在验证](../cases/icom-ic7300mk2-ai-firmware-signature-check.md) — 回复者称让AI下载分析ic7300mk2固件，模型认为有签名验证；未提供固件版本、偏移或日志，不研究绕过。 **[其他 AI 逆向 · 待验证]**
+- [ic905固件的签名检查：同帖报告AI确认，执行路径仍未核](../cases/icom-ic905-ai-firmware-signature-check.md) — 同一回复把ic905列为AI下载固件后认为有签名验证的第二设备；没有单独日志或真机检查，不能借用ic7300mk2结论。 **[其他 AI 逆向 · 待验证]**
 - [为中国鼠标补Hypershift式模式：作者正在让Claude反编译固件](../cases/claude-chinese-mouse-firmware-hypershift-attempt.md) — 作者怀念旧Razer鼠标的Hypershift模式，称Claude正在反编译自己中国鼠标的固件；没有设备型号、修改代码或成功测试。 **[其他 AI 逆向 · 进行中]**
 - [停产Amazon Dash按钮：作者称Claude相关替代固件接近完成](../cases/amazon-dash-buttons-claude-replacement-firmware-report.md) — 作者称为停产Amazon Dash按钮编写全新固件已接近完成，随后因Claude遇阻抱怨；未给硬件代次、源码或真机结果，不认定已完成刷写。 **[其他 AI 逆向 · 进行中]**
 - [Oura Ring 5的Mac伴侣App：Codex与Claude调研，结合API和REA蓝牙研究](../cases/oura-ring5-codex-claude-mac-companion.md) — 作者称因缺Mac App，让Codex／Claude调研Oura Ring 5，20分钟做初稿，后结合官方API与REA蓝牙协议研究；持续完善，未给代码或真机对照。 **[REA · 进行中]**

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Kling2Game：把红斗篷少女视频拆成Three.js可交互原型的转述](../cases/kling2game-video-threejs-motion-reconstruction.md) — 介绍帖将Kling视频、Tripo角色、动作反推和模型写Three.js接成链路，称有两分钟对照；同时描述外观缩水与遮挡穿模风险，未核源码或演示。 **[其他 AI 逆向 · 进行中]**
 - [手机视频到Godot动画：AI重建三段动作与Muse／Codex修正工具的idea](../cases/phone-video-ai-motion-reconstruction-blender-godot-idea.md) — 作者建议自摄行走、转身、下蹲视频，经单目AI运动重建和Blender修正导入Godot，再用Muse／Codex做异常帧、足锁与骨骼映射工具；未实施或测量。 **[其他 AI 逆向 · 待验证]**
 - [时之笛重制版移到Linux：作者称把自行反编译步骤交给DeepSeek](../cases/ocarina-remake-linux-deepseek-personal-port-report.md) — 作者称用AI把时之笛重制版移到Linux，原移植要求自行反编译，因此交给DeepSeek；未给上游名称、构建、版本或游玩测试，不并入Hookshot等转述。 **[其他 AI 逆向 · 待验证]**
 - [未具名Genesis游戏：Claude把68000 ROM转C，NB3重画整段动画](../cases/unnamed-genesis-claude-68000-c-nb3-hd-rebuild.md) — 回复者称Claude Code分解Genesis ROM逻辑并逐帧对照，再用NB3整段重画素材，保留物理和动画时序；报告Mac、Apple TV与iPhone原生运行，但游戏名、源码和对照未提供。 **[其他 AI 逆向 · 待验证]**
