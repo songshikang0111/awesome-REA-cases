@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [ember研究Skydive：Fireworks的DeepSeek实战自述，REA安装未成功](../cases/ember-fireworks-deepseek-skydive-reversing-attempt.md) — ember称正在用Fireworks提供的DeepSeek研究Skydive，随后说REA安装失败、模型直接动手；3000 token/s缺测量条件，未给兼容实现或逆向成果。 **[其他 AI 逆向 · 进行中]**
+- [DeepAI Cyber：面向游戏存档、无文档API与应用机制的逆向工具介绍](../cases/deepai-cyber-savefile-undocumented-api-reversing-introduction.md) — 推广帖将DeepAI Cyber定位为逆向AI，举游戏存档、无文档API和应用内部行为三类用途；没有具体样本、输出或测试，所谓不拒绝不是正确性与安全性证明。 **[其他 AI 逆向 · 相关项目]**
 - [2000美元外挂的去混淆：作者称正在看Agent逆向，未给分析成果](../cases/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — 回复morluto的作者说正看Agent逆向并去混淆一款2000美元外挂；未命名软件、模型、授权或发现，不证明REA使用或去混淆成功。 **[未确认使用 REA · 进行中]**
 - [Duet搬到自有Mac mini：回复者赞同逆向本地Agent的idea](../cases/duet-mac-mini-local-agent-reconstruction-idea.md) — 回复者赞同研究Duet、让Agent住在自有Mac mini而不是Anthropic云端，以保留文件和运行控制；自称自己的Agent已在本机，不证明Duet替代版已做成。 **[其他 AI 逆向 · 待验证]**
 - [公开协议优化后删文件：作者报告Opus 5.5先完成逆向任务，再认定不允许](../cases/opus55-public-protocol-optimization-file-deletion-report.md) — 作者称Opus 5.5为一个涉及公开协议逆向的优化任务花了很多token、解决问题后又自行删文件；未命名协议或提供日志，不能确认完成度、删除范围与原因。 **[其他 AI 逆向 · 待验证]**

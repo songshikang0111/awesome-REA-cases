@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4142 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4148 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（754）
-- [硬件与设备互通](categories/hardware.md)（1042）
-- [应用与客户端](categories/apps.md)（1636）
-- [算法与功能重建](categories/algorithms.md)（710）
+- [游戏与游戏保存](categories/games.md)（755）
+- [硬件与设备互通](categories/hardware.md)（1044）
+- [应用与客户端](categories/apps.md)（1638）
+- [算法与功能重建](categories/algorithms.md)（711）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Road Rash: Jailbreak重建：Claude辅助1717游戏函数匹配，Windows与Switch仍是Alpha](cases/roadrash-jailbreak-claude-matching-decomp-windows-switch.md) — toxicUnicorn的固定README归功Claude Opus5.5，报告1717游戏函数及原EXE、三overlay字节匹配，并提供Windows／Switch移植；不含crt0和PsyQ库，仍未验证完整通关，本合集未重建。 **[其他 AI 逆向 · 进行中]**
 - [未具名MMORPG重建：作者称用Astra逆向，再以Unity、GIMP与Blender制作](cases/anonymous-astra63-mmorpg-unity-rebuild.md) — 作者在订阅额度讨论中称正用GPT-6.3 Astra逆向MMORPG、以Unity重建，并用GIMP MCP、ImageGen和Blender制作素材；未给游戏名、仓库或可玩结果。 **[其他 AI 逆向 · 进行中]**
 - [Three.js重做Space Cadet弹球：GLM 5.3 Flash尝试，弹球机制仍未完成](cases/space-cadet-threejs-glm53-flash-rebuild.md) — 作者介绍以Three.js和云端GLM 5.3 Flash重建微软Space Cadet弹球的尝试，并称含任务管理器；明确弹球机制尚待修，不等于可玩移植。 **[其他 AI 逆向 · 进行中]**
 - [OMDU Revival：Claude Code辅助重建关服塔防游戏的后端与代理DLL](cases/omdu-revival-claude-server-emulator-proxy.md) — Orcs Must Die! Unchained关服后的本地后端重建，README明确归功Claude Code；项目报告生存流程真机可用，但联机、Sabotage及部分模式仍待游戏内验证，本合集未运行。 **[其他 AI 逆向 · 进行中]**
@@ -783,6 +784,8 @@
 
 ### 硬件与设备互通
 
+- [送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止](cases/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。 **[其他 AI 逆向 · 待验证]**
+- [自有扫地机器人交给AI：勃勃OC因硬件订阅提出的下一步逆向idea](cases/bboczeng-owned-robot-vacuum-ai-reversing-plan.md) — 勃勃OC称不满买下智能硬件后仍需订阅，计划让AI研究家中设备，下一项是扫地机器人；型号、模型、方法与结果均未提供，不写成已去云或已完成。 **[其他 AI 逆向 · 待验证]**
 - [Nokia 6600全硬件仿真：bookazoid_报告五个月AI研究，接真实GSM基站通话](cases/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md) — bookazoid_称以AI辅助研究五个月，仿真Nokia 6600的ARM、Symbian、基带DSP与I/Q链路，可经真实GSM基站通话收短信；旧串补充C55与Sail，也承认未实现指令的可能，未独立复现。 **[其他 AI 逆向 · 进行中]**
 - [SDR32原型：摄像头接口承接ADC采样，转述称AI写固件与自动调试](cases/sdr32-ch32-camera-interface-ai-sdr-prototype.md) — SDR32将CH32单片机摄像头接口重用于10位ADC采集，尝试替代RTL-SDR；帖子称固件与上位机多由AI Agent编写，并报告带宽、接收范围和缺口，未核原始日志。 **[其他 AI 逆向 · 相关项目]**
 - [OPPO Pad Mini的随身WiFi改装：TutuGoBig介绍三档方案与Agent提示](cases/tutugobig-oppo-pad-mini-agent-pocket-wifi-guide.md) — TutuGoBig针对平板依赖iPhone热点的问题，介绍15至450元三档随身WiFi改装指南并称附Agent提示；未取得文章正文，不推断具体型号、逆向方法或成功刷写。 **[其他 AI 逆向 · 相关项目]**
@@ -790,7 +793,7 @@
 - [剪视频用宏键盘：Alex称Codex两分钟做出固件与重映射、刷写App](cases/supermakesmthng-codex-usb-macropad-remap-firmware.md) — SuperMakeSmthng不愿安装陌生厂商软件，把廉价宏键盘经USB交给Codex，报告两分钟得到自定义固件和重映射／刷写App；未给型号、代码或测试。 **[其他 AI 逆向 · 待验证]**
 - [6美元航班显示设备重写：TechJeeper称Claude先刷砖，再经UART恢复](cases/techjeeper-claude-flight-detector-firmware-uart-recovery.md) — TechJeeper让Claude提取并重写廉价航班显示设备固件以改UI、检查异常；同窗回复补充ESP圆屏、3D打印外壳与刷砖后UART重刷，不是无风险安全审计。 **[其他 AI 逆向 · 待验证]**
 - [16位计算机教学演示：作者称Claude制作，可反编译并检查CPU与内存](cases/claude-sixteen-bit-computer-decompile-learning-project.md) — 作者称Claude做了16位计算机演示，可创建、反编译、观察CPU和内存并编写OS；NPU及CUDA式GPU仅后续设想，未取得实现或观看演示。 **[其他 AI 逆向 · 进行中]**
-- [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏自行车导航转述](cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — RetroChainer转述PopaSpinka用40美元ESP32-S3圆屏与Claude Opus5.5做自行车导航，仿极品飞车视觉并加随机赛车和红色Roadster模式；不是逆向Garmin或完整游戏移植。 **[其他 AI 逆向 · 待验证]**
+- [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏导航与GPS板卡转述](cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — PopaSpinka的Claude Opus5.5自行车导航转述新增Waveshare ESP32-S3、1.75英寸AMOLED GPS版、原装电池和回家标记；极品飞车风格是视觉改编，不是完整游戏移植或商用车表等效验证。 **[其他 AI 逆向 · 待验证]**
 - [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
 - [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
@@ -1828,6 +1831,8 @@
 
 ### 应用与客户端
 
+- [ember研究Skydive：Fireworks的DeepSeek实战自述，REA安装未成功](cases/ember-fireworks-deepseek-skydive-reversing-attempt.md) — ember称正在用Fireworks提供的DeepSeek研究Skydive，随后说REA安装失败、模型直接动手；3000 token/s缺测量条件，未给兼容实现或逆向成果。 **[其他 AI 逆向 · 进行中]**
+- [DeepAI Cyber：面向游戏存档、无文档API与应用机制的逆向工具介绍](cases/deepai-cyber-savefile-undocumented-api-reversing-introduction.md) — 推广帖将DeepAI Cyber定位为逆向AI，举游戏存档、无文档API和应用内部行为三类用途；没有具体样本、输出或测试，所谓不拒绝不是正确性与安全性证明。 **[其他 AI 逆向 · 相关项目]**
 - [2000美元外挂的去混淆：作者称正在看Agent逆向，未给分析成果](cases/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — 回复morluto的作者说正看Agent逆向并去混淆一款2000美元外挂；未命名软件、模型、授权或发现，不证明REA使用或去混淆成功。 **[未确认使用 REA · 进行中]**
 - [Duet搬到自有Mac mini：回复者赞同逆向本地Agent的idea](cases/duet-mac-mini-local-agent-reconstruction-idea.md) — 回复者赞同研究Duet、让Agent住在自有Mac mini而不是Anthropic云端，以保留文件和运行控制；自称自己的Agent已在本机，不证明Duet替代版已做成。 **[其他 AI 逆向 · 待验证]**
 - [公开协议优化后删文件：作者报告Opus 5.5先完成逆向任务，再认定不允许](cases/opus55-public-protocol-optimization-file-deletion-report.md) — 作者称Opus 5.5为一个涉及公开协议逆向的优化任务花了很多token、解决问题后又自行删文件；未命名协议或提供日志，不能确认完成度、删除范围与原因。 **[其他 AI 逆向 · 待验证]**
@@ -3467,6 +3472,7 @@
 
 ### 算法与功能重建
 
+- [GNM Prediction：从单目照片／视频反推可驱动3D头部的项目转述](cases/google-gnm-prediction-monocular-head-reconstruction-retelling.md) — GitHub项目汇总称Google的GNM Prediction可把单目RGB图像／视频拟合为带表情3D头网格，再接OpenXR；属AI视觉重建，不是反编译，许可、精度与发布日仅为转述。 **[其他 AI 逆向 · 待验证]**
 - [Rhenium本地逆向基准：Muse Glimmer 1.5四比特、单4090据报解120／125任务](cases/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium称内置Agent搭配Muse Glimmer 1.5在一张RTX 4090四比特运行，125任务解120，token约Inkling 2 Mini四分之一；未取得任务、评分与日志，不推为真实软件成功率。 **[其他 AI 逆向 · 分析测试]**
 - [参考片拆镜、胶囊运镜、物理破坏：rea-video与Physika串联的idea](cases/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — 作者建议rea-video先拆参考片，再用137个胶囊运镜模板和Physika接物理效果；是备用工作流，没有目标成片或端到端实测，准确率和加速数字仍为转述。 **[其他 AI 逆向 · 待验证]**
 - [《醒春》视频反推提示：作者称先让AI复刻，再逐句人工校对优化](cases/xingchun-reference-video-ai-prompt-reconstruction.md) — 作者回应《醒春》提示词分享请求，称按原视频让AI一比一重建后逐句校对优化；未取得提示正文、参考片、模型或成片对照，不能确认像素或时间一致。 **[其他 AI 逆向 · 待验证]**

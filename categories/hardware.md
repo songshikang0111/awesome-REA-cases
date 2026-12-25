@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止](../cases/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。 **[其他 AI 逆向 · 待验证]**
+- [自有扫地机器人交给AI：勃勃OC因硬件订阅提出的下一步逆向idea](../cases/bboczeng-owned-robot-vacuum-ai-reversing-plan.md) — 勃勃OC称不满买下智能硬件后仍需订阅，计划让AI研究家中设备，下一项是扫地机器人；型号、模型、方法与结果均未提供，不写成已去云或已完成。 **[其他 AI 逆向 · 待验证]**
 - [Nokia 6600全硬件仿真：bookazoid_报告五个月AI研究，接真实GSM基站通话](../cases/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md) — bookazoid_称以AI辅助研究五个月，仿真Nokia 6600的ARM、Symbian、基带DSP与I/Q链路，可经真实GSM基站通话收短信；旧串补充C55与Sail，也承认未实现指令的可能，未独立复现。 **[其他 AI 逆向 · 进行中]**
 - [SDR32原型：摄像头接口承接ADC采样，转述称AI写固件与自动调试](../cases/sdr32-ch32-camera-interface-ai-sdr-prototype.md) — SDR32将CH32单片机摄像头接口重用于10位ADC采集，尝试替代RTL-SDR；帖子称固件与上位机多由AI Agent编写，并报告带宽、接收范围和缺口，未核原始日志。 **[其他 AI 逆向 · 相关项目]**
 - [OPPO Pad Mini的随身WiFi改装：TutuGoBig介绍三档方案与Agent提示](../cases/tutugobig-oppo-pad-mini-agent-pocket-wifi-guide.md) — TutuGoBig针对平板依赖iPhone热点的问题，介绍15至450元三档随身WiFi改装指南并称附Agent提示；未取得文章正文，不推断具体型号、逆向方法或成功刷写。 **[其他 AI 逆向 · 相关项目]**
@@ -9,7 +11,7 @@
 - [剪视频用宏键盘：Alex称Codex两分钟做出固件与重映射、刷写App](../cases/supermakesmthng-codex-usb-macropad-remap-firmware.md) — SuperMakeSmthng不愿安装陌生厂商软件，把廉价宏键盘经USB交给Codex，报告两分钟得到自定义固件和重映射／刷写App；未给型号、代码或测试。 **[其他 AI 逆向 · 待验证]**
 - [6美元航班显示设备重写：TechJeeper称Claude先刷砖，再经UART恢复](../cases/techjeeper-claude-flight-detector-firmware-uart-recovery.md) — TechJeeper让Claude提取并重写廉价航班显示设备固件以改UI、检查异常；同窗回复补充ESP圆屏、3D打印外壳与刷砖后UART重刷，不是无风险安全审计。 **[其他 AI 逆向 · 待验证]**
 - [16位计算机教学演示：作者称Claude制作，可反编译并检查CPU与内存](../cases/claude-sixteen-bit-computer-decompile-learning-project.md) — 作者称Claude做了16位计算机演示，可创建、反编译、观察CPU和内存并编写OS；NPU及CUDA式GPU仅后续设想，未取得实现或观看演示。 **[其他 AI 逆向 · 进行中]**
-- [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏自行车导航转述](../cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — RetroChainer转述PopaSpinka用40美元ESP32-S3圆屏与Claude Opus5.5做自行车导航，仿极品飞车视觉并加随机赛车和红色Roadster模式；不是逆向Garmin或完整游戏移植。 **[其他 AI 逆向 · 待验证]**
+- [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏导航与GPS板卡转述](../cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — PopaSpinka的Claude Opus5.5自行车导航转述新增Waveshare ESP32-S3、1.75英寸AMOLED GPS版、原装电池和回家标记；极品飞车风格是视觉改编，不是完整游戏移植或商用车表等效验证。 **[其他 AI 逆向 · 待验证]**
 - [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](../cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
 - [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](../cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](../cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**

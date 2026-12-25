@@ -1,5 +1,125 @@
 [
   {
+    "id": "confrantzeskos-toy-camera-claude-firmware-rewrite-blocked",
+    "title": "送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。",
+    "description": "2026年12月20日07:28:38（北京时间），Constantine Frantzeskos（@ConFrantzeskos）称为女儿买了圣诞玩具相机，认为自带软件不好、电池续航表现奇怪，希望送出前让Claude重写固件和软件。这是对已购买设备提出的AI替代固件／软件维护请求，不是从零造相机。\n\n作者紧接着报告自己被降级和阻止，没有展示请求原文、拒绝提示、订阅或账户状态、相机型号、处理器、固件提取、源码或测试。不能确定降级或阻止的具体技术原因，也不能推断Claude已开始逆向、已改进续航或刷写成功。作者未指明Claude版本或REA使用。\n\n补取原帖确认作者与相同文字，未读取被引用内容、购买设备、下载固件或执行代码。按待验证的受阻维护尝试收录，保留失败反馈，不据此概括所有Claude账户或所有相机都会如此。",
+    "sources": [{"label": "Constantine Frantzeskos的玩具相机重写请求受阻自述，2026-12-20 07:28:38北京时间", "url": "https://x.com/i/status/2134430740213608562"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存3赞、185浏览、0转发、0回复；软件和电池问题以及被降级、阻止均为作者自述。"],
+    "en": {
+      "title": "Rewriting toy cameras before gifting them: Constantine reports a downgraded and blocked Claude request",
+      "summary": "Constantine Frantzeskos says his daughters' Christmas toy cameras have poor software and odd battery behavior, prompting a Claude firmware/software rewrite request. He reports being downgraded and blocked, not an analysis or repair artifact.",
+      "description": "At 07:28:38 Beijing time on December 20, 2026, Constantine Frantzeskos (@ConFrantzeskos) says he bought toy cameras for his daughters for Christmas, dislikes their software and finds battery life odd. He asked Claude to rewrite the firmware and software before gifting them. This is an AI-assisted replacement-firmware/software maintenance request for purchased devices, not a camera built from scratch.\n\nThe author immediately reports being downgraded and blocked, without showing the request, refusal message, subscription/account state, camera model, processor, firmware extraction, source or tests. The technical cause of either event is unknown. It does not establish that Claude began reverse engineering, improved battery life or successfully flashed anything. Neither a Claude revision nor REA use is specified.\n\nRetrieval confirms attribution and the same text. The quoted material was not read, a device purchased, firmware downloaded or code executed. Included as an unverified blocked maintenance attempt, preserving failure feedback without generalizing to every Claude account or camera.",
+      "metadata": ["Sealed candidate: 3 likes, 185 views, 0 reposts, 0 replies. Software/battery problems and the downgrade/block are all author reports."],
+      "source_labels": ["Constantine Frantzeskos reports a blocked toy-camera rewrite request, December 20, 2026 at 07:28:38 Beijing time"]
+    }
+  },
+  {
+    "id": "roadrash-jailbreak-claude-matching-decomp-windows-switch",
+    "title": "Road Rash: Jailbreak重建：Claude辅助1717游戏函数匹配，Windows与Switch仍是Alpha",
+    "category": "games",
+    "rea": "other-ai",
+    "status": "in-progress",
+    "summary": "toxicUnicorn的固定README归功Claude Opus5.5，报告1717游戏函数及原EXE、三overlay字节匹配，并提供Windows／Switch移植；不含crt0和PsyQ库，仍未验证完整通关，本合集未重建。",
+    "description": "2026年12月20日06:59:44（北京时间），The Gaming Emporium介绍toxicUnicorn的Road Rash: Jailbreak反编译v0.5.2 Alpha。目标是将EA Redwood Shores在2000年推出的PlayStation摩托格斗竞速游戏恢复为C，再移植到Windows和可运行自制程序的Nintendo Switch。补取完整帖后，确认末尾明确将AI辅助开发归因Claude，而不再只看到被截短的功能列表。\n\n补读04:23:28（北京时间）提交41cba9b0bbb797a99142217e170b1f2972d3e1ed的README，早于候选但在同一窗口内；它是补充源码文档，不是另一个候选。文档明确感谢Claude Opus5.5作为编码助手，报告EXE的673个游戏函数、F/G/I三个overlay的319、528、197函数，共1717／1717匹配，并称重编译生成原EXE与三个overlay的逐字节一致副本。统计排除crt0与PsyQ库，它们在匹配构建仍用原汇编，移植端另以替代层处理；100%不等于整套原始源码恢复，更不代表所有平台行为都已验证。\n\n移植使用同一C代码及PsyCross、SDL2、OpenGL，Switch图形端用deko3d。项目报告赛车运行60fps、16:9、场景绘距最高4倍、阴影距离10倍、现代手柄和存档等；帖子称v0.5.2完成最后188函数并修复控制与若干崩溃，也承认Windows偶有掉帧与宽屏小问题。README明确尚未玩到结局，Linux／macOS是计划，不能把函数匹配当作通关证明。帖子只称Claude，具体Opus5.5来自项目文档；未说明AI独立完成、工时或人力节省。\n\n需自备合法取得的北美SLUS-01053光盘镜像，其他地区未支持；MIT仅覆盖项目自身代码，不授权原游戏资源。本合集只读帖与固定README，未获取镜像、下载发布二进制、安装依赖、执行构建、匹配对照或游玩，全部结果仍为项目／转述报告。REA未提，按进行中收录。",
+    "sources": [
+      {"label": "The Gaming Emporium的v0.5.2 Alpha完整介绍，2026-12-20 06:59:44北京时间", "url": "https://x.com/i/status/2134423463842419059"},
+      {"label": "补充固定README：Claude Opus5.5、匹配统计与未通关限制，2026-12-20 04:23:28北京时间", "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp/blob/41cba9b0bbb797a99142217e170b1f2972d3e1ed/README.md"}
+    ],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存16赞、1300浏览、2转发、0回复；1717函数、60fps、4倍和10倍均为项目／转述口径，未独立测试。"],
+    "en": {
+      "title": "Road Rash: Jailbreak: Claude-assisted matching of 1,717 game functions, with Windows and Switch ports still in alpha",
+      "summary": "toxicUnicorn's pinned README credits Claude Opus 5.5 and reports 1,717 matching game functions and byte-identical EXE/three overlays, plus Windows/Switch ports. The count excludes crt0 and PsyQ libraries; a full playthrough remains unverified. Not rebuilt here.",
+      "description": "At 06:59:44 Beijing time on December 20, 2026, The Gaming Emporium introduces toxicUnicorn's Road Rash: Jailbreak decompilation v0.5.2 Alpha. It aims to recover EA Redwood Shores' 2000 PlayStation motorcycle-combat racer as C and port it to Windows and a Nintendo Switch capable of running homebrew. Retrieval of the full post reveals explicit Claude-assisted development attribution near the end, beyond the truncated feature list in the sealed material.\n\nSupplementary reading covers the README at commit 41cba9b0bbb797a99142217e170b1f2972d3e1ed, dated 04:23:28 Beijing time that day: before the candidate but inside the same window. This is supporting repository documentation, not another candidate. It explicitly credits Claude Opus 5.5 as a coding assistant, reporting 673 EXE game functions plus 319, 528 and 197 functions in overlays F/G/I, totaling 1,717/1,717 matches, and byte-identical rebuilt copies of the original EXE and three overlays. The count excludes crt0 and PsyQ libraries, still assembled from original assembly in the matching build and replaced in the ports. One hundred percent does not establish uniquely recovered original source or verified behavior on every platform.\n\nThe ports use the same C with PsyCross, SDL2 and OpenGL; Switch graphics use deko3d. The project reports 60 fps racing, 16:9, up to four times the environment draw distance and ten times the shadow distance, modern controllers, saves and other features. The post says v0.5.2 finishes the last 188 functions and fixes controls and several crashes, while acknowledging occasional Windows frame-rate drops and minor widescreen issues. The README explicitly says nobody has played through to the ending yet. Linux/macOS remain planned. Function matches do not prove campaign completion. The post names Claude; the specific Opus 5.5 attribution comes from project documentation. Neither autonomous AI completion nor labor savings or hours is established.\n\nA legally obtained North American SLUS-01053 disc image is required; other regions are unsupported. MIT covers the project's own code, not rights in original game assets. Only the posts and pinned README were read here: no image obtained, release binary downloaded, dependency installed, build or matching comparison executed, or game played. All results remain project/secondary reports. REA is unmentioned; included as in progress.",
+      "metadata": ["Sealed candidate: 16 likes, 1,300 views, 2 reposts, 0 replies. The 1,717 functions, 60 fps, 4× and 10× figures are project/secondary reports, not independent tests."],
+      "source_labels": ["The Gaming Emporium's full v0.5.2 Alpha introduction, December 20, 2026 at 06:59:44 Beijing time", "Supplementary pinned README: Claude Opus 5.5, matching counts and no full playthrough, December 20, 2026 at 04:23:28 Beijing time"]
+    }
+  },
+  {
+    "id": "ember-fireworks-deepseek-skydive-reversing-attempt",
+    "title": "ember研究Skydive：Fireworks的DeepSeek实战自述，REA安装未成功",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "in-progress",
+    "summary": "ember称正在用Fireworks提供的DeepSeek研究Skydive，随后说REA安装失败、模型直接动手；3000 token/s缺测量条件，未给兼容实现或逆向成果。",
+    "description": "2026年12月20日06:16:11（北京时间），ember（@embeputer）明确称正在逆向Skydive，并感谢Fireworks AI提供的高速DeepSeek。Skydive是本合集已有多种研究与替代实现的桌面Agent目标，但本帖只说明作者正在研究其机制，没有描述要替换哪一项功能，也不能把其他作者的桌面操控、视频理解或兼容结果移到本项目。\n\n06:17:19的同作者回复说DeepSeek未能安装REA，转而直接动手，Claude建议对它严格监督。补取作者串确认两帖的署名和回复关系；第二帖是同一新项目的补充证据，不是另一项成果。这里将rea标为other-ai，不把提到安装REA误写为成功接入，也不推断模型采用的具体工具、权限或操作。\n\n作者兴奋地报告每秒3000 token，没有模型版本、并发数、输入／输出划分、测量日志或计时条件，不将其当作可复算吞吐基准，更不是逆向正确率。未给源码、分析笔记、协议、测试或可用替代程序，也未证明关于AGI的感叹。只读两帖，未安装REA、调用模型或运行目标；按进行中保留作者自述。",
+    "sources": [
+      {"label": "ember称用Fireworks DeepSeek逆向Skydive，2026-12-20 06:16:11北京时间", "url": "https://x.com/i/status/2134412507573793051"},
+      {"label": "同作者回复：REA安装失败与Claude监督意见，2026-12-20 06:17:19北京时间", "url": "https://x.com/i/status/2134412791603765588"}
+    ],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["原帖封存2赞、181浏览、0转发、1回复；回复1赞、27浏览、0转发、0回复。3000 token/s仅为作者主张。"],
+    "en": {
+      "title": "ember investigates Skydive with Fireworks-hosted DeepSeek; REA installation reportedly failed",
+      "summary": "ember reports actively reversing Skydive with Fireworks-hosted DeepSeek, then says REA would not install and the model worked directly. The claimed 3,000 tokens/s lacks measurement conditions; no compatible implementation or reversing result is supplied.",
+      "description": "At 06:16:11 Beijing time on December 20, 2026, ember (@embeputer) explicitly reports actively reverse engineering Skydive and thanks Fireworks AI for fast DeepSeek access. Skydive is a desktop-agent target with other investigations and replacements already in this collection, but this post only establishes an investigation of its mechanisms. It does not identify a particular replacement feature. Other authors' desktop control, video understanding or compatibility results are not transferred to this project.\n\nAt 06:17:19, a reply by the same author says DeepSeek could not install REA and worked directly instead, while Claude advised close supervision. Retrieval of the author thread confirms attribution and the reply relationship. This second post supplements the same new project, not a separate achievement. The rea field is other-ai: attempted REA installation is not successful integration, and specific tools, privileges or operations are not inferred.\n\nThe author enthusiastically reports 3,000 tokens per second without a model revision, concurrency count, input/output distinction, measurement logs or timing conditions. This is not a reproducible throughput benchmark, much less reverse-engineering accuracy. No source, analysis notes, protocol, tests or usable replacement is provided; the AGI exclamation is not substantiated. Only the two posts were read. No REA installation, model invocation or target execution was performed here. Included as an in-progress author report.",
+      "metadata": ["Sealed original: 2 likes, 181 views, 0 reposts, 1 reply. Reply: 1 like, 27 views, 0 reposts, 0 replies. The 3,000 tokens/s figure is solely the author's claim."],
+      "source_labels": ["ember reports Fireworks DeepSeek investigation of Skydive, December 20, 2026 at 06:16:11 Beijing time", "Same-author reply on failed REA installation and Claude's supervision advice, December 20, 2026 at 06:17:19 Beijing time"]
+    }
+  },
+  {
+    "id": "bboczeng-owned-robot-vacuum-ai-reversing-plan",
+    "title": "自有扫地机器人交给AI：勃勃OC因硬件订阅提出的下一步逆向idea",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "勃勃OC称不满买下智能硬件后仍需订阅，计划让AI研究家中设备，下一项是扫地机器人；型号、模型、方法与结果均未提供，不写成已去云或已完成。",
+    "description": "2026年12月20日05:42:55（北京时间），勃勃OC（@bboczeng）称AI的能力让他打算研究家里所有智能设备，并明确说下一个目标是扫地机器人。动机是硬件已经买回家仍要付订阅费，希望研究自己拥有的设备；这为具体设备类别提供了AI辅助逆向idea，而不是已有本地控制或免费服务成果。\n\n补取原帖确认作者和图片附件存在，但未读取图片，也未展开短链。正文没有机器人品牌型号、固件版本、App、协议、AI模型、REA或具体技术路线，没有说明已经提取固件、重写服务、刷机或完成测试。不能从其感叹推断此前做成了哪个设备，也不能将本合集其他扫地机案例的结果借给本项。\n\n只记录作者下一步计划与订阅动机，不提供规避保护或账户服务的操作。本合集未接触设备、执行代码或核验成果；状态unverified，idea尚未有实施证据。",
+    "sources": [{"label": "勃勃OC提出下一项研究家中扫地机器人，2026-12-20 05:42:55北京时间", "url": "https://x.com/i/status/2134404132777926762"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存87赞、17001浏览、5转发、3回复；传播快照不代表计划已实施。"],
+    "en": {
+      "title": "AI for an owned robot vacuum: bboczeng's next-device reversing idea, motivated by hardware subscriptions",
+      "summary": "bboczeng objects to subscriptions after buying smart hardware and plans AI-assisted investigation of home devices, naming a robot vacuum next. Model, methods and results are absent; local operation or completion is not established.",
+      "description": "At 05:42:55 Beijing time on December 20, 2026, 勃勃OC (@bboczeng) says AI's capabilities make him want to investigate all his smart-home devices, explicitly naming a robot vacuum as the next target. The motivation is paying a subscription after already buying the hardware and wanting to investigate owned devices. This is an AI-assisted reversing idea for a concrete device class, not an achieved local-control or free-service result.\n\nRetrieval confirms authorship and a photo attachment, but the image was not read and the short link was not expanded. The text gives no vacuum brand/model, firmware revision, app, protocol, AI model, REA use or technical route. It does not establish firmware extraction, service rewriting, flashing or completed tests. Enthusiasm is not evidence of a previous successful device project, and results from other vacuum entries in this collection are not borrowed.\n\nOnly the next-step plan and subscription motivation are recorded, without instructions to circumvent protections or account services. No device access, code execution or result verification was performed here. Status is unverified; implementation of the idea is not evidenced.",
+      "metadata": ["Sealed candidate: 87 likes, 17,001 views, 5 reposts, 3 replies. Engagement does not demonstrate implementation."],
+      "source_labels": ["bboczeng names an owned robot vacuum as the next investigation, December 20, 2026 at 05:42:55 Beijing time"]
+    }
+  },
+  {
+    "id": "deepai-cyber-savefile-undocumented-api-reversing-introduction",
+    "title": "DeepAI Cyber：面向游戏存档、无文档API与应用机制的逆向工具介绍",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "related-project",
+    "summary": "推广帖将DeepAI Cyber定位为逆向AI，举游戏存档、无文档API和应用内部行为三类用途；没有具体样本、输出或测试，所谓不拒绝不是正确性与安全性证明。",
+    "description": "2026年12月20日05:31:33（北京时间），一则推广帖介绍DeepAI Cyber，声称这是为逆向打造的AI，并给出三类具体用途：拆解游戏存档、理解没有文档的API，以及解释应用内部如何工作。它指向为研究既有数据格式和程序行为提供AI入口的工具项目，而不是已完成某个游戏、协议或应用的独立案例。\n\n材料没有游戏名、存档样本、接口版本、目标应用、生成输出、工具接入方式、代码或评测。没有证据确认使用REA、本地反编译器或任何指定模型，也不能把名字与其他相似服务混同。帖子宣称AI不会说不、只给答案，属于营销措辞，不证明答案可靠、权限合法或能安全处理不可信目标。\n\n本合集仅根据该帖记录用途与工具定位，未展开短链、访问服务、上传目标、运行分析或独立验证。以related-project收录，不把推广转写为完成成果或能力排名。",
+    "sources": [{"label": "DeepAI Cyber逆向用途推广帖，2026-12-20 05:31:33北京时间", "url": "https://x.com/i/status/2134401274556924332"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存96赞、49635浏览、9转发、17回复；为传播快照，不是产品有效性数据。"],
+    "en": {
+      "title": "DeepAI Cyber: a reversing-tool introduction for game saves, undocumented APIs and app internals",
+      "summary": "A promotion positions DeepAI Cyber as a reversing AI for game saves, undocumented APIs and internal app behavior. No target sample, output or test is supplied; promised non-refusal does not establish accuracy or safety.",
+      "description": "At 05:31:33 Beijing time on December 20, 2026, a promotional post introduces DeepAI Cyber as an AI built for reverse engineering, naming three concrete uses: taking apart a game's save file, understanding an undocumented API and explaining how an app works internally. It describes a tool project offering AI access to investigation of existing data formats and behavior, not an independently completed game, protocol or app case.\n\nThe material provides no game name, save sample, API revision, target app, generated output, tool-integration method, code or evaluation. It does not establish use of REA, a local decompiler or any specified model; similarly named services are not conflated. Claims that the AI never says no and only gives answers are marketing, not evidence of reliable answers, authorized access or safe handling of untrusted targets.\n\nOnly the post's uses and positioning are recorded here. Short links were not expanded, the service accessed, targets uploaded, analysis run or results independently verified. Included as a related project, without converting promotion into completion or a capability ranking.",
+      "metadata": ["Sealed candidate: 96 likes, 49,635 views, 9 reposts, 17 replies. This is an engagement snapshot, not product-effectiveness evidence."],
+      "source_labels": ["DeepAI Cyber reversing-use promotion, December 20, 2026 at 05:31:33 Beijing time"]
+    }
+  },
+  {
+    "id": "google-gnm-prediction-monocular-head-reconstruction-retelling",
+    "title": "GNM Prediction：从单目照片／视频反推可驱动3D头部的项目转述",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "GitHub项目汇总称Google的GNM Prediction可把单目RGB图像／视频拟合为带表情3D头网格，再接OpenXR；属AI视觉重建，不是反编译，许可、精度与发布日仅为转述。",
+    "description": "2026年12月20日07:45:27（北京时间），一则GitHub项目汇总介绍Google的GNM Ecosystem及GNM Prediction。转述称GNM Head是可分别控制身份、表情与头姿的参数化头部模型，包含眼球、牙齿和舌头等结构；12月17日发布的Prediction模块把普通单目RGB照片或视频拟合成带表情3D头部网格，并可用于OpenXR角色驱动。目标是从二维观察重建可编辑／驱动的三维头部表示，不是恢复某人的完整真实解剖结构或逆向Google模型权重。\n\n帖子称支持NumPy、JAX、PyTorch、TensorFlow及Apache 2.0，属于项目转述，未核到对应版本的官方文档、许可文本、代码、数据集或精度评测。没有证据说明使用REA；这里的AI辅助指视觉拟合与重建，不是编程Agent反编译。不能由框架支持列表推断所有功能均跨框架一致、实时运行或已经用于生产。\n\n同帖其他项目分别为DwarfStar推理引擎、技能集合和OpenHaystack；前两者未描述逆向任务，后者虽是协议研究但未说明AI参与，不将它们冒充三个额外AI逆向案例。公开仓库搜索只提供GNM相关生态线索，不作为本项功能复现。本合集只读转述，未取得人脸图像、运行模型或验证身份／表情重建，按unverified保留视觉重建项目。",
+    "sources": [{"label": "GitHub项目汇总中的GNM Head／Prediction介绍，2026-12-20 07:45:27北京时间", "url": "https://x.com/i/status/2134434969586106802"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存0赞、306浏览、0转发、3回复；12月17日发布与许可均为该帖口径，未独立核验。"],
+    "en": {
+      "title": "GNM Prediction: a report of reconstructing drivable 3D heads from monocular photos or video",
+      "summary": "A GitHub-project roundup says Google's GNM Prediction fits monocular RGB images/video into expressive 3D head meshes for OpenXR. This is AI visual reconstruction, not decompilation; licence, accuracy and release date remain secondary claims.",
+      "description": "At 07:45:27 Beijing time on December 20, 2026, a GitHub-project roundup introduces Google's GNM Ecosystem and GNM Prediction. It describes GNM Head as a parametric head model with separately controllable identity, expression and pose, including eyes, teeth and tongue. Prediction, reportedly released December 17, fits ordinary monocular RGB photos or video to expressive 3D head meshes and supports OpenXR avatar driving. The target is reconstructing an editable/drivable three-dimensional head representation from two-dimensional observations, not recovering a person's complete real anatomy or reversing Google's model weights.\n\nThe post names NumPy, JAX, PyTorch and TensorFlow support and Apache 2.0 licensing. These are secondary claims: corresponding official versioned documentation, licence text, code, datasets and accuracy evaluations were not checked. REA is not evidenced. AI assistance here means visual fitting/reconstruction, not agent-driven decompilation. Framework names do not establish identical functionality across frameworks, real-time operation or production use.\n\nThe same post also lists DwarfStar, a skills collection and OpenHaystack. The first two do not describe reversing tasks; the last describes protocol research without AI involvement. They are not converted into three additional AI-reversing entries. Public repository search supplies GNM ecosystem leads only, not reproduction of this project's functions. Only the secondary account was read here. No face imagery obtained, model run or identity/expression reconstruction verified. Included as an unverified visual-reconstruction project.",
+      "metadata": ["Sealed candidate: 0 likes, 306 views, 0 reposts, 3 replies. The December 17 release and licensing are the post's claims, not independently checked."],
+      "source_labels": ["GNM Head/Prediction section of a GitHub-project roundup, December 20, 2026 at 07:45:27 Beijing time"]
+    }
+  },
+  {
     "id": "bookazoid-nokia6600-ai-arm-dsp-gsm-emulation",
     "title": "Nokia 6600全硬件仿真：bookazoid_报告五个月AI研究，接真实GSM基站通话",
     "category": "hardware", "rea": "other-ai", "status": "in-progress",
@@ -407,19 +527,22 @@
   },
   {
     "id": "popaspinka-esp32s3-need-for-speed-bike-navigation-report",
-    "title": "把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏自行车导航转述",
+    "title": "把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏导航与GPS板卡转述",
     "category": "hardware", "rea": "other-ai", "status": "unverified",
-    "summary": "RetroChainer转述PopaSpinka用40美元ESP32-S3圆屏与Claude Opus5.5做自行车导航，仿极品飞车视觉并加随机赛车和红色Roadster模式；不是逆向Garmin或完整游戏移植。",
-    "description": "2026年12月19日19:38:29（北京时间），RetroChainer（@RetroChainer）转述YouTube作者PopaSpinka的自行车电脑演示：用一块约40美元的ESP32-S3圆屏板，以Claude Opus5.5辅助开发导航固件，作者说地图视觉抄自Need for Speed（极品飞车），还加入一键切换游戏式地图、随机行驶的赛车及致意Tesla Roadster的红色地图模式。帖子将它与699.99美元Garmin Edge1050作价格对比，但没有声称反编译Garmin、兼容其地图格式或拥有同等导航、传感器和安全能力。\n\n转述给出影片时间点：0:04展示整块板，0:12切换极品飞车模式，0:18出现随机赛车，0:24为Roadster模式。这是对既有游戏视觉体验的AI辅助硬件重建与改编报告，不是把完整极品飞车移植到ESP32。没有游戏版本、原始素材、映射算法、GPS来源、离线路由、续航、防水或骑行验证数据；固件免费在GitHub的说法未核到对应仓库或许可。Fable5.2只是转述者展望，不是报告中使用的模型。\n\n补取确认署名与视频附件存在，未观看、下载、运行或刷写固件。与已收录PopaSpinka的HaloWatch／Wear OS样例界面是同作者同类板卡但目标不同：本条记录自行车导航及游戏式地图，不借用旧demo的帧率、驱动或联网结果来证明它。状态unverified，REA未提。",
-    "sources": [{"label": "RetroChainer转述PopaSpinka的极品飞车式自行车导航，2026-12-19 19:38:29北京时间", "url": "https://x.com/i/status/2134252023411323225"}],
-    "snapshot_date": "2026-12-19",
-    "metadata": ["候选封存2赞、147浏览、0转发、0回复；板价、竞品价格与影片节点为帖子口径，补取较晚传播数据不冒充窗口热度。"],
+    "summary": "PopaSpinka的Claude Opus5.5自行车导航转述新增Waveshare ESP32-S3、1.75英寸AMOLED GPS版、原装电池和回家标记；极品飞车风格是视觉改编，不是完整游戏移植或商用车表等效验证。",
+    "description": "2026年12月19日19:38:29（北京时间），RetroChainer（@RetroChainer）转述YouTube作者PopaSpinka的自行车电脑演示：用一块约40美元的ESP32-S3圆屏板，以Claude Opus5.5辅助开发导航固件，作者说地图视觉抄自Need for Speed（极品飞车），还加入一键切换游戏式地图、随机行驶的赛车及致意Tesla Roadster的红色地图模式。帖子将它与699.99美元Garmin Edge1050作价格对比，但没有声称反编译Garmin、兼容其地图格式或拥有同等导航、传感器和安全能力。\n\n原转述给出影片时间点：0:04展示整块板，0:12切换极品飞车模式，0:18出现随机赛车，0:24为Roadster模式。这是对既有游戏视觉体验的AI辅助硬件重建与改编报告，不是把完整极品飞车移植到ESP32。Fable5.2只是转述者展望，不是报告中使用的模型。\n\n12月20日04:28:05的新候选再次转述同一PopaSpinka自行车目标与Claude Opus5.5，补称0:08盒子显示Waveshare ESP32-S3、1.75英寸AMOLED的GPS版本，板价39.99美元；0:13地图显示建筑形状，0:24使用原装电池，0:29为打印的车把支架，0:35为离开时仍指向家的小房子标记。这次与449.99美元Wahoo ELEMNT ROAM 3对比，不能与旧帖Garmin价格合并成同款竞品，也不表示二者功能等效。时间点属于各转述的影片口径，未确认是否同一剪辑，不能拼接为本合集观看记录。建筑看起来像Google Maps是转述者的外观比较，不证明地图数据来源或授权。\n\n新帖给了GPS板型与供电方式的线索，但没有游戏版本、原始素材、映射算法、GPS精度、离线路由、续航、防水或骑行验证数据；免费GitHub固件仍未核到对应仓库或许可。旧帖补取确认署名与视频附件存在，新帖仅据封存文字；本合集未观看影片、下载、运行或刷写固件。与已收录PopaSpinka的HaloWatch／Wear OS样例界面是同作者同类板卡但目标不同：本条不借用旧demo帧率、驱动或联网结果。状态仍unverified，REA未提。",
+    "sources": [
+      {"label": "RetroChainer转述PopaSpinka的极品飞车式自行车导航，2026-12-19 19:38:29北京时间", "url": "https://x.com/i/status/2134252023411323225"},
+      {"label": "同一自行车项目的GPS板卡、原装电池、支架与回家标记转述，2026-12-20 04:28:05北京时间", "url": "https://x.com/i/status/2134385302991221129"}
+    ],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["旧候选封存2赞、147浏览、0转发、0回复；12月20日候选745赞、60883浏览、29转发、7回复，两帖独立快照，不相加或替换。板价、竞品价格和影片节点均为帖子口径。"],
     "en": {
-      "title": "A Need for Speed-style map on the handlebars: PopaSpinka's Claude-assisted round-screen bike navigation report",
-      "summary": "RetroChainer relays PopaSpinka's $40 ESP32-S3 bike navigator built with Claude Opus 5.5, imitating Need for Speed visuals with random racers and a red Roadster mode. It is not Garmin reversing or a complete game port.",
-      "description": "At 19:38:29 Beijing time on December 19, 2026, RetroChainer (@RetroChainer) relays YouTube creator PopaSpinka's bike-computer demonstration: a roughly $40 ESP32-S3 round-screen board with navigation firmware developed with Claude Opus 5.5. The creator says the map's visual style was copied from Need for Speed, adding one-button game-style navigation, randomly driving racers and a red map mode honoring the Tesla Roadster. The post compares its price with the $699.99 Garmin Edge 1050, but does not claim Garmin decompilation, map-format compatibility or equivalent navigation, sensor and safety capabilities.\n\nThe account supplies video positions: the whole board at 0:04, switching into Need for Speed mode at 0:12, random racers at 0:18 and Roadster mode at 0:24. This is an account of AI-assisted hardware reconstruction and adaptation of an existing game's visual experience, not a complete Need for Speed port to ESP32. Game edition, original assets, mapping algorithms, GPS source, offline routing, battery life, waterproofing and cycling validation are absent. Claimed free firmware on GitHub was not traced to a repository or licence. Fable 5.2 is the reteller's speculation, not the model reportedly used.\n\nRetrieval confirms attribution and a video attachment; no footage was watched, firmware downloaded, software run or board flashed. The previously collected HaloWatch/Wear OS sample interface comes from the same creator and similar hardware, but has a different target. This entry records bike navigation and game-style maps without borrowing the old demo's frame rate, driver or networking results as evidence. Status is unverified; REA is not mentioned.",
-      "metadata": ["Sealed candidate: 2 likes, 147 views, 0 reposts, 0 replies. Board and competitor prices and video positions are quoted by the post; later engagement is not substituted for window interest."],
-      "source_labels": ["RetroChainer relays PopaSpinka's Need for Speed-style bike navigation, December 19, 2026 at 19:38:29 Beijing time"]
+      "title": "A Need for Speed-style map on the handlebars: PopaSpinka's Claude-assisted round-screen navigation and GPS-board reports",
+      "summary": "A new account of PopaSpinka's Claude Opus 5.5 bike navigator adds a Waveshare ESP32-S3 1.75-inch AMOLED GPS board, stock battery and home marker. Need for Speed styling is a visual adaptation, not a complete game port or commercial bike-computer equivalence test.",
+      "description": "At 19:38:29 Beijing time on December 19, 2026, RetroChainer (@RetroChainer) relays YouTube creator PopaSpinka's bike-computer demonstration: a roughly $40 ESP32-S3 round-screen board with navigation firmware developed with Claude Opus 5.5. The creator says the map's visual style was copied from Need for Speed, adding one-button game-style navigation, randomly driving racers and a red map mode honoring the Tesla Roadster. The post compares its price with the $699.99 Garmin Edge 1050, but does not claim Garmin decompilation, map-format compatibility or equivalent navigation, sensor and safety capabilities.\n\nThe original account supplies video positions: the whole board at 0:04, switching into Need for Speed mode at 0:12, random racers at 0:18 and Roadster mode at 0:24. This is AI-assisted hardware reconstruction and adaptation of an existing game's visual experience, not a complete Need for Speed port to ESP32. Fable 5.2 is the reteller's speculation, not the model reportedly used.\n\nA new candidate at 04:28:05 on December 20 again describes the same PopaSpinka bike target and Claude Opus 5.5. It says the box at 0:08 identifies a Waveshare ESP32-S3 1.75-inch AMOLED GPS version costing $39.99; building shapes appear at 0:13, the stock battery at 0:24, a printed handlebar mount at 0:29 and a little house marking home while moving away at 0:35. This time the comparison is the $449.99 Wahoo ELEMNT ROAM 3, not the Garmin priced in the older post, and neither establishes equivalent features. Video positions belong to each account; whether they describe the same edit was not confirmed, so they are not assembled into footage watched here. Buildings looking like Google Maps is the reteller's visual comparison, not proof of map-data provenance or licensing.\n\nThe new post supplies a GPS-board and power-source lead, but no game edition, original assets, mapping algorithms, GPS accuracy, offline routing, battery life, waterproofing or cycling validation. Claimed free GitHub firmware remains untraced to a repository or licence. Retrieval of the older post confirmed attribution and a video attachment; the new account is based only on sealed text. No footage was watched, firmware downloaded, software run or board flashed. The previously collected HaloWatch/Wear OS sample interface comes from the same creator and similar hardware but has a different target. Its frame rate, driver and networking results are not borrowed. Status remains unverified; REA is not mentioned.",
+      "metadata": ["Older sealed candidate: 2 likes, 147 views, 0 reposts, 0 replies. December 20 candidate: 745 likes, 60,883 views, 29 reposts, 7 replies. These are separate snapshots, not summed or substituted. Board/competitor prices and video positions follow the posts."],
+      "source_labels": ["RetroChainer relays PopaSpinka's Need for Speed-style bike navigation, December 19, 2026 at 19:38:29 Beijing time", "Same bike project: GPS board, stock battery, mount and home-marker account, December 20, 2026 at 04:28:05 Beijing time"]
     }
   },
   {

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [GNM Prediction：从单目照片／视频反推可驱动3D头部的项目转述](../cases/google-gnm-prediction-monocular-head-reconstruction-retelling.md) — GitHub项目汇总称Google的GNM Prediction可把单目RGB图像／视频拟合为带表情3D头网格，再接OpenXR；属AI视觉重建，不是反编译，许可、精度与发布日仅为转述。 **[其他 AI 逆向 · 待验证]**
 - [Rhenium本地逆向基准：Muse Glimmer 1.5四比特、单4090据报解120／125任务](../cases/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium称内置Agent搭配Muse Glimmer 1.5在一张RTX 4090四比特运行，125任务解120，token约Inkling 2 Mini四分之一；未取得任务、评分与日志，不推为真实软件成功率。 **[其他 AI 逆向 · 分析测试]**
 - [参考片拆镜、胶囊运镜、物理破坏：rea-video与Physika串联的idea](../cases/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — 作者建议rea-video先拆参考片，再用137个胶囊运镜模板和Physika接物理效果；是备用工作流，没有目标成片或端到端实测，准确率和加速数字仍为转述。 **[其他 AI 逆向 · 待验证]**
 - [《醒春》视频反推提示：作者称先让AI复刻，再逐句人工校对优化](../cases/xingchun-reference-video-ai-prompt-reconstruction.md) — 作者回应《醒春》提示词分享请求，称按原视频让AI一比一重建后逐句校对优化；未取得提示正文、参考片、模型或成片对照，不能确认像素或时间一致。 **[其他 AI 逆向 · 待验证]**
