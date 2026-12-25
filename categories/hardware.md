@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [旧iPhone 5s的AI启动研究：armando贴出DeepSeek答案，设备来源与结果未核](../cases/deepseek-ios1258-activation-boot-secondary-claim.md) — armando贴出DeepSeek对iOS12.5.8启动和激活检查修改的答案，称能进入并保持主界面；上文称二手锁定iPhone5s且怀疑可能被盗，不能据此认定合法解锁或真实验收。 **[其他 AI 逆向 · 待验证]**
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](../cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
 - [ESP32-S3当DECT无绳电话基站：转述称Claude与Codex辅助，一套真机测试](../cases/esp32s3-ai-dect-cordless-base-station.md) — 两帖介绍用ESP32-S3的Wi-Fi射频实现DECT基站，归因Claude Code与Codex在人指导下编写；仅M5Stamp S3与Gigaset A415一套据报测试，未获射频型号认证。 **[其他 AI 逆向 · 进行中]**
 - [ESP32维修旧Nokia：Dan称与Codex制作备份刷写工具，七款手机真机测试](../cases/dan-codex-esp32-nokia-service-tool.md) — Dan为现代硬件维修旧Nokia制作ESP32-D0WD工具，明确归因Codex，报告3310等七型号真机测试；备份、刷写校验、EEPROM与救砖功能尚未在此复验。 **[其他 AI 逆向 · 进行中]**

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](../cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**
 - [概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D](../cases/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。 **[其他 AI 逆向 · 待验证]**
 - [GNM Prediction：从单目照片／视频反推可驱动3D头部的项目转述](../cases/google-gnm-prediction-monocular-head-reconstruction-retelling.md) — GitHub项目汇总称Google的GNM Prediction可把单目RGB图像／视频拟合为带表情3D头网格，再接OpenXR；属AI视觉重建，不是反编译，许可、精度与发布日仅为转述。 **[其他 AI 逆向 · 待验证]**
 - [Rhenium本地逆向基准：Muse Glimmer 1.5四比特、单4090据报解120／125任务](../cases/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium称内置Agent搭配Muse Glimmer 1.5在一张RTX 4090四比特运行，125任务解120，token约Inkling 2 Mini四分之一；未取得任务、评分与日志，不推为真实软件成功率。 **[其他 AI 逆向 · 分析测试]**
