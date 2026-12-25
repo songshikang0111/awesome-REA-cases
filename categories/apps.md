@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [用谜题拖住逆向Agent：Emmanuel的架构防御idea](../cases/ai-agent-puzzle-distraction-architecture-defense-idea.md) — Emmanuel提出用游戏和谜题让AI逆向Agent花预算追逐无关内容；没有实现、对照实验或有效性数据。 **[其他 AI 逆向 · 待验证]**
+- [拆解金尘马视频后重做动效：七天可爱多称Codex从几何初稿转向模板与素材](../cases/codex-jinchenma-video-motion-template-reconstruction.md) — 作者让Codex分析金尘马视频前一分钟，初稿失败后对照参考与样片，改用模板资产、10选3画面与真人3D环绕；质量为自述，未逐帧核验。 **[其他 AI 逆向 · 待验证]**
 - [Chatterfly像Typeless？Linc以试用体验作Agent逆向归因，开发方法未核实](../cases/chatterfly-typeless-agent-reimplementation-user-allegation.md) — Linc称用过腾讯Chatterfly，认为布局、UI和功能像Typeless，并归因Agent一比一逆向；这是外部用户判断，不是开发者确认或源码证据。 **[未确认使用 REA · 待验证]**
 - [NOCA的Agent手册与源码一致吗？zhangsheng报告静态审计与盲测设计](../cases/noca-agent-context-source-contract-audit-report.md) — zhangsheng称审计NVIDIA/NOCA的c0b61d3，核对Agent文档与69条执行路由，手册漏45条；9副本3×3盲测和安全发现均未提供原始记录，不作独立验证或成功利用。 **[未确认使用 REA · 分析测试]**
 - [15秒自有App录屏接REA：Archive提出按时间戳追UI到代码的idea](../cases/astra-rea-fifteen-second-recording-code-mapping-idea.md) — Archive建议将15秒功能录屏与应用路径交给Astra／Codex配REA，按UI事件定位函数；没有具名应用、追踪输出或正确性验收，视频本身不能证明实际执行函数。 **[REA · 待验证]**
@@ -98,7 +100,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](../cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](../cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](../cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；Gemini用户曾报告中断，新转述称DeepSeek4.1flash基本点击失败。v0.2.0有Windows／Linux预览包，但不是原版能力或稳定性证明，本地程序仍可发屏到云模型。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；曾宣传完整克隆的Skyron后承认未读出Skydive核心、测评问题很多。保留Gemini中断与DeepSeek点击失败报告，v0.2.0平台预览不证明原版能力或稳定性，本地程序仍可向云模型发屏。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**
@@ -1512,7 +1514,7 @@
 - [Slack 音乐 / Claude 会议：跨应用功能组合的 idea](../cases/slack-music-claude-zoom-idea.md) — 提出把 YouTube Music 放进 Slack、把 Zoom 放进 Claude，而非只拼接游戏。 **[未确认使用 REA · 待验证]**
 - [fowlbrowser：让 Claude 等 Agent 使用现有 Chrome 登录态](../cases/fowlbrowser-agent-bridge.md) — 浏览器扩展为不同 Agent 提供前台与后台标签页操作。 **[未确认使用 REA · 待验证]**
 - [OpenSetter：重建评论转私信流程，并接入 AI 销售助手](../cases/opensetter-manychat-rebuild.md) — 作者称研究 Manychat，公开 Instagram 私信自动化与 AI 回复项目。 **[未确认使用 REA · 相关项目]**
-- [zee-rp：让 AI 直接读写 Axure 原型文件](../cases/zee-rp-axure-format.md) — 逆向 .rp 格式，以 CLI/MCP 编辑原生交互原型。 **[REA · 待验证]**
+- [zee-rp：让 AI 直接读写 Axure 原型文件](../cases/zee-rp-axure-format.md) — REA辅助逆向.rp格式，以CLI/MCP编辑原生原型；LilZee报告改用MIT-NC，固定许可实为MIT + No Claude，不是一般非商用，旧至v0.4.9仍MIT为提交说明。 **[REA · 待验证]**
 - [CapCut：用 REA + Claude Code 做自己的视频编辑器](../cases/capcut-rea-editor.md) — 研究剪辑工具，重建字幕、转场、动画与文字功能。 **[REA · 进行中]**
 - [ClearSpace：研究 CleanMyMac，做原生 Mac 清理工具](../cases/clearspace-cleanmymac.md) — Codex + REA 研究清理工具，报告缓存与文件管理功能。 **[REA · 待验证]**
 - [停更记账软件：AI 分析卡在加密层](../cases/discontinued-accounting-encryption.md) — 从旧程序研究记账需求，但未突破加密内容。 **[未确认使用 REA · 进行中]**

@@ -1,8 +1,10 @@
 # Freefall: Walid studies Skydive with itself, then builds a voice-and-screen alternative with Astra and Fable
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-17
+Record date: 2026-12-20
 Stage: In progress
+
+At 21:35:44 Beijing time on December 20, 2026, Skyron (@Skyr0n15cn) replies that the reversing concerns architecture rather than Skydive's entire core, says a new trial found many problems, and identifies connecting Claude or DeepSeek as useful. Supplementary reading of the thread confirms this follows Skyron's December 19 post at 21:17:09 promoting Freefall as a complete clone. That earlier post is attribution/correction background, not a new candidate in this window. The qualification comes from the same commentator, not an admission by Walid or a performance conclusion here. No trial video was watched and no task script, revision, model parameters or error logs were obtained. The loose phrase about many flaws does not establish security vulnerabilities.
 
 At 13:26:34 and 15:46:09 Beijing time on December 15, 2026, yishan (@tspy) and Fu Sheng (@FuSheng_0306) relay Freefall. Earlier retrieval identifies Walid's (@WalidBou07) original at 08:39:22: he says he studied Skydive with itself and had an alternative thirty minutes later, crediting Astra6.3 and Fable5.2. The original predates that window and serves identification. REA appears only in commentary, not confirmed author use.
 
@@ -26,6 +28,7 @@ Release notes describe Guide pointing without clicking, on-device push-to-talk t
 
 A new candidate at 18:04:48 on December 17 relays a V2EX user's report that even basic page clicking failed with DeepSeek4.1flash, with that user guessing the click location could not be found. The retelling also says the user had not tried original Skydive and could not compare it directly. Comments about specialized models, full-duplex costs and server-side importance are speculation. The V2EX original, screenshots, logs, model settings and Freefall revision were not obtained. No root cause is established, nor does this failure generalize to every model or mode. It is retained as weaker, second-hand negative usage evidence, separately from the earlier Gemini report, not independent reproduction.
 
+Sealed December 20 at 21:35 candidate: 0 likes, 24 views, 0 reposts, 0 replies. This is a commentator's qualification, not a developer test or reproduction here.
 December 16 at 20:20 candidate: 1 like, 481 views, 0 reposts, 2 replies. 21:34 candidate: 9 likes, 399 views, 0 reposts, 4 replies. Only asset metadata was read; download counts do not validate features.
 Candidate snapshots: 1 like/154 views and 4 likes/677 views. Later December 15 original retrieval: 4,718 likes, 491,265 views, 387 reposts, 301 replies; this neither replaces candidate snapshots nor verifies features.
 December 16 at 14:45 candidate: 0 likes, 19 views, 0 reposts, 0 replies. Open-Skydive is a license-confirmed Freefall derivative, not an additional reversing case.
@@ -34,6 +37,8 @@ Sealed December 17 at 18:04 candidate: 1 like, 111 views, 0 reposts, 1 reply. De
 
 ## Sources
 
+- [Skyron qualifies the complete-Freefall-clone claim, December 20, 2026 at 21:35:44 Beijing time](https://x.com/i/status/2134643916930683206)
+- [Supplementary earlier Skyron promotion, December 19, 2026 at 21:17:09 Beijing time, before the window, thread context only](https://x.com/i/status/2134276854798590448)
 - [v0.2.0 Windows MSI and guide introduction, December 16, 2026 at 20:20:18 Beijing time](https://x.com/i/status/2133175381415035223)
 - [Windows/Linux preview retelling, December 16, 2026 at 21:34:04 Beijing time](https://x.com/i/status/2133193949246558405)
 - [Supplementary official v0.2.0 release notes/assets, published December 16, 2026 at 06:21:41 Beijing time, before the window](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0)

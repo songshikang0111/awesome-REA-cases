@@ -2,11 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](../cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称参考已逆向的安克飞书录音豆协议，让AI将自家的AI Passport接入BeanMic；没有协议、代码或录音链路测试，motion版空鼠仍是计划。 **[其他 AI 逆向 · 进行中]**
 - [旧iPhone 5s的AI启动研究：armando贴出DeepSeek答案，设备来源与结果未核](../cases/deepseek-ios1258-activation-boot-secondary-claim.md) — armando贴出DeepSeek对iOS12.5.8启动和激活检查修改的答案，称能进入并保持主界面；上文称二手锁定iPhone5s且怀疑可能被盗，不能据此认定合法解锁或真实验收。 **[其他 AI 逆向 · 待验证]**
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](../cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
 - [ESP32-S3当DECT无绳电话基站：转述称Claude与Codex辅助，一套真机测试](../cases/esp32s3-ai-dect-cordless-base-station.md) — 两帖介绍用ESP32-S3的Wi-Fi射频实现DECT基站，归因Claude Code与Codex在人指导下编写；仅M5Stamp S3与Gigaset A415一套据报测试，未获射频型号认证。 **[其他 AI 逆向 · 进行中]**
 - [ESP32维修旧Nokia：Dan称与Codex制作备份刷写工具，七款手机真机测试](../cases/dan-codex-esp32-nokia-service-tool.md) — Dan为现代硬件维修旧Nokia制作ESP32-D0WD工具，明确归因Codex，报告3310等七型号真机测试；备份、刷写校验、EEPROM与救砖功能尚未在此复验。 **[其他 AI 逆向 · 进行中]**
-- [机顶盒魔改固件先交AI审计：蓝点网由SSH后门事件提出的防御idea](../cases/landiantech-modified-settop-firmware-ai-audit-idea.md) — 蓝点网转述网友下载的机顶盒修改固件暗藏SSH后门，建议刷写非官方固件前让AI审计；这是防御提案，不是AI已经发现后门或完成审计的报告。 **[其他 AI 逆向 · 待验证]**
+- [机顶盒魔改固件AI审计：蓝点网防御idea与S905L3S后门排查转述](../cases/landiantech-modified-settop-firmware-ai-audit-idea.md) — 蓝点网先建议AI预审修改固件；yangye后转述S905L3S固件经AI排查发现伪装音频服务的SSH后门。后者无样本、模型或审计日志，不能当独立复现。 **[其他 AI 逆向 · 待验证]**
 - [Xbox飞行摇杆改固件受阻：Adam称Gemini委派Astra后双双终止](../cases/adam-xbox-flightstick-custom-firmware-ai-blocked.md) — Adam称正在为Xbox飞行摇杆请求自定义固件，Gemini Neon委派Astra后遭阻止、子Agent退出，Gemini也不继续；无型号、修改项、代码或设备结果。 **[其他 AI 逆向 · 进行中]**
 - [Ultimea Nova S50回音壁改固件：Arda称声音更好，标签指向Gemini Neon](../cases/techgen1us-ultimea-nova-s50-gemini-firmware-mod.md) — Arda Şen称为自己的Ultimea Nova S50制作修改固件，主观听感更好，并使用AI、Gemini、Neon标签；未给分析方法、修改项或客观音频对照。 **[其他 AI 逆向 · 待验证]**
 - [BRZ010酒精检测仪接Agent：Clayton Miller给Claude的固件互锁idea](../cases/claymill-brz010-claude-agent-bac-interlock-idea.md) — Clayton Miller提出让Claude分析BRZ010酒精检测仪固件，为Agent指令加入BAC不高于0.08的互锁；未给固件、实现或测试，数值不是安全建议。 **[其他 AI 逆向 · 待验证]**
