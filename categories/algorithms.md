@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Creader：从书中人物心智与因果叙事反向构建数字人大脑的自述](../cases/creader-narrative-character-mind-digital-brain.md) — timtimtim称Creader从保护人类写作转向人物心智提取与数字人大脑，曾以此参加西岸艺术周；未提供模型、作品工程或评测，不等于恢复真实意识。 **[其他 AI 逆向 · 进行中]**
 - [Secret Level战锤片段：Astra从44秒战斗视频重建自由视角3D的转述](../cases/astra63-warhammer-secret-level-free-camera-reconstruction.md) — Not In Your Feed转述GPT-6.3 Astra从Secret Level战斗镜头重建Blender场景；同时指出薄片投影失败和烟尘遮挡限制，未取得工程或观看对照。 **[其他 AI 逆向 · 待验证]**
 - [从Suno成品回到Logic：justinblau称Skydive与Codex提取可编辑管弦乐](../cases/justinblau-suno-skydive-codex-logic-editable-orchestra.md) — justinblau称先把自己视频的音频清理后交Suno6.1生成，再用Skydive/Codex分轨与提MIDI转为Logic可编辑管弦乐；未提供工程或转写准确率。 **[其他 AI 逆向 · 待验证]**
 - [先拆自己的高低播放视频：rea-video对照20条与留存曲线的idea](../cases/rea-video-twenty-own-videos-retention-comparison-idea.md) — Aly12138建议从自己视频选高低播放各10条，用rea-video拆开场、产品出现与切镜节奏，再与后台留存比较；未执行或证明流量因果。 **[其他 AI 逆向 · 待验证]**

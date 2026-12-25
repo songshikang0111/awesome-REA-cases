@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](../cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
 - [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](../cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](../cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
 - [LG不修的BMS固件：用户向Claude Code提出的维护请求](../cases/lg-bms-firmware-claude-code-repair-request.md) — 用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。 **[其他 AI 逆向 · 待验证]**
@@ -185,7 +186,7 @@
 - [从Gerber和BOM还原原理图：未具名AI电路重建工具的转述](../cases/ai-gerber-bom-to-schematic-secondary-report.md) — 候选介绍把PCB制造Gerber与物料清单转成原理图的AI工具，担心快速打样厂可推知设计；未给工具名、样板或准确率。 **[其他 AI 逆向 · 待验证]**
 - [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](../cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
 - [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](../cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
-- [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](../cases/pixel-soc-llm-whitebox-firmware-idea.md) — MHF在Pixel SoC固件源码讨论中提议LLM白盒实现；GrapheneOS说没有签名密钥且必须保留verified boot，需专门硬件，尚非可刷固件。 **[其他 AI 逆向 · 待验证]**
+- [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](../cases/pixel-soc-llm-whitebox-firmware-idea.md) — Pixel固件重建的两阶段idea：MHF提白盒实现，Luke Dashjr另建议LLM生成洁净室文档；既有签名、verified boot与专用硬件门槛仍在，未见文档或可刷固件。 **[其他 AI 逆向 · 待验证]**
 - [LG OLED的HDMI指纹：Suprik称Claude读流量，断网后周期报告消失](../cases/lg-oled-claude-hotspot-acr-traffic-report.md) — Suprik称记录LG OLED 24小时网络流量交Claude只读分析，发现ACR周期上报，关设置并断网后消失；指纹数量、内容及固件重开开关均未给原始证据。 **[其他 AI 逆向 · 待验证]**
 - [让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现](../cases/toto-claude-firmware-flush-sound-idea.md) — TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。 **[其他 AI 逆向 · 待验证]**
 - [GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑](../cases/gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea.md) — Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。 **[其他 AI 逆向 · 待验证]**
@@ -895,7 +896,7 @@
 - [Cricut 刻字机：用 AI 研究导入尺寸失真的修复 idea](../cases/cricut-ai-import-scaling-fix-idea.md) — Pipe42uk建议AI逆向解决刻字机UI问题；父帖明确Cricut导入会乱缩放、需每次添加尺寸基准，尚无修复。 **[其他 AI 逆向 · 待验证]**
 - [Roku OS 电视：REA 映射网络路由，再发送控制请求的自述](../cases/roku-tv-rea-network-route-control.md) — greco_dev称Roku电视控制已可用，同时明确这不是真正反编译：定位局域网IP，用REA映射路由后发请求。 **[REA · 待验证]**
 - [自有扫地机器人：让 Claude Code 检查远程窥视证据的调查提示词](../cases/robot-vacuum-claude-privacy-audit-prompt.md) — tezzarc给出从照片识别型号、核对摄像头权限与账户分享、查异常访问的具体流程；不是发现机器人被入侵的报告。 **[其他 AI 逆向 · 待验证]**
-- [M-VAVE FM-1：AI 固件玩法与价格变化的读者转述](../cases/mvave-fm1-ai-firmware-reader-report.md) — FM-1社区AI固件新转述点名TB-303、Synth1、八轨USB录音和无障碍语音；保留旧工具链与开放报告，未核固件清单、厂商时间线或音频效果。 **[其他 AI 逆向 · 待验证]**
+- [M-VAVE FM-1：AI 固件玩法与价格变化的读者转述](../cases/mvave-fm1-ai-firmware-reader-report.md) — FM-1社区固件报告保留TB-303、Synth1、八轨USB和语音玩法；BLENDER SUSHI另建议Gemini先规划FM1固件、以storyboard细化设计，尚无新固件或对照，旧开放与效果主张仍未核。 **[其他 AI 逆向 · 待验证]**
 - [webOS 电视侧载 APK：平台表述仍待核实的 REA 改造自述](../cases/webos-rea-apk-sideload-claim.md) — Devcop101称用REA给webOS侧载APK并移除预装软件；APK与平台组合可疑，没有型号或日志佐证。 **[REA · 待验证]**
 - [MagicSwipe：Opus 研究 Magic Mouse，让 iPad 通用控制支持手势](../cases/magic-mouse-ipad-opus-virtual-hid.md) — saikumar公开MagicSwipe，以私有触摸接口和Karabiner虚拟HID把双指手势转成iPad快捷键；仅项目报告实机测试。 **[其他 AI 逆向 · 进行中]**
 - [Fuji 相机：逆向 App 后让 Claude 上传胶片模拟设置](../cases/fuji-claude-film-settings-upload.md) — max称研究Fuji应用后自动选择并上传胶片设置、筛选拍摄照片，另称已开源；仓库与实机结果尚未核实。 **[其他 AI 逆向 · 待验证]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [iPhone分辨率重启后丢失：ResSet27串中的AI研究设置持久化idea](../cases/resset27-ai-resolution-reboot-persistence-idea.md) — Lovislexus建议让AI研究ResSet27相关分辨率设置，回应读者每次重启要重调的问题；补串确认具体工具背景，未实施逆向或给永久修复。 **[其他 AI 逆向 · 待验证]**
+- [假Element合作邀约：LIZI称AI只读取证识别DLL侧加载木马包](../cases/lizi-fake-element-dll-sideload-ai-forensics-report.md) — LIZI报告收到冒称ThreeFold合作的下载邀约，未安装而只读分析样本，判断为假Element木马；同串明确AI报告，但无报告、哈希或导入链证据，未独立归因。 **[其他 AI 逆向 · 待验证]**
 - [HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍](../cases/hexstrike-ai-mcp-binary-reversing-tool-platform.md) — 候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
 - [参考网站的过滤条件怎么生效：REA观察、VS Code调试与LangChain接搜索的idea](../cases/rea-reference-site-search-filter-behavior-idea.md) — goodtek_xyz建议REA研究参考网站筛选行为，VS Code追自家代码，再用LangChain把搜索接给Agent；没有指定网站或可复现过滤测试。 **[REA · 待验证]**
 - [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](../cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
@@ -11,7 +13,7 @@
 - [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](../cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](../cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
 - [DeepSeek批量下载尝试被封：Mint的两篇日卡逆向叙述，价格仍有差异](../cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — Mint称自己软件的日卡用户用DeepSeek写批量下载脚本后被封；新帖增加音色与接口调查说法，但前帖9.9、新帖39.9未获解释，不能认定同一用户或已成功逆向。 **[其他 AI 逆向 · 待验证]**
-- [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](../cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
+- [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](../cases/erkam-rustify-desktop-rust-anything-ui.md) — Rust Anything的Rustify桌面入口以真实输入输出约束AI迁移；新介绍点名v0.3.0、Assess评估、两次反馈重试与JSON按值比较，等价仅覆盖录过的用例，未独立测试。 **[其他 AI 逆向 · 待验证]**
 - [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](../cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
 - [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](../cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**
 - [APK到Windows包：汇总帖转述Muse无需Unity重建的个案](../cases/muse-unnamed-apk-windows-rebuild-retelling.md) — 优惠汇总转述把APK交给Muse并要求逆向，得到据称体验相同的Windows包；未给应用名、代码或行为测试，不视为完整源码恢复。 **[其他 AI 逆向 · 待验证]**
@@ -31,7 +33,7 @@
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](../cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](../cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](../cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
-- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](../cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust单文件和MCP重建Skydive式桌面体验；v0.3.0转述新增Dexter指针模型与本地确认闸门主张。平台、性能及安全覆盖未核，本地执行不等于不外发。 **[其他 AI 逆向 · 相关项目]**
+- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](../cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust/MCP重建Skydive式桌面体验；v0.4.0介绍补充体积区间、物理交权计时和Wayland拒签条件，未审源码或实测，不把本地确认宣称当安全认证。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](../cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
 - [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](../cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
 - [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](../cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4112 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4116 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（750）
-- [硬件与设备互通](categories/hardware.md)（1033）
-- [应用与客户端](categories/apps.md)（1624）
-- [算法与功能重建](categories/algorithms.md)（705）
+- [硬件与设备互通](categories/hardware.md)（1034）
+- [应用与客户端](categories/apps.md)（1626）
+- [算法与功能重建](categories/algorithms.md)（706）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -779,6 +779,7 @@
 
 ### 硬件与设备互通
 
+- [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
 - [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**
 - [LG不修的BMS固件：用户向Claude Code提出的维护请求](cases/lg-bms-firmware-claude-code-repair-request.md) — 用户问Claude Code为何不能帮修自己BMS的固件，并称LG不修；具体设备、故障、分析行为和拒绝原因都未说明，仅保留未解决请求。 **[其他 AI 逆向 · 待验证]**
@@ -962,7 +963,7 @@
 - [从Gerber和BOM还原原理图：未具名AI电路重建工具的转述](cases/ai-gerber-bom-to-schematic-secondary-report.md) — 候选介绍把PCB制造Gerber与物料清单转成原理图的AI工具，担心快速打样厂可推知设计；未给工具名、样板或准确率。 **[其他 AI 逆向 · 待验证]**
 - [Hestan Cue炉具重新联网：James Vreeken称Claude写Web应用连接炉子和锅](cases/hestan-cue-claude-bluelight-webapp-rebuild.md) — James Vreeken称Hestan Cue已无可用应用，于是让Claude借bluelight逆向并写Web应用，连接炉具与锅；未给代码、协议或温控测试。 **[其他 AI 逆向 · 待验证]**
 - [Soundcore Q30不再只靠手机：Vlad Tarko称Agent试出设置，Fedora脚本控制模式](cases/soundcore-q30-agent-fedora-headphone-controls.md) — Vlad Tarko称Agent试错找出Q30控制触发；公开工具用RFCOMM切普通、降噪与通透模式，并等待设备确认，测试限自报Fedora与固件05.24。 **[其他 AI 逆向 · 待验证]**
-- [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](cases/pixel-soc-llm-whitebox-firmware-idea.md) — MHF在Pixel SoC固件源码讨论中提议LLM白盒实现；GrapheneOS说没有签名密钥且必须保留verified boot，需专门硬件，尚非可刷固件。 **[其他 AI 逆向 · 待验证]**
+- [Pixel固件白盒重建idea：MHF提议用LLM，GrapheneOS指出签名与硬件门槛](cases/pixel-soc-llm-whitebox-firmware-idea.md) — Pixel固件重建的两阶段idea：MHF提白盒实现，Luke Dashjr另建议LLM生成洁净室文档；既有签名、verified boot与专用硬件门槛仍在，未见文档或可刷固件。 **[其他 AI 逆向 · 待验证]**
 - [LG OLED的HDMI指纹：Suprik称Claude读流量，断网后周期报告消失](cases/lg-oled-claude-hotspot-acr-traffic-report.md) — Suprik称记录LG OLED 24小时网络流量交Claude只读分析，发现ACR周期上报，关设置并断网后消失；指纹数量、内容及固件重开开关均未给原始证据。 **[其他 AI 逆向 · 待验证]**
 - [让Toto马桶播音效：TA开玩笑请Claude改固件，尚无实现](cases/toto-claude-firmware-flush-sound-idea.md) — TA在Toto与同名乐队的笑话串中，提出记录排便并按表现播放Jim Cramer节目音效，再让Claude改Toto固件；只是具体改造idea，没有设备型号、分析或成果。 **[其他 AI 逆向 · 待验证]**
 - [GW1NSR-LV4C显示重建idea：Kenta IDA猜CM3处理SPI，让Claude写HDMI逻辑](cases/gw1nsr-lv4c-claude-spi-hdmi-display-rebuild-idea.md) — Kenta IDA从GW1NSR-LV4C的PSRAM和Cortex-M3推测显示架构，提出SPI命令到帧缓冲、FPGA逻辑输出HDMI，并说Claude可写；没有分析代码或真机结果。 **[其他 AI 逆向 · 待验证]**
@@ -1672,7 +1673,7 @@
 - [Cricut 刻字机：用 AI 研究导入尺寸失真的修复 idea](cases/cricut-ai-import-scaling-fix-idea.md) — Pipe42uk建议AI逆向解决刻字机UI问题；父帖明确Cricut导入会乱缩放、需每次添加尺寸基准，尚无修复。 **[其他 AI 逆向 · 待验证]**
 - [Roku OS 电视：REA 映射网络路由，再发送控制请求的自述](cases/roku-tv-rea-network-route-control.md) — greco_dev称Roku电视控制已可用，同时明确这不是真正反编译：定位局域网IP，用REA映射路由后发请求。 **[REA · 待验证]**
 - [自有扫地机器人：让 Claude Code 检查远程窥视证据的调查提示词](cases/robot-vacuum-claude-privacy-audit-prompt.md) — tezzarc给出从照片识别型号、核对摄像头权限与账户分享、查异常访问的具体流程；不是发现机器人被入侵的报告。 **[其他 AI 逆向 · 待验证]**
-- [M-VAVE FM-1：AI 固件玩法与价格变化的读者转述](cases/mvave-fm1-ai-firmware-reader-report.md) — FM-1社区AI固件新转述点名TB-303、Synth1、八轨USB录音和无障碍语音；保留旧工具链与开放报告，未核固件清单、厂商时间线或音频效果。 **[其他 AI 逆向 · 待验证]**
+- [M-VAVE FM-1：AI 固件玩法与价格变化的读者转述](cases/mvave-fm1-ai-firmware-reader-report.md) — FM-1社区固件报告保留TB-303、Synth1、八轨USB和语音玩法；BLENDER SUSHI另建议Gemini先规划FM1固件、以storyboard细化设计，尚无新固件或对照，旧开放与效果主张仍未核。 **[其他 AI 逆向 · 待验证]**
 - [webOS 电视侧载 APK：平台表述仍待核实的 REA 改造自述](cases/webos-rea-apk-sideload-claim.md) — Devcop101称用REA给webOS侧载APK并移除预装软件；APK与平台组合可疑，没有型号或日志佐证。 **[REA · 待验证]**
 - [MagicSwipe：Opus 研究 Magic Mouse，让 iPad 通用控制支持手势](cases/magic-mouse-ipad-opus-virtual-hid.md) — saikumar公开MagicSwipe，以私有触摸接口和Karabiner虚拟HID把双指手势转成iPad快捷键；仅项目报告实机测试。 **[其他 AI 逆向 · 进行中]**
 - [Fuji 相机：逆向 App 后让 Claude 上传胶片模拟设置](cases/fuji-claude-film-settings-upload.md) — max称研究Fuji应用后自动选择并上传胶片设置、筛选拍摄照片，另称已开源；仓库与实机结果尚未核实。 **[其他 AI 逆向 · 待验证]**
@@ -1815,6 +1816,8 @@
 
 ### 应用与客户端
 
+- [iPhone分辨率重启后丢失：ResSet27串中的AI研究设置持久化idea](cases/resset27-ai-resolution-reboot-persistence-idea.md) — Lovislexus建议让AI研究ResSet27相关分辨率设置，回应读者每次重启要重调的问题；补串确认具体工具背景，未实施逆向或给永久修复。 **[其他 AI 逆向 · 待验证]**
+- [假Element合作邀约：LIZI称AI只读取证识别DLL侧加载木马包](cases/lizi-fake-element-dll-sideload-ai-forensics-report.md) — LIZI报告收到冒称ThreeFold合作的下载邀约，未安装而只读分析样本，判断为假Element木马；同串明确AI报告，但无报告、哈希或导入链证据，未独立归因。 **[其他 AI 逆向 · 待验证]**
 - [HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍](cases/hexstrike-ai-mcp-binary-reversing-tool-platform.md) — 候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
 - [参考网站的过滤条件怎么生效：REA观察、VS Code调试与LangChain接搜索的idea](cases/rea-reference-site-search-filter-behavior-idea.md) — goodtek_xyz建议REA研究参考网站筛选行为，VS Code追自家代码，再用LangChain把搜索接给Agent；没有指定网站或可复现过滤测试。 **[REA · 待验证]**
 - [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
@@ -1824,7 +1827,7 @@
 - [noground：作者称逆向Skydive，做兼容Claude的Mac与Linux控屏程序](cases/noground-skydive-claude-mac-linux-rebuild.md) — 团队自述逆向OpenAI实时视觉控屏程序Skydive，重做开源noground并兼容Claude；尚未核仓库、许可或两平台实现。 **[未确认使用 REA · 待验证]**
 - [T3MP3ST：复用编程Agent做授权安全研究，二进制逆向仍实验性](cases/t3mp3st-agent-redteam-experimental-binary-reversing.md) — 介绍帖称elder-plinius/T3MP3ST复用Claude Code、Codex等并提供CLI与作战室；二进制逆向明确仍实验性，90.1% Web基准不证明逆向能力。 **[其他 AI 逆向 · 相关项目]**
 - [DeepSeek批量下载尝试被封：Mint的两篇日卡逆向叙述，价格仍有差异](cases/deepseek-unnamed-daypass-app-reversing-blocked-report.md) — Mint称自己软件的日卡用户用DeepSeek写批量下载脚本后被封；新帖增加音色与接口调查说法，但前帖9.9、新帖39.9未获解释，不能认定同一用户或已成功逆向。 **[其他 AI 逆向 · 待验证]**
-- [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](cases/erkam-rustify-desktop-rust-anything-ui.md) — 作者项目巡礼将Rustify介绍为Rust Anything的Apple Silicon桌面版，让Agent迁移函数、CLI或HTTP服务并检查结果；不同于SebastianElvis同名工具，未核安装与测试。 **[其他 AI 逆向 · 待验证]**
+- [Erkam的Rustify桌面版：从Git仓库迁移Rust，再以相同输入比结果](cases/erkam-rustify-desktop-rust-anything-ui.md) — Rust Anything的Rustify桌面入口以真实输入输出约束AI迁移；新介绍点名v0.3.0、Assess评估、两次反馈重试与JSON按值比较，等价仅覆盖录过的用例，未独立测试。 **[其他 AI 逆向 · 待验证]**
 - [把Claude Code记忆带到AGY：用REA研究二进制再生成hooks的建议](cases/claude-code-memory-rea-agy-hooks-idea.md) — 回复者建议让Agent用REA skill深入研究Claude Code二进制的记忆实现，再为AGY harness生成同类hooks；没有代码、版本或迁移验证。 **[REA · 待验证]**
 - [聪明钱资料库与交易策略：作者称用AI逆向拷贝的未核自述](cases/ai-smart-money-database-trading-strategy-copy-report.md) — 作者称聪明钱资料库地址和交易策略已被自己逆向拷贝，并归因会用AI；没有目标名、方法、数据来源或结果验证。 **[其他 AI 逆向 · 待验证]**
 - [APK到Windows包：汇总帖转述Muse无需Unity重建的个案](cases/muse-unnamed-apk-windows-rebuild-retelling.md) — 优惠汇总转述把APK交给Muse并要求逆向，得到据称体验相同的Windows包；未给应用名、代码或行为测试，不视为完整源码恢复。 **[其他 AI 逆向 · 待验证]**
@@ -1844,7 +1847,7 @@
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
-- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust单文件和MCP重建Skydive式桌面体验；v0.3.0转述新增Dexter指针模型与本地确认闸门主张。平台、性能及安全覆盖未核，本地执行不等于不外发。 **[其他 AI 逆向 · 相关项目]**
+- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust/MCP重建Skydive式桌面体验；v0.4.0介绍补充体积区间、物理交权计时和Wayland拒签条件，未审源码或实测，不把本地确认宣称当安全认证。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
 - [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
 - [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
@@ -3442,6 +3445,7 @@
 
 ### 算法与功能重建
 
+- [Creader：从书中人物心智与因果叙事反向构建数字人大脑的自述](cases/creader-narrative-character-mind-digital-brain.md) — timtimtim称Creader从保护人类写作转向人物心智提取与数字人大脑，曾以此参加西岸艺术周；未提供模型、作品工程或评测，不等于恢复真实意识。 **[其他 AI 逆向 · 进行中]**
 - [Secret Level战锤片段：Astra从44秒战斗视频重建自由视角3D的转述](cases/astra63-warhammer-secret-level-free-camera-reconstruction.md) — Not In Your Feed转述GPT-6.3 Astra从Secret Level战斗镜头重建Blender场景；同时指出薄片投影失败和烟尘遮挡限制，未取得工程或观看对照。 **[其他 AI 逆向 · 待验证]**
 - [从Suno成品回到Logic：justinblau称Skydive与Codex提取可编辑管弦乐](cases/justinblau-suno-skydive-codex-logic-editable-orchestra.md) — justinblau称先把自己视频的音频清理后交Suno6.1生成，再用Skydive/Codex分轨与提MIDI转为Logic可编辑管弦乐；未提供工程或转写准确率。 **[其他 AI 逆向 · 待验证]**
 - [先拆自己的高低播放视频：rea-video对照20条与留存曲线的idea](cases/rea-video-twenty-own-videos-retention-comparison-idea.md) — Aly12138建议从自己视频选高低播放各10条，用rea-video拆开场、产品出现与切镜节奏，再与后台留存比较；未执行或证明流量因果。 **[其他 AI 逆向 · 待验证]**
