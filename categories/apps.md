@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [本地Agent视频五步链：AI猴哥将参考拆解接到生成、3D与后期](../cases/local-agent-video-reference-eighteen-tools-five-stage-idea.md) — AI猴哥把18个项目整理为五步制作链，首步用rea-video、popost或hypit拆解并重建参考片；是工具编排idea，没有完整跑通或成片对照证据。 **[其他 AI 逆向 · 待验证]**
+- [T3-OS对照Omarchy：Matt Van Horn称早期访问后用REA研究定位](../cases/mvanhorn-t3os-omarchy-rea-comparison.md) — Matt Van Horn称拿到T3-OS早期访问后用REA与Omarchy比较，结论是Agent优先与开发者优先；只有定位判断，没有架构证据、分析日志或系统基准。 **[REA · 待验证]**
+- [东方霓裳30秒视频：Manna发布提示词复刻说法，内容与成片未取得](../cases/manna-dongfang-nishang-thirty-second-prompt-reconstruction.md) — Manna称提供东方霓裳视频的30秒完整提示词复刻；有具名参考目标，但短链中的提示词、生成模型与成片对照未取得，不能认定重建成功。 **[其他 AI 逆向 · 待验证]**
+- [拆解ChatGPT Marketing插件：Kunhai称Agent整理11工作流为8图](../cases/kunhai-chatgpt-marketing-eleven-workflow-agent-analysis.md) — Kunhai称让coding agent拆解ChatGPT Marketing插件11个工作流，整理为8图，涵盖品牌盲测、销售调研与审稿；未取得详情或运行证据，不写成插件复刻。 **[其他 AI 逆向 · 待验证]**
+- [无源码PLCore改上游地址：HackG提出用AI修改二进制的idea](../cases/hackg-plcore-ai-upstream-address-patch-idea.md) — HackG回复PLCore仍只有编译后二进制的讨论，建议AI直接改上游地址；仅为具体二进制改造idea，没有格式、端点、补丁或连通测试。 **[其他 AI 逆向 · 待验证]**
+- [IDA配未发布DeepSeek系AI：vx-underground报告屏幕共享试用，准确性仅为主观判断](../cases/vxunderground-unreleased-deepseek-ida-malware-analysis-trial.md) — vx-underground称屏幕共享演示AI配IDA，并试用朋友网络安全创业项目的DeepSeek系模型，认为回答正确但不如ChatGPT／Claude快；样本、版本和验证记录未公开。 **[其他 AI 逆向 · 分析测试]**
 - [ember研究Skydive：Fireworks的DeepSeek实战自述，REA安装未成功](../cases/ember-fireworks-deepseek-skydive-reversing-attempt.md) — ember称正在用Fireworks提供的DeepSeek研究Skydive，随后说REA安装失败、模型直接动手；3000 token/s缺测量条件，未给兼容实现或逆向成果。 **[其他 AI 逆向 · 进行中]**
 - [DeepAI Cyber：面向游戏存档、无文档API与应用机制的逆向工具介绍](../cases/deepai-cyber-savefile-undocumented-api-reversing-introduction.md) — 推广帖将DeepAI Cyber定位为逆向AI，举游戏存档、无文档API和应用内部行为三类用途；没有具体样本、输出或测试，所谓不拒绝不是正确性与安全性证明。 **[其他 AI 逆向 · 相关项目]**
 - [2000美元外挂的去混淆：作者称正在看Agent逆向，未给分析成果](../cases/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — 回复morluto的作者说正看Agent逆向并去混淆一款2000美元外挂；未命名软件、模型、授权或发现，不证明REA使用或去混淆成功。 **[未确认使用 REA · 进行中]**

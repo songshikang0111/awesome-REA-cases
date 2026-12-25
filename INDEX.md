@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4148 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4158 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
 - [游戏与游戏保存](categories/games.md)（755）
-- [硬件与设备互通](categories/hardware.md)（1044）
-- [应用与客户端](categories/apps.md)（1638）
-- [算法与功能重建](categories/algorithms.md)（711）
+- [硬件与设备互通](categories/hardware.md)（1047）
+- [应用与客户端](categories/apps.md)（1644）
+- [算法与功能重建](categories/algorithms.md)（712）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -784,6 +784,9 @@
 
 ### 硬件与设备互通
 
+- [开始修改ZMK键盘固件：σ++称全部交给Claude](cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
+- [Ultimea Nova S50回音壁改固件：Arda称声音更好，标签指向Gemini Neon](cases/techgen1us-ultimea-nova-s50-gemini-firmware-mod.md) — Arda Şen称为自己的Ultimea Nova S50制作修改固件，主观听感更好，并使用AI、Gemini、Neon标签；未给分析方法、修改项或客观音频对照。 **[其他 AI 逆向 · 待验证]**
+- [BRZ010酒精检测仪接Agent：Clayton Miller给Claude的固件互锁idea](cases/claymill-brz010-claude-agent-bac-interlock-idea.md) — Clayton Miller提出让Claude分析BRZ010酒精检测仪固件，为Agent指令加入BAC不高于0.08的互锁；未给固件、实现或测试，数值不是安全建议。 **[其他 AI 逆向 · 待验证]**
 - [送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止](cases/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。 **[其他 AI 逆向 · 待验证]**
 - [自有扫地机器人交给AI：勃勃OC因硬件订阅提出的下一步逆向idea](cases/bboczeng-owned-robot-vacuum-ai-reversing-plan.md) — 勃勃OC称不满买下智能硬件后仍需订阅，计划让AI研究家中设备，下一项是扫地机器人；型号、模型、方法与结果均未提供，不写成已去云或已完成。 **[其他 AI 逆向 · 待验证]**
 - [Nokia 6600全硬件仿真：bookazoid_报告五个月AI研究，接真实GSM基站通话](cases/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md) — bookazoid_称以AI辅助研究五个月，仿真Nokia 6600的ARM、Symbian、基带DSP与I/Q链路，可经真实GSM基站通话收短信；旧串补充C55与Sail，也承认未实现指令的可能，未独立复现。 **[其他 AI 逆向 · 进行中]**
@@ -1831,6 +1834,12 @@
 
 ### 应用与客户端
 
+- [本地Agent视频五步链：AI猴哥将参考拆解接到生成、3D与后期](cases/local-agent-video-reference-eighteen-tools-five-stage-idea.md) — AI猴哥把18个项目整理为五步制作链，首步用rea-video、popost或hypit拆解并重建参考片；是工具编排idea，没有完整跑通或成片对照证据。 **[其他 AI 逆向 · 待验证]**
+- [T3-OS对照Omarchy：Matt Van Horn称早期访问后用REA研究定位](cases/mvanhorn-t3os-omarchy-rea-comparison.md) — Matt Van Horn称拿到T3-OS早期访问后用REA与Omarchy比较，结论是Agent优先与开发者优先；只有定位判断，没有架构证据、分析日志或系统基准。 **[REA · 待验证]**
+- [东方霓裳30秒视频：Manna发布提示词复刻说法，内容与成片未取得](cases/manna-dongfang-nishang-thirty-second-prompt-reconstruction.md) — Manna称提供东方霓裳视频的30秒完整提示词复刻；有具名参考目标，但短链中的提示词、生成模型与成片对照未取得，不能认定重建成功。 **[其他 AI 逆向 · 待验证]**
+- [拆解ChatGPT Marketing插件：Kunhai称Agent整理11工作流为8图](cases/kunhai-chatgpt-marketing-eleven-workflow-agent-analysis.md) — Kunhai称让coding agent拆解ChatGPT Marketing插件11个工作流，整理为8图，涵盖品牌盲测、销售调研与审稿；未取得详情或运行证据，不写成插件复刻。 **[其他 AI 逆向 · 待验证]**
+- [无源码PLCore改上游地址：HackG提出用AI修改二进制的idea](cases/hackg-plcore-ai-upstream-address-patch-idea.md) — HackG回复PLCore仍只有编译后二进制的讨论，建议AI直接改上游地址；仅为具体二进制改造idea，没有格式、端点、补丁或连通测试。 **[其他 AI 逆向 · 待验证]**
+- [IDA配未发布DeepSeek系AI：vx-underground报告屏幕共享试用，准确性仅为主观判断](cases/vxunderground-unreleased-deepseek-ida-malware-analysis-trial.md) — vx-underground称屏幕共享演示AI配IDA，并试用朋友网络安全创业项目的DeepSeek系模型，认为回答正确但不如ChatGPT／Claude快；样本、版本和验证记录未公开。 **[其他 AI 逆向 · 分析测试]**
 - [ember研究Skydive：Fireworks的DeepSeek实战自述，REA安装未成功](cases/ember-fireworks-deepseek-skydive-reversing-attempt.md) — ember称正在用Fireworks提供的DeepSeek研究Skydive，随后说REA安装失败、模型直接动手；3000 token/s缺测量条件，未给兼容实现或逆向成果。 **[其他 AI 逆向 · 进行中]**
 - [DeepAI Cyber：面向游戏存档、无文档API与应用机制的逆向工具介绍](cases/deepai-cyber-savefile-undocumented-api-reversing-introduction.md) — 推广帖将DeepAI Cyber定位为逆向AI，举游戏存档、无文档API和应用内部行为三类用途；没有具体样本、输出或测试，所谓不拒绝不是正确性与安全性证明。 **[其他 AI 逆向 · 相关项目]**
 - [2000美元外挂的去混淆：作者称正在看Agent逆向，未给分析成果](cases/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — 回复morluto的作者说正看Agent逆向并去混淆一款2000美元外挂；未命名软件、模型、授权或发现，不证明REA使用或去混淆成功。 **[未确认使用 REA · 进行中]**
@@ -3472,6 +3481,7 @@
 
 ### 算法与功能重建
 
+- [概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D](cases/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。 **[其他 AI 逆向 · 待验证]**
 - [GNM Prediction：从单目照片／视频反推可驱动3D头部的项目转述](cases/google-gnm-prediction-monocular-head-reconstruction-retelling.md) — GitHub项目汇总称Google的GNM Prediction可把单目RGB图像／视频拟合为带表情3D头网格，再接OpenXR；属AI视觉重建，不是反编译，许可、精度与发布日仅为转述。 **[其他 AI 逆向 · 待验证]**
 - [Rhenium本地逆向基准：Muse Glimmer 1.5四比特、单4090据报解120／125任务](cases/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium称内置Agent搭配Muse Glimmer 1.5在一张RTX 4090四比特运行，125任务解120，token约Inkling 2 Mini四分之一；未取得任务、评分与日志，不推为真实软件成功率。 **[其他 AI 逆向 · 分析测试]**
 - [参考片拆镜、胶囊运镜、物理破坏：rea-video与Physika串联的idea](cases/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — 作者建议rea-video先拆参考片，再用137个胶囊运镜模板和Physika接物理效果；是备用工作流，没有目标成片或端到端实测，准确率和加速数字仍为转述。 **[其他 AI 逆向 · 待验证]**

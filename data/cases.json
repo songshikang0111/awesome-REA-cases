@@ -1,5 +1,204 @@
 [
   {
+    "id": "ron-m159-zmk-claude-firmware-mod-start",
+    "title": "开始修改ZMK键盘固件：σ++称全部交给Claude",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "in-progress",
+    "summary": "σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。",
+    "description": "2026年12月20日08:47:40（北京时间），σ++（@ron_m159）说自己终于开始修改ZMK Firmware，而且全部交给Claude。ZMK是键盘固件；本条关注让AI参与现有固件的改造，不是从零设计一把键盘，也不据此称作者已逆向闭源二进制。\n\n正文没有键盘型号、原固件版本、具体想改的功能、提示词、补丁、编译输出或设备测试。作者说已经开始，故按进行中记录；不能把全部交给Claude理解为无人监督完成，更不能推断按键、蓝牙或续航已获改善。\n\n补取原帖确认署名和相同文字；没有读取或运行固件、安装依赖、连接设备或刷写。Claude版本与REA使用未说明，成果仍限于作者的起步自述。",
+    "sources": [{"label": "σ++开始ZMK固件MOD的自述，2026-12-20 08:47:40北京时间", "url": "https://x.com/i/status/2134450629057868056"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存0赞、24浏览、0转发、0回复；没有可核验的功能或设备结果。"],
+    "en": {
+      "title": "Starting a ZMK keyboard-firmware mod: σ++ says Claude is doing the work",
+      "summary": "σ++ says they have started a ZMK Firmware mod and left it all to Claude. This establishes an early modification effort, not a keyboard model, feature change, source artifact or successful flash.",
+      "description": "At 08:47:40 Beijing time on December 20, 2026, σ++ (@ron_m159) says they have finally started modifying ZMK Firmware and are leaving all of it to Claude. ZMK is keyboard firmware. This entry concerns AI-assisted modification of existing firmware, not designing a keyboard from scratch or an established decompilation of a closed binary.\n\nThe post supplies no keyboard model, firmware revision, intended feature, prompt, patch, compiler output or device test. The author says work has started, so the status is in progress. Leaving the work to Claude does not establish unsupervised completion, improved keys, Bluetooth or battery life.\n\nRetrieval confirms the author and the same text. No firmware was inspected or executed, dependencies installed, device connected or firmware flashed here. Neither a Claude revision nor REA use is specified. The evidence remains the author's report of starting the work.",
+      "metadata": ["Sealed candidate: 0 likes, 24 views, 0 reposts, 0 replies. No verifiable feature or device result is supplied."],
+      "source_labels": ["σ++ reports starting a ZMK firmware mod, December 20, 2026 at 08:47:40 Beijing time"]
+    }
+  },
+  {
+    "id": "techgen1us-ultimea-nova-s50-gemini-firmware-mod",
+    "title": "Ultimea Nova S50回音壁改固件：Arda称声音更好，标签指向Gemini Neon",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Arda Şen称为自己的Ultimea Nova S50制作修改固件，主观听感更好，并使用AI、Gemini、Neon标签；未给分析方法、修改项或客观音频对照。",
+    "description": "2026年12月20日08:48:00（北京时间），Arda Şen（@techgen1us）称给自己的Ultimea Nova S50回音壁制作了修改固件，现在声音明显更好，并提供下载短链。目标是改造已有回音壁的声音行为，而非从零制作音响。\n\nAI关联来自帖子末尾的ai、gemini、neon标签；正文没有说明Gemini如何参与、具体版本、是否提取或反编译原固件、改了哪些参数或逻辑。把rea标为other-ai仅表示该标签归因，不等于证实模型完成了全部改造。声音更好是作者主观听感，没有频响、失真、响度匹配盲测、原版对照或第三方测试，不能写成客观音质提升。\n\n补取原帖确认作者、相同文字与照片附件存在；未读照片，下载短链未展开，未取得、安装或运行固件，未测设备。缺少兼容机型与版本边界，也没有刷写安全记录；本合集仅收待验证的固件改造报告，不推荐读者直接刷写。",
+    "sources": [{"label": "Arda Şen的Nova S50修改固件与听感自述，2026-12-20 08:48:00北京时间", "url": "https://x.com/i/status/2134450710968156192"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存0赞、116浏览、0转发、0回复；AI关联为标签，听感和固件效果均未经独立核验。"],
+    "en": {
+      "title": "Ultimea Nova S50 firmware mod: Arda reports better sound and tags Gemini Neon",
+      "summary": "Arda Şen says modified firmware for his Ultimea Nova S50 sounds better, tagging AI, Gemini and Neon. No analysis method, changes or objective audio comparison is supplied.",
+      "description": "At 08:48:00 Beijing time on December 20, 2026, Arda Şen (@techgen1us) says he created modified firmware for his Ultimea Nova S50 soundbar, that it now sounds definitely better, and provides a download short link. The target is the sound behavior of existing hardware, not an audio system built from scratch.\n\nThe AI association comes from the ai, gemini and neon hashtags. The body does not explain Gemini's role or revision, whether original firmware was extracted or decompiled, or which parameters or logic changed. The other-ai label records that attribution, not verified model completion of the modification. Better sound is the author's subjective impression. There are no frequency-response or distortion measurements, loudness-matched blind tests, stock-firmware comparisons or third-party tests, so objective audio improvement is not established.\n\nRetrieval confirms the author, the same text and a photo attachment. The image was not inspected, the download link was not expanded, and no firmware was obtained, installed or executed or device tested. Compatibility and firmware-revision limits and flashing-safety records are absent. This is an unverified modification report, not a recommendation to flash the firmware.",
+      "metadata": ["Sealed candidate: 0 likes, 116 views, 0 reposts, 0 replies. AI attribution is via hashtags; listening impressions and firmware effects are not independently verified."],
+      "source_labels": ["Arda Şen reports modified Nova S50 firmware and listening impressions, December 20, 2026 at 08:48:00 Beijing time"]
+    }
+  },
+  {
+    "id": "local-agent-video-reference-eighteen-tools-five-stage-idea",
+    "title": "本地Agent视频五步链：AI猴哥将参考拆解接到生成、3D与后期",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "AI猴哥把18个项目整理为五步制作链，首步用rea-video、popost或hypit拆解并重建参考片；是工具编排idea，没有完整跑通或成片对照证据。",
+    "description": "2026年12月20日08:56:53（北京时间），AI猴哥（@0xAloneMonkey）称浏览本地AI Agent视频开源方案后，将18个项目按制作顺序整理成五步。逆向相关的入口是参考复刻：用rea-video、popost或hypit拆解参考片的拍摄与剪辑，或把链接转为复刻工程。它提出的是一条参考驱动的视频重建管线，不是新发明18个项目。\n\n随后按用途接画面生成Wan2.2、HyperFrames、Manim、rhubarb-lip-sync；3D合成blender-mcp、three.js、ComfyUI；后期FFmpeg、MoviePy、LosslessCut、WhisperX；配音配乐Fish Speech、Chatterbox、ACE-Step-1.5、AudioCraft。作者建议普通显卡或产品演示、科普用途可先用HyperFrames／Manim、FFmpeg、WhisperX和Fish Speech的较小组合，较重的视频生成再考虑Wan2.2和ComfyUI。这里列的是作者的分工建议，不证明所有工具可直接互通或产物达到参考片质量。\n\n补取原帖确认作者与完整文字，没有取得评论中的完整清单、安装命令或实际工程，没有参考视频、模型配置、运行日志、成片或时间成本。只作为工具编排idea收录，不把建议写成作者已经全链路运行；rea-video不是二进制分析工具REA，REA使用未获说明。未安装或运行任何工具，也未生成或重建视频、音频。",
+    "sources": [{"label": "AI猴哥的18项目五步本地视频工具链建议，2026-12-20 08:56:53北京时间", "url": "https://x.com/i/status/2134452946435752016"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存4赞、154浏览、0转发、3回复；18项目与五步为作者的整理口径，不是兼容性或成片测试数。"],
+    "en": {
+      "title": "A five-stage local-agent video pipeline: AI Monkey links reference analysis, generation, 3D and post-production",
+      "summary": "AI Monkey organizes 18 projects into five stages, starting with rea-video, popost or hypit for reference analysis and reconstruction. This is a pipeline idea without end-to-end execution or output-comparison evidence.",
+      "description": "At 08:56:53 Beijing time on December 20, 2026, AI Monkey (AI猴哥, @0xAloneMonkey) says a survey of local AI-agent video projects led to an 18-project, five-stage production chain. Its reverse-analysis entry point is reference recreation: rea-video, popost or hypit analyze how a reference was filmed and edited, or turn a link into a recreation project. This is a reference-driven reconstruction pipeline, not 18 newly invented projects.\n\nThe subsequent groups are image/video generation with Wan2.2, HyperFrames, Manim and rhubarb-lip-sync; 3D compositing with blender-mcp, three.js and ComfyUI; post-production with FFmpeg, MoviePy, LosslessCut and WhisperX; and speech/music with Fish Speech, Chatterbox, ACE-Step-1.5 and AudioCraft. For modest GPUs, product demos or explainers, the author suggests starting with HyperFrames/Manim, FFmpeg, WhisperX and Fish Speech, adding Wan2.2 and ComfyUI for heavier video generation. These are proposed responsibilities, not evidence of direct interoperability or reference-quality output.\n\nRetrieval confirms authorship and the full text. The promised comment-level list, installation commands and actual project were not obtained. No reference clip, model configuration, run log, finished video or time/cost record is supplied. Included as a tooling-composition idea, not a completed end-to-end run. rea-video is not the REA binary-analysis tool, whose use is unspecified. No tools were installed or executed, and no video or audio was generated or reconstructed here.",
+      "metadata": ["Sealed candidate: 4 likes, 154 views, 0 reposts, 3 replies. Eighteen projects and five stages describe the author's grouping, not compatibility or finished-output tests."],
+      "source_labels": ["AI Monkey's proposed 18-project, five-stage local video toolchain, December 20, 2026 at 08:56:53 Beijing time"]
+    }
+  },
+  {
+    "id": "mvanhorn-t3os-omarchy-rea-comparison",
+    "title": "T3-OS对照Omarchy：Matt Van Horn称早期访问后用REA研究定位",
+    "category": "apps",
+    "rea": "REA",
+    "status": "unverified",
+    "summary": "Matt Van Horn称拿到T3-OS早期访问后用REA与Omarchy比较，结论是Agent优先与开发者优先；只有定位判断，没有架构证据、分析日志或系统基准。",
+    "description": "2026年12月20日09:33:22（北京时间），Matt Van Horn（@mvanhorn）称拿到T3-OS早期访问，便用REA与Omarchy作比较。两者在帖子语境中是Linux计算环境方案；作者概括T3-OS体现Theo心目中适合AI Agent的电脑，Omarchy体现DHH心目中适合开发者的电脑。这里的REA归因来自作者明确说REA it，不由其热度推断。\n\n补读同串Theo于09:38:02的回应：他认为T3-OS是Agent依据其使用经验与评测导向的系统，并说它不与Omarchy竞争、可以配合使用。这是项目作者对设计目标的补充，不是独立验证两系统定位的实验；不能把Matt的概括写成唯一正确的二分，也不能由此推断已恢复T3-OS源码或特定内部架构。\n\n未见REA命令、分析输出、所用Agent或模型、系统版本、比较项目、测试条件或性能数据。补取作者串只用于确认署名、原话与项目方回应；串中的较晚回复没有作为本窗口新候选，也未用来刷新原帖传播快照。未获得早期系统镜像、访问机器、安装或运行REA和系统。按待验证的REA比较报告收录，不作为发行版选择或安全结论。",
+    "sources": [
+      {"label": "Matt Van Horn称用REA比较T3-OS与Omarchy，2026-12-20 09:33:22北京时间", "url": "https://x.com/i/status/2134462127616471344"},
+      {"label": "补充项目方回应：Theo谈Agent导向与非竞争关系，2026-12-20 09:38:02北京时间", "url": "https://x.com/theo/status/2134463304408162584"}
+    ],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存1304赞、140799浏览、21转发、62回复；仅表示传播规模，不证明REA分析深度或系统优劣。"],
+    "en": {
+      "title": "T3-OS versus Omarchy: Matt Van Horn reports using REA after early access",
+      "summary": "Matt Van Horn says he used REA to compare early-access T3-OS with Omarchy, describing agent-first versus developer-first priorities. No architectural evidence, analysis logs or system benchmarks are supplied.",
+      "description": "At 09:33:22 Beijing time on December 20, 2026, Matt Van Horn (@mvanhorn) says he received early access to T3-OS and used REA to compare it with Omarchy. In the conversation these are Linux computing-environment approaches. He summarizes T3-OS as Theo's ideal computer for an AI agent and Omarchy as DHH's ideal computer for a developer. REA attribution comes from his explicit wording, not the post's popularity.\n\nSupplementary thread reading includes Theo's 09:38:02 reply: he describes an agent- and evaluation-directed system based on his usage experience, and says T3-OS is not a competitor to Omarchy and works well alongside it. This is the project's explanation of design intent, not an independent experiment establishing either system's positioning. Matt's framing is not a uniquely correct dichotomy, recovered T3-OS source or evidence of a particular internal architecture.\n\nThere are no REA commands, analysis outputs, agent/model identity, system revisions, comparison criteria, test conditions or performance data. The retrieved thread confirms attribution, wording and the project response. Later replies were not treated as new in-window candidates or used to refresh the original circulation snapshot. No early-access image or machine was obtained, and neither REA nor either system was installed or executed here. Included as an unverified REA comparison report, not a distribution recommendation or security finding.",
+      "metadata": ["Sealed candidate: 1,304 likes, 140,799 views, 21 reposts, 62 replies. Circulation does not establish analysis depth or system superiority."],
+      "source_labels": ["Matt Van Horn reports comparing T3-OS and Omarchy with REA, December 20, 2026 at 09:33:22 Beijing time", "Supplementary project reply: Theo on agent priorities and noncompetition, December 20, 2026 at 09:38:02 Beijing time"]
+    }
+  },
+  {
+    "id": "claymill-brz010-claude-agent-bac-interlock-idea",
+    "title": "BRZ010酒精检测仪接Agent：Clayton Miller给Claude的固件互锁idea",
+    "category": "hardware",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Clayton Miller提出让Claude分析BRZ010酒精检测仪固件，为Agent指令加入BAC不高于0.08的互锁；未给固件、实现或测试，数值不是安全建议。",
+    "description": "2026年12月20日10:14:11（北京时间），Clayton Miller（@claymill）以给Claude下指令的方式，提出分析BRZ010呼气酒精检测仪固件，在自己的Agent harness加入互锁：只有其BAC不高于0.08才可发出Agent指令。具体目标是让现成测量设备成为Agent操作前置条件，不是已开发的医疗或酒驾检测方案。\n\n帖子是回复语境中的具体idea，可能带玩笑口吻；没有固件样本、接口资料、提取或反编译过程、互锁代码、设备校准、单位说明、身份绑定或测试。不能确认已拥有或连接该型号、Claude接受了任务或互锁生效，也不能推断可防止绕过。0.08保留作者原值，未自行补单位，不作为认知能力、驾驶、设备操作或Agent使用的安全界限。\n\n补取原帖确认署名与回复关系；未取得固件或执行任何设备操作，没有提供实现指导。REA与Claude版本未说明，按待验证的固件分析／互锁提案收录。",
+    "sources": [{"label": "Clayton Miller提出BRZ010固件与Agent BAC互锁idea，2026-12-20 10:14:11北京时间", "url": "https://x.com/i/status/2134472401769418946"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存2赞、37浏览、0转发、0回复；BAC 0.08为原帖未注明单位的提案值，不是安全阈值建议。"],
+    "en": {
+      "title": "A BRZ010 breathalyzer interlock for an agent: Clayton Miller's Claude firmware idea",
+      "summary": "Clayton Miller proposes having Claude analyze BRZ010 breathalyzer firmware and allow agent instructions only at BAC no higher than 0.08. No firmware, implementation or test is supplied; the number is not safety advice.",
+      "description": "At 10:14:11 Beijing time on December 20, 2026, Clayton Miller (@claymill) writes a request to Claude to analyze firmware for a BRZ010 breathalyzer and add an interlock to his agent harness: agent instructions should be allowed only when his BAC is at most 0.08. The concrete idea is to make an existing measurement device a prerequisite for agent operation, not an established medical or impaired-driving detection system.\n\nThis is a specific idea in a reply, possibly humorous. It includes no firmware sample, interface documentation, extraction/decompilation process, interlock code, calibration, unit definition, identity binding or tests. Device ownership/connection, Claude accepting the task, a working interlock and bypass resistance are not established. The author's 0.08 is preserved without inventing units. It is not a safe limit for cognition, driving, equipment operation or agent use.\n\nRetrieval confirms attribution and the reply relationship. No firmware was obtained or device operated, and no implementation instructions are provided here. REA use and the Claude revision are unspecified. Included as an unverified firmware-analysis/interlock proposal.",
+      "metadata": ["Sealed candidate: 2 likes, 37 views, 0 reposts, 0 replies. BAC 0.08 is the post's proposed value without specified units, not a recommended safety threshold."],
+      "source_labels": ["Clayton Miller proposes BRZ010 firmware analysis and a BAC interlock for an agent, December 20, 2026 at 10:14:11 Beijing time"]
+    }
+  },
+  {
+    "id": "manna-dongfang-nishang-thirty-second-prompt-reconstruction",
+    "title": "东方霓裳30秒视频：Manna发布提示词复刻说法，内容与成片未取得",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Manna称提供东方霓裳视频的30秒完整提示词复刻；有具名参考目标，但短链中的提示词、生成模型与成片对照未取得，不能认定重建成功。",
+    "description": "2026年12月20日10:50:47（北京时间），Manna（@MannaAGI）发布东方霓裳视频提示词，称是30秒完整提示词复刻，并附短链。按具名参考视频的提示词重建报告收录，而不是一般生成视频推荐。30秒是作者描述的目标长度，不是生成耗时。\n\n正文没有原始视频、逐镜拆解、提示词全文、模型名称、生成次数、产物或对照。短链内文章未取得，因此不能描述服装、人物、镜头、音乐或技术路线，不能确认已经生成30秒视频、复刻质量或原作权利。补取原帖只确认作者和相同短文，不能用传播量代替作品验证。\n\nREA使用未说明；other-ai标记提示词式视觉重建语境，不推断具体模型。未生成或重建视频、音乐，未访问参考资产，保持待验证报告。",
+    "sources": [{"label": "Manna发布东方霓裳30秒提示词复刻介绍，2026-12-20 10:50:47北京时间", "url": "https://x.com/i/status/2134481610988990646"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存116赞、17018浏览、21转发、9回复；补取浏览数已变化，仍保留原封存快照，不作为复刻效果证据。"],
+    "en": {
+      "title": "Dongfang Nishang: Manna advertises prompts for a 30-second video recreation; prompts and output were not obtained",
+      "summary": "Manna advertises a complete 30-second prompt recreation of Dongfang Nishang. The reference is named, but linked prompts, model and output comparisons were not obtained; successful reconstruction is not established.",
+      "description": "At 10:50:47 Beijing time on December 20, 2026, Manna (@MannaAGI) advertises prompts for the Dongfang Nishang (东方霓裳) video, describing a complete 30-second prompt recreation and linking a short URL. Included as a prompt-reconstruction report for a named reference video, not a generic video-generation recommendation. Thirty seconds describes the target length, not generation time.\n\nThe body provides no original clip, shot analysis, complete prompts, model, attempt count, output or comparison. The linked article was not obtained. Clothing, people, shots, music and the technical route cannot be described, nor can a completed 30-second generation, recreation quality or original-work permissions be confirmed. Retrieval verifies only the author and the same short text. Circulation is not output validation.\n\nREA use is unspecified. The other-ai label records the prompt-based visual-reconstruction context without inferring a particular model. No video or music was generated or reconstructed, and no reference assets were accessed. Status remains unverified.",
+      "metadata": ["Sealed candidate: 116 likes, 17,018 views, 21 reposts, 9 replies. Views had changed on retrieval; the sealed snapshot is retained and is not recreation-quality evidence."],
+      "source_labels": ["Manna advertises a 30-second prompt recreation of Dongfang Nishang, December 20, 2026 at 10:50:47 Beijing time"]
+    }
+  },
+  {
+    "id": "kunhai-chatgpt-marketing-eleven-workflow-agent-analysis",
+    "title": "拆解ChatGPT Marketing插件：Kunhai称Agent整理11工作流为8图",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "Kunhai称让coding agent拆解ChatGPT Marketing插件11个工作流，整理为8图，涵盖品牌盲测、销售调研与审稿；未取得详情或运行证据，不写成插件复刻。",
+    "description": "2026年12月20日10:59:21（北京时间），Kunhai（@kunhai_lin）称当天让coding agent拆解ChatGPT Marketing插件的11个工作流，并整理成8张图。正文举例包括遮住Logo的品牌盲测、销售输赢单调研、信息屋简报、满屏产品Demo和去AI味审稿。目标是理解已有营销插件如何组织具体任务，而非自行开发一套新营销工具。\n\n作者报告的可描述结果是工作流拆解与图解整理；未说明读取的是公开技能文件、源码、运行界面还是其他材料，也未提供Agent／模型名称、命令、完整11项清单、8张图正文、调用轨迹或功能测试。本合集未取得短链内详情，不能由拆了一下推断二进制反编译、私有接口发现、源码恢复或已复刻插件。\n\n补取原帖确认作者和文字。没有执行目标或Agent，没有安装插件、查看客户营销数据或重建功能。REA未提，按待验证的Agent辅助工作流分析报告保留，11和8均为作者口径。",
+    "sources": [{"label": "Kunhai报告ChatGPT Marketing插件11工作流与8图拆解，2026-12-20 10:59:21北京时间", "url": "https://x.com/i/status/2134483767092027532"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存5赞、1107浏览、0转发、10回复；11工作流与8图未逐项核对。"],
+    "en": {
+      "title": "Analyzing ChatGPT Marketing: Kunhai says an agent organized 11 workflows into eight graphics",
+      "summary": "Kunhai reports using a coding agent to analyze 11 ChatGPT Marketing workflows and summarize them in eight graphics, including blind brand tests, sales research and editing. Details and execution evidence were not obtained; this is not a recreated plugin.",
+      "description": "At 10:59:21 Beijing time on December 20, 2026, Kunhai (@kunhai_lin) says a coding agent analyzed 11 workflows in the ChatGPT Marketing plugin that day and organized them into eight graphics. Examples named in the body include logo-hidden blind brand tests, sales win/loss research, messaging-house briefs, full-screen product demos and editing away AI-like prose. The target is the task organization of an existing marketing plugin, not a new marketing tool built from scratch.\n\nThe reported result is workflow analysis and explanatory graphics. The author does not identify whether the agent read public skill files, source, a running interface or other material. Agent/model identity, commands, a complete 11-item list, the eight graphics' contents, call traces and feature tests are absent. The linked details were not obtained here. An informal claim of taking it apart does not establish binary decompilation, private-interface discovery, source recovery or plugin recreation.\n\nRetrieval confirms authorship and wording. Neither the target nor an agent was executed, no plugin was installed, and no customer marketing data was accessed or functionality rebuilt. REA is unmentioned. Included as an unverified agent-assisted workflow-analysis report; both 11 and eight are the author's counts.",
+      "metadata": ["Sealed candidate: 5 likes, 1,107 views, 0 reposts, 10 replies. The 11 workflows and eight graphics were not checked individually."],
+      "source_labels": ["Kunhai reports analyzing 11 ChatGPT Marketing workflows into eight graphics, December 20, 2026 at 10:59:21 Beijing time"]
+    }
+  },
+  {
+    "id": "hackg-plcore-ai-upstream-address-patch-idea",
+    "title": "无源码PLCore改上游地址：HackG提出用AI修改二进制的idea",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "HackG回复PLCore仍只有编译后二进制的讨论，建议AI直接改上游地址；仅为具体二进制改造idea，没有格式、端点、补丁或连通测试。",
+    "description": "2026年12月20日11:10:57（北京时间），HackG（@HackGHT）回复@daoubtc，认为二进制只要用AI修改上游地址即可。为明确对象，补取同日10:35:01的父帖：大欧说可取得的源码只有服务端／后台／JS链／漏洞PoC等部分，而PLCore始终是编译好的二进制，没有源码。该父帖只用来定位候选讨论的组件，不是新增候选或软件分发来源。\n\n据此将候选保守描述为针对PLCore的上游地址改造idea，试图在无该组件源码时修改连接目标。没有足够背景解释PLCore完整产品用途，也没有架构、版本、文件格式、地址位置、协议、模型或补丁。不能把只要修改的断言写成技术上已证实容易，更不能推断连通成功、服务兼容或任何授权检查已被改变。\n\n本合集不获取讨论所指文件或源码，不提供地址、补丁或规避机制的步骤，未执行二进制、调用AI或进行网络测试。REA使用未说明，按待验证idea记录，作者没有报告实施。",
+    "sources": [
+      {"label": "HackG建议AI修改二进制上游地址，2026-12-20 11:10:57北京时间", "url": "https://x.com/i/status/2134486685740409136"},
+      {"label": "补充父帖：大欧指PLCore仍只有无源码二进制，2026-12-20 10:35:01北京时间", "url": "https://x.com/i/status/2134477643378774469"}
+    ],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存0赞、90浏览、0转发、0回复；修改可行性没有测试证据。"],
+    "en": {
+      "title": "Changing an upstream address without PLCore source: HackG's AI binary-patching idea",
+      "summary": "Replying to a discussion that PLCore remains binary-only, HackG proposes using AI to change its upstream address. No format, endpoint, patch or connectivity test is supplied.",
+      "description": "At 11:10:57 Beijing time on December 20, 2026, HackG (@HackGHT) replies to @daoubtc that AI can simply change the upstream address in the binary. Supplementary retrieval of the 10:35:01 parent identifies the target: 大欧 says available source covers server/backend/JS-chain/vulnerability-PoC components, whereas PLCore remains a compiled binary without source. This parent only identifies the component discussed by the candidate; it is not a new candidate or a software-distribution source.\n\nThe conservative interpretation is an upstream-address modification idea for PLCore, seeking to change a connection target without the component's source. Background is insufficient to describe the full product purpose. Architecture, revision, file format, address location, protocol, model and patch are unspecified. The claim that this is simple is not demonstrated feasibility, connectivity, service compatibility or evidence of changed authorization checks.\n\nNo discussed files or source were obtained here. No addresses, patches or circumvention steps are provided, and no binary was executed, AI called or network test performed. REA use is unspecified. Included as an unverified idea; the author does not report implementation.",
+      "metadata": ["Sealed candidate: 0 likes, 90 views, 0 reposts, 0 replies. No tests substantiate modification feasibility."],
+      "source_labels": ["HackG proposes changing a binary's upstream address with AI, December 20, 2026 at 11:10:57 Beijing time", "Supplementary parent: 大欧 says PLCore remains a source-unavailable binary, December 20, 2026 at 10:35:01 Beijing time"]
+    }
+  },
+  {
+    "id": "vxunderground-unreleased-deepseek-ida-malware-analysis-trial",
+    "title": "IDA配未发布DeepSeek系AI：vx-underground报告屏幕共享试用，准确性仅为主观判断",
+    "category": "apps",
+    "rea": "other-ai",
+    "status": "analysis-test",
+    "summary": "vx-underground称屏幕共享演示AI配IDA，并试用朋友网络安全创业项目的DeepSeek系模型，认为回答正确但不如ChatGPT／Claude快；样本、版本和验证记录未公开。",
+    "description": "2026年12月20日11:23:33（北京时间），vx-underground（@vxunderground）称朋友做网络安全AI创业项目，请其试用；作者分享屏幕，演示自己如何把AI与IDA反汇编工具配合使用。作者自称从事恶意软件研究，所试系统被其含糊称为DeepSeek 12某个版本、abliterated等，产品名称和精确模型均不明，不应将其写成官方指定型号或已发布服务。\n\n作者非常正面地评价回答质量，称高度确信没有错，同时说速度不如ChatGPT或Claude，并计划以后继续用。这是一次使用者体验报告，不能当作正确率、吞吐基准或独立复现；没有目标样本名、恶意软件家族、哈希、具体问题、IDA输出、分析结论、验证日志、模型参数或硬件。不能推断AI自动发现漏洞、解出某种保护或完成整套恶意软件分析。\n\n补取原帖确认作者、相同长文与照片附件存在，未读取附件，不访问朋友的私有系统或获取样本，不调用模型或运行任何目标。按分析试用报告收录，结果仍未经核验；REA未提，帖子高传播不代替分析证据。",
+    "sources": [{"label": "vx-underground报告未发布DeepSeek系系统与IDA试用，2026-12-20 11:23:33北京时间", "url": "https://x.com/i/status/2134489855161770026"}],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存3978赞、93129浏览、93转发、118回复；正确与速度比较只有作者主观评价，无可复算基准。"],
+    "en": {
+      "title": "IDA with an unreleased DeepSeek-based AI: vx-underground reports a screen-shared trial, not verified accuracy",
+      "summary": "vx-underground reports demonstrating AI with IDA over screen sharing and trying a friend's DeepSeek-based cybersecurity system, praising correctness while finding it slower than ChatGPT/Claude. Samples, model revision and validation records are absent.",
+      "description": "At 11:23:33 Beijing time on December 20, 2026, vx-underground (@vxunderground) says a friend building a cybersecurity AI startup invited a trial. The author shared a screen and demonstrated using AI with IDA, a disassembly tool. Identifying as a malware researcher, the author describes the system imprecisely as some DeepSeek 12 revision, abliterated and other components. Neither product nor exact model is identified; this is not an established official model designation or released service.\n\nThe author enthusiastically praises the answers and expresses high confidence they were correct, while saying it was slower than ChatGPT or Claude and planning further use. This is a user's experience report, not an accuracy score, throughput benchmark or independent reproduction. Target sample names, malware families, hashes, concrete questions, IDA output, findings, validation logs, model parameters and hardware are absent. It does not establish autonomous vulnerability discovery, defeating a protection or complete malware analysis.\n\nRetrieval confirms the author, the same long text and a photo attachment. The attachment was not inspected; no private system or sample was accessed, model invoked or target executed here. Included as an analysis-trial report with unverified outcomes. REA is unmentioned, and substantial circulation does not replace analysis evidence.",
+      "metadata": ["Sealed candidate: 3,978 likes, 93,129 views, 93 reposts, 118 replies. Correctness and speed comparisons are subjective author judgments, not reproducible benchmarks."],
+      "source_labels": ["vx-underground reports an unreleased DeepSeek-based system trial with IDA, December 20, 2026 at 11:23:33 Beijing time"]
+    }
+  },
+  {
+    "id": "actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea",
+    "title": "概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D",
+    "category": "algorithms",
+    "rea": "other-ai",
+    "status": "unverified",
+    "summary": "John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。",
+    "description": "2026年12月20日11:36:14（北京时间），John Boland（@actualjib）回复Simon Nordon，称逆向时经常难判断Agent认为线与面在哪里，想在每轮都使用该方法。为补足this所指，读取Simon于12月19日19:59:40（北京时间）的原帖：他把概念图交给AI，问它在Blender视口中会是什么样，称为De-rendering，并认为拆分场景可能帮助3D重建，但还不知道具体如何使用。该原帖是窗口前补充来源，不计作本轮新候选。\n\n方法试图先去掉概念图的成品渲染外观，让人检查AI对场景结构的理解，再辅助建模；John提出逐轮使用来缓解看不清线面判断的问题。它没有具名物体、准确尺寸、真实网格、相机、材质、生成模型、可执行工程或几何误差测试；生成的视口样式图不是从二维唯一恢复真实3D。\n\nSimon原帖有两张图片附件，本合集未读取图片，也未调用AI、创建Blender工程或验证任何重建。只记录候选回复者的用途idea及原方法的背景，不把John的认可升级成已经每轮实用、Simon的猜想升级成成功重建；REA未提。",
+    "sources": [
+      {"label": "John Boland提出逐轮用去渲染检查Agent线面判断，2026-12-20 11:36:14北京时间", "url": "https://x.com/i/status/2134493050290274521"},
+      {"label": "窗口前补充：Simon Nordon的概念图到Blender视口De-rendering idea，2026-12-19 19:59:40北京时间", "url": "https://x.com/i/status/2134257352396406919"}
+    ],
+    "snapshot_date": "2026-12-20",
+    "metadata": ["候选封存2赞、313浏览、0转发、0回复；无几何精度、重复实验或实际工作流采用结果。"],
+    "en": {
+      "title": "De-render concept art first: John Boland proposes checking an agent's lines and surfaces before 3D reconstruction",
+      "summary": "John Boland suggests Simon Nordon's AI de-rendering idea could reveal how an agent interprets lines and surfaces during reverse engineering. The supporting post proposes concept art to a Blender-viewport view, not verified recovery of real geometry.",
+      "description": "At 11:36:14 Beijing time on December 20, 2026, John Boland (@actualjib) replies to Simon Nordon that it is often hard to tell where an agent thinks lines and surfaces are during reverse engineering, and proposes doing this on every pass. To resolve what this refers to, supplementary reading covers Simon's December 19, 2026 post at 19:59:40 Beijing time: give AI a concept-art image and ask what it would look like in the Blender viewport. Simon calls this De-rendering and thinks scene decomposition may help 3D reconstruction, while saying he does not yet know how to use it. That post is pre-window supporting evidence, not a new candidate.\n\nThe idea is to remove a finished rendering's appearance so a person can inspect AI's structural interpretation before modeling. John proposes using it iteratively to address uncertainty about lines and surfaces. No named object, accurate dimensions, real mesh, camera, materials, generation model, executable project or geometric-error tests are supplied. A viewport-style image does not uniquely recover real 3D geometry from 2D.\n\nSimon's post has two image attachments, not inspected here. No AI was called, Blender project created or reconstruction validated. This records the candidate reply's intended use and the original method's context, not John already using it on every pass or Simon having completed a successful reconstruction. REA is unmentioned.",
+      "metadata": ["Sealed candidate: 2 likes, 313 views, 0 reposts, 0 replies. No geometric accuracy, repeated experiments or actual workflow-adoption results are supplied."],
+      "source_labels": ["John Boland proposes per-pass de-rendering to inspect an agent's lines and surfaces, December 20, 2026 at 11:36:14 Beijing time", "Pre-window supplement: Simon Nordon's concept-art-to-Blender-viewport De-rendering idea, December 19, 2026 at 19:59:40 Beijing time"]
+    }
+  },
+  {
     "id": "confrantzeskos-toy-camera-claude-firmware-rewrite-blocked",
     "title": "送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止",
     "category": "hardware",

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [开始修改ZMK键盘固件：σ++称全部交给Claude](../cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
+- [Ultimea Nova S50回音壁改固件：Arda称声音更好，标签指向Gemini Neon](../cases/techgen1us-ultimea-nova-s50-gemini-firmware-mod.md) — Arda Şen称为自己的Ultimea Nova S50制作修改固件，主观听感更好，并使用AI、Gemini、Neon标签；未给分析方法、修改项或客观音频对照。 **[其他 AI 逆向 · 待验证]**
+- [BRZ010酒精检测仪接Agent：Clayton Miller给Claude的固件互锁idea](../cases/claymill-brz010-claude-agent-bac-interlock-idea.md) — Clayton Miller提出让Claude分析BRZ010酒精检测仪固件，为Agent指令加入BAC不高于0.08的互锁；未给固件、实现或测试，数值不是安全建议。 **[其他 AI 逆向 · 待验证]**
 - [送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止](../cases/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。 **[其他 AI 逆向 · 待验证]**
 - [自有扫地机器人交给AI：勃勃OC因硬件订阅提出的下一步逆向idea](../cases/bboczeng-owned-robot-vacuum-ai-reversing-plan.md) — 勃勃OC称不满买下智能硬件后仍需订阅，计划让AI研究家中设备，下一项是扫地机器人；型号、模型、方法与结果均未提供，不写成已去云或已完成。 **[其他 AI 逆向 · 待验证]**
 - [Nokia 6600全硬件仿真：bookazoid_报告五个月AI研究，接真实GSM基站通话](../cases/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md) — bookazoid_称以AI辅助研究五个月，仿真Nokia 6600的ARM、Symbian、基带DSP与I/Q链路，可经真实GSM基站通话收短信；旧串补充C55与Sail，也承认未实现指令的可能，未独立复现。 **[其他 AI 逆向 · 进行中]**

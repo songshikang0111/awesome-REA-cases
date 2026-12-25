@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4148 entries**, organized by use case, without a Top-N or popularity threshold.
+**4158 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
 - [Games and preservation](categories/en/games.md) (755)
-- [Hardware and interoperability](categories/en/hardware.md) (1044)
-- [Applications and clients](categories/en/apps.md) (1638)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (711)
+- [Hardware and interoperability](categories/en/hardware.md) (1047)
+- [Applications and clients](categories/en/apps.md) (1644)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (712)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -786,6 +786,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Starting a ZMK keyboard-firmware mod: σ++ says Claude is doing the work](cases/en/ron-m159-zmk-claude-firmware-mod-start.md) — σ++ says they have started a ZMK Firmware mod and left it all to Claude. This establishes an early modification effort, not a keyboard model, feature change, source artifact or successful flash. **[Other AI-assisted work · In progress]**
+- [Ultimea Nova S50 firmware mod: Arda reports better sound and tags Gemini Neon](cases/en/techgen1us-ultimea-nova-s50-gemini-firmware-mod.md) — Arda Şen says modified firmware for his Ultimea Nova S50 sounds better, tagging AI, Gemini and Neon. No analysis method, changes or objective audio comparison is supplied. **[Other AI-assisted work · Needs verification]**
+- [A BRZ010 breathalyzer interlock for an agent: Clayton Miller's Claude firmware idea](cases/en/claymill-brz010-claude-agent-bac-interlock-idea.md) — Clayton Miller proposes having Claude analyze BRZ010 breathalyzer firmware and allow agent instructions only at BAC no higher than 0.08. No firmware, implementation or test is supplied; the number is not safety advice. **[Other AI-assisted work · Needs verification]**
 - [Rewriting toy cameras before gifting them: Constantine reports a downgraded and blocked Claude request](cases/en/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos says his daughters' Christmas toy cameras have poor software and odd battery behavior, prompting a Claude firmware/software rewrite request. He reports being downgraded and blocked, not an analysis or repair artifact. **[Other AI-assisted work · Needs verification]**
 - [AI for an owned robot vacuum: bboczeng's next-device reversing idea, motivated by hardware subscriptions](cases/en/bboczeng-owned-robot-vacuum-ai-reversing-plan.md) — bboczeng objects to subscriptions after buying smart hardware and plans AI-assisted investigation of home devices, naming a robot vacuum next. Model, methods and results are absent; local operation or completion is not established. **[Other AI-assisted work · Needs verification]**
 - [Nokia 6600 hardware emulation: bookazoid_ reports five months of AI-assisted research and calls through a real GSM base station](cases/en/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md) — bookazoid_ credits five months of AI-assisted research for Nokia 6600 ARM, Symbian, baseband DSP and I/Q emulation, reporting calls and incoming texts through a real GSM base station. An older thread adds C55/Sail details but allows for unimplemented instructions. Not independently reproduced. **[Other AI-assisted work · In progress]**
@@ -1833,6 +1836,12 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [A five-stage local-agent video pipeline: AI Monkey links reference analysis, generation, 3D and post-production](cases/en/local-agent-video-reference-eighteen-tools-five-stage-idea.md) — AI Monkey organizes 18 projects into five stages, starting with rea-video, popost or hypit for reference analysis and reconstruction. This is a pipeline idea without end-to-end execution or output-comparison evidence. **[Other AI-assisted work · Needs verification]**
+- [T3-OS versus Omarchy: Matt Van Horn reports using REA after early access](cases/en/mvanhorn-t3os-omarchy-rea-comparison.md) — Matt Van Horn says he used REA to compare early-access T3-OS with Omarchy, describing agent-first versus developer-first priorities. No architectural evidence, analysis logs or system benchmarks are supplied. **[REA · Needs verification]**
+- [Dongfang Nishang: Manna advertises prompts for a 30-second video recreation; prompts and output were not obtained](cases/en/manna-dongfang-nishang-thirty-second-prompt-reconstruction.md) — Manna advertises a complete 30-second prompt recreation of Dongfang Nishang. The reference is named, but linked prompts, model and output comparisons were not obtained; successful reconstruction is not established. **[Other AI-assisted work · Needs verification]**
+- [Analyzing ChatGPT Marketing: Kunhai says an agent organized 11 workflows into eight graphics](cases/en/kunhai-chatgpt-marketing-eleven-workflow-agent-analysis.md) — Kunhai reports using a coding agent to analyze 11 ChatGPT Marketing workflows and summarize them in eight graphics, including blind brand tests, sales research and editing. Details and execution evidence were not obtained; this is not a recreated plugin. **[Other AI-assisted work · Needs verification]**
+- [Changing an upstream address without PLCore source: HackG's AI binary-patching idea](cases/en/hackg-plcore-ai-upstream-address-patch-idea.md) — Replying to a discussion that PLCore remains binary-only, HackG proposes using AI to change its upstream address. No format, endpoint, patch or connectivity test is supplied. **[Other AI-assisted work · Needs verification]**
+- [IDA with an unreleased DeepSeek-based AI: vx-underground reports a screen-shared trial, not verified accuracy](cases/en/vxunderground-unreleased-deepseek-ida-malware-analysis-trial.md) — vx-underground reports demonstrating AI with IDA over screen sharing and trying a friend's DeepSeek-based cybersecurity system, praising correctness while finding it slower than ChatGPT/Claude. Samples, model revision and validation records are absent. **[Other AI-assisted work · Analysis test]**
 - [ember investigates Skydive with Fireworks-hosted DeepSeek; REA installation reportedly failed](cases/en/ember-fireworks-deepseek-skydive-reversing-attempt.md) — ember reports actively reversing Skydive with Fireworks-hosted DeepSeek, then says REA would not install and the model worked directly. The claimed 3,000 tokens/s lacks measurement conditions; no compatible implementation or reversing result is supplied. **[Other AI-assisted work · In progress]**
 - [DeepAI Cyber: a reversing-tool introduction for game saves, undocumented APIs and app internals](cases/en/deepai-cyber-savefile-undocumented-api-reversing-introduction.md) — A promotion positions DeepAI Cyber as a reversing AI for game saves, undocumented APIs and internal app behavior. No target sample, output or test is supplied; promised non-refusal does not establish accuracy or safety. **[Other AI-assisted work · Related project]**
 - [Deobfuscating a $2,000 cheat: a writer reports watching an agent reverse it, without analysis results](cases/en/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — Replying to morluto, a writer says an agent is reversing and deobfuscating a $2,000 cheat. Software, model, authorization and findings are unnamed; REA use and successful deobfuscation are not established. **[REA use unconfirmed · In progress]**
@@ -3474,6 +3483,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [De-render concept art first: John Boland proposes checking an agent's lines and surfaces before 3D reconstruction](cases/en/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland suggests Simon Nordon's AI de-rendering idea could reveal how an agent interprets lines and surfaces during reverse engineering. The supporting post proposes concept art to a Blender-viewport view, not verified recovery of real geometry. **[Other AI-assisted work · Needs verification]**
 - [GNM Prediction: a report of reconstructing drivable 3D heads from monocular photos or video](cases/en/google-gnm-prediction-monocular-head-reconstruction-retelling.md) — A GitHub-project roundup says Google's GNM Prediction fits monocular RGB images/video into expressive 3D head meshes for OpenXR. This is AI visual reconstruction, not decompilation; licence, accuracy and release date remain secondary claims. **[Other AI-assisted work · Needs verification]**
 - [Rhenium's local reversing benchmark: 4-bit Muse Glimmer 1.5 reportedly solves 120/125 tasks on one RTX 4090](cases/en/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium reports its built-in agent with 4-bit Muse Glimmer 1.5 solving 120 of 125 tasks on one RTX 4090, using about a quarter of Inkling 2 Mini's tokens. Tasks, grading and logs were not obtained; this is not real-application recovery accuracy. **[Other AI-assisted work · Analysis test]**
 - [Reference breakdown, capsule camera paths and destruction physics: a rea-video/Physika pipeline idea](cases/en/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — A writer proposes rea-video reference analysis followed by 137 capsule camera templates and Physika effects. It is a saved workflow idea without a target production or end-to-end test; accuracy and speed figures remain relayed claims. **[Other AI-assisted work · Needs verification]**
