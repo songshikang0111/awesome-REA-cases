@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 4130 cases & projects
+# 4142 cases & projects
 
-**Latest dated case source update:** December 23, 2026, 19:50 (supplementary Polygonizer documentation) · **Last maintained:** December 25, 2026, 16:19 · Beijing time (UTC+8). Counts as of this maintenance; later project documentation does not advance the continuous evidence cutoff.
+**Latest dated case source update:** December 23, 2026, 19:50 (supplementary Polygonizer documentation) · **Last maintained:** December 25, 2026, 20:34 · Beijing time (UTC+8). Counts as of this maintenance; later project documentation does not advance the continuous evidence cutoff.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -22,7 +22,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 ## Recent picks
 
-**10 worth reading**: recover an old compiler, put an N64 online, inspect CNC ladder programs, and restore a shut-down game's backend. These picks favor documented results and explicit test limits; the full index also includes early ports, integration ideas and visual reconstructions. Dates identify sources or author updates, not collection dates.
+**10 worth reading**: recover an old compiler, put an N64 online, inspect CNC ladder programs, and emulate a Symbian phone down to its radio samples. These picks favor concrete work and explicit test limits; the full index also includes early ports, integration ideas and visual reconstructions. Dates identify sources or author updates, not collection dates.
 
 1. **[borland-reborn: recover a 1991 compiler](cases/en/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14` report and pinned docs — Exhume's Claude Code skills support **reportedly byte-identical BCC.EXE/CPP.EXE rebuilds**. A separate modding build has 1,836 compile comparisons and 83% coverage, not every path or uniquely recovered original source. Not rebuilt here. `Unverified here`
 2. **[Zword: trace an agent's answer back to bytes](cases/en/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-17` report; `2026-12-16` pinned 0.2.3 release notes — **Rust and paged MCP** connect pseudocode to instructions. The project reports **1,233/1,600 native replays**, with preliminary 68000/NE support and old sweeps needing regeneration. A user's **8 of 18 partial functions** still cautions against equating speed with correctness. Docs read, not run; sample text can inject agents. `Analysis test`
@@ -32,7 +32,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 6. **[syntec-plc-ladder: read a machine's binary ladder program](cases/en/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14` introduction; `2026-11-04` pinned docs and CI — An MCP exposes **SYNTEC .lad topology and coil conditions** to AI clients while preserving untouched rows. Eleven public samples and four successful CI jobs are documented; private machine programs were not obtained. Offline validation is not production-machine safety. `In progress`
 7. **[Lawnbreak: replace the cloud module, keep the sprinkler](cases/en/rain-bird-claude-local-module-firmware-iphone.md)** · `2026-12-06` author article; `2026-12-07` report — Nicholas Page credits **Claude, prior community handshake work and his own hardware tests** with a local ESP-Me3 replacement. He reports **57 matching messages and real watering**, but also a rectifier pinout failure; only his controller was tested and the app remains in review. Article read, not reproduced. `In progress`
 8. **[OMDU Revival: get past a dead login server](cases/en/omdu-revival-claude-server-emulator-proxy.md)** · `2026-12-19` report; `2026-12-18` pinned README — The project credits **Claude Code** for a .NET backend and proxy DLL for Orcs Must Die! Unchained. It reports login, survival and rewards working in-game; **co-op and Sabotage still await in-game verification**. Own Steam installation required; docs read, no gameplay here. `In progress`
-9. **[A Link Between Worlds: from AI-assisted decompilation to native play](cases/en/albw-llm-function-matching-decomp.md)** · `2026-12-17` v0.6.2 introduction — spacestate1's port builds on **albw-decomp-ai**, adding single-screen play and rebuilt menus. Developer tests reportedly improve demanding Pixel 6 areas **30–48 → 59–60 fps**; two post-boss cinematic crashes remain. Own European game required; native playability does not validate older USA function-match rates. Not run here. `In progress`
+9. **[Nokia 6600: emulate the phone, not just its screen](cases/en/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md)** · `2026-12-20` author report; `2026-09-13–14` supporting thread — bookazoid_ credits **five months of AI-assisted research** for ARM/Symbian, DSP and I/Q emulation, reporting **calls and incoming texts through a real GSM base station**. Models repeatedly got stuck; older C55/Sail notes still allow for missing instructions and untried CSD. Posts read, not run here. `In progress`
 10. **[Polygonizer: keep linked arcade cabinets running](cases/en/polygonizer-claude-namco-arcade-cabinet-lan.md)** · `2026-12-19` v0.14.0 report; `2026-12-23` supplementary 0.17.1 docs — LuKa-86 credits **Claude Code and upstream Namco research** for PC replacements and LAN play. The project lists **37 games**, not 37 independently tested ports. Real-PC links are reported; Linux play and full arcade installations remain untested. Own ROMs required; docs read, no gameplay here. `In progress`
 
 ## Classic cases
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **752** |
-| [Hardware & interoperability](categories/en/hardware.md) | **1036** |
-| [Applications & clients](categories/en/apps.md) | **1633** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **709** |
+| [Games & preservation](categories/en/games.md) | **754** |
+| [Hardware & interoperability](categories/en/hardware.md) | **1042** |
+| [Applications & clients](categories/en/apps.md) | **1636** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **710** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

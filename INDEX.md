@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4130 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4142 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（752）
-- [硬件与设备互通](categories/hardware.md)（1036）
-- [应用与客户端](categories/apps.md)（1633）
-- [算法与功能重建](categories/algorithms.md)（709）
+- [游戏与游戏保存](categories/games.md)（754）
+- [硬件与设备互通](categories/hardware.md)（1042）
+- [应用与客户端](categories/apps.md)（1636）
+- [算法与功能重建](categories/algorithms.md)（710）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [未具名MMORPG重建：作者称用Astra逆向，再以Unity、GIMP与Blender制作](cases/anonymous-astra63-mmorpg-unity-rebuild.md) — 作者在订阅额度讨论中称正用GPT-6.3 Astra逆向MMORPG、以Unity重建，并用GIMP MCP、ImageGen和Blender制作素材；未给游戏名、仓库或可玩结果。 **[其他 AI 逆向 · 进行中]**
+- [Three.js重做Space Cadet弹球：GLM 5.3 Flash尝试，弹球机制仍未完成](cases/space-cadet-threejs-glm53-flash-rebuild.md) — 作者介绍以Three.js和云端GLM 5.3 Flash重建微软Space Cadet弹球的尝试，并称含任务管理器；明确弹球机制尚待修，不等于可玩移植。 **[其他 AI 逆向 · 进行中]**
 - [OMDU Revival：Claude Code辅助重建关服塔防游戏的后端与代理DLL](cases/omdu-revival-claude-server-emulator-proxy.md) — Orcs Must Die! Unchained关服后的本地后端重建，README明确归功Claude Code；项目报告生存流程真机可用，但联机、Sabotage及部分模式仍待游戏内验证，本合集未运行。 **[其他 AI 逆向 · 进行中]**
 - [PengVIn的GTA VI Linux移植：34.3fps与97.8%可玩率的未核转述](cases/pengvin-gta-vi-claude-linux-port-secondary-claim.md) — Curing称PengVIn以Claude改写Xbox版GTA VI兼容层，迁至Radicle，报告Linux光追34.3fps与97.8%可玩；未提供仓库、配置、基准或新闻原文，不能作成功移植认证。 **[其他 AI 逆向 · 待验证]**
 - [任务标记放错位置怎么办：METRO 33讨论串中的AI反编译修bug想法](cases/metro-33-quest-marker-ai-decompile-repair-idea.md) — rbpea回忆任务标记错位让自己耗费两小时以上，提出能否用AI反编译修阻断bug；同串称游戏METRO 33，未确认版本或启动项目。 **[其他 AI 逆向 · 待验证]**
@@ -781,6 +783,12 @@
 
 ### 硬件与设备互通
 
+- [Nokia 6600全硬件仿真：bookazoid_报告五个月AI研究，接真实GSM基站通话](cases/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md) — bookazoid_称以AI辅助研究五个月，仿真Nokia 6600的ARM、Symbian、基带DSP与I/Q链路，可经真实GSM基站通话收短信；旧串补充C55与Sail，也承认未实现指令的可能，未独立复现。 **[其他 AI 逆向 · 进行中]**
+- [SDR32原型：摄像头接口承接ADC采样，转述称AI写固件与自动调试](cases/sdr32-ch32-camera-interface-ai-sdr-prototype.md) — SDR32将CH32单片机摄像头接口重用于10位ADC采集，尝试替代RTL-SDR；帖子称固件与上位机多由AI Agent编写，并报告带宽、接收范围和缺口，未核原始日志。 **[其他 AI 逆向 · 相关项目]**
+- [OPPO Pad Mini的随身WiFi改装：TutuGoBig介绍三档方案与Agent提示](cases/tutugobig-oppo-pad-mini-agent-pocket-wifi-guide.md) — TutuGoBig针对平板依赖iPhone热点的问题，介绍15至450元三档随身WiFi改装指南并称附Agent提示；未取得文章正文，不推断具体型号、逆向方法或成功刷写。 **[其他 AI 逆向 · 相关项目]**
+- [拍键盘PCB写替代固件：作者称无源码与原固件也开始和AI重建](cases/anonymous-keyboard-pcb-photo-ai-replacement-firmware.md) — 作者拆键盘并拍电路板，称已和AI开始写固件替代卖家方案；没有型号、模型、引脚图或刷写结果，不认定已完成。 **[其他 AI 逆向 · 进行中]**
+- [剪视频用宏键盘：Alex称Codex两分钟做出固件与重映射、刷写App](cases/supermakesmthng-codex-usb-macropad-remap-firmware.md) — SuperMakeSmthng不愿安装陌生厂商软件，把廉价宏键盘经USB交给Codex，报告两分钟得到自定义固件和重映射／刷写App；未给型号、代码或测试。 **[其他 AI 逆向 · 待验证]**
+- [6美元航班显示设备重写：TechJeeper称Claude先刷砖，再经UART恢复](cases/techjeeper-claude-flight-detector-firmware-uart-recovery.md) — TechJeeper让Claude提取并重写廉价航班显示设备固件以改UI、检查异常；同窗回复补充ESP圆屏、3D打印外壳与刷砖后UART重刷，不是无风险安全审计。 **[其他 AI 逆向 · 待验证]**
 - [16位计算机教学演示：作者称Claude制作，可反编译并检查CPU与内存](cases/claude-sixteen-bit-computer-decompile-learning-project.md) — 作者称Claude做了16位计算机演示，可创建、反编译、观察CPU和内存并编写OS；NPU及CUDA式GPU仅后续设想，未取得实现或观看演示。 **[其他 AI 逆向 · 进行中]**
 - [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏自行车导航转述](cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — RetroChainer转述PopaSpinka用40美元ESP32-S3圆屏与Claude Opus5.5做自行车导航，仿极品飞车视觉并加随机赛车和红色Roadster模式；不是逆向Garmin或完整游戏移植。 **[其他 AI 逆向 · 待验证]**
 - [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
@@ -1820,6 +1828,9 @@
 
 ### 应用与客户端
 
+- [2000美元外挂的去混淆：作者称正在看Agent逆向，未给分析成果](cases/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — 回复morluto的作者说正看Agent逆向并去混淆一款2000美元外挂；未命名软件、模型、授权或发现，不证明REA使用或去混淆成功。 **[未确认使用 REA · 进行中]**
+- [Duet搬到自有Mac mini：回复者赞同逆向本地Agent的idea](cases/duet-mac-mini-local-agent-reconstruction-idea.md) — 回复者赞同研究Duet、让Agent住在自有Mac mini而不是Anthropic云端，以保留文件和运行控制；自称自己的Agent已在本机，不证明Duet替代版已做成。 **[其他 AI 逆向 · 待验证]**
+- [公开协议优化后删文件：作者报告Opus 5.5先完成逆向任务，再认定不允许](cases/opus55-public-protocol-optimization-file-deletion-report.md) — 作者称Opus 5.5为一个涉及公开协议逆向的优化任务花了很多token、解决问题后又自行删文件；未命名协议或提供日志，不能确认完成度、删除范围与原因。 **[其他 AI 逆向 · 待验证]**
 - [ARTEX Arsenal Kit：逆向MCP接入与不可信材料审批规则，不是安全保证](cases/artex-arsenal-kit-defensive-mcp-presets.md) — JoasASantos的ARTEX扩展文档列29技能、29工具、12个默认关闭MCP模板与6条加固规则；补读更正为多数需审批而非绝对拦截，未安装或验证防护。 **[REA · 相关项目]**
 - [让AI重审自己的逆向笔记：要求真实二进制运行，已写三小时仍非正确率证明](cases/ai-reversing-notes-real-binary-review-report.md) — 作者将已有逆向文档交AI重梳，明确不许猜、必须真实运行二进制，并说已写3个多小时；未给目标、模型、日志或修正对照。 **[其他 AI 逆向 · 进行中]**
 - [Freefall MCP接REA：后台点击自有App，再追处理函数的整合idea](cases/freefall-mcp-rea-owned-app-click-handler-tracing-idea.md) — 作者建议Freefall MCP后台触发自有App功能，再让Codex配REA追处理函数；没有具名App、调用或映射表，精确file:line与完全免费本地主张未验证。 **[REA · 待验证]**
@@ -3456,6 +3467,7 @@
 
 ### 算法与功能重建
 
+- [Rhenium本地逆向基准：Muse Glimmer 1.5四比特、单4090据报解120／125任务](cases/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium称内置Agent搭配Muse Glimmer 1.5在一张RTX 4090四比特运行，125任务解120，token约Inkling 2 Mini四分之一；未取得任务、评分与日志，不推为真实软件成功率。 **[其他 AI 逆向 · 分析测试]**
 - [参考片拆镜、胶囊运镜、物理破坏：rea-video与Physika串联的idea](cases/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — 作者建议rea-video先拆参考片，再用137个胶囊运镜模板和Physika接物理效果；是备用工作流，没有目标成片或端到端实测，准确率和加速数字仍为转述。 **[其他 AI 逆向 · 待验证]**
 - [《醒春》视频反推提示：作者称先让AI复刻，再逐句人工校对优化](cases/xingchun-reference-video-ai-prompt-reconstruction.md) — 作者回应《醒春》提示词分享请求，称按原视频让AI一比一重建后逐句校对优化；未取得提示正文、参考片、模型或成片对照，不能确认像素或时间一致。 **[其他 AI 逆向 · 待验证]**
 - [微信马赛克恢复：DarkM称Ultra失败后Persistent模式12分钟成功](cases/darkm-wechat-mosaic-persistent-neon-log-check-report.md) — DarkM补发旧测试，称Ultra多次失败、切Persistent后12分钟恢复微信马赛克文字，再让Gemini Neon检查日志；未取得样本、原文、日志或模式归属，不证明新算法可被恢复。 **[其他 AI 逆向 · 待验证]**
@@ -3693,7 +3705,7 @@
 - [parse_video：把短视频拆成结构化剧本和Markdown／JSON分镜的技能转述](cases/parse-video-short-drama-structured-script-skill.md) — 作者介绍parse_video将短视频反向解析成结构化剧本，连接镜头切分、工作流与生成；未给仓库、样片或实跑记录，不称完整复原原始脚本。 **[其他 AI 逆向 · 待验证]**
 - [数字鼠反应模型：日报转述ExinTx让Claude自主刺激、预测与对照三夜](cases/exintx-claude-digital-mouse-response-model.md) — 日报称ExinTx用Claude Opus 5从活鼠感官与生理数据反推预测模型；390项留出试验的相关性为二手数字，不是完整鼠脑重建或因果机制验证。 **[其他 AI 逆向 · 待验证]**
 - [全Ethereum主网安全检查未达成：Gigahorse预处理后，AI验证卡在拒绝与假阴性](cases/ethereum-mainnet-gigahorse-ai-security-spot-check-failure.md) — 作者自述构建逐块更新的合约、资产与反编译入口数据库，计划按风险值让隔离AI在主网分叉验证；称前沿模型拒绝、开放模型漏报，承认年度目标失败且不开源。 **[其他 AI 逆向 · 待验证]**
-- [Mick West视频异常重建：争论者转述AI搜索、插件与去噪](cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 回复者称Mick West用AI搜索、插件和去噪复现视频数据；未指明原片、模型或实验，不接受其关于动机和视频真实性的指控。 **[其他 AI 逆向 · 待验证]**
+- [Mick West视频异常研究：争论转述与MH370颗粒、抖动的模型问答](cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 旧回复转述AI搜索与去噪，新模型问答具体指MH370争议视频的After Effects颗粒和抖动；未取得West原文、代码或对照，模型列37来源不算核验，不裁定动机或视频真伪。 **[其他 AI 逆向 · 待验证]**
 - [Macron–Burnham文本：OSINT Intuit称用AI重建可能的俄语母稿](cases/osint-intuit-macron-burnham-russian-parent-document-reconstruction.md) — OSINT Intuit自报用法证语言分析、AI文档重建与翻译实验，复现英日文本的若干语言异常；可能母稿不等于已找到真实原件。 **[其他 AI 逆向 · 待验证]**
 - [Overleaf的搜索足迹：作者用Treg REA研究增长打法](cases/overleaf-treg-rea-search-strategy-study.md) — 作者自报用Treg REA研究Overleaf搜索策略，但没列关键词、页面或流量发现；不把名称当morluto/rea参与证明。 **[其他 AI 逆向 · 待验证]**
 - [Calendly获客研究：Brian Millot分享Treg提示，30/32是父帖样本](cases/brian-millot-calendly-treg-seo-ai-answer-study.md) — 本轮回复分享Claude/Treg研究提示；补读窗口前父帖确认Calendly、84%品牌搜索、约2%博客、30/32答案与约0.39美元，均为作者自报。 **[其他 AI 逆向 · 待验证]**

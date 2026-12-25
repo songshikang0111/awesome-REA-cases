@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Rhenium本地逆向基准：Muse Glimmer 1.5四比特、单4090据报解120／125任务](../cases/rhenium-muse-glimmer15-local-4090-re-benchmark.md) — Rhenium称内置Agent搭配Muse Glimmer 1.5在一张RTX 4090四比特运行，125任务解120，token约Inkling 2 Mini四分之一；未取得任务、评分与日志，不推为真实软件成功率。 **[其他 AI 逆向 · 分析测试]**
 - [参考片拆镜、胶囊运镜、物理破坏：rea-video与Physika串联的idea](../cases/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — 作者建议rea-video先拆参考片，再用137个胶囊运镜模板和Physika接物理效果；是备用工作流，没有目标成片或端到端实测，准确率和加速数字仍为转述。 **[其他 AI 逆向 · 待验证]**
 - [《醒春》视频反推提示：作者称先让AI复刻，再逐句人工校对优化](../cases/xingchun-reference-video-ai-prompt-reconstruction.md) — 作者回应《醒春》提示词分享请求，称按原视频让AI一比一重建后逐句校对优化；未取得提示正文、参考片、模型或成片对照，不能确认像素或时间一致。 **[其他 AI 逆向 · 待验证]**
 - [微信马赛克恢复：DarkM称Ultra失败后Persistent模式12分钟成功](../cases/darkm-wechat-mosaic-persistent-neon-log-check-report.md) — DarkM补发旧测试，称Ultra多次失败、切Persistent后12分钟恢复微信马赛克文字，再让Gemini Neon检查日志；未取得样本、原文、日志或模式归属，不证明新算法可被恢复。 **[其他 AI 逆向 · 待验证]**
@@ -239,7 +240,7 @@
 - [parse_video：把短视频拆成结构化剧本和Markdown／JSON分镜的技能转述](../cases/parse-video-short-drama-structured-script-skill.md) — 作者介绍parse_video将短视频反向解析成结构化剧本，连接镜头切分、工作流与生成；未给仓库、样片或实跑记录，不称完整复原原始脚本。 **[其他 AI 逆向 · 待验证]**
 - [数字鼠反应模型：日报转述ExinTx让Claude自主刺激、预测与对照三夜](../cases/exintx-claude-digital-mouse-response-model.md) — 日报称ExinTx用Claude Opus 5从活鼠感官与生理数据反推预测模型；390项留出试验的相关性为二手数字，不是完整鼠脑重建或因果机制验证。 **[其他 AI 逆向 · 待验证]**
 - [全Ethereum主网安全检查未达成：Gigahorse预处理后，AI验证卡在拒绝与假阴性](../cases/ethereum-mainnet-gigahorse-ai-security-spot-check-failure.md) — 作者自述构建逐块更新的合约、资产与反编译入口数据库，计划按风险值让隔离AI在主网分叉验证；称前沿模型拒绝、开放模型漏报，承认年度目标失败且不开源。 **[其他 AI 逆向 · 待验证]**
-- [Mick West视频异常重建：争论者转述AI搜索、插件与去噪](../cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 回复者称Mick West用AI搜索、插件和去噪复现视频数据；未指明原片、模型或实验，不接受其关于动机和视频真实性的指控。 **[其他 AI 逆向 · 待验证]**
+- [Mick West视频异常研究：争论转述与MH370颗粒、抖动的模型问答](../cases/mick-west-ai-video-anomaly-reconstruction-disputed-report.md) — 旧回复转述AI搜索与去噪，新模型问答具体指MH370争议视频的After Effects颗粒和抖动；未取得West原文、代码或对照，模型列37来源不算核验，不裁定动机或视频真伪。 **[其他 AI 逆向 · 待验证]**
 - [Macron–Burnham文本：OSINT Intuit称用AI重建可能的俄语母稿](../cases/osint-intuit-macron-burnham-russian-parent-document-reconstruction.md) — OSINT Intuit自报用法证语言分析、AI文档重建与翻译实验，复现英日文本的若干语言异常；可能母稿不等于已找到真实原件。 **[其他 AI 逆向 · 待验证]**
 - [Overleaf的搜索足迹：作者用Treg REA研究增长打法](../cases/overleaf-treg-rea-search-strategy-study.md) — 作者自报用Treg REA研究Overleaf搜索策略，但没列关键词、页面或流量发现；不把名称当morluto/rea参与证明。 **[其他 AI 逆向 · 待验证]**
 - [Calendly获客研究：Brian Millot分享Treg提示，30/32是父帖样本](../cases/brian-millot-calendly-treg-seo-ai-answer-study.md) — 本轮回复分享Claude/Treg研究提示；补读窗口前父帖确认Calendly、84%品牌搜索、约2%博客、30/32答案与约0.39美元，均为作者自报。 **[其他 AI 逆向 · 待验证]**

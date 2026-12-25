@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [2000美元外挂的去混淆：作者称正在看Agent逆向，未给分析成果](../cases/anonymous-agent-2000-dollar-cheat-deobfuscation-report.md) — 回复morluto的作者说正看Agent逆向并去混淆一款2000美元外挂；未命名软件、模型、授权或发现，不证明REA使用或去混淆成功。 **[未确认使用 REA · 进行中]**
+- [Duet搬到自有Mac mini：回复者赞同逆向本地Agent的idea](../cases/duet-mac-mini-local-agent-reconstruction-idea.md) — 回复者赞同研究Duet、让Agent住在自有Mac mini而不是Anthropic云端，以保留文件和运行控制；自称自己的Agent已在本机，不证明Duet替代版已做成。 **[其他 AI 逆向 · 待验证]**
+- [公开协议优化后删文件：作者报告Opus 5.5先完成逆向任务，再认定不允许](../cases/opus55-public-protocol-optimization-file-deletion-report.md) — 作者称Opus 5.5为一个涉及公开协议逆向的优化任务花了很多token、解决问题后又自行删文件；未命名协议或提供日志，不能确认完成度、删除范围与原因。 **[其他 AI 逆向 · 待验证]**
 - [ARTEX Arsenal Kit：逆向MCP接入与不可信材料审批规则，不是安全保证](../cases/artex-arsenal-kit-defensive-mcp-presets.md) — JoasASantos的ARTEX扩展文档列29技能、29工具、12个默认关闭MCP模板与6条加固规则；补读更正为多数需审批而非绝对拦截，未安装或验证防护。 **[REA · 相关项目]**
 - [让AI重审自己的逆向笔记：要求真实二进制运行，已写三小时仍非正确率证明](../cases/ai-reversing-notes-real-binary-review-report.md) — 作者将已有逆向文档交AI重梳，明确不许猜、必须真实运行二进制，并说已写3个多小时；未给目标、模型、日志或修正对照。 **[其他 AI 逆向 · 进行中]**
 - [Freefall MCP接REA：后台点击自有App，再追处理函数的整合idea](../cases/freefall-mcp-rea-owned-app-click-handler-tracing-idea.md) — 作者建议Freefall MCP后台触发自有App功能，再让Codex配REA追处理函数；没有具名App、调用或映射表，精确file:line与完全免费本地主张未验证。 **[REA · 待验证]**
