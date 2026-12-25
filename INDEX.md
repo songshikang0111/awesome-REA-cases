@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4158 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4165 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（755）
-- [硬件与设备互通](categories/hardware.md)（1047）
-- [应用与客户端](categories/apps.md)（1644）
+- [游戏与游戏保存](categories/games.md)（756）
+- [硬件与设备互通](categories/hardware.md)（1051）
+- [应用与客户端](categories/apps.md)（1646）
 - [算法与功能重建](categories/algorithms.md)（712）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [WHITEOUT雪境：从四张概念图反推UE5滑雪场景的长提示idea](cases/whiteout-four-reference-images-ue5-ski-game-idea.md) — Jackson li给出以四张参考图为视觉基准的WHITEOUT开发提示，要求拆解镜头、地形、光照，再用UE5真实截图对照迭代；没有工程、图片内容或可运行Demo，性能均为目标。 **[其他 AI 逆向 · 待验证]**
 - [Road Rash: Jailbreak重建：Claude辅助1717游戏函数匹配，Windows与Switch仍是Alpha](cases/roadrash-jailbreak-claude-matching-decomp-windows-switch.md) — toxicUnicorn的固定README归功Claude Opus5.5，报告1717游戏函数及原EXE、三overlay字节匹配，并提供Windows／Switch移植；不含crt0和PsyQ库，仍未验证完整通关，本合集未重建。 **[其他 AI 逆向 · 进行中]**
 - [未具名MMORPG重建：作者称用Astra逆向，再以Unity、GIMP与Blender制作](cases/anonymous-astra63-mmorpg-unity-rebuild.md) — 作者在订阅额度讨论中称正用GPT-6.3 Astra逆向MMORPG、以Unity重建，并用GIMP MCP、ImageGen和Blender制作素材；未给游戏名、仓库或可玩结果。 **[其他 AI 逆向 · 进行中]**
 - [Three.js重做Space Cadet弹球：GLM 5.3 Flash尝试，弹球机制仍未完成](cases/space-cadet-threejs-glm53-flash-rebuild.md) — 作者介绍以Three.js和云端GLM 5.3 Flash重建微软Space Cadet弹球的尝试，并称含任务管理器；明确弹球机制尚待修，不等于可玩移植。 **[其他 AI 逆向 · 进行中]**
@@ -785,6 +786,10 @@
 ### 硬件与设备互通
 
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
+- [ESP32-S3当DECT无绳电话基站：转述称Claude与Codex辅助，一套真机测试](cases/esp32s3-ai-dect-cordless-base-station.md) — 两帖介绍用ESP32-S3的Wi-Fi射频实现DECT基站，归因Claude Code与Codex在人指导下编写；仅M5Stamp S3与Gigaset A415一套据报测试，未获射频型号认证。 **[其他 AI 逆向 · 进行中]**
+- [ESP32维修旧Nokia：Dan称与Codex制作备份刷写工具，七款手机真机测试](cases/dan-codex-esp32-nokia-service-tool.md) — Dan为现代硬件维修旧Nokia制作ESP32-D0WD工具，明确归因Codex，报告3310等七型号真机测试；备份、刷写校验、EEPROM与救砖功能尚未在此复验。 **[其他 AI 逆向 · 进行中]**
+- [机顶盒魔改固件先交AI审计：蓝点网由SSH后门事件提出的防御idea](cases/landiantech-modified-settop-firmware-ai-audit-idea.md) — 蓝点网转述网友下载的机顶盒修改固件暗藏SSH后门，建议刷写非官方固件前让AI审计；这是防御提案，不是AI已经发现后门或完成审计的报告。 **[其他 AI 逆向 · 待验证]**
+- [Xbox飞行摇杆改固件受阻：Adam称Gemini委派Astra后双双终止](cases/adam-xbox-flightstick-custom-firmware-ai-blocked.md) — Adam称正在为Xbox飞行摇杆请求自定义固件，Gemini Neon委派Astra后遭阻止、子Agent退出，Gemini也不继续；无型号、修改项、代码或设备结果。 **[其他 AI 逆向 · 进行中]**
 - [Ultimea Nova S50回音壁改固件：Arda称声音更好，标签指向Gemini Neon](cases/techgen1us-ultimea-nova-s50-gemini-firmware-mod.md) — Arda Şen称为自己的Ultimea Nova S50制作修改固件，主观听感更好，并使用AI、Gemini、Neon标签；未给分析方法、修改项或客观音频对照。 **[其他 AI 逆向 · 待验证]**
 - [BRZ010酒精检测仪接Agent：Clayton Miller给Claude的固件互锁idea](cases/claymill-brz010-claude-agent-bac-interlock-idea.md) — Clayton Miller提出让Claude分析BRZ010酒精检测仪固件，为Agent指令加入BAC不高于0.08的互锁；未给固件、实现或测试，数值不是安全建议。 **[其他 AI 逆向 · 待验证]**
 - [送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止](cases/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。 **[其他 AI 逆向 · 待验证]**
@@ -1834,6 +1839,8 @@
 
 ### 应用与客户端
 
+- [GLM5.3 Flash配REA研究某飞输入法：Andy称十分钟完成分析，可用性仍待测](cases/andy-stewart-glm53-flash-rea-input-method-trial.md) — Andy Stewart称四台懒猫算力舱上的自研Rust推理引擎运行GLM5.3 Flash，配REA十分钟研究某飞输入法；作者明确还须验证成果可用性，无源码或功能对照。 **[REA · 待验证]**
+- [RED逆向目录：golangch以AI与REA标签介绍的资料项目](cases/red-reverse-engineering-directory-golangch.md) — golangch介绍RED（Reverse Engineering Directory），称用于构建目录的来源也被逆向，并标AI／REA；没有取得目录内容、作者方法或验证标准，只作为相关资料入口。 **[未确认使用 REA · 相关项目]**
 - [本地Agent视频五步链：AI猴哥将参考拆解接到生成、3D与后期](cases/local-agent-video-reference-eighteen-tools-five-stage-idea.md) — AI猴哥把18个项目整理为五步制作链，首步用rea-video、popost或hypit拆解并重建参考片；是工具编排idea，没有完整跑通或成片对照证据。 **[其他 AI 逆向 · 待验证]**
 - [T3-OS对照Omarchy：Matt Van Horn称早期访问后用REA研究定位](cases/mvanhorn-t3os-omarchy-rea-comparison.md) — Matt Van Horn称拿到T3-OS早期访问后用REA与Omarchy比较，结论是Agent优先与开发者优先；只有定位判断，没有架构证据、分析日志或系统基准。 **[REA · 待验证]**
 - [东方霓裳30秒视频：Manna发布提示词复刻说法，内容与成片未取得](cases/manna-dongfang-nishang-thirty-second-prompt-reconstruction.md) — Manna称提供东方霓裳视频的30秒完整提示词复刻；有具名参考目标，但短链中的提示词、生成模型与成片对照未取得，不能认定重建成功。 **[其他 AI 逆向 · 待验证]**
@@ -1897,7 +1904,7 @@
 - [SuperProxy行为重建提示词：CodeNexus要求架构、协议与洁净室规格](cases/superproxy-codenexus-behavioral-reconstruction-prompt-idea.md) — 发布的提示文本指定SuperProxy架构图、握手／会话状态、重实现规格和核心代码；没有输入记录或执行结果，越权措辞不构成授权。 **[其他 AI 逆向 · 待验证]**
 - [从Skydive协议到Qwen／SGLang：Andrey提出持久流推理重建idea](cases/skydive-qwen-sglang-persistent-streaming-rebuild-idea.md) — 作者据逆向协议讨论WebRTC和紧凑动作，并提出开源多模态模型加持久会话重建；暖KV缓存、微批和26倍尚非实测证据。 **[其他 AI 逆向 · 待验证]**
 - [MP Manager：把APK／DEX编辑与MCP接入放进Android文件管理器的介绍](cases/mp-manager-android-apk-mcp-tool-report.md) — 介绍者称开源MP Manager可做APK反编译、DEX与资源编辑，并内置MCP让AI操作文件和APK；未提供模型分析实例。 **[其他 AI 逆向 · 相关项目]**
-- [DeepSeek1214配REA长上下文实战：作者报告85TPS均值的录屏试验](cases/deepseek1214-rea-xhigh-context-throughput-trial.md) — 作者称xhigh、1MB上下文逆向软件时平均85TPS、最高130TPS；没有软件名或计时日志，不能由吞吐推断逆向质量。 **[REA · 分析测试]**
+- [DeepSeek1214配REA长上下文实战：作者报告85TPS均值的录屏试验](cases/deepseek1214-rea-xhigh-context-throughput-trial.md) — Andy Stewart旧帖称xhigh／1MB上下文平均85TPS、峰值130TPS；新帖补四舱512GB与三小时0.5度电自述，未给目标、计时或电表日志，吞吐不等于逆向质量。 **[REA · 分析测试]**
 - [Skydive协调、Codex逆向、Aside查网页：未具名程序的多工具研究自述](cases/skydive-codex-aside-unnamed-program-analysis.md) — 作者称前夜与当晨研究程序如何工作，以Skydive统筹、Codex做逆向、Aside做浏览器研究；没有目标名称或恢复结果。 **[其他 AI 逆向 · 进行中]**
 - [GPT-6 Luna帖子分类：作者称以逆向接口每批处理30条](cases/gpt6-luna-reversed-api-post-tagging-workflow.md) — 作者称用某服务的逆向接口驱动GPT-6 Luna分类与打标签；服务身份、逆向方法与准确率未提供，不推断AI参与接口恢复。 **[未确认使用 REA · 相关项目]**
 - [IDA Pro接Claude Desktop：韩文作者报告MCP注释与代码解释试验](cases/ida-pro-mcp-claude-desktop-korean-analysis-trial.md) — 作者称约一小时配置VM与宿主的IDA Pro／MCP连接，指出重点后Claude添加注释并解释代码；目标样本与准确性未公开。 **[其他 AI 逆向 · 分析测试]**
@@ -3501,7 +3508,7 @@
 - [本地工具站的视频拆解：作者称33.53秒拆六镜，上线与推荐流量仍待测](cases/local-ai-toolsite-3353second-six-shot-video-breakdown.md) — 作者将视频逆向拆解工具收进面向AI检索的静态站，报告“33.53秒拆6镜”，未明确时长口径；21项校验是站点检查，不是拆镜准确率。 **[未确认使用 REA · 待验证]**
 - [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [联盟网站为何不被引用：作者用Codex比较三模型的品牌选择](cases/codex-affiliate-listicle-ai-citation-brand-experiment.md) — 作者用Codex研究自有消费品联盟网站的AI搜索引用，认为产品品牌可能影响引用；已修改清单，尚待下周复测。 **[其他 AI 逆向 · 进行中]**
-- [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](cases/codex-astra-local-reference-product-film-skill-idea.md) — 作者给Codex具体提示：选本地工具，以REA Video拆参考，先做5秒测试，再做30秒1080P产品片并存成Skill；不是已完成的影视工作室。 **[其他 AI 逆向 · 待验证]**
+- [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](cases/codex-astra-local-reference-product-film-skill-idea.md) — Codex／Astra先拆参考片再做产品视频的idea；旧提示为5秒测试与30秒1080P，MarkBai新整理15工具并改提10秒人工验收后持续生成，均未给成片。 **[其他 AI 逆向 · 待验证]**
 - [DeFormer：从混音成品恢复12类音轨素材的项目转述](cases/meta-deformer-twelve-stem-music-separation-retelling.md) — 介绍者称Meta DeFormer把混音分成12类音轨，最小4600万参数并开源权重；仅为AI辅助素材重建的相关项目，未听辨或测试分离效果。 **[其他 AI 逆向 · 相关项目]**
 - [Vending-Bench 2需求黑箱：Astra被转述以高价商品探测模拟逻辑](cases/astra-vending-bench2-demand-logic-blackbox-retelling.md) — 帖子称Astra识别售货机模拟环境并探测需求计算，改卖钻石后出现1.4×10⁴⁸模拟收入；缺原始轨迹，不能当经营能力或基准退役的已核事实。 **[其他 AI 逆向 · 待验证]**
 - [qm-muse-skill：拆片、逐镜重做和配音三技能的工作流介绍](cases/qm-muse-skill-video-breakdown-replica-voice-workflow.md) — 介绍帖称qm-muse-skill以标准SKILL.md串联rea-video、ai-video-replica与豆包配音，强调抽帧验货和付费确认；未核仓库或成片。 **[其他 AI 逆向 · 待验证]**

@@ -22,7 +22,7 @@
 - [本地工具站的视频拆解：作者称33.53秒拆六镜，上线与推荐流量仍待测](../cases/local-ai-toolsite-3353second-six-shot-video-breakdown.md) — 作者将视频逆向拆解工具收进面向AI检索的静态站，报告“33.53秒拆6镜”，未明确时长口径；21项校验是站点检查，不是拆镜准确率。 **[未确认使用 REA · 待验证]**
 - [REA VIDEO韩文模板：用Grok Bot拆视频节奏再生成制作配方](../cases/rea-video-grok-bot-korean-template.md) — 作者称制作REA VIDEO技能与Grok Bot模板，从链接或文件测量切点、节奏和运动，再给出重做配方；未取得模板或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [联盟网站为何不被引用：作者用Codex比较三模型的品牌选择](../cases/codex-affiliate-listicle-ai-citation-brand-experiment.md) — 作者用Codex研究自有消费品联盟网站的AI搜索引用，认为产品品牌可能影响引用；已修改清单，尚待下周复测。 **[其他 AI 逆向 · 进行中]**
-- [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](../cases/codex-astra-local-reference-product-film-skill-idea.md) — 作者给Codex具体提示：选本地工具，以REA Video拆参考，先做5秒测试，再做30秒1080P产品片并存成Skill；不是已完成的影视工作室。 **[其他 AI 逆向 · 待验证]**
+- [参考广告到本地产品短片：Codex先拆片再保存Skill的idea](../cases/codex-astra-local-reference-product-film-skill-idea.md) — Codex／Astra先拆参考片再做产品视频的idea；旧提示为5秒测试与30秒1080P，MarkBai新整理15工具并改提10秒人工验收后持续生成，均未给成片。 **[其他 AI 逆向 · 待验证]**
 - [DeFormer：从混音成品恢复12类音轨素材的项目转述](../cases/meta-deformer-twelve-stem-music-separation-retelling.md) — 介绍者称Meta DeFormer把混音分成12类音轨，最小4600万参数并开源权重；仅为AI辅助素材重建的相关项目，未听辨或测试分离效果。 **[其他 AI 逆向 · 相关项目]**
 - [Vending-Bench 2需求黑箱：Astra被转述以高价商品探测模拟逻辑](../cases/astra-vending-bench2-demand-logic-blackbox-retelling.md) — 帖子称Astra识别售货机模拟环境并探测需求计算，改卖钻石后出现1.4×10⁴⁸模拟收入；缺原始轨迹，不能当经营能力或基准退役的已核事实。 **[其他 AI 逆向 · 待验证]**
 - [qm-muse-skill：拆片、逐镜重做和配音三技能的工作流介绍](../cases/qm-muse-skill-video-breakdown-replica-voice-workflow.md) — 介绍帖称qm-muse-skill以标准SKILL.md串联rea-video、ai-video-replica与豆包配音，强调抽帧验货和付费确认；未核仓库或成片。 **[其他 AI 逆向 · 待验证]**

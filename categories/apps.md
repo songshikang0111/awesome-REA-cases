@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [GLM5.3 Flash配REA研究某飞输入法：Andy称十分钟完成分析，可用性仍待测](../cases/andy-stewart-glm53-flash-rea-input-method-trial.md) — Andy Stewart称四台懒猫算力舱上的自研Rust推理引擎运行GLM5.3 Flash，配REA十分钟研究某飞输入法；作者明确还须验证成果可用性，无源码或功能对照。 **[REA · 待验证]**
+- [RED逆向目录：golangch以AI与REA标签介绍的资料项目](../cases/red-reverse-engineering-directory-golangch.md) — golangch介绍RED（Reverse Engineering Directory），称用于构建目录的来源也被逆向，并标AI／REA；没有取得目录内容、作者方法或验证标准，只作为相关资料入口。 **[未确认使用 REA · 相关项目]**
 - [本地Agent视频五步链：AI猴哥将参考拆解接到生成、3D与后期](../cases/local-agent-video-reference-eighteen-tools-five-stage-idea.md) — AI猴哥把18个项目整理为五步制作链，首步用rea-video、popost或hypit拆解并重建参考片；是工具编排idea，没有完整跑通或成片对照证据。 **[其他 AI 逆向 · 待验证]**
 - [T3-OS对照Omarchy：Matt Van Horn称早期访问后用REA研究定位](../cases/mvanhorn-t3os-omarchy-rea-comparison.md) — Matt Van Horn称拿到T3-OS早期访问后用REA与Omarchy比较，结论是Agent优先与开发者优先；只有定位判断，没有架构证据、分析日志或系统基准。 **[REA · 待验证]**
 - [东方霓裳30秒视频：Manna发布提示词复刻说法，内容与成片未取得](../cases/manna-dongfang-nishang-thirty-second-prompt-reconstruction.md) — Manna称提供东方霓裳视频的30秒完整提示词复刻；有具名参考目标，但短链中的提示词、生成模型与成片对照未取得，不能认定重建成功。 **[其他 AI 逆向 · 待验证]**
@@ -65,7 +67,7 @@
 - [SuperProxy行为重建提示词：CodeNexus要求架构、协议与洁净室规格](../cases/superproxy-codenexus-behavioral-reconstruction-prompt-idea.md) — 发布的提示文本指定SuperProxy架构图、握手／会话状态、重实现规格和核心代码；没有输入记录或执行结果，越权措辞不构成授权。 **[其他 AI 逆向 · 待验证]**
 - [从Skydive协议到Qwen／SGLang：Andrey提出持久流推理重建idea](../cases/skydive-qwen-sglang-persistent-streaming-rebuild-idea.md) — 作者据逆向协议讨论WebRTC和紧凑动作，并提出开源多模态模型加持久会话重建；暖KV缓存、微批和26倍尚非实测证据。 **[其他 AI 逆向 · 待验证]**
 - [MP Manager：把APK／DEX编辑与MCP接入放进Android文件管理器的介绍](../cases/mp-manager-android-apk-mcp-tool-report.md) — 介绍者称开源MP Manager可做APK反编译、DEX与资源编辑，并内置MCP让AI操作文件和APK；未提供模型分析实例。 **[其他 AI 逆向 · 相关项目]**
-- [DeepSeek1214配REA长上下文实战：作者报告85TPS均值的录屏试验](../cases/deepseek1214-rea-xhigh-context-throughput-trial.md) — 作者称xhigh、1MB上下文逆向软件时平均85TPS、最高130TPS；没有软件名或计时日志，不能由吞吐推断逆向质量。 **[REA · 分析测试]**
+- [DeepSeek1214配REA长上下文实战：作者报告85TPS均值的录屏试验](../cases/deepseek1214-rea-xhigh-context-throughput-trial.md) — Andy Stewart旧帖称xhigh／1MB上下文平均85TPS、峰值130TPS；新帖补四舱512GB与三小时0.5度电自述，未给目标、计时或电表日志，吞吐不等于逆向质量。 **[REA · 分析测试]**
 - [Skydive协调、Codex逆向、Aside查网页：未具名程序的多工具研究自述](../cases/skydive-codex-aside-unnamed-program-analysis.md) — 作者称前夜与当晨研究程序如何工作，以Skydive统筹、Codex做逆向、Aside做浏览器研究；没有目标名称或恢复结果。 **[其他 AI 逆向 · 进行中]**
 - [GPT-6 Luna帖子分类：作者称以逆向接口每批处理30条](../cases/gpt6-luna-reversed-api-post-tagging-workflow.md) — 作者称用某服务的逆向接口驱动GPT-6 Luna分类与打标签；服务身份、逆向方法与准确率未提供，不推断AI参与接口恢复。 **[未确认使用 REA · 相关项目]**
 - [IDA Pro接Claude Desktop：韩文作者报告MCP注释与代码解释试验](../cases/ida-pro-mcp-claude-desktop-korean-analysis-trial.md) — 作者称约一小时配置VM与宿主的IDA Pro／MCP连接，指出重点后Claude添加注释并解释代码；目标样本与准确性未公开。 **[其他 AI 逆向 · 分析测试]**

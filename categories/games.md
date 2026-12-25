@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [WHITEOUT雪境：从四张概念图反推UE5滑雪场景的长提示idea](../cases/whiteout-four-reference-images-ue5-ski-game-idea.md) — Jackson li给出以四张参考图为视觉基准的WHITEOUT开发提示，要求拆解镜头、地形、光照，再用UE5真实截图对照迭代；没有工程、图片内容或可运行Demo，性能均为目标。 **[其他 AI 逆向 · 待验证]**
 - [Road Rash: Jailbreak重建：Claude辅助1717游戏函数匹配，Windows与Switch仍是Alpha](../cases/roadrash-jailbreak-claude-matching-decomp-windows-switch.md) — toxicUnicorn的固定README归功Claude Opus5.5，报告1717游戏函数及原EXE、三overlay字节匹配，并提供Windows／Switch移植；不含crt0和PsyQ库，仍未验证完整通关，本合集未重建。 **[其他 AI 逆向 · 进行中]**
 - [未具名MMORPG重建：作者称用Astra逆向，再以Unity、GIMP与Blender制作](../cases/anonymous-astra63-mmorpg-unity-rebuild.md) — 作者在订阅额度讨论中称正用GPT-6.3 Astra逆向MMORPG、以Unity重建，并用GIMP MCP、ImageGen和Blender制作素材；未给游戏名、仓库或可玩结果。 **[其他 AI 逆向 · 进行中]**
 - [Three.js重做Space Cadet弹球：GLM 5.3 Flash尝试，弹球机制仍未完成](../cases/space-cadet-threejs-glm53-flash-rebuild.md) — 作者介绍以Three.js和云端GLM 5.3 Flash重建微软Space Cadet弹球的尝试，并称含任务管理器；明确弹球机制尚待修，不等于可玩移植。 **[其他 AI 逆向 · 进行中]**

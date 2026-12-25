@@ -3,6 +3,10 @@
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](../cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
+- [ESP32-S3当DECT无绳电话基站：转述称Claude与Codex辅助，一套真机测试](../cases/esp32s3-ai-dect-cordless-base-station.md) — 两帖介绍用ESP32-S3的Wi-Fi射频实现DECT基站，归因Claude Code与Codex在人指导下编写；仅M5Stamp S3与Gigaset A415一套据报测试，未获射频型号认证。 **[其他 AI 逆向 · 进行中]**
+- [ESP32维修旧Nokia：Dan称与Codex制作备份刷写工具，七款手机真机测试](../cases/dan-codex-esp32-nokia-service-tool.md) — Dan为现代硬件维修旧Nokia制作ESP32-D0WD工具，明确归因Codex，报告3310等七型号真机测试；备份、刷写校验、EEPROM与救砖功能尚未在此复验。 **[其他 AI 逆向 · 进行中]**
+- [机顶盒魔改固件先交AI审计：蓝点网由SSH后门事件提出的防御idea](../cases/landiantech-modified-settop-firmware-ai-audit-idea.md) — 蓝点网转述网友下载的机顶盒修改固件暗藏SSH后门，建议刷写非官方固件前让AI审计；这是防御提案，不是AI已经发现后门或完成审计的报告。 **[其他 AI 逆向 · 待验证]**
+- [Xbox飞行摇杆改固件受阻：Adam称Gemini委派Astra后双双终止](../cases/adam-xbox-flightstick-custom-firmware-ai-blocked.md) — Adam称正在为Xbox飞行摇杆请求自定义固件，Gemini Neon委派Astra后遭阻止、子Agent退出，Gemini也不继续；无型号、修改项、代码或设备结果。 **[其他 AI 逆向 · 进行中]**
 - [Ultimea Nova S50回音壁改固件：Arda称声音更好，标签指向Gemini Neon](../cases/techgen1us-ultimea-nova-s50-gemini-firmware-mod.md) — Arda Şen称为自己的Ultimea Nova S50制作修改固件，主观听感更好，并使用AI、Gemini、Neon标签；未给分析方法、修改项或客观音频对照。 **[其他 AI 逆向 · 待验证]**
 - [BRZ010酒精检测仪接Agent：Clayton Miller给Claude的固件互锁idea](../cases/claymill-brz010-claude-agent-bac-interlock-idea.md) — Clayton Miller提出让Claude分析BRZ010酒精检测仪固件，为Agent指令加入BAC不高于0.08的互锁；未给固件、实现或测试，数值不是安全建议。 **[其他 AI 逆向 · 待验证]**
 - [送女儿前重写玩具相机：Constantine称Claude请求被降级与阻止](../cases/confrantzeskos-toy-camera-claude-firmware-rewrite-blocked.md) — Constantine Frantzeskos称圣诞礼物玩具相机软件差、电池表现异常，于是要求Claude重写固件与软件，但报告遭降级和阻止；无分析或修复产物。 **[其他 AI 逆向 · 待验证]**
