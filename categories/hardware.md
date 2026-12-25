@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [16位计算机教学演示：作者称Claude制作，可反编译并检查CPU与内存](../cases/claude-sixteen-bit-computer-decompile-learning-project.md) — 作者称Claude做了16位计算机演示，可创建、反编译、观察CPU和内存并编写OS；NPU及CUDA式GPU仅后续设想，未取得实现或观看演示。 **[其他 AI 逆向 · 进行中]**
 - [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏自行车导航转述](../cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — RetroChainer转述PopaSpinka用40美元ESP32-S3圆屏与Claude Opus5.5做自行车导航，仿极品飞车视觉并加随机赛车和红色Roadster模式；不是逆向Garmin或完整游戏移植。 **[其他 AI 逆向 · 待验证]**
 - [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](../cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
 - [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](../cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**

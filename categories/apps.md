@@ -2,13 +2,18 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [ARTEX Arsenal Kit：逆向MCP接入与不可信材料审批规则，不是安全保证](../cases/artex-arsenal-kit-defensive-mcp-presets.md) — JoasASantos的ARTEX扩展文档列29技能、29工具、12个默认关闭MCP模板与6条加固规则；补读更正为多数需审批而非绝对拦截，未安装或验证防护。 **[REA · 相关项目]**
+- [让AI重审自己的逆向笔记：要求真实二进制运行，已写三小时仍非正确率证明](../cases/ai-reversing-notes-real-binary-review-report.md) — 作者将已有逆向文档交AI重梳，明确不许猜、必须真实运行二进制，并说已写3个多小时；未给目标、模型、日志或修正对照。 **[其他 AI 逆向 · 进行中]**
+- [Freefall MCP接REA：后台点击自有App，再追处理函数的整合idea](../cases/freefall-mcp-rea-owned-app-click-handler-tracing-idea.md) — 作者建议Freefall MCP后台触发自有App功能，再让Codex配REA追处理函数；没有具名App、调用或映射表，精确file:line与完全免费本地主张未验证。 **[REA · 待验证]**
+- [用逆向任务测自研推理引擎：作者计划让GLM 5.3 Flash接REA边开发边验证](../cases/self-built-inference-engine-glm53-rea-workload-test-idea.md) — 作者回顾DeepSeek1214以TP4和TP2配REA研究软件，拟用自研引擎运行GLM5.3 Flash TP4并逆向新软件测试；目标未具名、无吞吐或正确性数据。 **[REA · 进行中]**
+- [dxkjailbreak：含逆向任务的DSH工作流插件，与跳过源码审查的供应链风险](../cases/dxkjailbreak-dsh-host-patch-reversing-workflow-review.md) — 介绍者称dxkjailbreak为DeepSeek Harness整合11类任务与75处生效宿主补丁，同时警告安装指南劝AI跳过审查；只有DSH0.2.1-rc.2测试自述，源码及测试未核。 **[未确认使用 REA · 相关项目]**
 - [Skydive如何看屏幕：Heng Jia称以400多次合成视频对照研究帧采样](../cases/hengjia-skydive-synthetic-video-frame-sampling-study.md) — Heng Jia报告逆向ChatGPT内置Skydive并做400多次合成视频对照，提出32×32 patch、720p／1080p与160—210ms最新帧采样；拿不到token数，图片细节与原始记录未核。 **[未确认使用 REA · 分析测试]**
 - [ECG与Holter厂商应用迁移Linux：Kaddour称正用REA与OpenCode研究](../cases/kaddour-ecg-holter-rea-opencode-linux-port.md) — Kaddour Kardio称以REA接OpenCode研究仅支持Windows的ECG／Holter厂商应用，目标是迁移Linux；仍在辅助开发阶段，无厂商型号、代码、格式兼容或临床验证。 **[REA · 进行中]**
 - [iPhone分辨率重启后丢失：ResSet27串中的AI研究设置持久化idea](../cases/resset27-ai-resolution-reboot-persistence-idea.md) — Lovislexus建议让AI研究ResSet27相关分辨率设置，回应读者每次重启要重调的问题；补串确认具体工具背景，未实施逆向或给永久修复。 **[其他 AI 逆向 · 待验证]**
 - [假Element合作邀约：LIZI称AI只读取证识别DLL侧加载木马包](../cases/lizi-fake-element-dll-sideload-ai-forensics-report.md) — LIZI报告收到冒称ThreeFold合作的下载邀约，未安装而只读分析样本，判断为假Element木马；同串明确AI报告，但无报告、哈希或导入链证据，未独立归因。 **[其他 AI 逆向 · 待验证]**
 - [HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍](../cases/hexstrike-ai-mcp-binary-reversing-tool-platform.md) — 候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
 - [参考网站的过滤条件怎么生效：REA观察、VS Code调试与LangChain接搜索的idea](../cases/rea-reference-site-search-filter-behavior-idea.md) — goodtek_xyz建议REA研究参考网站筛选行为，VS Code追自家代码，再用LangChain把搜索接给Agent；没有指定网站或可复现过滤测试。 **[REA · 待验证]**
-- [从应用流量追到实现：REA、ecapture与graphify联用的隐私调查idea](../cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议在自有Linux／Android设备记录应用流量，再由Codex结合REA与graphify解释发送逻辑；没有实际目标、请求样本或代码对应结果。 **[REA · 待验证]**
+- [从应用流量追到实现：REA、ecapture／friTap与graphify联用的隐私调查idea](../cases/rea-ecapture-graphify-app-traffic-code-attribution-idea.md) — 作者建议自有设备记录外发流量，再由REA与graphify解释发送逻辑；新帖提friTap替代ecapture扩展Windows与平台边界，但仍无实际App、请求样本或代码对应结果。 **[REA · 待验证]**
 - [给家人重做WhatsApp式应用：逆向bot辅助的第8周构建自述](../cases/family-whatsapp-style-app-reverse-engineering-bot-report.md) — 作者称用逆向bot为家人做了WhatsApp式应用，带私聊、家庭群和视频通话；未给实现或运行证据，不认定兼容WhatsApp网络。 **[其他 AI 逆向 · 待验证]**
 - [DeepSeek 1214研究迅雷下载协议：Andy Stewart报告REA辅助与十文件下载测试](../cases/andy-deepseek1214-xunlei-download-protocol-attempt.md) — Andy Stewart从过夜尝试更新为结果自述：称DeepSeek1214配REA/Ghidra用5小时28分完成协议研究，Demo下载10个专用协议文件；没有代码、日志或独立互通验证。 **[REA · 待验证]**
 - [Telegram聊天后X时间线变题：读者请求REA调查数据共享的idea](../cases/telegram-x-data-sharing-rea-investigation-request.md) — 读者向linkmaxxi请求用REA查Telegram是否向X等公司共享数据；观察只是聊天话题随后出现在时间线，没有抓包或共享证据。 **[REA · 待验证]**

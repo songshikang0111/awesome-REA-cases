@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [OMDU Revival：Claude Code辅助重建关服塔防游戏的后端与代理DLL](../cases/omdu-revival-claude-server-emulator-proxy.md) — Orcs Must Die! Unchained关服后的本地后端重建，README明确归功Claude Code；项目报告生存流程真机可用，但联机、Sabotage及部分模式仍待游戏内验证，本合集未运行。 **[其他 AI 逆向 · 进行中]**
 - [PengVIn的GTA VI Linux移植：34.3fps与97.8%可玩率的未核转述](../cases/pengvin-gta-vi-claude-linux-port-secondary-claim.md) — Curing称PengVIn以Claude改写Xbox版GTA VI兼容层，迁至Radicle，报告Linux光追34.3fps与97.8%可玩；未提供仓库、配置、基准或新闻原文，不能作成功移植认证。 **[其他 AI 逆向 · 待验证]**
 - [任务标记放错位置怎么办：METRO 33讨论串中的AI反编译修bug想法](../cases/metro-33-quest-marker-ai-decompile-repair-idea.md) — rbpea回忆任务标记错位让自己耗费两小时以上，提出能否用AI反编译修阻断bug；同串称游戏METRO 33，未确认版本或启动项目。 **[其他 AI 逆向 · 待验证]**
 - [Polygonizer：Claude Code辅助把南梦宫老机板替换为PC，保留机柜联机](../cases/polygonizer-claude-namco-arcade-cabinet-lan.md) — LuKa-86的Polygonizer整合上游重建与新移植，面向真实街机柜LAN保存；v0.14.0介绍称37游戏，较晚文档已至0.17.1，Linux真机与完整机厅配置仍未验证。 **[其他 AI 逆向 · 进行中]**

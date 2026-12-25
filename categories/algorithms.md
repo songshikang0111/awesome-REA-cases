@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [参考片拆镜、胶囊运镜、物理破坏：rea-video与Physika串联的idea](../cases/rea-video-capsule-camera-physika-reference-pipeline-idea.md) — 作者建议rea-video先拆参考片，再用137个胶囊运镜模板和Physika接物理效果；是备用工作流，没有目标成片或端到端实测，准确率和加速数字仍为转述。 **[其他 AI 逆向 · 待验证]**
+- [《醒春》视频反推提示：作者称先让AI复刻，再逐句人工校对优化](../cases/xingchun-reference-video-ai-prompt-reconstruction.md) — 作者回应《醒春》提示词分享请求，称按原视频让AI一比一重建后逐句校对优化；未取得提示正文、参考片、模型或成片对照，不能确认像素或时间一致。 **[其他 AI 逆向 · 待验证]**
 - [微信马赛克恢复：DarkM称Ultra失败后Persistent模式12分钟成功](../cases/darkm-wechat-mosaic-persistent-neon-log-check-report.md) — DarkM补发旧测试，称Ultra多次失败、切Persistent后12分钟恢复微信马赛克文字，再让Gemini Neon检查日志；未取得样本、原文、日志或模式归属，不证明新算法可被恢复。 **[其他 AI 逆向 · 待验证]**
 - [Creader：从书中人物心智与因果叙事反向构建数字人大脑的自述](../cases/creader-narrative-character-mind-digital-brain.md) — timtimtim称Creader从保护人类写作转向人物心智提取与数字人大脑，曾以此参加西岸艺术周；未提供模型、作品工程或评测，不等于恢复真实意识。 **[其他 AI 逆向 · 进行中]**
 - [Secret Level战锤片段：Astra从44秒战斗视频重建自由视角3D的转述](../cases/astra63-warhammer-secret-level-free-camera-reconstruction.md) — Not In Your Feed转述GPT-6.3 Astra从Secret Level战斗镜头重建Blender场景；同时指出薄片投影失败和烟尘遮挡限制，未取得工程或观看对照。 **[其他 AI 逆向 · 待验证]**
@@ -24,7 +26,7 @@
 - [财道Muse技能商城：新增拆镜和换主体重做入口的作者自述](../cases/caidao-muse-skill-store-video-reconstruction-entry.md) — 作者称xykevinai/caidao-skill-store增至81技能，加入视频逆向拆解与AI复刻；提供Muse按需求找、检查再安装的入口，未有具体成片或安全测试。 **[其他 AI 逆向 · 进行中]**
 - [地址采集与逐帧对齐：用AI反推交易策略痛点的系统化idea](../cases/ai-frame-aligned-trading-address-strategy-study-idea.md) — 作者建议多维采集地址并录制对齐时间戳的数据，交AI逐帧分析策略与痛点；没有目标、实现、回测或收益，不是盈利系统。 **[其他 AI 逆向 · 待验证]**
 - [Argusic试跑rea-video：固定版本安装与88项测试，不等于拆片准确率](../cases/argusic-rea-video-c6cbc91-install-smoke-test.md) — Argusic称Agent在干净机器5分钟装好c6cbc91版rea-video，18子命令响应、88测试通过，测试输入的decompose/probe/summary可用；未重跑或核验视频分析质量。 **[其他 AI 逆向 · 分析测试]**
-- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](../cases/rea-video-muse-video2-video-md-remake-workflow.md) — rea-video拆片接Muse Video 2换主体；英文补链回复重申先提取镜头、运镜和声音线索，再生成，补出capsule-cinema名称，但未新增成片对照，准确率宣传仍无依据。 **[其他 AI 逆向 · 待验证]**
+- [VIDEO.md接Muse Video 2：先用rea-video拆片，再换主体重做的工作流](../cases/rea-video-muse-video2-video-md-remake-workflow.md) — rea-video拆参考片再交Muse Video 2换主体；新帖自报12秒手势舞一镜到底左右对照且没手写运镜词，但未取得影片或配方，不能确认手势、节拍与相似度。 **[其他 AI 逆向 · 待验证]**
 - [平潭蓝眼泪合成图：反推同一提示词再给四种模型对照](../cases/pingtan-blue-tears-image-prompt-four-model-comparison.md) — 作者从本地模型合成的蓝眼泪人像反推提示，再给Midjourney V9、ChatGPT、grok、Seedream5.5生成；原背景为自摄照片，没有评分或独立新会话信息。 **[其他 AI 逆向 · 分析测试]**
 - [ReaVideo Bench：用17条视频比较模型的动作与运镜拆解](../cases/reavideo-bench-seventeen-video-model-breakdown-comparison.md) — 榜单介绍称按5类17条视频、9个维度比较GPT 6.3 Astra、Gemini 4 Neon与Opus5.5，GPT/Gemini总体并列；评分表与复刻质量尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Colab上的验证码参数回溯：作者尝试开源模型辅助研究](../cases/colab-open-model-selection-captcha-parameter-tracing.md) — 作者称在Colab部署开源未审查模型，尝试回溯选择验证码参数；没有说明服务、模型或参数，也没有验证记录，不认定已绕过验证码。 **[其他 AI 逆向 · 进行中]**
@@ -116,7 +118,7 @@
 - [借景水彩到模拟iPad录屏：Astra与C++从终稿反推笔画的视频重建转述](../cases/astra-ipad-watercolor-cpp-stroke-video-reconstruction.md) — AI 产品普洱转述Astra以ImageGen终稿反推数百矢量笔画，用C++模拟15阶段绘画及iPad交互，渲染1092帧；不是Procreate内部逆向，参数与末帧一致均未复核。 **[其他 AI 逆向 · 待验证]**
 - [Codex学EnkaNetwork蓝图格式：先生成并导入，路由与压缩仍在研究](../cases/codex-enka-blueprint-format-routing-reconstruction.md) — shrimpapplepro称Codex学习配方、布局与EnkaNetwork文件格式后生成蓝图并导入网站；仍在学逻辑和路由，未完成整理压缩。 **[其他 AI 逆向 · 进行中]**
 - [900笔交易仍没找到模式：SamKramerX用Claude反推SolTraderLS策略的失败报告](../cases/soltrader-claude-900-transactions-no-pattern-report.md) — SamKramerX称用Claude反推SolTraderLS策略，找到900笔交易却未识别真实模式；不能由一次失败证明策略不可复制。 **[其他 AI 逆向 · 分析测试]**
-- [从Astra发布片反推制作配方：参考动作库、真实UI与Agent自审的流程idea](../cases/astra-launch-video-motion-library-reconstruction-workflow.md) — 发帖者称反推GPT-6.3 Astra发布片流程，建议拆参考动作库、给真实UI资产并让Agent审渲染；52秒／3000万tokens为其转述的原片数字，不是本人重建计时。 **[其他 AI 逆向 · 待验证]**
+- [从Astra发布片反推制作配方：参考动作库、真实UI与Agent自审的流程idea](../cases/astra-launch-video-motion-library-reconstruction-workflow.md) — 从Astra发布片反推参考动作库与Agent自审流程；新转述补充Dominik归因、多Agent分工、最多三轮审片和禁止拷贝原片的约束，未取得文章、工程或输出对照。 **[其他 AI 逆向 · 待验证]**
 - [从Opus级宣传片拆分镜：XiXi的Antigravity与Flow复刻工作流](../cases/antigravity-neon-flow-opus-promo-recreation.md) — XiXi称用Antigravity分析官方参考片，再以Neon、Flow和Nano Banana 3找素材、生图并合成；承认幻觉与审美仍需详细人工提示，未核成片。 **[其他 AI 逆向 · 待验证]**
 - [把fern的3D纪录片风格重做：F*ck Scales的Claude相关自述](../cases/fern-3d-documentary-style-claude-recreation-report.md) — 作者称逆向fern的3D纪录片风格并分享材料和视频，生成费为零但另付Claude订阅；没有观看视频、读材料或核验效果，作者的误报解释也未验证。 **[其他 AI 逆向 · 待验证]**
 - [一个提示词重做Kurzgesagt风格：F*ck Scales在新帖回顾旧尝试](../cases/kurzgesagt-one-prompt-style-recreation-recollection.md) — 在介绍fern项目时，作者回忆约一个月前用一个提示词做Kurzgesagt风格；未取得旧帖、提示和结果，不把夸张传播用语当真实热度或替代原频道。 **[其他 AI 逆向 · 待验证]**

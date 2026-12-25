@@ -1,7 +1,7 @@
 # VIDEO.md into Muse Video 2: a rea-video breakdown and subject-replacement workflow
 
 Category: Algorithms and feature recovery · Other AI-assisted work
-Record date: 2026-12-18
+Record date: 2026-12-19
 Stage: Needs verification
 
 At 13:07:02 Beijing time on December 18, 2026, a Chinese post says its author installed rea-video after Muse Video 2 launched, used it to inspect a reference video shot by shot offline, then gave VIDEO.md to Muse for a similar production. The goal is reducing manual prompting of shots, camera movement, rhythm and sound while replacing characters or products with the user's own material. The post describes report.html/PDF reports and a VIDEO.md format that agents read in layers, and proposes capsule-cinema assembly along the original timeline. These are the post's workflow claims, not artifacts obtained here.
@@ -11,6 +11,8 @@ At 15:51:37, another candidate repeats the combination and explicitly says it ha
 A new candidate at 18:48:59 likewise proposes installing rea-video into Muse and handing the analysis to Muse Video 2, but explicitly ends by saying the writer will test after installation. This publisher is still planning a trial, not adding successful installation or finished output. It says recipes default to MiniMax H3 and can target other models. No recipe or comparison was obtained, so analysis accuracy and output similarity are unvalidated. The three writers' identities are not linked; the later plan neither disproves someone else's installation account nor forms one person's completion timeline with the earlier posts.
 
 The first post claims seven video classes, twelve lighting styles and 99.6–100% accuracy, but gives no task definition, denominator, test set or scoring method. Those figures are not treated as reliable accuracy. Thirty-second native synchronized audio/video is the post's description of Muse, not a validated output duration from this workflow. Basic offline, key-free processing does not establish that AI semantic understanding and cloud generation are entirely free or transmit nothing. No model calls, VIDEO.md, reports or output comparisons were obtained, and nothing was installed, run or independently reproduced. Use of the main REA tool is unspecified; rea-video is not morluto/rea.
+
+An English reply at 20:50:26 on December 18 restores repository and capsule-cinema links reportedly lost to auto-translation, reiterating shot timing, camera and audio extraction before generation. Its 20K stars and free offline processing remain author claims. A new candidate at 20:45:00 on December 19 reports a trial: an AI hand-dance reference on the left and a remake on the right, a 12-second single take, no manually written camera prompts, and subject/scene changes following the reference's actions and beats. It claims mobile or web Muse can run it. The sealed snapshot is 2 likes, 388 views, 0 reposts and 1 reply. These are the writer's descriptions of footage; the comparison was not obtained or watched here, so finger actions, editing continuity, timing and original-asset proportions cannot be checked. This account neither changes another writer's still-pending stage nor validates advertised accuracy. No audio/video was processed or generated.
 
 Sealed candidates respectively: 56 likes/6,517 views/5 reposts/5 replies; 1 like/32 views/0 reposts/0 replies. Engagement is neither accuracy nor finished-output validation.
 Sealed 18:48:59 candidate: 0 likes, 54 views, 0 reposts, 3 replies. The trial is explicitly pending, not a completed comparison.
@@ -22,5 +24,6 @@ An English reply at 20:50:26 Beijing time on December 18, 2026 says X auto-trans
 - [Later installation self-report for the same combination, December 18, 2026 at 15:51:37 Beijing time](https://x.com/i/status/2133832542101160363)
 - [Same-combination plan explicitly awaiting installation and testing, December 18, 2026 at 18:48:59 Beijing time](https://x.com/i/status/2133877176382672970)
 - [Link-restoration reply for English readers and capsule-cinema workflow explanation, December 18, 2026 at 20:50:26 Beijing time](https://x.com/i/status/2133907740355690530)
+- [Reported 12-second hand-dance comparison without manual camera prompts, December 19, 2026 at 20:45:00 Beijing time](https://x.com/i/status/2134268762643685657)
 
 [中文](../rea-video-muse-video2-video-md-remake-workflow.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/algorithms.md)
