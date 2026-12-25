@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [把极品飞车式地图搬到车把：PopaSpinka的Claude圆屏自行车导航转述](../cases/popaspinka-esp32s3-need-for-speed-bike-navigation-report.md) — RetroChainer转述PopaSpinka用40美元ESP32-S3圆屏与Claude Opus5.5做自行车导航，仿极品飞车视觉并加随机赛车和红色Roadster模式；不是逆向Garmin或完整游戏移植。 **[其他 AI 逆向 · 待验证]**
 - [父母家的电视盒：Leon称AI排查发现伪装语音助手的固件木马](../cases/leon-tvbox-ai-firmware-voice-assistant-malware-audit.md) — Leon称路由器报警后让AI深查电视盒，报告系统语音助手伪装、热更新与21天超过1T上行，怀疑住宅代理滥用；无型号、样本或日志，未独立取证。 **[其他 AI 逆向 · 待验证]**
 - [联想Windows调度接Fedora：m0ch0n的Claude迁移自述与节能扩展idea](../cases/lenovo-windows-scheduling-claude-fedora-report.md) — m0ch0n称Claude逆向联想Windows调度优化并装进Fedora，双显卡切换更顺；同串想进一步研究Intel EPP与外设节能，没有代码、计时或功耗测量。 **[其他 AI 逆向 · 待验证]**
 - [486老电脑接现代Agent：Win3.1、软盘研究与RS232桥接的转述](../cases/486-win31-antigravity-rs232-legacy-agent-bridge-retelling.md) — Daydreamer转述1997年486经USB软驱研究授权盘、RS232连现代主机后接上Antigravity CLI；未取得原项目，不称LLM在16MB电脑原生运行。 **[其他 AI 逆向 · 待验证]**

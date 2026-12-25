@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Skydive如何看屏幕：Heng Jia称以400多次合成视频对照研究帧采样](../cases/hengjia-skydive-synthetic-video-frame-sampling-study.md) — Heng Jia报告逆向ChatGPT内置Skydive并做400多次合成视频对照，提出32×32 patch、720p／1080p与160—210ms最新帧采样；拿不到token数，图片细节与原始记录未核。 **[未确认使用 REA · 分析测试]**
+- [ECG与Holter厂商应用迁移Linux：Kaddour称正用REA与OpenCode研究](../cases/kaddour-ecg-holter-rea-opencode-linux-port.md) — Kaddour Kardio称以REA接OpenCode研究仅支持Windows的ECG／Holter厂商应用，目标是迁移Linux；仍在辅助开发阶段，无厂商型号、代码、格式兼容或临床验证。 **[REA · 进行中]**
 - [iPhone分辨率重启后丢失：ResSet27串中的AI研究设置持久化idea](../cases/resset27-ai-resolution-reboot-persistence-idea.md) — Lovislexus建议让AI研究ResSet27相关分辨率设置，回应读者每次重启要重调的问题；补串确认具体工具背景，未实施逆向或给永久修复。 **[其他 AI 逆向 · 待验证]**
 - [假Element合作邀约：LIZI称AI只读取证识别DLL侧加载木马包](../cases/lizi-fake-element-dll-sideload-ai-forensics-report.md) — LIZI报告收到冒称ThreeFold合作的下载邀约，未安装而只读分析样本，判断为假Element木马；同串明确AI报告，但无报告、哈希或导入链证据，未独立归因。 **[其他 AI 逆向 · 待验证]**
 - [HexStrike AI：把二进制逆向与其他安全工具接到Agent的MCP平台介绍](../cases/hexstrike-ai-mcp-binary-reversing-tool-platform.md) — 候选介绍0x4m4/hexstrike-ai以MCP连接AI与安全工具，包含二进制逆向；150+工具、12+Agent与15311星均为介绍主张，未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
@@ -727,7 +729,7 @@
 - [未具名逆向尝试：Tatenda Zhou称耗掉三次额度重置仍未完成](../cases/tatenda-unnamed-reversing-three-quota-resets-report.md) — 在AI额度讨论中，Tatenda Zhou建议试付费软件逆向或3D场景，称自己用了三次重置而逆向仍未结束；目标、模型和进度未披露，不能换算成工时。 **[未确认使用 REA · 进行中]**
 - [Inside Grok Bot：Kunal用自有机器人日志拆解持久机器、worker与审批](../cases/kunal-grokbot-log-based-architecture-teardown.md) — Kunal Malhotra以20个bot的290轮对话、1541后台记录和5074审计事件研究Grok Bot架构；区分日志观察、文档和推断，未公开完整数据或确认AI辅助分析。 **[未确认使用 REA · 相关项目]**
 - [Universal AI Reverse Engineering：IMRAN AHMED开发应用分析与重建平台](../cases/imran-universal-ai-reverse-engineering-platform.md) — IMRAN AHMED宣布开发端到端应用研究平台，计划覆盖UI、工作流、数据库/API架构、代码生成与测试；未给具体目标、源码或已运行结果。 **[其他 AI 逆向 · 进行中]**
-- [muse2api：AI少年介绍把Muse网页服务接成兼容API的非官方桥接](../cases/muse2api-unofficial-web-api-bridge.md) — 清单称muse2api逆向Muse网页端，提供OpenAI兼容的对话、图像与视频API，含账号池与48小时续期；非官方且有账号风险，未核源码或调用。 **[未确认使用 REA · 相关项目]**
+- [muse2api：非官方Muse网页API桥接与账号额度调度的转述](../cases/muse2api-unofficial-web-api-bridge.md) — muse2api将Muse网页服务接为兼容API；12月19日新转述补默认双并发、额度冷却与4—30秒视频参数，但额度周期说法不一致，未审调度或调用，仍有封号风险。 **[未确认使用 REA · 相关项目]**
 - [muse4ai：用Windows本地Muse会话向Agent开放REST／MCP的项目转述](../cases/muse4ai-local-session-rest-mcp-bridge.md) — 清单与公开README描述muse4ai用Windows本地会话，经REST/MCP/OAuth让Agent调用图像视频；文档说OAuth需屏幕确认码，未审实现、权限或生成结果。 **[未确认使用 REA · 相关项目]**
 - [museAPI-video：基于muse2api网页桥接的自托管视频创作站转述](../cases/museapi-video-self-hosted-creation-workbench.md) — AI少年称museAPI-video在muse2api基础上提供账号额度、任务编排、预览和画布；继承非官方网页接口风险，本地创作站不等于离线模型推理。 **[未确认使用 REA · 相关项目]**
 - [Antigravity遥测开关：用户称研究内部proto后由magpie代设，未核流量变化](../cases/antigravity-magpie-telemetry-settings-proto-report.md) — daoche_wuzui称研究Antigravity内部设置proto，以magpie已有OAuth会话代关遥测并收到200；未读截图或复查设置，响应不证明遥测实际停止。 **[未确认使用 REA · 待验证]**
