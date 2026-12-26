@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [电网地图到大负荷接入估算：AI辅助重构HILL／HILLGA研究的六天自述](../cases/ai-grid-hill-hillga-large-load-study-reconstruction.md) — 作者称用AI六天拆电厂、负荷、线路和SPP规则，为新墨西哥数据中心估算电网升级；无监管对照、误差或可复查模型。 **[其他 AI 逆向 · 待验证]**
+- [GPT-Ada与Higgsfield分析梵高技法：379幅作品、C++笔触重建的转述](../cases/gpt-ada-higgsfield-vangogh-brushstroke-analysis.md) — 两帖转述GPT-Ada配Higgsfield插件分析379幅画、信件及笔触方向，再以C++作112000次数字笔触；未核程序或分析方法。 **[其他 AI 逆向 · 待验证]**
+- [收费演示先让Astra拆流程：Kling生成、逐帧查错与修复的idea](../cases/astra-kling-demo-workflow-frame-repair-reconstruction.md) — 发帖者设想把演示帖交Astra调查，反推Kling 4.5生成后逐帧找坏帧再修复的流程，未给实测对照。 **[其他 AI 逆向 · 待验证]**
+- [Socialforme品牌片A/B：rea-video同参考、Claude与Codex对比的未揭晓实验](../cases/socialforme-rea-video-claude-codex-ab-remake.md) — 葡语作者称用相同参考片、rea-video与一句提示，让Claude和Codex GPT-6.3换Socialforme品牌及吉祥物；称一方更快更好但未给对应身份。 **[其他 AI 逆向 · 分析测试]**
 - [用神经网络反推电生理模型：从电流与膜电位寻找HH式变量的idea](../cases/neural-fit-hodgkin-huxley-input-output-idea.md) — 作者计划以经典神经元公式生成或文献中的数据训练网络，观察仅凭注入电流与膜电位是否形成类似HH门控变量的内部结构；未报告实施。 **[其他 AI 逆向 · 待验证]**
 - [0x90的bin2bin保护测试：AI仿真解题与GEN5未测边界的转述](../cases/0x90-bin2bin-ai-vm-protection-test-report.md) — 介绍称Gemini4 Neon、Mythos2与DeepSeek Flash通过0x90早期VM保护题，DeepSeek用七小时；GEN5没有公开基准，不能推断绝对防逆向。 **[其他 AI 逆向 · 分析测试]**
 - [Omnibuz：作者自述研究AI为何推荐部分App与SaaS、忽略其他产品](../cases/omnibuz-ai-app-saas-recommendation-research.md) — 作者在交流回复中称正在做Omnibuz，反推AI工具的产品推荐差异；没有具体模型、实验、数据或可用产品验证。 **[未确认使用 REA · 进行中]**

@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4245 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4260 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（774）
-- [硬件与设备互通](categories/hardware.md)（1069）
-- [应用与客户端](categories/apps.md)（1681）
-- [算法与功能重建](categories/algorithms.md)（721）
+- [游戏与游戏保存](categories/games.md)（780）
+- [硬件与设备互通](categories/hardware.md)（1071）
+- [应用与客户端](categories/apps.md)（1684）
+- [算法与功能重建](categories/algorithms.md)（725）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,12 @@
 
 ### 游戏与游戏保存
 
+- [REA解包之后：未具名游戏重制Godot，流程复刻仍卡住](cases/rea-game-unpack-godot-flow-rebuild-attempt.md) — 作者称REA基本完成游戏解包，但交互、对话和剧情没有可直接复刻的方法，Godot重制仍是大工程。 **[REA · 进行中]**
+- [Gemini Neon逆向老游戏三天无进展：作者反复纠错的失败记录](cases/gemini-neon-old-game-three-day-stalled-reversing.md) — 作者称Gemini Neon逆向一款老游戏三天没进展，需靠人的工程直觉纠正明显错误，否则模型一路进入死胡同。 **[其他 AI 逆向 · 进行中]**
+- [Pool 'm Up：luizluan以AI与Ghidra重建1998台球，七套测试不等于完整玩法](cases/pool-m-up-luizluan-ai-cpp20-wasm-rebuild.md) — 介绍称luizluan用AI、Ghidra、C++20与Wasm重建Pool 'm Up，列2261函数、七套测试通过；球、杆、部分界面与准确性仍未完。 **[其他 AI 逆向 · 进行中]**
+- [Batman & Robin原生重建：Claude Code、1343个C函数与分层行为对照](cases/batman-robin-crabsmack-claude-native-rebuild.md) — crabsmack项目报告字节一致反汇编、1343个C函数及209录制／1270万同步点；默认宽屏改玩法，自动测试不是广域网或全部状态证明。 **[其他 AI 逆向 · 分析测试]**
+- [ReClaw v0.2 Alpha：Claude辅助Captain Claw重实现，多机种报告仍有14关缺陷](cases/reclaw-captain-claw-claude-engine-reimplementation.md) — 介绍称eHerbaciarz以Claude、OpenClaw和claw-web重做Captain Claw，报告八boss及主机60FPS；14关仍有bug、老3DS／2DS未核。 **[其他 AI 逆向 · 进行中]**
+- [OutRunners v2.0.4：Claude／Qwen辅助街机重建，17段验证不替代全平台真机测试](cases/outrunners-cheviman-claude-qwen-native-rebuild.md) — 介绍称cheviman完成OutRunners全程序C重建，以17录制对照十终点和声音；多平台GPU优化与CRT滤镜仍有真机未测项。 **[其他 AI 逆向 · 进行中]**
 - [Banished重建为Rust：Claude Code与17个Agent、原程序参考测试的转述](cases/banished-rust-claude-seventeen-agent-reference-testing.md) — 帖子称有人以Claude Code重建Banished，用17个专业Agent的工具链和原游戏函数检查Rust实现，随机数也对照；未给完成比例或测试工件。 **[其他 AI 逆向 · 进行中]**
 - [MengTo／Alderford Game Skills：拆参考特效、three.js重做与画面对比的介绍](cases/mengto-alderford-game-skills-effect-reconstruction.md) — 清单称游戏技能可拆招式特效并用three.js重建，配合角色分件绑骨及画面对照修正；未给具名招式或运行样例。 **[其他 AI 逆向 · 相关项目]**
 - [gdox光盘读取桥：作者称本地自有编码模型辅助测试并接xemu／Dolphin](cases/gdox-local-coding-model-disc-drive-emulator-bridge.md) — gdox作者称用ThinkPad上的自有模型自动分析光驱测试，借既有Xbox/GameCube/Wii光盘研究做仿真器读取桥；代码、兼容与打包许可未核。 **[其他 AI 逆向 · 进行中]**
@@ -706,7 +712,7 @@
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
 - [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](cases/battlefield-frostbite-ai-open-idea.md) — Battlefield／Frostbite开放实现猜想新增AI反汇编、提升C++的建议；没有游戏版本、代码或执行证明。 **[其他 AI 逆向 · 待验证]**
-- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — 新增匿名三人团队、212美元Claude会话与11秒快艇画面的转述，文案称10fps／99.7ms；没有认证构建、账单或帧时间日志，仍不证明可玩PC移植。 **[其他 AI 逆向 · 待验证]**
+- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](cases/gta6-ai-decompile-prediction.md) — 新增LaSpookyEXE未公开自建的自述与Analytics Insight接近30fps的媒体转述，仍无认证构建或帧时间；不与旧10fps、60fps传闻拼成进展。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**
@@ -803,6 +809,8 @@
 
 ### 硬件与设备互通
 
+- [2018大众Arteon接Claude Code：21模块读取、汽车当游戏控制器与写入自述](cases/vw-arteon2018-claude-obd-module-game-report.md) — 作者称用60美元线缆接Claude Code，三晚读取21个大众模块、用车作游戏控制器并在失败后写入；未证明默认关闭启停的最初目标达成。 **[其他 AI 逆向 · 待验证]**
+- [ZOTAC SPECTRA Link接Linux：Gemini／Antigravity研究FireStorm，ARGB同步仍有真机边界](cases/zotac-spectra-link-gemini-antigravity-linux.md) — 作者称Gemini与Antigravity写Linux SPECTRA Link工具；固定文档报告5090 SOLID OC测试，休眠恢复未测，OpenRGB补丁仅dry-run。 **[其他 AI 逆向 · 进行中]**
 - [2011现代雅尊老车机：Claude辅助WinCE主屏、联网与离线地图的转述](cases/claude-fifteen-year-car-infotainment-home-screen-report.md) — 介绍者称its-Madi保留现代雅尊原车机，以Claude研究WinCE、接Wi-Fi并重映射地图键；72帧车模与129MB利比亚地图均为转述，未核原作者或真机。 **[其他 AI 逆向 · 待验证]**
 - [Looi机器人接Jolla手机：NemoChonk研究APK与本地Agent身体的自述](cases/looi-nemochonk-jolla-local-agent-body.md) — 作者称因Looi未兑现开放API，让NemoChonk研究APK并接SailfishOS本地控制栈，报告真机与停机保护测试，BlueZ扫描仍需人纠正。 **[其他 AI 逆向 · 进行中]**
 - [Metalio E-Ink4 Plus改播放器：Claude辅助CrossPoint固件与真机限制自述](cases/metalio-eink4-crosspoint-claude-ipod-player-firmware.md) — 作者称用Claude改CrossPoint阅读器固件，保留阅读并加入蓝牙/USB音频与iPod式界面；6.5MB分区仅余13KB、96kHz解码占单核约80%均为自测。 **[其他 AI 逆向 · 相关项目]**
@@ -1602,7 +1610,7 @@
 - [Civic安卓车机：Indra转述Crunchy-Nut1用Claude Code调查后台服务并清理18包](cases/crunchy-nut1-civic-claude-head-unit-audit-report.md) — Indra转述u/Crunchy-Nut1调查Honda Civic的中国安卓车机，报告唤醒助手、预装录音器、root与APK安装入口，并用Claude Code清理服务、重做launcher；未取得原设备日志或独立安全验证。 **[其他 AI 逆向 · 待验证]**
 - [原装电视遥控器：ArcyDev想用一个按键同时启动电视与mini PC](cases/arcydev-tv-remote-mini-pc-power-idea.md) — ArcyDev提出用电视原装遥控器的可编程按键启动mini PC，最好一键启动两台设备；是REA辅助设备互通的具体idea，没有实现或测试。 **[REA · 待验证]**
 - [HP打印机：TEJAS称用AI重写固件以使用便宜墨盒并切断厂商访问](cases/texasalantodd-hp-printer-ai-firmware-rewrite-report.md) — TEJAS（@TexasAlanTodd）称AI重写其HP打印机固件后可用便宜墨盒、不再有广告和厂商访问；未给型号、代码或打印记录，不是已验证固件替换。 **[未确认使用 REA · 待验证]**
-- [Ray-Ban Meta棋局助手：0xProbability称逆向眼镜后让AI读棋盘并显示着法](cases/0xprobabillity-rayban-meta-ai-chess-report.md) — 0xProbability称逆向眼镜做棋局助手，Codez描述WhatsApp到Mac的AI读盘流程；m质疑这并未展示眼镜逆向。新增CISO Marketplace的开源转述，但实现归属、仓库与3000+Elo均未确认。 **[未确认使用 REA · 待验证]**
+- [Ray-Ban Meta棋局助手：0xProbability称逆向眼镜后让AI读棋盘并显示着法](cases/0xprobabillity-rayban-meta-ai-chess-report.md) — 12月转述新增chesshacker名称与Astra6.3，但WhatsApp／Mac流程早已有类似描述；仓库归属、眼镜逆向与3000+Elo仍未确认。 **[未确认使用 REA · 待验证]**
 - [BlackBerry旧机接入Claude Code：0xProbability从Q10报告到Bold与语音提示](cases/0xprobabillity-blackberry-q10-ssh-claude-code.md) — 同作者先称60美元Q10，后称20至40美元Bold并增加语音提示；均报告SSH与随身Claude Code，未说明是否同一设备、实现或AI逆向角色。 **[未确认使用 REA · 待验证]**
 - [Ruizu X02：Sem称Opus提取固件、重做iPod式菜单并加入小游戏](cases/sem-ruizu-x02-opus-ipod-interface-firmware.md) — Sem报告Claude Opus从Ruizu X02的USB恢复模式读NAND、分析加密更新格式与UI资源，改成iPod式菜单和按键，并在Unicorn测试补丁后刷写。实机与376词双语游戏均为作者自述，未取得代码或日志。 **[其他 AI 逆向 · 待验证]**
 - [Samsung The Frame 65：Christian Ander报告root命令执行，Claude只做前后工作](cases/nderchris-samsung-frame65-claude-root-boundary-report.md) — Christian Ander称Chris-ritsen方案在其2024年The Frame 65、固件T-PTMDEUC-1720.7上有效；Claude Opus与Sonnet拒绝下载和执行环节，仅辅助前后工作。作者明确root命令执行不等于任意文件与进程控制。 **[其他 AI 逆向 · 待验证]**
@@ -1875,13 +1883,16 @@
 
 ### 应用与客户端
 
+- [AnyDive：转述shriyanshagniho用Claude一天重建Skydive](cases/anydive-claude-skydive-open-source-rebuild-report.md) — TestZeusAI相关引用帖称shriyanshagniho以Claude一天逆向OpenAI Skydive并做开源AnyDive，未给实现或行为对照。 **[其他 AI 逆向 · 待验证]**
+- [PortCode：本地模型研究原程序再移植Rust，演示是脚本回放而非模型能力证明](cases/portcode-local-llm-rust-reverse-engineering-agent.md) — LakoMoor的Agent提供证据账本、golden对照与构建门控；固定README承认脚本模型测试，尚未基准测试具体DeepSeek／Qwen版本。 **[其他 AI 逆向 · 相关项目]**
+- [swlauncher.exe的DOS stub提示注入：借隐私法让AI拒绝逆向的样本报告](cases/swlauncher-dos-stub-legal-pretext-ai-prompt-injection.md) — 研究帖称恶意软件swlauncher.exe在DOS stub嵌入GDPR和印尼隐私法措辞，试图使AI拒绝逆向；未报告具体模型实际受骗。 **[未确认使用 REA · 分析测试]**
 - [LEGO Studio到自定义积木：Opus反编译与图像构想的未验证流程](cases/lego-studio-opus-custom-brick-design-report.md) — 发帖者称Opus5.5可反编译Studio，结合GPT Image2.6的构想图产出3D积木设计；没有样例、结构或可搭建性验证。 **[其他 AI 逆向 · 待验证]**
 - [emu-mcp：把CPU仿真状态与IDA桥接给AI的工具项目介绍](cases/emu-mcp-unicorn-ida-agent-emulation-workbench.md) — 介绍者称emu-mcp以Unicorn、Capstone和LIEF提供多架构仿真、IDA9桥及轨迹回写；v0.2.0与能力均未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
 - [Muse UGC Skills：逆向提示词到短片、逐步确认的七步流程介绍](cases/muse-ugc-skills-seven-step-prompt-reconstruction.md) — 技能清单称Muse UGC Skills把脚本、逆向提示词、生图与短片分七步，并逐步等用户确认；没有具体参考片或成品对照。 **[其他 AI 逆向 · 相关项目]**
 - [旧服务不能停机打补丁：REA只读映射与重建迁移的案例研究方案](cases/unpatchable-legacy-service-rea-readonly-migration-study.md) — 作者称制作七页技术研究，为无法补丁的系统给只读Linux映射、Claude Code/REA/Ghidra重建，以及容器和外围防护替代；未报告具名迁移成功。 **[REA · 相关项目]**
 - [OpenGen Reverse Video Skill：从链接拆运镜节奏、换自有品牌的宣传报告](cases/opengen-reverse-video-skill-brand-style-reconstruction.md) — 帖子称OpenGen能从视频链接反推运镜、节奏和风格并换自有产品，报单例7.40美元及免订阅；无输入输出、账单或授权核验。 **[其他 AI 逆向 · 待验证]**
 - [Codex规划、Skydive点界面、REA追代码：Brain／Hands／X-Ray整合idea](cases/codex-skydive-cli-rea-brain-hands-xray-workflow-idea.md) — 帖子提议Astra/Codex结合skydive-cli与REA，把GUI截图和运行轨迹回连静态分析；17—26倍、每步精确到代码均未有实例验证。 **[REA · 待验证]**
-- [DeepSeek1214接REA研究修图软件：四舱本地推理与三小时预期的进行中自述](cases/deepseek1214-rea-local-photo-editor-reversing-attempt.md) — 作者称DeepSeek1214以自研Rust/CUDA/TMR引擎接REA研究未具名修图软件，报90—125TPS；三小时以内是预测，尚无逆向成果。 **[REA · 进行中]**
+- [DeepSeek1214接REA研究修图软件：从三小时预期到1.5小时静态观察自述](cases/deepseek1214-rea-local-photo-editor-reversing-attempt.md) — 后续称1.5小时研究完未具名修图软件，观察Qt5／CEF、PP OCR v5与云端AI请求；无日志、代码或功能验收，不能认定全软件恢复。 **[REA · 进行中]**
 - [Gemini Personal Intelligence接其他套件：Vihaan的REA整机个人智能idea](cases/vihaan-rea-gemini-personal-intelligence-cross-suite-idea.md) — Vihaan Bohra建议用REA研究Gemini个人智能，再将同类能力扩至Meta、Microsoft套件并结合开源Agent；尚无协议、实现或隐私验证。 **[REA · 待验证]**
 - [让语音AI像主播一样触发场景：M1ND3XPAND3R的REA控制idea](cases/m1nd3xpand3r-rea-streamer-voice-control-idea.md) — M1ND3XPAND3R以Sushi Dragon的直播控制为参照，提议集成或用REA自研，让语音AI实时开灯和触发播放；未识别所链工具或验证接口。 **[REA · 待验证]**
 - [Ubuntu接通Codex、REA与JADX：工具注册通过，不等于APK端到端逆向](cases/xuanmen-ubuntu-codex-rea-ghidra-jadx-lab.md) — 老炮大喇叭报告本机REA MCP、Ghidra和JADX桥接部署，提醒binary_session未列JADX不等于Android工具缺席；明确未打开APK，真实端到端分析未完成。 **[REA · 分析测试]**
@@ -3559,6 +3570,10 @@
 
 ### 算法与功能重建
 
+- [电网地图到大负荷接入估算：AI辅助重构HILL／HILLGA研究的六天自述](cases/ai-grid-hill-hillga-large-load-study-reconstruction.md) — 作者称用AI六天拆电厂、负荷、线路和SPP规则，为新墨西哥数据中心估算电网升级；无监管对照、误差或可复查模型。 **[其他 AI 逆向 · 待验证]**
+- [GPT-Ada与Higgsfield分析梵高技法：379幅作品、C++笔触重建的转述](cases/gpt-ada-higgsfield-vangogh-brushstroke-analysis.md) — 两帖转述GPT-Ada配Higgsfield插件分析379幅画、信件及笔触方向，再以C++作112000次数字笔触；未核程序或分析方法。 **[其他 AI 逆向 · 待验证]**
+- [收费演示先让Astra拆流程：Kling生成、逐帧查错与修复的idea](cases/astra-kling-demo-workflow-frame-repair-reconstruction.md) — 发帖者设想把演示帖交Astra调查，反推Kling 4.5生成后逐帧找坏帧再修复的流程，未给实测对照。 **[其他 AI 逆向 · 待验证]**
+- [Socialforme品牌片A/B：rea-video同参考、Claude与Codex对比的未揭晓实验](cases/socialforme-rea-video-claude-codex-ab-remake.md) — 葡语作者称用相同参考片、rea-video与一句提示，让Claude和Codex GPT-6.3换Socialforme品牌及吉祥物；称一方更快更好但未给对应身份。 **[其他 AI 逆向 · 分析测试]**
 - [用神经网络反推电生理模型：从电流与膜电位寻找HH式变量的idea](cases/neural-fit-hodgkin-huxley-input-output-idea.md) — 作者计划以经典神经元公式生成或文献中的数据训练网络，观察仅凭注入电流与膜电位是否形成类似HH门控变量的内部结构；未报告实施。 **[其他 AI 逆向 · 待验证]**
 - [0x90的bin2bin保护测试：AI仿真解题与GEN5未测边界的转述](cases/0x90-bin2bin-ai-vm-protection-test-report.md) — 介绍称Gemini4 Neon、Mythos2与DeepSeek Flash通过0x90早期VM保护题，DeepSeek用七小时；GEN5没有公开基准，不能推断绝对防逆向。 **[其他 AI 逆向 · 分析测试]**
 - [Omnibuz：作者自述研究AI为何推荐部分App与SaaS、忽略其他产品](cases/omnibuz-ai-app-saas-recommendation-research.md) — 作者在交流回复中称正在做Omnibuz，反推AI工具的产品推荐差异；没有具体模型、实验、数据或可用产品验证。 **[未确认使用 REA · 进行中]**

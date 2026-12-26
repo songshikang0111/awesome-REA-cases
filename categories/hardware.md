@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [2018大众Arteon接Claude Code：21模块读取、汽车当游戏控制器与写入自述](../cases/vw-arteon2018-claude-obd-module-game-report.md) — 作者称用60美元线缆接Claude Code，三晚读取21个大众模块、用车作游戏控制器并在失败后写入；未证明默认关闭启停的最初目标达成。 **[其他 AI 逆向 · 待验证]**
+- [ZOTAC SPECTRA Link接Linux：Gemini／Antigravity研究FireStorm，ARGB同步仍有真机边界](../cases/zotac-spectra-link-gemini-antigravity-linux.md) — 作者称Gemini与Antigravity写Linux SPECTRA Link工具；固定文档报告5090 SOLID OC测试，休眠恢复未测，OpenRGB补丁仅dry-run。 **[其他 AI 逆向 · 进行中]**
 - [2011现代雅尊老车机：Claude辅助WinCE主屏、联网与离线地图的转述](../cases/claude-fifteen-year-car-infotainment-home-screen-report.md) — 介绍者称its-Madi保留现代雅尊原车机，以Claude研究WinCE、接Wi-Fi并重映射地图键；72帧车模与129MB利比亚地图均为转述，未核原作者或真机。 **[其他 AI 逆向 · 待验证]**
 - [Looi机器人接Jolla手机：NemoChonk研究APK与本地Agent身体的自述](../cases/looi-nemochonk-jolla-local-agent-body.md) — 作者称因Looi未兑现开放API，让NemoChonk研究APK并接SailfishOS本地控制栈，报告真机与停机保护测试，BlueZ扫描仍需人纠正。 **[其他 AI 逆向 · 进行中]**
 - [Metalio E-Ink4 Plus改播放器：Claude辅助CrossPoint固件与真机限制自述](../cases/metalio-eink4-crosspoint-claude-ipod-player-firmware.md) — 作者称用Claude改CrossPoint阅读器固件，保留阅读并加入蓝牙/USB音频与iPod式界面；6.5MB分区仅余13KB、96kHz解码占单核约80%均为自测。 **[其他 AI 逆向 · 相关项目]**
@@ -801,7 +803,7 @@
 - [Civic安卓车机：Indra转述Crunchy-Nut1用Claude Code调查后台服务并清理18包](../cases/crunchy-nut1-civic-claude-head-unit-audit-report.md) — Indra转述u/Crunchy-Nut1调查Honda Civic的中国安卓车机，报告唤醒助手、预装录音器、root与APK安装入口，并用Claude Code清理服务、重做launcher；未取得原设备日志或独立安全验证。 **[其他 AI 逆向 · 待验证]**
 - [原装电视遥控器：ArcyDev想用一个按键同时启动电视与mini PC](../cases/arcydev-tv-remote-mini-pc-power-idea.md) — ArcyDev提出用电视原装遥控器的可编程按键启动mini PC，最好一键启动两台设备；是REA辅助设备互通的具体idea，没有实现或测试。 **[REA · 待验证]**
 - [HP打印机：TEJAS称用AI重写固件以使用便宜墨盒并切断厂商访问](../cases/texasalantodd-hp-printer-ai-firmware-rewrite-report.md) — TEJAS（@TexasAlanTodd）称AI重写其HP打印机固件后可用便宜墨盒、不再有广告和厂商访问；未给型号、代码或打印记录，不是已验证固件替换。 **[未确认使用 REA · 待验证]**
-- [Ray-Ban Meta棋局助手：0xProbability称逆向眼镜后让AI读棋盘并显示着法](../cases/0xprobabillity-rayban-meta-ai-chess-report.md) — 0xProbability称逆向眼镜做棋局助手，Codez描述WhatsApp到Mac的AI读盘流程；m质疑这并未展示眼镜逆向。新增CISO Marketplace的开源转述，但实现归属、仓库与3000+Elo均未确认。 **[未确认使用 REA · 待验证]**
+- [Ray-Ban Meta棋局助手：0xProbability称逆向眼镜后让AI读棋盘并显示着法](../cases/0xprobabillity-rayban-meta-ai-chess-report.md) — 12月转述新增chesshacker名称与Astra6.3，但WhatsApp／Mac流程早已有类似描述；仓库归属、眼镜逆向与3000+Elo仍未确认。 **[未确认使用 REA · 待验证]**
 - [BlackBerry旧机接入Claude Code：0xProbability从Q10报告到Bold与语音提示](../cases/0xprobabillity-blackberry-q10-ssh-claude-code.md) — 同作者先称60美元Q10，后称20至40美元Bold并增加语音提示；均报告SSH与随身Claude Code，未说明是否同一设备、实现或AI逆向角色。 **[未确认使用 REA · 待验证]**
 - [Ruizu X02：Sem称Opus提取固件、重做iPod式菜单并加入小游戏](../cases/sem-ruizu-x02-opus-ipod-interface-firmware.md) — Sem报告Claude Opus从Ruizu X02的USB恢复模式读NAND、分析加密更新格式与UI资源，改成iPod式菜单和按键，并在Unicorn测试补丁后刷写。实机与376词双语游戏均为作者自述，未取得代码或日志。 **[其他 AI 逆向 · 待验证]**
 - [Samsung The Frame 65：Christian Ander报告root命令执行，Claude只做前后工作](../cases/nderchris-samsung-frame65-claude-root-boundary-report.md) — Christian Ander称Chris-ritsen方案在其2024年The Frame 65、固件T-PTMDEUC-1720.7上有效；Claude Opus与Sonnet拒绝下载和执行环节，仅辅助前后工作。作者明确root命令执行不等于任意文件与进程控制。 **[其他 AI 逆向 · 待验证]**

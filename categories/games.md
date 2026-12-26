@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [REA解包之后：未具名游戏重制Godot，流程复刻仍卡住](../cases/rea-game-unpack-godot-flow-rebuild-attempt.md) — 作者称REA基本完成游戏解包，但交互、对话和剧情没有可直接复刻的方法，Godot重制仍是大工程。 **[REA · 进行中]**
+- [Gemini Neon逆向老游戏三天无进展：作者反复纠错的失败记录](../cases/gemini-neon-old-game-three-day-stalled-reversing.md) — 作者称Gemini Neon逆向一款老游戏三天没进展，需靠人的工程直觉纠正明显错误，否则模型一路进入死胡同。 **[其他 AI 逆向 · 进行中]**
+- [Pool 'm Up：luizluan以AI与Ghidra重建1998台球，七套测试不等于完整玩法](../cases/pool-m-up-luizluan-ai-cpp20-wasm-rebuild.md) — 介绍称luizluan用AI、Ghidra、C++20与Wasm重建Pool 'm Up，列2261函数、七套测试通过；球、杆、部分界面与准确性仍未完。 **[其他 AI 逆向 · 进行中]**
+- [Batman & Robin原生重建：Claude Code、1343个C函数与分层行为对照](../cases/batman-robin-crabsmack-claude-native-rebuild.md) — crabsmack项目报告字节一致反汇编、1343个C函数及209录制／1270万同步点；默认宽屏改玩法，自动测试不是广域网或全部状态证明。 **[其他 AI 逆向 · 分析测试]**
+- [ReClaw v0.2 Alpha：Claude辅助Captain Claw重实现，多机种报告仍有14关缺陷](../cases/reclaw-captain-claw-claude-engine-reimplementation.md) — 介绍称eHerbaciarz以Claude、OpenClaw和claw-web重做Captain Claw，报告八boss及主机60FPS；14关仍有bug、老3DS／2DS未核。 **[其他 AI 逆向 · 进行中]**
+- [OutRunners v2.0.4：Claude／Qwen辅助街机重建，17段验证不替代全平台真机测试](../cases/outrunners-cheviman-claude-qwen-native-rebuild.md) — 介绍称cheviman完成OutRunners全程序C重建，以17录制对照十终点和声音；多平台GPU优化与CRT滤镜仍有真机未测项。 **[其他 AI 逆向 · 进行中]**
 - [Banished重建为Rust：Claude Code与17个Agent、原程序参考测试的转述](../cases/banished-rust-claude-seventeen-agent-reference-testing.md) — 帖子称有人以Claude Code重建Banished，用17个专业Agent的工具链和原游戏函数检查Rust实现，随机数也对照；未给完成比例或测试工件。 **[其他 AI 逆向 · 进行中]**
 - [MengTo／Alderford Game Skills：拆参考特效、three.js重做与画面对比的介绍](../cases/mengto-alderford-game-skills-effect-reconstruction.md) — 清单称游戏技能可拆招式特效并用three.js重建，配合角色分件绑骨及画面对照修正；未给具名招式或运行样例。 **[其他 AI 逆向 · 相关项目]**
 - [gdox光盘读取桥：作者称本地自有编码模型辅助测试并接xemu／Dolphin](../cases/gdox-local-coding-model-disc-drive-emulator-bridge.md) — gdox作者称用ThinkPad上的自有模型自动分析光驱测试，借既有Xbox/GameCube/Wii光盘研究做仿真器读取桥；代码、兼容与打包许可未核。 **[其他 AI 逆向 · 进行中]**
@@ -682,7 +688,7 @@
 - [Slay The Spire：在反编译成果上用 Claude 改玩法的报告](../cases/slay-spire-claude-gameplay-report.md) — maya 自述借已有反编译成果改 Boss、画面、UI 和构筑；未确认 Claude 参与原始反编译。 **[其他 AI 逆向 · 待验证]**
 - [New Vegas：希望 AI 逆向带来可 Mod 的重制版](../cases/new-vegas-ai-moddable-remaster-idea.md) — 读者希望 AI 逆向带来可修改的 New Vegas 重制版，而非更多云游戏；没有项目或成果。 **[其他 AI 逆向 · 待验证]**
 - [Battlefield／Frostbite：让玩家获得开放实现的 AI 逆向设想](../cases/battlefield-frostbite-ai-open-idea.md) — Battlefield／Frostbite开放实现猜想新增AI反汇编、提升C++的建议；没有游戏版本、代码或执行证明。 **[其他 AI 逆向 · 待验证]**
-- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](../cases/gta6-ai-decompile-prediction.md) — 新增匿名三人团队、212美元Claude会话与11秒快艇画面的转述，文案称10fps／99.7ms；没有认证构建、账单或帧时间日志，仍不证明可玩PC移植。 **[其他 AI 逆向 · 待验证]**
+- [GTA 6移植愿望与文件重编译自称：仍无可玩PC版证据](../cases/gta6-ai-decompile-prediction.md) — 新增LaSpookyEXE未公开自建的自述与Analytics Insight接近30fps的媒体转述，仍无认证构建或帧时间；不与旧10fps、60fps传闻拼成进展。 **[其他 AI 逆向 · 待验证]**
 - [Pre-CU Star Wars Galaxies：用 AI 加速模拟器逆向的 idea](../cases/swg-precu-ai-emulator-idea.md) — 读者问 AI 能否缩短旧版 Star Wars Galaxies 模拟器的多年逆向工作；没有报告实施。 **[其他 AI 逆向 · 待验证]**
 - [Animal Jam / Burrow：Claude 反编译的未确认转述](../cases/animal-jam-burrow-claude-report.md) — 多位社区读者将AI作用限定为Animal Jam辅助逆向，而非生成整个游戏；仍无开发者确认或正式安全审计。 **[其他 AI 逆向 · 待验证]**
 - [LittleBigPlanet：为可修改的原生 PC 版提出 AI 反编译 idea](../cases/littlebigplanet-ai-native-port-idea.md) — duggsby 希望通过 AI 反编译获得可修改的原生 PC 版；同串声称见过 LBP1 产物的回复仍无项目来源。 **[其他 AI 逆向 · 待验证]**
