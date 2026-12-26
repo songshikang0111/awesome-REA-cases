@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [先判断市场还有没有机会：Oliver以Gemini／Codex拆钱包成交逻辑](../cases/polymarket-wallet-radar-gemini-codex-trade-decomposition.md) — Oliver_Asyou称自录Polymarket原始成交建动态钱包雷达，Gemini重拉交易、Codex专用skill深拆感兴趣的钱包；目的是观察市场机会，不是已复制聪明钱收益。 **[其他 AI 逆向 · 待验证]**
+- [fuckAIGC研究知网检测行为：词语与跨段窗口校准的自测转述](../cases/fuckaigc-cnki-detector-word-window-calibration-report.md) — 候选转述fuckAIGC以逐词校准、跨段窗口与表格处理研究知网AIGC检测，并报告三份样本；未读仓库、原报告或跨版本对照，不把检测分数当作者身份或学术合规证明。 **[其他 AI 逆向 · 待验证]**
+- [两小时拆爆款内容：AyccAI称Muse整理六类30条钩子模板](../cases/muse-viral-content-thirty-hooks-six-categories-report.md) — AyccAI称花两小时让Muse研究爆款内容，得到六类30条带例子的钩子模板，供以后写帖；没有参考样本、模板正文或传播效果对照。 **[其他 AI 逆向 · 待验证]**
 - [Astra分析Super Heavy回收视频：运动学估计与发动机争议](../cases/astra-super-heavy-phone-video-kinematics-report.md) — MaximLevoshin称GPT-6.3 Astra从一段手机视频重构助推器姿态、速度和回收倒计时；同串质疑发动机数量，不能当作恢复SpaceX控制算法或真实遥测。 **[其他 AI 逆向 · 待验证]**
 - [沐霖拆AI视频提示词库：六层骨架换自有角色的工作流](../cases/wenchao-art-video-prompt-library-six-layer-reconstruction.md) — 沐霖称抽样研究2.1万条视频提示词站，归纳规格、介质、构图、时间轴、声音和锚点，供自有角色生成与检查；未报告抽样量或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [Codex生成多视角帧再重建场景：视频运动与动作分析的idea](../cases/codex-generated-multiview-frames-motion-reconstruction-idea.md) — 回复者建议让Codex生成场景的写实多视角帧，再以多Agent迭代重建，结合视频模型输出研究运动、主体动作和音效；没有已完成作品或量化评估。 **[其他 AI 逆向 · 待验证]**

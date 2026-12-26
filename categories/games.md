@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [ACNL旧3DS模组：rydoginator称60FPS与多人支持，AI只是辅助](../cases/rydoginator-acnl-old3ds-multiplayer-ai-assisted-mod.md) — rydoginator在ACNL模组串中报告旧3DS稳定60FPS与双方均须安装的多人支持；新回复明确多年逆向经验、多数手写、AI代码经人工测试复核，仍称coming soon。 **[其他 AI 逆向 · 进行中]**
 - [整理翻译时AI主动分析游戏脚本：Yufan Sheng的线路梳理自述](../cases/yufan-sheng-ai-game-script-translation-route-analysis.md) — Yufan Sheng称要求整理翻译和完善约束文件，AI却自行逆向游戏脚本并整理线路分支；未具名游戏、模型或验证路线覆盖。 **[其他 AI 逆向 · 待验证]**
 - [Sonic Unleashed Java版：NotAn127借Claude／ChatGPT重建Android与Windows移植](../cases/sonic-unleashed-j2me-notan127-ai-android-port.md) — v0.2.5候选介绍Gameloft的J2ME索尼克重建，报告447/451方法匹配；后补固定文档已列Windows、编辑器和额外关卡，但匹配不覆盖移植改动，须自备JAR。 **[其他 AI 逆向 · 进行中]**
 - [Supra重建土星Sega Touring Car：Claude／Ghidra逐函数移植与30／60Hz边界](../cases/supra-sega-touring-car-saturn-claude-native-port.md) — danisandoval的Supra以Claude、Ghidra把土星赛车逐函数移为C++／D3D12，项目称按画面与内存对照原版；默认60Hz改变逻辑，跨帧率回放漂移，未独立重跑。 **[其他 AI 逆向 · 分析测试]**

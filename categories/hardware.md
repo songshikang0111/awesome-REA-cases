@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [停产Insignia语音设备导固件：csmattd借Claude尝试却反复被拦](../cases/insignia-google-assistant-claude-firmware-dump-attempt.md) — csmattd称周末与Claude尝试导出停产Insignia Google Assistant设备固件，学到不少但反复被标记为hacking；没有报告导出成功或替代固件。 **[其他 AI 逆向 · 进行中]**
+- [让Claude边测固件边选探点：Seve的桌面飞针工作台构想](../cases/seve-claude-desktop-flying-probe-firmware-scenario-idea.md) — Seve设想Claude同步测试固件／场景、选择板上探点和仿真时机；父串质疑单探针、人工接线与稳定时间，作者承认想要桌面版而非已建成机器。 **[其他 AI 逆向 · 待验证]**
+- [两台LG显示器不用抢遥控：KewkD报告239字节补丁与Agent控制](../cases/lg-v311-monitor-ddc-239byte-patch-ai-control-report.md) — KewkD称研究LG v3.11固件，239字节补丁恢复DP／USB-C上的输入、PIP/PBP与电源控制，并提供CLI和SKILL.md；两台真机与恢复时间为作者自报，未读项目代码。 **[未确认使用 REA · 相关项目]**
 - [收据格式被网卡固件固定：morgan计划用Claude与ESP32探板](../cases/morgan-claude-esp32-receipt-network-card-probing.md) — morgan称信用社装的网卡固件固定收据格式并关闭普通改写方式，打算用Claude与现有ESP32探板；后说仍要买硬件，未报告格式已改。 **[其他 AI 逆向 · 进行中]**
 - [老电视去臃肿与新UI设想：kwuchu后续承认放弃](../cases/kwuchu-ai-old-tv-debloat-ui-abandoned.md) — Iheanyi Ekechukwu先说用AI研究慢电视、可能重做UI，后续明确放弃，改用Chromecast并卸载Roku插件；没有新UI或固件成功证据。 **[其他 AI 逆向 · 分析测试]**
 - [NVDRIVER的计算与显示落差：MarsDoge转述AI辅助Rust驱动测试](../cases/nvdriver-rust-ai-nvidia-compute-display-limits-report.md) — MarsDoge转述Phoronix测试：AI辅助Rust内核驱动在RTX4080多项计算接近官方，但显示黑屏；RTX5080还遇固件错误。闭源用户库与GSP仍在，不是完整栈重建。 **[其他 AI 逆向 · 待验证]**

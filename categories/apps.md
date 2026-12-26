@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [不只复制界面：idhamrsd提出用AI拆design.md来学设计](../cases/ai-design-md-breakdown-learning-workflow-idea.md) — idhamrsd建议把AI逆向用于学习：拆解design.md，理解设计方法再用于自己的工作流；未给具体文档或已重建界面。 **[其他 AI 逆向 · 待验证]**
 - [接低价卡网上游前先用AI研究：了解原理的idea](../cases/ai-low-price-card-platform-upstream-assessment-idea.md) — 回复者说遇到低价卡网会考虑用AI逆向其原理，再决定是否放心接上游；没有具名站点、实际分析或安全结论。 **[其他 AI 逆向 · 待验证]**
 - [汽水音乐后台控制碰壁：merrymoon拆解五种Windows AI CUA](../cases/merrymoon-windows-cua-electron-background-analysis.md) — merrymoon为Windows汽水音乐后台控制研究五种CUA源码与二进制，报告UIA空树、虚拟触控与锁屏限制；是AI工具互通研究，未确认AI代做逆向。 **[未确认使用 REA · 分析测试]**
 - [Muse四工具视频流程：rea-video拆参考、仓颉提炼、Hyperframes重做与Reelpack检查](../cases/muse-rea-video-cangjie-hyperframes-reelpack-workflow.md) — 作者介绍在Muse中串联参考片拆解、技能提炼、视频重做与本地发布检查，声称六秒竖片一秒多拉齐响度；只报告末端处理，未证明整条重制流水线完成。 **[其他 AI 逆向 · 进行中]**
@@ -27,7 +28,7 @@
 - [自己的数字标牌服务：J尝试REA研究Yodek，目标离线中断进展](../cases/pueblokc-yodek-rea-digital-signage-attempt.md) — J（pueblokc）称正在制作数字标牌程序与服务，尝试让AI通过REA研究Yodek，但目标整夜离线；没有已完成重建，遭黑只是作者猜测。 **[REA · 进行中]**
 - [Astra逆向剪辑演示：Piyush Bodaa附视频称效果好，未给参考对照](../cases/piyush-astra-edit-reconstruction-demo.md) — Piyush Bodaa称GPT 6.3 Astra擅长逆向剪辑并附视频；未给参考片、提示、工程或质量测试，仅保留作者归因。 **[其他 AI 逆向 · 待验证]**
 - [没灵感就让Neon拆参考片：李云龙的打斗视频提示词idea](../cases/neon-reference-fight-video-prompt-idea.md) — 李云龙建议由Neon分析参考视频反推提示，接图片与视频模型重做，并明确打斗skill尚未试；没有实际复刻结果。 **[其他 AI 逆向 · 待验证]**
-- [Gander 9B重建Skydive控制：qWait称61步LoRA跑通，100%只限门控](../cases/gander9b-skydive-tool-protocol-lora-control-gating.md) — qWait称研究Skydive工具协议、用AgentNet轨迹微调Gander Thinker，单A100跑61步LoRA，teacher-forced控制决策32%到100%；自回归点击与语音双工未测。 **[其他 AI 逆向 · 进行中]**
+- [Gander 9B重建Skydive控制：qWait追到anchor错误，8/8仍只是训练样本](../cases/gander9b-skydive-tool-protocol-lora-control-gating.md) — qWait研究Skydive协议并微调Gander Thinker；Day 2把0–4/96点击追到错误tool_call anchor，修后固定8条从5/8到8/8。训练样本拟合不是泛化通过，流式偏差仍待查。 **[其他 AI 逆向 · 进行中]**
 - [十二仓库本地逆向实验室：MAIL要求Codex分层取证并区分事实与猜测](../cases/codex-twelve-repo-layered-reverse-lab-idea.md) — MAIL提出Codex、REA、GhidraMCP与Context Mode起步，再按需加Frida、网络和GUI工具的十二仓库方案；有授权与证据约束，没有已完成目标。 **[REA · 待验证]**
 - [Payton的12工具视频流程：MINMIN转述REA Video拆参考片再接代码剪辑](../cases/payton-twelve-tools-rea-video-editing-workflow.md) — MINMIN介绍Payton Bilodeau的视频工作流，以REA Video分析参考片切点、节奏、字幕与声音，再串联代码动画、转录和Blender；未核输出效果。 **[其他 AI 逆向 · 待验证]**
 - [短剧带货先拆表演：每日前行30公里的rea-video中文报告idea](../cases/rea-video-short-drama-performance-sales-report-idea.md) — 作者给出rea-video提示，要求结合原声逐镜分析眼神、动作、情绪、机位与转化逻辑，产出中文图文报告；没有实际样片或重做结果。 **[其他 AI 逆向 · 待验证]**
@@ -1187,7 +1188,7 @@
 - [React生态迁到Solid：Savvas提出借AI重建缺失组件的idea](../cases/savvas-ai-react-ecosystem-solid-rebuild-idea.md) — Savvas认为既然AI可用于软件反编译，也应能在Solid重建React生态的大块功能，以降低框架迁移阻力；未点名库、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [darkzodchi的逆向学习站：REA路线与假App十二课](../cases/darkzodchi-rea-twelve-target-prompt-roadmap.md) — darkzodchi先介绍REA目标与提示路线，后称用Opus5.5做假App交互课程，练界面、网络、存储及规格重建；课程数量、免费与教学效果均未验收。 **[REA · 相关项目]**
 - [预测市场终端：Stingy询问Claude/REA能否研究跨平台交易界面](../cases/stingy-prediction-market-terminal-rea-idea.md) — Stingy对一款跨Polymarket/Kalshi的预测市场终端询问能否用Claude配REA研究；父帖提供界面用途，但未给软件身份、源码或验证结果。 **[REA · 待验证]**
-- [Claude Android与Sift：钱多多转述APK采集字段研究，非封号算法还原](../cases/claude-android-sift-secondary-analysis-report.md) — 既有转述讨论Claude Android 1.260930.20的Sift字段；12月14日Abraham Jim提出REA移除设备检测的idea，未打补丁，49项检测说法未核。 **[未确认使用 REA · 相关项目]**
+- [Claude Android遥测研究：Sift字段、REA补丁idea与VPN可见性自述](../cases/claude-android-sift-secondary-analysis-report.md) — 既有Sift字段转述与REA去检测idea仍未验证；12月22日豆爸称逆向Android APK后认为零授权数据及VPN可见性难隐藏，未给构建、代码或流量，不能还原服务端封号因果。 **[未确认使用 REA · 相关项目]**
 - [capcut-cli：剪映草稿结构与本地Whisper字幕流水线的转述](../cases/capcut-cli-draft-whisper-secondary-report.md) — 一则项目推荐称capcut-cli直接组装剪映原生草稿与字幕轨，再交官方界面精修；存在多个同名仓库，尚未可靠归属，性能与功能覆盖未核验。 **[未确认使用 REA · 待验证]**
 - [未具名公司SaaS：Jason fengg报告线下委托逆向重建并小额获利](../cases/jasonfeng-unnamed-company-saas-reconstruction-report.md) — Jason fengg在AI业务复盘中称给一家公司逆向做了SaaS并赚一点；没有原产品、功能、模型或验收细节，属于简短项目自述。 **[其他 AI 逆向 · 待验证]**
 - [Claude本地身份与遥测：stormzhang的客户端逆向线索，不是服务端封号还原](../cases/stormzhang-claude-local-identity-telemetry-analysis.md) — stormzhang称研究Claude本地代码，列账号/设备标识、失败遥测重试、配置备份与凭据存储；承认服务端黑盒，未证明标识与封号因果，也未说明AI辅助。 **[未确认使用 REA · 相关项目]**
