@@ -1,5 +1,271 @@
 [
   {
+    "id": "inxanity-player-agent-swarm-browser-game-port-claim",
+    "title": "INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张",
+    "category": "games", "rea": "other-ai", "status": "unverified",
+    "summary": "inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。",
+    "description": "2026年12月21日03:42:52（北京时间），inxanity!（@inxanity06）介绍INXANITY Labs及其INXANITY Player，称浏览器目录有306款游戏，Agent swarm持续反编译、重接控制、适配手机布局并修补渲染器。目标是把旧主机／PC游戏带进浏览器，文中举GTA San Andreas、Burnout3、Need for Speed及Most Wanted存档为例。\n\n帖子混合描述PS2的VU0到WebAssembly即时编译、PC原二进制到WebAssembly，以及Agent的逐提交移植；这些是宣传解释，不能据此认为每款都同一技术路线、整台主机准确仿真或不需原游戏内容。近原生速度、页面比视频缩略图小、无需下载和存档可跨重启都没有基准、传输量、设备、源码提交或存储测试支撑；浏览器加载资源也不是没有数据下载。306是目录声称，不是306项独立成功验证。\n\n补取确认作者与相同文字；未取得仓库、逐款列表、构建记录、资产许可或Agent日志，未访问游戏服务、下载目标或运行游戏。不能背书免费分发原作的授权、把所有举例拆成已完成独立项目，或补上REA及模型名。按具名平台的未核验AI移植报告保留。",
+    "sources": [{"label": "inxanity!介绍INXANITY Player、306游戏与Agent swarm移植，2026-12-21 03:42:52北京时间", "url": "https://x.com/i/status/2134736308211789888"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存1赞、240浏览、0转发、2回复；306是宣传目录数，不是独立复现项目数。"],
+    "en": {
+      "title": "INXANITY Player: promotional claims of 306 browser games and agent-swarm porting",
+      "summary": "inxanity! says INXANITY Labs uses agent swarms to decompile/adapt old games for a 306-game browser catalog. No per-game builds, tests or rights evidence are supplied; catalog size is not successful-reversing count.",
+      "description": "At 03:42:52 Beijing time on December 21, 2026, inxanity! (@inxanity06) describes INXANITY Labs and INXANITY Player, claiming a 306-game browser catalog and agent swarms continuously decompiling, rewiring controls, fitting phone layouts and patching renderers. The goal is bringing old console/PC games into browsers, with GTA San Andreas, Burnout 3, Need for Speed and Most Wanted saves as examples.\n\nThe post mixes PS2 VU0-to-WebAssembly just-in-time compilation, original PC binaries compiled to WebAssembly and commit-by-commit agent porting. These are promotional explanations, not evidence that every game uses one technique, whole-console emulation is accurate or original content is unnecessary. Near-native speed, pages smaller than a video thumbnail, no downloads and saves surviving restarts lack benchmarks, transfer sizes, devices, source commits or storage tests. Loading resources in a browser is still data transfer. The 306 figure is a catalog claim, not 306 independently verified successes.\n\nRetrieval confirms authorship and the same wording. No repository, per-game list, build records, asset permissions or agent logs were obtained. No game service was visited, targets downloaded or games run. This does not endorse authorization for free distribution, turn every named example into an independently completed project, or infer REA/model names. Retained as an unverified AI-porting report for a named platform.",
+      "metadata": ["Sealed candidate: 1 like, 240 views, 0 reposts, 2 replies. The 306 figure is a promotional catalog count, not independently reproduced projects."],
+      "source_labels": ["inxanity! describes INXANITY Player, 306 games and agent-swarm porting, December 21, 2026 at 03:42:52 Beijing time"]
+    }
+  },
+  {
+    "id": "nitro-native-pokemon-ds-claude-nine-ports",
+    "title": "Nitro-Native：九款DS宝可梦原生移植，Claude归因与社区反编译须分开",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "The Gaming Emporium将somefosterkid的九款DS宝可梦原生移植归因Claude Code；项目文档列脚本通关与社区源码来源，但不是九款全平台独立实测。",
+    "description": "2026年12月21日00:12:31（北京时间），The Gaming Emporium（@TheEmporium83）介绍somefosterkid的Nitro-Native v0.2.8，将大量开发归因Claude Code。目标是把Game Freak的2006—2012年DS宝可梦游戏用C反编译与libntr接到现代主机，而非运行原DS模拟器。九款是钻石、珍珠、白金、心金、魂银、黑、白、黑2、白2；介绍称统一应用支持Windows、Linux、macOS、Android、iOS，提供120fps插帧、最高8倍分辨率、宽屏、独立战斗／移动／文本加速与存档导入导出。插帧不等于改变原游戏速度。\n\n补读固定提交30522ac8的README（2026年12月22日10:47:32，窗口后的补充文档，不是新候选）。项目称黑的34300／35650函数约96%匹配，其余有尚未匹配的工作C；不是九款统一匹配率。文档报告脚本从新游戏到结局覆盖前七款，心金／魂银还走过关都八道馆到白银山Red；这是项目自测，未重跑。宽屏明确只检查过黑／白，不能泛化其余游戏。v0.2.8介绍还称钻石／珍珠尚未在移动真机测试，在线与DSi专属功能不支持，后续文档也不证明这些限制已消失。\n\n社区贡献不能抹掉：黑2／白2使用经修改的pokebw2；白金来自pret的pokeplatinum；心金／魂银与钻石／珍珠建立在pret未完成的项目上，作者补其余C及64位适配。不能把Claude归因升级成模型从零独立恢复九款源码。项目要求自备合法美版卡带ROM，GPL-3.0仅覆盖其自身工作，上游许可另列。原帖补取确认署名；只读文档，未获取ROM、下载发行包、构建、运行或测试任何游戏。REA未提及，按进行中保留。",
+    "sources": [
+      {"label": "The Gaming Emporium转述Nitro-Native v0.2.8及Claude Code归因，2026-12-21 00:12:31北京时间", "url": "https://x.com/i/status/2134683373452861800"},
+      {"label": "窗口后补充：固定README、逐游戏来源及测试边界，2026-12-22 10:47:32北京时间", "url": "https://github.com/somefosterkid/Nitro-Native/blob/30522ac8b1dd285d1ffc48a4baf33db1f6685e15/README.md"}
+    ],
+    "snapshot_date": "2026-12-21",
+    "metadata": ["候选封存563赞、26911浏览、50转发、2回复；传播不证明移植正确性。", "AI贡献来自介绍帖归因；96%仅指黑的函数匹配，脚本通关不等于全平台全路径验收。"],
+    "en": {
+      "title": "Nitro-Native: nine native DS Pokémon ports, separating Claude attribution from community decompilation",
+      "summary": "The Gaming Emporium attributes somefosterkid's nine DS Pokémon ports to extensive Claude Code development. Project docs describe scripted completions and community sources, not independent testing of all nine on every platform.",
+      "description": "At 00:12:31 Beijing time on December 21, 2026, The Gaming Emporium (@TheEmporium83) introduces somefosterkid's Nitro-Native v0.2.8 and attributes extensive development to Claude Code. The target is native execution of Game Freak's 2006–2012 DS Pokémon games through C decompilation and libntr, rather than running a DS emulator. The nine are Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2. The introduction claims one application for Windows, Linux, macOS, Android and iOS, 120 fps interpolated rendering, up to 8x resolution, widescreen, separate battle/movement/text acceleration and save import/export. Interpolation is not a change in original game speed.\n\nThe pinned README at commit 30522ac8, dated December 22, 2026 at 10:47:32 Beijing time, was read as post-window documentation, not another candidate. It reports approximately 96% matching for Black's 34,300 of 35,650 functions, with working but not-yet-matched C among the remainder; this is not a nine-game match rate. It reports scripted new-game-to-credits runs for the first seven games, with HeartGold/SoulSilver continuing through Kanto's eight gyms to Red on Mt. Silver. These are project tests, not rerun here. Widescreen was explicitly checked only in Black/White, not the other games. The v0.2.8 introduction says Diamond/Pearl have not been tested on physical mobile devices and online/DSi-only features are unsupported. Later documentation does not establish that those limits disappeared.\n\nCommunity work remains essential: Black 2/White 2 use patched pokebw2; Platinum uses pret's pokeplatinum; HeartGold/SoulSilver and Diamond/Pearl build on pret's unfinished projects with further C recovery and 64-bit adaptations. Claude attribution does not establish independent, from-scratch recovery of all nine games. The project requires legally owned North American cartridge ROMs. GPL-3.0 covers its own work, with upstream licenses listed separately. Original-post retrieval confirms attribution. Only documentation was read; no ROMs or release packages were obtained, and nothing was built, run or gameplay-tested. REA use is unspecified. Retained as in progress.",
+      "metadata": ["Sealed candidate: 563 likes, 26,911 views, 50 reposts, 2 replies. Engagement does not prove port correctness.", "AI contribution is attributed by the introduction. The 96% concerns Black's function matching only; scripted completions are not all-platform, all-path validation."],
+      "source_labels": ["The Gaming Emporium describes Nitro-Native v0.2.8 and credits Claude Code, December 21, 2026 at 00:12:31 Beijing time", "Post-window supplement: pinned README, per-game provenance and test limits, December 22, 2026 at 10:47:32 Beijing time"]
+    }
+  },
+  {
+    "id": "yuqu-ai-teacup-miniature-diorama-prompt",
+    "title": "陶瓷茶杯里的微型雕塑：FunyoCloud分享AI反推视觉提示词",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "FunyoCloud以语趣提示词分享精致茶杯与内嵌微缩场景的AI反推提示片段；原图、完整提示与成图对照未取得。",
+    "description": "2026年12月21日00:28:25（北京时间），FunyoCloud（@fffengzi9987）分享语趣提示词条目：精致陶瓷茶杯的微距摄影，内部含微型雕塑场景。英文片段将它称为using AI得到的reverse engineered prompt，描述写实微距、装饰陶瓷杯及杯侧内部微型场景。这是针对具体画面构成的提示词反推分享，不是软件反编译。\n\n正文在The teacup featu…处省略，原帖补取也是相同片段。可以据已有文字识别目标，但不补全提示、不声称恢复原始生成参数或已生成相同图像。未取得参考图、模型名、完整提示、比较结果或可核验工程；也未访问链接文章、生成图像或测试效果。按具体视觉重建想法待验证收录，REA未提及。",
+    "sources": [{"label": "FunyoCloud分享茶杯微型场景的AI反推提示词片段，2026-12-21 00:28:25北京时间", "url": "https://x.com/i/status/2134687376857575669"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、17浏览、0转发、0回复；省略片段不作为已验证的完整复刻方法。"],
+    "en": {
+      "title": "A miniature diorama inside a ceramic teacup: FunyoCloud shares an AI-reversed visual prompt",
+      "summary": "FunyoCloud shares a Yuqu prompt fragment for an ornate teacup with an inset miniature scene, attributed to AI reverse prompting. The reference, full prompt and output comparison were not obtained.",
+      "description": "At 00:28:25 Beijing time on December 21, 2026, FunyoCloud (@fffengzi9987) shares a Yuqu prompt entry for macro photography of an ornate ceramic teacup containing a miniature sculpted scene. The English fragment calls it a reverse-engineered prompt obtained using AI and describes photorealistic macro imagery, a decorated ceramic cup and a miniature scene inside its side. This is reverse prompting for a specific visual composition, not software decompilation.\n\nThe text ends with an ellipsis at 'The teacup featu…'; retrieval returns the same fragment. The available wording identifies the target, but the missing prompt is not completed, and original generation parameters or matching output are not claimed. No reference image, model name, full prompt, comparison or verifiable project was obtained. The linked article was not accessed, and no image was generated or effect tested. Retained as an unverified visual-reconstruction idea. REA use is unspecified.",
+      "metadata": ["Sealed candidate: 0 likes, 17 views, 0 reposts, 0 replies. An abbreviated fragment is not a validated complete reproduction method."],
+      "source_labels": ["FunyoCloud shares an AI-reversed teacup-diorama prompt fragment, December 21, 2026 at 00:28:25 Beijing time"]
+    }
+  },
+  {
+    "id": "opennice-nice2-claude-c-engine-reimplementation",
+    "title": "OpenNICE重建N.I.C.E.2：Claude Code归因、物理回放对照与未测赛季",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "转述称gitlgn以Claude Code重建1998年竞速游戏C引擎；固定文档报告1500步及四车回放对照，但完整赛季、部分模式与无线LAN仍未实测。",
+    "description": "2026年12月21日00:43:02（北京时间），The Gaming Emporium介绍gitlgn的OpenNICE v1.0.1：逆向Synetic于1998年发行的Windows竞速游戏N.I.C.E.2（英文名BreakNeck），用C重建引擎、Direct3D11渲染，并明确归因大量Claude Code辅助及人工游戏对照。介绍称支持现代Windows、超宽屏、光照、可选本地HD纹理、八人LAN，以及自备N.I.C.E.1的额外25赛道与3辆车；首发日期为12月19日。\n\n窗口后补读固定提交c7de04cb的README、development和status（提交2026年12月23日23:42:48北京时间），该版本已称1.0.2，不拿它冒充窗口内1.0.1状态。文档把物理／对手／规则C与新画面层分开，描述原exe的hook、记录和仿真器对照：1500步记录位一致、四车2999／2999帧一致，另有21082步四车完整回放。这些是项目报告，不是本合集复验，也不是所有输入的等价证明。\n\nstatus记录12月19日在两台真实电脑比赛，但无线、部分武器及N.I.C.E.1赛道联机仍待试；完整赛季一次跑完未试，一些比赛模式只有电脑驾驶测试。文档还承认部分生涯数字用自己的规则，刻意省去日历、运输费用，方向盘力反馈未做，不能称完整恢复所有原作行为。需自备合法德／英版1.0.4或KingSize1.0.4a数据；介绍称自身代码GPL-3.0，原作资产不因此获许可。只读原帖与文档，未获取游戏、执行hook、安装依赖、构建或游玩。REA未说明。",
+    "sources": [
+      {"label": "The Gaming Emporium介绍OpenNICE v1.0.1与Claude Code归因，2026-12-21 00:43:02北京时间", "url": "https://x.com/i/status/2134691051612860701"},
+      {"label": "窗口后固定README：OpenNICE1.0.2与自备游戏要求，2026-12-23 23:42:48北京时间提交", "url": "https://github.com/gitlgn/opennice/blob/c7de04cbe635eb33e95e87425bda9b5057f6fd7b/README.md"},
+      {"label": "同一固定提交的开发文档：记录、hook与位一致对照", "url": "https://github.com/gitlgn/opennice/blob/c7de04cbe635eb33e95e87425bda9b5057f6fd7b/docs/development.md"},
+      {"label": "同一固定提交的状态文档：真实双机测试及尚未人工验证范围", "url": "https://github.com/gitlgn/opennice/blob/c7de04cbe635eb33e95e87425bda9b5057f6fd7b/docs/status.md"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存15赞、1118浏览、5转发、0回复；文档对照均为项目自报，未在本合集重跑。"],
+    "en": {
+      "title": "OpenNICE rebuilds N.I.C.E. 2: Claude Code attribution, physics replays and an untested full season",
+      "summary": "A report credits Claude Code for gitlgn's C-engine reconstruction of the 1998 racer. Pinned docs describe 1,500-step and four-car comparisons, while full-season play, some modes and wireless LAN remain untested.",
+      "description": "At 00:43:02 Beijing time on December 21, 2026, The Gaming Emporium introduces gitlgn's OpenNICE v1.0.1: reverse engineering Synetic's 1998 Windows racer N.I.C.E. 2, known in English as BreakNeck, into a C engine with Direct3D 11 rendering. The post expressly credits extensive Claude Code assistance and manual gameplay comparisons. It claims modern Windows support, ultrawide graphics, lighting, optional locally generated HD textures, eight-player LAN and 25 extra tracks/three cars from an owner-supplied N.I.C.E. 1. The first release is dated December 19.\n\nThe README, development and status documents at commit c7de04cb, dated December 23, 2026 at 23:42:48 Beijing time, were read as post-window supplements. They already describe v1.0.2, not the in-window v1.0.1 state. They separate C physics/opponents/rules from the new presentation layer and describe an original-executable hook, recordings and emulator comparisons: a 1,500-step bit-identical recording, 2,999/2,999 matching frames for four cars and a further 21,082-step full four-car replay. These are project reports, not comparisons rerun here or proof for every input.\n\nThe status records racing on two real computers on December 19, but wireless networking, some weapons and N.I.C.E. 1 LAN tracks remain to be tried. A whole season in one sitting is untested, and some modes have only been driven by computer opponents. Some career numbers use new rules, the calendar and transport costs are deliberately omitted, and steering-wheel force feedback is absent. Complete recovery of every original behavior is not claimed. Legally owned German/English v1.0.4 or KingSize v1.0.4a data is required. The introduction identifies GPL-3.0 for project code, not permission for original assets. Only the post and documentation were read; no game was obtained, hook executed, dependencies installed, build performed or game played. REA use is unspecified.",
+      "metadata": ["Sealed candidate: 15 likes, 1,118 views, 5 reposts, 0 replies. Documented comparisons are project-reported and were not rerun here."],
+      "source_labels": ["The Gaming Emporium introduces OpenNICE v1.0.1 and credits Claude Code, December 21, 2026 at 00:43:02 Beijing time", "Post-window pinned README: OpenNICE 1.0.2 and owner-supplied data, committed December 23, 2026 at 23:42:48 Beijing time", "Development docs at the same pinned commit: recordings, hooks and bit-identical comparisons", "Status docs at the same pinned commit: real two-machine testing and outstanding manual tests"]
+    }
+  },
+  {
+    "id": "firehearth-rayearth-ai-sh2-static-recompilation",
+    "title": "FireHearth重建魔法骑士：AI辅助SH-2反编译，128函数匹配不等于全代码匹配",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "转述称DanimanX用AI辅助土星Magic Knight Rayearth原生重编译；固定文档区分1280函数C恢复与仅128函数、3388字节匹配。",
+    "description": "2026年12月21日00:48:36（北京时间），The Gaming Emporium介绍DanimanX的FireHearth v0.0.1：将SEGA土星1995年动作RPG Magic Knight Rayearth用SH-2反编译和静态重编译接到Windows、Linux、macOS与PortMaster ARM64掌机。帖子明确AI辅助，称沿用Taitof3Decomp方法，但未指明模型或REA。介绍报告双SH-2和16个关卡overlay的99.99%原生重编译、最高8倍分辨率、宽屏边框、日语语音配英文文本、即时存档和SDL_GPU／Vulkan／Metal；这些不是本合集实测。\n\n补读固定提交04adab2c的README（2026年12月22日08:04:19北京时间，窗口后文档）：Ghidra识别1285函数，1280函数、200702字节已写C；其余5项64字节被项目解释为函数中间的符号误分。128项、3388字节即函数代码的1.7%被标MATCHING，验证器还有138项DIFFERS待审；不能将100.0%反编译四舍五入口径说成整程序字节一致。文档称使用Ghidra12.1.4、SHC5.0r32和GCC回编译比较，并能可重复链接，不等于本合集执行了这些检查。\n\n候选称12月20日首发、Android为计划，Unworked Designs ROM hack未测试。后补README另列日本版、undub与巴葡翻译支持，不据此倒写首发状态，也不认为全部光盘、关卡或硬件均验收。须自备合法原盘数据；项目自身MIT不授权原作资产。只读文字与固定文档，未看GIF、取光盘、安装工具或运行游戏，按进行中收录。",
+    "sources": [
+      {"label": "The Gaming Emporium介绍FireHearth v0.0.1与AI辅助，2026-12-21 00:48:36北京时间", "url": "https://x.com/i/status/2134692452703383728"},
+      {"label": "窗口后固定README：C恢复、MATCHING和DIFFERS分开，2026-12-22 08:04:19北京时间", "url": "https://github.com/DanimanX/FireHearth/blob/04adab2cea38de17ca201e6f0476f230310c78f1/README.md"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存88赞、2425浏览、14转发、1回复；99.99%是介绍的原生重编译说法，非函数字节匹配率。"],
+    "en": {
+      "title": "FireHearth rebuilds Magic Knight Rayearth: AI-assisted SH-2 recovery, not whole-program byte matching",
+      "summary": "A report credits AI for DanimanX's Saturn Magic Knight Rayearth recompilation. Pinned docs distinguish 1,280 functions recovered as C from only 128 functions, 3,388 bytes, verified matching.",
+      "description": "At 00:48:36 Beijing time on December 21, 2026, The Gaming Emporium introduces DanimanX's FireHearth v0.0.1: SH-2 decompilation and static recompilation of SEGA's 1995 Saturn action RPG Magic Knight Rayearth for Windows, Linux, macOS and PortMaster ARM64 handhelds. It expressly credits AI assistance and the Taitof3Decomp methodology, without naming a model or REA. The introduction reports 99.99% native recompilation across both SH-2 processors and 16 stage overlays, up to 8x resolution, widescreen bezels, Japanese voices with English text, save states and SDL_GPU/Vulkan/Metal. None was tested here.\n\nThe README at commit 04adab2c, dated December 22, 2026 at 08:04:19 Beijing time, was read as post-window documentation. Ghidra identifies 1,285 functions; 1,280 functions, 200,702 bytes, have C implementations. The remaining five entries totaling 64 bytes are explained as mid-function symbol mis-splits. Only 128 functions, 3,388 bytes or 1.7% of function code, are marked MATCHING, with 138 DIFFERS entries needing review. The rounded 100.0% decompiled figure must not become a whole-program byte-identical claim. The project describes Ghidra 12.1.4, SHC 5.0r32 and GCC compile-back comparisons and reproducible linking; this does not mean these checks were executed here.\n\nThe candidate dates the initial release December 20, lists Android as planned and says the Unworked Designs ROM hack is untested. The later README also lists Japanese, undub and Brazilian Portuguese translation support; that is not projected backward onto the initial release or treated as validation of every disc, stage or device. Legally owned original disc data is required; MIT for project work does not license original assets. Only text and pinned docs were read. No GIF was watched, disc obtained, tools installed or game run. Retained as in progress.",
+      "metadata": ["Sealed candidate: 88 likes, 2,425 views, 14 reposts, 1 reply. The introduction's 99.99% native-recompilation claim is not a function byte-match rate."],
+      "source_labels": ["The Gaming Emporium introduces AI-assisted FireHearth v0.0.1, December 21, 2026 at 00:48:36 Beijing time", "Post-window pinned README separating C recovery, MATCHING and DIFFERS, December 22, 2026 at 08:04:19 Beijing time"]
+    }
+  },
+  {
+    "id": "claudio-skydive-claude-voice-computer-use-rebuild",
+    "title": "Claudio：I_Love_Kiwi称把Skydive交互重建给Claude，约一秒每动作未核",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称逆向ChatGPT的Skydive后重建Claudio，支持语音、看屏、点击与输入；macOS可用、Windows实验中及一秒动作均为自述。",
+    "description": "2026年12月21日01:00:43（北京时间），I_Love_Kiwi（@l_Love_Kiwi）称逆向OpenAI在ChatGPT中的computer-use Agent Skydive，并为Claude重建Claudio。目标是把语音输入、屏幕观察、鼠标点击及键盘输入串成另一模型可用的桌面交互，而非仅做聊天界面。作者称约1秒每动作、开源、macOS可用而Windows仍实验。01:04:12提供的另一候选重复相同介绍，没有新结果。\n\n补取原帖确认署名与文字。没有取得仓库展开链接、固定源码、原Skydive版本、协议分析、动作时延分母、任务成功率或平台测试日志；不能把重建归因等同原实现源码恢复、功能全覆盖或独立复现。未安装、运行或控制桌面，未检验语音与点击链路。REA未说明，按待验证的具体交互重建报告收录。",
+    "sources": [{"label": "I_Love_Kiwi介绍Claudio与Skydive逆向归因，2026-12-21 01:00:43北京时间", "url": "https://x.com/i/status/2134695503933607942"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、29浏览、0转发、0回复；约1秒每动作是作者说法，无测量条件。"],
+    "en": {
+      "title": "Claudio: I_Love_Kiwi reports rebuilding Skydive interaction for Claude; one second per action is unverified",
+      "summary": "The author says reverse engineering ChatGPT's Skydive led to Claudio with voice, screen observation, clicks and typing. macOS availability, experimental Windows support and one-second actions are self-reported.",
+      "description": "At 01:00:43 Beijing time on December 21, 2026, I_Love_Kiwi (@l_Love_Kiwi) says they reverse-engineered Skydive, OpenAI's computer-use agent in ChatGPT, and rebuilt it as Claudio for Claude. The target is a desktop interaction loop combining speech input, screen observation, mouse clicks and typing for another model, rather than merely a chat interface. The author claims approximately one second per action, open source, working macOS support and experimental Windows support. Another supplied candidate at 01:04:12 repeats the same introduction without new results.\n\nOriginal-post retrieval confirms attribution and wording. No expanded repository link, pinned source, original Skydive revision, protocol analysis, latency denominator, task-success rate or platform logs were obtained. A reconstruction attribution is not recovery of the original source, complete feature coverage or independent reproduction. No software was installed or run, desktop controlled, or speech/click path tested. REA use is unspecified. Retained as an unverified report of a concrete interaction rebuild.",
+      "metadata": ["Sealed candidate: 0 likes, 29 views, 0 reposts, 0 replies. Approximately one second per action is an author claim without measurement conditions."],
+      "source_labels": ["I_Love_Kiwi introduces Claudio and attributes it to Skydive reverse engineering, December 21, 2026 at 01:00:43 Beijing time"]
+    }
+  },
+  {
+    "id": "ipad-nixos-ai-system-replacement-idea",
+    "title": "给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea",
+    "category": "hardware", "rea": "unknown", "status": "unverified",
+    "summary": "作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。",
+    "description": "2026年12月21日01:02:03（北京时间），★笨蛋夜星★（@applenekomoe）在Apple／Android讨论中提出，不把所有选择放在一个平台；AI时代逆向并更换系统应更容易，并想知道给iPad换成NixOS的体验。具体对象是苹果平板的替代操作系统与硬件互通，不是宣称已移植成功。\n\nNixOS是采用声明式配置的Linux发行版。帖子没有iPad型号、SoC、现有系统版本、启动路径、驱动、显示／触控兼容性、模型、代码或测试。AI只是这项设想的背景理由，未指明哪个Agent会执行逆向，因此工具归unknown；不补写可启动性、刷机步骤、工时或性能。补取确认署名与原文，未连接设备或安装系统，按待验证idea保留。",
+    "sources": [{"label": "★笨蛋夜星★的iPad换NixOS设想，2026-12-21 01:02:03北京时间", "url": "https://x.com/i/status/2134695839021092933"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存2赞、63浏览、0转发、0回复；没有可启动移植的结果主张。"],
+    "en": {
+      "title": "NixOS on an iPad: applenekomoe's AI-era operating-system replacement idea",
+      "summary": "The author thinks AI makes reversing and system replacement easier and wonders how an iPad running NixOS would feel. No model of iPad, boot research, drivers or installation is supplied.",
+      "description": "At 01:02:03 Beijing time on December 21, 2026, ★笨蛋夜星★ (@applenekomoe), discussing Apple and Android, argues against relying on one platform. The writer thinks reversing and replacing operating systems should be easier in the AI era and wonders what replacing an iPad's system with NixOS would feel like. The specific target is an alternative operating system and hardware interoperability on an Apple tablet, not a claim of a successful port.\n\nNixOS is a Linux distribution using declarative configuration. The post supplies no iPad model, SoC, installed system revision, boot path, drivers, display/touch compatibility, model, code or tests. AI is the rationale for the idea, without a specified agent performing the reversing, so the tool label remains unknown. Bootability, flashing instructions, work time and performance are not inferred. Retrieval confirms attribution and text. No device was connected or operating system installed. Retained as an unverified idea.",
+      "metadata": ["Sealed candidate: 2 likes, 63 views, 0 reposts, 0 replies. No bootable-port result is claimed."],
+      "source_labels": ["applenekomoe proposes replacing an iPad's system with NixOS, December 21, 2026 at 01:02:03 Beijing time"]
+    }
+  },
+  {
+    "id": "esp32-homekit-ai-switch-pve-script-idea",
+    "title": "ESP32模拟HomeKit开关：0X0D0A建议AI固件触发PVE脚本",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "作者建议用AI写ESP32开关固件触发PVE脚本；窗口前上文称做过Apple HomeKit开关，但未提供固件、协议分析或联通测试。",
+    "description": "2026年12月21日01:32:48（北京时间），0X0D0A（@1amrobot）回复求教程者，建议让AI为ESP32写固件、模拟成开关，再在PVE中执行预先写好的脚本。PVE是Proxmox Virtual Environment虚拟化平台；本条具体互通目标是由手机里的开关触发家中虚拟化环境动作。\n\n为识别开关对象补读同作者12月20日21:56:52上文：他称用ESP32做了Apple HomeKit开关，手机点一下后几秒内让所有带代理的路由器直接删除；具体删除对象与脚本未给，不推断为删除虚机、配置还是其他资源。该上文在本轮起点之前，仅作背景，不另计候选；它没有声明原始开关已由AI完成，不能倒推AI参与。另一候选01:31:12只泛称vibe coding固件与PVE预写脚本，不构成另一项目。\n\n保留为AI辅助设备接口模拟的具体建议，不声称逆向了苹果协议、突破认证或删除动作已核验。未取得固件、接入库、HomeKit记录、PVE脚本、恢复机制或实测日志，亦未运行删除、控制设备或改网络。模型与REA均未说明；背景中的破坏性自动化不是本合集推荐部署的方法。",
+    "sources": [
+      {"label": "0X0D0A建议AI写ESP32开关固件并联动PVE，2026-12-21 01:32:48北京时间", "url": "https://x.com/i/status/2134703579944693894"},
+      {"label": "窗口前背景：同作者称已有Apple HomeKit开关，2026-12-20 21:56:52北京时间", "url": "https://x.com/i/status/2134649234729357617"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存2赞、1149浏览、0转发、1回复；几秒内动作来自窗口前作者自述，不是本轮测量。"],
+    "en": {
+      "title": "ESP32 emulates a HomeKit switch: 0X0D0A suggests AI firmware triggering a PVE script",
+      "summary": "The author suggests AI-written ESP32 switch firmware linked to a PVE script. A pre-window post claims an existing Apple HomeKit switch, but supplies no firmware, protocol research or integration tests.",
+      "description": "At 01:32:48 Beijing time on December 21, 2026, 0X0D0A (@1amrobot) answers a request for a tutorial by suggesting AI-written ESP32 firmware that emulates a switch and triggers a prewritten script in PVE. PVE is Proxmox Virtual Environment. The specific interoperability goal is a phone-visible switch controlling an action in the home virtualization environment.\n\nA same-author post at 21:56:52 on December 20 was retrieved to identify the switch. It claims an ESP32 Apple HomeKit switch that deletes all proxy-enabled routers within seconds of a phone tap. The precise deletion target and script are absent; virtual machines, configurations or other resources are not inferred. That post predates this window and is background, not another candidate. It does not say AI built the original switch; AI participation is not inferred backward. Another candidate at 01:31:12 only mentions vibe-coded firmware and a prewritten PVE script, not a separate project.\n\nRetained as a concrete suggestion for AI-assisted device-interface emulation, not a claim of reversing Apple's protocol, bypassing certification or a verified deletion action. Firmware, integration library, HomeKit records, PVE script, recovery mechanism and test logs were not obtained. No deletion, device control or network changes were performed. Neither a model nor REA is specified. The background's destructive automation is not a deployment recommendation by this collection.",
+      "metadata": ["Sealed candidate: 2 likes, 1,149 views, 0 reposts, 1 reply. The within-seconds action is a pre-window author claim, not a measurement in this window."],
+      "source_labels": ["0X0D0A suggests AI-written ESP32 switch firmware linked to PVE, December 21, 2026 at 01:32:48 Beijing time", "Pre-window background: the same author claims an existing Apple HomeKit switch, December 20, 2026 at 21:56:52 Beijing time"]
+    }
+  },
+  {
+    "id": "opencarpet2-codex-rust-browser-magic-carpet2",
+    "title": "OpenCarpet2：goldmixer称Codex辅助Rust重建魔毯2，社区逆向帮助校对行为",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者明确将Magic Carpet II的Rust引擎与浏览器播放器编写测试归功Codex，报告前五关合作与五张PvP地图；文档区分公开演示与自备原作的完整战役。",
+    "description": "2026年12月21日02:29:51（北京时间），goldmixer（@goldmixer2）回忆1994年PC Gamer UK介绍Magic Carpet的文章，报告自己的OpenCarpet2可在浏览器单人或与朋友玩Bullfrog的Magic Carpet II。他明确称OpenAI Codex帮助编写、测试Rust引擎与浏览器播放器，并感谢banteg的启发、Tomáš Veselý／remc2与Tim Hobbs／Magic Carpet 2 HD团队帮助核对原作细节。不是Codex单独从零还原原引擎。\n\n作者报告合作仅前五个原始任务，PvP为五张地图，通过邀请链接加入；还开源可复用CarpetEngine。两者在本条作为同一游戏重建及底层引擎工作整理，不把同一成果重复计数。原帖附旧杂志扫描并不提供本合集重发杂志或游戏素材的权限，本合集未下载该扫描。\n\n窗口后补读固定90f397d8 README（2026年12月22日15:01:56北京时间）。文档区分公开五关演示与需自己英文CD／GOG文件的30关完整战役；另列桌面预览、离线运行、LAN／VPN朋友托管。托管时浏览器接收主机资源作本地渲染，不将其说成无需原资产。MIT或Apache-2.0只覆盖项目代码。完整兼容测试还需私有fixtures，浏览器存档清理站点数据后会丢失；文档可用选项不是全战役验收。只读原帖与文档，未访问在线试玩、取得原游戏或fixtures、安装依赖、构建或玩游戏，REA未提及。",
+    "sources": [
+      {"label": "goldmixer介绍OpenCarpet2与Codex编写测试归因，2026-12-21 02:29:51北京时间", "url": "https://x.com/i/status/2134717934714908808"},
+      {"label": "窗口后固定README：演示、完整战役、自备数据与社区来源，2026-12-22 15:01:56北京时间", "url": "https://github.com/odcpw/opencarpet2/blob/90f397d8e8d75dc9d56be0714893a3bb744dd5d6/README.md"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存20赞、6553浏览、1转发、2回复；五关合作、五张PvP和30关战役范围不能混作全部已测试。"],
+    "en": {
+      "title": "OpenCarpet2: goldmixer credits Codex for a Rust Magic Carpet II rebuild, with community research checking behavior",
+      "summary": "The author credits Codex for writing/testing a Rust engine and browser player, reporting five co-op missions and five PvP maps. Docs separate the public demo from the full campaign using owner-supplied game data.",
+      "description": "At 02:29:51 Beijing time on December 21, 2026, goldmixer (@goldmixer2) recalls PC Gamer UK's 1994 Magic Carpet feature and reports OpenCarpet2 for solo or multiplayer browser play of Bullfrog's Magic Carpet II. The author explicitly credits OpenAI Codex for helping write and test the Rust engine and browser player, and thanks banteg for inspiration, Tomáš Veselý/remc2 and Tim Hobbs/the Magic Carpet 2 HD team for checking original-game details. This is not Codex independently recovering the original engine from scratch.\n\nThe author reports co-op on the first five original missions and five PvP maps, joined by invitation link, and open-sources the reusable CarpetEngine. The game reconstruction and underlying engine are covered together rather than counted twice as the same result. Attached magazine scans do not grant this collection rights to republish the magazine or game assets; no scan was downloaded here.\n\nThe README pinned at 90f397d8, dated December 22, 2026 at 15:01:56 Beijing time, was read as a post-window supplement. It distinguishes the public five-mission demo from a 30-mission full campaign requiring one's English CD/GOG files, and lists desktop previews, offline play and LAN/VPN friend hosting. In hosted play, browsers receive host resources for local rendering; this is not independence from original assets. MIT OR Apache-2.0 covers project code only. Full compatibility checks still require private fixtures, and clearing site data removes browser saves. Documented options are not a complete campaign validation. Only the original post and docs were read. No online demo was visited, original game or fixtures obtained, dependencies installed, build performed or game played. REA use is unspecified.",
+      "metadata": ["Sealed candidate: 20 likes, 6,553 views, 1 repost, 2 replies. Five co-op missions, five PvP maps and the 30-mission campaign must not be conflated with all content tested."],
+      "source_labels": ["goldmixer introduces OpenCarpet2 and credits Codex for writing/testing, December 21, 2026 at 02:29:51 Beijing time", "Post-window pinned README: demo, full campaign, owner data and community provenance, December 22, 2026 at 15:01:56 Beijing time"]
+    }
+  },
+  {
+    "id": "mellanox-eol-switch-nic-ai-firmware-idea",
+    "title": "停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。",
+    "description": "2026年12月21日02:31:15（北京时间），Tuna Toksoz（@tehlike）希望Mellanox／Nvidia开源已到生命周期终点（EOL）的交换机或网卡固件，随后提出也许应请Codex／DeepSeek写一份。背景是旧网络设备厂商停止支持后如何继续维护，目标是替代其固件，不是已经取得源码或做出兼容驱动。\n\n帖子没有设备型号、芯片、功能范围、固件镜像、接口研究、代码、模型版本或实机测试，亦未说明可否刷入或联网。把它保留为AI辅助旧硬件固件重建的具体愿望，不推断已开始逆向、支持所有Mellanox设备或实现安全更新。补取确认署名与文字，未访问设备、下载固件、刷写或运行代码；REA未说明。",
+    "sources": [{"label": "Tuna Toksoz的EOL Mellanox/Nvidia固件重写idea，2026-12-21 02:31:15北京时间", "url": "https://x.com/i/status/2134718289146474723"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、180浏览、0转发、0回复；写固件仍是设想。"],
+    "en": {
+      "title": "Replacement firmware for EOL Mellanox equipment: Tuna considers Codex or DeepSeek",
+      "summary": "Tuna Toksoz wants Mellanox/Nvidia to open-source EOL switch/NIC firmware, or might ask Codex/DeepSeek to write a replacement. No device model, investigation or test is supplied.",
+      "description": "At 02:31:15 Beijing time on December 21, 2026, Tuna Toksoz (@tehlike) wishes Mellanox/Nvidia would open-source firmware for end-of-life switches or network cards, then suggests perhaps asking Codex/DeepSeek to write one. The background is maintaining old networking hardware after vendor support ends; the goal is replacement firmware, not source already obtained or a completed compatible driver.\n\nThe post gives no device model, chip, functional scope, firmware image, interface research, code, model revision or hardware tests, and says nothing about successful flashing or networking. Retained as a specific wish for AI-assisted legacy-device firmware reconstruction, not an investigation already begun, support for all Mellanox devices or delivered security updates. Retrieval confirms attribution and wording. No equipment was accessed, firmware downloaded, device flashed or code run. REA use is unspecified.",
+      "metadata": ["Sealed candidate: 0 likes, 180 views, 0 reposts, 0 replies. Firmware writing remains an idea."],
+      "source_labels": ["Tuna Toksoz proposes AI replacement firmware for EOL Mellanox/Nvidia hardware, December 21, 2026 at 02:31:15 Beijing time"]
+    }
+  },
+  {
+    "id": "awesomepost-demo-app-claude-rea-copying-allegation",
+    "title": "AwesomePost竞品争议：Vinay将复制归因Claude与REA，开发方法未确认",
+    "category": "apps", "rea": "unknown", "status": "unverified",
+    "summary": "Vinay在AwesomePost更新争议串中提Claude与REA复制SaaS；是第三方归因，不是开发者确认AI使用或侵权事实。",
+    "description": "2026年12月21日02:41:10（北京时间），Vinay Juneja（@vinayjunejaa）回复Josh Millgate，称Claude和REA Skill使SaaS容易被复制，并批评Animos当众复制别人的工作。为识别上下文补取作者串：12月20日21:29:02的AwesomePost账户更新预告称将增加演示视频的精细设备；23:37:25，Josh在该帖下指责对方照搬自己的东西。两条上文都在本轮起点之前，仅作争议背景，不冒充候选。\n\n具体对象因此是AwesomePost演示工具更新与竞品相似争议，但候选没有指明Josh的原产品名、版本、被复制部分、代码或实际Agent记录，也未证明Animos与账户的开发关系。Claude／REA是评论者对这类复制的归因，不是项目方承认，更不能由相似指控认定侵权、恢复源码或成功重建全部功能。工具标unknown，避免将未经证实的REA归因作为事实。\n\n未观看附件、比较两款产品、读取源码或运行工具，只读原帖及窗口前背景。按具名争议中的AI重建主张待验证保留，不背书人身攻击或法律结论。",
+    "sources": [
+      {"label": "Vinay Juneja在竞品争议中提出Claude／REA归因，2026-12-21 02:41:10北京时间", "url": "https://x.com/i/status/2134720783192907915"},
+      {"label": "窗口前背景：AwesomePost设备更新预告，2026-12-20 21:29:02北京时间", "url": "https://x.com/i/status/2134642232129126816"},
+      {"label": "窗口前背景：Josh Millgate的复制指控，2026-12-20 23:37:25北京时间", "url": "https://x.com/i/status/2134674539112251765"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、67浏览、0转发、0回复；原团队、AI使用及法律判断均未独立核实。"],
+    "en": {
+      "title": "AwesomePost competitor dispute: Vinay attributes copying to Claude/REA without development evidence",
+      "summary": "In an AwesomePost update dispute, Vinay invokes Claude and REA for SaaS copying. This is third-party attribution, not developer confirmation of AI use or proof of infringement.",
+      "description": "At 02:41:10 Beijing time on December 21, 2026, Vinay Juneja (@vinayjunejaa), replying to Josh Millgate, says Claude and REA Skill make SaaS easy to copy and criticizes Animos for copying others' work publicly. The thread was retrieved to identify context: at 21:29:02 on December 20, AwesomePost announces more detailed devices for demo videos; at 23:37:25 Josh accuses that account of copying his work. Both preceding posts predate this window and are dispute background, not supplied candidates.\n\nThe specific context is an AwesomePost demo-tool update and competitor-similarity dispute. The candidate does not identify Josh's original product, revision, copied components, source or actual agent records, nor establish Animos's development relationship to the account. Claude/REA is a commenter's attribution concerning such copying, not a project admission. Similarity allegations do not establish infringement, source recovery or complete functional reconstruction. The tool label remains unknown rather than treating the unconfirmed REA attribution as fact.\n\nAttachments were not watched, products compared, source read or tools run. Only the post and pre-window background were read. Retained as an unverified AI-reconstruction allegation in a named dispute, without endorsing personal attacks or legal conclusions.",
+      "metadata": ["Sealed candidate: 0 likes, 67 views, 0 reposts, 0 replies. The original team, AI use and legal conclusions were not independently established."],
+      "source_labels": ["Vinay Juneja invokes Claude/REA in a competitor-copying dispute, December 21, 2026 at 02:41:10 Beijing time", "Pre-window background: AwesomePost announces device additions, December 20, 2026 at 21:29:02 Beijing time", "Pre-window background: Josh Millgate alleges copying, December 20, 2026 at 23:37:25 Beijing time"]
+    }
+  },
+  {
+    "id": "x-quoteweight-agent-ab-recommendation-analysis-claim",
+    "title": "X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。",
+    "description": "2026年12月21日02:41:38（北京时间），Emerald Apple（@AI_EmeraldApple）评论X上的细分主题账户，认为存在使用Agent AI做A/B试验、研究推荐漏洞以扩大传播的流量农场。具体技术归因是约12月15日home-mixer/params/param.rs中的QuoteWeight由5变7，并认为部分开源推荐逻辑使Agent能跟踪变化；还提到没有完整Phoenix模型权重。\n\n这些数值、文件位置、日期和机器人动机均是作者说法，不是本合集查到的提交或测得的推荐结果。帖子没有固定源码、账号样本、Agent运行记录、A/B设计、对照组或因果数据；不能由文案精致就认定账号用了拒绝消融模型，也不能由公开参数推出整个线上算法或必然增长。涉及YouTube／TikTok的扩展评论没有独立项目材料，不拆出假案例。\n\n本条仅存档对AI辅助推荐机制研究的具体归因，不提供操纵平台、批量发帖或绕过限制的步骤。只读原帖，未部署机器人、访问账户或运行推荐实验；REA未提及，按待验证分析主张保留。",
+    "sources": [{"label": "Emerald Apple的QuoteWeight与Agent A/B逆向归因，2026-12-21 02:41:38北京时间", "url": "https://x.com/i/status/2134720900922761347"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存112赞、3486浏览、18转发、12回复；5至7的权重变化与约12月15日日期未作提交核验。"],
+    "en": {
+      "title": "X ranking weights and agent experiments: Emerald Apple's QuoteWeight and engagement-farm attribution",
+      "summary": "The author claims agents use A/B tests and public ranking parameters to study X distribution, citing a QuoteWeight change from 5 to 7 around December 15. No pinned commit, experiment data or identified bot evidence is supplied.",
+      "description": "At 02:41:38 Beijing time on December 21, 2026, Emerald Apple (@AI_EmeraldApple) comments on hyper-niche X accounts, attributing some engagement farming to agentic AI using A/B tests and studying recommendation loopholes. The specific technical claim is a change in QuoteWeight from 5 to 7 in home-mixer/params/param.rs around December 15. The writer argues that partially public ranking logic lets agents track changes, while noting the absence of complete Phoenix model weights.\n\nThe numbers, file location, date and bot motivations are the author's claims, not commits inspected or ranking outcomes measured here. The post supplies no pinned source, account sample, agent logs, A/B design, control group or causal data. Polished prose does not establish use of refusal-ablated models, and public parameters do not reveal the entire production algorithm or guarantee growth. Comments extending the argument to YouTube/TikTok lack independent project material and are not split into invented cases.\n\nThis entry archives a specific attribution of AI-assisted recommendation-mechanism research, without steps for manipulating platforms, bulk posting or bypassing restrictions. Only the post was read. No bot was deployed, account accessed or ranking experiment run. REA use is unspecified. Retained as an unverified analysis claim.",
+      "metadata": ["Sealed candidate: 112 likes, 3,486 views, 18 reposts, 12 replies. The 5-to-7 change and approximate December 15 date were not checked against commits."],
+      "source_labels": ["Emerald Apple attributes QuoteWeight analysis and A/B reverse engineering to agents, December 21, 2026 at 02:41:38 Beijing time"]
+    }
+  },
+  {
+    "id": "gta6-ai-npc-memory-dialogue-machinima-idea",
+    "title": "GTA6反编译之后做什么：Bendito Spoiler的AI人格、记忆与短剧idea",
+    "category": "games", "rea": "unknown", "status": "unverified",
+    "summary": "作者假设GTA6引擎可研究后，用AI替换角色人格、对话、记忆与任务，再把角色和镜头用于短剧；不是已反编译或实现的Mod。",
+    "description": "2026年12月21日03:01:52（北京时间），Bendito Spoiler（@BenditoSpoiler）讨论如果GTA6被反编译，传感器、碰撞、决策和物理引擎可能可供社区研究。由此提出具体改造：用AI替换角色人格，进行流畅对话、生成任务、记住玩家，甚至尝试心理研究；还可安排角色当演员、调整摄像与灯光来拍系列短剧。\n\n这里的前提是条件句，不证明GTA6已经被反编译、引擎可用、相关代码可自由再用或研究获授权。没有模型、接口、代码、剧情或对话示例、记忆架构、行为评估、时间或成本。AI明确用于后续人格与任务，未交代由AI做原始反编译，所以工具归unknown；不把别的GTA6传闻当这项设想的成果。\n\n补取确认作者与文字，未获得游戏、执行逆向、生成剧情或视频，也未进行心理实验。按独立的AI NPC与machinima改造idea待验证收录，不等同已有剧情重写或合作模式愿望。",
+    "sources": [{"label": "Bendito Spoiler的GTA6 AI角色与短剧条件性设想，2026-12-21 03:01:52北京时间", "url": "https://x.com/i/status/2134725991935209640"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存1赞、251浏览、0转发、0回复；前提与全部功能均为假设，不是可用Mod。"],
+    "en": {
+      "title": "After a hypothetical GTA 6 decompilation: Bendito Spoiler's AI personalities, memory and machinima idea",
+      "summary": "The author imagines AI personalities, dialogue, memory and quests after access to a decompiled GTA 6 engine, then directing characters/cameras for short dramas. No decompilation or mod is delivered.",
+      "description": "At 03:01:52 Beijing time on December 21, 2026, Bendito Spoiler (@BenditoSpoiler) discusses a hypothetical GTA 6 decompilation exposing sensors, colliders, decision-making and physics for community study. Proposed modifications include AI character personalities, fluid conversations, generated quests and memory of the player, potentially even psychology research. Characters could also act in series or short dramas with directed cameras and lighting.\n\nThe premise is conditional. It does not establish that GTA 6 has been decompiled, its engine is available, related code is freely reusable or research is authorized. No model, interfaces, code, story/dialogue examples, memory design, behavioral evaluation, work time or cost is supplied. AI is explicitly intended for the later personality/quest modifications, not specified as performing the initial decompilation, so the tool label remains unknown. Other GTA 6 rumors do not validate this proposal.\n\nRetrieval confirms attribution and wording. No game was obtained, reversing executed, story or video generated, or psychology experiment performed. Retained as a distinct unverified AI-NPC/machinima idea, not an already implemented mod or the existing story-rewrite/co-op wishes.",
+      "metadata": ["Sealed candidate: 1 like, 251 views, 0 reposts, 0 replies. Both the premise and every feature are hypothetical, not a usable mod."],
+      "source_labels": ["Bendito Spoiler conditionally proposes GTA 6 AI characters and short dramas, December 21, 2026 at 03:01:52 Beijing time"]
+    }
+  },
+  {
+    "id": "opensidecar-windows-ipad-ai-reproduction-runbook",
+    "title": "OpenSidecar：Windows接iPad内置副屏，AI Agent辅助复现文档不等于AI完成逆向",
+    "category": "hardware", "rea": "unknown", "status": "related-project",
+    "summary": "候选报告Windows经USB使用iPad原生Sidecar收发画面与输入；项目有明确AI Agent复现runbook，但原始协议逆向是否AI完成未说明。",
+    "description": "2026年12月21日03:18:00（北京时间），候选介绍opensidecar/OpenSidecar：Windows经一根USB-C线把桌面送到未经改装的iPad，使用系统内置Sidecar接收端，不在iPad装应用，并回传Pencil、触控和键盘输入。帖子报告2732×2048、436.8秒内12860访问单元及29.44fps，且称各协议阶段分别验证。这些是来源报告，不是本合集连接硬件或计时。\n\n补读固定8b276836 README及easy_agent_setup.md，README提交为2026年12月14日07:25:34北京时间，早于本轮，仅作背景。runbook明确写给AI Agent：让人执行硬件步骤，Agent解释与检查脱敏输出，分开离线构建、传输、认证、显示接纳、视频、输入，不得将构建通过称显示已工作。这构成AI辅助复现的相关项目证据，但没有指明原始逆向由AI或REA完成，因此不写成已证实AI破解Sidecar。\n\n项目称参考Windows11／iPadOS26硬件路径工作，多点触控／手势仍仅自测、待现场确认，不支持所有系统组合。需要用户自己的、已经信任iPad的Mac身份作一次性准备，不能据零iPad应用推成不需Mac、绕过信任或通用即插即用；主图也明确为概念插图。测试签名内核驱动与USB改动有系统风险。本条只作非操作性互通与Agent复现流程摘要，不提供身份、密钥、抓取指令或认证绕过。未读取私有记录、取得凭据、安装驱动、构建或连接任何设备。",
+    "sources": [
+      {"label": "候选的OpenSidecar显示与输入互通报告，2026-12-21 03:18:00北京时间", "url": "https://x.com/i/status/2134730052034252998"},
+      {"label": "窗口前固定README：参考硬件状态、信任要求与概念图声明，2026-12-14 07:25:34北京时间提交", "url": "https://github.com/opensidecar/OpenSidecar/blob/8b27683644e370dcbbb736482fdc105cc0c767a7/README.md"},
+      {"label": "同一固定提交的AI Agent复现runbook，仅作AI辅助复现证据", "url": "https://github.com/opensidecar/OpenSidecar/blob/8b27683644e370dcbbb736482fdc105cc0c767a7/easy_agent_setup.md"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存1赞、95浏览、0转发、0回复；帧率与运行长度为来源声称，未独立计量。", "只确认AI Agent复现文档的存在，不确认AI参与原始协议恢复；加密实现互通不等于攻破密码保护。"],
+    "en": {
+      "title": "OpenSidecar: Windows to the iPad's built-in second display; an AI reproduction runbook is not proof of AI reversing",
+      "summary": "A candidate reports USB Sidecar video/input between Windows and an unmodified iPad. The project has an explicit AI-agent reproduction runbook, but AI participation in original protocol recovery is unspecified.",
+      "description": "At 03:18:00 Beijing time on December 21, 2026, a candidate introduces opensidecar/OpenSidecar: Windows sends a desktop through one USB-C cable to an unmodified iPad's built-in Sidecar receiver, with no iPad app installed, and receives Pencil, touch and keyboard input. The post reports 2732×2048, 12,860 access units across 436.8 seconds and 29.44 fps, with separately verified protocol stages. These are source claims, not hardware sessions or measurements performed here.\n\nThe README and easy_agent_setup.md at pinned commit 8b276836 were read. The README commit dates to December 14, 2026 at 07:25:34 Beijing time, before this window, and is background only. The runbook explicitly addresses an AI agent: the human performs hardware steps while the agent explains and checks sanitized outputs, keeping offline builds, transport, authentication, admission, video and input separate. A passing build must not become a claim that display works. This establishes an AI-assisted reproduction-related project, not that AI or REA performed the original protocol research or broke Sidecar.\n\nThe project reports a working reference Windows 11/iPadOS 26 hardware path. Multi-touch/gestures remain self-tested pending live confirmation, and not all system combinations are supported. It requires one-time preparation with an identity from the user's own Mac already trusted by the iPad. No iPad app does not mean no Mac, trust bypass or universal plug-and-play. The hero image is expressly a concept illustration. Test-signed kernel drivers and USB changes entail system risk. This is a non-operational interoperability/agent-reproduction summary, without identities, keys, capture commands or authentication-bypass instructions. No private records or credentials were accessed, drivers installed, build performed or devices connected.",
+      "metadata": ["Sealed candidate: 1 like, 95 views, 0 reposts, 0 replies. Frame rate and duration are source claims, not independent measurements.", "Only the AI-agent reproduction documentation is confirmed, not AI participation in original protocol recovery. Cryptographic interoperability is not defeat of cryptographic protections."],
+      "source_labels": ["Candidate reports OpenSidecar display/input interoperability, December 21, 2026 at 03:18:00 Beijing time", "Pre-window pinned README: reference hardware, trust requirements and concept-image disclosure, committed December 14, 2026 at 07:25:34 Beijing time", "AI-agent reproduction runbook at the same pinned commit, evidence of assisted reproduction only"]
+    }
+  },
+  {
+    "id": "greg-herlein-claude-usb-handheld-oscilloscope-csv",
+    "title": "95美元示波器接Claude Code：Greg Herlein的USB采样与CSV绘图转述",
+    "category": "hardware", "rea": "other-ai", "status": "related-project",
+    "summary": "Zago转述Greg Herlein用Claude Code连接USB手持示波器，采5kHz测试信号并把CSV变波形；不是已证明的协议逆向或固件改写。",
+    "description": "2026年12月21日03:34:29（北京时间），Zago（@ZaGo0o0）转述Greg Herlein的台架演示：将Claude Code接到一台95美元的USB手持示波器，捕获5kHz测试信号，再由脚本把CSV绘成波形。具体用途是让编程Agent读取实验仪器数据并辅助观察，而不是仅让模型写普通应用。\n\n补取确认Zago署名与原文字。正文没有示波器型号、USB协议、采样率、校准、脚本源码或误差对照，未取得链接文章或观看演示，不能把5kHz信号误称采样频率，也不补写MCP、逆向固件或Rust重写。按AI仪器互通相关项目收录，区别于现有廉价示波器固件重建案，REA未提及。价格与频率均为转述，未买仪器、连USB、运行模型或生成测量图。",
+    "sources": [{"label": "Zago转述Greg Herlein的Claude Code示波器演示，2026-12-21 03:34:29北京时间", "url": "https://x.com/i/status/2134734199240245524"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、32浏览、0转发、0回复；95美元与5kHz为来源数值，非本合集测量或采购。"],
+    "en": {
+      "title": "A $95 scope connected to Claude Code: a retelling of Greg Herlein's USB capture and CSV plot",
+      "summary": "Zago reports Greg Herlein connecting Claude Code to a USB handheld oscilloscope, capturing a 5 kHz test signal and plotting CSV data. Protocol reversing or firmware rewriting is not established.",
+      "description": "At 03:34:29 Beijing time on December 21, 2026, Zago (@ZaGo0o0) retells Greg Herlein's bench demonstration: Claude Code connects to a $95 USB handheld oscilloscope, captures a 5 kHz test signal, and a script turns CSV data into a waveform plot. The concrete use is a coding agent reading laboratory-instrument data to assist observation, rather than merely writing an ordinary application.\n\nRetrieval confirms Zago's attribution and wording. The text gives no scope model, USB protocol, sampling rate, calibration, script source or error comparison. The linked article and demonstration were not accessed or watched. The 5 kHz signal must not become a sampling frequency; MCP, firmware reversing and a Rust rewrite are not inferred. Included as an AI-instrument interoperability-related project, distinct from the existing inexpensive-scope firmware-rebuild case. REA use is unspecified. Price and frequency are retold figures. No instrument was purchased, USB connected, model run or measurement plot generated.",
+      "metadata": ["Sealed candidate: 0 likes, 32 views, 0 reposts, 0 replies. $95 and 5 kHz are source figures, not purchases or measurements by this collection."],
+      "source_labels": ["Zago retells Greg Herlein's Claude Code oscilloscope demonstration, December 21, 2026 at 03:34:29 Beijing time"]
+    }
+  },
+  {
     "id": "ai-agent-puzzle-distraction-architecture-defense-idea",
     "title": "用谜题拖住逆向Agent：Emmanuel的架构防御idea",
     "category": "apps", "rea": "other-ai", "status": "unverified",
@@ -43961,13 +44227,19 @@
   },
   {
     "id": "cs2-roblox-claude-port-secondary-report",
-    "title": "Counter-Strike 2到Roblox：Claude Code移植的二手主张",
+    "title": "Counter-Strike 2到Roblox：AI移植的二手主张与玩法接近度评论",
     "category": "games", "rea": "other-ai", "status": "unverified",
-    "summary": "评论将CS2列为Claude Code辅助反编译移植Roblox的对象；没有具名项目或可验证构建。",
-    "description": "2026年10月28日05:29:15（北京时间），候选称有人用Claude Code完整反编译并将CS2、Undertale、L4D2移植到Roblox。此条只收录CS2即Counter-Strike 2的目标；区别于已有CS2与Minecraft混合的宣传项目，没有证据认定同一作者或实现。\n\n评论未给移植团队、Roblox体验、代码、版本、覆盖范围或行为对照。无法把地图/模型搬运与完整引擎重建区分，不称已恢复Source 2、网络协议或反作弊。补充Steam页面仅说明游戏身份，不证明AI参与或Roblox兼容；访问日期不作为项目日期。REA未明确，状态unverified，本合集未运行游戏或复现主张。",
-    "sources": [{"label": "候选：包含CS2的Claude Code／Roblox评论，2026-10-28", "url": "https://x.com/i/status/2115194136269865183"}, {"label": "补充背景：Counter-Strike 2商店页，仅识别游戏", "url": "https://store.steampowered.com/app/730/CounterStrike_2/"}],
-    "snapshot_date": "2026-10-28", "metadata": ["共用候选快照9赞、410浏览、0转发；不将评论传播等同移植完成。"],
-    "en": {"title": "Counter-Strike 2 to Roblox: a secondhand Claude Code port claim", "summary": "A comment lists CS2 as a Claude Code-assisted decompilation/port target for Roblox. No named project or verifiable build is supplied.", "description": "At 05:29:15 Beijing time on October 28, 2026, a candidate says people fully decompile and port CS2, Undertale and L4D2 to Roblox with Claude Code. This entry records CS2, Counter-Strike 2, alone. It is distinct from the existing promotional CS2/Minecraft crossover: a shared author or implementation has not been established.\n\nThe comment supplies no port team, Roblox experience, code, revision, coverage or behavioral comparison. Map/model transfers cannot be distinguished from complete engine reconstruction. Recovery of Source 2, network protocols or anti-cheat is not claimed here. The supplementary Steam page establishes game identity only, not AI assistance or Roblox compatibility; its access date is not a project date. REA is unspecified. Retained as unverified, without running the game or reproducing the claim.", "metadata": ["Shared candidate snapshot: 9 likes, 410 views, 0 reposts. Circulation of a comment does not establish port completion."], "source_labels": ["Candidate: Claude Code/Roblox comment including CS2, October 28, 2026", "Background supplement: Counter-Strike 2 store page, game identity only"]}
+    "summary": "早期评论将CS2列为Claude Code反编译移植Roblox的对象；ReddisTQAQ另称AI版本玩法更接近原作并附视频，但团队、版本与两报告关系未核。",
+    "description": "2026年10月28日05:29:15（北京时间），评论称有人用Claude Code完整反编译并将CS2、Undertale、L4D2移植到Roblox。此条只收录CS2即Counter-Strike 2的目标；区别于已有CS2与Minecraft混合的宣传项目，没有证据认定同一作者或实现。\n\n2026年12月21日01:20:02，ReddisTQAQ（@reddist9）另称Roblox开发者用AI逆向整个CS2，做出的版本比Roblox Strike 2等其他复制品更接近原作玩法。补取确认署名、文字及一个1920×1080视频附件存在，但未观看视频或逐项比较；接近度是用户判断，不是行为一致性测试，也没有证据证明它与10月评论指向同一团队或构建。此次将同一目标的新线索追加原ID，不把重复目标另开成已完成移植。\n\n两则评论仍未给移植团队、Roblox体验地址、代码、版本、覆盖范围或可复核行为对照。无法把地图／模型搬运与完整引擎重建区分，不称已恢复Source 2、网络协议或反作弊。补充Steam页面仅说明游戏身份，不证明AI参与或Roblox兼容；访问日期不作为项目日期。新帖仅称AI，不将旧帖的Claude Code归因强加给新演示。REA未明确，状态unverified；本合集未运行游戏、观看演示或复现主张。",
+    "sources": [{"label": "包含CS2的Claude Code／Roblox评论，2026-10-28", "url": "https://x.com/i/status/2115194136269865183"}, {"label": "补充背景：Counter-Strike 2商店页，仅识别游戏", "url": "https://store.steampowered.com/app/730/CounterStrike_2/"}, {"label": "ReddisTQAQ对CS2到Roblox的AI归因及玩法意见，2026-12-21 01:20:02北京时间", "url": "https://x.com/i/status/2134700364595421209"}],
+    "snapshot_date": "2026-12-21", "metadata": ["2026-10-28共用候选快照9赞、410浏览、0转发；不将评论传播等同移植完成。", "2026-12-21新候选封存0赞、116浏览、0转发、0回复；视频附件存在不等于已观看、行为验收或同一项目身份确认。"],
+    "en": {
+      "title": "Counter-Strike 2 to Roblox: secondhand AI-port claims and a gameplay-similarity opinion",
+      "summary": "An earlier comment names CS2 as a Claude Code decompilation/Roblox port target. ReddisTQAQ separately says an AI version plays closer to the original and attaches a video; teams, revisions and the reports' relationship are unconfirmed.",
+      "description": "At 05:29:15 Beijing time on October 28, 2026, a comment says people fully decompile and port CS2, Undertale and L4D2 to Roblox with Claude Code. This entry records CS2, Counter-Strike 2, alone. It is distinct from the existing promotional CS2/Minecraft crossover: a shared author or implementation has not been established.\n\nAt 01:20:02 on December 21, 2026, ReddisTQAQ (@reddist9) separately claims Roblox developers reverse-engineered all of CS2 with AI and made a version closer to its gameplay than copies such as Roblox Strike 2. Retrieval confirms attribution, text and a 1920×1080 video attachment, but the video was not watched or behaviors compared. Similarity is a user's opinion, not an equivalence test. No evidence establishes that it is the team or build meant in October. The new clue is appended under the existing target ID, not counted as another completed port.\n\nNeither comment supplies a port team, Roblox experience URL, code, revision, coverage or reproducible behavioral comparisons. Map/model transfers cannot be distinguished from complete engine reconstruction. Recovery of Source 2, network protocols or anti-cheat is not claimed here. The supplementary Steam page establishes game identity only, not AI assistance or Roblox compatibility; its access date is not a project date. The new post says AI only; the earlier Claude Code attribution is not imposed on the new footage. REA is unspecified. Retained as unverified; no game was run, demonstration watched or claim reproduced here.",
+      "metadata": ["October 28, 2026 shared candidate snapshot: 9 likes, 410 views, 0 reposts. Circulation of a comment does not establish port completion.", "December 21, 2026 sealed candidate: 0 likes, 116 views, 0 reposts, 0 replies. A video attachment does not mean footage was watched, behavior validated or project identity confirmed."],
+      "source_labels": ["Claude Code/Roblox comment including CS2, October 28, 2026", "Background supplement: Counter-Strike 2 store page, game identity only", "ReddisTQAQ's AI attribution and gameplay opinion on CS2 in Roblox, December 21, 2026 at 01:20:02 Beijing time"]
+    }
   },
   {
     "id": "pt-port-ai-decompilation-secondary-attribution",

@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [陶瓷茶杯里的微型雕塑：FunyoCloud分享AI反推视觉提示词](../cases/yuqu-ai-teacup-miniature-diorama-prompt.md) — FunyoCloud以语趣提示词分享精致茶杯与内嵌微缩场景的AI反推提示片段；原图、完整提示与成图对照未取得。 **[其他 AI 逆向 · 待验证]**
+- [Claudio：I_Love_Kiwi称把Skydive交互重建给Claude，约一秒每动作未核](../cases/claudio-skydive-claude-voice-computer-use-rebuild.md) — 作者称逆向ChatGPT的Skydive后重建Claudio，支持语音、看屏、点击与输入；macOS可用、Windows实验中及一秒动作均为自述。 **[其他 AI 逆向 · 待验证]**
+- [AwesomePost竞品争议：Vinay将复制归因Claude与REA，开发方法未确认](../cases/awesomepost-demo-app-claude-rea-copying-allegation.md) — Vinay在AwesomePost更新争议串中提Claude与REA复制SaaS；是第三方归因，不是开发者确认AI使用或侵权事实。 **[未确认使用 REA · 待验证]**
 - [用谜题拖住逆向Agent：Emmanuel的架构防御idea](../cases/ai-agent-puzzle-distraction-architecture-defense-idea.md) — Emmanuel提出用游戏和谜题让AI逆向Agent花预算追逐无关内容；没有实现、对照实验或有效性数据。 **[其他 AI 逆向 · 待验证]**
 - [拆解金尘马视频后重做动效：七天可爱多称Codex从几何初稿转向模板与素材](../cases/codex-jinchenma-video-motion-template-reconstruction.md) — 作者让Codex分析金尘马视频前一分钟，初稿失败后对照参考与样片，改用模板资产、10选3画面与真人3D环绕；质量为自述，未逐帧核验。 **[其他 AI 逆向 · 待验证]**
 - [Chatterfly像Typeless？Linc以试用体验作Agent逆向归因，开发方法未核实](../cases/chatterfly-typeless-agent-reimplementation-user-allegation.md) — Linc称用过腾讯Chatterfly，认为布局、UI和功能像Typeless，并归因Agent一比一逆向；这是外部用户判断，不是开发者确认或源码证据。 **[未确认使用 REA · 待验证]**

@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea](../cases/ipad-nixos-ai-system-replacement-idea.md) — 作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。 **[未确认使用 REA · 待验证]**
+- [ESP32模拟HomeKit开关：0X0D0A建议AI固件触发PVE脚本](../cases/esp32-homekit-ai-switch-pve-script-idea.md) — 作者建议用AI写ESP32开关固件触发PVE脚本；窗口前上文称做过Apple HomeKit开关，但未提供固件、协议分析或联通测试。 **[其他 AI 逆向 · 待验证]**
+- [停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手](../cases/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。 **[其他 AI 逆向 · 待验证]**
+- [OpenSidecar：Windows接iPad内置副屏，AI Agent辅助复现文档不等于AI完成逆向](../cases/opensidecar-windows-ipad-ai-reproduction-runbook.md) — 候选报告Windows经USB使用iPad原生Sidecar收发画面与输入；项目有明确AI Agent复现runbook，但原始协议逆向是否AI完成未说明。 **[未确认使用 REA · 相关项目]**
+- [95美元示波器接Claude Code：Greg Herlein的USB采样与CSV绘图转述](../cases/greg-herlein-claude-usb-handheld-oscilloscope-csv.md) — Zago转述Greg Herlein用Claude Code连接USB手持示波器，采5kHz测试信号并把CSV变波形；不是已证明的协议逆向或固件改写。 **[其他 AI 逆向 · 相关项目]**
 - [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](../cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称参考已逆向的安克飞书录音豆协议，让AI将自家的AI Passport接入BeanMic；没有协议、代码或录音链路测试，motion版空鼠仍是计划。 **[其他 AI 逆向 · 进行中]**
 - [旧iPhone 5s的AI启动研究：armando贴出DeepSeek答案，设备来源与结果未核](../cases/deepseek-ios1258-activation-boot-secondary-claim.md) — armando贴出DeepSeek对iOS12.5.8启动和激活检查修改的答案，称能进入并保持主界面；上文称二手锁定iPhone5s且怀疑可能被盗，不能据此认定合法解锁或真实验收。 **[其他 AI 逆向 · 待验证]**
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](../cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**

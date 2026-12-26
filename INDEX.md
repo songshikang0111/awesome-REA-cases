@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4175 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4190 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（756）
-- [硬件与设备互通](categories/hardware.md)（1053）
-- [应用与客户端](categories/apps.md)（1653）
-- [算法与功能重建](categories/algorithms.md)（713）
+- [游戏与游戏保存](categories/games.md)（762）
+- [硬件与设备互通](categories/hardware.md)（1058）
+- [应用与客户端](categories/apps.md)（1656）
+- [算法与功能重建](categories/algorithms.md)（714）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,12 @@
 
 ### 游戏与游戏保存
 
+- [INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张](cases/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。 **[其他 AI 逆向 · 待验证]**
+- [Nitro-Native：九款DS宝可梦原生移植，Claude归因与社区反编译须分开](cases/nitro-native-pokemon-ds-claude-nine-ports.md) — The Gaming Emporium将somefosterkid的九款DS宝可梦原生移植归因Claude Code；项目文档列脚本通关与社区源码来源，但不是九款全平台独立实测。 **[其他 AI 逆向 · 进行中]**
+- [OpenNICE重建N.I.C.E.2：Claude Code归因、物理回放对照与未测赛季](cases/opennice-nice2-claude-c-engine-reimplementation.md) — 转述称gitlgn以Claude Code重建1998年竞速游戏C引擎；固定文档报告1500步及四车回放对照，但完整赛季、部分模式与无线LAN仍未实测。 **[其他 AI 逆向 · 进行中]**
+- [FireHearth重建魔法骑士：AI辅助SH-2反编译，128函数匹配不等于全代码匹配](cases/firehearth-rayearth-ai-sh2-static-recompilation.md) — 转述称DanimanX用AI辅助土星Magic Knight Rayearth原生重编译；固定文档区分1280函数C恢复与仅128函数、3388字节匹配。 **[其他 AI 逆向 · 进行中]**
+- [OpenCarpet2：goldmixer称Codex辅助Rust重建魔毯2，社区逆向帮助校对行为](cases/opencarpet2-codex-rust-browser-magic-carpet2.md) — 作者明确将Magic Carpet II的Rust引擎与浏览器播放器编写测试归功Codex，报告前五关合作与五张PvP地图；文档区分公开演示与自备原作的完整战役。 **[其他 AI 逆向 · 进行中]**
+- [GTA6反编译之后做什么：Bendito Spoiler的AI人格、记忆与短剧idea](cases/gta6-ai-npc-memory-dialogue-machinima-idea.md) — 作者假设GTA6引擎可研究后，用AI替换角色人格、对话、记忆与任务，再把角色和镜头用于短剧；不是已反编译或实现的Mod。 **[未确认使用 REA · 待验证]**
 - [WHITEOUT雪境：从四张概念图反推UE5滑雪场景的长提示idea](cases/whiteout-four-reference-images-ue5-ski-game-idea.md) — Jackson li给出以四张参考图为视觉基准的WHITEOUT开发提示，要求拆解镜头、地形、光照，再用UE5真实截图对照迭代；没有工程、图片内容或可运行Demo，性能均为目标。 **[其他 AI 逆向 · 待验证]**
 - [Road Rash: Jailbreak重建：Claude辅助1717游戏函数匹配，Windows与Switch仍是Alpha](cases/roadrash-jailbreak-claude-matching-decomp-windows-switch.md) — toxicUnicorn的固定README归功Claude Opus5.5，报告1717游戏函数及原EXE、三overlay字节匹配，并提供Windows／Switch移植；不含crt0和PsyQ库，仍未验证完整通关，本合集未重建。 **[其他 AI 逆向 · 进行中]**
 - [未具名MMORPG重建：作者称用Astra逆向，再以Unity、GIMP与Blender制作](cases/anonymous-astra63-mmorpg-unity-rebuild.md) — 作者在订阅额度讨论中称正用GPT-6.3 Astra逆向MMORPG、以Unity重建，并用GIMP MCP、ImageGen和Blender制作素材；未给游戏名、仓库或可玩结果。 **[其他 AI 逆向 · 进行中]**
@@ -551,7 +557,7 @@
 - [Age of Empires Castle Siege：用REA研究停运旧版，计划浏览器与Android复活](cases/castle-siege-rea-browser-android-revival.md) — criptoejesus420称正在逆向自己怀念的Castle Siege，准备在ChainLensNFT arcade浏览器及侧载Android APK中可玩；无构建或演示。 **[REA · 进行中]**
 - [Undertale到Roblox：Claude Code反编译移植的读者转述](cases/undertale-roblox-claude-port-secondary-report.md) — 一则评论将Undertale列为Claude Code辅助反编译并移植Roblox的游戏，未提供作者、实现或演示。 **[其他 AI 逆向 · 待验证]**
 - [Left 4 Dead 2到Roblox：Claude Code辅助移植的未核验评论](cases/l4d2-roblox-claude-port-secondary-report.md) — 读者称Claude Code被用于将L4D2反编译并带入Roblox，没有实现证据，不证明完整游戏移植。 **[其他 AI 逆向 · 待验证]**
-- [Counter-Strike 2到Roblox：Claude Code移植的二手主张](cases/cs2-roblox-claude-port-secondary-report.md) — 评论将CS2列为Claude Code辅助反编译移植Roblox的对象；没有具名项目或可验证构建。 **[其他 AI 逆向 · 待验证]**
+- [Counter-Strike 2到Roblox：AI移植的二手主张与玩法接近度评论](cases/cs2-roblox-claude-port-secondary-report.md) — 早期评论将CS2列为Claude Code反编译移植Roblox的对象；ReddisTQAQ另称AI版本玩法更接近原作并附视频，但团队、版本与两报告关系未核。 **[其他 AI 逆向 · 待验证]**
 - [P.T.移植：读者将反编译阶段归因AI，但未提供实现来源](cases/pt-port-ai-decompilation-secondary-attribution.md) — 一则回复称P.T.移植用了AI辅助反编译；具体移植版本和开发者不明，未核验AI贡献。 **[其他 AI 逆向 · 待验证]**
 - [Rainbow Six Mobile：读者提出用REA研究的简短idea](cases/rainbow-six-mobile-rea-reader-idea.md) — 读者回复Rainbow6Mobile说REA可用于逆向；只有具名对象和工具建议，没有实施或明确改造目标。 **[REA · 待验证]**
 - [Mewgenics：读者夸张自称Agent37分钟逆向，未提供实现](cases/mewgenics-37-minute-agent-reversing-claim.md) — 回复TylerGlaiel的帖子自称37分钟逆向Mewgenics并提Agent；语气可能是玩笑，不能作为完成证据。 **[未确认使用 REA · 待验证]**
@@ -785,6 +791,11 @@
 
 ### 硬件与设备互通
 
+- [给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea](cases/ipad-nixos-ai-system-replacement-idea.md) — 作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。 **[未确认使用 REA · 待验证]**
+- [ESP32模拟HomeKit开关：0X0D0A建议AI固件触发PVE脚本](cases/esp32-homekit-ai-switch-pve-script-idea.md) — 作者建议用AI写ESP32开关固件触发PVE脚本；窗口前上文称做过Apple HomeKit开关，但未提供固件、协议分析或联通测试。 **[其他 AI 逆向 · 待验证]**
+- [停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手](cases/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。 **[其他 AI 逆向 · 待验证]**
+- [OpenSidecar：Windows接iPad内置副屏，AI Agent辅助复现文档不等于AI完成逆向](cases/opensidecar-windows-ipad-ai-reproduction-runbook.md) — 候选报告Windows经USB使用iPad原生Sidecar收发画面与输入；项目有明确AI Agent复现runbook，但原始协议逆向是否AI完成未说明。 **[未确认使用 REA · 相关项目]**
+- [95美元示波器接Claude Code：Greg Herlein的USB采样与CSV绘图转述](cases/greg-herlein-claude-usb-handheld-oscilloscope-csv.md) — Zago转述Greg Herlein用Claude Code连接USB手持示波器，采5kHz测试信号并把CSV变波形；不是已证明的协议逆向或固件改写。 **[其他 AI 逆向 · 相关项目]**
 - [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称参考已逆向的安克飞书录音豆协议，让AI将自家的AI Passport接入BeanMic；没有协议、代码或录音链路测试，motion版空鼠仍是计划。 **[其他 AI 逆向 · 进行中]**
 - [旧iPhone 5s的AI启动研究：armando贴出DeepSeek答案，设备来源与结果未核](cases/deepseek-ios1258-activation-boot-secondary-claim.md) — armando贴出DeepSeek对iOS12.5.8启动和激活检查修改的答案，称能进入并保持主界面；上文称二手锁定iPhone5s且怀疑可能被盗，不能据此认定合法解锁或真实验收。 **[其他 AI 逆向 · 待验证]**
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
@@ -1841,6 +1852,9 @@
 
 ### 应用与客户端
 
+- [陶瓷茶杯里的微型雕塑：FunyoCloud分享AI反推视觉提示词](cases/yuqu-ai-teacup-miniature-diorama-prompt.md) — FunyoCloud以语趣提示词分享精致茶杯与内嵌微缩场景的AI反推提示片段；原图、完整提示与成图对照未取得。 **[其他 AI 逆向 · 待验证]**
+- [Claudio：I_Love_Kiwi称把Skydive交互重建给Claude，约一秒每动作未核](cases/claudio-skydive-claude-voice-computer-use-rebuild.md) — 作者称逆向ChatGPT的Skydive后重建Claudio，支持语音、看屏、点击与输入；macOS可用、Windows实验中及一秒动作均为自述。 **[其他 AI 逆向 · 待验证]**
+- [AwesomePost竞品争议：Vinay将复制归因Claude与REA，开发方法未确认](cases/awesomepost-demo-app-claude-rea-copying-allegation.md) — Vinay在AwesomePost更新争议串中提Claude与REA复制SaaS；是第三方归因，不是开发者确认AI使用或侵权事实。 **[未确认使用 REA · 待验证]**
 - [用谜题拖住逆向Agent：Emmanuel的架构防御idea](cases/ai-agent-puzzle-distraction-architecture-defense-idea.md) — Emmanuel提出用游戏和谜题让AI逆向Agent花预算追逐无关内容；没有实现、对照实验或有效性数据。 **[其他 AI 逆向 · 待验证]**
 - [拆解金尘马视频后重做动效：七天可爱多称Codex从几何初稿转向模板与素材](cases/codex-jinchenma-video-motion-template-reconstruction.md) — 作者让Codex分析金尘马视频前一分钟，初稿失败后对照参考与样片，改用模板资产、10选3画面与真人3D环绕；质量为自述，未逐帧核验。 **[其他 AI 逆向 · 待验证]**
 - [Chatterfly像Typeless？Linc以试用体验作Agent逆向归因，开发方法未核实](cases/chatterfly-typeless-agent-reimplementation-user-allegation.md) — Linc称用过腾讯Chatterfly，认为布局、UI和功能像Typeless，并归因Agent一比一逆向；这是外部用户判断，不是开发者确认或源码证据。 **[未确认使用 REA · 待验证]**
@@ -3497,6 +3511,7 @@
 
 ### 算法与功能重建
 
+- [X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因](cases/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — 作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。 **[其他 AI 逆向 · 待验证]**
 - [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**
 - [概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D](cases/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。 **[其他 AI 逆向 · 待验证]**
 - [GNM Prediction：从单目照片／视频反推可驱动3D头部的项目转述](cases/google-gnm-prediction-monocular-head-reconstruction-retelling.md) — GitHub项目汇总称Google的GNM Prediction可把单目RGB图像／视频拟合为带表情3D头网格，再接OpenXR；属AI视觉重建，不是反编译，许可、精度与发布日仅为转述。 **[其他 AI 逆向 · 待验证]**

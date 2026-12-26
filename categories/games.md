@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张](../cases/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。 **[其他 AI 逆向 · 待验证]**
+- [Nitro-Native：九款DS宝可梦原生移植，Claude归因与社区反编译须分开](../cases/nitro-native-pokemon-ds-claude-nine-ports.md) — The Gaming Emporium将somefosterkid的九款DS宝可梦原生移植归因Claude Code；项目文档列脚本通关与社区源码来源，但不是九款全平台独立实测。 **[其他 AI 逆向 · 进行中]**
+- [OpenNICE重建N.I.C.E.2：Claude Code归因、物理回放对照与未测赛季](../cases/opennice-nice2-claude-c-engine-reimplementation.md) — 转述称gitlgn以Claude Code重建1998年竞速游戏C引擎；固定文档报告1500步及四车回放对照，但完整赛季、部分模式与无线LAN仍未实测。 **[其他 AI 逆向 · 进行中]**
+- [FireHearth重建魔法骑士：AI辅助SH-2反编译，128函数匹配不等于全代码匹配](../cases/firehearth-rayearth-ai-sh2-static-recompilation.md) — 转述称DanimanX用AI辅助土星Magic Knight Rayearth原生重编译；固定文档区分1280函数C恢复与仅128函数、3388字节匹配。 **[其他 AI 逆向 · 进行中]**
+- [OpenCarpet2：goldmixer称Codex辅助Rust重建魔毯2，社区逆向帮助校对行为](../cases/opencarpet2-codex-rust-browser-magic-carpet2.md) — 作者明确将Magic Carpet II的Rust引擎与浏览器播放器编写测试归功Codex，报告前五关合作与五张PvP地图；文档区分公开演示与自备原作的完整战役。 **[其他 AI 逆向 · 进行中]**
+- [GTA6反编译之后做什么：Bendito Spoiler的AI人格、记忆与短剧idea](../cases/gta6-ai-npc-memory-dialogue-machinima-idea.md) — 作者假设GTA6引擎可研究后，用AI替换角色人格、对话、记忆与任务，再把角色和镜头用于短剧；不是已反编译或实现的Mod。 **[未确认使用 REA · 待验证]**
 - [WHITEOUT雪境：从四张概念图反推UE5滑雪场景的长提示idea](../cases/whiteout-four-reference-images-ue5-ski-game-idea.md) — Jackson li给出以四张参考图为视觉基准的WHITEOUT开发提示，要求拆解镜头、地形、光照，再用UE5真实截图对照迭代；没有工程、图片内容或可运行Demo，性能均为目标。 **[其他 AI 逆向 · 待验证]**
 - [Road Rash: Jailbreak重建：Claude辅助1717游戏函数匹配，Windows与Switch仍是Alpha](../cases/roadrash-jailbreak-claude-matching-decomp-windows-switch.md) — toxicUnicorn的固定README归功Claude Opus5.5，报告1717游戏函数及原EXE、三overlay字节匹配，并提供Windows／Switch移植；不含crt0和PsyQ库，仍未验证完整通关，本合集未重建。 **[其他 AI 逆向 · 进行中]**
 - [未具名MMORPG重建：作者称用Astra逆向，再以Unity、GIMP与Blender制作](../cases/anonymous-astra63-mmorpg-unity-rebuild.md) — 作者在订阅额度讨论中称正用GPT-6.3 Astra逆向MMORPG、以Unity重建，并用GIMP MCP、ImageGen和Blender制作素材；未给游戏名、仓库或可玩结果。 **[其他 AI 逆向 · 进行中]**
@@ -527,7 +533,7 @@
 - [Age of Empires Castle Siege：用REA研究停运旧版，计划浏览器与Android复活](../cases/castle-siege-rea-browser-android-revival.md) — criptoejesus420称正在逆向自己怀念的Castle Siege，准备在ChainLensNFT arcade浏览器及侧载Android APK中可玩；无构建或演示。 **[REA · 进行中]**
 - [Undertale到Roblox：Claude Code反编译移植的读者转述](../cases/undertale-roblox-claude-port-secondary-report.md) — 一则评论将Undertale列为Claude Code辅助反编译并移植Roblox的游戏，未提供作者、实现或演示。 **[其他 AI 逆向 · 待验证]**
 - [Left 4 Dead 2到Roblox：Claude Code辅助移植的未核验评论](../cases/l4d2-roblox-claude-port-secondary-report.md) — 读者称Claude Code被用于将L4D2反编译并带入Roblox，没有实现证据，不证明完整游戏移植。 **[其他 AI 逆向 · 待验证]**
-- [Counter-Strike 2到Roblox：Claude Code移植的二手主张](../cases/cs2-roblox-claude-port-secondary-report.md) — 评论将CS2列为Claude Code辅助反编译移植Roblox的对象；没有具名项目或可验证构建。 **[其他 AI 逆向 · 待验证]**
+- [Counter-Strike 2到Roblox：AI移植的二手主张与玩法接近度评论](../cases/cs2-roblox-claude-port-secondary-report.md) — 早期评论将CS2列为Claude Code反编译移植Roblox的对象；ReddisTQAQ另称AI版本玩法更接近原作并附视频，但团队、版本与两报告关系未核。 **[其他 AI 逆向 · 待验证]**
 - [P.T.移植：读者将反编译阶段归因AI，但未提供实现来源](../cases/pt-port-ai-decompilation-secondary-attribution.md) — 一则回复称P.T.移植用了AI辅助反编译；具体移植版本和开发者不明，未核验AI贡献。 **[其他 AI 逆向 · 待验证]**
 - [Rainbow Six Mobile：读者提出用REA研究的简短idea](../cases/rainbow-six-mobile-rea-reader-idea.md) — 读者回复Rainbow6Mobile说REA可用于逆向；只有具名对象和工具建议，没有实施或明确改造目标。 **[REA · 待验证]**
 - [Mewgenics：读者夸张自称Agent37分钟逆向，未提供实现](../cases/mewgenics-37-minute-agent-reversing-claim.md) — 回复TylerGlaiel的帖子自称37分钟逆向Mewgenics并提Agent；语气可能是玩笑，不能作为完成证据。 **[未确认使用 REA · 待验证]**
