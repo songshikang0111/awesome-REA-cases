@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4190 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4198 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（762）
-- [硬件与设备互通](categories/hardware.md)（1058）
-- [应用与客户端](categories/apps.md)（1656）
-- [算法与功能重建](categories/algorithms.md)（714）
+- [游戏与游戏保存](categories/games.md)（764）
+- [硬件与设备互通](categories/hardware.md)（1060）
+- [应用与客户端](categories/apps.md)（1659）
+- [算法与功能重建](categories/algorithms.md)（715）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [SPGP复制争议：Drago201将赛车游戏克隆归因AI逆向，实施证据未核](cases/spgp-chatgpt-clone-drago201-allegation.md) — Drago201指控有人用AI复制Rozz Games的SPGP；补读串给出ChatGPT与20分钟转述，但没有克隆源码、实施者说明或行为对照。 **[其他 AI 逆向 · 待验证]**
+- [Secret Of The Afton光追实验：RenatinAUG称逆向后用AI重写部分材质](cases/secret-of-the-afton-renatin-ai-material-raytracing-mod.md) — RenatinAUG将Secret Of The Afton个人实验描述为逆向、AI重写部分材质与光追着色器组合；是否发布Mod尚未决定，未核性能或画面对照。 **[其他 AI 逆向 · 进行中]**
 - [INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张](cases/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。 **[其他 AI 逆向 · 待验证]**
 - [Nitro-Native：九款DS宝可梦原生移植，Claude归因与社区反编译须分开](cases/nitro-native-pokemon-ds-claude-nine-ports.md) — The Gaming Emporium将somefosterkid的九款DS宝可梦原生移植归因Claude Code；项目文档列脚本通关与社区源码来源，但不是九款全平台独立实测。 **[其他 AI 逆向 · 进行中]**
 - [OpenNICE重建N.I.C.E.2：Claude Code归因、物理回放对照与未测赛季](cases/opennice-nice2-claude-c-engine-reimplementation.md) — 转述称gitlgn以Claude Code重建1998年竞速游戏C引擎；固定文档报告1500步及四车回放对照，但完整赛季、部分模式与无线LAN仍未实测。 **[其他 AI 逆向 · 进行中]**
@@ -791,6 +793,8 @@
 
 ### 硬件与设备互通
 
+- [Attack Shark MegaB2：Flyerbek称用Claude Code补上迟迟未更新的软件](cases/attack-shark-megab2-flyerbek-claude-app.md) — Flyerbek称MegaB2鼠标两个月多没有厂商固件或应用更新，于是用Claude Code制作自己的替代；具体协议、固件与可用功能尚未核实。 **[其他 AI 逆向 · 待验证]**
+- [Zenfone 8停更后升级：hanomag将新机会归因AI逆向工具](cases/hanomag-zenfone8-ai-update-report.md) — hanomag称AI逆向工具普及后终于能更新Zenfone 8，背景为2023年停更与ASUS封闭ROM解锁；帖子未说明实际模型、ROM或完成步骤。 **[其他 AI 逆向 · 待验证]**
 - [给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea](cases/ipad-nixos-ai-system-replacement-idea.md) — 作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。 **[未确认使用 REA · 待验证]**
 - [ESP32模拟HomeKit开关：0X0D0A建议AI固件触发PVE脚本](cases/esp32-homekit-ai-switch-pve-script-idea.md) — 作者建议用AI写ESP32开关固件触发PVE脚本；窗口前上文称做过Apple HomeKit开关，但未提供固件、协议分析或联通测试。 **[其他 AI 逆向 · 待验证]**
 - [停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手](cases/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。 **[其他 AI 逆向 · 待验证]**
@@ -1852,6 +1856,9 @@
 
 ### 应用与客户端
 
+- [AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目](cases/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。 **[未确认使用 REA · 相关项目]**
+- [Reverse API Engineer：浏览器流量交给模型生成有类型API客户端](cases/reverse-api-engineer-browser-traffic-typed-client.md) — Laban介绍kalil0321的工具从网站交互生成API客户端；窗口后固定README细分手动、Agent及既有抓包生成路径，也说明HAR凭据、默认权限与隔离边界。 **[其他 AI 逆向 · 进行中]**
+- [打码截图恢复转述：Laban称Astra用13分钟推回聊天内容，准确性未核](cases/laban-astra-mosaic-screenshot-recovery-report.md) — Laban转述公众号作者以GPT-6.3 Astra研究聊天、持仓及地址截图打码，称聊天13分钟恢复；没有原图、真值或过程记录，不传播私人内容。 **[其他 AI 逆向 · 待验证]**
 - [陶瓷茶杯里的微型雕塑：FunyoCloud分享AI反推视觉提示词](cases/yuqu-ai-teacup-miniature-diorama-prompt.md) — FunyoCloud以语趣提示词分享精致茶杯与内嵌微缩场景的AI反推提示片段；原图、完整提示与成图对照未取得。 **[其他 AI 逆向 · 待验证]**
 - [Claudio：I_Love_Kiwi称把Skydive交互重建给Claude，约一秒每动作未核](cases/claudio-skydive-claude-voice-computer-use-rebuild.md) — 作者称逆向ChatGPT的Skydive后重建Claudio，支持语音、看屏、点击与输入；macOS可用、Windows实验中及一秒动作均为自述。 **[其他 AI 逆向 · 待验证]**
 - [AwesomePost竞品争议：Vinay将复制归因Claude与REA，开发方法未确认](cases/awesomepost-demo-app-claude-rea-copying-allegation.md) — Vinay在AwesomePost更新争议串中提Claude与REA复制SaaS；是第三方归因，不是开发者确认AI使用或侵权事实。 **[未确认使用 REA · 待验证]**
@@ -3511,6 +3518,7 @@
 
 ### 算法与功能重建
 
+- [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban称Berkeley RDI用PHP2Shell漏洞版与修补版二进制衡量AI生成可用利用的耗时和成功率；没有取得原研究、数字或运行记录。 **[其他 AI 逆向 · 待验证]**
 - [X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因](cases/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — 作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。 **[其他 AI 逆向 · 待验证]**
 - [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**
 - [概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D](cases/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。 **[其他 AI 逆向 · 待验证]**

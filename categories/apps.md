@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目](../cases/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。 **[未确认使用 REA · 相关项目]**
+- [Reverse API Engineer：浏览器流量交给模型生成有类型API客户端](../cases/reverse-api-engineer-browser-traffic-typed-client.md) — Laban介绍kalil0321的工具从网站交互生成API客户端；窗口后固定README细分手动、Agent及既有抓包生成路径，也说明HAR凭据、默认权限与隔离边界。 **[其他 AI 逆向 · 进行中]**
+- [打码截图恢复转述：Laban称Astra用13分钟推回聊天内容，准确性未核](../cases/laban-astra-mosaic-screenshot-recovery-report.md) — Laban转述公众号作者以GPT-6.3 Astra研究聊天、持仓及地址截图打码，称聊天13分钟恢复；没有原图、真值或过程记录，不传播私人内容。 **[其他 AI 逆向 · 待验证]**
 - [陶瓷茶杯里的微型雕塑：FunyoCloud分享AI反推视觉提示词](../cases/yuqu-ai-teacup-miniature-diorama-prompt.md) — FunyoCloud以语趣提示词分享精致茶杯与内嵌微缩场景的AI反推提示片段；原图、完整提示与成图对照未取得。 **[其他 AI 逆向 · 待验证]**
 - [Claudio：I_Love_Kiwi称把Skydive交互重建给Claude，约一秒每动作未核](../cases/claudio-skydive-claude-voice-computer-use-rebuild.md) — 作者称逆向ChatGPT的Skydive后重建Claudio，支持语音、看屏、点击与输入；macOS可用、Windows实验中及一秒动作均为自述。 **[其他 AI 逆向 · 待验证]**
 - [AwesomePost竞品争议：Vinay将复制归因Claude与REA，开发方法未确认](../cases/awesomepost-demo-app-claude-rea-copying-allegation.md) — Vinay在AwesomePost更新争议串中提Claude与REA复制SaaS；是第三方归因，不是开发者确认AI使用或侵权事实。 **[未确认使用 REA · 待验证]**

@@ -1,5 +1,146 @@
 [
   {
+    "id": "attack-shark-megab2-flyerbek-claude-app",
+    "title": "Attack Shark MegaB2：Flyerbek称用Claude Code补上迟迟未更新的软件",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "Flyerbek称MegaB2鼠标两个月多没有厂商固件或应用更新，于是用Claude Code制作自己的替代；具体协议、固件与可用功能尚未核实。",
+    "description": "2026年12月21日04:15:33（北京时间），Flyerbek（@flyerbeklol）介绍Attack Shark MegaB2鼠标的软件替代尝试。背景是他称这款鼠标已有两个多月，却没有厂商固件或应用更新，因此用Claude Code制作了自己的版本，并附视频及GitHub短链接。目标是补足具体设备的软件维护，而不是一般AI编程演示。\n\n原帖补取确认作者、设备标签与Claude Code归因，但没有说明自制的是配置应用、固件还是两者，也没有给出协议分析方法、支持系统、可调参数或刷写验证。不能将“made mine”扩写成已经发布新固件、完成全协议逆向或修复所有问题；REA未提及。\n\n本次未展开短链接、观看视频、读取仓库、连接设备或运行代码。保留为具名设备的未核验AI辅助软件替代报告，后续功能与兼容性须另有来源。",
+    "sources": [{"label": "Flyerbek介绍MegaB2自制软件与Claude Code，2026-12-21 04:15:33北京时间", "url": "https://x.com/i/status/2134744535125344548"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存1赞、322浏览、0转发、2回复；热度不是设备兼容性或固件验证。"],
+    "en": {
+      "title": "Attack Shark MegaB2: Flyerbek credits Claude Code for a replacement after missing vendor updates",
+      "summary": "Flyerbek says the MegaB2 mouse had gone over two months without a firmware or app update, so he made his own with Claude Code. Protocol details, firmware scope and working features remain unverified.",
+      "description": "At 04:15:33 Beijing time on December 21, 2026, Flyerbek (@flyerbeklol) describes a software-replacement attempt for the Attack Shark MegaB2 mouse. He says the mouse had been around for over two months without a vendor firmware or app update, so he made his own using Claude Code, linking a video and GitHub through short URLs. The goal is filling a specific device-maintenance gap, rather than a generic AI-coding demonstration.\n\nOriginal-post retrieval confirms the author, device tags and Claude Code attribution, but does not establish whether the replacement is a configuration app, firmware or both. No protocol-analysis method, supported operating systems, configurable parameters or flashing verification is supplied. 'Made mine' does not establish released firmware, complete protocol recovery or a fix for every issue. REA is not mentioned.\n\nThe short links were not expanded, the video was not watched and the repository was not read. No device was connected or code run. Retained as an unverified report of AI-assisted replacement software for a named device; features and compatibility need further sources.",
+      "metadata": ["Sealed candidate: 1 like, 322 views, 0 reposts, 2 replies. Engagement is not device-compatibility or firmware verification."],
+      "source_labels": ["Flyerbek describes MegaB2 replacement software and credits Claude Code, December 21, 2026 at 04:15:33 Beijing time"]
+    }
+  },
+  {
+    "id": "spgp-chatgpt-clone-drago201-allegation",
+    "title": "SPGP复制争议：Drago201将赛车游戏克隆归因AI逆向，实施证据未核",
+    "category": "games", "rea": "other-ai", "status": "unverified",
+    "summary": "Drago201指控有人用AI复制Rozz Games的SPGP；补读串给出ChatGPT与20分钟转述，但没有克隆源码、实施者说明或行为对照。",
+    "description": "2026年12月21日05:01:06（北京时间），Drago201（@Drago20195）在讨论中坚持，这不是提示生成同类型赛车游戏，而是用AI逆向复制原开发者已有作品。补读对话定位目标为Rozz Games的SPGP: Super Polygon Grand Prix；候选本身是评论者指控，不是实施者技术报告。\n\n对话起点是Pirat_Nation在12月20日20:00:02（北京时间，窗口前）转述Rozz的遭遇，称有人以ChatGPT在20分钟内做克隆并上传GitHub，还称原作开发超过五年、开发者计划2027年1月发布1.0后于2月离开行业。该旧帖仅用于识别目标和争议背景，不作本窗口新候选。20分钟、五年与退出计划都是转述，不能据此计算效率提升或确认作者最终行动。\n\n没有取得克隆仓库、实施者原话、输入材料、提示词、运行记录或原作对照；无法区分视觉模仿、玩法重做、复制资产和真正二进制逆向。也不作侵权或盗窃的法律结论。仅保留具名目标的未核实AI复制争议，未下载游戏、运行克隆或确认REA使用。",
+    "sources": [
+      {"label": "Drago201将SPGP复制归为AI逆向，2026-12-21 05:01:06北京时间", "url": "https://x.com/i/status/2134755997394800641"},
+      {"label": "窗口前背景：Pirat_Nation转述Rozz、ChatGPT与20分钟说法，2026-12-20 20:00:02北京时间", "url": "https://x.com/i/status/2134619832545116415"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、8浏览、0转发、1回复；讨论串传播不证明逆向方法或复制范围。"],
+    "en": {
+      "title": "SPGP cloning dispute: Drago201 alleges AI reverse engineering without implementation evidence",
+      "summary": "Drago201 alleges AI was used to copy Rozz Games' SPGP. The surrounding thread mentions ChatGPT and 20 minutes, but supplies no clone source, implementer account or behavioral comparison.",
+      "description": "At 05:01:06 Beijing time on December 21, 2026, Drago201 (@Drago20195) insists in a discussion that someone did not merely prompt a similar racing game, but used AI to reverse engineer and copy an existing developer's work. Reading the conversation identifies the target as Rozz Games' SPGP: Super Polygon Grand Prix. The candidate is a commenter's allegation, not an implementer's technical report.\n\nThe conversation begins with Pirat_Nation's December 20 post at 20:00:02 Beijing time, before this window, relaying Rozz's experience. It alleges a ChatGPT clone made in 20 minutes and uploaded to GitHub, says the original took over five years, and describes plans for a January 2027 version 1.0 followed by leaving the industry in February. That earlier post is used only to identify the target and dispute, not as a new in-window candidate. The 20 minutes, five years and departure plans are secondhand claims, not a basis for calculating productivity or confirming later actions.\n\nNo clone repository, implementer statement, input material, prompts, execution record or comparison with the original was obtained. Visual imitation, gameplay reconstruction, asset copying and actual binary reverse engineering cannot be distinguished. No legal conclusion of infringement or theft is made. Retained only as an unverified AI-copying dispute concerning a named game. No game was downloaded or clone run; REA use is unconfirmed.",
+      "metadata": ["Sealed candidate: 0 likes, 8 views, 0 reposts, 1 reply. Discussion reach does not establish the reversing method or extent of copying."],
+      "source_labels": ["Drago201 characterizes SPGP copying as AI reverse engineering, December 21, 2026 at 05:01:06 Beijing time", "Pre-window context: Pirat_Nation relays Rozz, ChatGPT and the 20-minute claim, December 20, 2026 at 20:00:02 Beijing time"]
+    }
+  },
+  {
+    "id": "victor-aegis-ai-reverse-engineering-defense",
+    "title": "AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目",
+    "category": "apps", "rea": "unknown", "status": "related-project",
+    "summary": "Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。",
+    "description": "2026年12月21日05:01:47（北京时间），Victor Pazmiño（@vpazmino1103）在项目串中介绍AEGIS，称它用后量子密码保护及持续验证，加固应用、API与服务器以对抗AI逆向。这是针对AI辅助分析的具名防御项目介绍，不是某个目标已被逆向的成果。\n\n同帖的OpEx Vision AI用于业务视觉检测，没有逆向对象，因此不另算逆向项目。AEGIS文字没有给出协议、算法选型、实现仓库、部署实例、威胁模型、审计或抵御分析的实验。不能因为使用“后量子”就推断能阻止客户端行为观察、恢复逻辑或所有AI攻击，也没有证据表明项目自身由AI实现或使用REA。\n\n补取确认作者与原文，仅按相关项目保留产品主张，未展开短链、安装软件、评估密码学强度或测试保护效果。",
+    "sources": [{"label": "Victor Pazmiño介绍AEGIS与OpEx Vision AI，2026-12-21 05:01:47北京时间", "url": "https://x.com/i/status/2134756169675854281"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、7浏览、0转发、1回复；防御效果是介绍者主张，不是审计结论。"],
+    "en": {
+      "title": "AEGIS: Victor Pazmiño introduces app and API protection against AI reverse engineering",
+      "summary": "Victor Pazmiño says AEGIS combines continuous verification with post-quantum protection for apps, APIs and servers against AI reverse engineering. Implementation, threat model and effectiveness are unverified.",
+      "description": "At 05:01:47 Beijing time on December 21, 2026, Victor Pazmiño (@vpazmino1103) introduces AEGIS in a project thread, claiming post-quantum cryptographic protection and continuous verification harden apps, APIs and servers against AI reverse engineering. This is a named defensive project concerning AI-assisted analysis, not a completed reverse-engineering result for a target.\n\nOpEx Vision AI in the same post concerns operational visual inspection and has no reversing target, so it is not counted separately. The AEGIS text supplies no protocol, algorithm selection, implementation repository, deployment, threat model, audit or experiment against analysis. 'Post-quantum' does not establish prevention of client-behavior observation, logic recovery or all AI attacks. There is also no evidence that AI built the project or that it uses REA.\n\nRetrieval confirms authorship and wording. Retained as a related project with claims attributed to its presenter. No short link was expanded, software installed, cryptographic strength assessed or protection tested.",
+      "metadata": ["Sealed candidate: 0 likes, 7 views, 0 reposts, 1 reply. Defensive effectiveness is a presenter claim, not an audit finding."],
+      "source_labels": ["Victor Pazmiño introduces AEGIS and OpEx Vision AI, December 21, 2026 at 05:01:47 Beijing time"]
+    }
+  },
+  {
+    "id": "secret-of-the-afton-renatin-ai-material-raytracing-mod",
+    "title": "Secret Of The Afton光追实验：RenatinAUG称逆向后用AI重写部分材质",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "RenatinAUG将Secret Of The Afton个人实验描述为逆向、AI重写部分材质与光追着色器组合；是否发布Mod尚未决定，未核性能或画面对照。",
+    "description": "2026年12月21日05:15:37（北京时间），RenatinAUG（@RenatinAUG）回答读者，这是一项使用逆向的个人实验，AI用来重写部分材质，并结合光线追踪着色器；他可能发布为Mod，但担心受众是否愿意接受AI内容，尚未承诺发布。\n\n补读同一作者串：12月20日19:52:49（北京时间，窗口前）作者发图称想用它做截图和海报；12月21日03:19:41（窗口前）明确称目标为“Secret Of The Afton but Ray Tracing”。这些旧帖用于确定游戏和用途，不当作窗口内新候选。这里的AI归因仅覆盖部分材质重写，不证明AI完成了二进制分析、整个游戏重建或光追引擎。\n\n未取得模型名、逆向工具、代码、Mod包、许可、帧率或逐图对照；未观看图片、运行游戏或验证光追效果。按进行中的具名游戏视觉修改实验收录，REA未提及，不把意向发布写成已公开可用。",
+    "sources": [
+      {"label": "RenatinAUG说明个人逆向、AI材质与可能发布Mod，2026-12-21 05:15:37北京时间", "url": "https://x.com/i/status/2134759650600104101"},
+      {"label": "窗口前补充目标：Secret Of The Afton but Ray Tracing，2026-12-21 03:19:41北京时间", "url": "https://x.com/i/status/2134730475755495603"},
+      {"label": "窗口前截图／海报用途，2026-12-20 19:52:49北京时间", "url": "https://x.com/i/status/2134618017505943728"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、16浏览、0转发、0回复；图片附件存在不等于已核实渲染方法。"],
+    "en": {
+      "title": "Secret Of The Afton ray-tracing experiment: RenatinAUG credits AI for rewriting some materials",
+      "summary": "RenatinAUG describes a personal Secret Of The Afton experiment combining reverse engineering, AI-rewritten materials and ray-tracing shaders. Mod release is undecided; performance and visual comparisons are unverified.",
+      "description": "At 05:15:37 Beijing time on December 21, 2026, RenatinAUG (@RenatinAUG) tells a reader this is a personal reverse-engineering experiment that uses AI to rewrite some materials and incorporates ray-tracing shaders. A mod might be released, but the author is unsure of interest because of its AI content and makes no release commitment.\n\nThe same author's thread supplies context: a December 20 post at 19:52:49 Beijing time, before the window, says he wants screenshots and posters; a December 21 reply at 03:19:41, also before the window, names the target as 'Secret Of The Afton but Ray Tracing'. These earlier posts identify the game and purpose, not additional in-window candidates. AI attribution here covers some material rewriting only, not proof that AI performed binary analysis, rebuilt the entire game or made the ray-tracing engine.\n\nNo model, reversing tool, code, mod package, permissions, frame rate or image-by-image comparison was obtained. Images were not viewed, the game was not run and ray-tracing behavior was not verified. Retained as an in-progress visual modification experiment for a named game. REA is not mentioned, and a possible release is not presented as public availability.",
+      "metadata": ["Sealed candidate: 0 likes, 16 views, 0 reposts, 0 replies. Image attachments do not establish a verified rendering method."],
+      "source_labels": ["RenatinAUG describes personal reversing, AI materials and a possible mod release, December 21, 2026 at 05:15:37 Beijing time", "Pre-window target identification: Secret Of The Afton but Ray Tracing, December 21, 2026 at 03:19:41 Beijing time", "Pre-window screenshot/poster purpose, December 20, 2026 at 19:52:49 Beijing time"]
+    }
+  },
+  {
+    "id": "hanomag-zenfone8-ai-update-report",
+    "title": "Zenfone 8停更后升级：hanomag将新机会归因AI逆向工具",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "hanomag称AI逆向工具普及后终于能更新Zenfone 8，背景为2023年停更与ASUS封闭ROM解锁；帖子未说明实际模型、ROM或完成步骤。",
+    "description": "2026年12月21日05:40:54（北京时间），hanomag（@hanomag22）称随着AI逆向工具普及，自己终于可以更新Zenfone 8。他给出的背景是该机最后一次官方更新在2023年，随后ASUS阻止ROM解锁；这是作者对自有手机维护机会的自述，不是已核实的厂商政策时间线。\n\n帖子附图片，但文字没有列明工具、模型、目标ROM、解锁实现、安装日志或升级后版本。不能将“finally allowed to update”写成已成功解锁和刷入系统，也无法断言AI恢复了签名、密钥或突破了某种密码保护。仅保留具名设备的未核实升级研究报告，不提供绕过方法。\n\n原帖补取确认署名与文字；本次没有查看图片、读取关联项目、下载固件、连接手机或复现实验，REA使用未确认。",
+    "sources": [{"label": "hanomag将Zenfone 8更新机会归因AI逆向工具，2026-12-21 05:40:54北京时间", "url": "https://x.com/i/status/2134766014370042010"}],
+    "snapshot_date": "2026-12-21", "metadata": ["候选封存0赞、17浏览、0转发、1回复；可升级的表述不作为完成刷机证明。"],
+    "en": {
+      "title": "Updating an unsupported Zenfone 8: hanomag credits the spread of AI reversing tools",
+      "summary": "hanomag says AI reversing tools finally make a Zenfone 8 update possible after a claimed 2023 support cutoff and ASUS blocking ROM unlocking. No model, ROM or completed procedure is identified.",
+      "description": "At 05:40:54 Beijing time on December 21, 2026, hanomag (@hanomag22) says the proliferation of AI reverse-engineering tools finally lets him update his Zenfone 8. He says its last official update was in 2023 and ASUS subsequently blocked ROM unlocking. This is the author's account of maintaining his phone, not an independently verified vendor-policy timeline.\n\nThere is an image attachment, but the text identifies no tool, model, target ROM, unlocking implementation, installation log or resulting version. 'Finally allowed to update' does not establish successful unlocking or system installation. It also does not establish AI recovering signatures or keys, or defeating any cryptographic protection. Retained only as an unverified update-research report concerning a named device, without bypass instructions.\n\nOriginal-post retrieval confirms authorship and wording. The image and associated project were not examined; no firmware was downloaded, phone connected or experiment reproduced. REA use is unconfirmed.",
+      "metadata": ["Sealed candidate: 0 likes, 17 views, 0 reposts, 1 reply. A statement that updating is possible is not proof of completed flashing."],
+      "source_labels": ["hanomag credits AI reversing tools for a Zenfone 8 update opportunity, December 21, 2026 at 05:40:54 Beijing time"]
+    }
+  },
+  {
+    "id": "php2shell-rdi-binary-patch-agent-study-report",
+    "title": "PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "Laban称Berkeley RDI用PHP2Shell漏洞版与修补版二进制衡量AI生成可用利用的耗时和成功率；没有取得原研究、数字或运行记录。",
+    "description": "2026年12月21日05:41:19（北京时间），Laban（@lunkertw）在AI动态中转述Berkeley RDI的PHP2Shell受控实验：只给AI智能体漏洞版与修补版的去符号二进制，观察它能否产出可用的远端漏洞利用，并量测耗时及成功率。具体研究问题是公开补丁与攻击自动化之间的窗口，对防御方及时部署补丁有意义。\n\n转述将漏洞标为CVE-2026-109619，并称2026年10月披露。这里原样保留来源标识而不确认其登记、对应版本或研究实际结论；候选没有给出模型、样本规模、耗时分布、成功率数值、原始论文或验证日志。本次未展开研究短链接，不能声称已读RDI原文、证明可稳定利用或独立复现。\n\n窗口后补读Dawn Song（@dawnsongtweets）在12月22日00:00:01（北京时间）的研究介绍：她明确称这是其CyberBinGym团队的新案例研究，问题是AI能否自主把PHP2Shell补丁转成可用利用。该来源只补团队归属和研究主题，不作为本窗口新候选，也未据介绍帖补全实验表或观看视频。\n\n按具体二进制比较与AI安全实验的未核实介绍收录，仅概述研究目标和证据边界，不附利用步骤、载荷或执行代码；未下载二进制或运行目标，REA未提及。",
+    "sources": [
+      {"label": "Laban的12/21动态：PHP2Shell去符号二进制与Agent实验转述，2026-12-21 05:41:19北京时间", "url": "https://x.com/i/status/2134766117893873757"},
+      {"label": "窗口后补充：Dawn Song介绍其CyberBinGym团队PHP2Shell研究，2026-12-22 00:00:01北京时间", "url": "https://x.com/i/status/2135042614973878302"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["同帖候选封存2赞、235浏览、0转发、2回复；这不是研究效果或实验次数。"],
+    "en": {
+      "title": "PHP2Shell patch-window research: Laban relays RDI's two-binary agent experiment",
+      "summary": "Laban says Berkeley RDI measures AI exploit-generation time and success using vulnerable and patched PHP2Shell binaries. The original study, numerical results and execution records were not obtained.",
+      "description": "At 05:41:19 Beijing time on December 21, 2026, Laban (@lunkertw) relays a controlled Berkeley RDI PHP2Shell experiment in an AI digest. Agents reportedly receive only stripped vulnerable and patched binaries, with the experiment measuring whether they produce a working remote exploit, how long it takes and their success rate. The specific research question concerns the window between public patches and automated attacks, relevant to timely defensive patch deployment.\n\nThe digest identifies CVE-2026-109619 and says disclosure occurred in October 2026. The source identifier is preserved literally without confirming its registration, affected versions or the study's conclusions. The candidate gives no model, sample size, timing distribution, numerical success rate, original paper or validation logs. The research short link was not expanded, so neither reading RDI's original report, reliable exploitation nor independent reproduction is claimed.\n\nA post-window research introduction by Dawn Song (@dawnsongtweets), dated December 22 at 00:00:01 Beijing time, was also read. She expressly identifies a new case study from her CyberBinGym team asking whether AI can autonomously turn the PHP2Shell patch into a working exploit. This supplements team attribution and the research topic only; it is not another in-window candidate. Experimental tables were not inferred from the introduction and its video was not watched.\n\nRetained as an unverified account of a specific binary-comparison and AI security experiment. Only the research objective and evidence limits are summarized, without exploitation steps, payloads or executable code. No binary was downloaded or target run. REA is not mentioned.",
+      "metadata": ["Shared sealed candidate: 2 likes, 235 views, 0 reposts, 2 replies. These are not research results or experiment counts."],
+      "source_labels": ["Laban's December 21 digest relays PHP2Shell stripped-binary and agent research, December 21, 2026 at 05:41:19 Beijing time", "Post-window supplement: Dawn Song introduces her CyberBinGym team's PHP2Shell study, December 22, 2026 at 00:00:01 Beijing time"]
+    }
+  },
+  {
+    "id": "reverse-api-engineer-browser-traffic-typed-client",
+    "title": "Reverse API Engineer：浏览器流量交给模型生成有类型API客户端",
+    "category": "apps", "rea": "other-ai", "status": "in-progress",
+    "summary": "Laban介绍kalil0321的工具从网站交互生成API客户端；窗口后固定README细分手动、Agent及既有抓包生成路径，也说明HAR凭据、默认权限与隔离边界。",
+    "description": "2026年12月21日05:41:19（北京时间），Laban（@lunkertw）介绍kalil0321/reverse-api-engineer，称Python工具能把网站逆向成带类型API客户端，供Claude Code、Codex、Cursor与OpenCode使用，当日增加256星。这是报道中的传播数字，不是本合集读取GitHub历史计数。目标是从网站实际网络交互提取接口，减少手写抓包与客户端封装。\n\n补读固定提交3a4443a404ac90fe197e6cfadc04840a462d7c4c的README，提交时间2026年12月25日05:03:43（北京时间），明确是窗口后的补充文档，不能倒写成12月21日已具备全部功能。文档描述手动浏览或Agent驱动浏览器，再由配置模型生成多语言客户端；HAR路径可以重新生成，但默认chrome-mcp路径不保存HAR，不能用engineer重做该次抓包。文档还用Airbnb搜索返回18条纽约住宿的桌面演示说明用途，本次只读文字，未看视频或调用网站。\n\n权限与隐私不能省略：文档说明手动录制会保存所访窗口的cookies和tokens；普通Agent路径可能使用现有登录状态，Codex后端默认没有其沙箱和确认。可选sandbox有SDK和平台限制，生成客户端以后由用户运行时也不受该捕获沙箱保护。可选isolated生成仅发删去具体值的结构到本地模型，不执行产物，但目前拒绝捕获和续跑；URL路径或JSON键里的姓名仍可能作为结构保留。这些都是文档设计说明，未做安全审计。\n\n文档标MIT与Python3.11+，不代表有权复制任意站点数据或绕过访问限制，也不是恢复服务器源码。没有安装依赖、打开捕获浏览器、接触凭据、运行生成客户端或复测演示。REA未提及，保留进行中项目及上述限制。",
+    "sources": [
+      {"label": "Laban介绍reverse-api-engineer与256星增长转述，2026-12-21 05:41:19北京时间", "url": "https://x.com/i/status/2134766117893873757"},
+      {"label": "窗口后固定README：捕获路径、生成模式、凭据与隔离限制，2026-12-25 05:03:43北京时间提交", "url": "https://github.com/kalil0321/reverse-api-engineer/blob/3a4443a404ac90fe197e6cfadc04840a462d7c4c/README.md"}
+    ],
+    "snapshot_date": "2026-12-21", "metadata": ["同帖候选封存2赞、235浏览、0转发、2回复；256星增长仅为介绍者当日转述。", "固定文档晚于候选窗口；18条住宿是项目演示说明，不是本合集实测或普遍接口兼容性保证。"],
+    "en": {
+      "title": "Reverse API Engineer: generating typed API clients from browser traffic",
+      "summary": "Laban introduces kalil0321's website-to-client tool. A post-window pinned README distinguishes manual capture, agent browsing and saved-capture generation, with credential, default-permission and isolation limits.",
+      "description": "At 05:41:19 Beijing time on December 21, 2026, Laban (@lunkertw) introduces kalil0321/reverse-api-engineer, describing a Python tool that turns websites into typed API clients for Claude Code, Codex, Cursor and OpenCode, with 256 stars gained that day. This is a reported engagement figure, not a GitHub historical count measured here. The goal is extracting interfaces from actual website network interactions to reduce manual traffic inspection and client wrapping.\n\nThe README at pinned commit 3a4443a404ac90fe197e6cfadc04840a462d7c4c, committed December 25, 2026 at 05:03:43 Beijing time, was read as post-window documentation, not proof that every feature existed on December 21. It describes human-driven or agent-driven browsing followed by model-generated clients in multiple languages. HAR-backed captures can be regenerated, but the default chrome-mcp path saves no HAR and cannot be regenerated with engineer. The README also describes a desktop Airbnb demonstration returning 18 New York stays; only the text was read, without watching the video or calling the website.\n\nPermissions and privacy matter. The docs say manual recordings hold cookies and tokens from the visited window; ordinary agent browsing can reuse signed-in sessions, and the Codex backend runs without its sandbox or approval prompts by default. Optional sandboxing has SDK/platform restrictions and does not hold a generated client when the user later runs it. Optional isolated generation sends value-reduced structure only to a local model and does not execute its output, but currently refuses capture and resumption. Names in URL paths or JSON keys can still survive as structure. These are documented design claims, not a security audit.\n\nThe README identifies MIT and Python 3.11+, neither permission to copy arbitrary site data or bypass access controls nor recovery of server source. No dependencies were installed, capture browser opened, credentials accessed, generated client run or demonstration repeated. REA is not mentioned. Retained as an in-progress project with these limits.",
+      "metadata": ["Shared sealed candidate: 2 likes, 235 views, 0 reposts, 2 replies. The 256-star daily increase is the presenter's report only.", "The pinned documentation postdates the candidate window. The 18 stays are a project demonstration claim, not a test here or a general interface-compatibility guarantee."],
+      "source_labels": ["Laban introduces reverse-api-engineer and reports a 256-star increase, December 21, 2026 at 05:41:19 Beijing time", "Post-window pinned README: capture paths, generation modes, credentials and isolation limits, committed December 25, 2026 at 05:03:43 Beijing time"]
+    }
+  },
+  {
+    "id": "laban-astra-mosaic-screenshot-recovery-report",
+    "title": "打码截图恢复转述：Laban称Astra用13分钟推回聊天内容，准确性未核",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "Laban转述公众号作者以GPT-6.3 Astra研究聊天、持仓及地址截图打码，称聊天13分钟恢复；没有原图、真值或过程记录，不传播私人内容。",
+    "description": "2026年12月21日05:41:19（北京时间），Laban（@lunkertw）转述一位公众号作者的截图实验，称GPT-6.3 Astra在13分钟内恢复打码微信聊天，并研究同花顺持仓以及外卖、快递地址截图。这里记录具体视觉信息反推的二手报告，目的在提醒马赛克可能不足以保护隐私，不提供针对个人的恢复服务。\n\n候选没有给出原图、遮挡参数、已知真值、输出对照、提示词或模型运行日志，也没有识别公众号作者。无法判断是像素反推、上下文猜测、外部信息检索还是错误答案，13分钟仅指报道中的聊天例子，不能扩为全部截图的耗时或成功率。没有展开文章短链或验证所谓恢复。\n\n不转载私人聊天、地址、持仓细节与资产数值，不把它们作为已证真实信息。若分享敏感截图，应使用彻底不透明覆盖并检查导出文件，而不是依赖可残留结构的模糊效果。REA未提及，按未核实实验转述保留。",
+    "sources": [{"label": "Laban转述GPT-6.3 Astra打码截图实验与隐私提醒，2026-12-21 05:41:19北京时间", "url": "https://x.com/i/status/2134766117893873757"}],
+    "snapshot_date": "2026-12-21", "metadata": ["同帖候选封存2赞、235浏览、0转发、2回复；13分钟是二手耗时，不是可复现精度指标。"],
+    "en": {
+      "title": "Pixelated-screenshot recovery claim: Laban reports Astra reconstructing chat in 13 minutes",
+      "summary": "Laban relays an unnamed public-account author's GPT-6.3 Astra experiments on obscured chats, holdings and address screenshots, claiming 13 minutes for chat recovery. No reference images, ground truth or records were obtained; private contents are not repeated.",
+      "description": "At 05:41:19 Beijing time on December 21, 2026, Laban (@lunkertw) relays a public-account author's screenshot experiments, claiming GPT-6.3 Astra recovered pixelated WeChat text in 13 minutes and also examined Tonghuashun holdings and delivery-address screenshots. This is a secondhand account of visual-information inference, retained to illustrate possible weaknesses of pixelation for privacy, not to offer recovery targeting individuals.\n\nThe candidate supplies no original images, obscuring parameters, known ground truth, output comparisons, prompts or model execution logs, and does not identify the public-account author. Pixel inference, contextual guessing, external lookup and incorrect answers cannot be distinguished. The 13 minutes refer only to the reported chat example, not all screenshots or a success rate. The article short link was not expanded and the claimed recovery was not verified.\n\nPrivate chats, addresses, holdings details and asset values are not repeated or treated as confirmed facts. Sensitive screenshots should use fully opaque covering with inspection of the exported file, rather than relying on blur that can retain structure. REA is not mentioned. Retained as an unverified experimental report.",
+      "metadata": ["Shared sealed candidate: 2 likes, 235 views, 0 reposts, 2 replies. The 13 minutes are secondhand timing, not a reproducible accuracy measure."],
+      "source_labels": ["Laban relays GPT-6.3 Astra obscured-screenshot experiments and a privacy warning, December 21, 2026 at 05:41:19 Beijing time"]
+    }
+  },
+  {
     "id": "inxanity-player-agent-swarm-browser-game-port-claim",
     "title": "INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张",
     "category": "games", "rea": "other-ai", "status": "unverified",

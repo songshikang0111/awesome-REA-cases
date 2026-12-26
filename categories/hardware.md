@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Attack Shark MegaB2：Flyerbek称用Claude Code补上迟迟未更新的软件](../cases/attack-shark-megab2-flyerbek-claude-app.md) — Flyerbek称MegaB2鼠标两个月多没有厂商固件或应用更新，于是用Claude Code制作自己的替代；具体协议、固件与可用功能尚未核实。 **[其他 AI 逆向 · 待验证]**
+- [Zenfone 8停更后升级：hanomag将新机会归因AI逆向工具](../cases/hanomag-zenfone8-ai-update-report.md) — hanomag称AI逆向工具普及后终于能更新Zenfone 8，背景为2023年停更与ASUS封闭ROM解锁；帖子未说明实际模型、ROM或完成步骤。 **[其他 AI 逆向 · 待验证]**
 - [给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea](../cases/ipad-nixos-ai-system-replacement-idea.md) — 作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。 **[未确认使用 REA · 待验证]**
 - [ESP32模拟HomeKit开关：0X0D0A建议AI固件触发PVE脚本](../cases/esp32-homekit-ai-switch-pve-script-idea.md) — 作者建议用AI写ESP32开关固件触发PVE脚本；窗口前上文称做过Apple HomeKit开关，但未提供固件、协议分析或联通测试。 **[其他 AI 逆向 · 待验证]**
 - [停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手](../cases/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。 **[其他 AI 逆向 · 待验证]**

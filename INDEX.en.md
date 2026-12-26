@@ -10,16 +10,16 @@ A collection of REA and AI reverse-engineering cases and projects, covering game
 
 [REA](https://github.com/morluto/rea) (Reverse Engineer Anything) lets coding agents call local reverse-engineering tools through CLI and MCP interfaces. This collection also includes work with other AI tools and interoperability projects built for AI agents.
 
-**4190 entries**, organized by use case, without a Top-N or popularity threshold.
+**4198 entries**, organized by use case, without a Top-N or popularity threshold.
 
 English case details and category pages are available throughout this reading path. Contribution and maintenance guides are in Chinese.
 
 ## Contents
 
-- [Games and preservation](categories/en/games.md) (762)
-- [Hardware and interoperability](categories/en/hardware.md) (1058)
-- [Applications and clients](categories/en/apps.md) (1656)
-- [Algorithms and feature recovery](categories/en/algorithms.md) (714)
+- [Games and preservation](categories/en/games.md) (764)
+- [Hardware and interoperability](categories/en/hardware.md) (1060)
+- [Applications and clients](categories/en/apps.md) (1659)
+- [Algorithms and feature recovery](categories/en/algorithms.md) (715)
 - [Contribute a case (Chinese)](CONTRIBUTING.md) · [Maintenance (Chinese)](MAINTENANCE.md)
 
 Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage labels—Needs verification, In progress, Analysis test, and Related project—keep all entries discoverable without presenting them as completed results.
@@ -28,6 +28,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Games and preservation
 
+- [SPGP cloning dispute: Drago201 alleges AI reverse engineering without implementation evidence](cases/en/spgp-chatgpt-clone-drago201-allegation.md) — Drago201 alleges AI was used to copy Rozz Games' SPGP. The surrounding thread mentions ChatGPT and 20 minutes, but supplies no clone source, implementer account or behavioral comparison. **[Other AI-assisted work · Needs verification]**
+- [Secret Of The Afton ray-tracing experiment: RenatinAUG credits AI for rewriting some materials](cases/en/secret-of-the-afton-renatin-ai-material-raytracing-mod.md) — RenatinAUG describes a personal Secret Of The Afton experiment combining reverse engineering, AI-rewritten materials and ray-tracing shaders. Mod release is undecided; performance and visual comparisons are unverified. **[Other AI-assisted work · In progress]**
 - [INXANITY Player: promotional claims of 306 browser games and agent-swarm porting](cases/en/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity! says INXANITY Labs uses agent swarms to decompile/adapt old games for a 306-game browser catalog. No per-game builds, tests or rights evidence are supplied; catalog size is not successful-reversing count. **[Other AI-assisted work · Needs verification]**
 - [Nitro-Native: nine native DS Pokémon ports, separating Claude attribution from community decompilation](cases/en/nitro-native-pokemon-ds-claude-nine-ports.md) — The Gaming Emporium attributes somefosterkid's nine DS Pokémon ports to extensive Claude Code development. Project docs describe scripted completions and community sources, not independent testing of all nine on every platform. **[Other AI-assisted work · In progress]**
 - [OpenNICE rebuilds N.I.C.E. 2: Claude Code attribution, physics replays and an untested full season](cases/en/opennice-nice2-claude-c-engine-reimplementation.md) — A report credits Claude Code for gitlgn's C-engine reconstruction of the 1998 racer. Pinned docs describe 1,500-step and four-car comparisons, while full-season play, some modes and wireless LAN remain untested. **[Other AI-assisted work · In progress]**
@@ -793,6 +795,8 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Hardware and interoperability
 
+- [Attack Shark MegaB2: Flyerbek credits Claude Code for a replacement after missing vendor updates](cases/en/attack-shark-megab2-flyerbek-claude-app.md) — Flyerbek says the MegaB2 mouse had gone over two months without a firmware or app update, so he made his own with Claude Code. Protocol details, firmware scope and working features remain unverified. **[Other AI-assisted work · Needs verification]**
+- [Updating an unsupported Zenfone 8: hanomag credits the spread of AI reversing tools](cases/en/hanomag-zenfone8-ai-update-report.md) — hanomag says AI reversing tools finally make a Zenfone 8 update possible after a claimed 2023 support cutoff and ASUS blocking ROM unlocking. No model, ROM or completed procedure is identified. **[Other AI-assisted work · Needs verification]**
 - [NixOS on an iPad: applenekomoe's AI-era operating-system replacement idea](cases/en/ipad-nixos-ai-system-replacement-idea.md) — The author thinks AI makes reversing and system replacement easier and wonders how an iPad running NixOS would feel. No model of iPad, boot research, drivers or installation is supplied. **[REA use unconfirmed · Needs verification]**
 - [ESP32 emulates a HomeKit switch: 0X0D0A suggests AI firmware triggering a PVE script](cases/en/esp32-homekit-ai-switch-pve-script-idea.md) — The author suggests AI-written ESP32 switch firmware linked to a PVE script. A pre-window post claims an existing Apple HomeKit switch, but supplies no firmware, protocol research or integration tests. **[Other AI-assisted work · Needs verification]**
 - [Replacement firmware for EOL Mellanox equipment: Tuna considers Codex or DeepSeek](cases/en/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz wants Mellanox/Nvidia to open-source EOL switch/NIC firmware, or might ask Codex/DeepSeek to write a replacement. No device model, investigation or test is supplied. **[Other AI-assisted work · Needs verification]**
@@ -1854,6 +1858,9 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Applications and clients
 
+- [AEGIS: Victor Pazmiño introduces app and API protection against AI reverse engineering](cases/en/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño says AEGIS combines continuous verification with post-quantum protection for apps, APIs and servers against AI reverse engineering. Implementation, threat model and effectiveness are unverified. **[REA use unconfirmed · Related project]**
+- [Reverse API Engineer: generating typed API clients from browser traffic](cases/en/reverse-api-engineer-browser-traffic-typed-client.md) — Laban introduces kalil0321's website-to-client tool. A post-window pinned README distinguishes manual capture, agent browsing and saved-capture generation, with credential, default-permission and isolation limits. **[Other AI-assisted work · In progress]**
+- [Pixelated-screenshot recovery claim: Laban reports Astra reconstructing chat in 13 minutes](cases/en/laban-astra-mosaic-screenshot-recovery-report.md) — Laban relays an unnamed public-account author's GPT-6.3 Astra experiments on obscured chats, holdings and address screenshots, claiming 13 minutes for chat recovery. No reference images, ground truth or records were obtained; private contents are not repeated. **[Other AI-assisted work · Needs verification]**
 - [A miniature diorama inside a ceramic teacup: FunyoCloud shares an AI-reversed visual prompt](cases/en/yuqu-ai-teacup-miniature-diorama-prompt.md) — FunyoCloud shares a Yuqu prompt fragment for an ornate teacup with an inset miniature scene, attributed to AI reverse prompting. The reference, full prompt and output comparison were not obtained. **[Other AI-assisted work · Needs verification]**
 - [Claudio: I_Love_Kiwi reports rebuilding Skydive interaction for Claude; one second per action is unverified](cases/en/claudio-skydive-claude-voice-computer-use-rebuild.md) — The author says reverse engineering ChatGPT's Skydive led to Claudio with voice, screen observation, clicks and typing. macOS availability, experimental Windows support and one-second actions are self-reported. **[Other AI-assisted work · Needs verification]**
 - [AwesomePost competitor dispute: Vinay attributes copying to Claude/REA without development evidence](cases/en/awesomepost-demo-app-claude-rea-copying-allegation.md) — In an AwesomePost update dispute, Vinay invokes Claude and REA for SaaS copying. This is third-party attribution, not developer confirmation of AI use or proof of infringement. **[REA use unconfirmed · Needs verification]**
@@ -3513,6 +3520,7 @@ Tool labels distinguish REA, other AI work, and unconfirmed REA use. Stage label
 
 ### Algorithms and feature recovery
 
+- [PHP2Shell patch-window research: Laban relays RDI's two-binary agent experiment](cases/en/php2shell-rdi-binary-patch-agent-study-report.md) — Laban says Berkeley RDI measures AI exploit-generation time and success using vulnerable and patched PHP2Shell binaries. The original study, numerical results and execution records were not obtained. **[Other AI-assisted work · Needs verification]**
 - [X ranking weights and agent experiments: Emerald Apple's QuoteWeight and engagement-farm attribution](cases/en/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — The author claims agents use A/B tests and public ranking parameters to study X distribution, citing a QuoteWeight change from 5 to 7 around December 15. No pinned commit, experiment data or identified bot evidence is supplied. **[Other AI-assisted work · Needs verification]**
 - [Studying Claude's habits through Levent's large Lean output: Gravipy's reverse-analysis idea](cases/en/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy proposes examining Lean code reportedly generated by Claude for Levent's claimed RH proof to infer reasoning habits. The 17.4-million-line size and proof characterization are post claims, not an analysis or access to internal reasoning. **[REA use unconfirmed · Needs verification]**
 - [De-render concept art first: John Boland proposes checking an agent's lines and surfaces before 3D reconstruction](cases/en/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland suggests Simon Nordon's AI de-rendering idea could reveal how an agent interprets lines and surfaces during reverse engineering. The supporting post proposes concept art to a Blender-viewport view, not verified recovery of real geometry. **[Other AI-assisted work · Needs verification]**

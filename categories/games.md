@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [SPGP复制争议：Drago201将赛车游戏克隆归因AI逆向，实施证据未核](../cases/spgp-chatgpt-clone-drago201-allegation.md) — Drago201指控有人用AI复制Rozz Games的SPGP；补读串给出ChatGPT与20分钟转述，但没有克隆源码、实施者说明或行为对照。 **[其他 AI 逆向 · 待验证]**
+- [Secret Of The Afton光追实验：RenatinAUG称逆向后用AI重写部分材质](../cases/secret-of-the-afton-renatin-ai-material-raytracing-mod.md) — RenatinAUG将Secret Of The Afton个人实验描述为逆向、AI重写部分材质与光追着色器组合；是否发布Mod尚未决定，未核性能或画面对照。 **[其他 AI 逆向 · 进行中]**
 - [INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张](../cases/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。 **[其他 AI 逆向 · 待验证]**
 - [Nitro-Native：九款DS宝可梦原生移植，Claude归因与社区反编译须分开](../cases/nitro-native-pokemon-ds-claude-nine-ports.md) — The Gaming Emporium将somefosterkid的九款DS宝可梦原生移植归因Claude Code；项目文档列脚本通关与社区源码来源，但不是九款全平台独立实测。 **[其他 AI 逆向 · 进行中]**
 - [OpenNICE重建N.I.C.E.2：Claude Code归因、物理回放对照与未测赛季](../cases/opennice-nice2-claude-c-engine-reimplementation.md) — 转述称gitlgn以Claude Code重建1998年竞速游戏C引擎；固定文档报告1500步及四车回放对照，但完整赛季、部分模式与无线LAN仍未实测。 **[其他 AI 逆向 · 进行中]**
