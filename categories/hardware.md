@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [OPPO Pad Mini跑macOS 27.3：UniXNU移植转述与AI操作护栏](../cases/oppo-pad-mini-unixnu-macos273-ai-guardrails.md) — 介绍者称UniXNU让OPPO Pad Mini裸机运行macOS 27.3，并讨论AGENTS.md约束AI；另帖仅称实测12+512国行，USB OTG及深度休眠缺失，未核AI逆向贡献。 **[未确认使用 REA · 相关项目]**
 - [Tegra 4i旧手机升Oreo：Caitlyn称Gemini Neon与Carbon辅助无文档研究](../cases/tegra4i-kitkat-oreo-gemini-port.md) — Caitlyn Momochi称正在把运行KitKat的Tegra 4i手机移植到Android Oreo，归功Gemini Neon与Carbon的逆向帮助；未给启动或硬件测试。 **[其他 AI 逆向 · 进行中]**
 - [NoModem：ESP32-S3软件LTE与Agent审批说明，SoftSIM不是无授权入网](../cases/nomodem-esp32s3-lte-agent-safety-project.md) — 高山仰止介绍NoModem与AI固件安全指令；补读文档说明复用esp-sdr、srsRAN和SoftSIM，4G仅实验室报告，5G尚未发射，不证明AI完成逆向。 **[未确认使用 REA · 相关项目]**
 - [自有Oura 3与4交给REA：mystcbtch准备研究戒指的idea](../cases/oura3-4-owned-rings-rea-research-idea.md) — mystcbtch称拥有Oura 3和4，对逆向研究表示期待并标REA；尚未给协议、数据读取或设备互通结果。 **[REA · 待验证]**

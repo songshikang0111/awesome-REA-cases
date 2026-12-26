@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Zombies Ate My Neighbors的Rumble.1：AI端口之上的震动增强分支](../cases/zamn-remasteredized-rumble-ai-pc-port.md) — The Gaming Emporium介绍REMASTEREDIZED的Windows震动增强版，归功moshferatu的AI生成PC端口；原生C仍混合仿真回退，手柄兼容与可玩性未独立测试。 **[其他 AI 逆向 · 进行中]**
 - [Xbox可执行文件接Windows：CodeTyper提出REA与Agent研究GPU兼容的idea](../cases/xbox-windows-exe-rea-gpu-compatibility-idea.md) — CodeTyper在回复中设想研究Xbox程序、反编译资产并解决GPU兼容，称需有RT能力的PC；未给游戏、实现或性能测试。 **[REA · 待验证]**
 - [PS5 Mod Env：Pias介绍Agent调试入口，后续文档仍只报告一台13.60主机](../cases/ps5-mod-env-mcp-debugger-offline-modding.md) — Pias介绍PS5 Mod Env的47工具MCP、内存与函数调试；窗口后固定README补充硬件测试与已修限制，但只一台13.60主机，未独立复现。 **[其他 AI 逆向 · 进行中]**
 - [Power Stone 2：Yan称Neon／Opus辅助字节匹配反编译，原盘部分不能算全C恢复](../cases/power-stone2-yandre-ai-byte-matching-decompilation.md) — Yan将Dreamcast美版Power Stone 2反编译归功Neon编排与Opus／Neon子Agent；固定README报告整文件匹配，但96.71%函数字节由C编译，其余函数与数据仍取原盘。 **[其他 AI 逆向 · 待验证]**

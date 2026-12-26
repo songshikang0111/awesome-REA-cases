@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4219 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4227 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（769）
-- [硬件与设备互通](categories/hardware.md)（1064）
-- [应用与客户端](categories/apps.md)（1669）
-- [算法与功能重建](categories/algorithms.md)（717）
+- [游戏与游戏保存](categories/games.md)（770）
+- [硬件与设备互通](categories/hardware.md)（1065）
+- [应用与客户端](categories/apps.md)（1674）
+- [算法与功能重建](categories/algorithms.md)（718）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [Zombies Ate My Neighbors的Rumble.1：AI端口之上的震动增强分支](cases/zamn-remasteredized-rumble-ai-pc-port.md) — The Gaming Emporium介绍REMASTEREDIZED的Windows震动增强版，归功moshferatu的AI生成PC端口；原生C仍混合仿真回退，手柄兼容与可玩性未独立测试。 **[其他 AI 逆向 · 进行中]**
 - [Xbox可执行文件接Windows：CodeTyper提出REA与Agent研究GPU兼容的idea](cases/xbox-windows-exe-rea-gpu-compatibility-idea.md) — CodeTyper在回复中设想研究Xbox程序、反编译资产并解决GPU兼容，称需有RT能力的PC；未给游戏、实现或性能测试。 **[REA · 待验证]**
 - [PS5 Mod Env：Pias介绍Agent调试入口，后续文档仍只报告一台13.60主机](cases/ps5-mod-env-mcp-debugger-offline-modding.md) — Pias介绍PS5 Mod Env的47工具MCP、内存与函数调试；窗口后固定README补充硬件测试与已修限制，但只一台13.60主机，未独立复现。 **[其他 AI 逆向 · 进行中]**
 - [Power Stone 2：Yan称Neon／Opus辅助字节匹配反编译，原盘部分不能算全C恢复](cases/power-stone2-yandre-ai-byte-matching-decompilation.md) — Yan将Dreamcast美版Power Stone 2反编译归功Neon编排与Opus／Neon子Agent；固定README报告整文件匹配，但96.71%函数字节由C编译，其余函数与数据仍取原盘。 **[其他 AI 逆向 · 待验证]**
@@ -798,6 +799,7 @@
 
 ### 硬件与设备互通
 
+- [OPPO Pad Mini跑macOS 27.3：UniXNU移植转述与AI操作护栏](cases/oppo-pad-mini-unixnu-macos273-ai-guardrails.md) — 介绍者称UniXNU让OPPO Pad Mini裸机运行macOS 27.3，并讨论AGENTS.md约束AI；另帖仅称实测12+512国行，USB OTG及深度休眠缺失，未核AI逆向贡献。 **[未确认使用 REA · 相关项目]**
 - [Tegra 4i旧手机升Oreo：Caitlyn称Gemini Neon与Carbon辅助无文档研究](cases/tegra4i-kitkat-oreo-gemini-port.md) — Caitlyn Momochi称正在把运行KitKat的Tegra 4i手机移植到Android Oreo，归功Gemini Neon与Carbon的逆向帮助；未给启动或硬件测试。 **[其他 AI 逆向 · 进行中]**
 - [NoModem：ESP32-S3软件LTE与Agent审批说明，SoftSIM不是无授权入网](cases/nomodem-esp32s3-lte-agent-safety-project.md) — 高山仰止介绍NoModem与AI固件安全指令；补读文档说明复用esp-sdr、srsRAN和SoftSIM，4G仅实验室报告，5G尚未发射，不证明AI完成逆向。 **[未确认使用 REA · 相关项目]**
 - [自有Oura 3与4交给REA：mystcbtch准备研究戒指的idea](cases/oura3-4-owned-rings-rea-research-idea.md) — mystcbtch称拥有Oura 3和4，对逆向研究表示期待并标REA；尚未给协议、数据读取或设备互通结果。 **[REA · 待验证]**
@@ -1865,6 +1867,11 @@
 
 ### 应用与客户端
 
+- [Gemini Personal Intelligence接其他套件：Vihaan的REA整机个人智能idea](cases/vihaan-rea-gemini-personal-intelligence-cross-suite-idea.md) — Vihaan Bohra建议用REA研究Gemini个人智能，再将同类能力扩至Meta、Microsoft套件并结合开源Agent；尚无协议、实现或隐私验证。 **[REA · 待验证]**
+- [让语音AI像主播一样触发场景：M1ND3XPAND3R的REA控制idea](cases/m1nd3xpand3r-rea-streamer-voice-control-idea.md) — M1ND3XPAND3R以Sushi Dragon的直播控制为参照，提议集成或用REA自研，让语音AI实时开灯和触发播放；未识别所链工具或验证接口。 **[REA · 待验证]**
+- [Ubuntu接通Codex、REA与JADX：工具注册通过，不等于APK端到端逆向](cases/xuanmen-ubuntu-codex-rea-ghidra-jadx-lab.md) — 老炮大喇叭报告本机REA MCP、Ghidra和JADX桥接部署，提醒binary_session未列JADX不等于Android工具缺席；明确未打开APK，真实端到端分析未完成。 **[REA · 分析测试]**
+- [AdiiX的15仓库视频工作室：REA Video入流程，先批准10秒样片](cases/adiix-astra-rea-video-fifteen-repo-studio.md) — AdiiX把rea-video、Video Shotcraft、四种渲染引擎与后期工具串入Codex／Astra，要求先展示安装命令和AGENTS.md差异、批准10秒1080×1920样片再批量；收入及效果未核。 **[其他 AI 逆向 · 待验证]**
+- [自己的数字标牌服务：J尝试REA研究Yodek，目标离线中断进展](cases/pueblokc-yodek-rea-digital-signage-attempt.md) — J（pueblokc）称正在制作数字标牌程序与服务，尝试让AI通过REA研究Yodek，但目标整夜离线；没有已完成重建，遭黑只是作者猜测。 **[REA · 进行中]**
 - [Astra逆向剪辑演示：Piyush Bodaa附视频称效果好，未给参考对照](cases/piyush-astra-edit-reconstruction-demo.md) — Piyush Bodaa称GPT 6.3 Astra擅长逆向剪辑并附视频；未给参考片、提示、工程或质量测试，仅保留作者归因。 **[其他 AI 逆向 · 待验证]**
 - [没灵感就让Neon拆参考片：李云龙的打斗视频提示词idea](cases/neon-reference-fight-video-prompt-idea.md) — 李云龙建议由Neon分析参考视频反推提示，接图片与视频模型重做，并明确打斗skill尚未试；没有实际复刻结果。 **[其他 AI 逆向 · 待验证]**
 - [Gander 9B重建Skydive控制：qWait称61步LoRA跑通，100%只限门控](cases/gander9b-skydive-tool-protocol-lora-control-gating.md) — qWait称研究Skydive工具协议、用AgentNet轨迹微调Gander Thinker，单A100跑61步LoRA，teacher-forced控制决策32%到100%；自回归点击与语音双工未测。 **[其他 AI 逆向 · 进行中]**
@@ -2503,7 +2510,7 @@
 - [Renoise数字人：知识猫体验后想用REA研究的idea](cases/geekcat-renoise-digital-human-rea-idea.md) — 知识猫在Renoise视频制作讨论中称喜欢其数字人，想用REA研究；只有功能目标和使用感受，没有实际分析、接口或重建。 **[REA · 待验证]**
 - [Clip Studio接Venice：用REA MCP研究闭源绘画工具的idea](cases/clip-studio-rea-mcp-venice-integration-idea.md) — cthulhu_ftaghn提出用REA MCP研究Clip Studio并接入Venice，帮助创作者制作艺术；只是具体设想，没有接口、代码或效果验证。 **[REA · 待验证]**
 - [行情解说视频节奏：发财姐计划用rea-video拆两条参考片](cases/rea-video-market-commentary-rhythm-trial-idea.md) — 发财姐准备把两条常看的行情解说视频交给rea-video，研究节奏与剪辑点；目前只是试用计划，不是已完成分析或复刻。 **[其他 AI 逆向 · 待验证]**
-- [Gemini-app2api v1.16.1：多模态生成与阅读，额度及满血说法未核](cases/gemini-app2api-v150-pi-extension-report.md) — 野鴨称v1.16.1新增视频、音乐、GIF生成及图／片／音频／PDF阅读；沿用七类入口，配额翻倍、满血及账号安全仍未证实。 **[未确认使用 REA · 相关项目]**
+- [Gemini-app2api v1.19.1：Helium与历史清理，满血及账号安全仍未核](cases/gemini-app2api-v150-pi-extension-report.md) — v1.19.1发布称接入Helium、Antigravity使用Gemini app额度并加强对话缓存与历史清理；满血、平台降智和账号安全均未核，AI参与协议研究仍不明。 **[未确认使用 REA · 相关项目]**
 - [ClaudeMom：本地兼容网关把第三方模型接入Claude Desktop登录式界面](cases/claudemom-desktop-local-gateway-interoperability-project.md) — ClaudeMom以本地服务应答账号和功能请求、将对话转发到自选上游；固定v0.1.9 README列语音、Code会话与平台限制，未运行或核验全功能、安全与授权。 **[未确认使用 REA · 相关项目]**
 - [Ansys轴向磁通电机开发：TANG称用IDA研究操作入口，再让Claude与脚本全天操作](cases/tang-ansys-ida-claude-axial-flux-motor-automation.md) — TANG称2026年初开始用AI与Ansys开发轴向磁通电机，通过IDA反汇编和脚本找到软件操作入口，再用Claude与脚本自动操作；未有模型、日志或电机验证。 **[其他 AI 逆向 · 待验证]**
 - [Edge Rewards脚本迭代：程序员Kun称先整理开源接口，再让AI扩展签到与批量管理](cases/kun-edge-rewards-ai-interface-script-iteration.md) — 程序员Kun报告Edge内Rewards签到脚本从零交模型效果差，先参考开源项目整理接口并做初版后，再让AI逐项升级到多账号管理；没有代码、领取结果或合规核验。 **[其他 AI 逆向 · 待验证]**
@@ -3156,7 +3163,7 @@
 - [Addy的递归自学习REA skill：持续构建工具的作者自述](cases/addy-recursive-self-learning-rea-skill.md) — Addy再介绍REA衍生skill，链接确认Speedrunlab公开项目；文档定义书面功能清单、连续两次验收与预算/停滞停止规则，自学习是待人工批准的经验记录，不是权重训练。未运行。 **[REA · 相关项目]**
 - [Chess.com可视化复盘：Tjay报告Claude重建分析并接本地Qwen](cases/tjay-chesscom-local-qwen-visual-review.md) — Tjay称研究Chess.com复盘引擎，用Claude与本地量化Qwen实现棋盘上的走法解释和历史对局同步；宣称Mac、Windows及浏览器可用，开源仍为承诺。 **[其他 AI 逆向 · 待验证]**
 - [STICH FAIXI SiX：AdyLovelace用REA与Ghidra制作Tiny Client的自述](cases/ady-stich-faixi-six-tiny-client.md) — AdyLovelace称用REA、AI Assist与Ghidra为其称为STICH FAIXI SiX的目标制作实验性Tiny Client；未公开代码或可核查功能。 **[REA · 待验证]**
-- [Ablation：由LLM工具循环连接二进制上下文与分析模块的框架](cases/ablation-tool-ai-reverse-engineering-framework.md) — Ablation以LLM循环组织二进制分析与GEM共享调查界面；12月18日作者新称可接多种Agent、自带节省token的AI并优化无障碍，不依赖MCP／Ghidra／IDA。兼容性和效率未测试。 **[其他 AI 逆向 · 相关项目]**
+- [Ablation v3.3.0：多ISA静态分析与可选本地LLM，可重复输出不等于语义证明](cases/ablation-tool-ai-reverse-engineering-framework.md) — v3.3.0介绍称纯Python静态读取40余ISA及老格式，可选Qwen4／Ollama本地分诊；双轮字节一致与回执不证明反编译语义正确，架构覆盖、兼容与效率未测。 **[其他 AI 逆向 · 相关项目]**
 - [Hermes研究REA自身：Charles的本地模型简短报告](cases/hermes-local-llm-rea-self-analysis.md) — Charles Bonetti称Hermes正在本地LLM上逆向REA仓库；没有模型、分析范围或改动结果。 **[其他 AI 逆向 · 待验证]**
 - [Crawlbot：REA负责竞品研究的多Agent产品流程转述](cases/west-crawlbot-rea-competitor-workflow.md) — Trog转述west的Crawlbot：Grok找需求，REA研究竞品价格，Opus写产品，其他工具测试、写文案与记忆；未取得实现或验收。 **[REA · 相关项目]**
 - [Grok Bots四角色REA流程：观察、规格、隔离重建与验证的提案](cases/grok-bots-rea-four-role-cleanroom-proposal.md) — francescofaenzi把四Agent clean-room方法移到Grok Bots共享电脑，加入Team Lead与最多约三轮反馈；未展示具体目标或权限隔离测试。 **[REA · 相关项目]**
@@ -3537,6 +3544,7 @@
 
 ### 算法与功能重建
 
+- [pyDOCK：Claude辅助重实现Fortran对接引擎，回顾性对照不是新药验证](cases/pydock-claude-fortran-dock38-reimplementation.md) — BioAI Frontier转述Shoichet实验室用Claude Code重写DOCK 3.8，42靶点99.95%姿态差小于0.1Å；9380万筛选仅6780万成功评分，研究为未同行评审的回顾性预印本。 **[其他 AI 逆向 · 相关项目]**
 - [三次弹跳声音预测第四次：Eli的本地MCP物理反推实验](cases/eli-local-audio-bounce-mcp-physics-lab.md) — Eli称以48kHz音频反推弹跳高度、恢复系数和第四次时刻，误差1.5毫秒，并披露静音硬编码误报已修；15求解器与MCP节省仅为作者报告。 **[其他 AI 逆向 · 分析测试]**
 - [反推黑客松AI评委：AstralEX称预测赢家80%，样本与评测未公开](cases/crypto-hackathon-ai-judge-winner-prediction-report.md) — AstralEX称正在研究加密行业黑客松的AI评委，已能以80%准确率猜赢家；没有赛事、样本、划分或预测时间，不能判断泛化。 **[未确认使用 REA · 进行中]**
 - [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban介绍RDI的PHP2Shell两版二进制实验；新转述补19种设置和模型条件差异，Astra全成功与其他模型低成功率仍是报道数字，未核原实验表。 **[其他 AI 逆向 · 待验证]**

@@ -1,7 +1,7 @@
-# Gemini-app2api v1.16.1：多模态生成与阅读，额度及满血说法未核
+# Gemini-app2api v1.19.1：Helium与历史清理，满血及账号安全仍未核
 
 分类：应用与客户端 · 未确认使用 REA
-记录日期：2026-12-15
+记录日期：2026-12-21
 阶段：相关项目
 
 2026年11月19日14:41:15（北京时间），野鴨（@vildanden_ai）发布Gemini-app2api v1.5.0，新增pi extension，称无需另起server即可在pi调用Hydrogen／Neon；15:08:55英文帖重复发布。目标是把Gemini app访问接到Agent，不是恢复权重。作者明确逆向工程，使用App而非Antigravity额度，模型依订阅、含免费账号；Hydrogen／Neon仅作者命名，非已核官方身份。旧补取核署名，无AI参与协议研究证明，REA unknown、related-project。
@@ -10,11 +10,11 @@
 
 12月7日16:11:08中文、16:13:04英文v1.13.0称改善长会话额度／速度、多图、原生YouTube与Hydrogen搜索；另列可选Admin UI前缀缓存、图片上限与自动压缩、可选YouTube、gemini-hydrogen原生Google Search、可选突发排队、临时降档429退避（#18）、gemini-carbon（Ultra）及插件修复。不是两个独立测试，选配非默认，满血说法未推翻11月23日限制。
 
-12月14日17:10:26 v1.15.0称新增Antigravity subagent插件、MCP App额度／开关面板、一键OAuth；gateway／MCP／CLI生图，/v1/images/generations及Nano Banana参考修图，保留搜索和YouTube总结，入口共七类。未测端点、OAuth或默认值。
+12月14日17:10:26 v1.15.0称新增Antigravity subagent插件、MCP App额度／开关面板、一键OAuth；gateway／MCP／CLI生图，/v1/images/generations及Nano Banana参考修图，保留搜索和YouTube总结，入口共七类。未测端点、OAuth或默认值。12月15日22:43:29 v1.16.1新增文生／图生视频、音乐、动态GIF与图／视频／音频／PDF阅读，称gateway的/v1/videos/generations与/v1/music/generations及既有生图接口均支持，CLI／MCP也可用，面板中英双语，仍七类入口。这是版本宣传，没有新增测试、输入限制或质量指标。
 
-12月15日22:43:29 v1.16.1新增文生／图生视频、音乐、动态GIF与图／视频／音频／PDF阅读，称gateway的/v1/videos/generations与/v1/music/generations及既有生图接口均支持，CLI／MCP也可用，面板中英双语，仍七类入口。这是版本宣传，没有新增测试、输入限制或质量指标。
+12月21日16:18:13的v1.19.1发布新增Helium模型入口，称可在Antigravity选择Gemini app模型并使用独立App额度，仍列gateway、Antigravity插件、Pi、OpenClaw、OpenCode、CLI、MCP七类入口。重点转向对话缓存及历史记录自动清理／一键清空。发帖者称临时对话或关闭历史会被降至auto，因此使用历史会话路线，并建议关闭记忆、避免主账号。这些是作者对平台行为和隔离的说法，不是已核服务政策、满血证明或安全建议验收；未测试清理范围、数据保留、OAuth、模型身份或权限。
 
-作者再说Antigravity额度翻倍，同时承认花的是独立Gemini app额度，不能当任何账号实际翻倍。满血、App刻意降智、零依赖HTTP/2及免封暗示无源码、依赖表、版本工件、基准、账单、模型对照、政策或账号记录支持。技术研究与封号风险仍在，所谓尚无封号报告不是安全或授权，另一服务被封仍可用不是测试结论，不提供规避指引。未取得仓库、运行插件或访问账号。
+此前Antigravity额度翻倍说法不能由独立Gemini app额度推出。满血、App刻意降智、零依赖HTTP/2及免封暗示无源码、依赖表、版本工件、基准、账单、模型对照、政策或账号记录支持。技术研究与封号风险仍在，所谓尚无封号报告不是安全或授权，另一服务被封仍可用不是测试结论，不提供规避指引。v1.19.1亦未证明AI参与协议研究。未取得仓库、运行插件、生成多媒体或访问账号。
 
 2026-11-19中文候选快照7赞、327浏览、0转发、0回复；英文重复发布不合并热度，不构成独立验证。
 11月23日候选0赞、14浏览、0转发、1回复；四小时和百余图片来自11月22日父帖，未读测试工件。
@@ -31,5 +31,6 @@
 - [v1.13.0英文发布补充可选缓存、图片限制与429退避，2026-12-07 16:13:04北京时间](https://x.com/i/status/2129851675829809459)
 - [v1.15.0：生图与Antigravity插件，2026-12-14 17:10:26北京时间](https://x.com/i/status/2132402824625676416)
 - [v1.16.1多模态生成与阅读发布，2026-12-15 22:43:29北京时间](https://x.com/i/status/2132849027473719545)
+- [v1.19.1：Helium与对话历史清理，2026-12-21 16:18:13北京时间](https://x.com/i/status/2134926399001800705)
 
 [English](en/gemini-app2api-v150-pi-extension-report.md) | [返回目录](../README.zh-CN.md)

@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [pyDOCK：Claude辅助重实现Fortran对接引擎，回顾性对照不是新药验证](../cases/pydock-claude-fortran-dock38-reimplementation.md) — BioAI Frontier转述Shoichet实验室用Claude Code重写DOCK 3.8，42靶点99.95%姿态差小于0.1Å；9380万筛选仅6780万成功评分，研究为未同行评审的回顾性预印本。 **[其他 AI 逆向 · 相关项目]**
 - [三次弹跳声音预测第四次：Eli的本地MCP物理反推实验](../cases/eli-local-audio-bounce-mcp-physics-lab.md) — Eli称以48kHz音频反推弹跳高度、恢复系数和第四次时刻，误差1.5毫秒，并披露静音硬编码误报已修；15求解器与MCP节省仅为作者报告。 **[其他 AI 逆向 · 分析测试]**
 - [反推黑客松AI评委：AstralEX称预测赢家80%，样本与评测未公开](../cases/crypto-hackathon-ai-judge-winner-prediction-report.md) — AstralEX称正在研究加密行业黑客松的AI评委，已能以80%准确率猜赢家；没有赛事、样本、划分或预测时间，不能判断泛化。 **[未确认使用 REA · 进行中]**
 - [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](../cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban介绍RDI的PHP2Shell两版二进制实验；新转述补19种设置和模型条件差异，Astra全成功与其他模型低成功率仍是报道数字，未核原实验表。 **[其他 AI 逆向 · 待验证]**
