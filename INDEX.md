@@ -10,13 +10,13 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4198 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4203 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（764）
+- [游戏与游戏保存](categories/games.md)（767）
 - [硬件与设备互通](categories/hardware.md)（1060）
-- [应用与客户端](categories/apps.md)（1659）
+- [应用与客户端](categories/apps.md)（1661）
 - [算法与功能重建](categories/algorithms.md)（715）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
@@ -26,6 +26,9 @@
 
 ### 游戏与游戏保存
 
+- [Power Stone 2：Yan称Neon／Opus辅助字节匹配反编译，原盘部分不能算全C恢复](cases/power-stone2-yandre-ai-byte-matching-decompilation.md) — Yan将Dreamcast美版Power Stone 2反编译归功Neon编排与Opus／Neon子Agent；固定README报告整文件匹配，但96.71%函数字节由C编译，其余函数与数据仍取原盘。 **[其他 AI 逆向 · 待验证]**
+- [Outcome Memories衍生演示争议：评论者称从反编译起步再用Claude写脚本](cases/outcome-memories-trish-claude-decompile-allegation.md) — Outcome Recode指责trish dev基于反编译材料制作Outcome Memories式游戏并使用Claude；原作者只展示角色、外观与技能设计，没有AI方法或源码可核。 **[其他 AI 逆向 · 待验证]**
+- [Persona 5接PS Vita：Danny Toomey转述部分元素用AI辅助反编译](cases/persona5-vita-ai-assisted-decompile-secondary-report.md) — Danny Toomey在Persona 5移到PS Vita的讨论中称开发者用AI辅助反编译部分元素；未取得实施者原话、项目代码或运行记录。 **[其他 AI 逆向 · 待验证]**
 - [SPGP复制争议：Drago201将赛车游戏克隆归因AI逆向，实施证据未核](cases/spgp-chatgpt-clone-drago201-allegation.md) — Drago201指控有人用AI复制Rozz Games的SPGP；补读串给出ChatGPT与20分钟转述，但没有克隆源码、实施者说明或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [Secret Of The Afton光追实验：RenatinAUG称逆向后用AI重写部分材质](cases/secret-of-the-afton-renatin-ai-material-raytracing-mod.md) — RenatinAUG将Secret Of The Afton个人实验描述为逆向、AI重写部分材质与光追着色器组合；是否发布Mod尚未决定，未核性能或画面对照。 **[其他 AI 逆向 · 进行中]**
 - [INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张](cases/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。 **[其他 AI 逆向 · 待验证]**
@@ -800,7 +803,7 @@
 - [停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手](cases/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。 **[其他 AI 逆向 · 待验证]**
 - [OpenSidecar：Windows接iPad内置副屏，AI Agent辅助复现文档不等于AI完成逆向](cases/opensidecar-windows-ipad-ai-reproduction-runbook.md) — 候选报告Windows经USB使用iPad原生Sidecar收发画面与输入；项目有明确AI Agent复现runbook，但原始协议逆向是否AI完成未说明。 **[未确认使用 REA · 相关项目]**
 - [95美元示波器接Claude Code：Greg Herlein的USB采样与CSV绘图转述](cases/greg-herlein-claude-usb-handheld-oscilloscope-csv.md) — Zago转述Greg Herlein用Claude Code连接USB手持示波器，采5kHz测试信号并把CSV变波形；不是已证明的协议逆向或固件改写。 **[其他 AI 逆向 · 相关项目]**
-- [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称参考已逆向的安克飞书录音豆协议，让AI将自家的AI Passport接入BeanMic；没有协议、代码或录音链路测试，motion版空鼠仍是计划。 **[其他 AI 逆向 · 进行中]**
+- [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称AI将AI Passport接入BeanMic，并提出为低价蓝牙语音遥控器方案补Motion支持的PR；AI固件与陀螺仪用途仍须分开于已验证兼容性。 **[其他 AI 逆向 · 进行中]**
 - [旧iPhone 5s的AI启动研究：armando贴出DeepSeek答案，设备来源与结果未核](cases/deepseek-ios1258-activation-boot-secondary-claim.md) — armando贴出DeepSeek对iOS12.5.8启动和激活检查修改的答案，称能进入并保持主界面；上文称二手锁定iPhone5s且怀疑可能被盗，不能据此认定合法解锁或真实验收。 **[其他 AI 逆向 · 待验证]**
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
 - [ESP32-S3当DECT无绳电话基站：转述称Claude与Codex辅助，一套真机测试](cases/esp32s3-ai-dect-cordless-base-station.md) — 两帖介绍用ESP32-S3的Wi-Fi射频实现DECT基站，归因Claude Code与Codex在人指导下编写；仅M5Stamp S3与Gigaset A415一套据报测试，未获射频型号认证。 **[其他 AI 逆向 · 进行中]**
@@ -1856,6 +1859,8 @@
 
 ### 应用与客户端
 
+- [视频展示自己的Agent技术栈：Bryän称使用Twitter找到的视频逆向skill](cases/bryanonchain-video-agent-stack-reverse-skill-demo.md) — Bryän自述用视频逆向skill制作自己的video-agent技术栈展示，并附视频；未公开skill名、参考视频或逐镜对照。 **[其他 AI 逆向 · 待验证]**
+- [Facet v0.2.6的iOS设置修改：介绍者归因AI逆向，开发方法未确认](cases/facet-ios026-ai-reversing-commentary.md) — 中文帖介绍Facet修改AirDrop、Apple Watch配对与界面设置，并感叹AI加快逆向；没有开发者AI归因、源码或逐版本功能测试。 **[其他 AI 逆向 · 待验证]**
 - [AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目](cases/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。 **[未确认使用 REA · 相关项目]**
 - [Reverse API Engineer：浏览器流量交给模型生成有类型API客户端](cases/reverse-api-engineer-browser-traffic-typed-client.md) — Laban介绍kalil0321的工具从网站交互生成API客户端；窗口后固定README细分手动、Agent及既有抓包生成路径，也说明HAR凭据、默认权限与隔离边界。 **[其他 AI 逆向 · 进行中]**
 - [打码截图恢复转述：Laban称Astra用13分钟推回聊天内容，准确性未核](cases/laban-astra-mosaic-screenshot-recovery-report.md) — Laban转述公众号作者以GPT-6.3 Astra研究聊天、持仓及地址截图打码，称聊天13分钟恢复；没有原图、真值或过程记录，不传播私人内容。 **[其他 AI 逆向 · 待验证]**
@@ -3518,7 +3523,7 @@
 
 ### 算法与功能重建
 
-- [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban称Berkeley RDI用PHP2Shell漏洞版与修补版二进制衡量AI生成可用利用的耗时和成功率；没有取得原研究、数字或运行记录。 **[其他 AI 逆向 · 待验证]**
+- [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban介绍RDI的PHP2Shell两版二进制实验；新转述补19种设置和模型条件差异，Astra全成功与其他模型低成功率仍是报道数字，未核原实验表。 **[其他 AI 逆向 · 待验证]**
 - [X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因](cases/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — 作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。 **[其他 AI 逆向 · 待验证]**
 - [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**
 - [概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D](cases/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。 **[其他 AI 逆向 · 待验证]**

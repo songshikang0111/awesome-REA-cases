@@ -14,10 +14,12 @@ The README identifies MIT and Python 3.11+, neither permission to copy arbitrary
 
 Shared sealed candidate: 2 likes, 235 views, 0 reposts, 2 replies. The 256-star daily increase is the presenter's report only.
 The pinned documentation postdates the candidate window. The 18 stays are a project demonstration claim, not a test here or a general interface-compatibility guarantee.
+A new introduction at 10:51:27 Beijing time on December 21, 2026 reports 6,466 stars, MIT and 10 languages, listing manual/agent/engineer, chrome-mcp/auto/agent-browser, RAE Desktop and clients including Hermes. These are that day's presenter claims. The December 25 pinned README cannot establish that every feature was available on December 21, or compatibility with any website. Sealed candidate: 0 likes, 44 views, 0 reposts, 0 replies.
 
 ## Sources
 
 - [Laban introduces reverse-api-engineer and reports a 256-star increase, December 21, 2026 at 05:41:19 Beijing time](https://x.com/i/status/2134766117893873757)
 - [Post-window pinned README: capture paths, generation modes, credentials and isolation limits, committed December 25, 2026 at 05:03:43 Beijing time](https://github.com/kalil0321/reverse-api-engineer/blob/3a4443a404ac90fe197e6cfadc04840a462d7c4c/README.md)
+- [New candidate: Reverse API Engineer modes, languages and a reported 6,466 stars, December 21, 2026 at 10:51:27 Beijing time](https://x.com/i/status/2134844165498278316)
 
 [中文](../reverse-api-engineer-browser-traffic-typed-client.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

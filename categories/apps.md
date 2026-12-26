@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [视频展示自己的Agent技术栈：Bryän称使用Twitter找到的视频逆向skill](../cases/bryanonchain-video-agent-stack-reverse-skill-demo.md) — Bryän自述用视频逆向skill制作自己的video-agent技术栈展示，并附视频；未公开skill名、参考视频或逐镜对照。 **[其他 AI 逆向 · 待验证]**
+- [Facet v0.2.6的iOS设置修改：介绍者归因AI逆向，开发方法未确认](../cases/facet-ios026-ai-reversing-commentary.md) — 中文帖介绍Facet修改AirDrop、Apple Watch配对与界面设置，并感叹AI加快逆向；没有开发者AI归因、源码或逐版本功能测试。 **[其他 AI 逆向 · 待验证]**
 - [AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目](../cases/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。 **[未确认使用 REA · 相关项目]**
 - [Reverse API Engineer：浏览器流量交给模型生成有类型API客户端](../cases/reverse-api-engineer-browser-traffic-typed-client.md) — Laban介绍kalil0321的工具从网站交互生成API客户端；窗口后固定README细分手动、Agent及既有抓包生成路径，也说明HAR凭据、默认权限与隔离边界。 **[其他 AI 逆向 · 进行中]**
 - [打码截图恢复转述：Laban称Astra用13分钟推回聊天内容，准确性未核](../cases/laban-astra-mosaic-screenshot-recovery-report.md) — Laban转述公众号作者以GPT-6.3 Astra研究聊天、持仓及地址截图打码，称聊天13分钟恢复；没有原图、真值或过程记录，不传播私人内容。 **[其他 AI 逆向 · 待验证]**

@@ -9,7 +9,7 @@
 - [停服Mellanox设备重写固件：Tuna想让Codex或DeepSeek接手](../cases/mellanox-eol-switch-nic-ai-firmware-idea.md) — Tuna Toksoz希望Mellanox/Nvidia开源EOL交换机和网卡固件，否则考虑请Codex或DeepSeek重写；尚无型号、研究或测试。 **[其他 AI 逆向 · 待验证]**
 - [OpenSidecar：Windows接iPad内置副屏，AI Agent辅助复现文档不等于AI完成逆向](../cases/opensidecar-windows-ipad-ai-reproduction-runbook.md) — 候选报告Windows经USB使用iPad原生Sidecar收发画面与输入；项目有明确AI Agent复现runbook，但原始协议逆向是否AI完成未说明。 **[未确认使用 REA · 相关项目]**
 - [95美元示波器接Claude Code：Greg Herlein的USB采样与CSV绘图转述](../cases/greg-herlein-claude-usb-handheld-oscilloscope-csv.md) — Zago转述Greg Herlein用Claude Code连接USB手持示波器，采5kHz测试信号并把CSV变波形；不是已证明的协议逆向或固件改写。 **[其他 AI 逆向 · 相关项目]**
-- [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](../cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称参考已逆向的安克飞书录音豆协议，让AI将自家的AI Passport接入BeanMic；没有协议、代码或录音链路测试，motion版空鼠仍是计划。 **[其他 AI 逆向 · 进行中]**
+- [AI Passport模拟安克录音豆：LE称AI接通BeanMic，陀螺仪空鼠仍待试](../cases/ai-passport-beanmic-anker-recorder-emulation.md) — LE称AI将AI Passport接入BeanMic，并提出为低价蓝牙语音遥控器方案补Motion支持的PR；AI固件与陀螺仪用途仍须分开于已验证兼容性。 **[其他 AI 逆向 · 进行中]**
 - [旧iPhone 5s的AI启动研究：armando贴出DeepSeek答案，设备来源与结果未核](../cases/deepseek-ios1258-activation-boot-secondary-claim.md) — armando贴出DeepSeek对iOS12.5.8启动和激活检查修改的答案，称能进入并保持主界面；上文称二手锁定iPhone5s且怀疑可能被盗，不能据此认定合法解锁或真实验收。 **[其他 AI 逆向 · 待验证]**
 - [开始修改ZMK键盘固件：σ++称全部交给Claude](../cases/ron-m159-zmk-claude-firmware-mod-start.md) — σ++称开始做ZMK Firmware的MOD，全部交给Claude；只确认现有固件改造的起步，未给键盘型号、修改功能、源码或刷写结果。 **[其他 AI 逆向 · 进行中]**
 - [ESP32-S3当DECT无绳电话基站：转述称Claude与Codex辅助，一套真机测试](../cases/esp32s3-ai-dect-cordless-base-station.md) — 两帖介绍用ESP32-S3的Wi-Fi射频实现DECT基站，归因Claude Code与Codex在人指导下编写；仅M5Stamp S3与Gigaset A415一套据报测试，未获射频型号认证。 **[其他 AI 逆向 · 进行中]**

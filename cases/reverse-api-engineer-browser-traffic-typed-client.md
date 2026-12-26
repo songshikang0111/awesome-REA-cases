@@ -14,10 +14,12 @@
 
 同帖候选封存2赞、235浏览、0转发、2回复；256星增长仅为介绍者当日转述。
 固定文档晚于候选窗口；18条住宿是项目演示说明，不是本合集实测或普遍接口兼容性保证。
+2026-12-21 10:51:27北京时间的新介绍称6466星、MIT、10种语言，列manual／agent／engineer、chrome-mcp／auto／agent-browser、RAE Desktop以及Hermes等客户端。均为该日介绍者口径，12月25日固定README不能倒证所有功能已在21日上线，也不证明任何网站均可用。候选封存0赞、44浏览、0转发、0回复。
 
 ## 来源
 
 - [Laban介绍reverse-api-engineer与256星增长转述，2026-12-21 05:41:19北京时间](https://x.com/i/status/2134766117893873757)
 - [窗口后固定README：捕获路径、生成模式、凭据与隔离限制，2026-12-25 05:03:43北京时间提交](https://github.com/kalil0321/reverse-api-engineer/blob/3a4443a404ac90fe197e6cfadc04840a462d7c4c/README.md)
+- [新候选：Reverse API Engineer模式、语言与6466星转述，2026-12-21 10:51:27北京时间](https://x.com/i/status/2134844165498278316)
 
 [English](en/reverse-api-engineer-browser-traffic-typed-client.md) | [返回目录](../README.zh-CN.md)

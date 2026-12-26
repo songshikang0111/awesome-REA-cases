@@ -2,7 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
-- [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](../cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban称Berkeley RDI用PHP2Shell漏洞版与修补版二进制衡量AI生成可用利用的耗时和成功率；没有取得原研究、数字或运行记录。 **[其他 AI 逆向 · 待验证]**
+- [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](../cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban介绍RDI的PHP2Shell两版二进制实验；新转述补19种设置和模型条件差异，Astra全成功与其他模型低成功率仍是报道数字，未核原实验表。 **[其他 AI 逆向 · 待验证]**
 - [X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因](../cases/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — 作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。 **[其他 AI 逆向 · 待验证]**
 - [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](../cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**
 - [概念图先去渲染：John Boland想逐轮看清Agent的线面判断再重建3D](../cases/actualjib-simon-nordon-ai-derendering-blender-reconstruction-idea.md) — John Boland认为Simon Nordon的AI去渲染构想可帮助逆向时看清Agent如何理解线面；补充原帖是概念图到Blender视口，再用于3D重建的idea，无真实几何验证。 **[其他 AI 逆向 · 待验证]**

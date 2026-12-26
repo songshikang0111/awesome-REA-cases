@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Power Stone 2：Yan称Neon／Opus辅助字节匹配反编译，原盘部分不能算全C恢复](../cases/power-stone2-yandre-ai-byte-matching-decompilation.md) — Yan将Dreamcast美版Power Stone 2反编译归功Neon编排与Opus／Neon子Agent；固定README报告整文件匹配，但96.71%函数字节由C编译，其余函数与数据仍取原盘。 **[其他 AI 逆向 · 待验证]**
+- [Outcome Memories衍生演示争议：评论者称从反编译起步再用Claude写脚本](../cases/outcome-memories-trish-claude-decompile-allegation.md) — Outcome Recode指责trish dev基于反编译材料制作Outcome Memories式游戏并使用Claude；原作者只展示角色、外观与技能设计，没有AI方法或源码可核。 **[其他 AI 逆向 · 待验证]**
+- [Persona 5接PS Vita：Danny Toomey转述部分元素用AI辅助反编译](../cases/persona5-vita-ai-assisted-decompile-secondary-report.md) — Danny Toomey在Persona 5移到PS Vita的讨论中称开发者用AI辅助反编译部分元素；未取得实施者原话、项目代码或运行记录。 **[其他 AI 逆向 · 待验证]**
 - [SPGP复制争议：Drago201将赛车游戏克隆归因AI逆向，实施证据未核](../cases/spgp-chatgpt-clone-drago201-allegation.md) — Drago201指控有人用AI复制Rozz Games的SPGP；补读串给出ChatGPT与20分钟转述，但没有克隆源码、实施者说明或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [Secret Of The Afton光追实验：RenatinAUG称逆向后用AI重写部分材质](../cases/secret-of-the-afton-renatin-ai-material-raytracing-mod.md) — RenatinAUG将Secret Of The Afton个人实验描述为逆向、AI重写部分材质与光追着色器组合；是否发布Mod尚未决定，未核性能或画面对照。 **[其他 AI 逆向 · 进行中]**
 - [INXANITY Player：306款浏览器游戏与Agent swarm移植的宣传主张](../cases/inxanity-player-agent-swarm-browser-game-port-claim.md) — inxanity!称INXANITY Labs用Agent swarm反编译和适配旧游戏到浏览器，目录306款；没有逐游戏构建、测试或授权证据，不能将目录数当成功逆向数。 **[其他 AI 逆向 · 待验证]**
