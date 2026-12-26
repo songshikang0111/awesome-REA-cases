@@ -4,6 +4,10 @@ Category: Applications and clients · Other AI-assisted work
 Record date: 2026-12-20
 Stage: In progress
 
+English and Chinese commentaries at 21:00:02 and 21:15:00 Beijing time on December 21, 2026 add Freefall measurement scope: approximately 23 ms for local commands bypassing the model; model-mediated clicking at 1,678 ms p50 and typing at 1,232 ms on an M1 Pro, excluding speech transcription and labeled a single run, not a benchmark. Similar wording and arguments are not two independent tests. The Chinese post dates v0.3.0 to December 17 while the English says three days later; this inconsistency does not establish a release timestamp. They also relay local transcription, single-app masking, Keychain storage, first-frame recipient consent, and unsigned/preview limits. Relevant current source was not reread here, so older pinned documentation does not certify new defaults or privacy guarantees.
+
+A 22:49:40 reply that day says REA can investigate the broad architecture but actual use still differs substantially, and credits Codex with the writer's own Windows version. The raw retrieval conversation ID links it to the existing December 19 Freefall introduction thread. No branch, code or test is supplied; this report is not conflated with the parent's Windows preview or counted as another independent reversal.
+
 At 21:35:44 Beijing time on December 20, 2026, Skyron (@Skyr0n15cn) replies that the reversing concerns architecture rather than Skydive's entire core, says a new trial found many problems, and identifies connecting Claude or DeepSeek as useful. Supplementary reading of the thread confirms this follows Skyron's December 19 post at 21:17:09 promoting Freefall as a complete clone. That earlier post is attribution/correction background, not a new candidate in this window. The qualification comes from the same commentator, not an admission by Walid or a performance conclusion here. No trial video was watched and no task script, revision, model parameters or error logs were obtained. The loose phrase about many flaws does not establish security vulnerabilities.
 
 At 13:26:34 and 15:46:09 Beijing time on December 15, 2026, yishan (@tspy) and Fu Sheng (@FuSheng_0306) relay Freefall. Earlier retrieval identifies Walid's (@WalidBou07) original at 08:39:22: he says he studied Skydive with itself and had an alternative thirty minutes later, crediting Astra6.3 and Fable5.2. The original predates that window and serves identification. REA appears only in commentary, not confirmed author use.
@@ -37,6 +41,9 @@ Sealed December 17 at 18:04 candidate: 1 like, 111 views, 0 reposts, 1 reply. De
 
 ## Sources
 
+- [English commentary on local versus model-mediated Freefall latency, December 21, 2026 at 21:00:02 Beijing time](https://x.com/i/status/2134997319904809100)
+- [Chinese commentary on Freefall latency, privacy and preview limits, December 21, 2026 at 21:15:00 Beijing time](https://x.com/i/status/2135001089132925104)
+- [Reply on architectural gaps and a Codex-assisted personal Windows version, December 21, 2026 at 22:49:40 Beijing time](https://x.com/i/status/2135024911714537748)
 - [Skyron qualifies the complete-Freefall-clone claim, December 20, 2026 at 21:35:44 Beijing time](https://x.com/i/status/2134643916930683206)
 - [Supplementary earlier Skyron promotion, December 19, 2026 at 21:17:09 Beijing time, before the window, thread context only](https://x.com/i/status/2134276854798590448)
 - [v0.2.0 Windows MSI and guide introduction, December 16, 2026 at 20:20:18 Beijing time](https://x.com/i/status/2133175381415035223)

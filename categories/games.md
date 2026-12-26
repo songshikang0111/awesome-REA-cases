@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Banished重建为Rust：Claude Code与17个Agent、原程序参考测试的转述](../cases/banished-rust-claude-seventeen-agent-reference-testing.md) — 帖子称有人以Claude Code重建Banished，用17个专业Agent的工具链和原游戏函数检查Rust实现，随机数也对照；未给完成比例或测试工件。 **[其他 AI 逆向 · 进行中]**
+- [MengTo／Alderford Game Skills：拆参考特效、three.js重做与画面对比的介绍](../cases/mengto-alderford-game-skills-effect-reconstruction.md) — 清单称游戏技能可拆招式特效并用three.js重建，配合角色分件绑骨及画面对照修正；未给具名招式或运行样例。 **[其他 AI 逆向 · 相关项目]**
+- [gdox光盘读取桥：作者称本地自有编码模型辅助测试并接xemu／Dolphin](../cases/gdox-local-coding-model-disc-drive-emulator-bridge.md) — gdox作者称用ThinkPad上的自有模型自动分析光驱测试，借既有Xbox/GameCube/Wii光盘研究做仿真器读取桥；代码、兼容与打包许可未核。 **[其他 AI 逆向 · 进行中]**
+- [archcore：Ghidra研究Archlord64位客户端、Claude署名的Rust服务模拟介绍](../cases/archcore-archlord64-ghidra-claude-server-emulator.md) — 介绍称archcore为Archlord Episode8重建Rust/MariaDB服务，近期提交由Claude Opus5.5共同署名，报告真实客户端登录、十职业与567NPC；未核代码或实测。 **[其他 AI 逆向 · 进行中]**
 - [Zombies Ate My Neighbors的Rumble.1：AI端口之上的震动增强分支](../cases/zamn-remasteredized-rumble-ai-pc-port.md) — The Gaming Emporium介绍REMASTEREDIZED的Windows震动增强版，归功moshferatu的AI生成PC端口；原生C仍混合仿真回退，手柄兼容与可玩性未独立测试。 **[其他 AI 逆向 · 进行中]**
 - [Xbox可执行文件接Windows：CodeTyper提出REA与Agent研究GPU兼容的idea](../cases/xbox-windows-exe-rea-gpu-compatibility-idea.md) — CodeTyper在回复中设想研究Xbox程序、反编译资产并解决GPU兼容，称需有RT能力的PC；未给游戏、实现或性能测试。 **[REA · 待验证]**
 - [PS5 Mod Env：Pias介绍Agent调试入口，后续文档仍只报告一台13.60主机](../cases/ps5-mod-env-mcp-debugger-offline-modding.md) — Pias介绍PS5 Mod Env的47工具MCP、内存与函数调试；窗口后固定README补充硬件测试与已修限制，但只一台13.60主机，未独立复现。 **[其他 AI 逆向 · 进行中]**

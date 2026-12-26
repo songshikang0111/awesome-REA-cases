@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [2011现代雅尊老车机：Claude辅助WinCE主屏、联网与离线地图的转述](../cases/claude-fifteen-year-car-infotainment-home-screen-report.md) — 介绍者称its-Madi保留现代雅尊原车机，以Claude研究WinCE、接Wi-Fi并重映射地图键；72帧车模与129MB利比亚地图均为转述，未核原作者或真机。 **[其他 AI 逆向 · 待验证]**
+- [Looi机器人接Jolla手机：NemoChonk研究APK与本地Agent身体的自述](../cases/looi-nemochonk-jolla-local-agent-body.md) — 作者称因Looi未兑现开放API，让NemoChonk研究APK并接SailfishOS本地控制栈，报告真机与停机保护测试，BlueZ扫描仍需人纠正。 **[其他 AI 逆向 · 进行中]**
+- [Metalio E-Ink4 Plus改播放器：Claude辅助CrossPoint固件与真机限制自述](../cases/metalio-eink4-crosspoint-claude-ipod-player-firmware.md) — 作者称用Claude改CrossPoint阅读器固件，保留阅读并加入蓝牙/USB音频与iPod式界面；6.5MB分区仅余13KB、96kHz解码占单核约80%均为自测。 **[其他 AI 逆向 · 相关项目]**
+- [skyphone：Rust封装scrcpy、WebRTC与MCP的手机Agent工作台介绍](../cases/skyphone-rust-scrcpy-webrtc-mcp-device-workbench.md) — 介绍称skyphone以单二进制连接手机画面与MCP点按，作者自测约2%CPU、17—24fps；Live语音需ChatGPT订阅，普通MCP免该订阅，未签名且未独立测试。 **[其他 AI 逆向 · 相关项目]**
 - [OPPO Pad Mini跑macOS 27.3：UniXNU移植转述与AI操作护栏](../cases/oppo-pad-mini-unixnu-macos273-ai-guardrails.md) — 介绍者称UniXNU让OPPO Pad Mini裸机运行macOS 27.3，并讨论AGENTS.md约束AI；另帖仅称实测12+512国行，USB OTG及深度休眠缺失，未核AI逆向贡献。 **[未确认使用 REA · 相关项目]**
 - [Tegra 4i旧手机升Oreo：Caitlyn称Gemini Neon与Carbon辅助无文档研究](../cases/tegra4i-kitkat-oreo-gemini-port.md) — Caitlyn Momochi称正在把运行KitKat的Tegra 4i手机移植到Android Oreo，归功Gemini Neon与Carbon的逆向帮助；未给启动或硬件测试。 **[其他 AI 逆向 · 进行中]**
 - [NoModem：ESP32-S3软件LTE与Agent审批说明，SoftSIM不是无授权入网](../cases/nomodem-esp32s3-lte-agent-safety-project.md) — 高山仰止介绍NoModem与AI固件安全指令；补读文档说明复用esp-sdr、srsRAN和SoftSIM，4G仅实验室报告，5G尚未发射，不证明AI完成逆向。 **[未确认使用 REA · 相关项目]**

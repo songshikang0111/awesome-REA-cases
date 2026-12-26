@@ -2,6 +2,13 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [LEGO Studio到自定义积木：Opus反编译与图像构想的未验证流程](../cases/lego-studio-opus-custom-brick-design-report.md) — 发帖者称Opus5.5可反编译Studio，结合GPT Image2.6的构想图产出3D积木设计；没有样例、结构或可搭建性验证。 **[其他 AI 逆向 · 待验证]**
+- [emu-mcp：把CPU仿真状态与IDA桥接给AI的工具项目介绍](../cases/emu-mcp-unicorn-ida-agent-emulation-workbench.md) — 介绍者称emu-mcp以Unicorn、Capstone和LIEF提供多架构仿真、IDA9桥及轨迹回写；v0.2.0与能力均未核源码或运行。 **[其他 AI 逆向 · 相关项目]**
+- [Muse UGC Skills：逆向提示词到短片、逐步确认的七步流程介绍](../cases/muse-ugc-skills-seven-step-prompt-reconstruction.md) — 技能清单称Muse UGC Skills把脚本、逆向提示词、生图与短片分七步，并逐步等用户确认；没有具体参考片或成品对照。 **[其他 AI 逆向 · 相关项目]**
+- [旧服务不能停机打补丁：REA只读映射与重建迁移的案例研究方案](../cases/unpatchable-legacy-service-rea-readonly-migration-study.md) — 作者称制作七页技术研究，为无法补丁的系统给只读Linux映射、Claude Code/REA/Ghidra重建，以及容器和外围防护替代；未报告具名迁移成功。 **[REA · 相关项目]**
+- [OpenGen Reverse Video Skill：从链接拆运镜节奏、换自有品牌的宣传报告](../cases/opengen-reverse-video-skill-brand-style-reconstruction.md) — 帖子称OpenGen能从视频链接反推运镜、节奏和风格并换自有产品，报单例7.40美元及免订阅；无输入输出、账单或授权核验。 **[其他 AI 逆向 · 待验证]**
+- [Codex规划、Skydive点界面、REA追代码：Brain／Hands／X-Ray整合idea](../cases/codex-skydive-cli-rea-brain-hands-xray-workflow-idea.md) — 帖子提议Astra/Codex结合skydive-cli与REA，把GUI截图和运行轨迹回连静态分析；17—26倍、每步精确到代码均未有实例验证。 **[REA · 待验证]**
+- [DeepSeek1214接REA研究修图软件：四舱本地推理与三小时预期的进行中自述](../cases/deepseek1214-rea-local-photo-editor-reversing-attempt.md) — 作者称DeepSeek1214以自研Rust/CUDA/TMR引擎接REA研究未具名修图软件，报90—125TPS；三小时以内是预测，尚无逆向成果。 **[REA · 进行中]**
 - [Gemini Personal Intelligence接其他套件：Vihaan的REA整机个人智能idea](../cases/vihaan-rea-gemini-personal-intelligence-cross-suite-idea.md) — Vihaan Bohra建议用REA研究Gemini个人智能，再将同类能力扩至Meta、Microsoft套件并结合开源Agent；尚无协议、实现或隐私验证。 **[REA · 待验证]**
 - [让语音AI像主播一样触发场景：M1ND3XPAND3R的REA控制idea](../cases/m1nd3xpand3r-rea-streamer-voice-control-idea.md) — M1ND3XPAND3R以Sushi Dragon的直播控制为参照，提议集成或用REA自研，让语音AI实时开灯和触发播放；未识别所链工具或验证接口。 **[REA · 待验证]**
 - [Ubuntu接通Codex、REA与JADX：工具注册通过，不等于APK端到端逆向](../cases/xuanmen-ubuntu-codex-rea-ghidra-jadx-lab.md) — 老炮大喇叭报告本机REA MCP、Ghidra和JADX桥接部署，提醒binary_session未列JADX不等于Android工具缺席；明确未打开APK，真实端到端分析未完成。 **[REA · 分析测试]**
@@ -121,7 +128,7 @@
 - [Spotify原生端也可定制？从Rust省内存诉求到AI反编译idea](../cases/spotify-native-ai-decompile-customization-idea.md) — Geralt提出AI反编译可让非Web版Spotify也做CSS／插件式定制；原串同时希望Rust重写省资源，没有实际实现。 **[其他 AI 逆向 · 待验证]**
 - [从旧SAP／Oracle到轻量ERP：针对AvenDATA业务的Agent重建idea](../cases/avendata-legacy-erp-agent-schema-reconstruction-idea.md) — 一篇德语预测提出让Agent分析旧ERP代码、表关系和业务逻辑，再迁移到轻量系统；没有客户、输入数据或合规验证。 **[其他 AI 逆向 · 待验证]**
 - [Antigravity Turbo：研究Gemini客户端差异，用原生辅助接口做后台任务桥接](../cases/antigravity-turbo-gemini-ui-automation-bridge.md) — 克劳没有德称基于geminidock重构，研究Windows客户端文件灰度并重写UIAutomation桥接；性能、额度和账号安全未独立验证。 **[其他 AI 逆向 · 相关项目]**
-- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟以Astra／Fable重建语音控屏；曾宣传完整克隆的Skyron后承认未读出Skydive核心、测评问题很多。保留Gemini中断与DeepSeek点击失败报告，v0.2.0平台预览不证明原版能力或稳定性，本地程序仍可向云模型发屏。 **[其他 AI 逆向 · 进行中]**
+- [Freefall：Walid以Skydive研究自身，Astra与Fable做语音控屏替代版](../cases/freefall-skydive-astra-fable-open-source-alternative.md) — Walid称30分钟重建语音控屏，Skyron后纠正完整克隆说法。12月21日评论区分23ms本地指令与1678ms模型点击，均非独立基准；Gemini中断、DeepSeek点击失败和平台预览限制仍在，本地程序可向云模型发屏。 **[其他 AI 逆向 · 进行中]**
 - [dockterm：重做Xshell个人工作流，Agent从真实ZMODEM链路修字节与背压](../cases/dockterm-ai-xshell-workflow-zmodem-rebuild.md) — nephen用AI Agent做Windows SSH终端，自报修复4KB传输破坏与1.4GB传输内存失控；不是Xshell完整兼容或安全审计。 **[其他 AI 逆向 · 进行中]**
 - [Skydive客户端静态研究：文章转述Christian Sparks用Astra拆macOS二进制](../cases/skydive-csparks-astra-client-static-analysis.md) — 综述归因Sparks／Astra研究客户端，讨论WebRTC与命令事件；静态线索不证明云端行为或未发布功能。 **[其他 AI 逆向 · 分析测试]**
 - [Saad的Opensky：Astra与公开API重建Skydive式语音控屏](../cases/saad-opensky-astra-public-api-desktop-rebuild.md) — Saad用Codex／Astra做跨平台桌面助手，文档报告本地滚动309—369ms、Gemini首动作1.31秒，不是Skydive同口径对照。 **[其他 AI 逆向 · 进行中]**

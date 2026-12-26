@@ -2,6 +2,9 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [用神经网络反推电生理模型：从电流与膜电位寻找HH式变量的idea](../cases/neural-fit-hodgkin-huxley-input-output-idea.md) — 作者计划以经典神经元公式生成或文献中的数据训练网络，观察仅凭注入电流与膜电位是否形成类似HH门控变量的内部结构；未报告实施。 **[其他 AI 逆向 · 待验证]**
+- [0x90的bin2bin保护测试：AI仿真解题与GEN5未测边界的转述](../cases/0x90-bin2bin-ai-vm-protection-test-report.md) — 介绍称Gemini4 Neon、Mythos2与DeepSeek Flash通过0x90早期VM保护题，DeepSeek用七小时；GEN5没有公开基准，不能推断绝对防逆向。 **[其他 AI 逆向 · 分析测试]**
+- [Omnibuz：作者自述研究AI为何推荐部分App与SaaS、忽略其他产品](../cases/omnibuz-ai-app-saas-recommendation-research.md) — 作者在交流回复中称正在做Omnibuz，反推AI工具的产品推荐差异；没有具体模型、实验、数据或可用产品验证。 **[未确认使用 REA · 进行中]**
 - [pyDOCK：Claude辅助重实现Fortran对接引擎，回顾性对照不是新药验证](../cases/pydock-claude-fortran-dock38-reimplementation.md) — BioAI Frontier转述Shoichet实验室用Claude Code重写DOCK 3.8，42靶点99.95%姿态差小于0.1Å；9380万筛选仅6780万成功评分，研究为未同行评审的回顾性预印本。 **[其他 AI 逆向 · 相关项目]**
 - [三次弹跳声音预测第四次：Eli的本地MCP物理反推实验](../cases/eli-local-audio-bounce-mcp-physics-lab.md) — Eli称以48kHz音频反推弹跳高度、恢复系数和第四次时刻，误差1.5毫秒，并披露静音硬编码误报已修；15求解器与MCP节省仅为作者报告。 **[其他 AI 逆向 · 分析测试]**
 - [反推黑客松AI评委：AstralEX称预测赢家80%，样本与评测未公开](../cases/crypto-hackathon-ai-judge-winner-prediction-report.md) — AstralEX称正在研究加密行业黑客松的AI评委，已能以80%准确率猜赢家；没有赛事、样本、划分或预测时间，不能判断泛化。 **[未确认使用 REA · 进行中]**
