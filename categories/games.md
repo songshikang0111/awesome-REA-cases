@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [整理翻译时AI主动分析游戏脚本：Yufan Sheng的线路梳理自述](../cases/yufan-sheng-ai-game-script-translation-route-analysis.md) — Yufan Sheng称要求整理翻译和完善约束文件，AI却自行逆向游戏脚本并整理线路分支；未具名游戏、模型或验证路线覆盖。 **[其他 AI 逆向 · 待验证]**
 - [Sonic Unleashed Java版：NotAn127借Claude／ChatGPT重建Android与Windows移植](../cases/sonic-unleashed-j2me-notan127-ai-android-port.md) — v0.2.5候选介绍Gameloft的J2ME索尼克重建，报告447/451方法匹配；后补固定文档已列Windows、编辑器和额外关卡，但匹配不覆盖移植改动，须自备JAR。 **[其他 AI 逆向 · 进行中]**
 - [Supra重建土星Sega Touring Car：Claude／Ghidra逐函数移植与30／60Hz边界](../cases/supra-sega-touring-car-saturn-claude-native-port.md) — danisandoval的Supra以Claude、Ghidra把土星赛车逐函数移为C++／D3D12，项目称按画面与内存对照原版；默认60Hz改变逻辑，跨帧率回放漂移，未独立重跑。 **[其他 AI 逆向 · 分析测试]**
 - [REA解包之后：未具名游戏重制Godot，流程复刻仍卡住](../cases/rea-game-unpack-godot-flow-rebuild-attempt.md) — 作者称REA基本完成游戏解包，但交互、对话和剧情没有可直接复刻的方法，Godot重制仍是大工程。 **[REA · 进行中]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [接低价卡网上游前先用AI研究：了解原理的idea](../cases/ai-low-price-card-platform-upstream-assessment-idea.md) — 回复者说遇到低价卡网会考虑用AI逆向其原理，再决定是否放心接上游；没有具名站点、实际分析或安全结论。 **[其他 AI 逆向 · 待验证]**
+- [汽水音乐后台控制碰壁：merrymoon拆解五种Windows AI CUA](../cases/merrymoon-windows-cua-electron-background-analysis.md) — merrymoon为Windows汽水音乐后台控制研究五种CUA源码与二进制，报告UIA空树、虚拟触控与锁屏限制；是AI工具互通研究，未确认AI代做逆向。 **[未确认使用 REA · 分析测试]**
 - [Muse四工具视频流程：rea-video拆参考、仓颉提炼、Hyperframes重做与Reelpack检查](../cases/muse-rea-video-cangjie-hyperframes-reelpack-workflow.md) — 作者介绍在Muse中串联参考片拆解、技能提炼、视频重做与本地发布检查，声称六秒竖片一秒多拉齐响度；只报告末端处理，未证明整条重制流水线完成。 **[其他 AI 逆向 · 进行中]**
 - [Gather涨价后的内部替代：作者称借reverse engineer anything一天重建](../cases/gather-rea-sage-teacher-internal-rebuild-report.md) — 作者回顾在Synthesis与sage_teacher使用Gather，称几个月前涨价后用reverse engineer anything一天做出更便宜的内部版本、目前运行良好；未提供功能清单、代码或成本。 **[REA · 待验证]**
 - [DeepSeek TP2自研Rust/CUDA引擎：用REA逆向负载测工具调用与稳定性](../cases/deepseek-tp2-rust-cuda-rea-inference-workload-report.md) — 作者称以新的Rust/CUDA引擎运行DeepSeek TP2，让REA研究未具名软件，报告两台算力舱解码超75TPS；逆向结果仍待翌日观察，没有正确性或对照测试。 **[REA · 进行中]**
@@ -193,7 +195,7 @@
 - [Kampus从AI草稿屏幕重建设计系统：三层Figma token与Web／移动统一代码](../cases/kampus-ai-mvp-figma-token-reconstruction.md) — 作者称Kampus MVP由AI制作，现反向拆解粗糙页面为三层Figma token，重建Next.js与Expo统一代码；AI在重建阶段的分工和产物尚不明。 **[未确认使用 REA · 进行中]**
 - [从Claude Code hooks研究到AI安全层：Bitan Dutta的六个月项目自述](../cases/claude-code-hooks-harness-security-layer-report.md) — 作者称六个月研究Claude Code agent harness、重点hooks，正在开发AI安全层；无产品名、源码或拦截测试，客户与增长数据只是自报，AI辅助逆向方法未明。 **[未确认使用 REA · 进行中]**
 - [Goodreads内部接口接MCP：Samarth让Agent读写自己的书架、评分与评论](../cases/awesamarth-goodreads-internal-endpoints-mcp.md) — Samarth称逆向Goodreads内部接口，发布供Claude等Agent管理个人阅读记录的MCP；固定文档说明登录及写入副作用，未独立调用验证，也未说明逆向阶段用了什么AI。 **[其他 AI 逆向 · 待验证]**
-- [GPT-code-video-skills：切镜测试与662项清单、提示占位的更正](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — 新试用者报告9秒拼接片找全3镜、252秒片约45秒处理，但未跑完整Agent流程或测反推质量；662项是链接清单，所谓融合源码被更正为文档改写与新脚本。旧漏镜测试仍保留。 **[其他 AI 逆向 · 相关项目]**
+- [GPT-code-video-skills：切镜测试与662项清单、提示占位的更正](../cases/gpt-code-video-skills-reference-video-reconstruction.md) — 试用报告9秒片找全3镜、252秒约45秒处理，但未测全流程或提示质量；新观察再明确首中尾抽帧、NOTICE与22项CAUTION须确认。662项仍是清单，提示占位和旧漏镜结果不变。 **[其他 AI 逆向 · 相关项目]**
 - [REA工作流V4对V5：khaled让Astra重审自制流程，20%仅为模型引语](../cases/khaled-rea-workflow-v4-v5-astra-comparison.md) — khaled计划用Astra 6.3重审REA工作流并设计竞争版，随后自报V4胜V5；没有项目、评分或运行记录，普通REA结果低20%的说法不能当实测提升。 **[REA · 分析测试]**
 - [CleverGit：AI辅助重写Git，再用三模型检查基准是否做了同样的工作](../cases/clevergit-llm-git-reimplementation-benchmark-audit.md) — Robert Penner称以Astra、Claude、Neon检查CleverGit源码与数据，指出fsck、gc、archive少做工作；32335上游测试是报告中的成绩，不证明16.5倍同语义加速。 **[其他 AI 逆向 · 分析测试]**
 - [REA逆向AE的请求：SHEILAN针对After Effects使用挫折的idea](../cases/rea-after-effects-reverse-engineering-request-idea.md) — SHEILAN回复朋友与AE较劲的帖子，喊REA逆向AE；只是请求式idea，没有具体功能、分析或成功结果。 **[REA · 待验证]**
@@ -341,7 +343,7 @@
 - [直播高光到参考片风格：Ray Fu教程用Claude数聊天，再让Higgsfield学剪辑](../cases/ray-fu-claude-chat-spikes-higgsfield-reference-clips-workflow.md) — 中文编译教程从聊天峰值反推直播高光，再以1至20个参考片定Higgsfield预设；月入5000美元为估算，不是已得收入。 **[其他 AI 逆向 · 待验证]**
 - [RustCord的Discord界面重建：评论者归因Claude，许可争议不作法律结论](../cases/rustcord-discord-rust-ui-claude-secondary-attribution.md) — Marques评论称Rust版Discord UI重建可能由Claude写；父帖确认项目RustCord与发布，但未确认AI归因或45MB内存，不能照抄版权断言。 **[其他 AI 逆向 · 待验证]**
 - [冒充厚劳省的Android恶意软件：あき。称用Codex和IDA Pro分析](../cases/aki-codex-ida-android-mhlw-impersonation-malware-analysis.md) — あき。（@8iqu3）报告分析ActiveTK提供的冒充日本厚生劳动省Android样本；无家族、哈希与发现明细，不推断窃取能力或成功清除。 **[其他 AI 逆向 · 进行中]**
-- [Dan Koe封面到Agent Skill：12张参考的规则提取与像素检查边界](../cases/dan-koe-cover-style-ai-reference-reconstruction.md) — 作者从12篇封面研究构图和隐喻，做成dan-koe-cover-style；固定文档自报四次盲测通过，但像素脚本使用阈值容差，不能证明传播效果。 **[其他 AI 逆向 · 分析测试]**
+- [Dan Koe封面到Agent Skill：12张参考的规则提取与像素检查边界](../cases/dan-koe-cover-style-ai-reference-reconstruction.md) — 作者从12篇封面研究构图和隐喻，做成dan-koe-cover-style；固定文档自报四次盲测，像素检查有容差。新帖另称拆YouTube缩略图一晚、30秒出图，未证明同作者或效果。 **[其他 AI 逆向 · 分析测试]**
 - [ArtexPot七蜜罐：转述攻击Agent处理中间材料时反被执行的评测](../cases/artexpot-attacking-agent-honeypot-evaluation-report.md) — 二手报告称七蜜罐36次攻击中33次反向执行；新增归因NebuSec与GPT-5.6及审计模块时已运行的观察，无原始日志或许可原文，不判定可商用。 **[其他 AI 逆向 · 相关项目]**
 - [从Meta广告库提规则再仿写：Baloch的Claude广告研究idea](../cases/baloch-claude-meta-ad-library-pattern-idea.md) — S1哥转述Zain Ul Abideen Baloch六系统教程，其中让Claude研究长期投放广告、找规律再写新版本；没有具名广告、转化对照或付费客户证据。 **[其他 AI 逆向 · 待验证]**
 - [抖音CLI静态审计：lencx用Codex区分签名、升级链与设备注册](../cases/douyin-open-cli-codex-macos-static-security-audit.md) — 作者用Codex检查macOS ARM64版1.0.0，报告ad hoc签名、自动升级与遥测/注册载荷；本机实际发包、服务端留存及漏洞可触发性未核验。 **[其他 AI 逆向 · 分析测试]**

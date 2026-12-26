@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Astra分析Super Heavy回收视频：运动学估计与发动机争议](../cases/astra-super-heavy-phone-video-kinematics-report.md) — MaximLevoshin称GPT-6.3 Astra从一段手机视频重构助推器姿态、速度和回收倒计时；同串质疑发动机数量，不能当作恢复SpaceX控制算法或真实遥测。 **[其他 AI 逆向 · 待验证]**
+- [沐霖拆AI视频提示词库：六层骨架换自有角色的工作流](../cases/wenchao-art-video-prompt-library-six-layer-reconstruction.md) — 沐霖称抽样研究2.1万条视频提示词站，归纳规格、介质、构图、时间轴、声音和锚点，供自有角色生成与检查；未报告抽样量或成片对照。 **[其他 AI 逆向 · 待验证]**
 - [Codex生成多视角帧再重建场景：视频运动与动作分析的idea](../cases/codex-generated-multiview-frames-motion-reconstruction-idea.md) — 回复者建议让Codex生成场景的写实多视角帧，再以多Agent迭代重建，结合视频模型输出研究运动、主体动作和音效；没有已完成作品或量化评估。 **[其他 AI 逆向 · 待验证]**
 - [电网地图到大负荷接入估算：AI辅助重构HILL／HILLGA研究的六天自述](../cases/ai-grid-hill-hillga-large-load-study-reconstruction.md) — 作者称用AI六天拆电厂、负荷、线路和SPP规则，为新墨西哥数据中心估算电网升级；无监管对照、误差或可复查模型。 **[其他 AI 逆向 · 待验证]**
 - [GPT-Ada与Higgsfield分析梵高技法：379幅作品、C++笔触重建的转述](../cases/gpt-ada-higgsfield-vangogh-brushstroke-analysis.md) — 两帖转述GPT-Ada配Higgsfield插件分析379幅画、信件及笔触方向，再以C++作112000次数字笔触；未核程序或分析方法。 **[其他 AI 逆向 · 待验证]**

@@ -1,7 +1,7 @@
 # GPT-code-video-skills: shot tests and corrections about the 662-entry catalog and prompt placeholders
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-17
+Record date: 2026-12-22
 Stage: Related project
 
 GPT-code-video-skills studies reference-video shots, keyframes, camera movement and style so AI can write prompts, substitute a protagonist/product and make videos with code; this does not recover the original production process. At 00:48:58 Beijing time on December 13, 2026, 7ik. (@777iiikk) introduces claimed GPT/Claude/Gemini support, 662 skills in 10 categories, manuals and safety ratings, promoting a zero-dependency local workflow without generation credits. A 00:49:27 supplementary comment links a shortened repository address; at 00:54:19 the poster admits inferred prompts can be likely but never guaranteed 100% accurate.
@@ -14,10 +14,13 @@ The new candidate at 11:49:51 on December 17 explicitly identifies zhenbai123/GP
 
 The user says Python plus ffmpeg suffice without extra dependencies, finding no sponsorship or suspicious installation scripts and generally clear attribution. Those observations are not a safety certification. They recommend skill filtering and shot tables, not character consistency or face-drift fixes. Roughly 1,000 stars in five days is the post's snapshot, not a replacement for the older 780. No inputs/outputs were inspected, source audited, skills installed or tests repeated here. Timings for different lengths are not linear performance guarantees, and a model-free probe does not mean free filmmaking. Mentioning rea-video does not establish morluto/rea use; rea remains other-ai.
 
+A new candidate at 09:47:00 Beijing time on December 22, 2026 again limits the shot-analysis Skill's automation to local ffmpeg cuts, first/middle/last frames for each shot, storyboards and a VIDEO.md skeleton. Prompt fields still await visual inspection and inference by an image-capable AI, followed by a video model or code renderer. The presenter says no near-one-to-one reconstruction demonstration or metric was found in the repository, and NOTICE credits awesome-claude-video-skills for the 662-entry catalog and rea-video for shot-analysis methods. The 22 CAUTION skills should not run automatically without confirmation. These are another presenter's repository observations, not a code audit, end-to-end retest or new generation-quality evidence here. Attribution does not establish safety of every dependency.
+
 Earlier sealed snapshot: 14 likes, 845 views, 1 repost, 2 replies. The 662 skills and 10 categories were not checked against a repository.
 New sealed candidates respectively: 0 likes/32 views/0 reposts/1 reply and 1 like/57 views/0 reposts/0 replies. The second post's supplementary 3 likes/62 views do not replace its snapshot. About two minutes is a relayed comparison, not this collection's measurement.
 December 15 candidates respectively: 0 likes/26 views/0 reposts/2 replies and 0 likes/5 views/0 reposts/0 replies. Probe times exclude later model understanding and generation.
 Sealed December 17 candidate: 0 likes, 30 views, 0 reposts, 0 replies. Nine seconds/three shots and 252 seconds/roughly 45 seconds are the user's reports, without end-to-end agent or prompt-quality testing.
+December 22 candidate snapshot: 1 like, 65 views, 0 reposts, 2 replies. Added NOTICE and human-confirmation boundaries are presenter observations.
 
 ## Sources
 
@@ -28,5 +31,6 @@ Sealed December 17 candidate: 0 likes, 30 views, 0 reposts, 0 replies. Nine seco
 - [XiamiToZero's two-video trial, December 15, 2026 at 15:13:09 Beijing time](https://x.com/i/status/2132735700542046477)
 - [Same-thread catalog/upstream sources, December 15, 2026 at 15:13:10 Beijing time](https://x.com/i/status/2132735704786698580)
 - [Nine-second/three-shot and 252-second processing tests with integration corrections, December 17, 2026 at 11:49:51 Beijing time](https://x.com/i/status/2133409311413936265)
+- [New observations on shot automation, NOTICE and CAUTION boundaries, December 22, 2026 at 09:47:00 Beijing time](https://x.com/i/status/2135190334405595427)
 
 [中文](../gpt-code-video-skills-reference-video-reconstruction.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

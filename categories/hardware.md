@@ -2,15 +2,20 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [收据格式被网卡固件固定：morgan计划用Claude与ESP32探板](../cases/morgan-claude-esp32-receipt-network-card-probing.md) — morgan称信用社装的网卡固件固定收据格式并关闭普通改写方式，打算用Claude与现有ESP32探板；后说仍要买硬件，未报告格式已改。 **[其他 AI 逆向 · 进行中]**
+- [老电视去臃肿与新UI设想：kwuchu后续承认放弃](../cases/kwuchu-ai-old-tv-debloat-ui-abandoned.md) — Iheanyi Ekechukwu先说用AI研究慢电视、可能重做UI，后续明确放弃，改用Chromecast并卸载Roku插件；没有新UI或固件成功证据。 **[其他 AI 逆向 · 分析测试]**
+- [NVDRIVER的计算与显示落差：MarsDoge转述AI辅助Rust驱动测试](../cases/nvdriver-rust-ai-nvidia-compute-display-limits-report.md) — MarsDoge转述Phoronix测试：AI辅助Rust内核驱动在RTX4080多项计算接近官方，但显示黑屏；RTX5080还遇固件错误。闭源用户库与GSP仍在，不是完整栈重建。 **[其他 AI 逆向 · 待验证]**
+- [第三方AP接UniFi：unifi-openwrt试用与AI修补的边界](../cases/unifi-openwrt-third-party-ap-ai-interoperability-trial.md) — bi119aTe5hXk2称试用unifi-openwrt可管理第三方AP，列ROM、漫游、profile与PPSK问题并说AI能帮处理；未给补丁或逐项修复测试。 **[其他 AI 逆向 · 进行中]**
+- [ESP32重做智能家居中控功能：Claude Code固件的20美元转述](../cases/esp32-claude-smart-home-panel-replacement-report.md) — Koxi爱摸鱼转述用20美元ESP32与3D打印壳替代150美元中控屏，Claude Code写固件，能看天气和控灯；未给商业目标型号、协议或成本明细。 **[其他 AI 逆向 · 待验证]**
 - [用Claude与ESP32-S3读改音箱固件：去掉自动休眠的作者自述](../cases/claude-esp32s3-soundbar-firmware-sleep-removal-report.md) — 一位自称56岁空军项目经理的作者报告找到音箱JTAG与ARM处理器，让Claude编写ESP32-S3串行桥，提取并改固件移除休眠；未给型号、代码或回读验证。 **[其他 AI 逆向 · 待验证]**
-- [GPT-6.2 Cyber无源码固件修补：路由器真机与自建仿真器的内部实验转述](../cases/gpt62-cyber-sourceless-firmware-patching-internal-report.md) — 多帖转述OpenAI内部以GPT-6.2 Cyber分析编译固件、修补路由器并在设备上复测，无硬件时自建仿真器；具体型号、补丁与日志未取得，比例均为转述评测。 **[其他 AI 逆向 · 待验证]**
+- [GPT-6.2 Cyber无源码固件修补：路由器真机与自建仿真器的内部实验转述](../cases/gpt62-cyber-sourceless-firmware-patching-internal-report.md) — 多帖转述Cyber无源码固件修补、自建仿真器与路由器／手机／网络设备实验；新帖增加匿名设备六缺陷报告，API报价却相互冲突。未得厂商原文、型号、补丁或日志，不能将评测当修补成功率。 **[其他 AI 逆向 · 待验证]**
 - [2018大众Arteon接Claude Code：21模块读取、汽车当游戏控制器与写入自述](../cases/vw-arteon2018-claude-obd-module-game-report.md) — 作者称用60美元线缆接Claude Code，三晚读取21个大众模块、用车作游戏控制器并在失败后写入；未证明默认关闭启停的最初目标达成。 **[其他 AI 逆向 · 待验证]**
 - [ZOTAC SPECTRA Link接Linux：Gemini／Antigravity研究FireStorm，ARGB同步仍有真机边界](../cases/zotac-spectra-link-gemini-antigravity-linux.md) — 作者称Gemini与Antigravity写Linux SPECTRA Link工具；固定文档报告5090 SOLID OC测试，休眠恢复未测，OpenRGB补丁仅dry-run。 **[其他 AI 逆向 · 进行中]**
 - [2011现代雅尊老车机：Claude辅助WinCE主屏、联网与离线地图的转述](../cases/claude-fifteen-year-car-infotainment-home-screen-report.md) — 介绍者称its-Madi保留现代雅尊原车机，以Claude研究WinCE、接Wi-Fi并重映射地图键；72帧车模与129MB利比亚地图均为转述，未核原作者或真机。 **[其他 AI 逆向 · 待验证]**
 - [Looi机器人接Jolla手机：NemoChonk研究APK与本地Agent身体的自述](../cases/looi-nemochonk-jolla-local-agent-body.md) — 作者称因Looi未兑现开放API，让NemoChonk研究APK并接SailfishOS本地控制栈，报告真机与停机保护测试，BlueZ扫描仍需人纠正。 **[其他 AI 逆向 · 进行中]**
 - [Metalio E-Ink4 Plus改播放器：Claude辅助CrossPoint固件与真机限制自述](../cases/metalio-eink4-crosspoint-claude-ipod-player-firmware.md) — 作者称用Claude改CrossPoint阅读器固件，保留阅读并加入蓝牙/USB音频与iPod式界面；6.5MB分区仅余13KB、96kHz解码占单核约80%均为自测。 **[其他 AI 逆向 · 相关项目]**
 - [skyphone：Rust封装scrcpy、WebRTC与MCP的手机Agent工作台介绍](../cases/skyphone-rust-scrcpy-webrtc-mcp-device-workbench.md) — 介绍称skyphone以单二进制连接手机画面与MCP点按，作者自测约2%CPU、17—24fps；Live语音需ChatGPT订阅，普通MCP免该订阅，未签名且未独立测试。 **[其他 AI 逆向 · 相关项目]**
-- [OPPO Pad Mini跑macOS 27.3：UniXNU移植转述与AI操作护栏](../cases/oppo-pad-mini-unixnu-macos273-ai-guardrails.md) — 介绍者称UniXNU让OPPO Pad Mini裸机运行macOS 27.3，并讨论AGENTS.md约束AI；另帖仅称实测12+512国行，USB OTG及深度休眠缺失，未核AI逆向贡献。 **[未确认使用 REA · 相关项目]**
+- [OPPO Pad Mini跑macOS 27.3：UniXNU移植转述与AI操作护栏](../cases/oppo-pad-mini-unixnu-macos273-ai-guardrails.md) — UniXNU让OPPO Pad Mini运行macOS的转述；新帖称v0.5.1修AirDrop并以Agent护栏辅助构建16.4GiB镜像，但旧USB OTG／深眠限制未被解决证据推翻，AI逆向贡献未核。 **[未确认使用 REA · 相关项目]**
 - [Tegra 4i旧手机升Oreo：Caitlyn称Gemini Neon与Carbon辅助无文档研究](../cases/tegra4i-kitkat-oreo-gemini-port.md) — Caitlyn Momochi称正在把运行KitKat的Tegra 4i手机移植到Android Oreo，归功Gemini Neon与Carbon的逆向帮助；未给启动或硬件测试。 **[其他 AI 逆向 · 进行中]**
 - [NoModem：ESP32-S3软件LTE与Agent审批说明，SoftSIM不是无授权入网](../cases/nomodem-esp32s3-lte-agent-safety-project.md) — 高山仰止介绍NoModem与AI固件安全指令；补读文档说明复用esp-sdr、srsRAN和SoftSIM，4G仅实验室报告，5G尚未发射，不证明AI完成逆向。 **[未确认使用 REA · 相关项目]**
 - [自有Oura 3与4交给REA：mystcbtch准备研究戒指的idea](../cases/oura3-4-owned-rings-rea-research-idea.md) — mystcbtch称拥有Oura 3和4，对逆向研究表示期待并标REA；尚未给协议、数据读取或设备互通结果。 **[REA · 待验证]**
