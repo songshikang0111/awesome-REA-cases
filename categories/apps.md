@@ -2,6 +2,14 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Astra逆向剪辑演示：Piyush Bodaa附视频称效果好，未给参考对照](../cases/piyush-astra-edit-reconstruction-demo.md) — Piyush Bodaa称GPT 6.3 Astra擅长逆向剪辑并附视频；未给参考片、提示、工程或质量测试，仅保留作者归因。 **[其他 AI 逆向 · 待验证]**
+- [没灵感就让Neon拆参考片：李云龙的打斗视频提示词idea](../cases/neon-reference-fight-video-prompt-idea.md) — 李云龙建议由Neon分析参考视频反推提示，接图片与视频模型重做，并明确打斗skill尚未试；没有实际复刻结果。 **[其他 AI 逆向 · 待验证]**
+- [Gander 9B重建Skydive控制：qWait称61步LoRA跑通，100%只限门控](../cases/gander9b-skydive-tool-protocol-lora-control-gating.md) — qWait称研究Skydive工具协议、用AgentNet轨迹微调Gander Thinker，单A100跑61步LoRA，teacher-forced控制决策32%到100%；自回归点击与语音双工未测。 **[其他 AI 逆向 · 进行中]**
+- [十二仓库本地逆向实验室：MAIL要求Codex分层取证并区分事实与猜测](../cases/codex-twelve-repo-layered-reverse-lab-idea.md) — MAIL提出Codex、REA、GhidraMCP与Context Mode起步，再按需加Frida、网络和GUI工具的十二仓库方案；有授权与证据约束，没有已完成目标。 **[REA · 待验证]**
+- [Payton的12工具视频流程：MINMIN转述REA Video拆参考片再接代码剪辑](../cases/payton-twelve-tools-rea-video-editing-workflow.md) — MINMIN介绍Payton Bilodeau的视频工作流，以REA Video分析参考片切点、节奏、字幕与声音，再串联代码动画、转录和Blender；未核输出效果。 **[其他 AI 逆向 · 待验证]**
+- [短剧带货先拆表演：每日前行30公里的rea-video中文报告idea](../cases/rea-video-short-drama-performance-sales-report-idea.md) — 作者给出rea-video提示，要求结合原声逐镜分析眼神、动作、情绪、机位与转化逻辑，产出中文图文报告；没有实际样片或重做结果。 **[其他 AI 逆向 · 待验证]**
+- [iosmux：Linux模拟、远程Mac与真机验收合一的Rust／MCP相关工作台](../cases/iosmux-rust-mcp-ios-validation-workbench.md) — Nathan AI Lab介绍iosmux把x86sim、远程xcodebuild、真机控制和IPA检查接到15／49工具MCP；兼容验收相关，不等于AI逆向了iOS。 **[未确认使用 REA · 相关项目]**
+- [log-craft：Mandeep把rea-video逐镜拆片接到档案影像与代码制作](../cases/log-craft-rea-video-archive-film-workflow.md) — Mandeep Singh介绍log-craft，称以rea-video拆参考剪辑，另接档案素材、节拍剪辑、配音和复古处理；未核源码或观看演示。 **[其他 AI 逆向 · 进行中]**
 - [视频展示自己的Agent技术栈：Bryän称使用Twitter找到的视频逆向skill](../cases/bryanonchain-video-agent-stack-reverse-skill-demo.md) — Bryän自述用视频逆向skill制作自己的video-agent技术栈展示，并附视频；未公开skill名、参考视频或逐镜对照。 **[其他 AI 逆向 · 待验证]**
 - [Facet v0.2.6的iOS设置修改：介绍者归因AI逆向，开发方法未确认](../cases/facet-ios026-ai-reversing-commentary.md) — 中文帖介绍Facet修改AirDrop、Apple Watch配对与界面设置，并感叹AI加快逆向；没有开发者AI归因、源码或逐版本功能测试。 **[其他 AI 逆向 · 待验证]**
 - [AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目](../cases/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。 **[未确认使用 REA · 相关项目]**
@@ -1062,7 +1070,7 @@
 - [Claude Code到DSH插件：酸性氢氧化钠称用DeepSeek Flash与REA重写](../cases/misaka-claude-code-dsh-plugin-deepseek-rea.md) — 作者以DeepSeek Flash＋REA重写Claude Code为DSH插件，后说明提供部分提示词重写版、内部所谓字节一致版不公开；对GPT有利的行为接近说法无日志验证。 **[REA · 待验证]**
 - [knife：Dopax转述面向Agent的Rust多格式静态分析工具箱](../cases/knife-rust-static-analysis-mcp-secondary-report.md) — 盘点介绍CLI／TUI／MCP二进制研究；补读公开README确认静态分析与Agent接口的项目说明，但Wasm无lifter、间接调用不在直接图内，未运行验证。 **[未确认使用 REA · 相关项目]**
 - [RDX：Dopax转述Rust原生APK／DEX反编译桌面工具与MCP](../cases/rdx-rust-apk-dex-mcp-secondary-report.md) — 盘点称RDX以Rust重建Java并提供MCP；公开README标alpha，不支持方法保留标注DEX反汇编，并披露JADX算法改编，不等于完整源码恢复。 **[未确认使用 REA · 相关项目]**
-- [Meridian Family：把Android本地模型与Termux、APK反编译放进一套工具](../cases/meridian-family-termux-offline-ai-apk-tools.md) — Alen Požun称五应用合一，默认离线本地模型、Termux／ADB、应用构建签名和APK反编译；所有功能可用与无外传仅为自述，未审代码。 **[未确认使用 REA · 相关项目]**
+- [Meridian Family：Android本地AI工作台补充APK研究、证据调试与回滚说明](../cases/meridian-family-termux-offline-ai-apk-tools.md) — Alen Požun在五应用本地AI工作台旧介绍上补充Android Lab、Fixer和APK／JAR／DEX检查，强调审批、逐阶段证据与回滚；未验证具体App逆向或安全承诺。 **[未确认使用 REA · 相关项目]**
 - [ClipShare：vartekx用Opus做Mac／Windows／iPhone局域网剪贴板替代品](../cases/clipshare-vartekx-opus-cross-platform-lan-clipboard.md) — 作者称Opus制作跨平台剪贴板并修复发现与重复实例配对问题，报告40项端到端测试和40MB往返；作者串描述普通系统接口，不证明逆向Apple私有协议。 **[其他 AI 逆向 · 进行中]**
 - [Joying.eth的17仓库逆向工作室：REA路由反编译、调试与流量工具](../cases/joying-rea-seventeen-repo-reverse-engineering-studio.md) — 作者称一份配置把REA等17仓库接到同会话与MCP，按原生、APK、.NET和流量分工；未给全配置或具名目标测试，不验证通用覆盖。 **[REA · 相关项目]**
 - [未具名ST软件：Novo Line称过去一周用Claude处理复制保护](../cases/novo-line-claude-unspecified-st-copy-protection-report.md) — Novo Line称在过去一周处理某些ST软件复制保护时Claude未拒绝；无软件名、过程或产物，不能当作可复现移除保护或模型政策结论。 **[其他 AI 逆向 · 待验证]**

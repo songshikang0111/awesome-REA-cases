@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4203 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4219 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（767）
-- [硬件与设备互通](categories/hardware.md)（1060）
-- [应用与客户端](categories/apps.md)（1661）
-- [算法与功能重建](categories/algorithms.md)（715）
+- [游戏与游戏保存](categories/games.md)（769）
+- [硬件与设备互通](categories/hardware.md)（1064）
+- [应用与客户端](categories/apps.md)（1669）
+- [算法与功能重建](categories/algorithms.md)（717）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,8 @@
 
 ### 游戏与游戏保存
 
+- [Xbox可执行文件接Windows：CodeTyper提出REA与Agent研究GPU兼容的idea](cases/xbox-windows-exe-rea-gpu-compatibility-idea.md) — CodeTyper在回复中设想研究Xbox程序、反编译资产并解决GPU兼容，称需有RT能力的PC；未给游戏、实现或性能测试。 **[REA · 待验证]**
+- [PS5 Mod Env：Pias介绍Agent调试入口，后续文档仍只报告一台13.60主机](cases/ps5-mod-env-mcp-debugger-offline-modding.md) — Pias介绍PS5 Mod Env的47工具MCP、内存与函数调试；窗口后固定README补充硬件测试与已修限制，但只一台13.60主机，未独立复现。 **[其他 AI 逆向 · 进行中]**
 - [Power Stone 2：Yan称Neon／Opus辅助字节匹配反编译，原盘部分不能算全C恢复](cases/power-stone2-yandre-ai-byte-matching-decompilation.md) — Yan将Dreamcast美版Power Stone 2反编译归功Neon编排与Opus／Neon子Agent；固定README报告整文件匹配，但96.71%函数字节由C编译，其余函数与数据仍取原盘。 **[其他 AI 逆向 · 待验证]**
 - [Outcome Memories衍生演示争议：评论者称从反编译起步再用Claude写脚本](cases/outcome-memories-trish-claude-decompile-allegation.md) — Outcome Recode指责trish dev基于反编译材料制作Outcome Memories式游戏并使用Claude；原作者只展示角色、外观与技能设计，没有AI方法或源码可核。 **[其他 AI 逆向 · 待验证]**
 - [Persona 5接PS Vita：Danny Toomey转述部分元素用AI辅助反编译](cases/persona5-vita-ai-assisted-decompile-secondary-report.md) — Danny Toomey在Persona 5移到PS Vita的讨论中称开发者用AI辅助反编译部分元素；未取得实施者原话、项目代码或运行记录。 **[其他 AI 逆向 · 待验证]**
@@ -796,6 +798,10 @@
 
 ### 硬件与设备互通
 
+- [Tegra 4i旧手机升Oreo：Caitlyn称Gemini Neon与Carbon辅助无文档研究](cases/tegra4i-kitkat-oreo-gemini-port.md) — Caitlyn Momochi称正在把运行KitKat的Tegra 4i手机移植到Android Oreo，归功Gemini Neon与Carbon的逆向帮助；未给启动或硬件测试。 **[其他 AI 逆向 · 进行中]**
+- [NoModem：ESP32-S3软件LTE与Agent审批说明，SoftSIM不是无授权入网](cases/nomodem-esp32s3-lte-agent-safety-project.md) — 高山仰止介绍NoModem与AI固件安全指令；补读文档说明复用esp-sdr、srsRAN和SoftSIM，4G仅实验室报告，5G尚未发射，不证明AI完成逆向。 **[未确认使用 REA · 相关项目]**
+- [自有Oura 3与4交给REA：mystcbtch准备研究戒指的idea](cases/oura3-4-owned-rings-rea-research-idea.md) — mystcbtch称拥有Oura 3和4，对逆向研究表示期待并标REA；尚未给协议、数据读取或设备互通结果。 **[REA · 待验证]**
+- [Codex研究自有路由器没遇拒：KX99Ex的一条有限自述](cases/codex-owned-router-no-refusal-report.md) — KX99Ex回复称用Codex逆向自己的路由器没有被拦；没有型号、研究问题、分析结果或设备改动证据。 **[其他 AI 逆向 · 待验证]**
 - [Attack Shark MegaB2：Flyerbek称用Claude Code补上迟迟未更新的软件](cases/attack-shark-megab2-flyerbek-claude-app.md) — Flyerbek称MegaB2鼠标两个月多没有厂商固件或应用更新，于是用Claude Code制作自己的替代；具体协议、固件与可用功能尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Zenfone 8停更后升级：hanomag将新机会归因AI逆向工具](cases/hanomag-zenfone8-ai-update-report.md) — hanomag称AI逆向工具普及后终于能更新Zenfone 8，背景为2023年停更与ASUS封闭ROM解锁；帖子未说明实际模型、ROM或完成步骤。 **[其他 AI 逆向 · 待验证]**
 - [给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea](cases/ipad-nixos-ai-system-replacement-idea.md) — 作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。 **[未确认使用 REA · 待验证]**
@@ -931,7 +937,7 @@
 - [Google WiFi紫灯循环：Claude判路不通后，人工找到写保护螺丝与缺失工具](cases/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys转述六台Gale装OpenWrt，一台成功、五台紫灯循环；SuzyQ跟踪与主板检查指向写保护螺丝和固件缺flashrom，保留Claude受阻而非AI独立修复。 **[其他 AI 逆向 · 待验证]**
 - [车机装Android Auto：Claude Code研究固件与调试设置的未具名转述](cases/claude-car-firmware-android-auto-secondary-report.md) — 候选称看到用户用Claude Code研究车机固件、打开USB调试和开发者选项后直接安装Android Auto；车型、固件与实际验证缺失。 **[其他 AI 逆向 · 待验证]**
 - [HybridLink替代调试器固件：转述Claude从USB流量重建，项目仍提醒刷写风险](cases/stm32world-hybridlink-claude-usb-stlink-firmware.md) — Embedded Systems转述STM32World用Claude Code从USB抓包做出ST-Link兼容初版；固定README列多模式与真机测试，但仍标进行中、不随量产探针出货，四小时不是成熟固件总工时。 **[其他 AI 逆向 · 进行中]**
-- [40元大金空气传感器接双家庭平台：Tinn报告AI辅助刷固件](cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称二手大金空气传感器经AI按说明刷新固件后接入米家和Apple Home，报告温湿度、CO2、PM2.5和挥发物，甲醛能力不确定。 **[其他 AI 逆向 · 待验证]**
+- [大金空气传感器互通：Tinn报告双平台接入，另一用户Codex网关模拟卡在验证](cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称AI按说明刷二手大金传感器接米家与Apple Home；鸽子TechLife另称用Codex为BRY88BBA15G模拟网关，配网成功却卡证书验证，尚未接HA。 **[其他 AI 逆向 · 待验证]**
 - [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**
 - [Muse Charm安装Claude Code：Jackson Schwaick的设备逆向尝试](cases/muse-charm-claude-code-device-reversing.md) — Jackson称正在逆向Muse Charm以安装Claude Code；未给固件、调试步骤或安装结果，不能推断Claude参与逆向过程。 **[未确认使用 REA · 进行中]**
 - [Nate直播键盘固件hacking：计划用Codex mini动手研究](cases/nate-codex-mini-keyboard-firmware-live.md) — Nate的直播安排列Codex mini键盘固件hacking；未给型号、修改功能或成功刷写记录，不把同场Kimi算力配置归为逆向成果。 **[其他 AI 逆向 · 进行中]**
@@ -1859,6 +1865,14 @@
 
 ### 应用与客户端
 
+- [Astra逆向剪辑演示：Piyush Bodaa附视频称效果好，未给参考对照](cases/piyush-astra-edit-reconstruction-demo.md) — Piyush Bodaa称GPT 6.3 Astra擅长逆向剪辑并附视频；未给参考片、提示、工程或质量测试，仅保留作者归因。 **[其他 AI 逆向 · 待验证]**
+- [没灵感就让Neon拆参考片：李云龙的打斗视频提示词idea](cases/neon-reference-fight-video-prompt-idea.md) — 李云龙建议由Neon分析参考视频反推提示，接图片与视频模型重做，并明确打斗skill尚未试；没有实际复刻结果。 **[其他 AI 逆向 · 待验证]**
+- [Gander 9B重建Skydive控制：qWait称61步LoRA跑通，100%只限门控](cases/gander9b-skydive-tool-protocol-lora-control-gating.md) — qWait称研究Skydive工具协议、用AgentNet轨迹微调Gander Thinker，单A100跑61步LoRA，teacher-forced控制决策32%到100%；自回归点击与语音双工未测。 **[其他 AI 逆向 · 进行中]**
+- [十二仓库本地逆向实验室：MAIL要求Codex分层取证并区分事实与猜测](cases/codex-twelve-repo-layered-reverse-lab-idea.md) — MAIL提出Codex、REA、GhidraMCP与Context Mode起步，再按需加Frida、网络和GUI工具的十二仓库方案；有授权与证据约束，没有已完成目标。 **[REA · 待验证]**
+- [Payton的12工具视频流程：MINMIN转述REA Video拆参考片再接代码剪辑](cases/payton-twelve-tools-rea-video-editing-workflow.md) — MINMIN介绍Payton Bilodeau的视频工作流，以REA Video分析参考片切点、节奏、字幕与声音，再串联代码动画、转录和Blender；未核输出效果。 **[其他 AI 逆向 · 待验证]**
+- [短剧带货先拆表演：每日前行30公里的rea-video中文报告idea](cases/rea-video-short-drama-performance-sales-report-idea.md) — 作者给出rea-video提示，要求结合原声逐镜分析眼神、动作、情绪、机位与转化逻辑，产出中文图文报告；没有实际样片或重做结果。 **[其他 AI 逆向 · 待验证]**
+- [iosmux：Linux模拟、远程Mac与真机验收合一的Rust／MCP相关工作台](cases/iosmux-rust-mcp-ios-validation-workbench.md) — Nathan AI Lab介绍iosmux把x86sim、远程xcodebuild、真机控制和IPA检查接到15／49工具MCP；兼容验收相关，不等于AI逆向了iOS。 **[未确认使用 REA · 相关项目]**
+- [log-craft：Mandeep把rea-video逐镜拆片接到档案影像与代码制作](cases/log-craft-rea-video-archive-film-workflow.md) — Mandeep Singh介绍log-craft，称以rea-video拆参考剪辑，另接档案素材、节拍剪辑、配音和复古处理；未核源码或观看演示。 **[其他 AI 逆向 · 进行中]**
 - [视频展示自己的Agent技术栈：Bryän称使用Twitter找到的视频逆向skill](cases/bryanonchain-video-agent-stack-reverse-skill-demo.md) — Bryän自述用视频逆向skill制作自己的video-agent技术栈展示，并附视频；未公开skill名、参考视频或逐镜对照。 **[其他 AI 逆向 · 待验证]**
 - [Facet v0.2.6的iOS设置修改：介绍者归因AI逆向，开发方法未确认](cases/facet-ios026-ai-reversing-commentary.md) — 中文帖介绍Facet修改AirDrop、Apple Watch配对与界面设置，并感叹AI加快逆向；没有开发者AI归因、源码或逐版本功能测试。 **[其他 AI 逆向 · 待验证]**
 - [AEGIS：Victor Pazmiño介绍防AI逆向的应用与API保护项目](cases/victor-aegis-ai-reverse-engineering-defense.md) — Victor Pazmiño称AEGIS以持续验证和后量子密码保护应用、API及服务器，防御AI逆向；具体实现、威胁模型与效果没有验证材料。 **[未确认使用 REA · 相关项目]**
@@ -2919,7 +2933,7 @@
 - [Claude Code到DSH插件：酸性氢氧化钠称用DeepSeek Flash与REA重写](cases/misaka-claude-code-dsh-plugin-deepseek-rea.md) — 作者以DeepSeek Flash＋REA重写Claude Code为DSH插件，后说明提供部分提示词重写版、内部所谓字节一致版不公开；对GPT有利的行为接近说法无日志验证。 **[REA · 待验证]**
 - [knife：Dopax转述面向Agent的Rust多格式静态分析工具箱](cases/knife-rust-static-analysis-mcp-secondary-report.md) — 盘点介绍CLI／TUI／MCP二进制研究；补读公开README确认静态分析与Agent接口的项目说明，但Wasm无lifter、间接调用不在直接图内，未运行验证。 **[未确认使用 REA · 相关项目]**
 - [RDX：Dopax转述Rust原生APK／DEX反编译桌面工具与MCP](cases/rdx-rust-apk-dex-mcp-secondary-report.md) — 盘点称RDX以Rust重建Java并提供MCP；公开README标alpha，不支持方法保留标注DEX反汇编，并披露JADX算法改编，不等于完整源码恢复。 **[未确认使用 REA · 相关项目]**
-- [Meridian Family：把Android本地模型与Termux、APK反编译放进一套工具](cases/meridian-family-termux-offline-ai-apk-tools.md) — Alen Požun称五应用合一，默认离线本地模型、Termux／ADB、应用构建签名和APK反编译；所有功能可用与无外传仅为自述，未审代码。 **[未确认使用 REA · 相关项目]**
+- [Meridian Family：Android本地AI工作台补充APK研究、证据调试与回滚说明](cases/meridian-family-termux-offline-ai-apk-tools.md) — Alen Požun在五应用本地AI工作台旧介绍上补充Android Lab、Fixer和APK／JAR／DEX检查，强调审批、逐阶段证据与回滚；未验证具体App逆向或安全承诺。 **[未确认使用 REA · 相关项目]**
 - [ClipShare：vartekx用Opus做Mac／Windows／iPhone局域网剪贴板替代品](cases/clipshare-vartekx-opus-cross-platform-lan-clipboard.md) — 作者称Opus制作跨平台剪贴板并修复发现与重复实例配对问题，报告40项端到端测试和40MB往返；作者串描述普通系统接口，不证明逆向Apple私有协议。 **[其他 AI 逆向 · 进行中]**
 - [Joying.eth的17仓库逆向工作室：REA路由反编译、调试与流量工具](cases/joying-rea-seventeen-repo-reverse-engineering-studio.md) — 作者称一份配置把REA等17仓库接到同会话与MCP，按原生、APK、.NET和流量分工；未给全配置或具名目标测试，不验证通用覆盖。 **[REA · 相关项目]**
 - [未具名ST软件：Novo Line称过去一周用Claude处理复制保护](cases/novo-line-claude-unspecified-st-copy-protection-report.md) — Novo Line称在过去一周处理某些ST软件复制保护时Claude未拒绝；无软件名、过程或产物，不能当作可复现移除保护或模型政策结论。 **[其他 AI 逆向 · 待验证]**
@@ -3523,6 +3537,8 @@
 
 ### 算法与功能重建
 
+- [三次弹跳声音预测第四次：Eli的本地MCP物理反推实验](cases/eli-local-audio-bounce-mcp-physics-lab.md) — Eli称以48kHz音频反推弹跳高度、恢复系数和第四次时刻，误差1.5毫秒，并披露静音硬编码误报已修；15求解器与MCP节省仅为作者报告。 **[其他 AI 逆向 · 分析测试]**
+- [反推黑客松AI评委：AstralEX称预测赢家80%，样本与评测未公开](cases/crypto-hackathon-ai-judge-winner-prediction-report.md) — AstralEX称正在研究加密行业黑客松的AI评委，已能以80%准确率猜赢家；没有赛事、样本、划分或预测时间，不能判断泛化。 **[未确认使用 REA · 进行中]**
 - [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban介绍RDI的PHP2Shell两版二进制实验；新转述补19种设置和模型条件差异，Astra全成功与其他模型低成功率仍是报道数字，未核原实验表。 **[其他 AI 逆向 · 待验证]**
 - [X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因](cases/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — 作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。 **[其他 AI 逆向 · 待验证]**
 - [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**

@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [三次弹跳声音预测第四次：Eli的本地MCP物理反推实验](../cases/eli-local-audio-bounce-mcp-physics-lab.md) — Eli称以48kHz音频反推弹跳高度、恢复系数和第四次时刻，误差1.5毫秒，并披露静音硬编码误报已修；15求解器与MCP节省仅为作者报告。 **[其他 AI 逆向 · 分析测试]**
+- [反推黑客松AI评委：AstralEX称预测赢家80%，样本与评测未公开](../cases/crypto-hackathon-ai-judge-winner-prediction-report.md) — AstralEX称正在研究加密行业黑客松的AI评委，已能以80%准确率猜赢家；没有赛事、样本、划分或预测时间，不能判断泛化。 **[未确认使用 REA · 进行中]**
 - [PHP2Shell补丁窗口研究：Laban转述RDI给Agent两版去符号二进制的实验](../cases/php2shell-rdi-binary-patch-agent-study-report.md) — Laban介绍RDI的PHP2Shell两版二进制实验；新转述补19种设置和模型条件差异，Astra全成功与其他模型低成功率仍是报道数字，未核原实验表。 **[其他 AI 逆向 · 待验证]**
 - [X推荐权重与Agent试验：Emerald Apple对QuoteWeight和流量农场的归因](../cases/x-quoteweight-agent-ab-recommendation-analysis-claim.md) — 作者称Agent通过A/B试验和开源推荐参数研究X流量，并指约12月15日QuoteWeight由5变7；没有固定提交、实验数据或具名机器人证据。 **[其他 AI 逆向 · 待验证]**
 - [从Levent的巨型Lean代码观察Claude习惯：Gravipy的反向分析idea](../cases/claude-levent-lean-code-reasoning-habits-idea.md) — Gravipy提出研究Levent让Claude生成的所谓RH证明代码，以推测模型推理习惯；1740万行与证明性质均为帖中说法，没有实际分析或模型内部推理证据。 **[未确认使用 REA · 待验证]**

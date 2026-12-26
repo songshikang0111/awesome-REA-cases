@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Tegra 4i旧手机升Oreo：Caitlyn称Gemini Neon与Carbon辅助无文档研究](../cases/tegra4i-kitkat-oreo-gemini-port.md) — Caitlyn Momochi称正在把运行KitKat的Tegra 4i手机移植到Android Oreo，归功Gemini Neon与Carbon的逆向帮助；未给启动或硬件测试。 **[其他 AI 逆向 · 进行中]**
+- [NoModem：ESP32-S3软件LTE与Agent审批说明，SoftSIM不是无授权入网](../cases/nomodem-esp32s3-lte-agent-safety-project.md) — 高山仰止介绍NoModem与AI固件安全指令；补读文档说明复用esp-sdr、srsRAN和SoftSIM，4G仅实验室报告，5G尚未发射，不证明AI完成逆向。 **[未确认使用 REA · 相关项目]**
+- [自有Oura 3与4交给REA：mystcbtch准备研究戒指的idea](../cases/oura3-4-owned-rings-rea-research-idea.md) — mystcbtch称拥有Oura 3和4，对逆向研究表示期待并标REA；尚未给协议、数据读取或设备互通结果。 **[REA · 待验证]**
+- [Codex研究自有路由器没遇拒：KX99Ex的一条有限自述](../cases/codex-owned-router-no-refusal-report.md) — KX99Ex回复称用Codex逆向自己的路由器没有被拦；没有型号、研究问题、分析结果或设备改动证据。 **[其他 AI 逆向 · 待验证]**
 - [Attack Shark MegaB2：Flyerbek称用Claude Code补上迟迟未更新的软件](../cases/attack-shark-megab2-flyerbek-claude-app.md) — Flyerbek称MegaB2鼠标两个月多没有厂商固件或应用更新，于是用Claude Code制作自己的替代；具体协议、固件与可用功能尚未核实。 **[其他 AI 逆向 · 待验证]**
 - [Zenfone 8停更后升级：hanomag将新机会归因AI逆向工具](../cases/hanomag-zenfone8-ai-update-report.md) — hanomag称AI逆向工具普及后终于能更新Zenfone 8，背景为2023年停更与ASUS封闭ROM解锁；帖子未说明实际模型、ROM或完成步骤。 **[其他 AI 逆向 · 待验证]**
 - [给iPad换NixOS：★笨蛋夜星★提出AI时代的系统替换idea](../cases/ipad-nixos-ai-system-replacement-idea.md) — 作者认为AI让逆向与换系统更容易，想知道iPad运行NixOS的体验；没有设备型号、启动研究、驱动或实际安装。 **[未确认使用 REA · 待验证]**
@@ -137,7 +141,7 @@
 - [Google WiFi紫灯循环：Claude判路不通后，人工找到写保护螺丝与缺失工具](../cases/google-wifi-gale-claude-write-protect-openwrt-report.md) — Embedsys转述六台Gale装OpenWrt，一台成功、五台紫灯循环；SuzyQ跟踪与主板检查指向写保护螺丝和固件缺flashrom，保留Claude受阻而非AI独立修复。 **[其他 AI 逆向 · 待验证]**
 - [车机装Android Auto：Claude Code研究固件与调试设置的未具名转述](../cases/claude-car-firmware-android-auto-secondary-report.md) — 候选称看到用户用Claude Code研究车机固件、打开USB调试和开发者选项后直接安装Android Auto；车型、固件与实际验证缺失。 **[其他 AI 逆向 · 待验证]**
 - [HybridLink替代调试器固件：转述Claude从USB流量重建，项目仍提醒刷写风险](../cases/stm32world-hybridlink-claude-usb-stlink-firmware.md) — Embedded Systems转述STM32World用Claude Code从USB抓包做出ST-Link兼容初版；固定README列多模式与真机测试，但仍标进行中、不随量产探针出货，四小时不是成熟固件总工时。 **[其他 AI 逆向 · 进行中]**
-- [40元大金空气传感器接双家庭平台：Tinn报告AI辅助刷固件](../cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称二手大金空气传感器经AI按说明刷新固件后接入米家和Apple Home，报告温湿度、CO2、PM2.5和挥发物，甲醛能力不确定。 **[其他 AI 逆向 · 待验证]**
+- [大金空气传感器互通：Tinn报告双平台接入，另一用户Codex网关模拟卡在验证](../cases/daikin-air-sensor-ai-firmware-mijia-apple-home-report.md) — Tinn称AI按说明刷二手大金传感器接米家与Apple Home；鸽子TechLife另称用Codex为BRY88BBA15G模拟网关，配网成功却卡证书验证，尚未接HA。 **[其他 AI 逆向 · 待验证]**
 - [门禁pad替换虹软SDK：Brick报告REA与Deepseek辅助重建人脸工具包](../cases/brick-rea-deepseek-smartjavaai-access-pad-sdk.md) — Brick称借鉴SmartJavaAI、用开源模型权重重建SDK并集成门禁pad，工具为Pi Agent、Deepseek、REA和Openspec；性能相近未给量化对照。 **[REA · 待验证]**
 - [Muse Charm安装Claude Code：Jackson Schwaick的设备逆向尝试](../cases/muse-charm-claude-code-device-reversing.md) — Jackson称正在逆向Muse Charm以安装Claude Code；未给固件、调试步骤或安装结果，不能推断Claude参与逆向过程。 **[未确认使用 REA · 进行中]**
 - [Nate直播键盘固件hacking：计划用Codex mini动手研究](../cases/nate-codex-mini-keyboard-firmware-live.md) — Nate的直播安排列Codex mini键盘固件hacking；未给型号、修改功能或成功刷写记录，不把同场Kimi算力配置归为逆向成果。 **[其他 AI 逆向 · 进行中]**
