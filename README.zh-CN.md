@@ -8,9 +8,9 @@
 
 精选 **AI 辅助逆向的项目、实验与具体想法**：让设备互通，保留旧行为重建应用，保存游戏，也记录失败尝试与作者对旧结论的更正。
 
-# 4260 个案例与项目
+# 4271 个案例与项目
 
-**最近有明确日期的案例来源更新：**2026 年 12 月 25 日 05:03（补充 Reverse API Engineer 文档）· **最近维护／数量统计截至：**2026 年 12 月 27 日 00:19 · 北京时间（UTC+8）；较晚项目文档不推进连续证据截止。
+**最近有明确日期的案例来源更新：**2026 年 12 月 26 日 18:42（补充 Supra 文档）· **最近维护／数量统计截至：**2026 年 12 月 27 日 04:01 · 北京时间（UTC+8）；较晚项目文档不推进连续证据截止。
 
 **每天更新 6 次** · [完整目录](INDEX.md) · [按分类浏览](#分类浏览)
 
@@ -22,7 +22,7 @@
 
 ## 近期精选
 
-**10 个值得读的案例**：重建编译器，让 N64 联网，读懂机床梯形图，也把游戏原生 C 与原版行为逐层对照。精选重具体用途与有记录的限制，不追笼统的 AI 能力宣称。日期是来源或作者更新日期，不是收录日期。
+**10 个值得读的案例**：重建编译器，让 N64 联网，读懂机床梯形图，也分清游戏忠实重建与增强玩法的边界。精选重具体用途与有记录的限制，不追笼统的 AI 能力宣称。日期是来源或作者更新日期，不是收录日期。
 
 1. **[borland-reborn：重建1991年的编译器](cases/borland-reborn-bcc20-exhume-byte-matching.md)** · `2026-11-14`介绍与固定文档 — Exhume的Claude Code skills辅助，项目报告**BCC.EXE／CPP.EXE整文件字节一致**。另有改版构建的1836次编译对照、83%覆盖，不代表所有路径或唯一原始源码。本合集未重建。`未独立核验`
 2. **[Zword：让Agent的答案追到原始字节](cases/zword-agent-binary-evidence-reverse-engineering-engine.md)** · `2026-12-17`介绍；`2026-12-16`固定0.2.3发布说明 — **Rust与分页MCP**把伪代码接回指令。项目报告**1233／1600原生回放通过**，68000／NE仍初步支持，旧sweep须重建。用户**18函数中8项partial**的限制仍在，速度不是正确率。已读文档未运行，样本文本可注入Agent。`分析测试`
@@ -31,7 +31,7 @@
 5. **[Wasm反编译：先改工具，再润色代码](cases/wasm-ghidra-llm-static-stage-feedback-decompilation-study.md)** · `2026-12-17`介绍；`2026-12-16`论文 — Claude辅助静态工具，研究方报告**测试通过率13.8% → 88.1%**。单轮LLM反降至84.7%，有测试反馈才到97.1%；小函数基准与现成测试限制了真实目标适用性。已读论文，未重跑。`分析测试`
 6. **[syntec-plc-ladder：读懂机床的二进制梯形图](cases/syntec-plc-ladder-mcp-binary-offline-maintenance.md)** · `2026-12-14`介绍；`2026-11-04`固定文档与CI — MCP向AI客户端提供**新代.lad拓扑与线圈动作条件**，未修改行保留原字节。文档列11个公开样本，四个CI任务成功；未取得私有机床程序。离线校验不等于生产设备安全。`进行中`
 7. **[ZOTAC SPECTRA Link：Linux也能同步显卡灯光](cases/zotac-spectra-link-gemini-antigravity-linux.md)** · `2026-12-22`作者报告；`2026-12-21`固定README — **Gemini／Antigravity辅助研究FireStorm**，把Windows专属开关做成Linux ARGB客户端。文档只报告一套RTX5090 SOLID OC组合；休眠恢复未测，OpenRGB补丁只过dry-run。已读文档，未测硬件。`进行中`
-8. **[Nitro-Native：九款DS宝可梦，保留各自的源码来路](cases/nitro-native-pokemon-ds-claude-nine-ports.md)** · `2026-12-21` v0.2.8介绍；`2026-12-22`固定README — The Gaming Emporium归功**somefosterkid与Claude Code**，原生移植建立在**pokebw2、pret与libntr**上。项目报告七款脚本通关；黑的96%函数匹配不是九款统一分数。钻石／珍珠移动真机仍未测。须自备ROM，已读文档未游玩。`进行中`
+8. **[Supra：重建土星赛车，也说明为何改时钟](cases/supra-sega-touring-car-saturn-claude-native-port.md)** · `2026-12-22` v1.0.0介绍；`2026-12-26`固定README — danisandoval归功**Claude与Ghidra**逐函数移为C++，项目报告**画面、内存与存档对照**。默认60Hz改变原30Hz逻辑，跨帧率回放会漂移，CPU细小时间差仍在。须自备美国版光盘，已读文档未重建。`分析测试`
 9. **[Batman & Robin：每层重建分别验](cases/batman-robin-crabsmack-claude-native-rebuild.md)** · `2026-12-22` v1.7.2介绍；`2026-12-24`固定README — crabsmack归功**Claude Code**，报告**1343个C函数、209段录制中1270万状态同步点**。字节一致反汇编与原生行为对照是两层证据；默认宽屏改变玩法，检查用4:3。须自备ROM，已读文档未重建。`分析测试`
 10. **[Nokia 6600：仿真手机，不只重画屏幕](cases/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md)** · `2026-12-20`作者报告；`2026-09-13—14`补充作者串 — bookazoid_称以**五个月AI研究**仿真ARM／Symbian、DSP与I/Q，报告**经真实GSM基站通话、接收短信**。模型反复卡关；旧C55／Sail说明仍承认可能缺指令、CSD未试。已读原帖，未运行。`进行中`
 
@@ -51,10 +51,10 @@
 
 | 分类 | 数量 |
 | :--- | ---: |
-| [游戏与游戏保存](categories/games.md) | **780** |
-| [硬件与设备互通](categories/hardware.md) | **1071** |
-| [应用与客户端](categories/apps.md) | **1684** |
-| [算法与功能重建](categories/algorithms.md) | **725** |
+| [游戏与游戏保存](categories/games.md) | **782** |
+| [硬件与设备互通](categories/hardware.md) | **1073** |
+| [应用与客户端](categories/apps.md) | **1690** |
+| [算法与功能重建](categories/algorithms.md) | **726** |
 
 [**查看全部案例 →**](INDEX.md) · [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 

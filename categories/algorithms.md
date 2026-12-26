@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [Codex生成多视角帧再重建场景：视频运动与动作分析的idea](../cases/codex-generated-multiview-frames-motion-reconstruction-idea.md) — 回复者建议让Codex生成场景的写实多视角帧，再以多Agent迭代重建，结合视频模型输出研究运动、主体动作和音效；没有已完成作品或量化评估。 **[其他 AI 逆向 · 待验证]**
 - [电网地图到大负荷接入估算：AI辅助重构HILL／HILLGA研究的六天自述](../cases/ai-grid-hill-hillga-large-load-study-reconstruction.md) — 作者称用AI六天拆电厂、负荷、线路和SPP规则，为新墨西哥数据中心估算电网升级；无监管对照、误差或可复查模型。 **[其他 AI 逆向 · 待验证]**
 - [GPT-Ada与Higgsfield分析梵高技法：379幅作品、C++笔触重建的转述](../cases/gpt-ada-higgsfield-vangogh-brushstroke-analysis.md) — 两帖转述GPT-Ada配Higgsfield插件分析379幅画、信件及笔触方向，再以C++作112000次数字笔触；未核程序或分析方法。 **[其他 AI 逆向 · 待验证]**
 - [收费演示先让Astra拆流程：Kling生成、逐帧查错与修复的idea](../cases/astra-kling-demo-workflow-frame-repair-reconstruction.md) — 发帖者设想把演示帖交Astra调查，反推Kling 4.5生成后逐帧找坏帧再修复的流程，未给实测对照。 **[其他 AI 逆向 · 待验证]**

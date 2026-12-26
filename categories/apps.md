@@ -2,6 +2,12 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/apps.md)
 
+- [Muse四工具视频流程：rea-video拆参考、仓颉提炼、Hyperframes重做与Reelpack检查](../cases/muse-rea-video-cangjie-hyperframes-reelpack-workflow.md) — 作者介绍在Muse中串联参考片拆解、技能提炼、视频重做与本地发布检查，声称六秒竖片一秒多拉齐响度；只报告末端处理，未证明整条重制流水线完成。 **[其他 AI 逆向 · 进行中]**
+- [Gather涨价后的内部替代：作者称借reverse engineer anything一天重建](../cases/gather-rea-sage-teacher-internal-rebuild-report.md) — 作者回顾在Synthesis与sage_teacher使用Gather，称几个月前涨价后用reverse engineer anything一天做出更便宜的内部版本、目前运行良好；未提供功能清单、代码或成本。 **[REA · 待验证]**
+- [DeepSeek TP2自研Rust/CUDA引擎：用REA逆向负载测工具调用与稳定性](../cases/deepseek-tp2-rust-cuda-rea-inference-workload-report.md) — 作者称以新的Rust/CUDA引擎运行DeepSeek TP2，让REA研究未具名软件，报告两台算力舱解码超75TPS；逆向结果仍待翌日观察，没有正确性或对照测试。 **[REA · 进行中]**
+- [InstantClone重建直播延迟工具：InstantDelay作者谈REA克隆与稳定性差别](../cases/instantclone-rea-instantdelay-stream-delay-rebuild.md) — InstantDelay作者推荐别人使用REA重建的开源InstantClone，解释直播延迟防窥屏用途；原服务的2023年原型、数百小时压测与千余用户不属于克隆成果。 **[REA · 待验证]**
+- [Scali重启PKLITE文件逆向：Claude自写解包器，反汇编交接仍不顺](../cases/scali-claude-pklite-disassembly-tooling-friction.md) — Scali让Claude反汇编PKLITE封装文件，报告缺工具时模型自写解包器、40分钟逼近额度；拟以纯文本反汇编交接，重启约三年前搁置的项目，未有完成结果。 **[其他 AI 逆向 · 进行中]**
+- [Glyph v0.5.0：Ghidra接ML指纹与可选LLM的ELF分析工具介绍](../cases/glyph050-elf-ghidra-ml-binary-analysis-project.md) — 西班牙语介绍称Glyph v0.5.0分析32／64位多架构ELF，组合Ghidra反编译、ML指纹、二进制相似度、图与可选LLM的CWE扫描；未给样本或验证数据。 **[其他 AI 逆向 · 相关项目]**
 - [AnyDive：转述shriyanshagniho用Claude一天重建Skydive](../cases/anydive-claude-skydive-open-source-rebuild-report.md) — TestZeusAI相关引用帖称shriyanshagniho以Claude一天逆向OpenAI Skydive并做开源AnyDive，未给实现或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [PortCode：本地模型研究原程序再移植Rust，演示是脚本回放而非模型能力证明](../cases/portcode-local-llm-rust-reverse-engineering-agent.md) — LakoMoor的Agent提供证据账本、golden对照与构建门控；固定README承认脚本模型测试，尚未基准测试具体DeepSeek／Qwen版本。 **[其他 AI 逆向 · 相关项目]**
 - [swlauncher.exe的DOS stub提示注入：借隐私法让AI拒绝逆向的样本报告](../cases/swlauncher-dos-stub-legal-pretext-ai-prompt-injection.md) — 研究帖称恶意软件swlauncher.exe在DOS stub嵌入GDPR和印尼隐私法措辞，试图使AI拒绝逆向；未报告具体模型实际受骗。 **[未确认使用 REA · 分析测试]**

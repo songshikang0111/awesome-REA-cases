@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [Sonic Unleashed Java版：NotAn127借Claude／ChatGPT重建Android与Windows移植](../cases/sonic-unleashed-j2me-notan127-ai-android-port.md) — v0.2.5候选介绍Gameloft的J2ME索尼克重建，报告447/451方法匹配；后补固定文档已列Windows、编辑器和额外关卡，但匹配不覆盖移植改动，须自备JAR。 **[其他 AI 逆向 · 进行中]**
+- [Supra重建土星Sega Touring Car：Claude／Ghidra逐函数移植与30／60Hz边界](../cases/supra-sega-touring-car-saturn-claude-native-port.md) — danisandoval的Supra以Claude、Ghidra把土星赛车逐函数移为C++／D3D12，项目称按画面与内存对照原版；默认60Hz改变逻辑，跨帧率回放漂移，未独立重跑。 **[其他 AI 逆向 · 分析测试]**
 - [REA解包之后：未具名游戏重制Godot，流程复刻仍卡住](../cases/rea-game-unpack-godot-flow-rebuild-attempt.md) — 作者称REA基本完成游戏解包，但交互、对话和剧情没有可直接复刻的方法，Godot重制仍是大工程。 **[REA · 进行中]**
 - [Gemini Neon逆向老游戏三天无进展：作者反复纠错的失败记录](../cases/gemini-neon-old-game-three-day-stalled-reversing.md) — 作者称Gemini Neon逆向一款老游戏三天没进展，需靠人的工程直觉纠正明显错误，否则模型一路进入死胡同。 **[其他 AI 逆向 · 进行中]**
 - [Pool 'm Up：luizluan以AI与Ghidra重建1998台球，七套测试不等于完整玩法](../cases/pool-m-up-luizluan-ai-cpp20-wasm-rebuild.md) — 介绍称luizluan用AI、Ghidra、C++20与Wasm重建Pool 'm Up，列2261函数、七套测试通过；球、杆、部分界面与准确性仍未完。 **[其他 AI 逆向 · 进行中]**

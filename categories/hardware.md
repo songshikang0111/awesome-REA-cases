@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [用Claude与ESP32-S3读改音箱固件：去掉自动休眠的作者自述](../cases/claude-esp32s3-soundbar-firmware-sleep-removal-report.md) — 一位自称56岁空军项目经理的作者报告找到音箱JTAG与ARM处理器，让Claude编写ESP32-S3串行桥，提取并改固件移除休眠；未给型号、代码或回读验证。 **[其他 AI 逆向 · 待验证]**
+- [GPT-6.2 Cyber无源码固件修补：路由器真机与自建仿真器的内部实验转述](../cases/gpt62-cyber-sourceless-firmware-patching-internal-report.md) — 多帖转述OpenAI内部以GPT-6.2 Cyber分析编译固件、修补路由器并在设备上复测，无硬件时自建仿真器；具体型号、补丁与日志未取得，比例均为转述评测。 **[其他 AI 逆向 · 待验证]**
 - [2018大众Arteon接Claude Code：21模块读取、汽车当游戏控制器与写入自述](../cases/vw-arteon2018-claude-obd-module-game-report.md) — 作者称用60美元线缆接Claude Code，三晚读取21个大众模块、用车作游戏控制器并在失败后写入；未证明默认关闭启停的最初目标达成。 **[其他 AI 逆向 · 待验证]**
 - [ZOTAC SPECTRA Link接Linux：Gemini／Antigravity研究FireStorm，ARGB同步仍有真机边界](../cases/zotac-spectra-link-gemini-antigravity-linux.md) — 作者称Gemini与Antigravity写Linux SPECTRA Link工具；固定文档报告5090 SOLID OC测试，休眠恢复未测，OpenRGB补丁仅dry-run。 **[其他 AI 逆向 · 进行中]**
 - [2011现代雅尊老车机：Claude辅助WinCE主屏、联网与离线地图的转述](../cases/claude-fifteen-year-car-infotainment-home-screen-report.md) — 介绍者称its-Madi保留现代雅尊原车机，以Claude研究WinCE、接Wi-Fi并重映射地图键；72帧车模与129MB利比亚地图均为转述，未核原作者或真机。 **[其他 AI 逆向 · 待验证]**
@@ -474,7 +476,7 @@
 - [绕开libcuda构建NVRM生命周期：文章报告Codex与Anthropic拒答的受阻尝试](../cases/nvrm-c11-libcuda-independent-lifecycle-ai-refusal-report.md) — 作者以C11直接分配NVRM client／device对象为例讨论GPU互通，称Codex和Anthropic安全限制阻止帮助；无代码或拒答日志，不接受其商业动机推断。 **[其他 AI 逆向 · 待验证]**
 - [约50美元合成器刷自定义固件：Soham转述AI逆向SDK，型号未确认](../cases/soham-budget-synth-ai-reversed-sdk-secondary-report.md) — Soham称有人借AI逆向SDK，让低价合成器能刷自定义固件；没有型号、SDK、代码或刷机验证，只保留具体设备改造方向的二手报告。 **[其他 AI 逆向 · 待验证]**
 - [Sony Android TV外接蓝牙音箱：作者称Claude与Gemini研究原厂APK后做出手机App](../cases/sony-android-tv-a2dp-gemini-claude-apk-report.md) — bonfix_fixer称电视具备A2DP却限制外接音箱，经Claude基础集成、Gemini Argon推理与原厂APK研究后做出手机App；多次试验且遭遇拒答，型号与代码未披露。 **[其他 AI 逆向 · 待验证]**
-- [Switch运行iPadOS与AirPods弹窗：Yukwun_Lam的AI逆向移植二手说法](../cases/switch-ipados-airpods-ai-port-secondary-claim.md) — Yukwun_Lam称国内开发者借AI逆向把iPadOS装到Switch并显示AirPods弹窗；有附件记录但未取得原作者、启动链或源码，不认定原生移植成功。 **[其他 AI 逆向 · 待验证]**
+- [Switch运行iPadOS：从AirPods弹窗到bruno的OLED原生移植转述，仍未核验](../cases/switch-ipados-airpods-ai-port-secondary-claim.md) — 旧帖称匿名开发者让Switch显示iPadOS与AirPods弹窗；新帖转述bruno st john以AI重度辅助约两个月完成OLED裸机适配。两者作者关系未知，源码与原生运行均未核验。 **[其他 AI 逆向 · 待验证]**
 - [Canon相机固件未能进入：Chirag改用Claude微调现有设置](../cases/chirag-canon-camera-claude-firmware-blocked-settings-report.md) — Chirag Mittal先宣布用Claude研究Canon相机，随后说固件完全锁住、未能进入；照片变好是现有设置调优的主观结果，不是固件Mod成果。 **[其他 AI 逆向 · 待验证]**
 - [智能眼镜到YOLO识别：Opus逆向说法与WhatsApp／OBS转视频方案须分开](../cases/smart-glasses-opus-yolo-whatsapp-vision-secondary-guide.md) — 二手帖把智能眼镜物体识别归于Opus5.5，但实际步骤经WhatsApp通话、OBS虚拟摄像头送Mac YOLO并语音回传；无具名眼镜、协议记录或实测。 **[其他 AI 逆向 · 待验证]**
 - [智能拼豆板脱离官方App：Labelray称Claude反编译APK并接入树莓派MCP](../cases/smart-bead-board-claude-raspberry-pi-mcp-control-report.md) — Labelray不想用拼豆板官方App，称Claude从官方APK找协议，在树莓派上写MCP，让Agent按需点亮位置；未核型号、传输协议或代码。 **[其他 AI 逆向 · 待验证]**

@@ -1,5 +1,210 @@
 [
   {
+    "id": "claude-esp32s3-soundbar-firmware-sleep-removal-report",
+    "title": "用Claude与ESP32-S3读改音箱固件：去掉自动休眠的作者自述",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "一位自称56岁空军项目经理的作者报告找到音箱JTAG与ARM处理器，让Claude编写ESP32-S3串行桥，提取并改固件移除休眠；未给型号、代码或回读验证。",
+    "description": "2026年12月22日06:50:26（北京时间），回复者向jeffbullas自述，自己56岁、任空军项目经理，在一台sound bar上找到JTAG接口、识别ARM处理器，并让Claude为ESP32-S3写固件，使之充当与处理器通信的串行设备；继而提取音箱固件、重写以去掉休眠功能。实际目标是改变自用音箱自动休眠行为，不是播放或重建音乐内容。\n\n帖中把JTAG发现和串行通信写在同一短述，但没有接线、接口模式或读出路径细节，不能断言JTAG等于UART或ESP32实现了某种特定调试协议。未提供设备品牌、型号、处理器型号、原固件、差异、回写方法、开机与长时测试，也没有成功去休眠的独立回读。身份、年龄和全部操作均按作者自述，不代表军方项目或官方验证。\n\n保留为具体设备改造的未核验案例，REA未提及。不与另一作者的Ultimea／Gemini音箱项目合并；本合集未接触硬件、下载固件或执行写入，不提供改写步骤。",
+    "sources": [{"label": "作者的音箱／ESP32-S3／Claude固件改造自述，2026-12-22 06:50:26北京时间", "url": "https://x.com/i/status/2135145899441406369"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照0赞、18浏览、0转发、0回复；没有设备型号与验证附件。"],
+    "en": {
+      "title": "Claude and an ESP32-S3 for soundbar firmware: an author's sleep-removal report",
+      "summary": "A self-described 56-year-old Air Force program manager reports finding a soundbar's JTAG and ARM processor, having Claude write an ESP32-S3 serial bridge, then extracting and rewriting firmware to remove sleep. Model, code and readback are absent.",
+      "description": "At 06:50:26 Beijing time on December 22, 2026, a reply to jeffbullas identifies the writer as a 56-year-old Air Force program manager. They report finding a JTAG port on a soundbar, identifying its ARM processor and having Claude write ESP32-S3 firmware to act as a serial device communicating with the processor, then extracting and rewriting the soundbar firmware to remove sleep. The concrete goal is changing the soundbar's automatic-sleep behavior, not playing or reconstructing music.\n\nThe brief account mentions JTAG discovery and serial communication together but supplies no wiring, interface mode or extraction-path details. It does not establish that JTAG means UART or that the ESP32 implements a particular debugging protocol. Brand, device and processor models, original firmware, differences, write method, boot and long-duration tests are absent, as is independent readback of successful sleep removal. Identity, age and operations are self-reported, not a military project or official validation.\n\nRetained as an unverified device modification; REA is unmentioned. It is not merged with another author's Ultimea/Gemini soundbar project. No hardware was accessed, firmware downloaded or write executed here, and no modification steps are supplied.",
+      "metadata": ["Candidate snapshot: 0 likes, 18 views, 0 reposts, 0 replies. No device model or validation attachment."],
+      "source_labels": ["Author's soundbar/ESP32-S3/Claude firmware-modification report, December 22, 2026 at 06:50:26 Beijing time"]
+    }
+  },
+  {
+    "id": "sonic-unleashed-j2me-notan127-ai-android-port",
+    "title": "Sonic Unleashed Java版：NotAn127借Claude／ChatGPT重建Android与Windows移植",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "v0.2.5候选介绍Gameloft的J2ME索尼克重建，报告447/451方法匹配；后补固定文档已列Windows、编辑器和额外关卡，但匹配不覆盖移植改动，须自备JAR。",
+    "description": "2026年12月22日07:03:24（北京时间），候选将Gameloft于2009年推出的Sonic Unleashed J2ME手机版移植归功NotAn127（AI-Decomps-or-Ports）、Claude与ChatGPT。v0.2.5从176×220英文v1.2.9的八个Java类重建，并重实现手机API，使旧2D游戏在Android 7.0及以上运行；帖中报告447／451方法指令匹配（99.11%）。这不是主机版Sonic Unleashed，也不与此前未明确源版本的PC预告合并。\n\n候选列宽屏、60／120FPS插帧、可选240×320版素材、触控与手柄、双屏显示和实验性Advance物理；v0.2.5修宽屏Boss隐形边界。报告三星手机、Retroid Pocket Duo和vivo V25游玩，桌面端、编辑器与大屏版额外关卡当时仍为计划或未支持。\n\n另补读固定于a5aa5089的公开README，其更新为12月23日08:34:40北京时间，晚于候选窗口，不能回填成v0.2.5功能。文档已列v0.3.5、从v0.3.0提供的Windows版、关卡编辑器，以及自备240×320 v1.2.5后可选的Mazuri 1和Chun-Nan 3；Mazuri 2夜关仍不添加。项目表中Windows ROG Xbox Ally X为作者测试，vivo为玩家报告，不是本合集复现，其他设备与组合未逐一检查。\n\nAI披露将大部分API层、应用、输入、宽屏、物理和测试代码归功Claude，ChatGPT用于审查与部分文档。447／451来自底层反编译项目的方法检查，不是全部移植功能的正确率；四个不匹配方法需另看其说明，本合集未逐个核验。README列FreeJ2ME参考、固定输入回归及本地帧哈希；需要游戏的测试在缺JAR时会跳过。默认Classic也有一处桥下地形修正，Advance与插帧均不可当原版逐字节行为。须自备合法原游戏，项目自有移植代码MIT、文档CC BY 4.0，不涵盖游戏或全部第三方组件。本合集只读文档，未获取JAR、构建或游玩。",
+    "sources": [
+      {"label": "NotAn127的Sonic Unleashed Java／Android v0.2.5介绍，2026-12-22 07:03:24北京时间", "url": "https://x.com/i/status/2135149163939504395"},
+      {"label": "补充固定README：AI分工、设备表、Windows与测试边界，更新2026-12-23 08:34:40北京时间（窗口后）", "url": "https://github.com/AI-Decomps-or-Ports/Java-Unleashed-Port/blob/a5aa5089e5c106b36cc68c4dadc12319768ff641/README.md"}
+    ],
+    "snapshot_date": "2026-12-23",
+    "metadata": ["候选2026-12-22快照94赞、4031浏览、10转发、1回复；补充文档日期不推进连续证据截止。"],
+    "en": {
+      "title": "Sonic Unleashed Java: NotAn127's Claude/ChatGPT-assisted Android and Windows port",
+      "summary": "The v0.2.5 candidate describes rebuilding Gameloft's J2ME Sonic with 447/451 method matches. Later pinned docs add Windows, an editor and extra stages, but matching does not validate port modifications. Own JAR required.",
+      "description": "At 07:03:24 Beijing time on December 22, 2026, the candidate credits NotAn127 (AI-Decomps-or-Ports), Claude and ChatGPT for porting Gameloft's 2009 Sonic Unleashed J2ME phone game. Version 0.2.5 rebuilds eight Java classes from the English 176x220 v1.2.9 edition and reimplements phone APIs for Android 7.0 and newer, reporting instruction matches for 447 of 451 methods (99.11%). This is not the console game and is not merged with an earlier PC announcement whose source edition was unspecified.\n\nThe candidate lists widescreen, 60/120 FPS interpolation, optional 240x320 artwork, touch and controller input, dual-screen display and experimental Advance physics. Version 0.2.5 fixes invisible widescreen boss boundaries. It reports gameplay on Samsung phones, Retroid Pocket Duo and vivo V25; desktop ports, an editor and the larger-screen edition's extra stages were then planned or unsupported.\n\nSupplementary reading uses the public README pinned at a5aa5089, updated December 23 at 08:34:40 Beijing time, after the candidate window. Its functionality must not be backdated to v0.2.5. It lists v0.3.5, Windows from v0.3.0, a stage editor and optional Mazuri 1 and Chun-Nan 3 with an owned 240x320 v1.2.5 JAR; the Mazuri 2 night stage remains excluded. The device table attributes Windows ROG Xbox Ally X testing to the owner and vivo testing to a player, not this collection. Other devices and combinations were not individually checked.\n\nThe AI disclosure credits Claude with most API-layer, application, input, widescreen, physics and test code, and ChatGPT with reviews and some documentation. The 447/451 figure comes from method checks in the underlying decompilation, not correctness of all port features. Four nonmatching methods require the decompilation's explanations, not individually checked here. The README describes FreeJ2ME references, fixed-input regression and local frame hashes; tests needing the game skip without its JAR. Even default Classic contains a bridge-floor level fix; Advance and interpolation do not establish byte-identical original behavior. Users need a legally owned original game. Original port code is MIT and documentation CC BY 4.0, not licenses for the game or every third-party component. This collection read documentation only and obtained no JAR, built nothing and played nothing.",
+      "metadata": ["December 22, 2026 candidate snapshot: 94 likes, 4,031 views, 10 reposts, 1 reply. Later supplementary documentation does not advance the continuous evidence cutoff."],
+      "source_labels": ["NotAn127 Sonic Unleashed Java/Android v0.2.5 introduction, December 22, 2026 at 07:03:24 Beijing time", "Supplementary pinned README: AI roles, device table, Windows and testing limits; updated December 23, 2026 at 08:34:40 Beijing time, after the window"]
+    }
+  },
+  {
+    "id": "supra-sega-touring-car-saturn-claude-native-port",
+    "title": "Supra重建土星Sega Touring Car：Claude／Ghidra逐函数移植与30／60Hz边界",
+    "category": "games", "rea": "other-ai", "status": "analysis-test",
+    "summary": "danisandoval的Supra以Claude、Ghidra把土星赛车逐函数移为C++／D3D12，项目称按画面与内存对照原版；默认60Hz改变逻辑，跨帧率回放漂移，未独立重跑。",
+    "description": "2026年12月22日07:10:53（北京时间），候选介绍danisandoval的Supra v1.0.0：把1996年街机Sega Touring Car Championship的1997年土星版本重建为Windows原生C++／Direct3D 12程序，称首版于12月21日发布。作者另有Stratos土星Sega Rally项目，但两者游戏目标独立。候选明确归功Claude辅助开发、Ghidra逆向和自动精度比较，不把移植等同由AI独立完成。\n\n补读固定于3c146e76的README，更新时间为12月26日18:42:25北京时间，晚于候选窗口。文档称SH-2程序由Ghidra反编译，再逐函数人工移植，Claude编码Agent在严格自动检查下工作；每个模式与界面均以BizHawk中的Mednafen土星核心作参考，按帧和内存比较，存档也逐字节核对。没有在此重跑比较、审查全部检查代码或取得独立复测，不能把项目的every／exactly措辞解释为所有输入路径均证明一致。\n\n文档列锦标赛、Time Attack、双人分屏、调车、回放和存档，提供4K以上至原分辨率8倍、超宽屏、远景和CRT模式。默认GAME LOGIC=60将原版30Hz步进及常量换算为60Hz，不是插帧；30Hz才是原始速率。跨逻辑帧率录制与播放的回放／ghost会轻微漂移，同速率准确仍为项目声明；CPU小时间差未建模，转场可早晚一场，时钟检查画面被跳过。原分辨率渲染、HD浮点渲染与默认增强逻辑也不可混成同一精度指标。\n\n只支持自备美国版CHD、Windows10／11 x64与D3D12 Shader Model6.5，无需土星BIOS，项目称不分发游戏内容。自有混音器近似主机效果、音乐来自用户光盘，CRT扫描束仍实验性。代码GPLv3不授权原游戏资产；本合集仅阅读公开文档，未下载游戏、运行构建或测试硬件。",
+    "sources": [
+      {"label": "Supra v1.0.0、Claude／Ghidra与功能介绍，2026-12-22 07:10:53北京时间", "url": "https://x.com/i/status/2135151045441733105"},
+      {"label": "补充固定README：逐函数移植、参考对照与已知差异，更新2026-12-26 18:42:25北京时间（窗口后）", "url": "https://github.com/danisandoval/Supra/blob/3c146e76aa9bc79e277f609f0d95aed9780a6bae/README.md"}
+    ],
+    "snapshot_date": "2026-12-26",
+    "metadata": ["候选2026-12-22快照257赞、9498浏览、56转发、8回复；后补文档不是窗口内新候选，也不是独立复现。"],
+    "en": {
+      "title": "Supra's Saturn Sega Touring Car rebuild: Claude/Ghidra porting and the 30/60 Hz boundary",
+      "summary": "danisandoval's Supra uses Claude and Ghidra for a function-by-function C++/D3D12 port, with project-reported frame and memory comparisons. Default 60 Hz changes logic and cross-rate replays drift. Not independently rerun here.",
+      "description": "At 07:10:53 Beijing time on December 22, 2026, the candidate introduces danisandoval's Supra v1.0.0: rebuilding the 1997 Saturn adaptation of the 1996 arcade Sega Touring Car Championship as a native Windows C++/Direct3D 12 program, with a first release reportedly dated December 21. The author's Stratos Saturn Sega Rally project has a different game target. The candidate explicitly credits Claude-assisted development, Ghidra reversing and automated accuracy comparisons, not AI working alone.\n\nSupplementary reading uses the README pinned at 3c146e76, updated December 26 at 18:42:25 Beijing time, after the candidate window. It says Ghidra decompiled the SH-2 program, followed by manual function-by-function porting, with Claude coding agents under strict automated checks. Every mode and screen reportedly underwent frame and memory comparisons against Mednafen's Saturn core in BizHawk, including byte-for-byte saves. Comparisons were not rerun here, all check code was not audited and independent retesting was not obtained. The project's every/exactly wording is not proof for every possible input path.\n\nDocumentation lists Championship, Time Attack, two-player split screen, tuning, replays and saves, plus beyond-4K rendering up to eight times original resolution, ultrawide presentation, longer draw distances and CRT modes. Default GAME LOGIC=60 converts the original 30 Hz step and constants to 60 Hz rather than interpolating; 30 Hz is the original rate. Replays/ghosts recorded and played at different logic rates drift slightly. Exact same-rate replay is still a project claim. Small CPU timing differences are not modeled, transitions can move by one field, and the clock-check screen is skipped. Original-resolution rendering, HD floating-point rendering and enhanced default logic must not be conflated into one accuracy metric.\n\nOnly an owned USA CHD is supported, on Windows 10/11 x64 with D3D12 Shader Model 6.5. No Saturn BIOS is needed and the project says it distributes no game content. Its native mixer approximates console effects and music comes from the user's disc; CRT beam simulation remains experimental. GPLv3 code does not license original game assets. This collection read public documentation only, without downloading a game, running a build or testing hardware.",
+      "metadata": ["December 22, 2026 candidate snapshot: 257 likes, 9,498 views, 56 reposts, 8 replies. Later documentation is neither a new in-window candidate nor independent reproduction."],
+      "source_labels": ["Supra v1.0.0, Claude/Ghidra and feature introduction, December 22, 2026 at 07:10:53 Beijing time", "Supplementary pinned README: function-by-function port, reference comparisons and known differences; updated December 26, 2026 at 18:42:25 Beijing time, after the window"]
+    }
+  },
+  {
+    "id": "muse-rea-video-cangjie-hyperframes-reelpack-workflow",
+    "title": "Muse四工具视频流程：rea-video拆参考、仓颉提炼、Hyperframes重做与Reelpack检查",
+    "category": "apps", "rea": "other-ai", "status": "in-progress",
+    "summary": "作者介绍在Muse中串联参考片拆解、技能提炼、视频重做与本地发布检查，声称六秒竖片一秒多拉齐响度；只报告末端处理，未证明整条重制流水线完成。",
+    "description": "2026年12月22日07:29:04（北京时间），作者称为Muse装了四个免费项目，计划把收藏的参考视频变成可学习并重做的流程：JuneYaooo/rea-video逐镜区分实拍、AI生成与代码画面，写成Agent可读说明；kangarooking/cangjie-skill把书、长视频和播客的方法提炼成技能；heygen-com/hyperframes以网页式视频编辑重做自有选题；chaladshop/reelpack在发布前查封面帧、响度和画幅。四项在此构成一个流水线，不分别当成四次独立逆向成果。REA Video名称不等于morluto/rea二进制工具的使用证明。\n\n作者给出先列步骤、待用户确认再动手的Muse请求，并自报六秒竖屏片在一秒多完成响度拉齐、Reelpack本地运行不上传。没有参考片、拆解报告、可调用技能产物、重做视频、计时环境或完整流程运行记录。秒数只属于响度处理，不是视频逆向和重制用时；本地不上传与免费也只按帖主描述，不作完整隐私或许可保证。\n\n以具体AI视频分析与重制的进行中工作流保留，未复核四库或执行安装，未生成或重制任何视频、音频或音乐；候选没有给出需要重建的受保护作品内容。封存作者字段为空。",
+    "sources": [{"label": "Muse四项目视频拆解重做流程与响度自测介绍，2026-12-22 07:29:04北京时间", "url": "https://x.com/i/status/2135155624988348592"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照0赞、148浏览、0转发、0回复；六秒片和一秒多是末端响度处理自述，不是全流程测量。"],
+    "en": {
+      "title": "A four-tool Muse video workflow: REA Video analysis, Cangjie skills, Hyperframes and Reelpack",
+      "summary": "An author describes reference-video analysis, skill extraction, rebuilding and local release checks in Muse, claiming loudness alignment of a six-second vertical clip in just over a second. Only the final step has a reported test, not a complete reconstruction run.",
+      "description": "At 07:29:04 Beijing time on December 22, 2026, an author says they installed four free projects in Muse to turn saved reference videos into a learning and rebuilding workflow. JuneYaooo/rea-video separates filmed, AI-generated and code-drawn shots into agent-readable descriptions; kangarooking/cangjie-skill extracts reusable methods from books, long videos and podcasts; heygen-com/hyperframes supplies webpage-style video editing for the user's own topic; chaladshop/reelpack checks cover frames, loudness and aspect ratio before release. These form one workflow, not four independently demonstrated reverse-engineering results. The REA Video name does not establish use of morluto/rea's binary tools.\n\nThe author supplies a Muse request to list steps and wait for user confirmation, and reports aligning loudness for a six-second vertical clip in a little over a second, with Reelpack running locally without upload. No reference video, shot report, callable skill artifact, rebuilt video, timing environment or full pipeline run is supplied. The seconds concern loudness processing only, not reverse engineering and video reconstruction. Local operation and free availability follow the poster's description, not a complete privacy or licensing guarantee.\n\nRetained as an in-progress AI video-analysis and reconstruction workflow. The four repositories were not checked or installed here and no video, audio or music was generated or reconstructed. The candidate supplies no protected work to reproduce. The sealed author field is absent.",
+      "metadata": ["Candidate snapshot: 0 likes, 148 views, 0 reposts, 0 replies. Six seconds and just over a second describe a self-reported final loudness-processing step, not the entire workflow."],
+      "source_labels": ["Muse four-project video-analysis/rebuild workflow and loudness test account, December 22, 2026 at 07:29:04 Beijing time"]
+    }
+  },
+  {
+    "id": "gather-rea-sage-teacher-internal-rebuild-report",
+    "title": "Gather涨价后的内部替代：作者称借reverse engineer anything一天重建",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "作者回顾在Synthesis与sage_teacher使用Gather，称几个月前涨价后用reverse engineer anything一天做出更便宜的内部版本、目前运行良好；未提供功能清单、代码或成本。",
+    "description": "2026年12月22日07:51:46（北京时间），回复者称团队先在Synthesis、再在@sage_teacher使用Gather；几个月前Gather拟涨价，他们用reverse engineer anything在一天内做出工作中的内部替代，称价格便宜很多、运行良好。具体目标是替换团队已经使用的Gather产品，不是一般性的SaaS复制愿景。\n\n按作者用词将工具归因为REA，但未给链接、版本、模型或调用记录，不认定使用了某一REA功能。候选没有说明从界面、网络协议还是二进制研究原产品，也没有功能覆盖、语音／视频质量、并发、认证、部署架构、价格数字、源码或独立用户验证。一天是作者所述初版时间，不能当完整工程和维护工时；内部在用不等于完全兼容或可公开替代全部Gather服务。\n\n以未核验的内部重建案例保留；作者字段为空，不凭提及机构推断个人身份或机构背书。本合集未访问内部部署、读取私有材料或执行目标。",
+    "sources": [{"label": "Gather／Synthesis／sage_teacher内部替代自述，2026-12-22 07:51:46北京时间", "url": "https://x.com/i/status/2135161333880688992"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照3赞、49浏览、0转发、1回复；未提供替代版本价格或代码。"],
+    "en": {
+      "title": "An internal replacement after Gather's price increase: a reported one-day REA rebuild",
+      "summary": "A writer recalls using Gather at Synthesis and sage_teacher, then making a cheaper internal version in one day with reverse engineer anything after a proposed price increase months earlier. It reportedly works well; feature coverage, code and costs are absent.",
+      "description": "At 07:51:46 Beijing time on December 22, 2026, a reply writer says their team used Gather first at Synthesis and then at @sage_teacher. After Gather proposed a price increase a couple of months earlier, they used reverse engineer anything to make a working, much cheaper internal version in one day and say it is working well. The concrete target is replacing the Gather product already used by the team, not a general aspiration to clone SaaS.\n\nThe writer's wording is recorded as REA attribution, but no link, version, model or invocation log establishes a particular REA capability. The candidate does not say whether they studied the interface, network protocols or binaries, and supplies no feature coverage, audio/video quality, concurrency, authentication, deployment architecture, numerical pricing, source or independent user validation. One day is a reported initial-build interval, not full engineering and maintenance effort. Internal use does not establish complete compatibility or a public replacement for all Gather services.\n\nRetained as an unverified internal-rebuild case. The sealed author field is absent; mentioning institutions does not establish personal identity or institutional endorsement. No internal deployment, private material or target was accessed here.",
+      "metadata": ["Candidate snapshot: 3 likes, 49 views, 0 reposts, 1 reply. No replacement pricing or code is supplied."],
+      "source_labels": ["Gather/Synthesis/sage_teacher internal-replacement report, December 22, 2026 at 07:51:46 Beijing time"]
+    }
+  },
+  {
+    "id": "codex-generated-multiview-frames-motion-reconstruction-idea",
+    "title": "Codex生成多视角帧再重建场景：视频运动与动作分析的idea",
+    "category": "algorithms", "rea": "other-ai", "status": "unverified",
+    "summary": "回复者建议让Codex生成场景的写实多视角帧，再以多Agent迭代重建，结合视频模型输出研究运动、主体动作和音效；没有已完成作品或量化评估。",
+    "description": "2026年12月22日04:00:28（北京时间），回复者向Scholty提出一条视觉重建流程：用Codex的图像生成工具为各场景生成写实帧和角度，再让Codex重建并以swarm方式迭代，直至各类别达到其所称9+。还建议结合视频模型生成结果，反推运动、主体动作与音效。目标是从可观察画面和生成参考中恢复场景与动态表达，不是二进制反编译。\n\n这是建议而非已完成实验。候选没有原始参考片、场景清单、模型版本、评分量表、实现、输出或对照；9+是未定义的目标评分，不是实测准确率。视频模型生成的运动也不能自动代表真实物理或原片的制作过程。\n\n按具体AI辅助视觉逆向idea保留。封存作者字段为空，REA未提及；本合集未生成图像、视频或音频，也未重建任何作品。",
+    "sources": [{"label": "Codex多视角帧与视频运动重建建议，2026-12-22 04:00:28北京时间", "url": "https://x.com/i/status/2135103128316080362"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照1赞、68浏览、0转发、0回复；没有成品或评分证据。"],
+    "en": {
+      "title": "Generate multiview frames with Codex, then reconstruct scenes: a motion-analysis idea",
+      "summary": "A reply proposes photorealistic multiview frames from Codex, swarm-based reconstruction and video-model outputs for studying motion, subject actions and sound effects. No finished work or measured evaluation is supplied.",
+      "description": "At 04:00:28 Beijing time on December 22, 2026, a reply to Scholty proposes a visual reconstruction workflow: use Codex's image-generation tool to produce photorealistic frames and angles of each scene, then ask Codex to reconstruct and iterate with a swarm until all categories reach what the writer calls 9+. It also proposes using video-model generations to reverse-engineer motion, subject actions and sound effects. The target is recovering scenes and dynamic presentation from observable images and generated references, not binary decompilation.\n\nThis is a suggestion, not a completed experiment. The candidate supplies no reference video, scene inventory, model version, scoring rubric, implementation, output or comparison. The undefined 9+ score is an aspiration, not measured accuracy. Motion generated by a video model does not automatically represent real physics or the original video's production process.\n\nRetained as a concrete AI-assisted visual-reconstruction idea. Attribution is absent from the sealed author field and REA is unmentioned. This collection generated no images, video or audio and reconstructed no work.",
+      "metadata": ["Candidate snapshot: 1 like, 68 views, 0 reposts, 0 replies. No finished output or scoring evidence."],
+      "source_labels": ["Codex multiview-frame and video-motion reconstruction suggestion, December 22, 2026 at 04:00:28 Beijing time"]
+    }
+  },
+  {
+    "id": "deepseek-tp2-rust-cuda-rea-inference-workload-report",
+    "title": "DeepSeek TP2自研Rust/CUDA引擎：用REA逆向负载测工具调用与稳定性",
+    "category": "apps", "rea": "REA", "status": "in-progress",
+    "summary": "作者称以新的Rust/CUDA引擎运行DeepSeek TP2，让REA研究未具名软件，报告两台算力舱解码超75TPS；逆向结果仍待翌日观察，没有正确性或对照测试。",
+    "description": "2026年12月22日04:05:37（北京时间），作者称针对DeepSeek TP2开发了新的Rust/CUDA推理引擎，并把REA逆向一个软件作为测试负载：大量工具调用与多模态分析被其视为检查引擎和模型配方稳定性的方式。TP2按作者名称保留，通常指两路张量并行，不据此认证模型官方型号或硬件配置。\n\n作者说当前逆向效果不错，准备睡觉后翌日看结果，并称即使只用两台算力舱，解码速度也可超过75 TPS。帖中未具名软件、目标功能、算力舱规格、上下文长度、批量、计时方法或输出；75 TPS是作者自述解码吞吐，不是逆向完成速度、准确率或可复现实测。没有prefill、数值一致性、工具调用成功率及与其他引擎的对照。\n\n保留为进行中的REA工作负载实验，不宣称逆向成功。基线另有GLM5.3 Flash引擎计划，但封存作者为空且模型与实现不同，不能仅凭相似动机认定同一项目。本合集未执行引擎、模型或受测软件。",
+    "sources": [{"label": "DeepSeek TP2／Rust-CUDA引擎的REA负载自述，2026-12-22 04:05:37北京时间", "url": "https://x.com/i/status/2135104424922296546"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照14赞、4453浏览、1转发、2回复；两台算力舱和超过75TPS均为作者口径。"],
+    "en": {
+      "title": "A Rust/CUDA DeepSeek TP2 engine: using REA workloads to exercise tool calls and stability",
+      "summary": "An author reports a new Rust/CUDA engine running DeepSeek TP2 and REA against unnamed software, claiming over 75 decoding TPS on two compute pods. Reversing results await the next morning; correctness and comparative tests are absent.",
+      "description": "At 04:05:37 Beijing time on December 22, 2026, an author says they developed a new Rust/CUDA inference engine for DeepSeek TP2 and use REA to reverse a piece of software as its workload. They see the numerous tool calls and multimodal analysis as a way to exercise the stability of both engine and model recipe. TP2 is retained as supplied, usually denoting two-way tensor parallelism; it does not authenticate an official model designation or hardware configuration.\n\nThe writer says reversing looks promising so far, plans to sleep and inspect results the next morning, and claims decoding above 75 TPS with only two compute pods. Software, target feature, pod specifications, context length, batch size, timing method and outputs are absent. The 75 TPS figure is self-reported decoding throughput, not reversing completion speed, accuracy or a reproduced measurement. Prefill, numerical equivalence, tool-call success rates and comparisons with other engines are not supplied.\n\nRetained as an in-progress REA workload experiment, not successful reverse engineering. A separate baseline entry concerns a GLM 5.3 Flash engine plan, but the sealed author is absent and model and implementation differ; similar motivation alone does not establish project identity. No engine, model or target software was executed here.",
+      "metadata": ["Candidate snapshot: 14 likes, 4,453 views, 1 repost, 2 replies. Two compute pods and over 75 TPS are the author's figures."],
+      "source_labels": ["DeepSeek TP2/Rust-CUDA engine REA workload report, December 22, 2026 at 04:05:37 Beijing time"]
+    }
+  },
+  {
+    "id": "gpt62-cyber-sourceless-firmware-patching-internal-report",
+    "title": "GPT-6.2 Cyber无源码固件修补：路由器真机与自建仿真器的内部实验转述",
+    "category": "hardware", "rea": "other-ai", "status": "unverified",
+    "summary": "多帖转述OpenAI内部以GPT-6.2 Cyber分析编译固件、修补路由器并在设备上复测，无硬件时自建仿真器；具体型号、补丁与日志未取得，比例均为转述评测。",
+    "description": "2026年12月22日04:56:10（北京时间）的候选转述GPT-6.2 Cyber内部实验：不依赖源码分析编译软件和设备固件，直接修改路由器二进制并检查原问题是否已被修复；没有实体设备时，模型有时自建仿真器来运行固件、测试补丁。其目的在于让防御方检查实际出货的闭源设备，而非只检查源码。此处只记录报告，不提供利用链或设备写入步骤。\n\n05:11:17候选进一步指向无线芯片固件中的缓冲区问题和设备上修补；05:23:00候选转述一款热门Wi-Fi路由器的实体复测，并描述Binary ExploitBench给出安全更新前后两个编译版本、不给源码或修复说明的设定。后者称93.3%成功，另述Chrome评测82.7%，对比Gemini Titanium 63.5%、Mythos 5.2 36.5%，输出token少五倍以上；这些是帖主归因厂商的评测口径，不是设备修补成功率、独立排名或本合集实测。其还转述Windows漏洞预计赏金113万美元、前代42万美元，估值不等于已支付赏金。\n\n来源把访问描述为经审核的Daybreak Red部分客户、含Amazon Bedrock。未取得厂商原文、模型访问、设备型号、二进制差异、仿真器、完整测试覆盖或协调披露记录；多帖相似描述不算独立复现，也不据此认证型号发布或宣称所有固件都可安全修补。网络安全基准与真实设备实验是不同证据层。REA未提及，本合集只读候选转述，未运行模型、固件或硬件。",
+    "sources": [
+      {"label": "GPT-6.2 Cyber固件修补与自建仿真器转述，2026-12-22 04:56:10北京时间", "url": "https://x.com/i/status/2135117144342016319"},
+      {"label": "无线芯片固件问题与设备修补转述，2026-12-22 05:11:17北京时间", "url": "https://x.com/i/status/2135120948810715627"},
+      {"label": "前后二进制基准、路由器复测与估值的详细转述，2026-12-22 05:23:00北京时间", "url": "https://x.com/i/status/2135123897552974219"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["三条候选快照依次为2赞／347浏览、0赞／90浏览、70赞／7489浏览；传播不构成设备测试证据。"],
+    "en": {
+      "title": "GPT-6.2 Cyber sourceless firmware patching: retellings of router and self-built-emulator tests",
+      "summary": "Posts attribute internal compiled-firmware analysis, router patching and physical retesting to OpenAI's GPT-6.2 Cyber, with self-built emulators when hardware is unavailable. Device identities, patches and logs were not obtained; percentages are reported evaluations.",
+      "description": "A candidate dated December 22, 2026 at 04:56:10 Beijing time retells internal GPT-6.2 Cyber experiments: analyzing compiled software and device firmware without source, modifying a router binary directly and checking whether the original problem is fixed. Without physical hardware, the model reportedly sometimes builds an emulator to run firmware and test patches. The defensive purpose is examining closed-source devices as shipped, rather than only source code. This entry records the reports without exploit chains or device-writing instructions.\n\nA 05:11:17 candidate adds a wireless-chip firmware buffer issue and an on-device patch. A 05:23:00 candidate describes retesting a popular Wi-Fi router physically and a Binary ExploitBench setup using compiled versions before and after a security update, without source or an explanation of the fix. The latter reports 93.3% success and separately cites 82.7% on a Chrome evaluation, versus Gemini Titanium's 63.5% and Mythos 5.2's 36.5%, with more than five times fewer output tokens. These are evaluation figures attributed by posters to the vendor, not device-patching success rates, independent rankings or measurements made here. It also reports estimated Windows vulnerability bounties of $1.13 million versus $420,000 for the predecessor; estimates are not paid awards.\n\nSources describe access for selected vetted Daybreak Red customers, including Amazon Bedrock. The vendor's original text, model access, device identities, binary differences, emulators, full test coverage and coordinated-disclosure records were not obtained. Similar posts are not independent reproductions, do not authenticate the model release and do not establish safe patching of arbitrary firmware. Cybersecurity benchmarks and physical-device experiments are different evidence layers. REA is unmentioned. This collection read candidate retellings only and ran no model, firmware or hardware.",
+      "metadata": ["The three candidate snapshots respectively show 2 likes/347 views, 0 likes/90 views and 70 likes/7,489 views. Engagement does not establish device-test evidence."],
+      "source_labels": ["GPT-6.2 Cyber firmware patching and self-built-emulator retelling, December 22, 2026 at 04:56:10 Beijing time", "Wireless-chip firmware issue and device-patching retelling, December 22, 2026 at 05:11:17 Beijing time", "Detailed paired-binary benchmark, router retest and valuation retelling, December 22, 2026 at 05:23:00 Beijing time"]
+    }
+  },
+  {
+    "id": "instantclone-rea-instantdelay-stream-delay-rebuild",
+    "title": "InstantClone重建直播延迟工具：InstantDelay作者谈REA克隆与稳定性差别",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "InstantDelay作者推荐别人使用REA重建的开源InstantClone，解释直播延迟防窥屏用途；原服务的2023年原型、数百小时压测与千余用户不属于克隆成果。",
+    "description": "2026年12月22日05:46:40（北京时间），自称InstantDelay作者的回复者表示，有人以REA逆向其工具并开源为InstantClone，建议正在做原型的isot以此为基础。目标是直播中的可控延迟：作者形容按按钮就能回到过去，以妨碍看直播定位玩家的stream hackers。候选未提供InstantClone仓库URL、实现、界面或测试日志，REA归因来自原产品作者而非克隆开发者。\n\n作者解释原产品并非一天做成：其有十余年全栈经历的兄弟在Claude Code、Cursor和Codex普及前，基于IRL直播中的RTMP桥想法做过Rust原型，作者只用Lovable搭了托管网站，后续持续改进并做大量测试，称可追溯到2023年底，收费每月5美元。06:06:19回复又称，原服务为不同OBS配置、机器和环境做了数百小时压力测试，已有一千多名主播使用，仍每天处理支持工单。以上历史、费用、用户及工时均是原产品自述，不属于InstantClone或isot原型。\n\n保留为具体REA重建的未核验报告。候选中的90%工作已完成是推荐性表述，没有覆盖率定义；一小时原型也不证明规模化稳定性。没有独立运行、代码审阅或跨环境对照，不添加克隆兼容性和用户数。封存作者字段为空，不推断其账号或原服务权利归属。",
+    "sources": [
+      {"label": "InstantDelay作者指认InstantClone／REA与原产品开发背景，2026-12-22 05:46:40北京时间", "url": "https://x.com/i/status/2135129854219559004"},
+      {"label": "同作者区分原型、OBS压力测试与原服务用户数，2026-12-22 06:06:19北京时间", "url": "https://x.com/i/status/2135134799203299474"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["两条候选快照分别2赞、129浏览、0转发、2回复；1赞、59浏览、0转发、1回复。"],
+    "en": {
+      "title": "InstantClone and streaming delay: InstantDelay's author distinguishes REA cloning from stability",
+      "summary": "InstantDelay's author recommends the open-source, REA-rebuilt InstantClone for controllable streaming delay. The original service's 2023 prototype, hundreds of stress-testing hours and thousand-plus users are not clone results.",
+      "description": "At 05:46:40 Beijing time on December 22, 2026, a reply writer identifying as InstantDelay's author says someone used REA to reverse their tool into the open-source InstantClone and recommends it as a base for isot's prototype. The target is controllable livestream delay: the author describes pressing a button to go into the past to frustrate stream hackers watching a player's broadcast. The candidate provides no InstantClone repository URL, implementation, interface or test logs. REA attribution comes from the original product's author, not the clone's developer.\n\nThe writer says the original was not built in one day. Their brother, a full-stack developer for over ten years, made a Rust prototype from an IRL-streaming RTMP-bridge idea before Claude Code, Cursor and Codex became widespread; the writer made a Lovable hosting site and subsequently improved the product through extensive testing. They date prototype work to late 2023 and quote a $5 monthly price. A 06:06:19 reply adds hundreds of hours of stress testing across OBS configurations, machines and environments, over a thousand streamers and continuing daily support tickets. This history, pricing, user count and effort all concern the original product as self-reported, not InstantClone or isot's prototype.\n\nRetained as an unverified report of a concrete REA reconstruction. The candidate's 90% of the work done is a recommendation without a coverage definition; a one-hour prototype does not prove scalable stability. There was no independent execution, code review or cross-environment comparison here, and no clone compatibility or user count is invented. The sealed author field is absent; account identity and ownership rights are not inferred.",
+      "metadata": ["Candidate snapshots: 2 likes, 129 views, 0 reposts, 2 replies; and 1 like, 59 views, 0 reposts, 1 reply."],
+      "source_labels": ["InstantDelay author identifies InstantClone/REA and describes original-product development, December 22, 2026 at 05:46:40 Beijing time", "Same author distinguishes prototypes, OBS stress tests and original-service users, December 22, 2026 at 06:06:19 Beijing time"]
+    }
+  },
+  {
+    "id": "scali-claude-pklite-disassembly-tooling-friction",
+    "title": "Scali重启PKLITE文件逆向：Claude自写解包器，反汇编交接仍不顺",
+    "category": "apps", "rea": "other-ai", "status": "in-progress",
+    "summary": "Scali让Claude反汇编PKLITE封装文件，报告缺工具时模型自写解包器、40分钟逼近额度；拟以纯文本反汇编交接，重启约三年前搁置的项目，未有完成结果。",
+    "description": "2026年12月22日05:55:59（北京时间），Scali（@Scalibq）说自己通常会用IDA，但多年使用的反汇编器与AI整合不顺，可能只好把反汇编保存成纯文本交给Claude，而不能在同一交互工具中导航和修改。其打算让Claude下次先取得PKLITE工具。PKLITE是旧可执行文件压缩工具，此处文件名和目标程序未公开。\n\n按需补读作者串，05:31:43原帖称Claude已运行40分钟并提示额度超过90%；05:40:21回复解释请求是反汇编一个PKLITE封装文件，Claude因没有工具而自写解包器，作者认为自己先解包可省很多时间，但不清楚之后为何仍耗时。05:48:07只说等能恢复会话后看结果。06:42:08本轮另一候选补充，该逆向项目约三年前以人工方式开始后搁置，现想比较AI多快能追回当年进度并最终完成。\n\n这些是作者对工具摩擦、额度和重启目标的自述，不代表解包器正确、反汇编已完成或三年前项目已复原；40分钟与90%也不是完整工程工时或token数量。本合集补读原串以识别作者和上下文，不把补充帖子列为新增候选，未下载PKLITE、目标文件或执行分析。REA未提及。",
+    "sources": [
+      {"label": "Scali谈PKLITE与纯文本反汇编交接，2026-12-22 05:55:59北京时间", "url": "https://x.com/i/status/2135132196729970720"},
+      {"label": "Scali说明约三年前项目的AI重启目标，2026-12-22 06:42:08北京时间", "url": "https://x.com/i/status/2135143810103492699"},
+      {"label": "补充作者原串：40分钟与额度提示，2026-12-22 05:31:43北京时间", "url": "https://x.com/i/status/2135126091111207259"},
+      {"label": "补充作者解释PKLITE文件与Claude自写解包器，2026-12-22 05:40:21北京时间", "url": "https://x.com/i/status/2135128265010675731"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["两条候选快照分别0赞／31浏览、1赞／37浏览；补充原串用于目标与作者归因，不增加候选数量。"],
+    "en": {
+      "title": "Scali restarts PKLITE-file reversing: Claude writes an unpacker, but disassembly handoff remains awkward",
+      "summary": "Scali reports Claude writing an unpacker for a PKLITE-packed file and approaching a usage limit after forty minutes. Plain-text disassembly is a proposed handoff for a project shelved about three years earlier; completion is not reported.",
+      "description": "At 05:55:59 Beijing time on December 22, 2026, Scali (@Scalibq) says they would normally use IDA but find AI integration awkward in the disassembler they have used for years. They may have to save disassembly as plain text for Claude rather than navigate and edit it in the same interactive tool. They plan to tell Claude to obtain PKLITE tooling first next time. PKLITE compresses older executables; the file name and target program are not public here.\n\nSupplementary reading of the author's thread finds a 05:31:43 post reporting forty minutes of Claude work and a notice that usage exceeds 90%. A 05:40:21 reply explains the request was disassembling a PKLITE-packed file: lacking the tool, Claude wrote its own unpacker. Scali thinks unpacking manually first would have saved substantial effort but does not know why later work still took so long. A 05:48:07 reply merely plans to inspect results after resuming the session. Another supplied candidate, at 06:42:08, says this is a reversing project started manually about three years earlier and shelved, now restarted to see how quickly AI can regain the old progress and eventually finish it.\n\nThese are self-reports about tool friction, usage and restart goals, not evidence that the unpacker is correct, disassembly complete or the old project recovered. Forty minutes and 90% are not total engineering effort or a token count. The thread was read to establish attribution and context; supplementary posts are not new candidates. No PKLITE tool or target was downloaded and no analysis executed here. REA is unmentioned.",
+      "metadata": ["The two candidate snapshots show 0 likes/31 views and 1 like/37 views. Supplementary thread posts establish target and attribution, not additional candidates."],
+      "source_labels": ["Scali on PKLITE and plain-text disassembly handoff, December 22, 2026 at 05:55:59 Beijing time", "Scali's AI restart goal for a roughly three-year-old project, December 22, 2026 at 06:42:08 Beijing time", "Supplementary original thread: forty minutes and usage notice, December 22, 2026 at 05:31:43 Beijing time", "Supplementary author explanation of the PKLITE file and Claude-written unpacker, December 22, 2026 at 05:40:21 Beijing time"]
+    }
+  },
+  {
+    "id": "glyph050-elf-ghidra-ml-binary-analysis-project",
+    "title": "Glyph v0.5.0：Ghidra接ML指纹与可选LLM的ELF分析工具介绍",
+    "category": "apps", "rea": "other-ai", "status": "related-project",
+    "summary": "西班牙语介绍称Glyph v0.5.0分析32／64位多架构ELF，组合Ghidra反编译、ML指纹、二进制相似度、图与可选LLM的CWE扫描；未给样本或验证数据。",
+    "description": "2026年12月22日06:09:55（北京时间），一条西班牙语候选介绍Glyph v0.5.0，用于多架构32／64位ELF二进制：以Ghidra反编译，再结合机器学习指纹、二进制相似度、图分析与CWE问题扫描，LLM为可选。CWE是软件弱点分类，不代表工具发现的每一项都已确认是可利用漏洞。\n\n帖子把用途定位在蓝队与数字取证／事件响应，并明确建议人工核验发现。没有实际受测程序、架构清单、模型、仓库完整地址、扫描报告、误报率或比较实验。按具体AI二进制分析工具的相关项目保留，不宣称版本功能已独立确认或已完成事件调查。\n\n封存作者为空，未确认项目维护者；REA未提及。本合集只读介绍，未展开短链、安装依赖、执行扫描或运行任何目标。",
+    "sources": [{"label": "Glyph v0.5.0的ELF／Ghidra／ML介绍，2026-12-22 06:09:55北京时间", "url": "https://x.com/i/status/2135135702535000130"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照0赞、20浏览、0转发、0回复；介绍附人工验证提醒，无准确率数据。"],
+    "en": {
+      "title": "Glyph v0.5.0: an ELF analysis project combining Ghidra, ML fingerprints and optional LLMs",
+      "summary": "A Spanish introduction describes multiarchitecture 32/64-bit ELF analysis with Ghidra decompilation, ML fingerprinting, binary similarity, graphs and CWE scanning with an optional LLM. No samples or validation data are supplied.",
+      "description": "At 06:09:55 Beijing time on December 22, 2026, a Spanish candidate introduces Glyph v0.5.0 for multiarchitecture 32/64-bit ELF binaries. It describes Ghidra decompilation combined with machine-learning fingerprinting, binary similarity, graph analysis and CWE scanning, with an optional LLM. CWE classifies software weaknesses; a flagged item is not automatically a confirmed exploitable vulnerability.\n\nThe post positions it for blue-team work and digital forensics/incident response and explicitly recommends manual validation. It supplies no tested program, architecture inventory, model, expanded repository address, scan report, false-positive rate or comparative experiment. Retained as a related AI binary-analysis tool project, not independently confirmed version functionality or a completed incident investigation.\n\nThe sealed author field is absent and project-maintainer identity was not established. REA is unmentioned. This collection read the introduction only, without expanding the short link, installing dependencies, scanning or running a target.",
+      "metadata": ["Candidate snapshot: 0 likes, 20 views, 0 reposts, 0 replies. The introduction recommends manual validation and supplies no accuracy data."],
+      "source_labels": ["Glyph v0.5.0 ELF/Ghidra/ML introduction, December 22, 2026 at 06:09:55 Beijing time"]
+    }
+  },
+  {
     "id":"vw-arteon2018-claude-obd-module-game-report",
     "title":"2018大众Arteon接Claude Code：21模块读取、汽车当游戏控制器与写入自述",
     "category":"hardware", "rea":"other-ai", "status":"unverified",
@@ -29850,18 +30055,21 @@
   },
   {
     "id": "switch-ipados-airpods-ai-port-secondary-claim",
-    "title": "Switch运行iPadOS与AirPods弹窗：Yukwun_Lam的AI逆向移植二手说法",
+    "title": "Switch运行iPadOS：从AirPods弹窗到bruno的OLED原生移植转述，仍未核验",
     "category": "hardware", "rea": "other-ai", "status": "unverified",
-    "summary": "Yukwun_Lam称国内开发者借AI逆向把iPadOS装到Switch并显示AirPods弹窗；有附件记录但未取得原作者、启动链或源码，不认定原生移植成功。",
-    "description": "2026年11月14日20:55:46（北京时间），宥文_Yukwun（@Yukwun_Lam）称国内一位开发者通过AI逆向将iPad OS装到Switch，并能正常收到AirPods弹窗。具体目标是让任天堂掌机运行苹果平板系统，并出现苹果耳机的配对界面，而不是普通Switch游戏重编译。没有作者姓名、项目名或Switch世代，不补成已知UniXNU、安卓平板或OPPO Pad mini项目。\n\n补读原帖及回复串，工具记录一段视频和一张图片，但未解读附件；回复只有惊讶和赞语，不能构成独立复现。帖子没有说所用AI模型、工具、系统版本、启动方法、驱动适配、外设覆盖或公开代码。尤其不能仅凭弹窗说法区分原生系统、远程显示、模拟器、网页界面或剪辑，也不能证明AirPods已完成连接或传送音频。\n\n按目标具体的未核验二手移植报告收录，而非已验证iPadOS在Switch可用的事实；不添加性能、开发工时或所有应用兼容性。REA未知，other-ai仅沿用帖子对AI辅助逆向的归因。本合集未下载系统、运行目标或验证任何设备。",
-    "sources": [{"label": "Yukwun_Lam的Switch／iPadOS／AirPods二手报告，2026-11-14 20:55:46北京时间", "url": "https://x.com/i/status/2121587897925300422"}],
-    "snapshot_date": "2026-11-14", "metadata": ["候选封存2赞、172浏览、0转发、3回复；附件存在不等于启动与设备互通已验证。"],
+    "summary": "旧帖称匿名开发者让Switch显示iPadOS与AirPods弹窗；新帖转述bruno st john以AI重度辅助约两个月完成OLED裸机适配。两者作者关系未知，源码与原生运行均未核验。",
+    "description": "2026年11月14日20:55:46（北京时间），宥文_Yukwun（@Yukwun_Lam）称国内一位开发者通过AI逆向把iPad OS装到Switch并出现AirPods弹窗。补读旧帖时工具记录一段视频和一张图片，但未解读附件，回复仅有惊讶和赞语。该帖没有开发者姓名、项目名、Switch世代、AI型号、启动链或源码；弹窗不能证明原生系统、完成耳机连接或音频传输，也不能排除远程显示、模拟器、网页与剪辑。\n\n2026年12月22日04:10:02的新候选为同一设备／系统目标补充具名转述：bruno st john据称把iPadOS原生移植到Switch OLED，评论确认裸机而非QEMU；其本来懂裸机开发，重度使用未具名AI编码工具，约两个月达到目前阶段。帖称大部分界面60fps，存储卡读取或重计算仍卡顿，正在稳定性收尾、尚待发布开源。旧匿名开发者与bruno的身份关系未建立，不把此帖冒充旧项目的直接作者更新，也不归并到UniXNU、安卓平板或OPPO Pad mini。\n\n新帖列ARMv8.3到v8.0指令适配、GM20B上的Metal驱动和DAG规划模拟部分TBDR行为、苹果ML框架GPU加速，以及FullMAC上的WPA3、AirDrop与休眠唤醒。又称Joy-Con输入、陀螺仪、扬声器／耳麦、环境光、深睡眠／调频、底座显示与USB可用；卡槽、内置eMMC与红外不支持，系统从microSD运行，独立音频DSP仍有限制。以上为转述的功能清单，没有驱动代码、性能采样或外设测试日志，不作已实现事实。\n\n其还转述iCloud、App Store与受保护流媒体服务可用、部分服务需一次性Apple Silicon Mac配置；开发者曾有账号被封，明确不建议主账号，iMessage／FaceTime未实测。候选给OLED改机硬件、高速卡与48GiB空间需求，较旧iPadOS17称32GB，未来拟AI重构以适配V1／V2，Lite暂不考虑。这些是作者口径的条件与计划，不是安装指导、兼容性保证或完整成本。未取得原作者串、仓库、启动证据或测试，不认证服务访问、原生移植或约两个月工期。REA未知，other-ai只沿用AI辅助归因；本合集未下载系统、运行目标或验证设备，保持unverified。",
+    "sources": [
+      {"label": "Yukwun_Lam的Switch／iPadOS／AirPods二手报告，2026-11-14 20:55:46北京时间", "url": "https://x.com/i/status/2121587897925300422"},
+      {"label": "bruno st john的Switch OLED／iPadOS与AI辅助开发转述，2026-12-22 04:10:02北京时间", "url": "https://x.com/i/status/2135105536307900585"}
+    ],
+    "snapshot_date": "2026-12-22", "metadata": ["旧候选快照2赞、172浏览、0转发、3回复；新候选3赞、1744浏览、0转发、3回复。附件与详细功能转述均不等于独立启动测试。"],
     "en": {
-      "title": "iPadOS and an AirPods popup on Switch: Yukwun_Lam's secondary AI-assisted porting claim",
-      "summary": "Yukwun_Lam says a Chinese developer used AI reversing to put iPadOS on a Switch and display an AirPods popup. Attachments are recorded, but the original developer, boot path and source were not obtained; native-port success is not established.",
-      "description": "At 20:55:46 Beijing time on November 14, 2026, Yukwun (@Yukwun_Lam) says a developer in China used AI-assisted reverse engineering to install iPad OS on a Switch and receive an AirPods popup. The specific target is running Apple's tablet system on Nintendo's handheld with an Apple-earphone pairing interface, not ordinary Switch-game recompilation. No developer, project name or Switch generation is given. It is not filled in as an existing UniXNU, Android-tablet or OPPO Pad mini project.\n\nRetrieval of the post and replies records a video and photo, but attachments were not interpreted. Replies contain surprise and praise rather than independent reproduction. AI model, tools, system version, boot method, driver adaptation, peripheral coverage and public code are not supplied. A reported popup alone cannot distinguish a native system, remote display, emulator, web interface or edited footage, nor prove completed AirPods pairing or audio transport.\n\nIncluded as a concrete-target, unverified secondary porting report, not an established fact that iPadOS is usable on Switch. Performance, development time and all-app compatibility are not added. REA use is unknown; other-ai follows only the post's attribution to AI-assisted reversing. This collection downloaded no system, executed no target and checked no device.",
-      "metadata": ["Sealed candidate: 2 likes, 172 views, 0 reposts, 3 replies. Recorded attachments do not validate booting or device interoperability."],
-      "source_labels": ["Yukwun_Lam's secondary Switch/iPadOS/AirPods report, November 14, 2026 at 20:55:46 Beijing time"]
+      "title": "iPadOS on Switch: from an AirPods popup to bruno's reported native OLED port, still unverified",
+      "summary": "An older post attributes iPadOS and an AirPods popup on Switch to an anonymous developer. A newer retelling credits bruno st john with about two months of heavy AI-assisted bare-metal OLED work. Their identity relationship, source and native execution remain unverified.",
+      "description": "At 20:55:46 Beijing time on November 14, 2026, Yukwun (@Yukwun_Lam) says an unnamed developer in China used AI reversing to put iPad OS on Switch with an AirPods popup. Earlier retrieval recorded a video and photo but attachments were not interpreted; replies offered surprise and praise. Developer, project, Switch generation, AI model, boot chain and source were absent. A popup proves neither native execution nor completed pairing/audio transport, and does not exclude remote display, emulation, a web interface or editing.\n\nA new candidate dated December 22, 2026 at 04:10:02 adds a named retelling for the same device/system target: bruno st john reportedly ported iPadOS natively to Switch OLED, with comments describing bare-metal rather than QEMU operation. Already experienced in bare-metal development, bruno reportedly used unnamed AI coding tools heavily and reached this stage in about two months. Most interface rendering is claimed at 60 fps, with stalls during storage-card reads or heavy computation; stability work precedes a planned public open-source release. The anonymous developer's relationship to bruno is not established, so this is not presented as a direct update from the old project's author or identified with UniXNU, Android-tablet or OPPO Pad mini work.\n\nThe new post lists ARMv8.3-to-v8.0 instruction adaptation, a GM20B Metal driver and DAG planning to mimic some TBDR behavior, GPU acceleration for Apple's ML framework, and FullMAC-based WPA3, AirDrop and sleep wakeups. It claims Joy-Con input, gyroscope, speakers/headset, ambient light, deep sleep/frequency scaling, dock display and USB, but excludes game cards, internal eMMC and infrared, runs from microSD and notes limitations around the separate audio DSP. This is a retold feature inventory, not confirmed implementation: driver code, performance samples and peripheral logs were not obtained.\n\nIt also retells iCloud, App Store and protected-streaming availability, with some services needing one-time Apple Silicon Mac configuration. An account was reportedly banned, main accounts are explicitly discouraged and iMessage/FaceTime were not tested. The candidate lists modified OLED hardware, fast storage and 48 GiB, or a claimed 32 GB for older iPadOS 17; future AI refactoring for V1/V2 is planned, while Lite is not considered. These are reported conditions and plans, not installation instructions, compatibility guarantees or total costs. The original author thread, repository, boot evidence and tests were not obtained. Service access, native porting and the roughly two-month effort are not authenticated. REA use is unknown and other-ai preserves only the AI attribution. This collection downloaded no system, executed no target and checked no device; status remains unverified.",
+      "metadata": ["Older candidate snapshot: 2 likes, 172 views, 0 reposts, 3 replies; newer candidate: 3 likes, 1,744 views, 0 reposts, 3 replies. Attachments and detailed feature retellings are not independent boot tests."],
+      "source_labels": ["Yukwun_Lam's secondary Switch/iPadOS/AirPods report, November 14, 2026 at 20:55:46 Beijing time", "bruno st john Switch OLED/iPadOS and AI-assisted development retelling, December 22, 2026 at 04:10:02 Beijing time"]
     }
   },
   {
